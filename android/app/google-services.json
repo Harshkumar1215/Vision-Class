@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "814458209685",
+    "firebase_url": "https://vission-class-default-rtdb.firebaseio.com",
+    "project_id": "vission-class",
+    "storage_bucket": "vission-class.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814458209685:android:0029ae22df5ef3bf1e229c",
+        "android_client_info": {
+          "package_name": "com.example.vision_class"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "814458209685-57cj2hgt7cq448a09ev7vg2fn1vvtnj3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDAzUQgPdS8SiflC7R6XImgf2ZHg2CbPiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "814458209685-57cj2hgt7cq448a09ev7vg2fn1vvtnj3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

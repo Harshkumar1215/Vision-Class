@@ -1,0 +1,25 @@
+{
+  "database": {
+    "rules": "database.rules.json"
+  },
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "vission-class",
+          "appId": "1:814458209685:android:0029ae22df5ef3bf1e229c",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "vission-class",
+          "configurations": {
+            "android": "1:814458209685:android:0029ae22df5ef3bf1e229c",
+            "web": "1:814458209685:web:a26a394ad8a348dc1e229c"
+          }
+        }
+      }
+    }
+  }
+}

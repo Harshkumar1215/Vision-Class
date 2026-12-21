@@ -1,0 +1,93 @@
+import '../data/class_10/science/science_question_bank.dart';
+
+class ScienceQuestionService {
+  const ScienceQuestionService._();
+
+  static List<Map<String, dynamic>> getScienceChapters(int classNumber) {
+    final titles = _getTitlesForClass(classNumber);
+    return titles.entries.map((entry) {
+      final chNum = entry.key;
+      final chTitle = entry.value;
+      final qs = getQuestionsForChapter(classNumber, chNum);
+      return {
+        'id': 'science_class_${classNumber}_ch_$chNum',
+        'chapterNumber': chNum,
+        'name': 'अध्याय $chNum: $chTitle',
+        'title': chTitle,
+        'chapterCount': 1,
+        'questionCount': qs.length,
+        'practiceSetsCount': 10,
+      };
+    }).toList();
+  }
+
+  static Map<int, String> _getTitlesForClass(int classNumber) {
+    if (classNumber == 8) {
+      return {
+        1: "दहन और ज्वाला",
+        2: "तड़ित और भूकंप",
+        3: "फसल उत्पादन एवं प्रबंधन",
+        4: "कपड़े और रेशे",
+        5: "बल और गति",
+        6: "घर्षण",
+        7: "सूक्ष्मजीव",
+        8: "दाब",
+        9: "ईंधन",
+        10: "विद्युत धारा के रासायनिक प्रभाव",
+        11: "प्रकाश के खेल",
+        12: "जैव विविधता एवं संरक्षण",
+        13: "पृथ्वी, चंद्रमा और तारे",
+        14: "कोशिका",
+        15: "जंतुओं में प्रजनन",
+        16: "धातु और अधातु",
+        17: "किशोरावस्था",
+        18: "ध्वनि",
+        19: "वायु एवं जल प्रदूषण",
+      };
+    } else if (classNumber == 9) {
+      return {
+        1: "हमारे आस-पास के पदार्थ",
+        2: "क्या हमारे आस-पास के पदार्थ शुद्ध हैं?",
+        3: "परमाणु एवं अणु",
+        4: "परमाणु की संरचना",
+        5: "जीवन की मौलिक इकाई",
+        6: "ऊतक",
+        7: "जीवों में विविधता",
+        8: "गति",
+        9: "बल तथा गति के नियम",
+        10: "गुरुत्वाकर्षण",
+        11: "कार्य तथा ऊर्जा",
+        12: "ध्वनि",
+        13: "हम बीमार क्यों होते हैं?",
+        14: "प्राकृतिक संपदा",
+        15: "खाद्य संसाधनों में सुधार",
+      };
+    } else {
+      return chapterTitles; // Class 10 (Real 8,000 MCQs across 16 chapters)
+    }
+  }
+
+  static List<ScienceMcq> getQuestionsForChapter(int classNumber, int chapterNumber) {
+    if (classNumber == 10) {
+      return questionsForChapter(chapterNumber); // Real Class 10 question bank
+    } else {
+      return []; // Return empty list for Class 8 and 9 (Questions to be added later)
+    }
+  }
+
+  static List<List<ScienceMcq>> getPracticeSetsForChapter(int classNumber, int chapterNumber) {
+    final qs = getQuestionsForChapter(classNumber, chapterNumber);
+    final sets = <List<ScienceMcq>>[];
+    for (int i = 0; i < 10; i++) {
+      final start = i * 50;
+      final end = (start + 50 < qs.length) ? start + 50 : qs.length;
+      if (start < qs.length) {
+        sets.add(qs.sublist(start, end));
+      } else if (qs.isNotEmpty) {
+        final padded = List<ScienceMcq>.generate(50, (idx) => qs[idx % qs.length]);
+        sets.add(padded);
+      }
+    }
+    return sets;
+  }
+}

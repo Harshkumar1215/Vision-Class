@@ -1,0 +1,201 @@
+import 'package:material_ui/material_ui.dart';
+
+import '../auth/registered_class_guard.dart';
+
+import '../design_system/vision_colors.dart';
+import '../design_system/vision_components.dart';
+import '../design_system/vision_spacing.dart';
+import '../design_system/practice_sets_gui.dart';
+import '../services/math_question_service.dart';
+import '../data/class_10/math/math_question_bank.dart';
+import 'practice/mcq_practice_page.dart';
+
+class MathChapterListScreen extends StatelessWidget {
+  const MathChapterListScreen({super.key, required this.selectedClass});
+
+  final int selectedClass;
+
+  @override
+  Widget build(BuildContext context) => RegisteredClassGuard(
+    requiredClass: selectedClass,
+    child: Builder(
+      builder: (context) {
+        final chapters = MathQuestionService.getMathChapters(selectedClass);
+        return Scaffold(
+          appBar: AppBar(
+            title: Text('Class $selectedClass Mathematics (गणित)'),
+          ),
+          body: VisionScreenBody(
+            children: [
+              VisionPremiumBanner(
+                title: 'Bihar Board Class $selectedClass Math',
+                description:
+                    '7,500+ Inbuilt MCQs · ${chapters.length} Chapters · 10 Practice Sets per Chapter',
+                icon: Icons.calculate_outlined,
+              ),
+              const SizedBox(height: VisionSpacing.section),
+              const VisionSectionTitle('All Chapters (अध्याय)'),
+              const SizedBox(height: VisionSpacing.item),
+              for (final ch in chapters)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+                  child: VisionCard(
+                    onTap: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => MathPracticeSetListScreen(
+                            classNumber: selectedClass,
+                            chapterNumber: ch['chapterNumber'] as int,
+                            chapterName: ch['name'] as String,
+                          ),
+                        ),
+                      );
+                    },
+                    child: Row(
+                      children: [
+                        Container(
+                          width: 44,
+                          height: 44,
+                          decoration: BoxDecoration(
+                            color: VisionColors.royalBlue.withValues(
+                              alpha: 0.12,
+                            ),
+                            borderRadius: BorderRadius.circular(12),
+                          ),
+                          child: Center(
+                            child: Text(
+                              '${ch['chapterNumber']}',
+                              style: const TextStyle(
+                                color: VisionColors.royalBlue,
+                                fontWeight: FontWeight.bold,
+                                fontSize: 16,
+                              ),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(width: VisionSpacing.item),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                ch['name'] as String,
+                                style: Theme.of(context).textTheme.titleMedium
+                                    ?.copyWith(fontWeight: FontWeight.bold),
+                              ),
+                              const SizedBox(height: 2),
+                              Text(
+                                '500 MCQs · 10 Practice Sets',
+                                style: Theme.of(context).textTheme.bodySmall
+                                    ?.copyWith(
+                                      color: VisionColors.secondaryText,
+                                    ),
+                              ),
+                            ],
+                          ),
+                        ),
+                        const Icon(
+                          Icons.chevron_right,
+                          color: VisionColors.secondaryText,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+            ],
+          ),
+        );
+      },
+    ),
+  );
+}
+
+class MathPracticeSetListScreen extends StatelessWidget {
+  const MathPracticeSetListScreen({
+    super.key,
+    required this.classNumber,
+    required this.chapterNumber,
+    required this.chapterName,
+  });
+
+  final int classNumber;
+  final int chapterNumber;
+  final String chapterName;
+
+  @override
+  Widget build(BuildContext context) {
+    final sets = MathQuestionService.getPracticeSetsForChapter(
+      classNumber,
+      chapterNumber,
+    );
+    return Scaffold(
+      appBar: AppBar(title: Text(chapterName)),
+      body: VisionScreenBody(
+        children: [
+          VisionPremiumBanner(
+            title: chapterName,
+            description: 'Choose a practice set (50 MCQs per set). Untimed mode with instant feedback.',
+            icon: Icons.assignment_outlined,
+          ),
+          const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('Practice Sets (10 Sets)'),
+          const SizedBox(height: VisionSpacing.item),
+          PracticeSetsGUI(
+            onSetTap: (setNumber) {
+              final idx = setNumber - 1;
+              if (idx >= 0 && idx < sets.length) {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => MathPracticeInterfaceScreen(
+                      classNumber: classNumber,
+                      setTitle:
+                          '$chapterName - Set ${setNumber < 10 ? '0$setNumber' : '$setNumber'}',
+                      questions: sets[idx],
+                    ),
+                  ),
+                );
+              }
+            },
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class MathPracticeInterfaceScreen extends StatelessWidget {
+  const MathPracticeInterfaceScreen({
+    super.key,
+    required this.classNumber,
+    required this.setTitle,
+    required this.questions,
+  });
+
+  final int classNumber;
+  final String setTitle;
+  final List<MathMcq> questions;
+
+  @override
+  Widget build(BuildContext context) {
+    return MCQPracticePage(
+      subject: 'Mathematics (गणित)',
+      chapter: setTitle,
+      classNumber: classNumber,
+      setNumber: 1,
+      questions: questions
+          .map(
+            (q) => MCQQuestion(
+              id: q.id,
+              question: q.question,
+              options: q.options,
+              correctIndex: q.correctIndex,
+              explanation: q.explanation,
+            ),
+          )
+          .toList(),
+      onFinish: (_) => Navigator.pop(context),
+    );
+  }
+}

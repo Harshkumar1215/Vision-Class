@@ -1,0 +1,1494 @@
+import 'dart:ui';
+import 'dart:async';
+
+import 'package:material_ui/material_ui.dart';
+
+import '../../services/local_learning_store.dart';
+
+// ============================================================
+// MCQ MODEL
+// ============================================================
+
+class MCQQuestion {
+  final String id;
+  final String question;
+  final List<String> options;
+  final int correctIndex;
+  final String explanation;
+
+  const MCQQuestion({
+    required this.id,
+    required this.question,
+    required this.options,
+    required this.correctIndex,
+    required this.explanation,
+  }) : assert(options.length == 4),
+       assert(correctIndex >= 0 && correctIndex < 4);
+}
+
+// ============================================================
+// LIQUID GLASS COLORS
+// ============================================================
+
+class MCQColors {
+  static const navy = Color(0xFF00264D);
+  static const blue = Color(0xFF0074C8);
+  static const gold = Color(0xFFFFCA08);
+
+  static const lightBackground = Color(0xFFE8EFF8);
+  static const lightGlass = Color(0xFFF8FBFF);
+
+  static const darkBackground = Color(0xFF071B30);
+  static const darkGlass = Color(0xFF142F48);
+
+  static const green = Color(0xFF16A34A);
+  static const red = Color(0xFFDC2626);
+
+  static const lightCorrect = Color(0xFFE1F7EC);
+  static const darkCorrect = Color(0xFF123C35);
+
+  static const lightWrong = Color(0xFFFFE8EB);
+  static const darkWrong = Color(0xFF472B3B);
+
+  static const lightText = Color(0xFF173653);
+  static const darkText = Color(0xFFF1F7FF);
+
+  static const lightSecondary = Color(0xFF55718F);
+  static const darkSecondary = Color(0xFFA7C3DF);
+}
+
+// ============================================================
+// MAIN MCQ SCREEN
+// ============================================================
+
+class MCQPracticePage extends StatefulWidget {
+  final String subject;
+  final String chapter;
+  final int classNumber;
+  final int setNumber;
+
+  final List<MCQQuestion> questions;
+
+  final Map<String, int> initialAnswers;
+  final Set<String> initialBookmarks;
+
+  final void Function(MCQQuestion question, int selectedIndex, bool isCorrect)?
+  onAnswerSelected;
+
+  final void Function(MCQQuestion question, bool isBookmarked)?
+  onBookmarkChanged;
+
+  final void Function(Map<String, int> answers)? onFinish;
+
+  const MCQPracticePage({
+    super.key,
+    required this.subject,
+    required this.chapter,
+    required this.classNumber,
+    required this.setNumber,
+    required this.questions,
+    this.initialAnswers = const {},
+    this.initialBookmarks = const {},
+    this.onAnswerSelected,
+    this.onBookmarkChanged,
+    this.onFinish,
+  });
+
+  @override
+  State<MCQPracticePage> createState() => _MCQPracticePageState();
+}
+
+class _MCQPracticePageState extends State<MCQPracticePage> {
+  int _currentIndex = 0;
+
+  late Map<String, int> _answers;
+  late Set<String> _bookmarks;
+
+  final Set<String> _skipped = {};
+  final ScrollController _scrollController = ScrollController();
+  final LocalLearningStore _localStore = LocalLearningStore();
+  final DateTime _sessionStartedAt = DateTime.now();
+
+  String get _practiceKey => _localStore.practiceKey(
+    subject: widget.subject,
+    chapter: widget.chapter,
+    setNumber: widget.setNumber,
+  );
+
+  bool get _dark => Theme.of(context).brightness == Brightness.dark;
+
+  MCQQuestion? get _question =>
+      widget.questions.isNotEmpty &&
+          _currentIndex >= 0 &&
+          _currentIndex < widget.questions.length
+      ? widget.questions[_currentIndex]
+      : null;
+
+  int? get _selectedIndex => _question != null ? _answers[_question!.id] : null;
+
+  bool get _answered => _selectedIndex != null;
+
+  bool get _isCorrect =>
+      _question != null && _selectedIndex == _question!.correctIndex;
+
+  bool get _isBookmarked =>
+      _question != null && _bookmarks.contains(_question!.id);
+
+  bool get _isLast => _currentIndex == widget.questions.length - 1;
+
+  Color get _textColor => _dark ? MCQColors.darkText : MCQColors.navy;
+
+  Color get _secondaryColor =>
+      _dark ? MCQColors.darkSecondary : MCQColors.lightSecondary;
+
+  Color get _glassColor => _dark ? MCQColors.darkGlass : MCQColors.lightGlass;
+
+  int get _correctCount {
+    return widget.questions.where((question) {
+      return _answers[question.id] == question.correctIndex;
+    }).length;
+  }
+
+  int get _wrongCount => _answers.length - _correctCount;
+
+  @override
+  void initState() {
+    super.initState();
+
+    _answers = {};
+
+    for (final question in widget.questions) {
+      final answer = widget.initialAnswers[question.id];
+
+      if (answer != null && answer >= 0 && answer < question.options.length) {
+        _answers[question.id] = answer;
+      }
+    }
+
+    _bookmarks = {
+      for (final question in widget.questions)
+        if (widget.initialBookmarks.contains(question.id)) question.id,
+    };
+    unawaited(_restoreLocalState());
+  }
+
+  Future<void> _restoreLocalState() async {
+    final saved = await _localStore.loadPractice(
+      widget.classNumber,
+      _practiceKey,
+    );
+    final bookmarks = await _localStore.loadBookmarks(widget.classNumber);
+    if (!mounted) return;
+    final savedAnswers = saved['answers'] is Map
+        ? Map<String, dynamic>.from(saved['answers'] as Map)
+        : <String, dynamic>{};
+    setState(() {
+      for (final entry in savedAnswers.entries) {
+        final answer = entry.value;
+        if (answer is int) _answers[entry.key] = answer;
+      }
+      _skipped.addAll(
+        (saved['skipped'] as List? ?? const []).map((item) => '$item'),
+      );
+      _bookmarks.addAll(bookmarks);
+      final resumeIndex = saved['resumeIndex'];
+      if (resumeIndex is int &&
+          resumeIndex >= 0 &&
+          resumeIndex < widget.questions.length) {
+        _currentIndex = resumeIndex;
+      }
+    });
+  }
+
+  Future<void> _saveLocalState({bool completed = false}) =>
+      _localStore.savePractice(
+        classNumber: widget.classNumber,
+        key: _practiceKey,
+        answers: _answers,
+        skipped: _skipped,
+        resumeIndex: _currentIndex,
+        completed: completed,
+      );
+
+  @override
+  void dispose() {
+    _scrollController.dispose();
+    super.dispose();
+  }
+
+  // ==========================================================
+  // ANSWER SELECTION
+  // ==========================================================
+
+  void _selectAnswer(int index) {
+    if (_answered || _question == null) return;
+
+    final question = _question!;
+
+    setState(() {
+      _answers[question.id] = index;
+      _skipped.remove(question.id);
+    });
+
+    widget.onAnswerSelected?.call(
+      question,
+      index,
+      index == question.correctIndex,
+    );
+    unawaited(_saveLocalState());
+    unawaited(
+      _localStore.recordAnswer(
+        classNumber: widget.classNumber,
+        subject: widget.subject,
+        chapter: widget.chapter,
+        correct: index == question.correctIndex,
+      ),
+    );
+    if (index != question.correctIndex) {
+      unawaited(_localStore.recordMistake(widget.classNumber, question.id));
+    }
+  }
+
+  // ==========================================================
+  // BOOKMARK
+  // ==========================================================
+
+  void _toggleBookmark() {
+    if (_question == null) return;
+    final question = _question!;
+
+    setState(() {
+      if (_bookmarks.contains(question.id)) {
+        _bookmarks.remove(question.id);
+      } else {
+        _bookmarks.add(question.id);
+      }
+    });
+
+    widget.onBookmarkChanged?.call(question, _bookmarks.contains(question.id));
+    unawaited(_localStore.saveBookmarks(widget.classNumber, _bookmarks));
+  }
+
+  // ==========================================================
+  // QUESTION NAVIGATION
+  // ==========================================================
+
+  void _goToQuestion(int index) {
+    if (index < 0 || index >= widget.questions.length) {
+      return;
+    }
+
+    setState(() {
+      _currentIndex = index;
+    });
+    unawaited(_saveLocalState());
+
+    if (_scrollController.hasClients) {
+      _scrollController.jumpTo(0);
+    }
+  }
+
+  void _nextQuestion() {
+    if (_isLast) {
+      _showFinishDialog();
+      return;
+    }
+
+    if (!_answered && _question != null) {
+      _skipped.add(_question!.id);
+      unawaited(_saveLocalState());
+    }
+
+    _goToQuestion(_currentIndex + 1);
+  }
+
+  void _previousQuestion() {
+    _goToQuestion(_currentIndex - 1);
+  }
+
+  // ==========================================================
+  // MAIN BUILD
+  // ==========================================================
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.questions.isEmpty || _question == null) {
+      return Scaffold(
+        backgroundColor: MCQColors.lightBackground,
+        appBar: AppBar(
+          title: Text(widget.chapter),
+          backgroundColor: Colors.transparent,
+          elevation: 0,
+        ),
+        body: Center(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Icon(
+                Icons.construction_rounded,
+                size: 64,
+                color: MCQColors.navy.withValues(alpha: 0.5),
+              ),
+              const SizedBox(height: 16),
+              const Text(
+                'Questions Coming Soon!',
+                style: TextStyle(
+                  fontSize: 22,
+                  fontWeight: FontWeight.bold,
+                  color: MCQColors.navy,
+                ),
+              ),
+              const SizedBox(height: 8),
+              const Text(
+                'Practice sets for this chapter are currently being added.',
+                textAlign: TextAlign.center,
+                style: TextStyle(color: Colors.black54),
+              ),
+              const SizedBox(height: 24),
+              ElevatedButton.icon(
+                onPressed: () => Navigator.pop(context),
+                icon: const Icon(Icons.arrow_back),
+                label: const Text('Go Back'),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: MCQColors.blue,
+                  foregroundColor: Colors.white,
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
+    return Scaffold(
+      backgroundColor: _dark
+          ? MCQColors.darkBackground
+          : MCQColors.lightBackground,
+
+      body: Container(
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+            colors: _dark
+                ? const [
+                    Color(0xFF071B30),
+                    Color(0xFF102A43),
+                    Color(0xFF071B30),
+                  ]
+                : const [
+                    Color(0xFFE8EFF8),
+                    Color(0xFFDDE9F7),
+                    Color(0xFFF1F6FC),
+                  ],
+          ),
+        ),
+
+        child: SafeArea(
+          child: Column(
+            children: [
+              _buildHeader(),
+
+              Padding(
+                padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
+                child: _buildProgressCard(),
+              ),
+
+              Expanded(
+                child: SingleChildScrollView(
+                  controller: _scrollController,
+                  padding: const EdgeInsets.fromLTRB(14, 0, 14, 16),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      _buildQuestionCard(),
+
+                      const SizedBox(height: 16),
+
+                      Padding(
+                        padding: const EdgeInsets.only(left: 4),
+                        child: Text(
+                          'SELECT ONE OPTION',
+                          style: TextStyle(
+                            fontSize: 11,
+                            fontWeight: FontWeight.w600,
+                            letterSpacing: 0.7,
+                            color: _secondaryColor,
+                          ),
+                        ),
+                      ),
+
+                      const SizedBox(height: 10),
+
+                      ...List.generate(
+                        _question!.options.length,
+                        (index) => Padding(
+                          padding: const EdgeInsets.only(bottom: 10),
+                          child: _buildOption(index),
+                        ),
+                      ),
+
+                      AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 200),
+                        child: _answered
+                            ? _buildExplanation()
+                            : const SizedBox.shrink(),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+
+              _buildBottomNavigation(),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
+  // ==========================================================
+  // HEADER
+  // ==========================================================
+
+  Widget _buildHeader() {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(14, 10, 14, 14),
+      child: Row(
+        children: [
+          _glassIconButton(
+            icon: Icons.arrow_back_rounded,
+            onTap: _showExitDialog,
+          ),
+
+          const SizedBox(width: 12),
+
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  widget.subject,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: TextStyle(
+                    fontSize: 20,
+                    fontWeight: FontWeight.w700,
+                    color: _textColor,
+                  ),
+                ),
+
+                const SizedBox(height: 3),
+
+                Text(
+                  'Class ${widget.classNumber}'
+                  ' • Practice Set '
+                  '${widget.setNumber.toString().padLeft(2, '0')}',
+                  style: TextStyle(fontSize: 11, color: _secondaryColor),
+                ),
+              ],
+            ),
+          ),
+
+          const SizedBox(width: 8),
+
+          _glassIconButton(
+            icon: Icons.grid_view_rounded,
+            onTap: _showQuestionPalette,
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // PROGRESS CARD
+  // ==========================================================
+
+  Widget _buildProgressCard() {
+    final progress = _answers.length / widget.questions.length;
+
+    return LiquidGlassContainer(
+      dark: _dark,
+      radius: 18,
+      padding: const EdgeInsets.all(14),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              Text(
+                (_currentIndex + 1).toString().padLeft(2, '0'),
+                style: TextStyle(
+                  fontSize: 25,
+                  fontWeight: FontWeight.w800,
+                  color: _textColor,
+                ),
+              ),
+
+              const SizedBox(width: 4),
+
+              Text(
+                '/ ${widget.questions.length}',
+                style: TextStyle(fontSize: 14, color: _secondaryColor),
+              ),
+
+              const Spacer(),
+
+              Text(
+                '${_answers.length} Attempted',
+                style: TextStyle(
+                  fontSize: 12,
+                  color: _secondaryColor,
+                  fontWeight: FontWeight.w500,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          ClipRRect(
+            borderRadius: BorderRadius.circular(20),
+            child: LinearProgressIndicator(
+              value: progress,
+              minHeight: 5,
+              backgroundColor: _dark
+                  ? const Color(0xFF29455E)
+                  : const Color(0xFFDDE8F4),
+              valueColor: const AlwaysStoppedAnimation<Color>(MCQColors.blue),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // QUESTION CARD
+  // ==========================================================
+
+  Widget _buildQuestionCard() {
+    return LiquidGlassContainer(
+      dark: _dark,
+      radius: 20,
+      padding: const EdgeInsets.all(16),
+
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Text(
+                'QUESTION '
+                '${(_currentIndex + 1).toString().padLeft(2, '0')}',
+                style: TextStyle(
+                  fontSize: 11,
+                  fontWeight: FontWeight.w600,
+                  letterSpacing: 0.6,
+                  color: _secondaryColor,
+                ),
+              ),
+
+              const Spacer(),
+
+              IconButton(
+                tooltip: _isBookmarked
+                    ? 'Remove bookmark'
+                    : 'Bookmark question',
+                onPressed: _toggleBookmark,
+                visualDensity: VisualDensity.compact,
+                icon: Icon(
+                  _isBookmarked
+                      ? Icons.bookmark_rounded
+                      : Icons.bookmark_border_rounded,
+                  color: _isBookmarked ? MCQColors.blue : _secondaryColor,
+                  size: 23,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 5),
+
+          Text(
+            _question!.question,
+            style: TextStyle(
+              fontSize: 20,
+              height: 1.55,
+              fontWeight: FontWeight.w600,
+              color: _textColor,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // OPTION CARD
+  // ==========================================================
+
+  Widget _buildOption(int index) {
+    if (_question == null) return const SizedBox.shrink();
+
+    final bool correctOption = _answered && index == _question!.correctIndex;
+
+    final bool wrongOption =
+        _answered &&
+        _selectedIndex == index &&
+        index != _question!.correctIndex;
+
+    Color backgroundColor = _glassColor;
+
+    Color borderColor = _dark ? const Color(0xFF34536F) : Colors.white;
+
+    Color iconColor = _dark ? const Color(0xFF6484A3) : const Color(0xFFA4BAD1);
+
+    IconData icon = Icons.radio_button_unchecked;
+
+    if (correctOption) {
+      backgroundColor = _dark ? MCQColors.darkCorrect : MCQColors.lightCorrect;
+
+      borderColor = const Color(0xFF39B980);
+      iconColor = MCQColors.green;
+      icon = Icons.check_circle_rounded;
+    }
+
+    if (wrongOption) {
+      backgroundColor = _dark ? MCQColors.darkWrong : MCQColors.lightWrong;
+
+      borderColor = const Color(0xFFE46C79);
+      iconColor = MCQColors.red;
+      icon = Icons.cancel_rounded;
+    }
+
+    return Semantics(
+      button: true,
+      enabled: !_answered,
+      selected: _selectedIndex == index,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 180),
+        curve: Curves.easeOut,
+        constraints: const BoxConstraints(minHeight: 64),
+
+        decoration: BoxDecoration(
+          color: backgroundColor.withValues(alpha: 0.94),
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(
+            color: borderColor,
+            width: correctOption || wrongOption ? 1.4 : 1,
+          ),
+
+          boxShadow: [
+            BoxShadow(
+              color: _dark
+                  ? Colors.black.withValues(alpha: 0.08)
+                  : MCQColors.navy.withValues(alpha: 0.035),
+              blurRadius: 10,
+              offset: const Offset(0, 3),
+            ),
+          ],
+        ),
+
+        child: Material(
+          color: Colors.transparent,
+          borderRadius: BorderRadius.circular(16),
+
+          child: InkWell(
+            borderRadius: BorderRadius.circular(16),
+            onTap: _answered ? null : () => _selectAnswer(index),
+
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Row(
+                children: [
+                  _buildOptionLetter(index, correctOption, wrongOption),
+
+                  const SizedBox(width: 13),
+
+                  Expanded(
+                    child: Text(
+                      _question!.options[index],
+                      style: TextStyle(
+                        fontSize: 16,
+                        height: 1.5,
+                        fontWeight: FontWeight.w500,
+                        color: _dark ? MCQColors.darkText : MCQColors.lightText,
+                      ),
+                    ),
+                  ),
+
+                  const SizedBox(width: 8),
+
+                  Icon(icon, size: 23, color: iconColor),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  // ==========================================================
+  // 3D GLASS OPTION LETTER
+  // ==========================================================
+
+  Widget _buildOptionLetter(int index, bool correct, bool wrong) {
+    List<Color> colors;
+
+    if (correct) {
+      colors = const [Color(0xFF8CE6BA), Color(0xFF27AA70)];
+    } else if (wrong) {
+      colors = const [Color(0xFFFFB0B9), Color(0xFFD95368)];
+    } else {
+      colors = _dark
+          ? const [Color(0xFF345D82), Color(0xFF1B3853)]
+          : const [Color(0xFFFFFFFF), Color(0xFFB9D3F0)];
+    }
+
+    return Container(
+      width: 40,
+      height: 40,
+
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(11),
+
+        gradient: LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: colors,
+        ),
+
+        border: Border.all(color: Colors.white.withValues(alpha: 0.55)),
+
+        boxShadow: [
+          BoxShadow(
+            color: colors.last.withValues(alpha: 0.20),
+            blurRadius: 5,
+            offset: const Offset(0, 3),
+          ),
+        ],
+      ),
+
+      child: Stack(
+        children: [
+          Positioned(
+            top: 3,
+            left: 3,
+            right: 3,
+            child: Container(
+              height: 14,
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(8),
+                color: Colors.white.withValues(alpha: 0.15),
+              ),
+            ),
+          ),
+
+          Center(
+            child: Text(
+              String.fromCharCode(65 + index),
+              style: TextStyle(
+                fontSize: 17,
+                fontWeight: FontWeight.w700,
+                color: correct || wrong || _dark
+                    ? Colors.white
+                    : MCQColors.navy,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // ANSWER & EXPLANATION
+  // ==========================================================
+
+  Widget _buildExplanation() {
+    if (_question == null) return const SizedBox.shrink();
+
+    final correctIndex = _question!.correctIndex;
+
+    return LiquidGlassContainer(
+      key: ValueKey('explanation_${_question!.id}'),
+      dark: _dark,
+      radius: 18,
+      padding: const EdgeInsets.all(15),
+
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              Icon(
+                _isCorrect ? Icons.check_circle_rounded : Icons.cancel_rounded,
+                color: _isCorrect ? MCQColors.green : MCQColors.red,
+                size: 23,
+              ),
+
+              const SizedBox(width: 8),
+
+              Text(
+                _isCorrect ? 'सही उत्तर' : 'गलत उत्तर',
+                style: TextStyle(
+                  fontSize: 16,
+                  fontWeight: FontWeight.w700,
+                  color: _isCorrect ? MCQColors.green : MCQColors.red,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 10),
+
+          Text(
+            'सही उत्तर: '
+            '${String.fromCharCode(65 + correctIndex)}. '
+            '${_question!.options[correctIndex]}',
+            style: TextStyle(
+              fontSize: 15,
+              height: 1.5,
+              fontWeight: FontWeight.w600,
+              color: _dark ? const Color(0xFF86EFAC) : const Color(0xFF15803D),
+            ),
+          ),
+
+          Divider(height: 25, color: _secondaryColor.withValues(alpha: 0.2)),
+
+          Row(
+            children: [
+              Icon(Icons.menu_book_rounded, size: 19, color: _textColor),
+
+              const SizedBox(width: 8),
+
+              Text(
+                'व्याख्या',
+                style: TextStyle(
+                  fontSize: 15,
+                  fontWeight: FontWeight.w700,
+                  color: _textColor,
+                ),
+              ),
+            ],
+          ),
+
+          const SizedBox(height: 8),
+
+          Text(
+            _question!.explanation,
+            style: TextStyle(fontSize: 15, height: 1.65, color: _textColor),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // FIXED BOTTOM NAVIGATION
+  // ==========================================================
+
+  Widget _buildBottomNavigation() {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(14, 8, 14, 10),
+      child: LiquidGlassContainer(
+        dark: _dark,
+        radius: 22,
+        padding: const EdgeInsets.all(8),
+
+        child: Row(
+          children: [
+            SizedBox(
+              height: 50,
+              child: OutlinedButton(
+                onPressed: _currentIndex == 0 ? null : _previousQuestion,
+
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: _textColor,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  side: BorderSide(
+                    color: _secondaryColor.withValues(alpha: 0.25),
+                  ),
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(13),
+                  ),
+                ),
+
+                child: const Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(Icons.chevron_left_rounded, size: 20),
+                    SizedBox(width: 2),
+                    Text('Previous', style: TextStyle(fontSize: 12)),
+                  ],
+                ),
+              ),
+            ),
+
+            const SizedBox(width: 8),
+
+            Expanded(
+              child: SizedBox(
+                height: 50,
+
+                child: ElevatedButton(
+                  onPressed: _nextQuestion,
+
+                  style: ElevatedButton.styleFrom(
+                    elevation: 0,
+                    backgroundColor: _dark
+                        ? const Color(0xFF245A89)
+                        : MCQColors.navy,
+                    foregroundColor: Colors.white,
+                    padding: const EdgeInsets.symmetric(horizontal: 10),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                  ),
+
+                  child: Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Flexible(
+                        child: Text(
+                          _isLast
+                              ? 'Finish Practice'
+                              : _answered
+                              ? 'Next Question'
+                              : 'Skip Question',
+
+                          style: const TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                      ),
+
+                      const SizedBox(width: 6),
+
+                      const Icon(
+                        Icons.arrow_forward_rounded,
+                        color: MCQColors.gold,
+                        size: 19,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  // ==========================================================
+  // GLASS ICON BUTTON
+  // ==========================================================
+
+  Widget _glassIconButton({
+    required IconData icon,
+    required VoidCallback onTap,
+  }) {
+    return LiquidGlassContainer(
+      dark: _dark,
+      radius: 14,
+      padding: EdgeInsets.zero,
+      child: IconButton(
+        onPressed: onTap,
+        icon: Icon(icon, size: 22, color: _textColor),
+      ),
+    );
+  }
+
+  // ==========================================================
+  // QUESTION PALETTE
+  // ==========================================================
+
+  void _showQuestionPalette() {
+    showModalBottomSheet<void>(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+
+      builder: (sheetContext) {
+        return SafeArea(
+          top: false,
+          child: Container(
+            constraints: BoxConstraints(
+              maxHeight: MediaQuery.of(sheetContext).size.height * 0.8,
+            ),
+
+            decoration: BoxDecoration(
+              color: _dark
+                  ? MCQColors.darkBackground
+                  : MCQColors.lightBackground,
+              borderRadius: const BorderRadius.vertical(
+                top: Radius.circular(26),
+              ),
+            ),
+
+            padding: const EdgeInsets.all(18),
+
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Container(
+                  width: 42,
+                  height: 4,
+                  decoration: BoxDecoration(
+                    color: _secondaryColor.withValues(alpha: 0.4),
+                    borderRadius: BorderRadius.circular(10),
+                  ),
+                ),
+
+                const SizedBox(height: 18),
+
+                Row(
+                  children: [
+                    Text(
+                      'All Questions',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.w700,
+                        color: _textColor,
+                      ),
+                    ),
+
+                    const Spacer(),
+
+                    IconButton(
+                      onPressed: () => Navigator.pop(sheetContext),
+                      icon: Icon(Icons.close_rounded, color: _textColor),
+                    ),
+                  ],
+                ),
+
+                const SizedBox(height: 12),
+
+                Row(
+                  children: [
+                    _buildStat('Correct', _correctCount, MCQColors.green),
+
+                    const SizedBox(width: 8),
+
+                    _buildStat('Wrong', _wrongCount, MCQColors.red),
+
+                    const SizedBox(width: 8),
+
+                    _buildStat(
+                      'Remaining',
+                      widget.questions.length - _answers.length,
+                      MCQColors.blue,
+                    ),
+                  ],
+                ),
+
+                const SizedBox(height: 18),
+
+                Flexible(
+                  child: GridView.builder(
+                    shrinkWrap: true,
+                    itemCount: widget.questions.length,
+
+                    gridDelegate:
+                        const SliverGridDelegateWithMaxCrossAxisExtent(
+                          maxCrossAxisExtent: 65,
+                          mainAxisSpacing: 8,
+                          crossAxisSpacing: 8,
+                          childAspectRatio: 1,
+                        ),
+
+                    itemBuilder: (context, index) {
+                      final question = widget.questions[index];
+
+                      final selected = _answers[question.id];
+
+                      final current = index == _currentIndex;
+
+                      Color background = _glassColor;
+                      Color foreground = _textColor;
+
+                      Color border = _secondaryColor.withValues(alpha: 0.15);
+
+                      if (selected != null) {
+                        final correct = selected == question.correctIndex;
+
+                        background = correct
+                            ? (_dark
+                                  ? MCQColors.darkCorrect
+                                  : MCQColors.lightCorrect)
+                            : (_dark
+                                  ? MCQColors.darkWrong
+                                  : MCQColors.lightWrong);
+
+                        foreground = correct ? MCQColors.green : MCQColors.red;
+
+                        border = foreground.withValues(alpha: 0.5);
+                      } else if (_skipped.contains(question.id)) {
+                        background = _dark
+                            ? const Color(0xFF453B20)
+                            : const Color(0xFFFFF3CD);
+
+                        foreground = _dark
+                            ? MCQColors.gold
+                            : const Color(0xFF926500);
+                      }
+
+                      if (current) {
+                        border = MCQColors.blue;
+                      }
+
+                      return Material(
+                        color: background,
+                        borderRadius: BorderRadius.circular(12),
+
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(12),
+
+                          onTap: () {
+                            Navigator.pop(sheetContext);
+                            _goToQuestion(index);
+                          },
+
+                          child: Container(
+                            decoration: BoxDecoration(
+                              borderRadius: BorderRadius.circular(12),
+                              border: Border.all(
+                                color: border,
+                                width: current ? 2 : 1,
+                              ),
+                            ),
+
+                            child: Stack(
+                              children: [
+                                Center(
+                                  child: Text(
+                                    '${index + 1}',
+                                    style: TextStyle(
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.w600,
+                                      color: foreground,
+                                    ),
+                                  ),
+                                ),
+
+                                if (_bookmarks.contains(question.id))
+                                  const Positioned(
+                                    top: 3,
+                                    right: 3,
+                                    child: Icon(
+                                      Icons.bookmark_rounded,
+                                      size: 12,
+                                      color: MCQColors.blue,
+                                    ),
+                                  ),
+                              ],
+                            ),
+                          ),
+                        ),
+                      );
+                    },
+                  ),
+                ),
+
+                const SizedBox(height: 16),
+
+                Wrap(
+                  spacing: 14,
+                  runSpacing: 10,
+                  children: [
+                    _legend(MCQColors.green, 'Correct'),
+                    _legend(MCQColors.red, 'Wrong'),
+                    _legend(MCQColors.gold, 'Skipped'),
+                    _legend(MCQColors.blue, 'Current'),
+                    _legend(Colors.grey, 'Not attempted'),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        );
+      },
+    );
+  }
+
+  Widget _buildStat(String label, int value, Color color) {
+    return Expanded(
+      child: LiquidGlassContainer(
+        dark: _dark,
+        radius: 13,
+        padding: const EdgeInsets.all(10),
+
+        child: Column(
+          children: [
+            Text(
+              '$value',
+              style: TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w700,
+                color: color,
+              ),
+            ),
+
+            const SizedBox(height: 4),
+
+            Text(label, style: TextStyle(fontSize: 11, color: _secondaryColor)),
+          ],
+        ),
+      ),
+    );
+  }
+
+  Widget _legend(Color color, String label) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Container(
+          width: 9,
+          height: 9,
+          decoration: BoxDecoration(
+            color: color,
+            borderRadius: BorderRadius.circular(3),
+          ),
+        ),
+
+        const SizedBox(width: 5),
+
+        Text(label, style: TextStyle(fontSize: 11, color: _secondaryColor)),
+      ],
+    );
+  }
+
+  // ==========================================================
+  // FINISH PRACTICE DIALOG
+  // ==========================================================
+
+  Future<void> _showFinishDialog() async {
+    final finish = await showDialog<bool>(
+      context: context,
+
+      builder: (dialogContext) {
+        return AlertDialog(
+          backgroundColor: _glassColor,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(22),
+          ),
+
+          title: Text('Finish Practice?', style: TextStyle(color: _textColor)),
+
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              _summaryRow(
+                'Total Questions',
+                widget.questions.length,
+                _textColor,
+              ),
+
+              _summaryRow('Attempted', _answers.length, MCQColors.blue),
+
+              _summaryRow('Correct', _correctCount, MCQColors.green),
+
+              _summaryRow('Incorrect', _wrongCount, MCQColors.red),
+
+              _summaryRow(
+                'Not Attempted',
+                widget.questions.length - _answers.length,
+                _secondaryColor,
+              ),
+            ],
+          ),
+
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: const Text('Continue'),
+            ),
+
+            ElevatedButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+
+              style: ElevatedButton.styleFrom(
+                backgroundColor: MCQColors.navy,
+                foregroundColor: Colors.white,
+              ),
+
+              child: const Text('Finish'),
+            ),
+          ],
+        );
+      },
+    );
+
+    if (!mounted || finish != true) return;
+
+    final result = Map<String, int>.unmodifiable(_answers);
+
+    await _saveLocalState(completed: true);
+    await _localStore.appendHistory(widget.classNumber, {
+      'subject': widget.subject,
+      'chapter': widget.chapter,
+      'setNumber': widget.setNumber,
+      'attempted': _answers.length,
+      'correct': _correctCount,
+      'incorrect': _wrongCount,
+      'total': widget.questions.length,
+      'completedAt': DateTime.now().toUtc().toIso8601String(),
+      'studySeconds': DateTime.now().difference(_sessionStartedAt).inSeconds,
+    });
+
+    if (!mounted) return;
+
+    if (widget.onFinish != null) {
+      widget.onFinish!(result);
+    } else {
+      Navigator.maybePop(context, result);
+    }
+  }
+
+  Widget _summaryRow(String label, int value, Color color) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 7),
+
+      child: Row(
+        children: [
+          Text(label, style: TextStyle(fontSize: 14, color: _textColor)),
+
+          const Spacer(),
+
+          Text(
+            '$value',
+            style: TextStyle(
+              fontSize: 15,
+              fontWeight: FontWeight.w700,
+              color: color,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================================
+  // EXIT DIALOG
+  // ==========================================================
+
+  Future<void> _showExitDialog() async {
+    final exit = await showDialog<bool>(
+      context: context,
+
+      builder: (dialogContext) {
+        return AlertDialog(
+          backgroundColor: _glassColor,
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(22),
+          ),
+
+          title: const Text('Exit Practice?'),
+
+          content: Text(
+            '${_answers.length} of '
+            '${widget.questions.length} questions attempted.',
+          ),
+
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: const Text('Continue'),
+            ),
+
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: const Text('Exit'),
+            ),
+          ],
+        );
+      },
+    );
+
+    if (!mounted || exit != true) return;
+
+    Navigator.maybePop(context, Map<String, int>.unmodifiable(_answers));
+  }
+}
+
+// ============================================================
+// REUSABLE LIQUID GLASS CONTAINER
+// ============================================================
+
+class LiquidGlassContainer extends StatelessWidget {
+  final Widget child;
+  final bool dark;
+  final double radius;
+  final EdgeInsetsGeometry padding;
+
+  const LiquidGlassContainer({
+    super.key,
+    required this.child,
+    required this.dark,
+    this.radius = 18,
+    this.padding = const EdgeInsets.all(14),
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(radius),
+
+        boxShadow: [
+          BoxShadow(
+            color: dark
+                ? Colors.black.withValues(alpha: 0.10)
+                : const Color(0xFF7899BE).withValues(alpha: 0.09),
+            blurRadius: 16,
+            offset: const Offset(0, 5),
+          ),
+        ],
+      ),
+
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(radius),
+        child: RepaintBoundary(
+          child: BackdropFilter(
+            filter: ImageFilter.blur(sigmaX: 14, sigmaY: 14),
+            child: Container(
+              padding: padding,
+
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(radius),
+
+                gradient: LinearGradient(
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
+
+                  colors: dark
+                      ? [
+                          const Color(0xFF1C3953).withValues(alpha: 0.88),
+                          const Color(0xFF142F48).withValues(alpha: 0.80),
+                        ]
+                      : [
+                          Colors.white.withValues(alpha: 0.94),
+                          const Color(0xFFF0F6FF).withValues(alpha: 0.82),
+                        ],
+                ),
+
+                border: Border.all(
+                  width: 1,
+                  color: dark
+                      ? const Color(0xFF34536F)
+                      : Colors.white.withValues(alpha: 0.95),
+                ),
+              ),
+
+              child: child,
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}

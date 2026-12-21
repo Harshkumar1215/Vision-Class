@@ -1,0 +1,6 @@
+name: bihar_math_question_bank
+description: Hindi Class 10 BSEB mathematics practice MCQs.
+version: 1.0.0
+publish_to: none
+environment:
+  sdk: '>=3.0.0 <4.0.0'

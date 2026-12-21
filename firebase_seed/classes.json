@@ -1,0 +1,35 @@
+{
+  "8": {
+    "name": "Class 8",
+    "subjects": {
+      "mathematics": { "name": "Mathematics", "order": 1, "chapterCount": 0, "questionCount": 0, "active": true },
+      "science": { "name": "Science", "order": 2, "chapterCount": 0, "questionCount": 0, "active": true },
+      "social_science": { "name": "Social Science", "order": 3, "chapterCount": 0, "questionCount": 0, "active": true },
+      "hindi": { "name": "Hindi", "order": 4, "chapterCount": 0, "questionCount": 0, "active": true },
+      "english": { "name": "English", "order": 5, "chapterCount": 0, "questionCount": 0, "active": true },
+      "sanskrit": { "name": "Sanskrit", "order": 6, "chapterCount": 0, "questionCount": 0, "active": true }
+    }
+  },
+  "9": {
+    "name": "Class 9",
+    "subjects": {
+      "mathematics": { "name": "Mathematics", "order": 1, "chapterCount": 0, "questionCount": 0, "active": true },
+      "science": { "name": "Science", "order": 2, "chapterCount": 0, "questionCount": 0, "active": true },
+      "social_science": { "name": "Social Science", "order": 3, "chapterCount": 0, "questionCount": 0, "active": true },
+      "hindi": { "name": "Hindi", "order": 4, "chapterCount": 0, "questionCount": 0, "active": true },
+      "english": { "name": "English", "order": 5, "chapterCount": 0, "questionCount": 0, "active": true },
+      "sanskrit": { "name": "Sanskrit", "order": 6, "chapterCount": 0, "questionCount": 0, "active": true }
+    }
+  },
+  "10": {
+    "name": "Class 10",
+    "subjects": {
+      "mathematics": { "name": "Mathematics", "order": 1, "chapterCount": 0, "questionCount": 0, "active": true },
+      "science": { "name": "Science", "order": 2, "chapterCount": 0, "questionCount": 0, "active": true },
+      "social_science": { "name": "Social Science", "order": 3, "chapterCount": 0, "questionCount": 0, "active": true },
+      "hindi": { "name": "Hindi", "order": 4, "chapterCount": 0, "questionCount": 0, "active": true },
+      "english": { "name": "English", "order": 5, "chapterCount": 0, "questionCount": 0, "active": true },
+      "sanskrit": { "name": "Sanskrit", "order": 6, "chapterCount": 0, "questionCount": 0, "active": true }
+    }
+  }
+}

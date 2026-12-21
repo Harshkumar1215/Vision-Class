@@ -1,0 +1,239 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+class LocalLearningStore {
+  LocalLearningStore({FirebaseAuth? auth})
+    : auth = auth ?? FirebaseAuth.instance;
+
+  final FirebaseAuth auth;
+
+  String get _uid {
+    final value = auth.currentUser?.uid;
+    if (value == null) throw StateError('A signed-in student is required.');
+    return value;
+  }
+
+  Future<Directory> _classDirectory(int classNumber) async {
+    final root = await getApplicationSupportDirectory();
+    final directory = Directory(
+      '${root.path}${Platform.pathSeparator}local_data${Platform.pathSeparator}'
+      'users${Platform.pathSeparator}$_uid${Platform.pathSeparator}'
+      'class_$classNumber',
+    );
+    await directory.create(recursive: true);
+    return directory;
+  }
+
+  Future<File> _file(int classNumber, String name) async {
+    final directory = await _classDirectory(classNumber);
+    return File('${directory.path}${Platform.pathSeparator}$name.json');
+  }
+
+  Future<Map<String, dynamic>> readRecord(int classNumber, String name) async {
+    final file = await _file(classNumber, name);
+    final backup = File('${file.path}.bak');
+    final source = await file.exists()
+        ? file
+        : await backup.exists()
+        ? backup
+        : null;
+    if (source == null) return <String, dynamic>{};
+    try {
+      final value = jsonDecode(await source.readAsString());
+      return value is Map
+          ? Map<String, dynamic>.from(value)
+          : <String, dynamic>{};
+    } on FormatException {
+      return <String, dynamic>{};
+    }
+  }
+
+  Future<void> writeRecord(
+    int classNumber,
+    String name,
+    Map<String, dynamic> value,
+  ) async {
+    final target = await _file(classNumber, name);
+    final temporary = File('${target.path}.tmp');
+    final backup = File('${target.path}.bak');
+    await temporary.writeAsString(jsonEncode(value), flush: true);
+    if (await backup.exists()) await backup.delete();
+    if (await target.exists()) await target.rename(backup.path);
+    try {
+      await temporary.rename(target.path);
+      if (await backup.exists()) await backup.delete();
+    } catch (_) {
+      if (!await target.exists() && await backup.exists()) {
+        await backup.rename(target.path);
+      }
+      rethrow;
+    }
+  }
+
+  String practiceKey({
+    required String subject,
+    required String chapter,
+    required int setNumber,
+  }) => '${subject.toLowerCase()}|$chapter|$setNumber';
+
+  Future<Map<String, dynamic>> loadPractice(int classNumber, String key) async {
+    final progress = await readRecord(classNumber, 'progress');
+    final value = progress[key];
+    return value is Map
+        ? Map<String, dynamic>.from(value)
+        : <String, dynamic>{};
+  }
+
+  Future<void> savePractice({
+    required int classNumber,
+    required String key,
+    required Map<String, int> answers,
+    required Set<String> skipped,
+    required int resumeIndex,
+    required bool completed,
+  }) async {
+    final progress = await readRecord(classNumber, 'progress');
+    progress[key] = {
+      'answers': answers,
+      'skipped': skipped.toList(),
+      'resumeIndex': resumeIndex,
+      'completed': completed,
+      'updatedAt': DateTime.now().toUtc().toIso8601String(),
+    };
+    await writeRecord(classNumber, 'progress', progress);
+  }
+
+  Future<Set<String>> loadBookmarks(int classNumber) async {
+    final data = await readRecord(classNumber, 'bookmarks');
+    return (data['questionIds'] as List? ?? const []).map((e) => '$e').toSet();
+  }
+
+  Future<void> saveBookmarks(int classNumber, Set<String> ids) => writeRecord(
+    classNumber,
+    'bookmarks',
+    {'questionIds': ids.toList()..sort()},
+  );
+
+  Future<void> recordMistake(int classNumber, String questionId) async {
+    final data = await readRecord(classNumber, 'mistakes');
+    final counts = data['counts'] is Map
+        ? Map<String, dynamic>.from(data['counts'] as Map)
+        : <String, dynamic>{};
+    counts[questionId] = (counts[questionId] as num? ?? 0).toInt() + 1;
+    await writeRecord(classNumber, 'mistakes', {'counts': counts});
+  }
+
+  Future<void> recordAnswer({
+    required int classNumber,
+    required String subject,
+    required String chapter,
+    required bool correct,
+  }) async {
+    final data = await readRecord(classNumber, 'statistics');
+    void increment(String key) {
+      data[key] = (data[key] as num? ?? 0).toInt() + 1;
+    }
+
+    increment('totalAttempted');
+    increment(correct ? 'totalCorrect' : 'totalIncorrect');
+    final subjects = data['subjects'] is Map
+        ? Map<String, dynamic>.from(data['subjects'] as Map)
+        : <String, dynamic>{};
+    final subjectStats = subjects[subject] is Map
+        ? Map<String, dynamic>.from(subjects[subject] as Map)
+        : <String, dynamic>{};
+    subjectStats['attempted'] =
+        (subjectStats['attempted'] as num? ?? 0).toInt() + 1;
+    subjectStats[correct ? 'correct' : 'incorrect'] =
+        (subjectStats[correct ? 'correct' : 'incorrect'] as num? ?? 0).toInt() +
+        1;
+    subjects[subject] = subjectStats;
+    data['subjects'] = subjects;
+    data['lastOpenedChapter'] = chapter;
+    data['lastOpenedSubject'] = subject;
+    data['updatedAt'] = DateTime.now().toUtc().toIso8601String();
+    await writeRecord(classNumber, 'statistics', data);
+  }
+
+  Future<void> appendHistory(
+    int classNumber,
+    Map<String, dynamic> entry,
+  ) async {
+    final data = await readRecord(classNumber, 'practice_history');
+    final items = List<Map<String, dynamic>>.from(
+      (data['items'] as List? ?? const []).map(
+        (item) => Map<String, dynamic>.from(item as Map),
+      ),
+    );
+    items.insert(0, entry);
+    if (items.length > 500) items.removeRange(500, items.length);
+    await writeRecord(classNumber, 'practice_history', {'items': items});
+  }
+
+  Future<Map<String, dynamic>> loadSettings() async {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString('settings.$_uid');
+    if (raw == null) return defaultSettings;
+    try {
+      return {
+        ...defaultSettings,
+        ...Map<String, dynamic>.from(jsonDecode(raw) as Map),
+      };
+    } on FormatException {
+      return defaultSettings;
+    }
+  }
+
+  Future<void> saveSettings(Map<String, dynamic> values) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('settings.$_uid', jsonEncode(values));
+  }
+
+  Future<void> cacheAccountProfile(Map<String, dynamic> profile) async {
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('account.$_uid', jsonEncode(profile));
+  }
+
+  Future<Map<String, dynamic>?> loadCachedAccountProfile() async {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString('account.$_uid');
+    if (raw == null) return null;
+    try {
+      return Map<String, dynamic>.from(jsonDecode(raw) as Map);
+    } on FormatException {
+      return null;
+    }
+  }
+
+  Future<int> storageBytes(int classNumber) async {
+    final directory = await _classDirectory(classNumber);
+    var bytes = 0;
+    await for (final entity in directory.list()) {
+      if (entity is File) bytes += await entity.length();
+    }
+    return bytes;
+  }
+
+  Future<void> clearRecord(int classNumber, String name) async {
+    final file = await _file(classNumber, name);
+    if (await file.exists()) await file.delete();
+  }
+
+  Future<void> resetLearningData(int classNumber) async {
+    final directory = await _classDirectory(classNumber);
+    if (await directory.exists()) await directory.delete(recursive: true);
+  }
+
+  static const defaultSettings = <String, dynamic>{
+    'theme': 'system',
+    'language': 'english',
+    'sound': true,
+    'vibration': true,
+    'reducedMotion': false,
+    'reminders': false,
+  };
+}

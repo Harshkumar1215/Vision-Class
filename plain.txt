@@ -1,0 +1,2119 @@
+VISION CLASS — Complete Master Development Blueprint
+Functional Requirements, Features, GUI Design Guide, Screen Specifications & Application Working Logic
+Document Version: 0.1
+Application Name: Vision Class
+Category: Educational Learning & Examination Application
+Target Students: Bihar Board — Class 8th, 9th and 10th
+Tagline: Learn. Practice. Compete. Achieve.
+
+Yeh blueprint complete statement-based format mein hai. Ismein koi programming code, graphical mockup ya image nahi hai. Har screen ka design, colour, layout, button placement, animation, functionality, navigation, database aur working logic words mein explain kiya gaya hai.
+
+Is document ko directly developer ya AI coding assistant ko diya ja sakta hai, taaki application develop karte waqt usko har feature aur GUI design ki clear understanding ho.
+PART 01 — APPLICATION CONCEPT & OBJECTIVES
+1.1 Application concept
+Vision Class ek modern educational mobile application hogi, jo Bihar Board ke Class 8th, 9th aur 10th ke students ko chapter-wise aur subject-wise MCQ practice karne ki facility provide karegi.
+
+Application mein complete educational content pehle se inbuilt hoga. Students ko questions practice karne ke liye baar-baar internet ki zaroorat nahi hogi.
+
+Application mein ek dedicated Admin/Teacher Panel bhi hoga, jahan teacher application ke inbuilt questions select karke custom examinations create kar sakega.
+
+Teacher examination ki visibility, entry code, duration, question quantity, examination status, results aur leaderboard control kar sakega.
+1.2 Main objectives
+- Students ko Bihar Board syllabus ke according MCQ preparation provide karna.
+- Har chapter mein minimum 500 MCQs available karwana.
+- Chapter-wise aur complete subject-wise practice provide karna.
+- Offline learning system develop karna.
+- Teacher-controlled online examination system provide karna.
+- Har examination ka separate leaderboard generate karna.
+- Student ki academic performance aur improvement track karna.
+- Firebase database usage aur operational cost minimum rakhna.
+- Application ko fast, attractive, lightweight aur easy to use banana.
+1.3 Core application requirements
+Requirement	Specification
+Application name	Vision Class
+Framework	Flutter
+Primary platform	Android
+Future platform	iOS
+Admin panel	Mobile and responsive web
+Authentication	Firebase Email & Password
+Online database	Firebase Realtime Database
+Initial database plan	Firebase Spark Free Plan
+Educational content	100% Inbuilt / Hardcoded
+Local content database	Preloaded SQLite
+Supported classes	8th, 9th and 10th
+Languages	Hindi and English
+User roles	Student and Admin/Teacher
+Chapter MCQs	Minimum 500 per chapter
+Chapter practice sets	10 sets per chapter
+Questions per chapter set	50
+Subject practice sets	50 sets per subject
+Questions per subject set	100
+Teacher examinations	Custom question allocation
+Examination access	Teacher-generated code
+Examination visibility	Hidden by default
+Leaderboard	Separate for every test
+Practice mode	Offline
+Examination mode	Online
+PART 02 — COMPLETE APPLICATION ARCHITECTURE
+2.1 Application modules
+Vision Class application ko following major modules mein divide kiya jayega.
+Module	Responsibility
+Authentication Module	Login, registration and verification
+Class Management Module	Inbuilt class selection
+Content Engine	Inbuilt subjects, chapters and questions
+Chapter Practice Engine	Chapter-wise MCQ practice
+Subject Practice Engine	Complete subject preparation
+Examination Builder	Teacher-created examinations
+Examination Engine	Student online test participation
+Result Engine	Answer evaluation and score calculation
+Leaderboard Engine	Individual examination ranking
+Progress Engine	Student learning performance
+Profile Module	Student and teacher accounts
+Settings Module	Application preferences
+Synchronization Engine	Local and Firebase data synchronization
+Security Module	Role permissions and examination security
+2.2 Student role
+Student application ka primary user hoga. Student apna account create karega, class select karega, subjects explore karega, chapter-wise practice karega, subject-wise practice karega aur teacher ke examinations mein participate karega.
+
+Student apne marks, accuracy, completed sets, weak chapters, bookmarks, examination history aur leaderboard ranking dekh sakega.
+
+Student ko educational content modify karne, examinations create karne ya verified marks change karne ki permission nahi hogi.
+2.3 Admin/Teacher role
+Admin ka role strictly examination management tak limited hoga.
+
+Admin application ke existing question bank ko read-only format mein access kar sakega. Admin class, subject, chapter aur topic select karke questions choose kar sakega.
+
+Admin koi new question create nahi kar sakega. Admin existing questions, correct answers, explanations, chapters, subjects ya practice sets modify nahi kar sakega.
+2.4 Developer role
+Developer application ke original educational content ka controller hoga.
+
+Developer hi new MCQs add karega, incorrect questions correct karega, syllabus update karega aur application ke content version ko maintain karega.
+
+Developer ke liye separate content management dashboard banana compulsory nahi hoga. Educational content application development environment se manage kiya jayega.
+PART 03 — COMPLETE GUI DESIGN SYSTEM
+3.1 Overall visual concept
+Vision Class ka design ek premium modern educational application jaisa hona chahiye. Application dekhne mein professional, clean, attractive aur motivating honi chahiye.
+
+GUI excessively colourful, childish ya complicated nahi honi chahiye. Design aisa hona chahiye jo Class 8th ke student ko bhi easily samajh aaye aur Class 10th ke student ko professional experience provide kare.
+
+Application mein rounded cards, soft shadows, modern typography, minimal icons, gradient banners, progress indicators aur smooth transitions use honge.
+
+White space ka proper use hoga. Ek screen par unnecessary information overcrowd nahi ki jayegi.
+3.2 Complete colour palette
+Colour name	Colour code	Usage
+Deep Navy	#142650	Headers and premium banners
+Royal Blue	#2456D8	Primary buttons and active elements
+Light Blue	#E3EBFF	Selected cards and icon backgrounds
+Golden Yellow	#F5BC50	Achievements and rewards
+Emerald Green	#16A34A	Correct answers and completion
+Crimson Red	#DC2626	Incorrect answers and warnings
+Purple	#7C3AED	Review questions and special features
+Orange	#D97706	Examination alerts
+Light Background	#F3F6FC	Main application background
+White	#FFFFFF	Cards and containers
+Primary Text	#172033	Main text
+Secondary Text	#64748B	Descriptions
+Border Colour	#E2E8F0	Card borders and separators
+Dark Background	#0B1220	Dark mode background
+Dark Card	#172338	Dark mode containers
+3.3 Typography system
+English text ke liye Poppins ya Inter font family use ki jayegi. Hindi text ke liye Noto Sans Devanagari use ki jayegi.
+Text element	Recommended size	Weight
+Application title	28–32	Bold
+Main page heading	24–26	Semi Bold
+Section heading	18–20	Semi Bold
+Card heading	16–18	Medium
+MCQ question	18–22	Medium
+Answer option	16–18	Regular
+Button text	15–16	Semi Bold
+Description	13–14	Regular
+Supporting label	11–12	Medium
+Score display	32–40	Bold
+Question font size settings se adjustable hona chahiye.
+3.4 Spacing and dimensions
+GUI element	Design specification
+Screen horizontal padding	16 dp
+Card internal padding	16 dp
+Section spacing	24 dp
+Card spacing	12 dp
+Standard card radius	16 dp
+Premium banner radius	24 dp
+Button radius	12–16 dp
+Input field height	52–56 dp
+Primary button height	52–56 dp
+Bottom navigation height	64–72 dp plus safe area
+Standard icon size	24 dp
+Minimum touch target	48 dp
+Divider thickness	1 dp
+Application ko different mobile screen sizes ke according automatically adjust hona chahiye. Text scaling aur accessibility settings ko support kiya jayega.
+3.5 Icon design system
+Application mein consistent rounded outline icons use honge.
+
+Mathematics ke liye calculator icon, Science ke liye laboratory flask, Social Science ke liye globe, Hindi ke liye book, English ke liye language icon, Sanskrit ke liye book-text icon, examination ke liye clipboard, leaderboard ke liye trophy aur progress ke liye graph icon use hoga.
+
+Active navigation icons filled ya highlighted style mein honge. Inactive icons muted grey colour mein honge.
+3.6 Button design system
+Primary buttons royal blue background aur white text ke saath display honge.
+
+Secondary buttons white ya transparent background aur blue outline ke saath display honge.
+
+Destructive actions jaise logout confirmation, examination close aur account deletion red colour mein display honge.
+
+Disabled buttons light grey background aur muted text ke saath display honge.
+
+Button press karne par subtle scale animation aur visual feedback provide kiya jayega.
+3.7 Card design system
+Standard cards white background, 16 dp rounded corners aur subtle border ke saath display honge.
+
+Important promotional aur academic banners deep navy se royal blue gradient use karenge.
+
+Subject cards ke andar subject-specific icon background, subject name, available chapters aur progress information display hogi.
+
+Cards par heavy shadows use nahi honge. Light elevation aur border se depth create ki jayegi.
+3.8 Animation and transition system
+Screen opening animation smooth fade aur slight slide transition use karegi. Animation duration approximately 200–300 milliseconds hogi.
+
+Correct answer select karne par green border aur checkmark animation display hogi. Incorrect answer par red border aur subtle feedback animation display hogi.
+
+Result screen par circular score indicator animate hoga. Achievement unlock hone par small celebration animation display ho sakti hai.
+
+Leaderboard par top three positions podium animation ke saath reveal hongi.
+
+Examination mode mein distracting animations disable rahengi. Reduced-motion accessibility preference bhi support ki jayegi.
+3.9 Light mode and dark mode
+Light mode mein background soft light blue-grey aur cards white honge.
+
+Dark mode mein background deep navy-black, cards dark blue aur text white ya light grey hoga.
+
+Correct, incorrect aur review indicators dono themes mein clearly visible hone chahiye. Sirf colour ke through status communicate nahi hoga; icons aur text labels bhi use honge.
+PART 04 — INBUILT EDUCATIONAL CONTENT SYSTEM
+4.1 Hardcoded question bank
+Application ka complete educational content inbuilt hoga.
+
+Hardcoded ka meaning yeh hai ki educational data application package ke andar developer-controlled format mein available hoga. Isko Firebase database se dynamically manage nahi kiya jayega.
+
+Large question bank ko individual Flutter screen files mein directly likhne ke bajaye bundled SQLite database mein store kiya jayega. Isse application performance aur content management better rahega.
+4.2 Class structure
+Application mein following three classes available hongi:
+- Class 8th — Foundation Level.
+- Class 9th — Academic Preparation Level.
+- Class 10th — Board Examination Preparation Level.
+Har class ki independent subject list, chapter list, topics, question bank aur practice sets honge.
+4.3 Subject structure
+Class 8th	Class 9th	Class 10th
+Mathematics	Mathematics	Mathematics
+Science	Science	Science
+Social Science	Social Science	Social Science
+Hindi	Hindi	Hindi
+English	English	English
+Sanskrit	Sanskrit	Sanskrit
+Yeh proposed subject structure hai. Final subjects, optional languages aur chapters applicable Bihar Board syllabus verify karne ke baad hardcode kiye jayenge.
+4.4 Chapter question bank
+Har chapter mein minimum 500 unique MCQs available honge.
+
+Har MCQ ke saath following information permanently store hogi:
+Information	Purpose
+Question ID	Permanent identification
+Class ID	Class identification
+Subject ID	Subject identification
+Chapter ID	Chapter identification
+Topic ID	Topic-wise filtering
+Question text	Main question
+Option A	First answer option
+Option B	Second answer option
+Option C	Third answer option
+Option D	Fourth answer option
+Correct option ID	Answer evaluation
+Explanation	Learning support
+Difficulty	Easy, Medium or Hard
+Hindi content	Hindi-medium support
+English content	English-medium support
+Question image	Diagram-based questions, where required
+Content version	Compatibility management
+Mathematics equations, chemical formulas, scientific symbols, diagrams aur Hindi characters properly render hone chahiye.
+4.5 Question difficulty distribution
+Recommended default distribution:
+Difficulty	Percentage	Questions out of 500
+Easy	30%	150
+Medium	50%	250
+Hard	20%	100
+Yeh distribution developer-controlled hoga. Actual distribution chapter ki academic requirements ke according adjust kiya ja sakta hai.
+4.6 Chapter practice sets
+Har chapter ke andar 10 fixed practice sets available honge.
+Set	Question quantity
+Practice Set 01	50
+Practice Set 02	50
+Practice Set 03	50
+Practice Set 04	50
+Practice Set 05	50
+Practice Set 06	50
+Practice Set 07	50
+Practice Set 08	50
+Practice Set 09	50
+Practice Set 10	50
+Total	500
+First 500 MCQs ko 10 non-repeating sets mein distribute kiya jayega. Agar chapter mein 500 se zyada questions hain toh remaining questions reserve question bank mein available rahenge aur teacher-created tests mein use ho sakenge.
+
+All practice sets unlocked rahenge. Student ko next set unlock karne ke liye previous set pass karna compulsory nahi hoga.
+4.7 Subject practice sets
+Har subject ke andar 50 fixed subject practice sets honge.
+
+Har subject practice set mein 100 questions honge. Questions different chapters aur topics se select honge.
+
+Ek subject ke 50 sets mein total 5,000 question slots honge. Existing chapter question bank se questions reuse kiye ja sakenge.
+
+Ek individual set ke andar duplicate questions allowed nahi honge. Different subject sets mein questions repeat ho sakte hain.
+4.8 Permanent question ID system
+Har question ki permanent unique ID hogi.
+
+Example: VC-10-MATH-03-0080
+
+Is ID mein VC application ko represent karega, 10 class ko, MATH subject ko, 03 chapter ko aur 0080 question number ko represent karega.
+
+Teacher jab test create karega toh Firebase mein complete question text store karne ki jagah selected question IDs store hongi.
+
+Question ID ko kisi unrelated question ke liye future mein reuse nahi kiya jayega.
+4.9 Estimated total question capacity
+Agar har class mein 6 subjects aur har subject mein average 15 chapters assume kiye jayein, toh application ka estimated content structure following hoga.
+Content	Estimated quantity
+Classes	3
+Class-specific subjects	18
+Total chapters	270
+Unique MCQs	135,000
+Chapter practice sets	2,700
+Subject practice sets	900
+Subject practice question slots	90,000
+Actual quantity verified syllabus par depend karegi.
+4.10 Content update system
+Admin question bank update nahi kar sakega.
+
+New educational content application update ke through release hoga. Har content release ka version number hoga, jaise Question Bank V1.0, V1.1 aur V2.0.
+
+Teacher-created examination ke saath required question bank version save hoga. Agar student ke application mein required version available nahi hai toh student ko update message display hoga.
+
+Existing examinations ke original question references aur answer keys preserve karna compulsory hoga.
+PART 05 — STUDENT AUTHENTICATION & ONBOARDING
+5.1 Screen 01 — Splash screen
+Purpose: Application initialization aur branding display karna.
+
+GUI visual guide: Complete screen deep navy se royal blue gradient background mein hogi. Screen ke exact centre mein Vision Class ka logo display hoga. Logo mein open book, graduation cap aur rising star ka combination use kiya ja sakta hai.
+
+Logo ke neeche large white bold letters mein VISION CLASS likha hoga. Uske neeche golden yellow colour mein tagline display hogi.
+
+Screen ke bottom mein thin animated loading indicator aur application version display hoga.
+
+Animation: Logo smooth fade-in aur slight zoom animation ke saath appear hoga.
+
+Working logic: Application authentication status, local question database, saved class, application settings aur content compatibility check karegi. Existing logged-in student directly home dashboard par jayega. New student welcome screen par jayega.
+5.2 Screen 02 — Welcome screen
+Purpose: New users ko application introduce karna.
+
+GUI visual guide: Screen ka upper 45% area educational illustration ke liye reserve hoga. Illustration mein books, graduation cap, question cards aur learning progress elements honge.
+
+Middle section mein large heading “Your Future Starts Here” display hogi. Neeche supporting text mein Bihar Board Class 8th, 9th aur 10th ki preparation mention hogi.
+
+Bottom section mein full-width blue “Get Started” button, outlined “Login” button aur small “Teacher Login” text link hoga.
+5.3 Screen 03 — Student login
+GUI visual guide: Screen ke top centre mein small Vision Class logo hoga. Uske neeche “Welcome Back!” heading aur supporting text display hoga.
+
+Email aur password input fields vertically arranged honge. Email field mein mail icon aur password field mein lock icon hoga. Password field ke right side show/hide password icon hoga.
+
+Password field ke neeche right-aligned Forgot Password link hoga.
+
+Full-width blue Login button ke neeche “Don't have an account? Register” display hoga.
+
+Features and working: Firebase email-password authentication, input validation, loading indicator, invalid credential message, password reset aur saved login session support hoga.
+5.4 Screen 04 — Student registration
+GUI visual guide: Top par back button aur “Create Your Account” heading hogi. Registration form rounded white container ke andar display hoga.
+
+Form mein full name, email address, password aur confirm password fields honge. Class selection next screen par complete ki ja sakti hai.
+
+Password strength indicator password field ke neeche display hoga.
+
+Bottom par privacy policy aur terms acceptance checkbox hoga. Applicable parental consent requirements bhi handle ki jayengi.
+
+Create Account button full-width blue hoga.
+
+Working logic: Duplicate email registration reject hogi. Successful registration ke baad Firebase Authentication account create hoga aur email verification process start hoga.
+
+Student registration ke through admin account create nahi ho sakega.
+5.5 Screen 05 — Email verification
+GUI visual guide: Screen ke centre mein large envelope illustration hogi. Illustration ke peeche soft circular blue background hoga.
+
+Heading “Verify Your Email” hogi. Registered email address highlighted text mein display hoga.
+
+Neeche “Check Verification Status” primary button aur “Resend Verification Email” secondary button hoga.
+
+Working logic: Email verification successful hone ke baad student class selection screen par redirect hoga. Resend action par cooldown apply hoga.
+5.6 Screen 06 — Forgot password
+GUI visual guide: Top par back arrow, centre mein key icon aur heading “Reset Your Password” hogi.
+
+Email input field aur full-width Send Reset Link button hoga.
+
+Successful request par green confirmation message display hoga.
+
+Firebase password reset link registered email par send karega.
+5.7 Screen 07 — Class selection
+GUI visual guide: Top par heading “Choose Your Class” aur description “Select your current academic class” hogi.
+
+Screen par three large vertical cards honge.
+
+Class 8 card emerald green accent ke saath, Class 9 card purple accent ke saath aur Class 10 card royal blue accent ke saath display hoga.
+
+Har card ke left side large class number, centre mein class name aur description, right side circular selection indicator hoga.
+
+Selected card ki border thick hogi aur checkmark display hoga.
+
+Screen ke bottom mein sticky “Continue” button hoga.
+
+Working logic: Selected class local storage aur Firebase student profile mein save hogi. Application automatically usi class ka educational content load karegi.
+PART 06 — STUDENT HOME DASHBOARD
+6.1 Screen 08 — Home screen
+Home screen application ki most important screen hogi. Iska design visually rich hoga lekin overcrowded nahi hoga.
+Section A — Top application header
+Screen ke top left mein small Vision Class logo aur application name display hoga.
+
+Uske neeche student greeting display hogi, jaise “Good Morning, Student!”
+
+Top right mein circular profile avatar aur optional notification icon hoga.
+
+Header ke andar selected class ka small pill-shaped label hoga, jaise “Class 10 · Bihar Board”.
+Section B — Main learning banner
+Header ke neeche large rounded gradient banner hoga.
+
+Banner ka left side deep navy aur right side royal blue gradient mein hoga. Left side heading “Learn Today, Lead Tomorrow” display hogi.
+
+Heading ke neeche short motivational description aur small “Start Learning” button hoga.
+
+Right side educational illustration hogi, jisme books, graduation cap, pencil aur progress graph elements use honge.
+
+Banner ki height approximately 150–180 dp hogi.
+Section C — Quick statistics
+Main banner ke neeche three compact cards horizontal row mein display honge.
+Card	Display information
+Questions Practiced	Total attempted MCQs
+Accuracy	Overall correct answer percentage
+Completed Sets	Total completed practice sets
+Har card mein small coloured icon, large numeric value aur supporting label hoga.
+Section D — Continue learning
+Agar student ne previous practice incomplete chhodi hai toh Continue Learning card display hoga.
+
+Card mein subject name, chapter name, set number, completed questions aur progress bar display hogi.
+
+Card ke right side circular play icon hoga.
+
+Student card press karke previous practice session resume kar sakega.
+Section E — Live examination banner
+Yeh section default mein completely hidden rahega.
+
+Jab teacher student ki selected class ke liye examination visible karega tab main dashboard par orange-golden accent ke saath Live Examination card appear hoga.
+
+Card ke left side animated live indicator, centre mein “Examination Available” heading aur right side “Join Test” button hoga.
+
+Teacher test hide karega toh card automatically disappear ho jayega.
+Section F — Subject grid
+Subject section heading “Your Subjects” hogi.
+
+Subjects two-column grid mein display honge. Har subject card ki height approximately 130–150 dp hogi.
+Subject	Accent colour	Visual icon
+Mathematics	Royal Blue	Calculator
+Science	Emerald Green	Laboratory flask
+Social Science	Orange	Globe
+Hindi	Red	Open book
+English	Purple	Language symbol
+Sanskrit	Teal	Book-text
+Har subject card mein top-left coloured icon container, subject name, available chapters aur thin progress indicator hoga.
+
+Subject card press karne par subject details screen open hogi.
+Section G — Daily learning goal
+Optional daily goal card dashboard ke lower section mein display hoga.
+
+Example: “Today's Goal — 50 Questions”.
+
+Card mein progress ring, completed questions aur remaining target display hoga.
+Section H — Bottom navigation
+Normal condition mein bottom navigation ke four tabs honge:
+
+Home, Practice, Progress aur Profile.
+
+Jab teacher examination visible karega tab five tabs honge:
+
+Home, Practice, Test, Progress aur Profile.
+
+Bottom navigation white rounded container mein display hogi. Active tab royal blue icon aur blue text ke saath highlighted hoga.
+
+Test tab par live indicator display ho sakta hai. Teacher test hide karne par navigation automatically four-tab layout mein return karegi.
+
+Student ke active examination ko sirf tab hide hone ke karan interrupt nahi kiya jayega.
+PART 07 — SUBJECT & CHAPTER GUI SYSTEM
+7.1 Screen 09 — All subjects
+GUI visual guide: Top app bar mein back button, “All Subjects” title aur selected class label hoga.
+
+Search field subjects filter karne ke liye available hoga.
+
+Subjects two-column responsive grid mein display honge. Har card par subject icon, subject name, chapter count, available MCQs aur completion percentage display hogi.
+
+Cards subject-specific pastel backgrounds aur coloured accents use karenge.
+7.2 Screen 10 — Subject details
+GUI visual guide: Top app bar mein subject name aur back button hoga.
+
+Header ke neeche large subject-themed gradient banner hoga. Banner mein subject illustration, subject name, total chapters aur total MCQs display honge.
+
+Banner ke neeche two prominent cards honge.
+
+First card “Chapter-wise Practice” aur second card “Full Subject Practice” represent karega.
+
+Chapter-wise Practice card par book icon aur “50 Questions per Set” text hoga.
+
+Full Subject Practice card par stacked question papers icon aur “50 Sets × 100 Questions” text hoga.
+
+Lower section mein chapter listing display hogi.
+7.3 Screen 11 — Chapter listing
+GUI visual guide: Chapters vertical scrollable list mein display honge.
+
+Har chapter card ke left side square rounded container mein chapter number hoga.
+
+Centre mein chapter name, available MCQs, practice sets aur completed sets display honge.
+
+Right side chevron arrow hoga.
+
+Completed chapter par green checkmark display hoga. Partially completed chapter par blue progress bar display hogi.
+
+Search bar chapter name filter karegi. Filter options All, Completed, In Progress aur Not Started honge.
+7.4 Screen 12 — Chapter practice sets
+GUI visual guide: Top par chapter name, subject name aur class label display hoga.
+
+Uske neeche large progress summary card hoga. Card mein chapter completion percentage, completed sets aur total attempted questions display honge.
+
+Lower section mein 10 practice set cards two-column grid mein display honge.
+
+Har set card ke top-left mein question paper icon, top-right mein “50 MCQs” label hoga.
+
+Centre mein large “Set 01” heading hogi.
+
+Bottom section mein best score, attempt count aur Start Practice button display hoga.
+Practice set visual states
+Set state	Appearance
+Not started	White card, blue icon and Start button
+In progress	Blue border, progress bar and Resume button
+Completed	Green accent, checkmark and best score
+Retried	Best score and total attempts
+Unavailable content	Grey state with explanatory message
+All valid practice sets directly accessible honge.
+7.5 Screen 13 — Subject practice sets
+GUI visual guide: Top banner mein “Complete Subject Preparation” heading hogi.
+
+Banner ke andar total 50 sets, 100 questions per set aur student completion percentage display hogi.
+
+Lower section mein compact set cards four ya five columns mein display honge, screen width ke according.
+
+Har card par set number, small question paper icon aur completion indicator hoga.
+
+Set card press karne par practice instructions screen open hogi.
+
+Completed sets green accent, incomplete sets white-blue accent aur in-progress sets orange ya blue progress indicator use karenge.
+PART 08 — MCQ PRACTICE SYSTEM
+8.1 Screen 14 — Practice instructions
+GUI visual guide: Screen ke upper section mein subject-themed gradient card hoga.
+
+Card mein subject, chapter, set number aur total questions display honge.
+
+Middle section mein instructions simple icon-based rows mein display hongi.
+
+Instructions mein mention hoga ki practice untimed hai, correct answers immediately show honge, explanations available hongi aur student session resume kar sakta hai.
+
+Bottom par full-width “Start Practice” button hoga.
+8.2 Screen 15 — MCQ practice interface
+Practice screen ka design distraction-free aur question-focused hoga.
+Top header
+Top left mein back arrow hoga. Centre mein chapter name aur small “Practice Mode” label hoga.
+
+Top right mein bookmark icon aur question navigator icon hoga.
+Question progress section
+Header ke neeche “Question 01 of 50” display hoga.
+
+Right side correct answer count display ho sakta hai.
+
+Uske neeche horizontal blue progress bar hogi, jo current question position ke according update hogi.
+Question container
+Question ek large rounded white card ke andar display hoga.
+
+Question number small blue label mein aur actual question text large readable font mein hoga.
+
+Agar question ke saath diagram hai toh diagram question text ke neeche display hoga. Diagram zoom support karega.
+
+Mathematical equations properly formatted honge.
+Answer options
+Four answer options separate vertical cards mein display honge.
+
+Har option ke left side rounded square ya circular container mein A, B, C ya D label hoga.
+
+Option text centre-left aligned hoga. Right side selection status icon ke liye space reserve hoga.
+
+Options ki height content ke according automatically expand hogi.
+Correct answer visual
+Student correct answer select karega toh selected option light green background, dark green border aur checkmark icon ke saath display hoga.
+
+Neeche green feedback panel mein “Correct Answer!” aur explanation display hogi.
+Incorrect answer visual
+Student wrong answer select karega toh selected option light red background, red border aur cross icon ke saath display hoga.
+
+Actual correct option automatically green highlight hoga.
+
+Explanation panel correct answer ka reason explain karega.
+Bottom navigation
+Screen ke bottom mein sticky navigation container hoga.
+
+Left side Previous button, centre mein Skip ya question status aur right side Next button hoga.
+
+Last question par Next button ki jagah Finish Practice button display hoga.
+8.3 Practice behaviour
+Student action	Application response
+Select correct answer	Green feedback and explanation
+Select wrong answer	Red feedback and correct answer
+Skip question	Mark as unanswered
+Press Previous	Show previous question
+Press Next	Open next question
+Bookmark question	Save to personal question collection
+Exit practice	Save incomplete session
+Resume practice	Restore previous position
+Complete practice	Generate result
+Retry set	Start fresh practice attempt
+Instant feedback mode mein answer reveal hone ke baad original attempt ka answer change nahi kiya jayega.
+
+Student question ko review kar sakta hai aur set ko dobara attempt kar sakta hai.
+8.4 Screen 16 — Practice question navigator
+GUI visual guide: Navigator bottom sheet ya full-screen overlay ke form mein open hoga.
+
+Question numbers five ya six-column grid mein display honge.
+
+Green question number correct answer, red incorrect answer, grey unanswered aur blue current question represent karega.
+
+Bookmarked question par small bookmark icon hoga.
+
+Student kisi bhi question number ko press karke directly us question par navigate kar sakega.
+8.5 Screen 17 — Practice exit confirmation
+Agar student practice complete kiye bina back press karega toh rounded confirmation bottom sheet display hogi.
+
+Heading “Leave Practice?” hogi. Description explain karegi ki progress automatically save ho jayegi.
+
+“Continue Practice” primary button aur “Save & Exit” secondary button hoga.
+8.6 Screen 18 — Practice result
+GUI visual guide: Screen ke top centre mein animated trophy ya achievement illustration hogi.
+
+Uske neeche performance-based heading display hogi, jaise “Excellent Work”, “Good Progress” ya “Keep Practicing”.
+
+Centre mein large circular progress ring hogi. Ring ke andar score aur percentage display hogi.
+
+Neeche three cards Correct, Incorrect aur Skipped questions show karenge.
+
+Additional information mein time taken, accuracy, best score aur previous attempt comparison display hoga.
+
+Bottom section mein following action buttons honge: Review Answers, Practice Incorrect Questions, Retry Set aur Next Set.
+8.7 Screen 19 — Answer review
+GUI visual guide: Questions vertical cards mein display honge.
+
+Har question card ke top par question number aur status label hoga.
+
+Question ke neeche four options display honge. Student ka incorrect answer red aur correct answer green highlight hoga.
+
+Explanation expandable panel mein available hogi.
+
+Top filter tabs All, Correct, Incorrect aur Skipped honge.
+8.8 Screen 20 — Incorrect question practice
+Student previous attempts mein incorrect answer diye gaye questions ko separately practice kar sakega.
+
+GUI visual guide: Top par orange-red accent banner mein “Improve Your Weak Areas” heading hogi.
+
+Subject-wise incorrect question count display hoga.
+
+Student All Incorrect Questions ya specific subject/chapter select kar sakega.
+
+Questions same standard practice interface mein open honge.
+
+Correctly mastered questions ko active revision queue se remove kiya ja sakta hai, lekin original attempt history preserve hogi.
+8.9 Screen 21 — Bookmarked questions
+GUI visual guide: Top par bookmark icon aur “Saved Questions” heading hogi.
+
+Search bar aur class, subject, chapter filters available honge.
+
+Saved questions rounded cards mein display honge. Card par question preview, subject, chapter aur bookmark removal icon hoga.
+
+Student individual saved question open kar sakega ya selected bookmarks ka personal practice session start kar sakega.
+PART 09 — STUDENT PROGRESS & PERFORMANCE
+9.1 Screen 22 — Progress dashboard
+GUI visual guide: Top section mein premium navy gradient performance card hoga.
+
+Card mein overall learning accuracy large percentage mein display hogi. Uske neeche previous week ke comparison mein improvement display hoga.
+
+Following section mein four statistic cards two-column grid mein display honge.
+
+Total Questions Practiced, Completed Sets, Examinations Attempted aur Learning Streak display honge.
+
+Middle section mein weekly performance line graph hoga.
+
+Graph ke horizontal axis par days aur vertical axis par accuracy percentage hogi.
+
+Lower section mein subject-wise progress bars display hongi.
+
+Student weekly, monthly aur overall filters use kar sakega.
+9.2 Screen 23 — Subject performance details
+GUI visual guide: Subject-themed header card mein total attempts, accuracy aur completed sets display honge.
+
+Neeche chapter-wise performance list hogi.
+
+Har chapter card par chapter name, attempted questions, correct answers, accuracy aur completion bar hoga.
+
+Weak chapters ko orange accent ke saath “Needs Practice” label diya jayega.
+
+Strong chapters ko green accent ke saath “Good Performance” label diya jayega.
+9.3 Screen 24 — Practice history
+GUI visual guide: Practice attempts chronological order mein display honge.
+
+Har history card mein date, subject, chapter, set number, score, percentage aur duration display hogi.
+
+Student date, class, subject aur practice type ke basis par history filter kar sakega.
+
+History card press karne par previous practice result open hoga.
+9.4 Screen 25 — Examination history
+GUI visual guide: Examination history separate cards mein display hogi.
+
+Har card mein test name, examination date, score, rank aur result publication status hoga.
+
+Agar result publish nahi hua hai toh “Result Awaited” label display hoga.
+
+Published result card press karne par examination result screen open hogi.
+
+Previous examinations ki history Test tab hidden hone ke baad bhi accessible rahegi.
+9.5 Progress calculation rules
+Metric	Calculation
+Total questions practiced	All answered practice questions
+Answer accuracy	Correct answers divided by answered questions × 100
+Set score percentage	Correct answers divided by total set questions × 100
+Chapter completion	Unique completed sets divided by 10 × 100
+Subject set completion	Unique completed subject sets divided by 50 × 100
+Best score	Highest recorded score for that set
+Learning streak	Consecutive days meeting learning activity requirement
+Examination performance	Verified examination results
+Repeated attempts total practice activity mein count honge, lekin completed set count artificially increase nahi hoga.
+PART 10 — ADMIN/TEACHER PANEL
+10.1 Admin access policy
+Admin panel student application se logically separate hoga.
+
+Teacher mobile application ya responsive web panel se login kar sakega.
+
+Admin accounts developer ya authorized account provisioning process ke through create honge.
+
+Student account ko application ke andar role change karke admin banana possible nahi hoga.
+10.2 Admin permissions
+Feature	Permission
+View existing classes	Allowed
+View existing subjects	Allowed
+View existing chapters	Allowed
+View inbuilt MCQs	Allowed
+Select existing questions	Allowed
+Create examination	Allowed
+Edit unpublished test settings	Allowed
+Set examination duration	Allowed
+Set marks and negative marking	Allowed
+Generate test code	Allowed
+Show or hide test	Allowed
+Activate examination	Allowed
+Close examination	Allowed
+View examination results	Allowed
+Publish results and leaderboard	Allowed
+Add new class	Not allowed
+Add new subject	Not allowed
+Add new chapter	Not allowed
+Create new MCQ	Not allowed
+Edit existing MCQ	Not allowed
+Delete existing MCQ	Not allowed
+Change correct answer	Not allowed
+Modify practice sets	Not allowed
+Import educational content	Not allowed
+Manually change verified marks	Not allowed
+10.3 Admin GUI design concept
+Admin panel student application ke comparison mein more professional aur data-focused hoga.
+
+Primary colours same navy aur royal blue rahenge. Purple accent admin-specific tools ke liye use hoga.
+
+Desktop panel mein fixed left sidebar, top header aur central workspace hoga.
+
+Mobile admin panel mein compact bottom navigation ya collapsible navigation drawer hoga.
+Desktop sidebar structure
+Sidebar ke top mein Vision Class Admin logo hoga.
+
+Uske neeche Dashboard, Create Test, My Tests, Live Test Control, Question Bank, Results, Leaderboards aur Settings navigation items honge.
+
+Sidebar ke bottom mein teacher profile aur Logout option hoga.
+
+Question Bank section strictly read-only hoga.
+10.4 Admin Screen 01 — Teacher login
+GUI visual guide: Desktop screen two-column layout mein hogi.
+
+Left side navy gradient background par Vision Class branding aur examination-related illustration hogi.
+
+Right side white background par login form hoga.
+
+Mobile screen mein same content vertical layout mein display hoga.
+
+Email field, password field, Forgot Password link aur Login button available honge.
+
+Public teacher registration button nahi hoga.
+10.5 Admin Screen 02 — Dashboard
+GUI visual guide: Top header mein “Examination Dashboard” heading, current date aur teacher avatar hoga.
+
+Top statistics section mein four cards display honge.
+
+Total Tests, Active Tests, Completed Tests aur Total Participants display honge.
+
+Har card mein coloured icon, large number aur supporting label hoga.
+
+Statistics ke neeche large blue “Create New Test” action card hoga.
+
+Middle section mein recent examinations table hogi.
+
+Table mein test name, class, total questions, participants, status aur action menu display hoga.
+
+Lower section mein examination activity aur recent results summary display ho sakti hai.
+
+Mobile version mein table individual cards mein convert hogi.
+PART 11 — COMPLETE TEACHER TEST CREATION SYSTEM
+11.1 Test builder concept
+Teacher-created examination system Vision Class ka main online feature hoga.
+
+Teacher manually new question type nahi karega. Teacher application ke inbuilt MCQs select karke examination create karega.
+
+Test builder multi-step wizard format mein design hoga.
+
+Screen ke top par step progress indicator display hoga, taaki teacher ko pata rahe ki test creation ka kaunsa step complete hua hai.
+11.2 Admin Screen 03 — Basic test information
+GUI visual guide: Top heading “Create New Examination” hogi.
+
+Uske neeche step indicator mein Basic Details, Content Selection, Questions, Settings aur Preview steps display honge.
+
+Main form white rounded container mein hoga.
+
+Fields mein Test Name, optional Description aur Class Selection available honge.
+
+Class selection three large selectable cards ya dropdown ke through hogi.
+
+Bottom-right mein Continue button aur bottom-left mein Cancel button hoga.
+
+Working logic: Test name aur class required honge. Test create karne wala teacher automatically test owner assign hoga.
+11.3 Admin Screen 04 — Subject selection
+GUI visual guide: Selected class ke available subjects grid mein display honge.
+
+Har subject card par icon, subject name, chapter count aur available MCQs display honge.
+
+Cards selectable honge. Selected subject par blue border aur checkmark display hoga.
+
+Teacher ek subject ya multiple subjects select kar sakega.
+
+Screen ke bottom mein selected subjects count aur Continue button hoga.
+11.4 Admin Screen 05 — Chapter selection
+GUI visual guide: Selected subjects expandable accordion sections mein display honge.
+
+Har subject heading ke right side available chapters count hoga.
+
+Subject expand karne par chapter list display hogi.
+
+Har chapter row mein checkbox, chapter name, available questions aur quantity input field hoga.
+
+Teacher chapter select karke required number of questions enter karega.
+11.5 Admin Screen 06 — Topic selection
+Teacher chapter ke andar specific topics se bhi questions select kar sakega.
+
+GUI visual guide: Chapter card expand karne par topic list display hogi.
+
+Har topic row par topic name, available MCQs aur required question quantity input hoga.
+
+Example: Real Numbers chapter ke andar HCF, LCM, Prime Factorization aur Irrational Numbers topics available ho sakte hain.
+
+Teacher complete chapter allocation ya specific topic allocation choose kar sakega.
+
+Overlapping chapter aur topic allocations mein duplicate question selection prevent ki jayegi.
+11.6 Admin Screen 07 — Custom question allocation
+Yeh test builder ka central feature hoga.
+
+GUI visual guide: Screen ke top par “Question Distribution” heading hogi.
+
+Selected chapters aur topics vertical allocation cards mein display honge.
+
+Har card ke left side chapter/topic information aur right side numeric quantity field hoga.
+
+Quantity field ke saath plus aur minus controls bhi available ho sakte hain.
+
+Screen ke bottom ya desktop ke right side sticky summary panel hoga.
+
+Summary panel total questions, selected subjects, selected chapters, total marks aur estimated duration display karega.
+Example 1 — Chapter-based examination
+Subject	Chapter	Available MCQs	Required MCQs
+Mathematics	Chapter 1	500	20
+Mathematics	Chapter 2	500	0
+Mathematics	Chapter 3	500	80
+Mathematics	Chapter 4	500	0
+Total			100
+Example 2 — Multiple subject examination
+Subject	Content selection	Required MCQs
+Mathematics	Chapter 1	20
+Mathematics	Chapter 3	30
+Science	Chapter 2	25
+Social Science	Chapter 1	25
+Total		100
+Example 3 — Topic-based examination
+Chapter	Topic	Required MCQs
+Real Numbers	HCF	15
+Real Numbers	LCM	15
+Real Numbers	Irrational Numbers	20
+Total		50
+Teacher custom quantity set kar sakega. Test ka question count fixed 50 ya 100 tak limited nahi hoga.
+
+System selected question pool se zyada quantity allow nahi karega.
+11.7 Admin Screen 08 — Question selection method
+Teacher ke paas two selection methods available honge.
+Automatic question selection
+Teacher class, subject, chapter, topic aur required quantity select karega.
+
+System automatically existing question bank se required number of unique questions choose karega.
+
+Teacher optional difficulty distribution select kar sakega.
+
+Automatic selection ke baad selected questions preview mein display honge.
+
+Teacher selected question replace kar sakta hai, lekin original question modify nahi kar sakta.
+Manual question selection
+Teacher existing question bank open karega aur individual questions select karega.
+
+Teacher har question ka text, options, correct answer, explanation, topic aur difficulty preview kar sakega.
+
+Question content read-only rahega.
+11.8 Admin Screen 09 — Manual question selection GUI
+GUI visual guide: Desktop layout three sections mein divide hoga.
+
+Left section mein class, subject, chapter, topic aur difficulty filters honge.
+
+Centre section mein scrollable question list hogi.
+
+Right section mein selected questions summary hogi.
+
+Mobile version mein filters top bottom-sheet button se open honge aur selected questions summary sticky bottom bar mein display hogi.
+
+Har question card ke top-left mein selection checkbox hoga. Top-right mein difficulty label hoga.
+
+Question ID small muted text mein display hogi.
+
+Question text main heading ke form mein aur options expandable section mein display honge.
+
+Selected question card light blue background aur blue border use karega.
+
+Bottom summary mein “Selected 20 of 20 Questions” display hoga.
+
+Question cards par Edit, Delete ya Add Question buttons nahi honge.
+11.9 Admin Screen 10 — Selected question review
+GUI visual guide: Top par total selected questions aur chapter distribution display hogi.
+
+Selected questions numbered vertical list mein display honge.
+
+Teacher question remove, replace ya reorder kar sakega.
+
+Automatic replacement sirf eligible inbuilt question pool se hoga.
+
+Required allocation mismatch hone par warning display hogi.
+
+Final confirmation se pehle system duplicate question IDs check karega.
+11.10 Admin Screen 11 — Examination settings
+GUI visual guide: Settings different white rounded sections mein grouped hongi.
+Setting	Function
+Test duration	Minutes mein examination time
+Marks per question	Correct answer marks
+Negative marking	Enable or disable deduction
+Negative marks	Incorrect answer deduction
+Passing percentage	Optional passing threshold
+Attempt limit	Default one attempt
+Question shuffle	Random question order
+Option shuffle	Random answer option order
+Start date and time	Examination availability
+End date and time	Examination closing deadline
+Result publication	Immediate verified result or manual publication
+Answer review	Enable after test closure
+Leaderboard publication	Manual or automatic after verification
+Test visibility	Default hidden
+Toggle switches enable/disable settings ke liye use honge.
+
+Date and time selection calendar aur time picker se hogi.
+
+Total marks automatically question count ke according calculate honge.
+11.11 Admin Screen 12 — Test code generation
+GUI visual guide: Screen ke centre mein large key icon aur “Examination Entry Code” heading hogi.
+
+Generated code large bold letters mein rounded light-blue container ke andar display hoga.
+
+Code ke right side copy icon aur neeche Regenerate Code button hoga.
+
+Example code: VC7K29X
+
+Teacher code manually customize bhi kar sakega, provided code unique aur valid ho.
+
+Code publicly visible test listing mein display nahi hoga.
+
+Teacher code students ko personally ya classroom communication ke through share karega.
+11.12 Admin Screen 13 — Final test preview
+GUI visual guide: Screen ke top par examination summary banner hoga.
+
+Banner mein test name, class, total questions, total marks aur duration display honge.
+
+Middle section mein subject-wise aur chapter-wise question distribution table hogi.
+
+Uske neeche selected question paper preview hoga.
+
+Teacher all questions expand karke verify kar sakega.
+
+Bottom par Back to Edit aur Create Examination buttons honge.
+
+Working logic: Final confirmation par selected question IDs, test settings, question bank version, teacher ID aur test code reference save honge.
+
+Test default hidden state mein create hoga.
+11.13 Admin Screen 14 — Test creation success
+GUI visual guide: Centre mein green checkmark animation display hogi.
+
+Heading “Examination Created Successfully” hogi.
+
+Test name aur generated code display honge.
+
+Following action buttons available honge: Copy Test Code, Manage Examination aur Return to Dashboard.
+
+Test automatically students ke liye visible nahi hoga.
+PART 12 — TEACHER EXAMINATION MANAGEMENT
+12.1 Admin Screen 15 — My tests
+GUI visual guide: Top par “My Examinations” heading aur Create Test button hoga.
+
+Heading ke neeche search bar aur status filter tabs honge.
+
+Filters All Tests, Draft, Hidden, Visible, Active, Closed aur Published honge.
+
+Desktop par examinations table format mein display honge. Mobile par rounded cards use honge.
+
+Har test card mein test name, class, total questions, duration, creation date, participants count aur current status display hoga.
+
+Card ke right side three-dot action menu hoga.
+12.2 Examination status design
+Status	Visual appearance	Meaning
+Draft	Grey label	Test preparation incomplete
+Hidden	Grey label with eye-off icon	Students cannot see test
+Visible	Blue label	Test section available
+Active	Green label with live indicator	Students can start examination
+Closed	Orange label	New attempts blocked
+Evaluated	Purple label	Submitted answers evaluated
+Published	Green label	Results available
+Archived	Muted grey label	Previous examination record
+12.3 Admin Screen 16 — Test details
+GUI visual guide: Top par large examination summary card hoga.
+
+Card mein test name, class, total marks, question quantity, duration aur status display hoga.
+
+Test code separate copyable container mein display hoga.
+
+Following section mein examination settings, selected questions, question distribution aur participant information available hogi.
+
+Bottom ya desktop side panel mein examination control actions display honge.
+12.4 Admin Screen 17 — Live test control
+GUI visual guide: Screen ke top par examination name aur large status indicator hoga.
+
+Uske neeche test code display hoga.
+
+Middle section mein following independent controls available honge.
+Control	Function
+Make Test Visible	Student application mein Test section show karna
+Hide Test	New students se Test section hide karna
+Activate Examination	Valid code wale students ko test start karne dena
+Stop New Entries	New attempts block karna
+Close Examination	Examination lifecycle close karna
+Evaluate Results	Submitted answers evaluate karna
+Publish Results	Verified marks students ko show karna
+Publish Leaderboard	Examination rankings release karna
+Controls toggle switches aur action buttons ke combination mein display honge.
+
+Live participation section mein Joined Students, In Progress, Submitted aur Expired Attempts statistic cards honge.
+
+Neeche participant list display hogi.
+
+Teacher individual student ka attempt status dekh sakega, lekin student ke answers modify nahi kar sakega.
+12.5 Examination visibility rules
+Test visibility aur examination activation independent properties hongi.
+
+Agar test hidden hai toh student application mein us test ka entry point show nahi hoga.
+
+Agar test visible hai lekin active nahi hai toh student ko “Examination Not Started” message display hoga.
+
+Agar test visible aur active hai toh valid code enter karke student examination start kar sakega.
+
+Agar multiple examinations visible hain toh Test section tab tak available rahega jab tak kam se kam ek eligible examination visible hai.
+
+Agar teacher test hide karta hai toh existing valid examination attempts continue kar sakte hain. Hide action automatically submitted answers delete nahi karega.
+12.6 Examination modification rules
+Teacher draft examination ka name, question selection, duration aur settings modify kar sakega.
+
+Examination active hone ke baad selected question IDs, marks, answer key aur core examination rules lock ho jayenge.
+
+Teacher active examination ka question paper change nahi kar sakega.
+
+Teacher examination duplicate karke same question paper se new test create kar sakega. Duplicated test ka independent test ID, code, results aur leaderboard hoga.
+12.7 Examination closing rules
+Teacher Stop New Entries action use karke new attempts block kar sakega, jabki existing students apni authorized deadline tak examination complete kar sakenge.
+
+Normal Close Examination action active attempts complete ya expire hone ke baad final closure karega.
+
+Emergency force-close optional feature hoga. Is action se pehle warning aur confirmation required hogi. Existing server-saved responses preserve hongi.
+PART 13 — STUDENT ONLINE EXAMINATION SYSTEM
+13.1 Examination access concept
+Student application mein examination section permanently visible nahi hoga.
+
+Teacher jab test visible karega tab student dashboard aur bottom navigation mein Test section automatically appear hoga.
+
+Student examination section open karke teacher-provided code enter karega.
+
+Valid code, eligible class aur active examination status verify hone ke baad hi student test start kar sakega.
+13.2 Screen 26 — Available examinations
+GUI visual guide: Screen ke top par “Examinations” heading aur live examination indicator hoga.
+
+Uske neeche navy-blue banner mein “Ready to Test Your Knowledge?” heading hogi.
+
+Available examinations cards ke form mein display ho sakte hain. Card mein permitted public information, jaise test name, class, duration aur status display hoga.
+
+Question paper, answer key aur private test code display nahi honge.
+
+Screen par prominent “Enter Test Code” button hoga.
+13.3 Screen 27 — Test code entry
+GUI visual guide: Screen ke top par back button aur Join Examination title hoga.
+
+Centre mein large key ya secure lock illustration hogi.
+
+Illustration ke neeche “Enter Your Test Code” heading aur short instruction display hogi.
+
+Code input field large rounded container mein hoga. Entered code uppercase format mein display hoga.
+
+Input ke neeche full-width “Verify & Join” button hoga.
+
+Invalid code par field red border aur error message show karegi.
+
+Successful verification par green checkmark animation aur examination details display hongi.
+13.4 Test code verification conditions
+Verification	Required condition
+Authentication	Student logged in
+Email verification	Email verified
+Test code	Correct and valid
+Student class	Examination class se match
+Visibility	Test visible
+Activation	Test active
+Availability	Valid start and end time
+Attempt limit	Remaining attempt available
+Question bank	Compatible content version
+Internet	Connection available
+Kisi bhi condition ke fail hone par student ko specific understandable error message display hoga.
+13.5 Screen 28 — Examination details
+GUI visual guide: Top par premium examination banner hoga.
+
+Banner mein examination name, teacher display name aur class show hogi.
+
+Neeche four statistic cards honge: Total Questions, Total Marks, Duration aur Attempt Limit.
+
+Additional section mein subject distribution, negative marking aur result publication information display hogi.
+
+Bottom par “Read Instructions” button hoga.
+13.6 Screen 29 — Examination instructions
+GUI visual guide: Screen ke top par clipboard illustration aur “Before You Begin” heading hogi.
+
+Instructions numbered rows mein display hongi.
+
+Instructions mein mention hoga ki examination timer start hone ke baad continue karega, answers deadline tak change kiye ja sakte hain, correct answers test ke beech show nahi honge aur final submission irreversible hogi.
+
+Bottom section mein agreement checkbox hoga.
+
+Checkbox select karne ke baad Start Examination button enabled hoga.
+
+Start button press karne par server-authorized attempt create hoga.
+13.7 Screen 30 — Live examination interface
+Examination screen practice screen se visually different hogi, taaki student ko clearly pata rahe ki woh official teacher-created test attempt kar raha hai.
+Header design
+Top header deep navy background mein hoga.
+
+Left side examination name aur current question number display hoga.
+
+Right side countdown timer large readable numbers mein display hoga.
+
+Timer ke saath clock icon hoga.
+Timer visual states
+Remaining time	Appearance
+More than 10 minutes	Normal white timer
+5–10 minutes	Golden yellow timer
+1–5 minutes	Orange warning
+Less than 1 minute	Red warning with subtle pulse
+Time expired	Answering disabled
+Timer device clock ke bajaye authorized examination deadline ke according work karega.
+Question progress section
+Header ke neeche “Question 18 of 100” label aur thin blue progress bar hogi.
+
+Right side question marks display honge.
+Question card
+Question white rounded container mein display hoga.
+
+Question text readable 18–22 dp font mein hoga.
+
+Question images aur diagrams supported honge.
+
+Practice mode ke comparison mein correct answer ya explanation display nahi hogi.
+Answer option design
+Four answer options separate white rounded cards mein display honge.
+
+Selected option royal blue border aur light-blue background ke saath highlight hoga.
+
+Selected answer green ya red nahi hoga, kyunki examination ke beech correctness reveal nahi karni hai.
+
+Student deadline se pehle answer change kar sakega.
+Examination action controls
+Question options ke neeche Mark for Review aur Clear Response controls honge.
+
+Bottom sticky navigation mein Previous, Question Navigator aur Save & Next buttons honge.
+
+Submit Test action clearly accessible hoga, lekin accidental submission prevent karne ke liye confirmation required hogi.
+13.8 Screen 31 — Examination question navigator
+GUI visual guide: Question navigator expandable bottom sheet ya full-screen panel ke form mein open hoga.
+
+Question numbers compact grid mein display honge.
+Question state	Colour and appearance
+Not visited	Light grey
+Visited but unanswered	Red-orange
+Answered	Green
+Marked for review	Purple
+Answered and marked for review	Purple with green indicator
+Current question	Blue outline
+Navigator ke top par total answered, unanswered aur review counts display honge.
+
+Student kisi bhi question number par press karke directly navigate kar sakega.
+13.9 Examination answer saving system
+Student answer select karega toh response immediately local attempt storage mein save hoga.
+
+Internet available hone par answer Firebase mein synchronize hoga.
+
+Screen par small synchronization status display hoga, jaise “All Answers Saved”, “Saving...” ya “Offline — Sync Pending”.
+
+Student ko har answer save karne ke liye manually network request initiate nahi karni hogi.
+
+Answer record question ID aur selected option ID ke basis par save hoga.
+
+Option shuffle hone par evaluation original stable option ID se hogi, displayed A/B/C/D position se nahi.
+13.10 Internet disconnection handling
+Examination ke beech internet disconnect hone par application top par orange warning banner display karegi.
+
+Student locally available questions continue dekh sakega aur responses temporarily save kar sakega.
+
+Timer continue karega.
+
+Internet reconnect hone par valid pending responses deadline se pehle synchronize honge.
+
+Deadline ke baad unsynchronized answers automatically verified answers accept nahi honge. Official score authorized deadline tak received responses par based hoga, unless a separately defined supervised recovery policy applies.
+13.11 Application minimize and resume
+Agar student application minimize karta hai ya accidental close karta hai toh examination timer pause nahi hoga.
+
+Application reopen karne par valid ongoing attempt restore hoga.
+
+Previously saved answers, current question, review status aur remaining time recover honge.
+
+Student ko duplicate examination attempt create nahi karna padega.
+
+App minimize event ko informational log ke roop mein record kiya ja sakta hai, lekin sirf minimize hone ke basis par cheating assume nahi ki jayegi.
+13.12 Screen 32 — Examination submission confirmation
+GUI visual guide: Submit button press karne par rounded confirmation dialog ya bottom sheet open hogi.
+
+Top par clipboard-check icon aur heading “Submit Your Examination?” hogi.
+
+Summary mein total questions, answered questions, unanswered questions, marked-for-review questions aur remaining time display hoga.
+
+Warning text explain karega ki final submission ke baad answers change nahi kiye ja sakenge.
+
+Two buttons honge: Continue Examination aur Final Submit.
+
+Final Submit button press karne par pending valid responses synchronize karne ki koshish hogi aur attempt lock hoga.
+13.13 Automatic submission
+Timer zero hone par answering automatically disable hogi.
+
+Application “Time's Up” message display karegi.
+
+Server-authorized deadline ke baad answer writes reject honi chahiye, chahe student client timer manipulate kare.
+
+Available valid server-saved responses evaluation ke liye finalize hongi.
+
+Agar free-plan teacher-side evaluation use ho rahi hai toh expired attempts ko teacher evaluation process mein include kiya jayega.
+13.14 Screen 33 — Submission success
+GUI visual guide: Screen ke centre mein animated green checkmark hoga.
+
+Heading “Examination Submitted Successfully” hogi.
+
+Neeche examination name, submission status aur submission time display hoga.
+
+Agar result immediately available nahi hai toh “Your result will be available after teacher verification” message display hoga.
+
+Bottom par Return to Home aur View Examination History buttons honge.
+PART 14 — RESULT CALCULATION SYSTEM
+14.1 Practice result calculation
+Practice mode ke marks locally calculate honge.
+
+Correct answer ke liye one mark default hoga. Incorrect aur skipped questions ke liye zero marks honge.
+
+Practice result student learning progress ke liye use hoga. Isko official examination leaderboard mein include nahi kiya jayega.
+14.2 Official examination result calculation
+Official examination result teacher-configured marks aur negative marking ke according calculate hoga.
+
+Example examination:
+Parameter	Value
+Total questions	100
+Correct answers	80
+Incorrect answers	15
+Unanswered questions	5
+Marks per correct answer	1
+Negative marking	0.25
+Correct answer marks	80
+Negative marks	3.75
+Final score	76.25 / 100
+Unanswered questions ke liye default zero marks honge.
+
+Verified result student application ke self-reported score par depend nahi karega.
+14.3 Result publication
+Teacher examination close hone ke baad submitted attempts evaluate karega.
+
+Evaluation complete hone par verified marks, correct count, incorrect count, unanswered count aur examination duration save honge.
+
+Teacher result publish karega tab student official examination result dekh sakega.
+
+Agar automatic result publication enabled hai toh trusted evaluation complete hone ke baad result automatically release ho sakta hai.
+14.4 Screen 34 — Student examination result
+GUI visual guide: Top section mein deep navy gradient result banner hoga.
+
+Banner ke centre mein golden trophy ya medal illustration hogi.
+
+Examination name aur “Your Examination Result” heading display hogi.
+
+Large font mein obtained marks aur total marks display honge.
+
+Banner ke neeche circular percentage ring hogi.
+
+Following section mein Correct, Incorrect, Unanswered aur Time Taken statistic cards honge.
+
+Agar passing threshold configured hai toh Pass ya Needs Improvement status display hoga.
+
+Lower section mein rank card display hoga, provided leaderboard publish ho chuka hai.
+
+Rank card golden accent aur trophy icon ke saath display hoga.
+
+Bottom par View Leaderboard, Review Answers aur Back to Home buttons honge.
+14.5 Screen 35 — Examination answer review
+Answer review sirf teacher ke publication rules ke according available hoga.
+
+GUI visual guide: Screen ke top par score summary aur filter tabs honge.
+
+Questions vertical cards mein display honge.
+
+Student ka selected answer aur actual correct answer clearly highlight honge.
+
+Question explanation display hogi.
+
+Teacher test close hone se pehle answer review disable rakh sakta hai.
+PART 15 — INDIVIDUAL TEST LEADERBOARD
+15.1 Leaderboard concept
+Vision Class mein har teacher-created examination ka separate leaderboard hoga.
+
+Agar teacher 10 different tests create karta hai toh system 10 independent leaderboards maintain karega.
+
+Ek test ka score doosre test ki ranking affect nahi karega.
+
+Practice scores official examination leaderboards mein include nahi honge.
+15.2 Leaderboard ranking criteria
+Ranking highest verified score ke basis par calculate hogi.
+
+Agar two students ka score same hai toh highest correct answer count consider hoga.
+
+Agar correct answer count bhi same hai toh lowest verified completion time consider hoga.
+
+Agar sabhi ranking parameters equal hain toh students shared rank receive karenge.
+Student	Score	Correct answers	Time	Rank
+Student A	98	98	38 min	1
+Student B	96	96	35 min	2
+Student C	96	96	40 min	3
+Student D	92	92	42 min	4
+Student E	90	90	36 min	5
+15.3 Screen 36 — Test leaderboard GUI
+GUI visual guide: Screen ke top par back button, Leaderboard heading aur trophy icon hoga.
+
+Heading ke neeche examination name, total participants aur examination date display hogi.
+Top three podium
+Upper section mein large navy gradient podium card hoga.
+
+First position centre mein sabse high platform par display hogi. First rank ke avatar ke upar golden crown hoga.
+
+Second position left side silver platform par display hogi.
+
+Third position right side bronze platform par display hogi.
+
+Har position ke saath student display name, rank aur score display hoga.
+Ranking list
+Podium ke neeche remaining students vertical list mein display honge.
+
+Har row mein rank number, circular avatar, display name, score aur completion time hoga.
+
+Current student ki row light-blue background aur blue border ke saath highlight hogi.
+Sticky personal rank
+Agar student top positions mein nahi hai toh screen ke bottom mein sticky personal rank card display ho sakta hai.
+
+Card mein “Your Rank”, score aur total participants display honge.
+
+Leaderboard large participant count ke liye pagination use karega.
+15.4 Leaderboard privacy
+Student ka email address, phone number, home address ya other private details leaderboard par display nahi honge.
+
+Student display name ya privacy-friendly alias use hoga.
+
+Leaderboards sirf eligible examination participants aur authorized teacher ke liye accessible hone chahiye.
+PART 16 — ADMIN RESULTS & ANALYTICS
+16.1 Admin Screen 18 — Examination results dashboard
+GUI visual guide: Top par examination name aur publication status display hoga.
+
+Four statistic cards mein Total Participants, Average Score, Highest Score aur Pass Percentage display honge.
+
+Middle section mein score distribution bar chart hoga.
+
+Chart students ko score ranges ke according represent karega.
+
+Following section mein chapter-wise accuracy aur topic-wise performance bars display hongi.
+
+Teacher identify kar sakega ki students ko kis chapter ya topic mein maximum difficulty aa rahi hai.
+16.2 Admin Screen 19 — Student result list
+GUI visual guide: Desktop par sortable data table aur mobile par result cards display honge.
+
+Table columns mein Student Name, Score, Correct, Incorrect, Unanswered, Time, Rank aur Status available honge.
+
+Search aur score-range filters available honge.
+
+Teacher individual result open kar sakega.
+16.3 Admin Screen 20 — Individual student result
+GUI visual guide: Top par student avatar, display name, class aur examination name display hoga.
+
+Main result card mein obtained marks, total marks, accuracy aur rank display honge.
+
+Neeche question-wise answer details available hongi.
+
+Teacher selected answer, correct answer aur question status inspect kar sakega.
+
+Teacher original response ya verified marks directly edit nahi kar sakega.
+16.4 Admin Screen 21 — Leaderboard management
+GUI visual guide: Top par examination name aur leaderboard publication status display hoga.
+
+Neeche top three preview aur complete ranking table hogi.
+
+Publish Leaderboard button green ya royal blue accent ke saath display hoga.
+
+Publication se pehle system confirm karega ki eligible submitted attempts evaluate ho chuke hain.
+
+Teacher leaderboard hide ya unpublish kar sakta hai, lekin ranking manually rearrange nahi kar sakta.
+16.5 Report export
+Optional CSV report export available hoga.
+
+Export mein student display name, examination score, correct answers, incorrect answers, unanswered questions, completion time aur rank include honge.
+
+Export sirf authorized teacher apne examinations ke liye generate kar sakega.
+PART 17 — STUDENT PROFILE & SETTINGS
+17.1 Screen 37 — Student profile
+GUI visual guide: Top par large navy gradient profile banner hoga.
+
+Banner ke centre mein circular avatar, student name aur selected class display hogi.
+
+Email verification status small green checkmark ke saath display hoga.
+
+Banner ke neeche compact learning statistics display ho sakti hain.
+
+Lower section mein profile actions rounded white rows ke form mein available honge.
+
+Edit Profile, Change Class, Saved Questions, Practice History, Examination History, Achievements, Settings, Help & Support aur Logout options honge.
+
+Har row ke left side icon aur right side chevron arrow hoga.
+
+Logout option red accent use karega.
+17.2 Screen 38 — Edit profile
+GUI visual guide: Top par circular avatar aur edit icon hoga.
+
+Full name, display name aur optional school name editable fields honge.
+
+Email address protected field ke form mein display hoga.
+
+Email change ke liye separate reauthentication aur verification workflow use hoga.
+
+Bottom par Save Changes button hoga.
+
+Student apna role change nahi kar sakega.
+17.3 Screen 39 — Change class
+GUI visual guide: Three class cards original class selection screen jaisi design use karengi.
+
+Current class card par “Current Class” label hoga.
+
+Student new class select karega toh confirmation dialog display hoga.
+
+Confirmation mein explain hoga ki previous class progress preserve rahegi aur new class ka content load hoga.
+
+Active examination ke beech class change restrict kiya jayega.
+17.4 Screen 40 — Application settings
+GUI visual guide: Settings screen clean grouped layout use karegi.
+
+Each category separate rounded white container mein display hogi.
+Category	Available settings
+Appearance	Light, Dark and System theme
+Language	Hindi and English
+Accessibility	Question font size, reduced motion
+Practice preferences	Sound, vibration and feedback
+Notifications	Learning reminders
+Account	Password change and email settings
+Privacy	Privacy policy and data controls
+Storage	Local cache management
+About	Application version and content version
+Toggle switches sound, vibration aur reminders ke liye use honge.
+
+Theme selection three selectable cards ya segmented control ke form mein display hogi.
+
+Font size slider ke neeche live sample question preview display hoga.
+
+Language change karne par application interface update hoga. Question language sirf available translated content ke according change hogi.
+17.5 Screen 41 — Achievements
+Yeh optional motivational module hoga.
+
+GUI visual guide: Top par golden achievement banner aur total unlocked badges count display hoga.
+
+Achievement cards three-column grid mein display honge.
+
+Unlocked achievements colourful medal illustrations use karengi. Locked achievements grey appearance aur requirement description ke saath display hongi.
+Achievement	Unlock condition
+First Step	Complete first practice set
+Quick Learner	Practice 100 questions
+Knowledge Builder	Practice 500 questions
+Practice Champion	Practice 1,000 questions
+Chapter Master	Complete all 10 sets of a chapter
+Subject Explorer	Complete 10 subject sets
+Consistent Learner	Maintain seven-day learning streak
+Examination Starter	Complete first examination
+Top Performer	Achieve first rank in a published test
+Achievements ka official examination marks par koi effect nahi hoga.
+17.6 Screen 42 — Help and support
+GUI visual guide: Top par support illustration aur “How Can We Help?” heading hogi.
+
+FAQ questions expandable accordion cards mein display honge.
+
+FAQs login issues, practice questions, examination codes, internet disconnection, result publication aur application updates cover karengi.
+
+Optional support request form mein issue category, description aur relevant question/test ID available hoga.
+
+Support contact information actual project owner provide karega.
+17.7 Screen 43 — Account deletion
+Account deletion settings ke Account section mein available hogi.
+
+Deletion action se pehle confirmation aur reauthentication required hogi.
+
+Student ko clearly explain kiya jayega ki kaunsa personal data delete hoga aur examination records ke liye kya retention policy applicable hogi.
+
+Public leaderboard entries ko remove ya anonymize karne ka workflow defined hoga.
+PART 18 — COMPLETE FIREBASE DATABASE BLUEPRINT
+18.1 Database responsibility
+Firebase ka use sirf dynamic application data manage karne ke liye hoga.
+
+Educational content, MCQs, answers, explanations, classes, subjects aur chapters Firebase ke main question database mein store nahi honge.
+
+Firebase Authentication student aur teacher login credentials securely manage karega. Passwords ko Realtime Database mein manually store nahi kiya jayega.
+18.2 Firebase database sections
+Database section	Purpose
+users	Student and teacher profiles
+roles	Protected role authorization
+tests	Teacher-created examination configurations
+visibleTests	Class-wise visible examination index
+testCodes	Protected examination access information
+testAttempts	Individual student examination attempts
+testResults	Verified examination results
+leaderboards	Test-specific rankings
+practiceProgress	Synced practice progress
+practiceHistory	Compact practice attempt summaries
+bookmarks	Student saved question IDs
+userPreferences	Student application preferences
+appConfig	Application compatibility and maintenance
+evaluationJobs	Pending or completed evaluation records
+18.3 User profile information
+Har user profile ke andar unique Firebase user ID, display name, email reference, selected class, account creation date, profile preferences aur account status maintain hoga.
+
+Role authorization protected data mein maintain hogi.
+
+Student apne permitted profile fields update kar sakega, lekin role, verification status ya protected account properties modify nahi kar sakega.
+18.4 Test information
+Har teacher-created examination ke andar following information save hogi.
+Information	Purpose
+Test ID	Unique examination identity
+Teacher ID	Examination ownership
+Test name	Display title
+Description	Optional instructions
+Class ID	Eligible class
+Subject IDs	Selected subjects
+Chapter allocation	Chapter-wise distribution
+Topic allocation	Topic-wise distribution
+Question IDs	Final selected inbuilt questions
+Content version	Required question bank version
+Total questions	Examination question count
+Duration	Allowed examination time
+Marks per question	Scoring configuration
+Negative marking	Deduction configuration
+Attempt limit	Maximum attempts
+Visibility	Student section availability
+Status	Current examination state
+Start time	Authorized availability
+End time	Examination closing deadline
+Shuffle settings	Question and option ordering
+Result settings	Publication rules
+Created time	Record creation timestamp
+Question IDs aur sensitive examination configuration unauthorized students ke liye publicly readable nahi honge.
+18.5 Student attempt information
+Har attempt ke andar unique attempt ID, test ID, student ID, authorized start time, deadline, selected answer IDs, question order, option order, review status, submission time aur attempt status maintain hoga.
+
+Student sirf apne authorized attempt ke permitted response fields write kar sakega.
+
+Student verified score, deadline, test ownership ya official rank modify nahi kar sakega.
+18.6 Result information
+Verified result record mein test ID, student ID, total score, maximum marks, correct count, incorrect count, unanswered count, completion time, evaluation version aur publication status save hoga.
+
+Result records student-write access se protected honge.
+18.7 Leaderboard information
+Har test ID ke andar independent leaderboard record maintain hoga.
+
+Leaderboard record mein student display name ya alias, verified score, correct answer count, completion time aur rank save hoga.
+
+Ranking update authorized evaluation workflow ke through hogi.
+18.8 Practice progress information
+Practice progress mein class ID, subject ID, chapter ID, set ID, completed status, best score, attempt count aur last practiced timestamp save ho sakta hai.
+
+Detailed practice responses primarily local storage mein maintain kiye ja sakte hain.
+
+Firebase mein compact progress summary synchronize karne se database usage kam rahega.
+18.9 Local versus Firebase storage
+Data	Local/Inbuilt	Firebase
+Classes	Yes	No
+Subjects	Yes	No
+Chapters	Yes	No
+Topics	Yes	No
+MCQs	Yes	No
+Correct answers	Yes	No
+Explanations	Yes	No
+Practice set definitions	Yes	No
+Educational diagrams	Yes	No
+User accounts	Session	Auth
+Student profile	Cache	Yes
+Teacher-created tests	Authorized cache	Yes
+Selected test question IDs	Authorized cache	Yes
+Test visibility	Cache	Yes
+Examination responses	Temporary	Yes
+Verified examination results	Cache	Yes
+Leaderboards	Cache	Yes
+Practice progress	Yes	Summary
+Bookmarks	Yes	Optional sync
+Application settings	Yes	Optional sync
+PART 19 — FIREBASE FREE PLAN OPTIMIZATION
+19.1 Free-plan architecture
+Vision Class ka initial version Firebase Spark Free Plan ko target karega.
+
+Question bank application ke andar inbuilt hone ke karan Firebase ko lakhs of questions store ya repeatedly download nahi karne padenge.
+
+Firebase sirf authentication, examinations, selected question IDs, responses, progress aur results manage karega.
+19.2 Firebase Realtime Database planning limits
+Resource	Commonly documented Spark limit
+Database storage	1 GB
+Monthly downloads	10 GB
+Simultaneous connections	100
+Yeh total registered students ki limit nahi hai. Simultaneous connections ka meaning ek samay database se connected clients hai.
+
+For example, 1,000 registered students possible ho sakte hain, lekin 1,000 students ka simultaneously live examination attempt karna free-plan connection limit ke andar possible nahi hoga.
+
+Launch se pehle current limits Firebase official pricing par verify karni hongi.
+19.3 Database optimization requirements
+Application complete database root ko continuously listen nahi karegi.
+
+Student sirf selected class ka relevant visible test index monitor karega.
+
+Test details sirf authorized access ke baad retrieve hongi.
+
+Leaderboard limited entries ke batches mein load hoga.
+
+Practice progress har individual screen action par Firebase mein unnecessary write nahi karegi.
+
+Local progress ko controlled synchronization batches mein upload kiya jayega.
+
+Screen close hone par unnecessary realtime listeners remove honge.
+19.4 Free-plan result evaluation
+Free-plan MVP ke liye authorized teacher-side evaluation approach use ki ja sakti hai.
+
+Teacher panel submitted answers retrieve karega aur same inbuilt question bank ke correct answers ke saath compare karega.
+
+Authorized teacher panel verified result records generate karega.
+
+Is approach mein student apne official marks directly write nahi kar sakega.
+
+Lekin teacher-side client evaluation trusted server evaluation jitni strong security provide nahi karti. Authorized teacher client par trust required rahega.
+
+Fully automatic aur stronger examination evaluation ke liye trusted backend recommended hoga. Firebase Cloud Functions use karne ke liye generally Blaze billing plan required hota hai.
+
+Isliye zero-cost operation ko unlimited students aur unlimited concurrent examinations ki guarantee nahi maana jayega.
+PART 20 — SECURITY & EXAMINATION INTEGRITY
+20.1 Authentication security
+Firebase Authentication email-password login manage karega.
+
+Verified email account required hoga.
+
+Teacher accounts public registration se create nahi honge.
+
+Sensitive account changes ke liye reauthentication required hogi.
+20.2 Role-based permissions
+Student sirf apna profile, practice progress, bookmarks aur authorized examination responses manage kar sakega.
+
+Teacher sirf apne created examinations manage karega.
+
+Teacher original educational content modify nahi kar sakega.
+
+Role authorization database security rules aur protected provisioning process se enforce hogi. Sirf GUI mein buttons hide karna sufficient security nahi hoga.
+20.3 Examination security
+Examination start aur end time trusted timestamps ke basis par enforce honge.
+
+Student test question IDs unauthorized access se pehle retrieve nahi kar sakega.
+
+Test codes protected access workflow ke through verify honge. Invalid code attempts par appropriate rate limiting ya supervised access controls required honge.
+
+Duplicate attempts prevent karne ke liye unique attempt identity aur atomic creation workflow use hoga.
+
+Submitted attempts lock ho jayenge.
+
+Student client official result ya leaderboard write nahi kar sakega.
+20.4 Hardcoded question bank limitation
+Kyuki students ke application mein questions aur correct answers offline practice ke liye inbuilt honge, technically skilled users local question bank inspect kar sakte hain.
+
+Is architecture mein examination questions aur answers ko completely secret rakhna possible nahi hai.
+
+Question shuffling, option shuffling, teacher-controlled timing aur randomized selection examination integrity improve kar sakte hain, lekin completely cheat-proof examination guarantee nahi karte.
+
+Vision Class ko classroom assessments aur practice-based examinations ke liye design karna suitable hoga. High-stakes secure examinations ke liye separate protected question bank aur trusted examination infrastructure required ho sakta hai.
+20.5 Student privacy
+Class 8th, 9th aur 10th ke users mein minors bhi honge.
+
+Application minimum required personal information collect karegi.
+
+Student location, contacts, unnecessary device permissions aur unrelated personal data collect nahi kiya jayega.
+
+Applicable parental consent, privacy notice, data retention aur account deletion requirements release se pehle review ki jayengi.
+PART 21 — OFFLINE AND ONLINE WORKING SYSTEM
+21.1 Offline features
+Feature	Offline availability
+View classes	Available
+View subjects	Available
+View chapters	Available
+Chapter practice	Available
+Subject practice	Available
+Correct answers	Available
+Explanations	Available
+Bookmarks	Available
+Local progress	Available
+Practice history	Available
+Retry incorrect questions	Available
+Theme and font settings	Available
+Initial account registration aur authentication ke liye internet required hoga. Existing authorized session ke saath offline practice continue ki ja sakti hai.
+21.2 Online features
+Feature	Internet requirement
+Registration	Required
+Login and verification	Required
+Password reset	Required
+Teacher test creation	Required for saving
+Test visibility updates	Required
+Test code verification	Required
+Examination start	Required
+Verified response synchronization	Required
+Official result retrieval	Required
+Leaderboard updates	Required
+Cloud progress synchronization	Required
+21.3 Offline status GUI
+Internet unavailable hone par application top par small muted orange banner display karegi.
+
+Banner text “You're Offline — Practice is Available” hoga.
+
+Offline practice features normally work karenge.
+
+Online-only features open karne par dedicated connection message aur Retry button display hoga.
+
+Internet reconnect hone par banner automatically disappear ho jayega.
+PART 22 — LOADING, EMPTY STATES & ERROR GUI
+Application ke har important screen par loading, empty, success aur error states properly design ki jayengi.
+22.1 Loading state
+Content loading ke waqt skeleton cards display honge.
+
+Skeleton cards actual layout ke shape ke according honge, taaki screen loading ke baad unnecessary layout jump na ho.
+
+Button-based network action par button ke andar loading spinner display hoga aur duplicate clicks temporarily disable honge.
+22.2 Empty state
+Agar student ne koi practice complete nahi ki hai toh blank screen ki jagah educational illustration aur “Start Your Learning Journey” message display hoga.
+
+Agar bookmarks empty hain toh bookmark illustration aur “Save Questions for Later” message hoga.
+
+Agar examination history empty hai toh clipboard illustration aur “No Examinations Attempted Yet” display hoga.
+22.3 Error messages
+Situation	Suggested message
+Incorrect login	Invalid email or password
+Invalid test code	This examination code is invalid
+Wrong class	This examination is not available for your class
+Test inactive	Your teacher has not started this examination
+Test closed	This examination is closed
+Already attempted	You have already completed this examination
+Old content version	Update Vision Class to access this examination
+Internet unavailable	Connect to the internet and try again
+Question quantity exceeded	Selected quantity exceeds available questions
+Result pending	Your result is awaiting publication
+Submission pending	Some responses are waiting to synchronize
+Permission denied	You do not have permission to perform this action
+Error messages short, understandable aur bilingual support ke saath honge.
+22.4 Success messages
+Successful registration, profile update, practice completion, test creation aur examination submission par green confirmation message display hoga.
+
+Small actions jaise bookmark save hone par bottom snackbar display hogi.
+
+Important actions jaise examination submission par dedicated success screen display hogi.
+PART 23 — APPLICATION NAVIGATION GUIDE
+23.1 Student navigation sequence
+Student application launch karega. Splash screen authentication status check karegi. New student Welcome Screen se Registration par jayega. Email verification complete karne ke baad Class Selection open hogi. Class select karne par Home Dashboard display hoga.
+
+Home Dashboard se student subject select karega. Subject Details se Chapter Practice ya Subject Practice choose karega. Practice Set select karne par Instructions screen open hogi. MCQ Practice complete karne ke baad Practice Result aur Answer Review available honge.
+
+Teacher examination visible karega toh Test tab appear hoga. Student Test Code enter karega, Instructions read karega, Live Examination start karega aur final submission complete karega. Result publish hone par Examination Result aur Test Leaderboard available honge.
+
+Profile section se student settings, class change, bookmarks, practice history aur examination history access karega.
+23.2 Teacher navigation sequence
+Teacher Login se Admin Dashboard open hoga.
+
+Admin Dashboard se Create Test select karne par Basic Details, Class Selection, Subject Selection, Chapter/Topic Selection, Question Allocation, Question Selection, Examination Settings, Test Code aur Preview steps complete honge.
+
+Test create hone ke baad My Tests section mein available hoga.
+
+Teacher Test Details se visibility enable karega aur examination activate karega.
+
+Students ke attempts complete hone ke baad teacher Results section se evaluation complete karega aur verified results aur leaderboard publish karega.
+23.3 Back navigation rules
+Practice screen se back press karne par Save & Exit confirmation display hogi.
+
+Examination screen se back press karne par warning display hogi ki examination timer continue karega.
+
+Test builder se back press karne par unsaved changes preserve ya discard karne ka option hoga.
+
+Home screen se back press karne par accidental application exit prevent karne ke liye standard platform behaviour follow kiya jayega.
+PART 24 — COMPLETE SCREEN INVENTORY
+24.1 Student application screens
+Screen ID	Screen name
+ST-01	Splash Screen
+ST-02	Welcome Screen
+ST-03	Student Login
+ST-04	Student Registration
+ST-05	Email Verification
+ST-06	Forgot Password
+ST-07	Class Selection
+ST-08	Home Dashboard
+ST-09	All Subjects
+ST-10	Subject Details
+ST-11	Chapter Listing
+ST-12	Chapter Practice Sets
+ST-13	Subject Practice Sets
+ST-14	Practice Instructions
+ST-15	MCQ Practice
+ST-16	Practice Question Navigator
+ST-17	Practice Exit Confirmation
+ST-18	Practice Result
+ST-19	Practice Answer Review
+ST-20	Incorrect Question Practice
+ST-21	Bookmarked Questions
+ST-22	Progress Dashboard
+ST-23	Subject Performance
+ST-24	Practice History
+ST-25	Examination History
+ST-26	Available Examinations
+ST-27	Test Code Entry
+ST-28	Examination Details
+ST-29	Examination Instructions
+ST-30	Live Examination
+ST-31	Examination Question Navigator
+ST-32	Submission Confirmation
+ST-33	Submission Success
+ST-34	Examination Result
+ST-35	Examination Answer Review
+ST-36	Test Leaderboard
+ST-37	Student Profile
+ST-38	Edit Profile
+ST-39	Change Class
+ST-40	Application Settings
+ST-41	Achievements
+ST-42	Help and Support
+ST-43	Account Deletion
+24.2 Admin application screens
+Screen ID	Screen name
+AD-01	Teacher Login
+AD-02	Admin Dashboard
+AD-03	Basic Test Information
+AD-04	Subject Selection
+AD-05	Chapter Selection
+AD-06	Topic Selection
+AD-07	Custom Question Allocation
+AD-08	Question Selection Method
+AD-09	Manual Question Selection
+AD-10	Selected Question Review
+AD-11	Examination Settings
+AD-12	Test Code Generation
+AD-13	Final Test Preview
+AD-14	Test Creation Success
+AD-15	My Tests
+AD-16	Test Details
+AD-17	Live Test Control
+AD-18	Examination Results Dashboard
+AD-19	Student Result List
+AD-20	Individual Student Result
+AD-21	Leaderboard Management
+AD-22	Read-only Question Bank
+AD-23	Question Details Preview
+AD-24	Teacher Profile
+AD-25	Admin Settings
+AD-26	Teacher Password Reset
+24.3 Total proposed application views
+Application section	Total views
+Student application	43
+Admin application	26
+Total	69
+Is expanded blueprint mein 69 proposed views hain. Inmein kuch dedicated screens, reusable components, dialogs aur bottom sheets honge. Previous blueprint ke comparison mein detailed supporting views bhi separately count kiye gaye hain.
+PART 25 — REUSABLE GUI COMPONENT LIBRARY
+Developer ko har screen ka design individually recreate karne ke bajaye common reusable GUI components develop karne chahiye.
+Component	Usage
+Primary Button	Main screen actions
+Secondary Button	Alternative actions
+Destructive Button	Delete, close and logout
+Custom App Bar	Screen header
+Bottom Navigation	Student main navigation
+Admin Sidebar	Desktop admin navigation
+Subject Card	Subject display
+Chapter Card	Chapter listing
+Practice Set Card	Practice set selection
+MCQ Question Card	Question display
+Answer Option Card	Four answer options
+Explanation Panel	Practice answer explanation
+Progress Bar	Completion status
+Circular Score Ring	Result percentage
+Statistic Card	Dashboard metrics
+Examination Card	Test listing
+Status Label	Test and attempt status
+Question Number Tile	Question navigator
+Countdown Timer	Live examination
+Leaderboard Row	Student ranking
+Podium Component	Top three ranks
+Search Field	Content filtering
+Filter Bottom Sheet	Mobile filters
+Confirmation Dialog	Important actions
+Loading Skeleton	Data loading
+Empty State	No available data
+Error State	Failed operation
+Offline Banner	Network status
+Settings Toggle	Preferences
+Profile Avatar	Student and teacher profiles
+Step Progress Indicator	Examination builder
+Quantity Input	Custom question allocation
+Reusable components light mode, dark mode, Hindi, English aur responsive layouts support karenge.
+PART 26 — PERFORMANCE REQUIREMENTS
+26.1 Application performance
+Application low-end aur mid-range Android devices par smoothly operate karni chahiye.
+
+Complete question bank ek saath memory mein load nahi hoga.
+
+Application selected class, subject, chapter ya required question IDs ke according indexed local queries use karegi.
+
+Large question lists lazy loading ya pagination use karengi.
+
+Educational images compressed format mein store hongi.
+26.2 Local database performance
+SQLite database class ID, subject ID, chapter ID, topic ID aur question ID ke according indexed hoga.
+
+Question bank read-only access layer ke through expose hoga.
+
+Practice progress aur user preferences separate writable local storage mein maintain honge.
+
+Application update ke waqt student progress overwrite nahi honi chahiye.
+26.3 Application size
+Application size actual MCQ text, bilingual translations, explanations, diagrams aur bundled assets par depend karegi.
+
+Developer ko question bank build karne ke baad actual compressed package size measure karna hoga.
+
+Unnecessary high-resolution images, duplicate content aur heavy animations avoid ki jayengi.
+26.4 Responsive design
+Application small mobile screens, standard smartphones aur tablets support karegi.
+
+Admin web panel desktop aur tablet screens par responsive hoga.
+
+Mobile layouts single-column ya two-column cards use karenge.
+
+Large screens par additional columns, side panels aur tables use honge.
+
+Text overflow, horizontal clipping aur overlapping buttons allowed nahi honge.
+PART 27 — QUESTION BANK QUALITY CONTROL
+27.1 Academic content requirements
+Application ka question bank applicable Bihar Board syllabus ke according prepare hoga.
+
+Har MCQ academically correct, clear aur age-appropriate hona chahiye.
+
+Har question mein four meaningful options aur exactly one correct answer hona chahiye.
+
+Questions unnecessarily duplicate nahi honge.
+
+Difficulty level accurately assign hoga.
+
+Hindi aur English translations original academic meaning preserve karengi.
+
+Question explanations short, understandable aur concept-focused hongi.
+27.2 Content validation
+Application release se pehle developer-side validation process following conditions verify karega.
+Validation	Requirement
+Question ID	Unique
+Question text	Not empty
+Options	Exactly four
+Correct answer	Valid option
+Explanation	Available
+Class mapping	Valid
+Subject mapping	Valid
+Chapter mapping	Valid
+Topic mapping	Valid
+Chapter question count	Minimum 500
+Chapter practice sets	Exactly 10
+Chapter set question count	Exactly 50
+Subject practice sets	Exactly 50
+Subject set question count	Exactly 100
+Duplicate question IDs	Not allowed within a set
+Image references	Valid where required
+Translation	Academically consistent
+Question content create karna aur uski academic verification software development se separate major workstream hoga.
+PART 28 — PHASE-WISE DEVELOPMENT ROADMAP
+Phase 01 — Project foundation
+Flutter project structure, application branding, colour system, typography, reusable GUI components aur navigation architecture develop ki jayegi.
+
+Student aur admin role structure define hoga.
+Phase 02 — Authentication system
+Firebase project configure hoga. Email-password authentication, registration, verification, password reset, student profiles aur protected teacher authorization implement honge.
+Phase 03 — Inbuilt content engine
+SQLite content database, class-subject-chapter-topic mapping, question IDs, fixed practice sets aur question bank version management develop hoga.
+
+Developer-side content validation process implement hoga.
+Phase 04 — Student learning module
+Home Dashboard, subject listing, chapter listing, chapter practice sets, subject practice sets, MCQ interface, answer feedback, explanations aur practice results implement honge.
+
+Offline practice aur session resume test kiya jayega.
+Phase 05 — Student progress module
+Bookmarks, incorrect question practice, practice history, accuracy calculation, subject performance aur progress synchronization develop hoga.
+Phase 06 — Admin panel
+Teacher login, dashboard, read-only question bank, test listing aur examination builder develop hoga.
+
+Custom subject, chapter aur topic allocation implement hoga.
+
+Manual aur automatic inbuilt question selection develop hogi.
+Phase 07 — Online examination system
+Test codes, class eligibility, realtime visibility, examination activation, student joining, timer, question navigator, response synchronization aur final submission develop honge.
+Phase 08 — Result and leaderboard engine
+Teacher-side ya trusted backend evaluation workflow implement hoga.
+
+Verified scores, ranking rules, examination results, answer review aur independent test leaderboards develop honge.
+Phase 09 — Profile and settings
+Student profile, teacher profile, class change, language, theme, accessibility, account settings aur help screens implement honge.
+Phase 10 — Security and quality testing
+Database permissions, unauthorized access, duplicate attempts, question bank compatibility, timer manipulation, offline recovery, content accuracy aur Firebase usage test honge.
+Phase 11 — Release preparation
+Application icon, splash branding, release configuration, privacy policy, terms, Play Store listing, testing builds aur deployment preparation complete hogi.
+Estimated development schedule
+Phase	Proposed timeline
+Foundation and GUI	Week 1–2
+Authentication	Week 2–3
+Content engine	Week 2–4
+Student practice	Week 4–6
+Progress system	Week 5–6
+Admin examination builder	Week 6–8
+Online examination	Week 8–9
+Results and leaderboard	Week 9–10
+Profile and settings	Week 10
+Security and testing	Week 10–11
+Release preparation	Week 12
+Yeh illustrative 12-week software development schedule hai. Complete MCQ writing, translations, diagram preparation aur academic verification ka time ismein included nahi hai.
+PART 29 — FEATURE PRIORITY
+29.1 Version 1.0 — Compulsory features
+Feature	Priority
+Firebase email authentication	Essential
+Student and teacher roles	Essential
+Class 8th, 9th and 10th	Essential
+Inbuilt question bank	Essential
+Class-specific subjects	Essential
+Chapter and topic mapping	Essential
+500+ MCQs per chapter	Essential
+10 chapter practice sets	Essential
+50 subject practice sets	Essential
+Offline practice	Essential
+Practice results	Essential
+Admin test creation	Essential
+Manual question selection	Essential
+Automatic question selection	Essential
+Custom question allocation	Essential
+Unique examination code	Essential
+Dynamic test visibility	Essential
+Live examination timer	Essential
+Response saving	Essential
+Verified result evaluation	Essential
+Individual test leaderboard	Essential
+Student profile and settings	Essential
+Role-based security	Essential
+29.2 Version 1.1 — Recommended improvements
+Version 1.1 mein advanced progress graphs, bookmarked question sessions, weak-topic practice, daily learning goals, learning streaks, achievements, examination analytics aur CSV report export improve kiye ja sakte hain.
+
+Dark mode, bilingual content aur accessibility ko initial release mein include karna desirable hai, provided required translations aur testing available hon.
+29.3 Future versions
+Future versions mein additional classes, iOS release, advanced performance analytics, parent progress reports, school-specific examination groups aur scalable backend evaluation add kiye ja sakte hain.
+
+Future features original requirement ko change nahi karenge ki teacher examinations sirf developer-provided inbuilt questions se create karega.
+PART 30 — FINAL TESTING & ACCEPTANCE CRITERIA
+Application ko complete tab maana jayega jab following functional conditions successfully verify ho jayengi.
+Test case	Expected result
+New student registration	Account successfully created
+Email verification	Verified account access
+Teacher login	Authorized admin panel access
+Student attempts admin access	Access rejected
+Class 8 selection	Class 8 content loads
+Class 9 selection	Class 9 content loads
+Class 10 selection	Class 10 content loads
+Offline practice	Questions load without internet
+Chapter practice set	Exactly 50 questions
+Subject practice set	Exactly 100 questions
+Chapter question bank	At least 500 valid MCQs
+Correct practice answer	Green feedback and explanation
+Incorrect practice answer	Red feedback and correct answer
+Practice interrupted	Session recoverable
+Teacher selects Chapter 1: 20	Exactly 20 eligible questions selected
+Teacher selects Chapter 3: 80	Exactly 80 eligible questions selected
+Combined test	Exactly 100 unique questions
+Teacher attempts MCQ editing	Editing unavailable and unauthorized
+New test created	Hidden by default
+Teacher enables visibility	Test section appears
+Teacher hides visibility	Test entry point disappears
+Invalid code entered	Examination access rejected
+Wrong class student	Examination access rejected
+Valid active test code	Examination access permitted
+Duplicate attempt	Rejected according to attempt limit
+Examination timer expires	Further answer changes blocked
+Internet disconnects	Local recovery and sync status available
+Final submission	Attempt locked
+Student modifies score request	Unauthorized write rejected
+Teacher evaluates result	Verified result generated
+Leaderboard publication	Correct independent ranking
+Second test created	Separate test ID and leaderboard
+Content version mismatch	Update or compatibility message
+Application theme changed	GUI updates correctly
+Hindi selected	Supported Hindi content renders correctly
+Account deletion requested	Authorized privacy workflow starts
