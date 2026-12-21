@@ -393,7 +393,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
             ? 3
             : 2;
 
-        final cardHeight = 110.0 + (textScale > 1 ? (textScale - 1) * 65 : 0);
+        final cardHeight = 116.0 + (textScale > 1 ? (textScale - 1) * 68 : 0);
 
         return GridView.builder(
           shrinkWrap: true,

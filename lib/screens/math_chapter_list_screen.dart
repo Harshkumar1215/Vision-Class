@@ -142,14 +142,21 @@ class MathPracticeSetListScreen extends StatelessWidget {
           const VisionSectionTitle('Practice Sets (10 Sets)'),
           const SizedBox(height: VisionSpacing.item),
           PracticeSetsGUI(
-            onSetTap: (setNumber) {
+            classNumber: classNumber,
+            subject: 'Mathematics (गणित)',
+            chapter: chapterName,
+            onSetTap: (setNumber) async {
               final idx = setNumber - 1;
               if (idx >= 0 && idx < sets.length) {
-                Navigator.push(
+                await Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => MathPracticeInterfaceScreen(
+                  PageRouteBuilder<void>(
+                    transitionDuration: Duration.zero,
+                    reverseTransitionDuration: Duration.zero,
+                    pageBuilder: (_, _, _) => MathPracticeInterfaceScreen(
                       classNumber: classNumber,
+                      setNumber: setNumber,
+                      chapterName: chapterName,
                       setTitle:
                           '$chapterName - Set ${setNumber < 10 ? '0$setNumber' : '$setNumber'}',
                       questions: sets[idx],
@@ -169,11 +176,15 @@ class MathPracticeInterfaceScreen extends StatelessWidget {
   const MathPracticeInterfaceScreen({
     super.key,
     required this.classNumber,
+    required this.setNumber,
+    required this.chapterName,
     required this.setTitle,
     required this.questions,
   });
 
   final int classNumber;
+  final int setNumber;
+  final String chapterName;
   final String setTitle;
   final List<MathMcq> questions;
 
@@ -181,9 +192,9 @@ class MathPracticeInterfaceScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return MCQPracticePage(
       subject: 'Mathematics (गणित)',
-      chapter: setTitle,
+      chapter: chapterName,
       classNumber: classNumber,
-      setNumber: 1,
+      setNumber: setNumber,
       questions: questions
           .map(
             (q) => MCQQuestion(

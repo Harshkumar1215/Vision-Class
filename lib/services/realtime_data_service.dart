@@ -15,20 +15,34 @@ class RealtimeDataService {
     final userId = uid;
     if (userId == null) return <String, dynamic>{};
     final snapshot = await database.ref('users/$userId').get();
-    if (snapshot.value is! Map) return <String, dynamic>{};
+    if (snapshot.value is! Map) {
+      final user = auth.currentUser;
+      return <String, dynamic>{
+        'displayName': user?.displayName ?? '',
+        'email': user?.email ?? '',
+      };
+    }
     return Map<String, dynamic>.from(snapshot.value! as Map);
   }
 
   Future<void> updateProfile({
     required String displayName,
     required String schoolName,
+    required int selectedClass,
   }) async {
     final userId = uid;
     if (userId == null) return;
+    if (!const {8, 9, 10}.contains(selectedClass)) {
+      throw ArgumentError.value(selectedClass, 'selectedClass');
+    }
+    final user = auth.currentUser!;
     await auth.currentUser!.updateDisplayName(displayName.trim());
     await database.ref('users/$userId').update({
       'displayName': displayName.trim(),
       'schoolName': schoolName.trim(),
+      'email': (user.email ?? '').trim().toLowerCase(),
+      'selectedClass': selectedClass,
+      'accountStatus': 'active',
       'updatedAt': ServerValue.timestamp,
     });
   }

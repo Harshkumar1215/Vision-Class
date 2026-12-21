@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:material_ui/material_ui.dart';
 
-import '../screens/class_selection_screen.dart';
+import '../screens/edit_profile_screen.dart';
 import '../navigation/student_navigation_shell.dart';
 import '../screens/verification_screen.dart';
 import '../screens/login_screen.dart';
@@ -42,7 +42,7 @@ class AuthGate extends StatelessWidget {
             final selectedClass = profileSnapshot.data?['selectedClass'];
             if (selectedClass is! int ||
                 !const {8, 9, 10}.contains(selectedClass)) {
-              return ClassSelectionScreen(service: service);
+              return const EditProfileScreen(isOnboarding: true);
             }
             LocalLearningStore().cacheAccountProfile(profileSnapshot.data!);
             return StudentNavigationShell(

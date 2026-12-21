@@ -1,13 +1,51 @@
 import 'dart:math' as math;
 import 'package:material_ui/material_ui.dart';
+import '../services/local_learning_store.dart';
 
-class PracticeSetsGUI extends StatelessWidget {
-  final void Function(int setNumber)? onSetTap;
+class PracticeSetsGUI extends StatefulWidget {
+  final Future<void> Function(int setNumber)? onSetTap;
+  final int classNumber;
+  final String subject;
+  final String chapter;
 
   const PracticeSetsGUI({
     super.key,
+    required this.classNumber,
+    required this.subject,
+    required this.chapter,
     this.onSetTap,
   });
+
+  @override
+  State<PracticeSetsGUI> createState() => _PracticeSetsGUIState();
+}
+
+class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
+  final LocalLearningStore _store = LocalLearningStore();
+  late Future<List<Map<String, dynamic>>> _progress;
+
+  @override
+  void initState() {
+    super.initState();
+    _progress = _loadProgress();
+  }
+
+  Future<List<Map<String, dynamic>>> _loadProgress() => Future.wait([
+        for (var setNumber = 1; setNumber <= 10; setNumber++)
+          _store.loadPractice(
+            widget.classNumber,
+            _store.practiceKey(
+              subject: widget.subject,
+              chapter: widget.chapter,
+              setNumber: setNumber,
+            ),
+          ),
+      ]);
+
+  Future<void> _openSet(int setNumber) async {
+    await widget.onSetTap?.call(setNumber);
+    if (mounted) setState(() => _progress = _loadProgress());
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -24,12 +62,16 @@ class PracticeSetsGUI extends StatelessWidget {
           final scale =
               MediaQuery.textScalerOf(context).scale(1);
 
-          return GridView.builder(
-            shrinkWrap: true,
-            physics: const NeverScrollableScrollPhysics(),
-            itemCount: 10,
-            gridDelegate:
-                SliverGridDelegateWithFixedCrossAxisCount(
+          return FutureBuilder<List<Map<String, dynamic>>>(
+            future: _progress,
+            builder: (context, snapshot) {
+              final progress = snapshot.data ??
+                  List.generate(10, (_) => <String, dynamic>{});
+              return GridView.builder(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                itemCount: 10,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
               crossAxisCount:
                   constraints.maxWidth < 310 || scale > 1.3
                       ? 1
@@ -38,29 +80,25 @@ class PracticeSetsGUI extends StatelessWidget {
               mainAxisSpacing: 10,
               mainAxisExtent:
                   140 + math.max(0.0, scale - 1) * 85,
-            ),
-            itemBuilder: (context, index) {
-              final setNumber = index + 1;
-
-              // Sample progress for GUI preview.
-              final completed = index < 3;
-              final ongoing = index == 3;
-
-              final attempted = completed
-                  ? 50
-                  : ongoing
-                      ? 32
+                ),
+                itemBuilder: (context, index) {
+                  final setNumber = index + 1;
+                  final data = progress[index];
+                  final answers = data['answers'];
+                  final attempted = answers is Map ? answers.length : 0;
+                  final completed = data['completed'] == true;
+                  final bestScore = data['bestScore'] is int
+                      ? data['bestScore'] as int
                       : 0;
-
-              final bestScore =
-                  completed ? [48, 45, 42][index] : 0;
 
               return _PracticeSetCard(
                 setNumber: setNumber,
                 attempted: attempted,
                 bestScore: bestScore,
                 completed: completed,
-                onTap: () => onSetTap?.call(setNumber),
+                    onTap: () => _openSet(setNumber),
+                  );
+                },
               );
             },
           );

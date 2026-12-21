@@ -142,14 +142,21 @@ class SciencePracticeSetListScreen extends StatelessWidget {
           const VisionSectionTitle('Practice Sets (10 Sets)'),
           const SizedBox(height: VisionSpacing.item),
           PracticeSetsGUI(
-            onSetTap: (setNumber) {
+            classNumber: classNumber,
+            subject: 'Science (विज्ञान)',
+            chapter: chapterName,
+            onSetTap: (setNumber) async {
               final idx = setNumber - 1;
               if (idx >= 0 && idx < sets.length) {
-                Navigator.push(
+                await Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => SciencePracticeInterfaceScreen(
+                  PageRouteBuilder<void>(
+                    transitionDuration: Duration.zero,
+                    reverseTransitionDuration: Duration.zero,
+                    pageBuilder: (_, _, _) => SciencePracticeInterfaceScreen(
                       classNumber: classNumber,
+                      setNumber: setNumber,
+                      chapterName: chapterName,
                       setTitle:
                           '$chapterName - Set ${setNumber < 10 ? '0$setNumber' : '$setNumber'}',
                       questions: sets[idx],
@@ -169,11 +176,15 @@ class SciencePracticeInterfaceScreen extends StatelessWidget {
   const SciencePracticeInterfaceScreen({
     super.key,
     required this.classNumber,
+    required this.setNumber,
+    required this.chapterName,
     required this.setTitle,
     required this.questions,
   });
 
   final int classNumber;
+  final int setNumber;
+  final String chapterName;
   final String setTitle;
   final List<ScienceMcq> questions;
 
@@ -181,9 +192,9 @@ class SciencePracticeInterfaceScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return MCQPracticePage(
       subject: 'Science (विज्ञान)',
-      chapter: setTitle,
+      chapter: chapterName,
       classNumber: classNumber,
-      setNumber: 1,
+      setNumber: setNumber,
       questions: questions
           .map(
             (q) => MCQQuestion(

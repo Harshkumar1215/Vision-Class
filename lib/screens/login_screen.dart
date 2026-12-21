@@ -63,6 +63,17 @@ class _LoginScreenState extends State<LoginScreen> {
           }
         }
       },
+      onGoogleLogin: () async {
+        try {
+          await _service.signInWithGoogle();
+        } catch (error) {
+          if (mounted) {
+            ScaffoldMessenger.of(
+              context,
+            ).showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+          }
+        }
+      },
       onSignup: (selectedClass) async {
         final email = _email.text.trim();
         final password = _password.text;

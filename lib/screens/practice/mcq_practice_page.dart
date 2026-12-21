@@ -1,4 +1,3 @@
-import 'dart:ui';
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
@@ -173,11 +172,14 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   }
 
   Future<void> _restoreLocalState() async {
-    final saved = await _localStore.loadPractice(
-      widget.classNumber,
-      _practiceKey,
-    );
-    final bookmarks = await _localStore.loadBookmarks(widget.classNumber);
+    Map<String, dynamic> saved = const {};
+    Set<String> bookmarks = const {};
+    try {
+      saved = await _localStore.loadPractice(widget.classNumber, _practiceKey);
+      bookmarks = await _localStore.loadBookmarks(widget.classNumber);
+    } catch (_) {
+      // A damaged/missing local progress file must never block the MCQ screen.
+    }
     if (!mounted) return;
     final savedAnswers = saved['answers'] is Map
         ? Map<String, dynamic>.from(saved['answers'] as Map)
@@ -208,6 +210,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         skipped: _skipped,
         resumeIndex: _currentIndex,
         completed: completed,
+        correctCount: _correctCount,
       );
 
   @override
@@ -364,82 +367,147 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       backgroundColor: _dark
           ? MCQColors.darkBackground
           : MCQColors.lightBackground,
-
-      body: Container(
-        decoration: BoxDecoration(
-          gradient: LinearGradient(
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-            colors: _dark
-                ? const [
-                    Color(0xFF071B30),
-                    Color(0xFF102A43),
-                    Color(0xFF071B30),
-                  ]
-                : const [
-                    Color(0xFFE8EFF8),
-                    Color(0xFFDDE9F7),
-                    Color(0xFFF1F6FC),
-                  ],
-          ),
+      appBar: AppBar(
+        leading: IconButton(
+          onPressed: _showExitDialog,
+          icon: const Icon(Icons.arrow_back_rounded),
         ),
-
-        child: SafeArea(
-          child: Column(
+        title: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(widget.subject, maxLines: 1, overflow: TextOverflow.ellipsis),
+            Text(
+              'Class ${widget.classNumber} · Set ${widget.setNumber}',
+              style: Theme.of(context).textTheme.bodySmall,
+            ),
+          ],
+        ),
+        actions: [
+          IconButton(
+            tooltip: 'Question palette',
+            onPressed: _showQuestionPalette,
+            icon: const Icon(Icons.grid_view_rounded),
+          ),
+        ],
+      ),
+      body: ListView(
+        controller: _scrollController,
+        padding: const EdgeInsets.all(16),
+        children: [
+          Row(
             children: [
-              _buildHeader(),
-
-              Padding(
-                padding: const EdgeInsets.fromLTRB(14, 0, 14, 12),
-                child: _buildProgressCard(),
+              Text(
+                'Question ${_currentIndex + 1} of ${widget.questions.length}',
+                style: const TextStyle(fontWeight: FontWeight.w700),
               ),
-
-              Expanded(
-                child: SingleChildScrollView(
-                  controller: _scrollController,
-                  padding: const EdgeInsets.fromLTRB(14, 0, 14, 16),
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
+              const Spacer(),
+              Text('${_answers.length} attempted'),
+            ],
+          ),
+          const SizedBox(height: 8),
+          LinearProgressIndicator(
+            value: (_currentIndex + 1) / widget.questions.length,
+          ),
+          const SizedBox(height: 20),
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(16),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Row(
                     children: [
-                      _buildQuestionCard(),
-
-                      const SizedBox(height: 16),
-
-                      Padding(
-                        padding: const EdgeInsets.only(left: 4),
-                        child: Text(
-                          'SELECT ONE OPTION',
-                          style: TextStyle(
-                            fontSize: 11,
-                            fontWeight: FontWeight.w600,
-                            letterSpacing: 0.7,
-                            color: _secondaryColor,
-                          ),
-                        ),
+                      const Text(
+                        'QUESTION',
+                        style: TextStyle(fontWeight: FontWeight.w700),
                       ),
-
-                      const SizedBox(height: 10),
-
-                      ...List.generate(
-                        _question!.options.length,
-                        (index) => Padding(
-                          padding: const EdgeInsets.only(bottom: 10),
-                          child: _buildOption(index),
+                      const Spacer(),
+                      IconButton(
+                        onPressed: _toggleBookmark,
+                        icon: Icon(
+                          _isBookmarked
+                              ? Icons.bookmark_rounded
+                              : Icons.bookmark_border_rounded,
                         ),
-                      ),
-
-                      AnimatedSwitcher(
-                        duration: const Duration(milliseconds: 200),
-                        child: _answered
-                            ? _buildExplanation()
-                            : const SizedBox.shrink(),
                       ),
                     ],
                   ),
+                  Text(
+                    _question!.question,
+                    style: const TextStyle(
+                      fontSize: 19,
+                      height: 1.45,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+          const SizedBox(height: 14),
+          ...List.generate(_question!.options.length, (index) {
+            final isCorrect = _answered && index == _question!.correctIndex;
+            final isWrong = _answered && _selectedIndex == index && !isCorrect;
+            return Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: Card(
+                color: isCorrect
+                    ? (_dark ? MCQColors.darkCorrect : MCQColors.lightCorrect)
+                    : isWrong
+                    ? (_dark ? MCQColors.darkWrong : MCQColors.lightWrong)
+                    : null,
+                child: ListTile(
+                  minTileHeight: 64,
+                  onTap: _answered ? null : () => _selectAnswer(index),
+                  leading: CircleAvatar(
+                    child: Text(String.fromCharCode(65 + index)),
+                  ),
+                  title: Text(_question!.options[index]),
+                  trailing: isCorrect
+                      ? const Icon(Icons.check_circle, color: MCQColors.green)
+                      : isWrong
+                      ? const Icon(Icons.cancel, color: MCQColors.red)
+                      : const Icon(Icons.radio_button_unchecked),
                 ),
               ),
-
-              _buildBottomNavigation(),
+            );
+          }),
+          if (_answered) ...[
+            const SizedBox(height: 6),
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Text(
+                  'Explanation\n${_question!.explanation}',
+                  style: const TextStyle(height: 1.45),
+                ),
+              ),
+            ),
+          ],
+        ],
+      ),
+      bottomNavigationBar: SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 8, 12, 12),
+          child: Row(
+            children: [
+              Expanded(
+                child: OutlinedButton.icon(
+                  onPressed: _currentIndex == 0 ? null : _previousQuestion,
+                  icon: const Icon(Icons.chevron_left),
+                  label: const Text('Previous'),
+                ),
+              ),
+              const SizedBox(width: 12),
+              Expanded(
+                child: FilledButton.icon(
+                  onPressed: _nextQuestion,
+                  icon: Icon(
+                    _isLast ? Icons.flag_outlined : Icons.chevron_right,
+                  ),
+                  label: Text(_isLast ? 'Finish' : 'Next'),
+                ),
+              ),
             ],
           ),
         ),
@@ -1452,41 +1520,31 @@ class LiquidGlassContainer extends StatelessWidget {
 
       child: ClipRRect(
         borderRadius: BorderRadius.circular(radius),
-        child: RepaintBoundary(
-          child: BackdropFilter(
-            filter: ImageFilter.blur(sigmaX: 14, sigmaY: 14),
-            child: Container(
-              padding: padding,
-
-              decoration: BoxDecoration(
-                borderRadius: BorderRadius.circular(radius),
-
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-
-                  colors: dark
-                      ? [
-                          const Color(0xFF1C3953).withValues(alpha: 0.88),
-                          const Color(0xFF142F48).withValues(alpha: 0.80),
-                        ]
-                      : [
-                          Colors.white.withValues(alpha: 0.94),
-                          const Color(0xFFF0F6FF).withValues(alpha: 0.82),
-                        ],
-                ),
-
-                border: Border.all(
-                  width: 1,
-                  color: dark
-                      ? const Color(0xFF34536F)
-                      : Colors.white.withValues(alpha: 0.95),
-                ),
-              ),
-
-              child: child,
+        child: Container(
+          padding: padding,
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(radius),
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: dark
+                  ? [
+                      const Color(0xFF1C3953).withValues(alpha: 0.96),
+                      const Color(0xFF142F48).withValues(alpha: 0.92),
+                    ]
+                  : [
+                      Colors.white.withValues(alpha: 0.98),
+                      const Color(0xFFF0F6FF).withValues(alpha: 0.94),
+                    ],
+            ),
+            border: Border.all(
+              width: 1,
+              color: dark
+                  ? const Color(0xFF34536F)
+                  : Colors.white.withValues(alpha: 0.95),
             ),
           ),
+          child: child,
         ),
       ),
     );

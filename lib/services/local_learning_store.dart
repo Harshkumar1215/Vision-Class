@@ -95,6 +95,7 @@ class LocalLearningStore {
     required Set<String> skipped,
     required int resumeIndex,
     required bool completed,
+    required int correctCount,
   }) async {
     final progress = await readRecord(classNumber, 'progress');
     progress[key] = {
@@ -102,6 +103,7 @@ class LocalLearningStore {
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
+      'bestScore': correctCount,
       'updatedAt': DateTime.now().toUtc().toIso8601String(),
     };
     await writeRecord(classNumber, 'progress', progress);

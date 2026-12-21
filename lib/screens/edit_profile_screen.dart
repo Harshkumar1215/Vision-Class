@@ -6,7 +6,9 @@ import '../services/realtime_data_service.dart';
 import '../services/local_learning_store.dart';
 
 class EditProfileScreen extends StatefulWidget {
-  const EditProfileScreen({super.key});
+  const EditProfileScreen({super.key, this.isOnboarding = false});
+
+  final bool isOnboarding;
   @override
   State<EditProfileScreen> createState() => _EditProfileScreenState();
 }
@@ -18,6 +20,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   final _school = TextEditingController();
   bool _loaded = false;
   bool _saving = false;
+  int? _selectedClass;
+  int? _initialClass;
 
   @override
   void dispose() {
@@ -27,20 +31,72 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   }
 
   Future<void> _save() async {
-    if (_name.text.trim().length < 2) return;
+    if (_name.text.trim().length < 2 || _selectedClass == null) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Enter your name and select a class.')),
+      );
+      return;
+    }
+    if (!widget.isOnboarding &&
+        _initialClass != null &&
+        _selectedClass != _initialClass) {
+      final confirmed = await showDialog<bool>(
+        context: context,
+        builder: (dialogContext) => AlertDialog(
+          title: const Text('Change academic class?'),
+          content: Text(
+            'Your dashboard will switch to Class $_selectedClass. '
+            'Previous Class $_initialClass progress will stay saved separately.',
+          ),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: const Text('Cancel'),
+            ),
+            FilledButton(
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: const Text('Change Class'),
+            ),
+          ],
+        ),
+      );
+      if (confirmed != true) return;
+    }
     setState(() => _saving = true);
-    await _service.updateProfile(
-      displayName: _name.text,
-      schoolName: _school.text,
-    );
-    final profile = await _service.loadProfile();
-    await _local.cacheAccountProfile(profile);
-    if (mounted) Navigator.pop(context);
+    try {
+      await _service.updateProfile(
+        displayName: _name.text,
+        schoolName: _school.text,
+        selectedClass: _selectedClass!,
+      );
+      final profile = await _service.loadProfile();
+      await _local.cacheAccountProfile(profile);
+      if (!mounted) return;
+      if (widget.isOnboarding) {
+        Navigator.pushNamedAndRemoveUntil(context, '/', (_) => false);
+      } else {
+        Navigator.pop(context);
+      }
+    } catch (_) {
+      if (mounted) {
+        setState(() => _saving = false);
+        ScaffoldMessenger.of(context).showSnackBar(
+          const SnackBar(
+            content: Text('Profile could not be saved. Try again.'),
+          ),
+        );
+      }
+    }
   }
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Edit Profile')),
+    appBar: AppBar(
+      automaticallyImplyLeading: !widget.isOnboarding,
+      title: Text(
+        widget.isOnboarding ? 'Complete Your Profile' : 'Edit Profile',
+      ),
+    ),
     body: FutureBuilder<Map<String, dynamic>>(
       future: _service.loadProfile(),
       builder: (context, snapshot) {
@@ -50,6 +106,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         if (!_loaded) {
           _name.text = snapshot.data!['displayName'] as String? ?? '';
           _school.text = snapshot.data!['schoolName'] as String? ?? '';
+          _selectedClass = snapshot.data!['selectedClass'] as int?;
+          _initialClass = _selectedClass;
           _loaded = true;
         }
         final email = snapshot.data!['email'] as String? ?? '';
@@ -98,6 +156,24 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
               ),
             ),
             const SizedBox(height: VisionSpacing.item),
+            DropdownButtonFormField<int>(
+              initialValue: _selectedClass,
+              decoration: const InputDecoration(
+                labelText: 'Academic Class',
+                prefixIcon: Icon(Icons.class_outlined),
+                helperText:
+                    'Your dashboard and study content follow this class.',
+              ),
+              items: const [
+                DropdownMenuItem(value: 8, child: Text('Class 8')),
+                DropdownMenuItem(value: 9, child: Text('Class 9')),
+                DropdownMenuItem(value: 10, child: Text('Class 10')),
+              ],
+              onChanged: _saving
+                  ? null
+                  : (value) => setState(() => _selectedClass = value),
+            ),
+            const SizedBox(height: VisionSpacing.item),
             TextFormField(
               controller: _school,
               decoration: const InputDecoration(
@@ -120,7 +196,13 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
             const SizedBox(height: VisionSpacing.section),
             ElevatedButton(
               onPressed: _saving ? null : _save,
-              child: Text(_saving ? 'Saving...' : 'Save Profile Changes'),
+              child: Text(
+                _saving
+                    ? 'Saving...'
+                    : widget.isOnboarding
+                    ? 'Save & Continue'
+                    : 'Save Profile Changes',
+              ),
             ),
           ],
         );

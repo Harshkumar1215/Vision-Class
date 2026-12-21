@@ -16,15 +16,5 @@ class VisionPageTransitionsBuilder extends PageTransitionsBuilder {
     Animation<double> animation,
     Animation<double> secondaryAnimation,
     Widget child,
-  ) {
-    if (MediaQuery.maybeOf(context)?.disableAnimations ?? false) return child;
-    final offset = Tween<Offset>(
-      begin: const Offset(0.03, 0.02),
-      end: Offset.zero,
-    ).chain(CurveTween(curve: Curves.easeOutCubic));
-    return FadeTransition(
-      opacity: CurvedAnimation(parent: animation, curve: Curves.easeOut),
-      child: SlideTransition(position: animation.drive(offset), child: child),
-    );
-  }
+  ) => child;
 }

@@ -8,7 +8,7 @@
         ".write": "auth != null && (auth.uid === $uid || root.child('roles').child(auth.uid).child('role').val() === 'admin')",
         ".validate": "newData.hasChildren(['displayName', 'email', 'selectedClass', 'accountStatus']) && newData.child('displayName').isString() && newData.child('displayName').val().length >= 2 && newData.child('displayName').val().length <= 80 && newData.child('accountStatus').val() === 'active'",
         "email": { ".validate": "(!data.exists() && newData.val() === auth.token.email) || newData.val() === data.val()" },
-        "selectedClass": { ".validate": "(newData.val() === 8 || newData.val() === 9 || newData.val() === 10) && (!data.exists() || newData.val() === data.val() || root.child('roles').child(auth.uid).child('role').val() === 'admin')" },
+        "selectedClass": { ".validate": "newData.val() === 8 || newData.val() === 9 || newData.val() === 10" },
         "role": { ".validate": false },
         "emailVerified": { ".validate": false }
       }

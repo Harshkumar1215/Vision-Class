@@ -41,6 +41,9 @@ class AuthService {
   Future<void> login(String email, String password) =>
       auth.signInWithEmailAndPassword(email: email.trim(), password: password);
 
+  Future<UserCredential> signInWithGoogle() =>
+      auth.signInWithProvider(GoogleAuthProvider());
+
   Future<void> sendPasswordReset(String email) =>
       auth.sendPasswordResetEmail(email: email.trim());
 
@@ -102,6 +105,8 @@ String readableAuthError(Object error) {
     'weak-password' => 'Use a stronger password with at least 6 characters.',
     'too-many-requests' => 'Too many attempts. Please try again later.',
     'network-request-failed' => 'Check your internet connection and try again.',
+    'web-context-cancelled' ||
+    'popup-closed-by-user' => 'Google sign-in was cancelled.',
     _ => error.message ?? 'Authentication failed. Try again.',
   };
 }

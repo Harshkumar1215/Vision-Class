@@ -1,4 +1,4 @@
-import '../science_mcq.dart';
+avi v import '../science_mcq.dart';
 
 // अध्याय 3: धातु एवं अधातु
 const List<ScienceMcq> chapter03Questions = [

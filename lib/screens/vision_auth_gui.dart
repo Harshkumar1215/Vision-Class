@@ -13,6 +13,7 @@ class VisionAuthGUI extends StatefulWidget {
     this.nameController,
     this.confirmController,
     this.onLogin,
+    this.onGoogleLogin,
     this.onSignup,
     this.onResetPassword,
     this.onVerifyEmail,
@@ -28,6 +29,7 @@ class VisionAuthGUI extends StatefulWidget {
   final TextEditingController? confirmController;
 
   final VoidCallback? onLogin;
+  final VoidCallback? onGoogleLogin;
   final ValueChanged<int>? onSignup;
   final VoidCallback? onResetPassword;
   final VoidCallback? onVerifyEmail;
@@ -555,6 +557,46 @@ class _VisionAuthGUIState extends State<VisionAuthGUI> {
         const SizedBox(height: 8),
 
         buildPrimaryButton('Login', widget.onLogin),
+
+        const SizedBox(height: 14),
+
+        Row(
+          children: [
+            Expanded(child: Divider(color: muted.withValues(alpha: 0.45))),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 12),
+              child: Text('OR', style: TextStyle(color: muted, fontSize: 11)),
+            ),
+            Expanded(child: Divider(color: muted.withValues(alpha: 0.45))),
+          ],
+        ),
+
+        const SizedBox(height: 14),
+
+        SizedBox(
+          height: 48,
+          child: OutlinedButton.icon(
+            onPressed: widget.onGoogleLogin,
+            icon: Container(
+              width: 24,
+              height: 24,
+              alignment: Alignment.center,
+              decoration: BoxDecoration(
+                color: Colors.white,
+                shape: BoxShape.circle,
+                border: Border.all(color: const Color(0xFFDADCE0)),
+              ),
+              child: const Text(
+                'G',
+                style: TextStyle(
+                  color: Color(0xFF4285F4),
+                  fontWeight: FontWeight.w800,
+                ),
+              ),
+            ),
+            label: const Text('Continue with Google'),
+          ),
+        ),
       ],
     );
   }

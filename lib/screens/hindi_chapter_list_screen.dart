@@ -137,15 +137,21 @@ class HindiPracticeSetListScreen extends StatelessWidget {
             const VisionSectionTitle('Practice Sets (10 Sets)'),
             const SizedBox(height: VisionSpacing.item),
             PracticeSetsGUI(
-              onSetTap: (setNumber) {
+              classNumber: classNumber,
+              subject: 'Hindi (हिन्दी)',
+              chapter: chapterName,
+              onSetTap: (setNumber) async {
                 final index = setNumber - 1;
                 if (index < 0 || index >= sets.length) return;
-                Navigator.push(
+                await Navigator.push(
                   context,
-                  MaterialPageRoute(
-                    builder: (_) => HindiPracticeInterfaceScreen(
+                  PageRouteBuilder<void>(
+                    transitionDuration: Duration.zero,
+                    reverseTransitionDuration: Duration.zero,
+                    pageBuilder: (_, _, _) => HindiPracticeInterfaceScreen(
                       classNumber: classNumber,
                       setNumber: setNumber,
+                      chapterName: chapterName,
                       setTitle: '$chapterName - Set $setNumber',
                       questions: sets[index],
                     ),
@@ -165,12 +171,14 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
     super.key,
     required this.classNumber,
     required this.setNumber,
+    required this.chapterName,
     required this.setTitle,
     required this.questions,
   });
 
   final int classNumber;
   final int setNumber;
+  final String chapterName;
   final String setTitle;
   final List<HindiMcq> questions;
 
@@ -179,7 +187,7 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
     requiredClass: classNumber,
     child: MCQPracticePage(
       subject: 'Hindi (हिन्दी)',
-      chapter: setTitle,
+      chapter: chapterName,
       classNumber: classNumber,
       setNumber: setNumber,
       questions: questions
