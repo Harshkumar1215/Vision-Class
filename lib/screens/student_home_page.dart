@@ -2,6 +2,8 @@ import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 
@@ -50,11 +52,11 @@ class VisionSubject {
 }
 
 // =====================================================
-// SUBJECT LIST
+// SUBJECT LISTS DYNAMIC LOGIC
 // =====================================================
 
-const List<VisionSubject> visionSubjects = [
-  VisionSubject(
+List<VisionSubject> getSubjectsForClass(int classNum) {
+  final math = const VisionSubject(
     id: 'mathematics',
     name: 'Mathematics',
     hindiName: 'गणित',
@@ -62,8 +64,9 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFF006AC3),
     lightColor: Color(0xFFD4E9FF),
     gradientColor: Color(0xFF8AC5F5),
-  ),
-  VisionSubject(
+  );
+
+  final science = const VisionSubject(
     id: 'science',
     name: 'Science',
     hindiName: 'विज्ञान',
@@ -71,8 +74,9 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFF008C65),
     lightColor: Color(0xFFD8F5EA),
     gradientColor: Color(0xFF8BD9BE),
-  ),
-  VisionSubject(
+  );
+
+  final socialScience = const VisionSubject(
     id: 'social_science',
     name: 'Social Science',
     hindiName: 'सामाजिक विज्ञान',
@@ -80,8 +84,9 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFFA67400),
     lightColor: Color(0xFFFFF0BF),
     gradientColor: Color(0xFFF5D575),
-  ),
-  VisionSubject(
+  );
+
+  final hindi = const VisionSubject(
     id: 'hindi',
     name: 'Hindi',
     hindiName: 'हिन्दी',
@@ -89,8 +94,9 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFFD90000),
     lightColor: Color(0xFFFFE0E0),
     gradientColor: Color(0xFFF6AAAA),
-  ),
-  VisionSubject(
+  );
+
+  final english = const VisionSubject(
     id: 'english',
     name: 'English',
     hindiName: 'अंग्रेज़ी',
@@ -98,8 +104,9 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFF5348B5),
     lightColor: Color(0xFFE7E3FF),
     gradientColor: Color(0xFFBDB4F4),
-  ),
-  VisionSubject(
+  );
+
+  final sanskrit = const VisionSubject(
     id: 'sanskrit',
     name: 'Sanskrit',
     hindiName: 'संस्कृत',
@@ -107,8 +114,48 @@ const List<VisionSubject> visionSubjects = [
     color: Color(0xFFC46B00),
     lightColor: Color(0xFFFFE9D2),
     gradientColor: Color(0xFFF8C58C),
-  ),
-];
+  );
+
+  // For Class 8, split Social Science into 3 parts, exclude English
+  if (classNum == 8) {
+    return [
+      math,
+      science,
+      const VisionSubject(
+        id: 'history',
+        name: 'History',
+        hindiName: 'इतिहास',
+        icon: Icons.account_balance_rounded,
+        color: Color(0xFF8C4C00),
+        lightColor: Color(0xFFFFE1C4),
+        gradientColor: Color(0xFFD99A52),
+      ),
+      const VisionSubject(
+        id: 'geography',
+        name: 'Geography',
+        hindiName: 'भूगोल',
+        icon: Icons.landscape_rounded,
+        color: Color(0xFF2E7D32),
+        lightColor: Color(0xFFC8E6C9),
+        gradientColor: Color(0xFF81C784),
+      ),
+      const VisionSubject(
+        id: 'civics',
+        name: 'Civics',
+        hindiName: 'नागरिक शास्त्र',
+        icon: Icons.gavel_rounded,
+        color: Color(0xFF5E35B1),
+        lightColor: Color(0xFFD1C4E9),
+        gradientColor: Color(0xFF9575CD),
+      ),
+      hindi,
+      sanskrit,
+    ];
+  } else {
+    // For Class 9 and 10
+    return [math, science, socialScience, hindi, english, sanskrit];
+  }
+}
 
 // =====================================================
 // STUDENT HOME PAGE
@@ -158,15 +205,9 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
   bool get isDark => Theme.of(context).brightness == Brightness.dark;
 
-  List<VisionSubject> get subjects {
-    final list =
-        widget.subjectsForClass?.call(selectedClass) ??
-        List.from(visionSubjects);
-    if (selectedClass == 8) {
-      list.removeWhere((s) => s.id == 'english');
-    }
-    return list;
-  }
+  List<VisionSubject> get subjects =>
+      widget.subjectsForClass?.call(selectedClass) ??
+      getSubjectsForClass(selectedClass);
 
   @override
   Widget build(BuildContext context) {
@@ -424,12 +465,21 @@ class _StudentHomePageState extends State<StudentHomePage> {
                         ),
                       ),
                     );
-                  } else {
+                  } else if (subject.id == 'mathematics') {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
                         builder: (_) =>
                             MathChapterListScreen(selectedClass: selectedClass),
+                      ),
+                    );
+                  } else {
+                    showVisionMessage(
+                      context,
+                      SnackBar(
+                        content: Text(
+                          '${subject.name} for Class $selectedClass is currently under development.',
+                        ),
                       ),
                     );
                   }
@@ -1337,7 +1387,7 @@ class GlassBottomNavigation extends StatelessWidget {
 
       const _VisionNavItem(
         id: 'profile',
-        label: 'Profile',
+        label: 'Settings',
         icon: Icons.person_outline_rounded,
         activeIcon: Icons.person_rounded,
       ),

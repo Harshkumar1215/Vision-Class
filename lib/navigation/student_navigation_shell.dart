@@ -6,7 +6,7 @@ import '../design_system/vision_spacing.dart';
 import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
-import '../screens/math_chapter_list_screen.dart';
+import '../screens/practice/grammar_curriculum_screen.dart';
 import '../services/online_test_service.dart';
 
 class StudentNavigationShell extends StatefulWidget {
@@ -135,7 +135,7 @@ class _PracticeNavigationPage extends StatelessWidget {
         _NavigationCardTile(
           title: 'All Subjects',
           subtitle:
-              'Browse Mathematics, Science, Social Science, Hindi & English',
+              'Browse subjects and chapter practice for Class $selectedClass',
           icon: Icons.grid_view_rounded,
           onTap: () => Navigator.push(
             context,
@@ -145,26 +145,33 @@ class _PracticeNavigationPage extends StatelessWidget {
           ),
           accentColor: VisionColors.royalBlue,
         ),
-        _NavigationCardTile(
-          title: 'Chapter Practice Sets',
-          subtitle: '10 sets per chapter with 50 questions each',
-          icon: Icons.auto_stories_outlined,
-          onTap: () => Navigator.push(
-            context,
-            MaterialPageRoute(
-              builder: (_) =>
-                  MathChapterListScreen(selectedClass: selectedClass),
-            ),
-          ),
-          accentColor: VisionColors.emeraldGreen,
-        ),
+        const SizedBox(height: VisionSpacing.section),
         const _NavigationCardTile(
           title: 'Subject Practice Sets',
-          subtitle: '50 full subject sets with 100 questions per set',
+          subtitle: 'Practice questions across chapters in one subject',
           icon: Icons.library_books_outlined,
           route: '/student/subject-sets',
           accentColor: VisionColors.purple,
         ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('Grammar'),
+        const SizedBox(height: VisionSpacing.item),
+        for (final curriculum in GrammarCurriculum.values)
+          _NavigationCardTile(
+            title: curriculum.title,
+            subtitle: 'Shared topics for Classes 8, 9 and 10',
+            icon: Icons.translate_outlined,
+            accentColor: VisionColors.royalBlue,
+            onTap: () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => GrammarCurriculumScreen(
+                  selectedClass: selectedClass,
+                  curriculum: curriculum,
+                ),
+              ),
+            ),
+          ),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('Revision & Review'),
         const SizedBox(height: VisionSpacing.item),
@@ -266,7 +273,7 @@ class _ProgressNavigationPage extends StatelessWidget {
       children: const [
         VisionPremiumBanner(
           title: 'Academic Analytics',
-          description: 'Track learning velocity, accuracy percentage, streak stats, and subject strengths.',
+          description: 'Track practice accuracy and review your results.',
           icon: Icons.insights_rounded,
         ),
         SizedBox(height: VisionSpacing.section),
@@ -274,15 +281,14 @@ class _ProgressNavigationPage extends StatelessWidget {
         SizedBox(height: VisionSpacing.item),
         _NavigationCardTile(
           title: 'Progress Dashboard',
-          subtitle: 'Overall accuracy, weekly trends & total questions',
+          subtitle: 'Overall accuracy and answer totals',
           icon: Icons.dashboard_customize_outlined,
           route: '/student/progress',
           accentColor: VisionColors.royalBlue,
         ),
         _NavigationCardTile(
           title: 'Subject Performance',
-          subtitle:
-              'Detailed breakdown by Mathematics, Science & Social Science',
+          subtitle: 'Accuracy and answer totals for each practiced subject',
           icon: Icons.pie_chart_outline_rounded,
           route: '/student/subject-performance',
           accentColor: VisionColors.emeraldGreen,
@@ -301,13 +307,6 @@ class _ProgressNavigationPage extends StatelessWidget {
           route: '/student/exam-history',
           accentColor: VisionColors.orange,
         ),
-        _NavigationCardTile(
-          title: 'Badges & Achievements',
-          subtitle: 'Unlocked milestones and learning streak medals',
-          icon: Icons.stars_rounded,
-          route: '/student/achievements',
-          accentColor: VisionColors.goldenYellow,
-        ),
       ],
     ),
   );
@@ -324,7 +323,7 @@ class _ProfileNavigationPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Profile Overview')),
+    appBar: AppBar(title: const Text('Settings')),
     body: VisionScreenBody(
       children: [
         Container(
@@ -372,25 +371,18 @@ class _ProfileNavigationPage extends StatelessWidget {
         const VisionSectionTitle('Account Controls'),
         const SizedBox(height: VisionSpacing.item),
         const _NavigationCardTile(
-          title: 'Open Full Profile',
-          subtitle: 'View email, stats & account management options',
+          title: 'Profile',
+          subtitle: 'View and edit your account details',
           icon: Icons.account_circle_outlined,
           route: '/profile',
           accentColor: VisionColors.royalBlue,
         ),
         const _NavigationCardTile(
           title: 'Application Settings',
-          subtitle: 'Themes, sound, vibration & language preferences',
+          subtitle: 'Theme, practice feedback & local data',
           icon: Icons.tune_rounded,
           route: '/settings',
           accentColor: VisionColors.purple,
-        ),
-        const _NavigationCardTile(
-          title: 'Help & Support',
-          subtitle: 'FAQs, examination code issues & app support',
-          icon: Icons.help_outline_rounded,
-          route: '/student/help',
-          accentColor: VisionColors.emeraldGreen,
         ),
       ],
     ),

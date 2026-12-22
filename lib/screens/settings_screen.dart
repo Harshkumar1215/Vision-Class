@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../design_system/theme_controller.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
@@ -16,6 +18,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   final _service = LocalLearningStore();
   Map<String, dynamic>? _values;
   bool _saving = false;
+  bool _loadFailed = false;
   int? _registeredClass;
   int _storageBytes = 0;
 
@@ -26,6 +29,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _load() async {
+    try {
+      await _readSettings();
+    } catch (_) {
+      if (mounted) setState(() => _loadFailed = true);
+    }
+  }
+
+  Future<void> _readSettings() async {
     final values = await _service.loadSettings();
     VisionThemeController.instance.setTheme(
       values['theme'] as String? ?? 'system',
@@ -38,6 +49,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
     if (mounted) {
       setState(() {
         _values = values;
+        _loadFailed = false;
         _registeredClass = registeredClass;
         _storageBytes = bytes;
       });
@@ -46,12 +58,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _save() async {
     setState(() => _saving = true);
-    await _service.saveSettings(_values!);
+    final preferences = Map<String, dynamic>.of(_values!);
+    try {
+      await _service.saveSettings(preferences);
+      VisionThemeController.instance.applyPreferences(preferences);
+      _message('Settings saved.');
+    } catch (_) {
+      _message('Settings could not be saved. Try again.');
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
+  }
+
+  void _message(String message) {
     if (mounted) {
-      setState(() => _saving = false);
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Settings saved successfully.')),
-      );
+      showVisionMessage(context, SnackBar(content: Text(message)));
     }
   }
 
@@ -59,13 +80,12 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   void _setTheme(String value) {
     _set('theme', value);
-    VisionThemeController.instance.setTheme(value);
   }
 
   Future<void> _clearLocalRecord(String record, String label) async {
     final classNumber = _registeredClass;
     if (classNumber == null) return;
-    final confirmed = await showDialog<bool>(
+    final confirmed = await showVisionDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: Text('Clear $label?'),
@@ -85,14 +105,13 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ),
     );
     if (confirmed != true) return;
-    await _service.clearRecord(classNumber, record);
-    await _load();
+    await _changeLocalData(() => _service.clearRecord(classNumber, record));
   }
 
   Future<void> _resetLocalData() async {
     final classNumber = _registeredClass;
     if (classNumber == null) return;
-    final confirmed = await showDialog<bool>(
+    final confirmed = await showVisionDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
         title: const Text('Reset all local learning data?'),
@@ -112,8 +131,23 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ),
     );
     if (confirmed != true) return;
-    await _service.resetLearningData(classNumber);
-    await _load();
+    await _changeLocalData(() => _service.resetLearningData(classNumber));
+  }
+
+  Future<void> _changeLocalData(Future<void> Function() change) async {
+    final grade = _registeredClass;
+    if (!mounted || _saving || grade == null) return;
+    setState(() => _saving = true);
+    try {
+      await change();
+      final bytes = await _service.storageBytes(grade);
+      if (mounted) setState(() => _storageBytes = bytes);
+      _message('Local learning data updated.');
+    } catch (_) {
+      _message('Could not update local learning data. Try again.');
+    } finally {
+      if (mounted) setState(() => _saving = false);
+    }
   }
 
   @override
@@ -121,12 +155,19 @@ class _SettingsScreenState extends State<SettingsScreen> {
     final values = _values;
     return Scaffold(
       appBar: AppBar(title: const Text('Application Settings')),
-      body: values == null
+      body: _loadFailed
+          ? Center(
+              child: TextButton(
+                onPressed: _load,
+                child: const Text('Could not load settings. Retry'),
+              ),
+            )
+          : values == null
           ? const Center(child: CircularProgressIndicator())
           : ListView(
               padding: const EdgeInsets.all(VisionSpacing.screen),
               children: [
-                const VisionSectionTitle('Appearance & Language'),
+                const VisionSectionTitle('Appearance'),
                 const SizedBox(height: VisionSpacing.item),
                 VisionCard(
                   child: Column(
@@ -160,29 +201,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                           ),
                         ],
                         onChanged: (value) => _setTheme(value ?? 'system'),
-                      ),
-                      const SizedBox(height: VisionSpacing.item),
-                      DropdownButtonFormField<String>(
-                        initialValue:
-                            ['english', 'hindi'].contains(values['language'])
-                            ? values['language'] as String
-                            : 'english',
-                        decoration: const InputDecoration(
-                          labelText: 'Interface Language',
-                          prefixIcon: Icon(Icons.translate_outlined),
-                        ),
-                        items: const [
-                          DropdownMenuItem(
-                            value: 'english',
-                            child: Text('English'),
-                          ),
-                          DropdownMenuItem(
-                            value: 'hindi',
-                            child: Text('Hindi (हिंदी)'),
-                          ),
-                        ],
-                        onChanged: (value) =>
-                            _set('language', value ?? 'english'),
                       ),
                     ],
                   ),
@@ -221,20 +239,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         onChanged: (value) => _set('reducedMotion', value),
                       ),
                     ],
-                  ),
-                ),
-                const SizedBox(height: VisionSpacing.section),
-                const VisionSectionTitle('Notifications'),
-                const SizedBox(height: VisionSpacing.item),
-                VisionCard(
-                  child: SwitchListTile(
-                    title: const Text('Learning Reminders'),
-                    subtitle: const Text(
-                      'Receive daily practice notifications',
-                    ),
-                    secondary: const Icon(Icons.notifications_active_outlined),
-                    value: values['reminders'] as bool? ?? false,
-                    onChanged: (value) => _set('reminders', value),
                   ),
                 ),
                 const SizedBox(height: VisionSpacing.section),

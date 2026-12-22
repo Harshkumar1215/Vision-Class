@@ -2,6 +2,8 @@ import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 enum AuthPage { login, signup, forgotPassword, emailVerification }
 
 class VisionAuthGUI extends StatefulWidget {
@@ -679,13 +681,15 @@ class _VisionAuthGUIState extends State<VisionAuthGUI> {
 
         buildPrimaryButton('Create Account', () {
           if (selectedClass == null) {
-            ScaffoldMessenger.of(context).showSnackBar(
+            showVisionMessage(
+              context,
               const SnackBar(content: Text('Select Class 8, 9, or 10.')),
             );
             return;
           }
           if (!acceptTerms) {
-            ScaffoldMessenger.of(context).showSnackBar(
+            showVisionMessage(
+              context,
               const SnackBar(
                 content: Text('Accept the Terms and Privacy Policy.'),
               ),

@@ -13,7 +13,7 @@ class ProfileScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Student Profile')),
+    appBar: AppBar(title: const Text('Profile')),
     body: FutureBuilder<Map<String, dynamic>?>(
       future: local.loadCachedAccountProfile(),
       builder: (context, snapshot) {
@@ -108,52 +108,19 @@ class ProfileScreen extends StatelessWidget {
               subtitle: 'Update your display name and school details',
               onTap: () => Navigator.pushNamed(context, '/edit-profile'),
             ),
-            _ProfileOptionTile(
-              icon: Icons.bookmark_border_outlined,
-              title: 'Bookmarked Questions',
-              subtitle: 'Access your saved revision questions',
-              onTap: () => Navigator.pushNamed(context, '/student/bookmarks'),
-            ),
-            _ProfileOptionTile(
-              icon: Icons.history_outlined,
-              title: 'Practice History',
-              subtitle: 'Review past chapter and subject practice sessions',
-              onTap: () =>
-                  Navigator.pushNamed(context, '/student/practice-history'),
-            ),
-            _ProfileOptionTile(
-              icon: Icons.assessment_outlined,
-              title: 'Examination History',
-              subtitle: 'View scores, ranks and test certificates',
-              onTap: () =>
-                  Navigator.pushNamed(context, '/student/exam-history'),
-            ),
-            _ProfileOptionTile(
-              icon: Icons.emoji_events_outlined,
-              title: 'Achievements & Badges',
-              subtitle: 'Track your streaks and unlockable badges',
-              onTap: () =>
-                  Navigator.pushNamed(context, '/student/achievements'),
-            ),
-            _ProfileOptionTile(
-              icon: Icons.settings_outlined,
-              title: 'Application Settings',
-              subtitle: 'Appearance, sound, vibration & language',
-              onTap: () => Navigator.pushNamed(context, '/settings'),
-            ),
-            _ProfileOptionTile(
-              icon: Icons.help_outline,
-              title: 'Help & Support',
-              subtitle: 'FAQs, examination codes & contact options',
-              onTap: () => Navigator.pushNamed(context, '/student/help'),
-            ),
             const SizedBox(height: VisionSpacing.section),
             OutlinedButton.icon(
               style: OutlinedButton.styleFrom(
                 foregroundColor: VisionColors.crimsonRed,
                 side: const BorderSide(color: VisionColors.crimsonRed),
               ),
-              onPressed: auth.logout,
+              onPressed: () async {
+                final navigator = Navigator.of(context);
+                await auth.logout();
+                if (navigator.mounted) {
+                  navigator.popUntil((route) => route.isFirst);
+                }
+              },
               icon: const Icon(Icons.logout_rounded),
               label: const Text('Logout Account'),
             ),

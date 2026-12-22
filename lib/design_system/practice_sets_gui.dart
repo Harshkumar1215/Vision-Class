@@ -1,5 +1,7 @@
 import 'dart:math' as math;
+
 import 'package:material_ui/material_ui.dart';
+
 import '../services/local_learning_store.dart';
 
 class PracticeSetsGUI extends StatefulWidget {
@@ -7,12 +9,14 @@ class PracticeSetsGUI extends StatefulWidget {
   final int classNumber;
   final String subject;
   final String chapter;
+  final List<int> questionCounts;
 
   const PracticeSetsGUI({
     super.key,
     required this.classNumber,
     required this.subject,
     required this.chapter,
+    required this.questionCounts,
     this.onSetTap,
   });
 
@@ -30,17 +34,18 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
     _progress = _loadProgress();
   }
 
-  Future<List<Map<String, dynamic>>> _loadProgress() => Future.wait([
-        for (var setNumber = 1; setNumber <= 10; setNumber++)
-          _store.loadPractice(
-            widget.classNumber,
-            _store.practiceKey(
-              subject: widget.subject,
-              chapter: widget.chapter,
-              setNumber: setNumber,
-            ),
-          ),
-      ]);
+  Future<List<Map<String, dynamic>>> _loadProgress() async {
+    final progress = await _store.readRecord(widget.classNumber, 'progress');
+    return List.generate(widget.questionCounts.length, (index) {
+      final key = _store.practiceKey(
+        subject: widget.subject,
+        chapter: widget.chapter,
+        setNumber: index + 1,
+      );
+      final record = progress[key];
+      return record is Map ? Map<String, dynamic>.from(record) : {};
+    });
+  }
 
   Future<void> _openSet(int setNumber) async {
     await widget.onSetTap?.call(setNumber);
@@ -49,37 +54,43 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
 
   @override
   Widget build(BuildContext context) {
-    final isDark =
-        Theme.of(context).brightness == Brightness.dark;
+    if (widget.questionCounts.isEmpty) {
+      return const Padding(
+        padding: EdgeInsets.all(16),
+        child: Text(
+          'No practice questions are available for this chapter yet.',
+        ),
+      );
+    }
+    final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Container(
-      color: isDark
-          ? const Color(0xFF0B1220)
-          : const Color(0xFFF3F6FC),
+      color: isDark ? const Color(0xFF0B1220) : const Color(0xFFF3F6FC),
       padding: const EdgeInsets.all(12),
       child: LayoutBuilder(
         builder: (context, constraints) {
-          final scale =
-              MediaQuery.textScalerOf(context).scale(1);
+          final scale = MediaQuery.textScalerOf(context).scale(1);
 
           return FutureBuilder<List<Map<String, dynamic>>>(
             future: _progress,
             builder: (context, snapshot) {
-              final progress = snapshot.data ??
-                  List.generate(10, (_) => <String, dynamic>{});
+              final progress =
+                  snapshot.data ??
+                  List.generate(
+                    widget.questionCounts.length,
+                    (_) => <String, dynamic>{},
+                  );
               return GridView.builder(
                 shrinkWrap: true,
                 physics: const NeverScrollableScrollPhysics(),
-                itemCount: 10,
+                itemCount: widget.questionCounts.length,
                 gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-              crossAxisCount:
-                  constraints.maxWidth < 310 || scale > 1.3
+                  crossAxisCount: constraints.maxWidth < 310 || scale > 1.3
                       ? 1
                       : 2,
-              crossAxisSpacing: 10,
-              mainAxisSpacing: 10,
-              mainAxisExtent:
-                  140 + math.max(0.0, scale - 1) * 85,
+                  crossAxisSpacing: 10,
+                  mainAxisSpacing: 10,
+                  mainAxisExtent: 140 + math.max(0.0, scale - 1) * 85,
                 ),
                 itemBuilder: (context, index) {
                   final setNumber = index + 1;
@@ -91,11 +102,12 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
                       ? data['bestScore'] as int
                       : 0;
 
-              return _PracticeSetCard(
-                setNumber: setNumber,
-                attempted: attempted,
-                bestScore: bestScore,
-                completed: completed,
+                  return _PracticeSetCard(
+                    setNumber: setNumber,
+                    questionCount: widget.questionCounts[index],
+                    attempted: attempted,
+                    bestScore: bestScore,
+                    completed: completed,
                     onTap: () => _openSet(setNumber),
                   );
                 },
@@ -113,6 +125,7 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
 // =====================================================
 
 class _PracticeSetCard extends StatelessWidget {
+  final int questionCount;
   final int setNumber;
   final int attempted;
   final int bestScore;
@@ -120,6 +133,7 @@ class _PracticeSetCard extends StatelessWidget {
   final VoidCallback onTap;
 
   const _PracticeSetCard({
+    required this.questionCount,
     required this.setNumber,
     required this.attempted,
     required this.bestScore,
@@ -129,69 +143,66 @@ class _PracticeSetCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final isDark =
-        Theme.of(context).brightness == Brightness.dark;
+    final isDark = Theme.of(context).brightness == Brightness.dark;
 
     final ongoing = attempted > 0 && !completed;
 
     final progress = completed
         ? 1.0
-        : (attempted / 50).clamp(0.0, 1.0).toDouble();
+        : (attempted / questionCount).clamp(0.0, 1.0).toDouble();
 
     const blue = Color(0xFF2456D8);
     const green = Color(0xFF16A34A);
 
     final accent = completed ? green : blue;
 
-    final textColor = isDark
-        ? Colors.white
-        : const Color(0xFF142650);
+    final textColor = isDark ? Colors.white : const Color(0xFF142650);
 
     final secondaryColor = isDark
         ? const Color(0xFFAABBD7)
         : const Color(0xFF64748B);
 
-    final cardColor = isDark
-        ? const Color(0xFF172338)
-        : Colors.white;
+    final cardColor = isDark ? const Color(0xFF172338) : Colors.white;
 
     final borderColor = ongoing
         ? blue
         : isDark
-            ? const Color(0xFF30425F)
-            : const Color(0xFFE2E8F0);
+        ? const Color(0xFF30425F)
+        : const Color(0xFFE2E8F0);
 
     final buttonColor = completed
         ? isDark
-            ? const Color(0xFF174B3B)
-            : const Color(0xFFE8F8EE)
+              ? const Color(0xFF174B3B)
+              : const Color(0xFFE8F8EE)
         : ongoing
-            ? blue
-            : isDark
-                ? const Color(0xFF233D6C)
-                : const Color(0xFFE3EBFF);
+        ? blue
+        : isDark
+        ? const Color(0xFF233D6C)
+        : const Color(0xFFE3EBFF);
 
     final buttonTextColor = completed
         ? isDark
-            ? const Color(0xFF6EE7B7)
-            : const Color(0xFF15803D)
+              ? const Color(0xFF6EE7B7)
+              : const Color(0xFF15803D)
         : ongoing
-            ? Colors.white
-            : isDark
-                ? const Color(0xFF93C5FD)
-                : blue;
+        ? Colors.white
+        : isDark
+        ? const Color(0xFF93C5FD)
+        : blue;
 
     return AnimatedContainer(
-      duration: const Duration(milliseconds: 300),
+      duration: MediaQuery.disableAnimationsOf(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 300),
       padding: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: completed
             ? isDark
-                ? const Color(0xFF174B3B)
-                : const Color(0xFFC4E3D1)
+                  ? const Color(0xFF174B3B)
+                  : const Color(0xFFC4E3D1)
             : isDark
-                ? const Color(0xFF263D65)
-                : const Color(0xFFC6D5EE),
+            ? const Color(0xFF263D65)
+            : const Color(0xFFC6D5EE),
         borderRadius: BorderRadius.circular(14),
       ),
       child: Material(
@@ -205,37 +216,27 @@ class _PracticeSetCard extends StatelessWidget {
             padding: const EdgeInsets.all(8),
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(14),
-              border: Border.all(
-                color: borderColor,
-                width: ongoing ? 1.4 : 1,
-              ),
+              border: Border.all(color: borderColor, width: ongoing ? 1.4 : 1),
             ),
             child: Column(
-              crossAxisAlignment:
-                  CrossAxisAlignment.stretch,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-
                 // 3D NUMBER AND INFORMATION
 
                 Expanded(
                   child: Row(
                     children: [
-                      _ThreeDNumber(
-                        number: setNumber,
-                        completed: completed,
-                      ),
+                      _ThreeDNumber(number: setNumber, completed: completed),
 
                       const SizedBox(width: 8),
 
                       Expanded(
                         child: Column(
-                          mainAxisAlignment:
-                              MainAxisAlignment.center,
-                          crossAxisAlignment:
-                              CrossAxisAlignment.start,
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
                             Text(
-                              '50 MCQs',
+                              '$questionCount MCQs',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
@@ -251,8 +252,8 @@ class _PracticeSetCard extends StatelessWidget {
                               completed
                                   ? 'Completed'
                                   : ongoing
-                                      ? 'Ongoing'
-                                      : 'Not Started',
+                                  ? 'Ongoing'
+                                  : 'Not Started',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
@@ -260,13 +261,13 @@ class _PracticeSetCard extends StatelessWidget {
                                 fontWeight: FontWeight.w600,
                                 color: completed
                                     ? isDark
-                                        ? const Color(0xFF6EE7B7)
-                                        : green
+                                          ? const Color(0xFF6EE7B7)
+                                          : green
                                     : ongoing
-                                        ? isDark
-                                            ? const Color(0xFF93C5FD)
-                                            : blue
-                                        : secondaryColor,
+                                    ? isDark
+                                          ? const Color(0xFF93C5FD)
+                                          : blue
+                                    : secondaryColor,
                               ),
                             ),
 
@@ -274,8 +275,8 @@ class _PracticeSetCard extends StatelessWidget {
 
                             Text(
                               completed
-                                  ? 'Best: $bestScore/50'
-                                  : '$attempted/50',
+                                  ? 'Best: $bestScore/$questionCount'
+                                  : '$attempted/$questionCount',
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
@@ -293,29 +294,22 @@ class _PracticeSetCard extends StatelessWidget {
                 const SizedBox(height: 6),
 
                 // ANIMATED PROGRESS BAR
-
                 TweenAnimationBuilder<double>(
-                  tween: Tween<double>(
-                    begin: 0,
-                    end: progress,
-                  ),
-                  duration:
-                      const Duration(milliseconds: 600),
+                  tween: Tween<double>(begin: 0, end: progress),
+                  duration: MediaQuery.disableAnimationsOf(context)
+                      ? Duration.zero
+                      : const Duration(milliseconds: 600),
                   curve: Curves.easeOutCubic,
                   builder: (context, value, child) {
                     return ClipRRect(
-                      borderRadius:
-                          BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(10),
                       child: LinearProgressIndicator(
                         value: value,
                         minHeight: 4,
                         backgroundColor: isDark
                             ? const Color(0xFF30425F)
                             : const Color(0xFFE8EDF5),
-                        valueColor:
-                            AlwaysStoppedAnimation<Color>(
-                          accent,
-                        ),
+                        valueColor: AlwaysStoppedAnimation<Color>(accent),
                       ),
                     );
                   },
@@ -324,19 +318,17 @@ class _PracticeSetCard extends StatelessWidget {
                 const SizedBox(height: 7),
 
                 // ADAPTIVE PRACTICE BUTTON
-
                 AnimatedContainer(
-                  duration:
-                      const Duration(milliseconds: 300),
+                  duration: MediaQuery.disableAnimationsOf(context)
+                      ? Duration.zero
+                      : const Duration(milliseconds: 300),
                   height: 38,
                   decoration: BoxDecoration(
                     color: buttonColor,
-                    borderRadius:
-                        BorderRadius.circular(9),
+                    borderRadius: BorderRadius.circular(9),
                   ),
                   child: Row(
-                    mainAxisAlignment:
-                        MainAxisAlignment.center,
+                    mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       Icon(
                         completed
@@ -353,8 +345,8 @@ class _PracticeSetCard extends StatelessWidget {
                           completed
                               ? 'Practice Again'
                               : ongoing
-                                  ? 'Resume Practice'
-                                  : 'Start Practice',
+                              ? 'Resume Practice'
+                              : 'Start Practice',
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
@@ -384,10 +376,7 @@ class _ThreeDNumber extends StatelessWidget {
   final int number;
   final bool completed;
 
-  const _ThreeDNumber({
-    required this.number,
-    required this.completed,
-  });
+  const _ThreeDNumber({required this.number, required this.completed});
 
   @override
   Widget build(BuildContext context) {
@@ -411,7 +400,6 @@ class _ThreeDNumber extends StatelessWidget {
         child: Stack(
           clipBehavior: Clip.none,
           children: [
-
             // 3D DEPTH LAYER
 
             Positioned(
@@ -422,33 +410,28 @@ class _ThreeDNumber extends StatelessWidget {
               child: Container(
                 decoration: BoxDecoration(
                   color: depthColor,
-                  borderRadius:
-                      BorderRadius.circular(12),
+                  borderRadius: BorderRadius.circular(12),
                 ),
               ),
             ),
 
             // FRONT GRADIENT LAYER
-
             Positioned(
               top: 3,
               left: 2,
               right: 4,
               bottom: 8,
               child: AnimatedContainer(
-                duration:
-                    const Duration(milliseconds: 350),
+                duration: MediaQuery.disableAnimationsOf(context)
+                    ? Duration.zero
+                    : const Duration(milliseconds: 350),
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
                     begin: Alignment.topLeft,
                     end: Alignment.bottomRight,
-                    colors: [
-                      gradientStart,
-                      gradientEnd,
-                    ],
+                    colors: [gradientStart, gradientEnd],
                   ),
-                  borderRadius:
-                      BorderRadius.circular(12),
+                  borderRadius: BorderRadius.circular(12),
                   border: Border.all(
                     color: Colors.white.withValues(alpha: 0.3),
                   ),
@@ -464,8 +447,7 @@ class _ThreeDNumber extends StatelessWidget {
                   fit: BoxFit.scaleDown,
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
-                    mainAxisAlignment:
-                        MainAxisAlignment.center,
+                    mainAxisAlignment: MainAxisAlignment.center,
                     children: [
                       const Text(
                         'SET',
@@ -493,7 +475,6 @@ class _ThreeDNumber extends StatelessWidget {
             ),
 
             // COMPLETION ICON
-
             if (completed)
               Positioned(
                 top: -1,
@@ -504,10 +485,7 @@ class _ThreeDNumber extends StatelessWidget {
                   decoration: BoxDecoration(
                     color: const Color(0xFF16A34A),
                     shape: BoxShape.circle,
-                    border: Border.all(
-                      color: Colors.white,
-                      width: 1.5,
-                    ),
+                    border: Border.all(color: Colors.white, width: 1.5),
                   ),
                   child: const Icon(
                     Icons.check_rounded,

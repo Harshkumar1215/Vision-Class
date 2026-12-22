@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import 'student_home_page.dart';
 import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
@@ -37,7 +39,7 @@ class StudentHomeScreen extends StatelessWidget {
               builder: (_) => ScienceChapterListScreen(selectedClass: classNum),
             ),
           );
-        } else if (subject.id == 'hindi' && classNum == 10) {
+        } else if (subject.id == 'hindi') {
           Navigator.push(
             context,
             MaterialPageRoute(
@@ -45,7 +47,8 @@ class StudentHomeScreen extends StatelessWidget {
             ),
           );
         } else {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             SnackBar(
               content: Text(
                 'Class $classNum ${subject.name} practice is being prepared.',
@@ -70,9 +73,10 @@ class StudentHomeScreen extends StatelessWidget {
         }
       },
       onNotificationTap: () {
-        ScaffoldMessenger.of(
+        showVisionMessage(
           context,
-        ).showSnackBar(const SnackBar(content: Text('No new notifications.')));
+          const SnackBar(content: Text('No new notifications.')),
+        );
       },
     );
   }

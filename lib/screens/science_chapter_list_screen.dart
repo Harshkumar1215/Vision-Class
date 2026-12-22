@@ -30,7 +30,7 @@ class ScienceChapterListScreen extends StatelessWidget {
               VisionPremiumBanner(
                 title: 'Bihar Board Class $selectedClass Science',
                 description:
-                    '8,000+ Inbuilt MCQs · ${chapters.length} Chapters · 10 Practice Sets per Chapter',
+                    '${chapters.fold<int>(0, (total, chapter) => total + (chapter['questionCount'] as int))} MCQs · ${chapters.length} chapters',
                 icon: Icons.science_outlined,
               ),
               const SizedBox(height: VisionSpacing.section),
@@ -86,7 +86,9 @@ class ScienceChapterListScreen extends StatelessWidget {
                               ),
                               const SizedBox(height: 2),
                               Text(
-                                '500 MCQs · 10 Practice Sets',
+                                (ch['questionCount'] as int) == 0
+                                    ? 'Questions coming soon'
+                                    : "${ch['questionCount']} MCQs",
                                 style: Theme.of(context).textTheme.bodySmall
                                     ?.copyWith(
                                       color: VisionColors.secondaryText,
@@ -139,9 +141,13 @@ class SciencePracticeSetListScreen extends StatelessWidget {
             icon: Icons.assignment_outlined,
           ),
           const SizedBox(height: VisionSpacing.section),
-          const VisionSectionTitle('Practice Sets (10 Sets)'),
+          const VisionSectionTitle('Practice Sets'),
           const SizedBox(height: VisionSpacing.item),
           PracticeSetsGUI(
+            questionCounts: sets
+                .where((set) => set.isNotEmpty)
+                .map((set) => set.length)
+                .toList(),
             classNumber: classNumber,
             subject: 'Science (विज्ञान)',
             chapter: chapterName,
@@ -190,23 +196,26 @@ class SciencePracticeInterfaceScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MCQPracticePage(
-      subject: 'Science (विज्ञान)',
-      chapter: chapterName,
-      classNumber: classNumber,
-      setNumber: setNumber,
-      questions: questions
-          .map(
-            (q) => MCQQuestion(
-              id: q.id,
-              question: q.question,
-              options: q.options,
-              correctIndex: q.correctIndex,
-              explanation: q.explanation,
-            ),
-          )
-          .toList(),
-      onFinish: (_) => Navigator.pop(context),
+    return RegisteredClassGuard(
+      requiredClass: classNumber,
+      child: MCQPracticePage(
+        subject: 'Science (विज्ञान)',
+        chapter: chapterName,
+        classNumber: classNumber,
+        setNumber: setNumber,
+        questions: questions
+            .map(
+              (q) => MCQQuestion(
+                id: q.id,
+                question: q.question,
+                options: q.options,
+                correctIndex: q.correctIndex,
+                explanation: q.explanation,
+              ),
+            )
+            .toList(),
+        onFinish: (_) => Navigator.pop(context),
+      ),
     );
   }
 }

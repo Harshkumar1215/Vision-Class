@@ -9,14 +9,36 @@ class LocalLearningRecordsScreen extends StatelessWidget {
     super.key,
     required this.title,
     required this.recordName,
+    this.bySubject = false,
   });
 
   final String title;
   final String recordName;
+  final bool bySubject;
 
   @override
   Widget build(BuildContext context) {
     final store = LocalLearningStore();
+    if (recordName == 'exam_history') {
+      return Scaffold(
+        appBar: AppBar(title: Text(title)),
+        body: VisionScreenBody(
+          children: [
+            const VisionPremiumBanner(
+              title: 'Examination Results',
+              description: 'Review your published examination results here.',
+              icon: Icons.assignment_outlined,
+            ),
+            const SizedBox(height: VisionSpacing.section),
+            _tile(
+              title: 'Examination history unavailable',
+              subtitle: 'Online result history is not connected yet.',
+              icon: Icons.info_outline,
+            ),
+          ],
+        ),
+      );
+    }
     return Scaffold(
       appBar: AppBar(title: Text(title)),
       body: FutureBuilder<Map<String, dynamic>?>(
@@ -36,6 +58,7 @@ class LocalLearningRecordsScreen extends StatelessWidget {
                 return const Center(child: CircularProgressIndicator());
               }
               final data = snapshot.data ?? const <String, dynamic>{};
+              final items = _buildItems(data);
               return VisionScreenBody(
                 children: [
                   VisionPremiumBanner(
@@ -45,7 +68,13 @@ class LocalLearningRecordsScreen extends StatelessWidget {
                     icon: _icon,
                   ),
                   const SizedBox(height: VisionSpacing.section),
-                  if (data.isEmpty)
+                  if (snapshot.hasError)
+                    const VisionCard(
+                      child: ListTile(
+                        title: Text('Unable to load saved progress.'),
+                      ),
+                    )
+                  else if (items.isEmpty)
                     const VisionCard(
                       child: ListTile(
                         leading: Icon(Icons.inbox_outlined),
@@ -56,7 +85,7 @@ class LocalLearningRecordsScreen extends StatelessWidget {
                       ),
                     )
                   else
-                    ..._buildItems(data),
+                    ...items,
                 ],
               );
             },
@@ -75,6 +104,37 @@ class LocalLearningRecordsScreen extends StatelessWidget {
   };
 
   List<Widget> _buildItems(Map<String, dynamic> data) {
+    if (recordName == 'statistics') {
+      final subjects = data['subjects'];
+      if (bySubject) {
+        if (subjects is! Map) return [];
+        return [
+          for (final entry in subjects.entries)
+            if (entry.value case final Map stats)
+              _scoreCard(
+                '${entry.key}',
+                _count(stats['attempted']),
+                _count(stats['correct']),
+                _count(stats['incorrect']),
+              ),
+        ];
+      }
+      if (data.isEmpty) return [];
+      return [
+        _scoreCard(
+          'Overall Practice',
+          _count(data['totalAttempted']),
+          _count(data['totalCorrect']),
+          _count(data['totalIncorrect']),
+        ),
+        if (data['lastOpenedChapter'] case final String chapter)
+          _tile(
+            title: 'Last practiced chapter',
+            subtitle: chapter,
+            icon: Icons.menu_book_outlined,
+          ),
+      ];
+    }
     if (recordName == 'bookmarks') {
       final ids = (data['questionIds'] as List? ?? const []);
       return ids
@@ -89,12 +149,13 @@ class LocalLearningRecordsScreen extends StatelessWidget {
     }
     if (recordName == 'practice_history') {
       final items = data['items'] as List? ?? const [];
-      return items.map((raw) {
-        final item = Map<String, dynamic>.from(raw as Map);
+      return items.whereType<Map>().map((item) {
+        final date = DateTime.tryParse('${item['completedAt']}')?.toLocal();
         return _tile(
           title: '${item['subject']} · Set ${item['setNumber']}',
           subtitle:
-              '${item['correct']}/${item['total']} correct · ${item['completedAt'] ?? ''}',
+              '${item['chapter'] ?? ''}\n${item['correct']}/${item['total']} correct · ${item['attempted'] ?? 0} attempted'
+              '${date == null ? '' : '\n${date.day}/${date.month}/${date.year}'}',
           icon: Icons.checklist_rounded,
         );
       }).toList();
@@ -123,6 +184,39 @@ class LocalLearningRecordsScreen extends StatelessWidget {
           ),
         )
         .toList();
+  }
+
+  int _count(Object? value) => value is num ? value.toInt() : 0;
+
+  Widget _scoreCard(String title, int attempted, int correct, int incorrect) {
+    final accuracy = attempted > 0
+        ? (correct / attempted).clamp(0.0, 1.0).toDouble()
+        : 0.0;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+      child: VisionCard(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            VisionSectionTitle(title),
+            const SizedBox(height: 8),
+            Text('Accuracy: ${(accuracy * 100).round()}%'),
+            const SizedBox(height: 8),
+            LinearProgressIndicator(value: accuracy),
+            const SizedBox(height: 12),
+            Wrap(
+              spacing: 16,
+              runSpacing: 8,
+              children: [
+                Text('$attempted attempted'),
+                Text('$correct correct'),
+                Text('$incorrect incorrect'),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
   }
 
   Widget _tile({

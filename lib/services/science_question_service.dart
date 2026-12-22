@@ -24,25 +24,24 @@ class ScienceQuestionService {
   static Map<int, String> _getTitlesForClass(int classNumber) {
     if (classNumber == 8) {
       return {
-        1: "दहन और ज्वाला",
-        2: "तड़ित और भूकंप",
-        3: "फसल उत्पादन एवं प्रबंधन",
-        4: "कपड़े और रेशे",
-        5: "बल और गति",
-        6: "घर्षण",
-        7: "सूक्ष्मजीव",
-        8: "दाब",
-        9: "ईंधन",
-        10: "विद्युत धारा के रासायनिक प्रभाव",
-        11: "प्रकाश के खेल",
-        12: "जैव विविधता एवं संरक्षण",
-        13: "पृथ्वी, चंद्रमा और तारे",
-        14: "कोशिका",
-        15: "जंतुओं में प्रजनन",
-        16: "धातु और अधातु",
-        17: "किशोरावस्था",
-        18: "ध्वनि",
-        19: "वायु एवं जल प्रदूषण",
+        1: "फसल उत्पादन एवं प्रबंधन",
+        2: "सूक्ष्मजीव : मित्र एवं शत्रु",
+        3: "संश्लेषित रेशे और प्लास्टिक",
+        4: "धातु एवं अधातु",
+        5: "कोयला और पेट्रोलियम",
+        6: "दहन और ज्वाला",
+        7: "पौधों एवं जंतुओं का संरक्षण",
+        8: "कोशिका : संरचना एवं प्रकार्य",
+        9: "जंतुओं में जनन",
+        10: "किशोरावस्था की ओर",
+        11: "बल तथा दाब",
+        12: "घर्षण",
+        13: "ध्वनि",
+        14: "विद्युत धारा के रासायनिक प्रभाव",
+        15: "कुछ प्राकृतिक परिघटनाएँ",
+        16: "प्रकाश",
+        17: "तारे एवं सौर परिवार",
+        18: "वायु तथा जल प्रदूषण",
       };
     } else if (classNumber == 9) {
       return {
@@ -62,12 +61,16 @@ class ScienceQuestionService {
         14: "प्राकृतिक संपदा",
         15: "खाद्य संसाधनों में सुधार",
       };
-    } else {
-      return chapterTitles; // Class 10 (Real 8,000 MCQs across 16 chapters)
+    } else if (classNumber == 10) {
+      return chapterTitles;
     }
+    return const {};
   }
 
-  static List<ScienceMcq> getQuestionsForChapter(int classNumber, int chapterNumber) {
+  static List<ScienceMcq> getQuestionsForChapter(
+    int classNumber,
+    int chapterNumber,
+  ) {
     if (classNumber == 10) {
       return questionsForChapter(chapterNumber); // Real Class 10 question bank
     } else {
@@ -75,7 +78,10 @@ class ScienceQuestionService {
     }
   }
 
-  static List<List<ScienceMcq>> getPracticeSetsForChapter(int classNumber, int chapterNumber) {
+  static List<List<ScienceMcq>> getPracticeSetsForChapter(
+    int classNumber,
+    int chapterNumber,
+  ) {
     final qs = getQuestionsForChapter(classNumber, chapterNumber);
     final sets = <List<ScienceMcq>>[];
     for (int i = 0; i < 10; i++) {
@@ -84,7 +90,10 @@ class ScienceQuestionService {
       if (start < qs.length) {
         sets.add(qs.sublist(start, end));
       } else if (qs.isNotEmpty) {
-        final padded = List<ScienceMcq>.generate(50, (idx) => qs[idx % qs.length]);
+        final padded = List<ScienceMcq>.generate(
+          50,
+          (idx) => qs[idx % qs.length],
+        );
         sets.add(padded);
       }
     }

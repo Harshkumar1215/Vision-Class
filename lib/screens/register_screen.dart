@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_spacing.dart';
 import '../services/auth_service.dart';
@@ -37,12 +39,14 @@ class _RegisterScreenState extends State<RegisterScreen> {
         !_accepted ||
         _selectedClass == null) {
       if (!_accepted) {
-        ScaffoldMessenger.of(context).showSnackBar(
+        showVisionMessage(
+          context,
           const SnackBar(content: Text('Accept the Terms and Privacy Policy.')),
         );
       }
       if (_selectedClass == null) {
-        ScaffoldMessenger.of(context).showSnackBar(
+        showVisionMessage(
+          context,
           const SnackBar(content: Text('Select Class 8, 9, or 10.')),
         );
       }
@@ -59,8 +63,10 @@ class _RegisterScreenState extends State<RegisterScreen> {
       if (mounted) Navigator.popUntil(context, (route) => route.isFirst);
     } catch (error) {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+        showVisionMessage(
+          context,
+          SnackBar(content: Text(readableAuthError(error))),
+        );
       }
     } finally {
       if (mounted) setState(() => _busy = false);

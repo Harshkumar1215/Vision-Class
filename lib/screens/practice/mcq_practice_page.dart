@@ -1,6 +1,9 @@
 import 'dart:async';
 
+import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
+
+import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
 
@@ -185,14 +188,17 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         ? Map<String, dynamic>.from(saved['answers'] as Map)
         : <String, dynamic>{};
     setState(() {
-      for (final entry in savedAnswers.entries) {
-        final answer = entry.value;
-        if (answer is int) _answers[entry.key] = answer;
+      _bookmarks.addAll(bookmarks);
+      if (saved['completed'] == true) return;
+      for (final question in widget.questions) {
+        final answer = savedAnswers[question.id];
+        if (answer is int && answer >= 0 && answer < question.options.length) {
+          _answers[question.id] = answer;
+        }
       }
       _skipped.addAll(
         (saved['skipped'] as List? ?? const []).map((item) => '$item'),
       );
-      _bookmarks.addAll(bookmarks);
       final resumeIndex = saved['resumeIndex'];
       if (resumeIndex is int &&
           resumeIndex >= 0 &&
@@ -202,16 +208,37 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     });
   }
 
-  Future<void> _saveLocalState({bool completed = false}) =>
-      _localStore.savePractice(
+  Future<void> _pendingSave = Future<void>.value();
+  Future<void> _pendingStatistics = Future<void>.value();
+
+  Future<void> _saveLocalState({bool completed = false}) {
+    final answers = Map<String, int>.of(_answers);
+    final skipped = Set<String>.of(_skipped);
+    final index = _currentIndex;
+    final score = _correctCount;
+    final save = _pendingSave.then(
+      (_) => _localStore.savePractice(
         classNumber: widget.classNumber,
         key: _practiceKey,
-        answers: _answers,
-        skipped: _skipped,
-        resumeIndex: _currentIndex,
+        answers: answers,
+        skipped: skipped,
+        resumeIndex: index,
         completed: completed,
-        correctCount: _correctCount,
-      );
+        correctCount: score,
+      ),
+    );
+    _pendingSave = save.catchError((Object error) {
+      if (mounted) {
+        showVisionMessage(
+          context,
+          const SnackBar(
+            content: Text('Practice progress could not be saved.'),
+          ),
+        );
+      }
+    });
+    return completed ? save : _pendingSave;
+  }
 
   @override
   void dispose() {
@@ -227,6 +254,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     if (_answered || _question == null) return;
 
     final question = _question!;
+    unawaited(_playAnswerFeedback());
 
     setState(() {
       _answers[question.id] = index;
@@ -239,16 +267,38 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       index == question.correctIndex,
     );
     unawaited(_saveLocalState());
-    unawaited(
-      _localStore.recordAnswer(
-        classNumber: widget.classNumber,
-        subject: widget.subject,
-        chapter: widget.chapter,
-        correct: index == question.correctIndex,
-      ),
-    );
-    if (index != question.correctIndex) {
-      unawaited(_localStore.recordMistake(widget.classNumber, question.id));
+    _pendingStatistics = _pendingStatistics
+        .then((_) async {
+          await _localStore.recordAnswer(
+            classNumber: widget.classNumber,
+            subject: widget.subject,
+            chapter: widget.chapter,
+            correct: index == question.correctIndex,
+          );
+          if (index != question.correctIndex) {
+            await _localStore.recordMistake(widget.classNumber, question.id);
+          }
+        })
+        .catchError((Object error) {
+          if (mounted) {
+            showVisionMessage(
+              context,
+              const SnackBar(
+                content: Text('Practice statistics could not be saved.'),
+              ),
+            );
+          }
+        });
+  }
+
+  Future<void> _playAnswerFeedback() async {
+    try {
+      final settings = await _localStore.loadSettings();
+      if (settings['sound'] == true)
+        await SystemSound.play(SystemSoundType.click);
+      if (settings['vibration'] == true) await HapticFeedback.selectionClick();
+    } catch (_) {
+      // Feedback is optional and should never interrupt practice.
     }
   }
 
@@ -299,7 +349,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
     if (!_answered && _question != null) {
       _skipped.add(_question!.id);
-      unawaited(_saveLocalState());
     }
 
     _goToQuestion(_currentIndex + 1);
@@ -1335,7 +1384,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   Future<void> _showFinishDialog() async {
-    final finish = await showDialog<bool>(
+    final finish = await showVisionDialog<bool>(
       context: context,
 
       builder: (dialogContext) {
@@ -1395,7 +1444,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
     final result = Map<String, int>.unmodifiable(_answers);
 
-    await _saveLocalState(completed: true);
+    try {
+      await _saveLocalState(completed: true);
+    } catch (_) {
+      return;
+    }
     await _localStore.appendHistory(widget.classNumber, {
       'subject': widget.subject,
       'chapter': widget.chapter,
@@ -1445,7 +1498,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   Future<void> _showExitDialog() async {
-    final exit = await showDialog<bool>(
+    final exit = await showVisionDialog<bool>(
       context: context,
 
       builder: (dialogContext) {

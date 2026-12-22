@@ -1,5 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_database/firebase_database.dart';
+import 'package:flutter/foundation.dart';
+import 'package:google_sign_in/google_sign_in.dart';
 
 class AuthService {
   AuthService({FirebaseAuth? auth, FirebaseDatabase? database})
@@ -41,8 +43,34 @@ class AuthService {
   Future<void> login(String email, String password) =>
       auth.signInWithEmailAndPassword(email: email.trim(), password: password);
 
-  Future<UserCredential> signInWithGoogle() =>
-      auth.signInWithProvider(GoogleAuthProvider());
+  static Future<void>? _googleInitialization;
+
+  Future<UserCredential?> signInWithGoogle() async {
+    if (kIsWeb) return auth.signInWithPopup(GoogleAuthProvider());
+    final google = GoogleSignIn.instance;
+    try {
+      await (_googleInitialization ??= google.initialize());
+    } catch (_) {
+      _googleInitialization = null;
+      rethrow;
+    }
+    try {
+      final account = await google.authenticate();
+      final token = account.authentication.idToken;
+      if (token == null) {
+        throw FirebaseAuthException(
+          code: 'missing-google-token',
+          message: 'Google sign-in could not get an account token.',
+        );
+      }
+      return await auth.signInWithCredential(
+        GoogleAuthProvider.credential(idToken: token),
+      );
+    } on GoogleSignInException catch (error) {
+      if (error.code == GoogleSignInExceptionCode.canceled) return null;
+      rethrow;
+    }
+  }
 
   Future<void> sendPasswordReset(String email) =>
       auth.sendPasswordResetEmail(email: email.trim());
@@ -93,6 +121,9 @@ class AuthService {
 }
 
 String readableAuthError(Object error) {
+  if (error is GoogleSignInException) {
+    return 'Google sign-in could not start. Try again or use email and password.';
+  }
   if (error is! FirebaseAuthException) {
     return 'Something went wrong. Try again.';
   }

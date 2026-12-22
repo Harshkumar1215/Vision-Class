@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_spacing.dart';
 import '../services/realtime_data_service.dart';
@@ -32,7 +34,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
 
   Future<void> _save() async {
     if (_name.text.trim().length < 2 || _selectedClass == null) {
-      ScaffoldMessenger.of(context).showSnackBar(
+      showVisionMessage(
+        context,
         const SnackBar(content: Text('Enter your name and select a class.')),
       );
       return;
@@ -40,7 +43,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
     if (!widget.isOnboarding &&
         _initialClass != null &&
         _selectedClass != _initialClass) {
-      final confirmed = await showDialog<bool>(
+      final confirmed = await showVisionDialog<bool>(
         context: context,
         builder: (dialogContext) => AlertDialog(
           title: const Text('Change academic class?'),
@@ -80,7 +83,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
     } catch (_) {
       if (mounted) {
         setState(() => _saving = false);
-        ScaffoldMessenger.of(context).showSnackBar(
+        showVisionMessage(
+          context,
           const SnackBar(
             content: Text('Profile could not be saved. Try again.'),
           ),

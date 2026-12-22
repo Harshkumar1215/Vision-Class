@@ -26,20 +26,20 @@ class MathQuestionService {
       return {
         1: "परिमेय संख्याएँ",
         2: "एक चर वाले रैखिक समीकरण",
-        3: "ज्यामितीय आकृतियों की समझ",
-        4: "आँकड़ों का प्रबंधन",
-        5: "वर्ग और वर्गमूल",
-        6: "घन और घनमूल",
-        7: "ज्यामितीय आकृतियों की रचना",
+        3: "चतुर्भुजों को समझना",
+        4: "प्रायोगिक ज्यामिति",
+        5: "आँकड़ों का प्रबंधन",
+        6: "वर्ग और वर्गमूल",
+        7: "घन और घनमूल",
         8: "राशियों की तुलना",
         9: "बीजीय व्यंजक एवं सर्वसमिकाएँ",
-        10: "घातांक और घात",
-        11: "समानुपात",
-        12: "ठोस आकारों का चित्रण",
-        13: "क्षेत्रमिति",
-        14: "गुणनखंड",
-        15: "आलेख",
-        16: "संख्याओं की पहेलियाँ",
+        10: "ठोस आकारों का चित्रण",
+        11: "क्षेत्रमिति",
+        12: "घातांक और घात",
+        13: "प्रत्यक्ष एवं प्रतिलोम समानुपात",
+        14: "गुणनखंडन",
+        15: "आलेखों से परिचय",
+        16: "संख्याओं के साथ खेलना",
       };
     } else if (classNumber == 9) {
       return {
@@ -51,20 +51,24 @@ class MathQuestionService {
         6: "रेखाएँ और कोण",
         7: "त्रिभुज",
         8: "चतुर्भुज",
-        9: "वृत्त",
-        10: "हीरोन का सूत्र",
-        11: "पृष्ठीय क्षेत्रफल और आयतन",
-        12: "सांख्यिकी",
-        13: "समांतर चतुर्भुजों और त्रिभुजों के क्षेत्रफल",
-        14: "रचनाएँ",
+        9: "समांतर चतुर्भुजों और त्रिभुजों के क्षेत्रफल",
+        10: "वृत्त",
+        11: "रचनाएँ",
+        12: "हीरोन का सूत्र",
+        13: "पृष्ठीय क्षेत्रफल एवं आयतन",
+        14: "सांख्यिकी",
         15: "प्रायिकता",
       };
-    } else {
-      return chapterTitles; // Class 10 (Real 7,500 MCQs across 15 chapters)
+    } else if (classNumber == 10) {
+      return chapterTitles;
     }
+    return const {};
   }
 
-  static List<MathMcq> getQuestionsForChapter(int classNumber, int chapterNumber) {
+  static List<MathMcq> getQuestionsForChapter(
+    int classNumber,
+    int chapterNumber,
+  ) {
     if (classNumber == 10) {
       return questionsForChapter(chapterNumber); // Real Class 10 question bank
     } else {
@@ -72,7 +76,10 @@ class MathQuestionService {
     }
   }
 
-  static List<List<MathMcq>> getPracticeSetsForChapter(int classNumber, int chapterNumber) {
+  static List<List<MathMcq>> getPracticeSetsForChapter(
+    int classNumber,
+    int chapterNumber,
+  ) {
     final qs = getQuestionsForChapter(classNumber, chapterNumber);
     final sets = <List<MathMcq>>[];
     for (int i = 0; i < 10; i++) {

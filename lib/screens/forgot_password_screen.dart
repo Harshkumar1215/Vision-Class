@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../services/auth_service.dart';
 
 class ForgotPasswordScreen extends StatefulWidget {
@@ -25,14 +27,17 @@ class _ForgotPasswordScreenState extends State<ForgotPasswordScreen> {
     try {
       await _service.sendPasswordReset(_email.text);
       if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
+        showVisionMessage(
+          context,
           const SnackBar(content: Text('Password reset link sent.')),
         );
       }
     } catch (error) {
       if (mounted) {
-        ScaffoldMessenger.of(context)
-            .showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+        showVisionMessage(
+          context,
+          SnackBar(content: Text(readableAuthError(error))),
+        );
       }
     } finally {
       if (mounted) setState(() => _busy = false);

@@ -98,12 +98,14 @@ class LocalLearningStore {
     required int correctCount,
   }) async {
     final progress = await readRecord(classNumber, 'progress');
+    final previous = progress[key];
+    final best = previous is Map ? previous['bestScore'] : null;
     progress[key] = {
       'answers': answers,
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
-      'bestScore': correctCount,
+      'bestScore': best is int && best > correctCount ? best : correctCount,
       'updatedAt': DateTime.now().toUtc().toIso8601String(),
     };
     await writeRecord(classNumber, 'progress', progress);
@@ -179,20 +181,22 @@ class LocalLearningStore {
   Future<Map<String, dynamic>> loadSettings() async {
     final prefs = await SharedPreferences.getInstance();
     final raw = prefs.getString('settings.$_uid');
-    if (raw == null) return defaultSettings;
+    if (raw == null) return {...defaultSettings};
     try {
       return {
         ...defaultSettings,
         ...Map<String, dynamic>.from(jsonDecode(raw) as Map),
       };
     } on FormatException {
-      return defaultSettings;
+      return {...defaultSettings};
     }
   }
 
   Future<void> saveSettings(Map<String, dynamic> values) async {
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString('settings.$_uid', jsonEncode(values));
+    if (!await prefs.setString('settings.$_uid', jsonEncode(values))) {
+      throw StateError('Could not save settings.');
+    }
   }
 
   Future<void> cacheAccountProfile(Map<String, dynamic> profile) async {
@@ -223,6 +227,8 @@ class LocalLearningStore {
   Future<void> clearRecord(int classNumber, String name) async {
     final file = await _file(classNumber, name);
     if (await file.exists()) await file.delete();
+    final backup = File('${file.path}.bak');
+    if (await backup.exists()) await backup.delete();
   }
 
   Future<void> resetLearningData(int classNumber) async {

@@ -13,6 +13,7 @@ import 'screens/register_screen.dart';
 import 'screens/settings_screen.dart';
 import 'screens/teacher_login_screen.dart';
 import 'screens/local_learning_records_screen.dart';
+import 'screens/practice/practice_collections_screen.dart';
 import 'connectivity/mandatory_connectivity_gate.dart';
 
 class VisionClassApp extends StatelessWidget {
@@ -28,8 +29,21 @@ class VisionClassApp extends StatelessWidget {
         theme: VisionTheme.light,
         darkTheme: VisionTheme.dark,
         themeMode: themeMode,
-        builder: (context, child) =>
-            MandatoryConnectivityGate(child: child ?? const SizedBox.shrink()),
+        builder: (context, child) => ValueListenableBuilder<bool>(
+          valueListenable: VisionThemeController.instance.reducedMotion,
+          child: MandatoryConnectivityGate(
+            child: child ?? const SizedBox.shrink(),
+          ),
+          builder: (context, reduced, child) {
+            final media = MediaQuery.of(context);
+            return MediaQuery(
+              data: media.copyWith(
+                disableAnimations: reduced || media.disableAnimations,
+              ),
+              child: child!,
+            );
+          },
+        ),
         home: AuthGate(),
         routes: {
           '/login': (_) => const LoginScreen(),
@@ -41,15 +55,16 @@ class VisionClassApp extends StatelessWidget {
           '/settings': (_) => const SettingsScreen(),
           for (final screen in allScreens)
             screen.route: (_) => BlueprintScreen(spec: screen),
-          '/student/bookmarks': (_) => const LocalLearningRecordsScreen(
+          '/student/subject-sets': (_) =>
+              const PracticeCollectionsScreen(title: 'Subject Practice Sets'),
+          '/student/bookmarks': (_) => const PracticeCollectionsScreen(
             title: 'Bookmarked Questions',
-            recordName: 'bookmarks',
+            record: 'bookmarks',
           ),
-          '/student/incorrect-practice': (_) =>
-              const LocalLearningRecordsScreen(
-                title: 'Mistake Revision',
-                recordName: 'mistakes',
-              ),
+          '/student/incorrect-practice': (_) => const PracticeCollectionsScreen(
+            title: 'Mistake Revision',
+            record: 'mistakes',
+          ),
           '/student/practice-history': (_) => const LocalLearningRecordsScreen(
             title: 'Practice History',
             recordName: 'practice_history',
@@ -62,7 +77,12 @@ class VisionClassApp extends StatelessWidget {
               const LocalLearningRecordsScreen(
                 title: 'Subject Performance',
                 recordName: 'statistics',
+                bySubject: true,
               ),
+          '/student/exam-history': (_) => const LocalLearningRecordsScreen(
+            title: 'Examination History',
+            recordName: 'exam_history',
+          ),
         },
       ),
     );

@@ -4,8 +4,8 @@ class HindiQuestionService {
   const HindiQuestionService._();
 
   static List<Map<String, dynamic>> getChapters(int classNumber) {
-    if (classNumber != 10) return const [];
     return chapterTitles.entries
+        .where((entry) => _canRead(classNumber, entry.key))
         .map(
           (entry) => {
             'chapterNumber': entry.key,
@@ -21,9 +21,14 @@ class HindiQuestionService {
     int classNumber,
     int chapterNumber,
   ) {
-    if (classNumber != 10) return const [];
+    if (!_canRead(classNumber, chapterNumber)) return const [];
     return questionsForChapter(chapterNumber);
   }
+
+  static bool _canRead(int classNumber, int chapterNumber) =>
+      classNumber == 10 ||
+      ((classNumber == 8 || classNumber == 9) &&
+          chapterSections[chapterNumber] == 'व्याकरण');
 
   static List<List<HindiMcq>> getPracticeSetsForChapter(
     int classNumber,

@@ -70,7 +70,7 @@ class SubjectDetailRouter extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Open Mathematics (7,500 MCQs)',
+                        'Open Mathematics',
                         style: TextStyle(fontWeight: FontWeight.bold),
                       ),
                       Text(
@@ -111,7 +111,7 @@ class SubjectDetailRouter extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        'Open Science (8,000 MCQs)',
+                        'Open Science',
                         style: TextStyle(fontWeight: FontWeight.bold),
                       ),
                       Text(

@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../services/auth_service.dart';
 import 'vision_auth_gui.dart';
 
@@ -39,7 +41,8 @@ class _LoginScreenState extends State<LoginScreen> {
         final password = _password.text;
 
         if (email.isEmpty || !email.contains('@')) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(
               content: Text('Please enter a valid email address.'),
             ),
@@ -47,7 +50,8 @@ class _LoginScreenState extends State<LoginScreen> {
           return;
         }
         if (password.isEmpty) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(content: Text('Please enter your password.')),
           );
           return;
@@ -57,9 +61,10 @@ class _LoginScreenState extends State<LoginScreen> {
           await _service.login(email, password);
         } catch (error) {
           if (mounted) {
-            ScaffoldMessenger.of(
+            showVisionMessage(
               context,
-            ).showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+              SnackBar(content: Text(readableAuthError(error))),
+            );
           }
         }
       },
@@ -68,9 +73,10 @@ class _LoginScreenState extends State<LoginScreen> {
           await _service.signInWithGoogle();
         } catch (error) {
           if (mounted) {
-            ScaffoldMessenger.of(
+            showVisionMessage(
               context,
-            ).showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+              SnackBar(content: Text(readableAuthError(error))),
+            );
           }
         }
       },
@@ -79,14 +85,16 @@ class _LoginScreenState extends State<LoginScreen> {
         final password = _password.text;
 
         if (_name.text.trim().length < 2) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(content: Text('Please enter your full name.')),
           );
           return;
         }
 
         if (email.isEmpty || !email.contains('@')) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(
               content: Text('Please enter a valid email address.'),
             ),
@@ -94,7 +102,8 @@ class _LoginScreenState extends State<LoginScreen> {
           return;
         }
         if (password.isEmpty || password.length < 6) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(
               content: Text('Password must be at least 6 characters.'),
             ),
@@ -102,7 +111,8 @@ class _LoginScreenState extends State<LoginScreen> {
           return;
         }
         if (_confirm.text != password) {
-          ScaffoldMessenger.of(context).showSnackBar(
+          showVisionMessage(
+            context,
             const SnackBar(content: Text('Passwords do not match.')),
           );
           return;
@@ -117,9 +127,10 @@ class _LoginScreenState extends State<LoginScreen> {
           );
         } catch (error) {
           if (mounted) {
-            ScaffoldMessenger.of(
+            showVisionMessage(
               context,
-            ).showSnackBar(SnackBar(content: Text(readableAuthError(error))));
+              SnackBar(content: Text(readableAuthError(error))),
+            );
           }
         }
       },
