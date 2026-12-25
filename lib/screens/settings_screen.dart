@@ -280,7 +280,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ),
                 const SizedBox(height: VisionSpacing.section),
-                SettingsNativeAd(
+                InlineNativeAd(
                   key: const ValueKey('application-settings-native-ad'),
                   adUnitId: AdMobConfiguration
                       .activeApplicationSettingsNativeAdUnitId,

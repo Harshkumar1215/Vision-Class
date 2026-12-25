@@ -26,7 +26,7 @@ class SettingsAdPlacements extends StatelessWidget {
         adUnitId: bannerAdUnitId,
       ),
       SizedBox(height: VisionSpacing.section),
-      SettingsNativeAd(
+      InlineNativeAd(
         key: ValueKey('settings-native-ad'),
         adUnitId: nativeAdUnitId,
       ),
@@ -170,16 +170,21 @@ class _InlineBannerAdState extends State<InlineBannerAd> {
   }
 }
 
-class SettingsNativeAd extends StatefulWidget {
-  const SettingsNativeAd({super.key, required this.adUnitId});
+class InlineNativeAd extends StatefulWidget {
+  const InlineNativeAd({
+    super.key,
+    required this.adUnitId,
+    this.margin = EdgeInsets.zero,
+  });
 
   final String adUnitId;
+  final EdgeInsets margin;
 
   @override
-  State<SettingsNativeAd> createState() => _SettingsNativeAdState();
+  State<InlineNativeAd> createState() => _InlineNativeAdState();
 }
 
-class _SettingsNativeAdState extends State<SettingsNativeAd> {
+class _InlineNativeAdState extends State<InlineNativeAd> {
   NativeAd? _nativeAd;
   bool _loaded = false;
   int _loadGeneration = 0;
@@ -233,7 +238,7 @@ class _SettingsNativeAdState extends State<SettingsNativeAd> {
           });
         },
         onAdFailedToLoad: (failedAd, error) {
-          debugPrint('Settings native ad failed to load: $error');
+          debugPrint('Native ad failed to load: $error');
           unawaited(failedAd.dispose());
           if (mounted && generation == _loadGeneration) {
             setState(() {
@@ -248,7 +253,7 @@ class _SettingsNativeAdState extends State<SettingsNativeAd> {
     try {
       await ad.load();
     } catch (error) {
-      debugPrint('Settings native ad request failed: $error');
+      debugPrint('Native ad request failed: $error');
       await ad.dispose();
       if (mounted && generation == _loadGeneration) {
         setState(() {
@@ -272,16 +277,19 @@ class _SettingsNativeAdState extends State<SettingsNativeAd> {
     final ad = _nativeAd;
     if (!_loaded || ad == null) return const SizedBox.shrink();
 
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        _AdvertisementLabel(),
-        SizedBox(
-          width: double.infinity,
-          height: 120,
-          child: AdWidget(ad: ad),
-        ),
-      ],
+    return Padding(
+      padding: widget.margin,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          _AdvertisementLabel(),
+          SizedBox(
+            width: double.infinity,
+            height: 120,
+            child: AdWidget(ad: ad),
+          ),
+        ],
+      ),
     );
   }
 }
