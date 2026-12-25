@@ -32,11 +32,29 @@ class _SplashScreenState extends State<SplashScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final textColor = dark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
+    final secondaryText = dark
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+
+    return Scaffold(
     body: Container(
       width: double.infinity,
       height: double.infinity,
-      decoration: const BoxDecoration(gradient: VisionColors.premiumGradient),
+      decoration: BoxDecoration(
+        gradient: dark
+            ? const LinearGradient(
+                colors: [
+                  VisionColors.darkSecondarySurface,
+                  VisionColors.darkBackground,
+                ],
+              )
+            : VisionColors.premiumGradient,
+      ),
       child: SafeArea(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
@@ -47,14 +65,14 @@ class _SplashScreenState extends State<SplashScreen> {
               errorBuilder: (context, error, stackTrace) => const Icon(
                 Icons.school_outlined,
                 size: 96,
-                color: VisionColors.white,
+                color: textColor,
               ),
             ),
             const SizedBox(height: VisionSpacing.item),
             const Text(
               'Vision Class',
               style: TextStyle(
-                color: VisionColors.white,
+                color: textColor,
                 fontSize: 30,
                 fontWeight: FontWeight.bold,
               ),
@@ -63,7 +81,7 @@ class _SplashScreenState extends State<SplashScreen> {
             const Text(
               'पढ़ें • अभ्यास करें • सफलता पाएं',
               style: TextStyle(
-                color: VisionColors.white,
+                color: secondaryText,
                 fontSize: 16,
                 fontWeight: FontWeight.w600,
               ),
@@ -72,7 +90,7 @@ class _SplashScreenState extends State<SplashScreen> {
             const Text(
               'बिहार बोर्ड • कक्षा 10वीं',
               style: TextStyle(
-                color: VisionColors.goldenYellow,
+                color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
                 fontSize: 14,
                 fontWeight: FontWeight.w600,
               ),
@@ -83,7 +101,7 @@ class _SplashScreenState extends State<SplashScreen> {
               height: 28,
               child: CircularProgressIndicator(
                 strokeWidth: 3,
-                color: VisionColors.goldenYellow,
+                color: dark ? VisionColors.darkPrimary : VisionColors.oceanBlue,
               ),
             ),
           ],
@@ -91,4 +109,5 @@ class _SplashScreenState extends State<SplashScreen> {
       ),
     ),
   );
+  }
 }
