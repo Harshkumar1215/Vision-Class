@@ -1404,7 +1404,9 @@ class _BrandFooter extends StatelessWidget {
                     fontSize: 10,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1,
-                    color: isDark ? const Color(0xFFDCE8F7) : GlassColors.navy,
+                    color:                     isDark
+                        ? VisionColors.darkSecondaryText
+                        : GlassColors.navy,
                   ),
                 ),
               ),
@@ -1475,7 +1477,7 @@ class GlassBottomNavigation extends StatelessWidget {
         id: 'home',
         label: 'Home',
         icon: Icons.home_outlined,
-        activeIcon: Icons.home_rounded,
+        activeIcon: Icons.home_outlined,
       ),
 
       if (isSubjectsVisible)
@@ -1483,7 +1485,7 @@ class GlassBottomNavigation extends StatelessWidget {
           id: 'subjects',
           label: 'Subjects',
           icon: Icons.grid_view_outlined,
-          activeIcon: Icons.grid_view_rounded,
+          activeIcon: Icons.grid_view_outlined,
         ),
 
       if (isTestVisible)
@@ -1491,14 +1493,14 @@ class GlassBottomNavigation extends StatelessWidget {
           id: 'exam',
           label: 'Exam',
           icon: Icons.assignment_outlined,
-          activeIcon: Icons.assignment_rounded,
+          activeIcon: Icons.assignment_outlined,
         ),
 
       const _VisionNavItem(
         id: 'settings',
         label: 'Settings',
         icon: Icons.settings_outlined,
-        activeIcon: Icons.settings_rounded,
+        activeIcon: Icons.settings_outlined,
       ),
     ];
 
@@ -1515,8 +1517,8 @@ class GlassBottomNavigation extends StatelessWidget {
 
             final color = isActive
                 ? isDark
-                      ? GlassColors.gold
-                      : GlassColors.navy
+                      ? VisionColors.darkPrimary
+                      : GlassColors.blue
                 : isDark
                 ? GlassColors.darkText
                 : GlassColors.lightText;
@@ -1542,18 +1544,10 @@ class GlassBottomNavigation extends StatelessWidget {
                           ),
                           decoration: BoxDecoration(
                             borderRadius: BorderRadius.circular(13),
-                            gradient: isActive
-                                ? LinearGradient(
-                                    colors: isDark
-                                        ? const [
-                                            Color(0xFF345675),
-                                            Color(0xFF24435F),
-                                          ]
-                                        : const [
-                                            Color(0xFFE8F1FF),
-                                            Color(0xFFD4E4F8),
-                                          ],
-                                  )
+                            color: isActive
+                                ? isDark
+                                      ? VisionColors.darkSelectedOption
+                                      : VisionColors.softBlue
                                 : null,
                           ),
                           child: Icon(
@@ -1570,7 +1564,7 @@ class GlassBottomNavigation extends StatelessWidget {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            fontSize: 10,
+                            fontSize: 12,
                             fontWeight: isActive
                                 ? FontWeight.w700
                                 : FontWeight.w500,
