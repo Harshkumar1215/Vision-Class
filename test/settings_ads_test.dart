@@ -23,9 +23,7 @@ void main() {
             displayName: 'Student',
             initialIndex: 3,
           ),
-          routes: {
-            '/settings': (_) => const SettingsScreen(),
-          },
+          routes: {'/settings': (_) => const SettingsScreen()},
         ),
       );
       await tester.pumpAndSettle();
