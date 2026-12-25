@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../design_system/vision_colors.dart';
+import '../../design_system/vision_spacing.dart';
 
 class QuizQuestionResult {
   const QuizQuestionResult({
@@ -365,7 +366,9 @@ class QuizResultScreen extends StatelessWidget {
               style: FilledButton.styleFrom(
                 minimumSize: const Size.fromHeight(52),
                 backgroundColor: scoreColor,
-                foregroundColor: Colors.white,
+                foregroundColor: isDark
+                    ? VisionColors.darkBackground
+                    : VisionColors.white,
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(16),
                 ),
@@ -376,7 +379,12 @@ class QuizResultScreen extends StatelessWidget {
               color: card,
               child: Row(
                 children: [
-                  const Icon(Icons.check_circle, color: Color(0xFF16A34A)),
+                  Icon(
+                    Icons.check_circle,
+                    color: isDark
+                        ? VisionColors.darkSuccess
+                        : VisionColors.success,
+                  ),
                   const SizedBox(width: 10),
                   Expanded(
                     child: Text(
@@ -427,15 +435,15 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
     final isHindi = Localizations.localeOf(context).languageCode == 'hi';
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final background = isDark
-        ? const Color(0xFF0B1120)
-        : const Color(0xFFF2F5FC);
-    final card = isDark ? const Color(0xFF151E30) : Colors.white;
+        ? VisionColors.darkBackground
+        : VisionColors.appBackground;
+    final card = isDark ? VisionColors.darkCard : VisionColors.cardBackground;
     final textColor = isDark
-        ? const Color(0xFFF8FAFC)
-        : const Color(0xFF172344);
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
     final secondary = isDark
-        ? const Color(0xFF94A3B8)
-        : const Color(0xFF64748B);
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
     final question = _current;
 
     return Scaffold(
@@ -485,7 +493,7 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                                 ? Icons.bookmark_rounded
                                 : Icons.bookmark_border_rounded,
                             color: question.bookmarked
-                                ? const Color(0xFF7C3AED)
+                                ? VisionColors.purple
                                 : secondary,
                           ),
                         ],
@@ -509,11 +517,11 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                   optionIndex: question.selectedIndex,
                   options: question.options,
                   background: isDark
-                      ? const Color(0xFF482934)
-                      : const Color(0xFFFDE8EC),
+                      ? VisionColors.darkErrorSurface
+                      : VisionColors.softError,
                   foreground: isDark
-                      ? const Color(0xFFFDA4AF)
-                      : const Color(0xFFB91C1C),
+                      ? VisionColors.darkError
+                      : VisionColors.error,
                   icon: Icons.cancel_rounded,
                   missingText: isHindi
                       ? 'उत्तर उपलब्ध नहीं है।'
@@ -525,11 +533,11 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                   optionIndex: question.correctIndex,
                   options: question.options,
                   background: isDark
-                      ? const Color(0xFF163B2A)
-                      : const Color(0xFFDCFCE7),
+                      ? VisionColors.darkSelectedOption
+                      : VisionColors.softMint,
                   foreground: isDark
-                      ? const Color(0xFF86EFAC)
-                      : const Color(0xFF15803D),
+                      ? VisionColors.darkSuccess
+                      : VisionColors.success,
                   icon: Icons.check_circle_rounded,
                   missingText: isHindi
                       ? 'सही उत्तर उपलब्ध नहीं है।'
@@ -716,9 +724,9 @@ class _ResultMetric extends StatelessWidget {
             title,
             style: TextStyle(
               color: Theme.of(context).brightness == Brightness.dark
-                  ? const Color(0xFF94A3B8)
-                  : const Color(0xFF64748B),
-              fontSize: 12,
+                  ? VisionColors.darkSecondaryText
+                  : VisionColors.secondaryText,
+              fontSize: 13,
             ),
           ),
         ],
@@ -739,17 +747,17 @@ class _ResultCard extends StatelessWidget {
     padding: const EdgeInsets.all(15),
     decoration: BoxDecoration(
       color: color,
-      borderRadius: BorderRadius.circular(17),
+      borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
       border: Border.all(
         color: Theme.of(context).brightness == Brightness.dark
-            ? const Color(0xFF263247)
-            : const Color(0xFFE2E8F0),
+            ? VisionColors.darkBorder
+            : VisionColors.cardBorder,
       ),
       boxShadow: [
         BoxShadow(
-          color: Colors.black.withValues(alpha: 0.035),
-          blurRadius: 12,
-          offset: const Offset(0, 4),
+          color: Colors.black.withValues(alpha: 0.025),
+          blurRadius: 8,
+          offset: const Offset(0, 2),
         ),
       ],
     ),
