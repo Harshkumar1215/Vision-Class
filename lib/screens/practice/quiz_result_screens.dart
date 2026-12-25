@@ -288,6 +288,12 @@ class QuizResultScreen extends StatelessWidget {
                 background: card,
               ),
               _ResultMetric(
+                title: isHindi ? 'प्रयास किए' : 'Attempted',
+                value: result.attemptedQuestions,
+                color: scoreColor,
+                background: card,
+              ),
+              _ResultMetric(
                 title: isHindi ? 'कुल प्रश्न' : 'Total Questions',
                 value: result.totalQuestions,
                 color: scoreColor,
@@ -300,6 +306,11 @@ class QuizResultScreen extends StatelessWidget {
             color: card,
             child: Column(
               children: [
+                _ResultLine(
+                  label: isHindi ? 'अंतिम अंक' : 'Final Score',
+                  value: '${result.finalScore}/${result.totalQuestions}',
+                  textColor: primaryText,
+                ),
                 _ResultLine(
                   label: isHindi ? 'सटीकता' : 'Accuracy',
                   value: '${result.accuracyPercentage.toStringAsFixed(1)}%',
