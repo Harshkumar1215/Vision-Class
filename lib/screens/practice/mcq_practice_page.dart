@@ -115,7 +115,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   final Random _random = Random();
   final ScrollController _scrollController = ScrollController();
   final LocalLearningStore _localStore = LocalLearningStore();
-  final DateTime _sessionStartedAt = DateTime.now();
+  DateTime _sessionStartedAt = DateTime.now();
   late final Future<void> _restoreFuture;
   bool _quizCompleted = false;
   bool _didNavigateQuestion = false;
@@ -208,6 +208,19 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       saved = await _localStore.loadPractice(widget.classNumber, _practiceKey);
       bookmarks = await _localStore.loadBookmarks(widget.classNumber);
     } catch (_) {
+      if (mounted) {
+        final isHindi = Localizations.localeOf(context).languageCode == 'hi';
+        showVisionMessage(
+          context,
+          SnackBar(
+            content: Text(
+              isHindi
+                  ? 'पिछली प्रगति वापस नहीं लाई जा सकी। आप टेस्ट जारी रख सकते हैं।'
+                  : 'Saved progress could not be restored. You can continue the test.',
+            ),
+          ),
+        );
+      }
       return;
     }
     if (!mounted) return;
@@ -220,6 +233,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     final savedHintedIds = (saved['hintedQuestionIds'] as List? ?? const [])
         .whereType<String>()
         .toSet();
+    final savedStartedAt = saved['startedAt'];
+    final restoredStartedAt = savedStartedAt is String
+        ? DateTime.tryParse(savedStartedAt)
+        : null;
     final restoredEliminated = <String, Set<int>>{};
     for (final question in widget.questions) {
       if (question.options.length != 4 ||
@@ -245,6 +262,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
     setState(() {
       _bookmarks.addAll(bookmarks);
+      if (restoredStartedAt != null) {
+        _sessionStartedAt = restoredStartedAt;
+      }
       if (saved['completed'] == true) {
         return;
       }
@@ -260,6 +280,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             answer >= 0 &&
             answer < question.options.length) {
           _answers[question.id] = answer;
+        }
+      }
+      for (final entry in _eliminatedOptionIndices.entries) {
+        if (entry.value.contains(_answers[entry.key])) {
+          _answers.remove(entry.key);
         }
       }
       _skipped.addAll(
@@ -279,7 +304,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   Future<void> _saveLocalState({
     bool completed = false,
-    Map<String, dynamic>? submission,
     Map<String, dynamic>? submission,
   }) {
     final save = _pendingSave.then((_) async {
@@ -302,7 +326,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         hintedQuestionIds: hintedQuestionIds,
         eliminatedOptionIndices: eliminatedOptionIndices,
         submission: submission,
-        submission: submission,
+        startedAt: _sessionStartedAt,
       );
     });
     _pendingSave = save.catchError((Object error) {

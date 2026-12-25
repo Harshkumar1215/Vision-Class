@@ -92,6 +92,7 @@ class LocalLearningStore {
     required int resumeIndex,
     required bool completed,
     required int correctCount,
+    required DateTime startedAt,
     Set<String> hintedQuestionIds = const {},
     Map<String, List<int>> eliminatedOptionIndices = const {},
     Map<String, dynamic>? submission,
@@ -104,6 +105,7 @@ class LocalLearningStore {
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
+      'startedAt': startedAt.toUtc().toIso8601String(),
       'hintedQuestionIds': hintedQuestionIds.toList(),
       'eliminatedOptionIndices': eliminatedOptionIndices,
       if (completed)
