@@ -99,7 +99,7 @@ void main() {
 
     await tester.tap(find.text('Finish Review'));
     await tester.pumpAndSettle();
-    expect(find.text('Test Completed'), findsOneWidget);
+    expect(find.text('Test Result'), findsOneWidget);
   });
 }
 
