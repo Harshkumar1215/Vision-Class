@@ -418,7 +418,7 @@ class _MemoryLearningStore extends LocalLearningStore {
       'hintedQuestionIds': hintedQuestionIds.toList(),
       'eliminatedOptionIndices': eliminatedOptionIndices,
       'startedAt': startedAt.toUtc().toIso8601String(),
-      if (submission != null) 'submission': submission,
+      if (submission case final submissionValue?) 'submission': submissionValue,
     };
   }
 

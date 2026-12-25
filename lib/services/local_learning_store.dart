@@ -112,7 +112,7 @@ class LocalLearningStore {
         'bestScore': best is int && best > correctCount ? best : correctCount
       else if (best is int)
         'bestScore': best,
-      if (submission != null) 'submission': submission,
+      if (submission case final submissionValue?) 'submission': submissionValue,
       'updatedAt': DateTime.now().toUtc().toIso8601String(),
     };
     await writeRecord(classNumber, 'progress', progress);
