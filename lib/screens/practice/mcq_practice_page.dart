@@ -357,7 +357,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   void _selectAnswer(int index) {
-    if (_quizCompleted || _question == null || _eliminatedOptions.contains(index)) {
+    if (_quizCompleted ||
+        _question == null ||
+        _eliminatedOptions.contains(index)) {
       return;
     }
 
@@ -723,13 +725,12 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                     child: FilledButton.icon(
                       onPressed: _nextQuestion,
                       icon: Icon(
-                        _isLast
-                            ? Icons.upload_rounded
-                            : Icons.chevron_right,
+                        _isLast ? Icons.upload_rounded : Icons.chevron_right,
                       ),
                       label: Text(
                         _isLast
-                            ? Localizations.localeOf(context).languageCode == 'hi'
+                            ? Localizations.localeOf(context).languageCode ==
+                                      'hi'
                                   ? 'टेस्ट जमा करें'
                                   : 'Submit Test'
                             : 'Next',
@@ -1389,9 +1390,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   runSpacing: 10,
                   children: [
                     _legend(
-                      _dark
-                          ? const Color(0xFF1D3260)
-                          : const Color(0xFFDCE6FF),
+                      _dark ? const Color(0xFF1D3260) : const Color(0xFFDCE6FF),
                       'Attempted',
                     ),
                     _legend(MCQColors.blue, 'Current'),
@@ -1547,9 +1546,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               ? widget.questions[index].correctIndex
               : null,
           explanation: widget.questions[index].explanation,
-          hintUsed: _hintedQuestionIds.contains(
-            widget.questions[index].id,
-          ),
+          hintUsed: _hintedQuestionIds.contains(widget.questions[index].id),
           bookmarked: _bookmarks.contains(widget.questions[index].id),
         ),
     ];
@@ -1589,15 +1586,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             correct: correct,
           );
           if (!correct) {
-            await _localStore.recordMistake(
-              widget.classNumber,
-              question.id,
-            );
+            await _localStore.recordMistake(widget.classNumber, question.id);
           }
         }
       } catch (error) {
-        persistenceWarning =
-            isHindi
+        persistenceWarning = isHindi
             ? 'कुछ अभ्यास आँकड़े सेव नहीं हो सके।'
             : 'Some practice statistics could not be saved.';
       }
@@ -1609,8 +1602,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         ...attempt.toJson(),
       });
     } catch (error) {
-      persistenceWarning ??=
-          isHindi
+      persistenceWarning ??= isHindi
           ? 'टेस्ट का इतिहास सेव नहीं हो सका।'
           : 'The test history could not be saved.';
     }
