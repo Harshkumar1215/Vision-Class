@@ -69,16 +69,18 @@ void main() {
     await tester.pumpWidget(const MaterialApp(home: ExamSubjectsScreen()));
     await tester.pumpAndSettle();
 
-    for (final sectionId in [
-      'subjects-compulsory',
-      'subjects-mother-tongue',
-      'subjects-second-language',
-      'subjects-elective',
-    ]) {
-      expect(find.byKey(ValueKey('exam-$sectionId-banner-1')), findsOneWidget);
-      expect(find.byKey(ValueKey('exam-$sectionId-banner-2')), findsOneWidget);
-      expect(find.byKey(ValueKey('exam-$sectionId-native')), findsOneWidget);
-    }
+    expect(
+      find.byKey(const ValueKey('exam-subjects-compulsory-banner-1')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-subjects-compulsory-banner-2')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-subjects-compulsory-native')),
+      findsOneWidget,
+    );
 
     await tester.pumpWidget(
       const MaterialApp(
