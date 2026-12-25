@@ -49,6 +49,58 @@ void main() {
     });
   });
 
+  testWidgets('question palette shows attempt stats and banner ad', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Mathematics',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 1,
+          questions: [
+            MCQQuestion(
+              id: 'palette-q1',
+              question: 'Palette question?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 0,
+              explanation: '',
+            ),
+            MCQQuestion(
+              id: 'palette-q2',
+              question: 'Another palette question?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 1,
+              explanation: '',
+            ),
+          ],
+          initialAnswers: const {'palette-q1': 2},
+          localStore: _MemoryLearningStore(),
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+
+    await tester.tap(find.byTooltip('Question palette'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Correct'), findsNothing);
+    expect(find.text('Wrong'), findsNothing);
+    expect(find.text('Attempt'), findsOneWidget);
+    expect(find.text('Remaining'), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('mcq-question-palette-banner')),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('50:50 removes two wrong options and persists per question', (
     tester,
   ) async {
