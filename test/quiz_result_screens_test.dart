@@ -130,8 +130,10 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      await tester.ensureVisible(
+      await tester.scrollUntilVisible(
         find.byKey(const ValueKey('quiz-result-action-banner')),
+        300,
+        scrollable: find.byType(Scrollable).first,
       );
       await tester.pumpAndSettle();
 
