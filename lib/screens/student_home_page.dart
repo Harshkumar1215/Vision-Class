@@ -304,9 +304,9 @@ class _StudentHomePageState extends State<StudentHomePage> {
                   decoration: const BoxDecoration(
                     gradient: LinearGradient(
                       colors: [
-                        Color(0xFFFFEBA0),
+                        VisionColors.softCream,
                         GlassColors.gold,
-                        Color(0xFFFFEBA0),
+                        VisionColors.softCream,
                       ],
                     ),
                   ),
@@ -378,7 +378,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
               Text(
                 'स्वागत है',
                 style: TextStyle(
-                  fontSize: 10,
+                  fontSize: 12,
                   fontWeight: FontWeight.w600,
                   letterSpacing: 1.5,
                   color: isDark ? GlassColors.darkText : GlassColors.lightText,
@@ -392,7 +392,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  fontSize: 23,
+                  fontSize: 24,
                   fontWeight: FontWeight.w800,
                   color: isDark ? Colors.white : GlassColors.navy,
                 ),
@@ -403,7 +403,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
               Text(
                 'Bihar Board',
                 style: TextStyle(
-                  fontSize: 12,
+                  fontSize: 14,
                   color: isDark ? GlassColors.darkText : GlassColors.lightText,
                 ),
               ),
@@ -453,7 +453,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
                               height: 1.25,
-                              fontSize: 13,
+                              fontSize: 16,
                               fontWeight: FontWeight.w700,
                               color: isDark ? Colors.white : GlassColors.navy,
                             ),
@@ -468,7 +468,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                         '— ${quote.$2}',
                         textAlign: TextAlign.right,
                         style: TextStyle(
-                          fontSize: 10,
+                          fontSize: 13,
                           fontWeight: FontWeight.w600,
                           color: isDark
                               ? GlassColors.darkText
@@ -514,13 +514,15 @@ class _StudentHomePageState extends State<StudentHomePage> {
         subtitle: 'हर दिन 20 प्रश्न',
         icon: Icons.bolt_rounded,
         color: GlassColors.gold,
+        surfaceColor: VisionColors.softCream,
         route: '/student/daily-challenge',
       ),
       (
         title: 'गलत प्रश्न',
         subtitle: 'स्मार्ट संशोधन',
         icon: Icons.replay_circle_filled_rounded,
-        color: const Color(0xFFE60000),
+        color: VisionColors.sageGreen,
+        surfaceColor: VisionColors.softMint,
         route: '/student/incorrect-practice',
       ),
     ];
@@ -542,6 +544,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
             return _GlassContainer(
               isDark: isDark,
               radius: 16,
+              surfaceColor: action.surfaceColor,
               padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
               child: InkWell(
                 onTap: () => Navigator.pushNamed(context, action.route),
