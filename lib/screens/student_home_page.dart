@@ -513,23 +513,22 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
     return LayoutBuilder(
       builder: (context, constraints) {
-        final twoLine = constraints.maxWidth < 420;
         return GridView.builder(
           shrinkWrap: true,
           physics: const NeverScrollableScrollPhysics(),
           itemCount: actions.length,
-          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: twoLine ? 2 : 3,
-            mainAxisSpacing: 10,
-            crossAxisSpacing: 10,
-            mainAxisExtent: twoLine ? 106 : 88,
+          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: 2,
+            mainAxisSpacing: 12,
+            crossAxisSpacing: 12,
+            mainAxisExtent: 112,
           ),
           itemBuilder: (context, index) {
             final action = actions[index];
             return _GlassContainer(
               isDark: isDark,
               radius: 16,
-              padding: const EdgeInsets.all(10),
+              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 12),
               child: InkWell(
                 onTap: () => Navigator.pushNamed(context, action.route),
                 borderRadius: BorderRadius.circular(16),
