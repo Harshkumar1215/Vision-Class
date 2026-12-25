@@ -1407,14 +1407,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
                 Row(
                   children: [
-                    _buildStat('Correct', _correctCount, MCQColors.green),
-
+                    _buildStat('Attempt', _answers.length, MCQColors.blue),
                     const SizedBox(width: 8),
-
-                    _buildStat('Wrong', _wrongCount, MCQColors.red),
-
-                    const SizedBox(width: 8),
-
                     _buildStat(
                       'Remaining',
                       widget.questions.length - _answers.length,
@@ -1424,6 +1418,12 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 ),
 
                 const SizedBox(height: 18),
+
+                InlineBannerAd(
+                  key: const ValueKey('mcq-question-palette-banner'),
+                  adUnitId: AdMobConfiguration.activeMcqHintBannerAdUnitId,
+                  margin: const EdgeInsets.only(bottom: 12),
+                ),
 
                 Flexible(
                   child: GridView.builder(
