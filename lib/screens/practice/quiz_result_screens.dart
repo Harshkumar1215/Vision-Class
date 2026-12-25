@@ -1,5 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../design_system/vision_colors.dart';
+
 class QuizQuestionResult {
   const QuizQuestionResult({
     required this.questionId,
@@ -143,16 +145,18 @@ class QuizResultScreen extends StatelessWidget {
     final isHindi = Localizations.localeOf(context).languageCode == 'hi';
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final background = isDark
-        ? const Color(0xFF0B1120)
-        : const Color(0xFFF2F5FC);
-    final card = isDark ? const Color(0xFF151E30) : Colors.white;
+        ? VisionColors.darkBackground
+        : VisionColors.appBackground;
+    final card = isDark ? VisionColors.darkCard : VisionColors.cardBackground;
     final primaryText = isDark
-        ? const Color(0xFFF8FAFC)
-        : const Color(0xFF172344);
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
     final secondaryText = isDark
-        ? const Color(0xFF94A3B8)
-        : const Color(0xFF64748B);
-    final scoreColor = const Color(0xFF3459CE);
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+    final scoreColor = isDark
+        ? VisionColors.darkPrimary
+        : VisionColors.oceanBlue;
 
     return Scaffold(
       backgroundColor: background,
@@ -167,25 +171,35 @@ class QuizResultScreen extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(20),
             decoration: BoxDecoration(
-              gradient: const LinearGradient(
-                colors: [Color(0xFF14265C), Color(0xFF2547D9)],
+              gradient: LinearGradient(
+                colors: isDark
+                    ? const [
+                        VisionColors.darkSecondarySurface,
+                        VisionColors.darkCard,
+                      ]
+                    : const [VisionColors.softMint, VisionColors.softBlue],
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
               ),
               borderRadius: BorderRadius.circular(22),
+              border: Border.all(
+                color: isDark
+                    ? VisionColors.darkBorder
+                    : VisionColors.cardBorder,
+              ),
             ),
             child: Column(
               children: [
                 const Icon(
                   Icons.emoji_events_rounded,
                   size: 42,
-                  color: Color(0xFFFFC857),
+                  color: VisionColors.warmGold,
                 ),
                 const SizedBox(height: 8),
                 Text(
                   isHindi ? 'टेस्ट पूरा हुआ' : 'Test Completed',
-                  style: const TextStyle(
-                    color: Colors.white,
+                  style: TextStyle(
+                    color: primaryText,
                     fontSize: 22,
                     fontWeight: FontWeight.w800,
                   ),
@@ -195,7 +209,7 @@ class QuizResultScreen extends StatelessWidget {
                   '${result.subject} · ${result.testName}',
                   textAlign: TextAlign.center,
                   style: TextStyle(
-                    color: Colors.white.withValues(alpha: 0.8),
+                    color: secondaryText,
                     fontSize: 13,
                   ),
                 ),
@@ -223,7 +237,7 @@ class QuizResultScreen extends StatelessWidget {
                               alpha: 0.18,
                             ),
                             valueColor: const AlwaysStoppedAnimation(
-                              Color(0xFFFFC857),
+                              VisionColors.warmGold,
                             ),
                           ),
                         ),
@@ -233,8 +247,8 @@ class QuizResultScreen extends StatelessWidget {
                         children: [
                           Text(
                             '${result.scorePercentage.toStringAsFixed(0)}%',
-                            style: const TextStyle(
-                              color: Colors.white,
+                            style: TextStyle(
+                              color: primaryText,
                               fontSize: 30,
                               fontWeight: FontWeight.w800,
                             ),
@@ -242,7 +256,7 @@ class QuizResultScreen extends StatelessWidget {
                           Text(
                             '${result.finalScore}/${result.totalQuestions}',
                             style: TextStyle(
-                              color: Colors.white.withValues(alpha: 0.8),
+                              color: secondaryText,
                               fontSize: 13,
                             ),
                           ),
@@ -272,13 +286,13 @@ class QuizResultScreen extends StatelessWidget {
               _ResultMetric(
                 title: isHindi ? 'सही' : 'Correct',
                 value: result.correctAnswers,
-                color: const Color(0xFF16A34A),
+                color: isDark ? VisionColors.darkSuccess : VisionColors.success,
                 background: card,
               ),
               _ResultMetric(
                 title: isHindi ? 'गलत' : 'Incorrect',
                 value: result.incorrectAnswers,
-                color: const Color(0xFFDC2626),
+                color: isDark ? VisionColors.darkError : VisionColors.error,
                 background: card,
               ),
               _ResultMetric(
