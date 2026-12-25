@@ -205,7 +205,7 @@ void main() {
               explanation: 'Explanation.',
             ),
           ],
-          initialAnswers: const {'answered-question': 1},
+          initialAnswers: const {'answered-question': 0},
           localStore: store,
         ),
       ),
@@ -221,13 +221,10 @@ void main() {
     expect(find.text('Hint Used'), findsOneWidget);
     expect(find.text('Explanation.'), findsNothing);
     expect(
-      find.byKey(const ValueKey('selected-option-answered-question-1')),
-      findsOneWidget,
+      find.byKey(const ValueKey('selected-option-answered-question-0')),
+      eliminated.contains(0) ? findsNothing : findsOneWidget,
     );
-    expect(
-      find.text(eliminated.contains(1) ? '0 attempted' : '1 attempted'),
-      findsOneWidget,
-    );
+    expect(find.text(eliminated.contains(0) ? '0 attempted' : '1 attempted'), findsOneWidget);
   });
 
   testWidgets('hint is disabled for unsupported question formats', (
@@ -249,6 +246,13 @@ void main() {
               correctIndex: 1,
               explanation: '',
             ),
+            MCQQuestion(
+              id: 'invalid-answer-question',
+              question: 'Invalid correct answer?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 4,
+              explanation: '',
+            ),
           ],
           localStore: store,
         ),
@@ -264,6 +268,20 @@ void main() {
     );
     expect(
       find.byKey(const ValueKey('eliminated-option-unsupported-question-0')),
+      findsNothing,
+    );
+    await tester.tap(find.text('Next'));
+    await tester.pumpAndSettle();
+    expect(
+      tester
+          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .hasFlag(SemanticsFlag.isEnabled),
+      isFalse,
+    );
+    expect(
+      find.byKey(
+        const ValueKey('eliminated-option-invalid-answer-question-0'),
+      ),
       findsNothing,
     );
   });
@@ -315,9 +333,6 @@ void main() {
     expect(find.text('Test Completed'), findsOneWidget);
     await tester.drag(find.byType(ListView).first, const Offset(0, -900));
     await tester.pumpAndSettle();
-    print(
-      'Result screen texts: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
-    );
     await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
     await tester.pumpAndSettle();
     expect(find.text('Review Your Mistakes (1)'), findsOneWidget);
