@@ -885,34 +885,41 @@ class _PercentageCalculatorScreenState
             icon: Icons.calculate_outlined,
           ),
           const SizedBox(height: VisionSpacing.section),
-          for (var i = 0; i < labels.length; i++)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 10),
-              child: TextField(
-                controller: _controllers[i],
-                keyboardType: TextInputType.number,
-                decoration: InputDecoration(
-                  labelText: labels[i],
-                  suffixText: '/100',
+          ExamAdSection(
+            sectionId: 'percentage-calculator',
+            children: [
+              for (var i = 0; i < labels.length; i++)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 10),
+                  child: TextField(
+                    controller: _controllers[i],
+                    keyboardType: TextInputType.number,
+                    decoration: InputDecoration(
+                      labelText: labels[i],
+                      suffixText: '/100',
+                    ),
+                    onChanged: (_) => setState(() {}),
+                  ),
                 ),
-                onChanged: (_) => setState(() {}),
+              Padding(
+                padding: const EdgeInsets.only(top: 8),
+                child: VisionCard(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        '$total / 500',
+                        style: Theme.of(context).textTheme.headlineSmall
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                      const SizedBox(height: 6),
+                      Text('प्रतिशत: ${percentage.toStringAsFixed(2)}%'),
+                      Text('अनुमानित श्रेणी: $grade'),
+                    ],
+                  ),
+                ),
               ),
-            ),
-          const SizedBox(height: 8),
-          VisionCard(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  '$total / 500',
-                  style: Theme.of(context).textTheme.headlineSmall
-                      ?.copyWith(fontWeight: FontWeight.bold),
-                ),
-                const SizedBox(height: 6),
-                Text('प्रतिशत: ${percentage.toStringAsFixed(2)}%'),
-                Text('अनुमानित श्रेणी: $grade'),
-              ],
-            ),
+            ],
           ),
         ],
       ),
@@ -956,19 +963,24 @@ class _ExamPreparationScreenState extends State<ExamPreparationScreen> {
           icon: Icons.checklist_rtl,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (var i = 0; i < items.length; i++)
-          CheckboxListTile(
-            value: _checked.contains(i),
-            controlAffinity: ListTileControlAffinity.leading,
-            title: Text(items[i]),
-            onChanged: (value) => setState(() {
-              if (value == true) {
-                _checked.add(i);
-              } else {
-                _checked.remove(i);
-              }
-            }),
-          ),
+        ExamAdSection(
+          sectionId: 'preparation-checklist',
+          children: [
+            for (var i = 0; i < items.length; i++)
+              CheckboxListTile(
+                value: _checked.contains(i),
+                controlAffinity: ListTileControlAffinity.leading,
+                title: Text(items[i]),
+                onChanged: (value) => setState(() {
+                  if (value == true) {
+                    _checked.add(i);
+                  } else {
+                    _checked.remove(i);
+                  }
+                }),
+              ),
+          ],
+        ),
       ],
     ),
   );
