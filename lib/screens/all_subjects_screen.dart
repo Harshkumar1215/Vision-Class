@@ -10,6 +10,7 @@ import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
 import 'student_home_page.dart' show getSubjectsForClass;
 import 'practice/grammar_curriculum_screen.dart';
+import 'social_studies_subject_screen.dart';
 
 class AllSubjectsScreen extends StatelessWidget {
   const AllSubjectsScreen({super.key, required this.selectedClass});
@@ -72,6 +73,22 @@ class AllSubjectsScreen extends StatelessWidget {
                       builder: (_) => GrammarCurriculumScreen(
                         selectedClass: selectedClass,
                         curriculum: GrammarCurriculum.english,
+                      ),
+                    ),
+                  );
+                } else if ({
+                  'history',
+                  'geography',
+                  'civics',
+                  'economics',
+                  'disaster_management',
+                }.contains(subject.id)) {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => SocialStudiesSubjectScreen(
+                        title: subject.name,
+                        hindiTitle: subject.hindiName,
                       ),
                     ),
                   );

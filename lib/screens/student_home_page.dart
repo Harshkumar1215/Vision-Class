@@ -106,7 +106,64 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFFF8C58C),
   );
 
-  return [math, science, hindi, english, sanskrit];
+  final history = const VisionSubject(
+    id: 'history',
+    name: 'History',
+    hindiName: 'इतिहास',
+    icon: Icons.history_edu_rounded,
+    color: Color(0xFFA67400),
+    lightColor: Color(0xFFFFF0BF),
+    gradientColor: Color(0xFFF5D575),
+  );
+  final geography = const VisionSubject(
+    id: 'geography',
+    name: 'Geography',
+    hindiName: 'भूगोल',
+    icon: Icons.map_outlined,
+    color: Color(0xFF4D8D56),
+    lightColor: Color(0xFFDFF4E2),
+    gradientColor: Color(0xFFA5D6A7),
+  );
+  final civics = const VisionSubject(
+    id: 'civics',
+    name: 'Civics',
+    hindiName: 'राजनीति विज्ञान',
+    icon: Icons.account_balance_outlined,
+    color: Color(0xFF5348B5),
+    lightColor: Color(0xFFE7E3FF),
+    gradientColor: Color(0xFFBDB4F4),
+  );
+  final economics = const VisionSubject(
+    id: 'economics',
+    name: 'Economics',
+    hindiName: 'अर्थशास्त्र',
+    icon: Icons.currency_rupee_rounded,
+    color: Color(0xFF008C65),
+    lightColor: Color(0xFFD8F5EA),
+    gradientColor: Color(0xFF8BD9BE),
+  );
+  final disaster = const VisionSubject(
+    id: 'disaster_management',
+    name: 'Disaster Management',
+    hindiName: 'आपदा प्रबंधन',
+    icon: Icons.warning_amber_rounded,
+    color: Color(0xFFC96A36),
+    lightColor: Color(0xFFFFE7D6),
+    gradientColor: Color(0xFFF1B289),
+  );
+
+  return [
+    math,
+    science,
+    hindi,
+    english,
+    sanskrit,
+    history,
+    geography,
+    civics,
+    economics,
+    disaster,
+  ];
 }
 
 // =====================================================
