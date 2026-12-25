@@ -30,7 +30,7 @@ class ExamDashboardScreen extends StatelessWidget {
       context,
       Scaffold(
         appBar: AppBar(title: const Text('परीक्षा')),
-        body: VisionScreenBody(
+        body: _ExamReadableScreenBody(
         children: [
           const VisionPremiumBanner(
             title: 'अपनी परीक्षा को समझें',
@@ -266,7 +266,7 @@ class ExamInfoScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: Text(title)),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         ExamAdSection(
           sectionId: 'info-$title',
@@ -294,7 +294,7 @@ class ExamSubjectsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('सभी विषय')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionSectionTitle('अनिवार्य विषय'),
         const SizedBox(height: VisionSpacing.item),
@@ -368,7 +368,7 @@ class ExamPatternScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('विषयवार परीक्षा पैटर्न')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionPremiumBanner(
           title: 'प्रश्नपत्र की संरचना',
@@ -448,7 +448,7 @@ class McqPatternScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('MCQ पैटर्न')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionPremiumBanner(
           title: 'वस्तुनिष्ठ प्रश्न',
@@ -501,7 +501,7 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('OMR शीट अभ्यास')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         VisionPremiumBanner(
           title: 'गोले भरने का अभ्यास',
@@ -569,7 +569,7 @@ class PracticalExamScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('प्रायोगिक एवं आंतरिक परीक्षा')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: const [
         ExamAdSection(
           sectionId: 'practical-exam',
@@ -627,7 +627,7 @@ class ExamSyllabusScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('सम्पूर्ण पाठ्यक्रम')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionPremiumBanner(
           title: 'विषय एवं अध्यायवार पाठ्यक्रम',
@@ -776,7 +776,7 @@ class SubjectExamDetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: Text('$name – कक्षा 10वीं')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         VisionPremiumBanner(
           title: '$name – विषय कोड $code',
@@ -821,7 +821,7 @@ class AnswerPatternScreen extends StatelessWidget {
     appBar: AppBar(
       title: Text(shortAnswer ? 'लघु उत्तरीय प्रश्न' : 'दीर्घ उत्तरीय प्रश्न'),
     ),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         VisionPremiumBanner(
           title: shortAnswer
@@ -895,7 +895,7 @@ class _PercentageCalculatorScreenState
 
     return Scaffold(
       appBar: AppBar(title: const Text('उत्तीर्णता एवं प्रतिशत')),
-      body: VisionScreenBody(
+      body: _ExamReadableScreenBody(
         children: [
           const VisionPremiumBanner(
             title: 'अभ्यास प्रतिशत कैलकुलेटर',
@@ -974,7 +974,7 @@ class _ExamPreparationScreenState extends State<ExamPreparationScreen> {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('परीक्षा की तैयारी')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         VisionPremiumBanner(
           title: 'तैयारी Checklist',
@@ -1011,7 +1011,7 @@ class ModelPaperScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('मॉडल प्रश्नपत्र')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionPremiumBanner(
           title: 'प्रश्नपत्र का प्रारूप',
@@ -1072,7 +1072,7 @@ class OtherExamSubjectsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('अन्य एवं ऐच्छिक विषय')),
-    body: VisionScreenBody(
+    body: _ExamReadableScreenBody(
       children: [
         const VisionPremiumBanner(
           title: 'भाषा और वैकल्पिक विषय',
