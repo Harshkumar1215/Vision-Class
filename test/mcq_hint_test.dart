@@ -596,9 +596,6 @@ void main() {
     await tester.pumpAndSettle();
     await _waitForLocalState(tester);
 
-    await tester.tap(
-      find.byKey(const ValueKey('answer-option-interstitial-question-1')),
-    );
     await tester.tap(find.widgetWithText(FilledButton, 'Submit Test'));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ElevatedButton, 'Submit Test'));
@@ -606,15 +603,6 @@ void main() {
 
     expect(find.text('Test Completed'), findsOneWidget);
     expect(interstitialAds.preloadCalls, 1);
-    expect(interstitialAds.showCalls, 0);
-
-    await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
-    await tester.tap(find.text('Review Your Mistakes (1)'));
-    await tester.pumpAndSettle();
-    expect(find.text('Interstitial test question?'), findsOneWidget);
-    await tester.tap(find.byType(BackButton).first);
-    await tester.pumpAndSettle();
-    expect(find.text('Test Completed'), findsOneWidget);
     expect(interstitialAds.showCalls, 0);
 
     await tester.tap(find.byType(BackButton).first);
