@@ -1816,13 +1816,19 @@ class _FiftyFiftyHintButton extends StatefulWidget {
     required this.isHindi,
     required this.used,
     required this.enabled,
+    required this.loading,
+    required this.glowing,
     required this.onPressed,
+    required this.onCancel,
   });
 
   final bool isHindi;
   final bool used;
   final bool enabled;
-  final VoidCallback onPressed;
+  final bool loading;
+  final bool glowing;
+  final Future<void> Function() onPressed;
+  final VoidCallback onCancel;
 
   @override
   State<_FiftyFiftyHintButton> createState() => _FiftyFiftyHintButtonState();
@@ -1835,6 +1841,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final usedOrDisabled = widget.used || !widget.enabled;
+    final tappable = widget.enabled && !widget.used && !widget.loading;
     final background = usedOrDisabled
         ? isDark
               ? const Color(0xFF344054)
@@ -1856,36 +1863,51 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
         : isDark
         ? const Color(0xFFF6D878)
         : const Color(0xFF92630C);
-    final label = widget.used
+    final title = widget.used
         ? widget.isHindi
               ? 'संकेत इस्तेमाल किया गया।'
               : 'Hint Used'
+        : widget.loading
+        ? widget.isHindi
+              ? 'विज्ञापन लोड हो रहा है...'
+              : 'Loading Ad...'
         : widget.isHindi
-        ? 'संकेत (50:50)'
+        ? '50:50 संकेत'
         : '50:50 Hint';
+    final subtitle = widget.used
+        ? null
+        : widget.loading
+        ? widget.isHindi
+              ? 'कृपया प्रतीक्षा करें'
+              : 'Please wait'
+        : widget.isHindi
+        ? 'विज्ञापन देखें और 2 गलत विकल्प हटाएं'
+        : 'Watch Ad to Unlock';
     final icon = widget.used
         ? Icons.check_circle_rounded
         : Icons.lightbulb_outline_rounded;
 
     return Semantics(
       button: true,
-      enabled: widget.enabled,
-      label: label,
+      enabled: tappable,
+      label: subtitle == null ? title : '$title. $subtitle',
       child: AnimatedScale(
-        scale: _pressed ? 0.985 : 1,
+        scale: _pressed && tappable ? 0.985 : 1,
         duration: const Duration(milliseconds: 160),
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 300),
-          height: 48,
+          height: 58,
           decoration: BoxDecoration(
             color: background,
             borderRadius: BorderRadius.circular(14),
             border: Border.all(color: border),
-            boxShadow: widget.enabled
+            boxShadow: tappable || widget.glowing
                 ? [
                     BoxShadow(
-                      color: MCQColors.gold.withValues(alpha: 0.18),
-                      blurRadius: 9,
+                      color: MCQColors.gold.withValues(
+                        alpha: widget.glowing ? 0.35 : 0.18,
+                      ),
+                      blurRadius: widget.glowing ? 14 : 9,
                       spreadRadius: 1,
                     ),
                   ]
@@ -1896,42 +1918,103 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
             borderRadius: BorderRadius.circular(14),
             child: InkWell(
               key: const ValueKey('fifty-fifty-hint'),
-              onTap: widget.enabled ? widget.onPressed : null,
+              onTap: tappable ? widget.onPressed : null,
               onHighlightChanged: (pressed) {
-                if (widget.enabled) setState(() => _pressed = pressed);
+                if (tappable) setState(() => _pressed = pressed);
               },
               borderRadius: BorderRadius.circular(14),
               splashColor: foreground.withValues(alpha: 0.12),
               highlightColor: foreground.withValues(alpha: 0.06),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  AnimatedSwitcher(
-                    duration: const Duration(milliseconds: 300),
-                    transitionBuilder: (child, animation) => RotationTransition(
-                      turns: Tween<double>(
-                        begin: -0.06,
-                        end: 0,
-                      ).animate(animation),
-                      child: ScaleTransition(scale: animation, child: child),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12),
+                child: Row(
+                  children: [
+                    SizedBox(
+                      width: 28,
+                      child: Center(
+                        child: AnimatedSwitcher(
+                          duration: const Duration(milliseconds: 250),
+                          transitionBuilder: (child, animation) =>
+                              RotationTransition(
+                                turns: Tween<double>(
+                                  begin: -0.06,
+                                  end: 0,
+                                ).animate(animation),
+                                child: ScaleTransition(
+                                  scale: animation,
+                                  child: child,
+                                ),
+                              ),
+                          child: widget.loading
+                              ? SizedBox(
+                                  key: const ValueKey('hint-ad-progress'),
+                                  width: 20,
+                                  height: 20,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 2,
+                                    valueColor: AlwaysStoppedAnimation(
+                                      foreground,
+                                    ),
+                                  ),
+                                )
+                              : Icon(
+                                  icon,
+                                  key: ValueKey(widget.used),
+                                  size: 22,
+                                  color: foreground,
+                                ),
+                        ),
+                      ),
                     ),
-                    child: Icon(
-                      icon,
-                      key: ValueKey(widget.used),
-                      size: 20,
-                      color: foreground,
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            title,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              color: foreground,
+                              fontSize: 14,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                          if (subtitle != null)
+                            Text(
+                              subtitle,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                color: foreground.withValues(alpha: 0.88),
+                                fontSize: 11,
+                                fontWeight: FontWeight.w500,
+                              ),
+                            ),
+                        ],
+                      ),
                     ),
-                  ),
-                  const SizedBox(width: 8),
-                  Text(
-                    label,
-                    style: TextStyle(
-                      color: foreground,
-                      fontSize: 14,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ],
+                    if (widget.loading)
+                      IconButton(
+                        key: const ValueKey('hint-ad-cancel'),
+                        tooltip: widget.isHindi ? 'रद्द करें' : 'Cancel',
+                        onPressed: widget.onCancel,
+                        icon: Icon(Icons.close_rounded, color: foreground),
+                        constraints: const BoxConstraints(
+                          minWidth: 48,
+                          minHeight: 48,
+                        ),
+                      )
+                    else if (!widget.used)
+                      Icon(
+                        Icons.play_circle_outline_rounded,
+                        size: 20,
+                        color: foreground,
+                      ),
+                  ],
+                ),
               ),
             ),
           ),
