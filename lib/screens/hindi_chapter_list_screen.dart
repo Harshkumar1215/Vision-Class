@@ -26,7 +26,11 @@ class HindiChapterListScreen extends StatelessWidget {
         )
         .toList();
     return Scaffold(
-      appBar: AppBar(title: Text('Class $selectedClass Hindi (हिन्दी)')),
+      appBar: AppBar(
+        title: Text(
+          grammarOnly ? 'Hindi Grammar' : 'Class $selectedClass Hindi (हिन्दी)',
+        ),
+      ),
       body: VisionScreenBody(
         children: [
           VisionPremiumBanner(
@@ -43,8 +47,10 @@ class HindiChapterListScreen extends StatelessWidget {
           ),
           const SizedBox(height: VisionSpacing.item),
           if (chapters.isEmpty)
-            const Text(
-              'Literature chapters for this class are not available yet.',
+            Text(
+              grammarOnly
+                  ? 'Hindi grammar chapters are not available yet.'
+                  : 'Literature chapters for this class are not available yet.',
             ),
           for (final chapter in chapters)
             Padding(
@@ -155,6 +161,7 @@ class HindiPracticeSetListScreen extends StatelessWidget {
             classNumber: classNumber,
             subject: 'Hindi (हिन्दी)',
             chapter: chapterName,
+            showClassLabel: section != 'व्याकरण',
             onSetTap: (setNumber) async {
               final index = setNumber - 1;
               if (index < 0 || index >= sets.length) return;
@@ -169,6 +176,7 @@ class HindiPracticeSetListScreen extends StatelessWidget {
                     chapterName: chapterName,
                     setTitle: '$chapterName - Set $setNumber',
                     questions: sets[index],
+                    showClassLabel: section != 'व्याकरण',
                   ),
                 ),
               );
@@ -188,6 +196,7 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
     required this.chapterName,
     required this.setTitle,
     required this.questions,
+    required this.showClassLabel,
   });
 
   final int classNumber;
@@ -195,6 +204,7 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
   final String chapterName;
   final String setTitle;
   final List<HindiMcq> questions;
+  final bool showClassLabel;
 
   @override
   Widget build(BuildContext context) => MCQPracticePage(
@@ -202,6 +212,7 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
     chapter: chapterName,
     classNumber: classNumber,
     setNumber: setNumber,
+    showClassLabel: showClassLabel,
     questions: questions
         .map(
           (question) => MCQQuestion(

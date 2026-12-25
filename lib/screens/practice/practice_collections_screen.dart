@@ -31,6 +31,8 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   final _store = LocalLearningStore();
   late Future<int?> _grade = _loadGrade();
 
+  bool get _showClassLabel => widget.subjectFilter != 'Sanskrit Grammar';
+
   Future<int?> _loadGrade() async {
     final prefs = await SharedPreferences.getInstance();
     final grade = prefs.getInt('selected_class');
@@ -104,6 +106,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
           classNumber: grade,
           setNumber: set,
           questions: questions,
+          showClassLabel: _showClassLabel,
         ),
       ),
     );
@@ -193,7 +196,9 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
             children: [
               VisionPremiumBanner(
                 title: widget.title,
-                description: 'Class $grade · ${questions.length} questions',
+                description: _showClassLabel
+                    ? 'Class $grade · ${questions.length} questions'
+                    : '${questions.length} questions',
                 icon: _collectionIcon,
               ),
               const SizedBox(height: 16),
@@ -246,8 +251,9 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
             children: [
               VisionPremiumBanner(
                 title: widget.subjectFilter ?? 'Subject Practice Sets',
-                description:
-                    'Class $grade · ${sets.length} sets · ${questions.length} MCQs',
+                description: _showClassLabel
+                    ? 'Class $grade · ${sets.length} sets · ${questions.length} MCQs'
+                    : '${sets.length} sets · ${questions.length} MCQs',
                 icon: Icons.library_books_outlined,
               ),
               const SizedBox(height: 16),
@@ -311,7 +317,9 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
               children: [
                 VisionPremiumBanner(
                   title: widget.title,
-                  description: 'Class $grade · Select a subject',
+                  description: _showClassLabel
+                      ? 'Class $grade · Select a subject'
+                      : 'Select a subject',
                   icon: _collectionIcon,
                 ),
                 const SizedBox(height: 16),

@@ -68,6 +68,7 @@ class MCQPracticePage extends StatefulWidget {
   final String chapter;
   final int classNumber;
   final int setNumber;
+  final bool showClassLabel;
 
   final List<MCQQuestion> questions;
 
@@ -89,6 +90,7 @@ class MCQPracticePage extends StatefulWidget {
     required this.classNumber,
     required this.setNumber,
     required this.questions,
+    this.showClassLabel = true,
     this.initialAnswers = const {},
     this.initialBookmarks = const {},
     this.onAnswerSelected,
@@ -425,10 +427,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text(widget.subject, maxLines: 1, overflow: TextOverflow.ellipsis),
-            Text(
-              'Class ${widget.classNumber} · Set ${widget.setNumber}',
-              style: Theme.of(context).textTheme.bodySmall,
-            ),
+            if (widget.showClassLabel)
+              Text(
+                'Class ${widget.classNumber} · Set ${widget.setNumber}',
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
           ],
         ),
         actions: [
@@ -597,12 +600,13 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
                 const SizedBox(height: 3),
 
-                Text(
-                  'Class ${widget.classNumber}'
-                  ' • Practice Set '
-                  '${widget.setNumber.toString().padLeft(2, '0')}',
-                  style: TextStyle(fontSize: 11, color: _secondaryColor),
-                ),
+                if (widget.showClassLabel)
+                  Text(
+                    'Class ${widget.classNumber}'
+                    ' • Practice Set '
+                    '${widget.setNumber.toString().padLeft(2, '0')}',
+                    style: TextStyle(fontSize: 11, color: _secondaryColor),
+                  ),
               ],
             ),
           ),
