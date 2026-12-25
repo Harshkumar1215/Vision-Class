@@ -394,6 +394,43 @@ void main() {
     );
   });
 
+  testWidgets('hint stays disabled when no rewarded ad unit is configured', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Science',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 4,
+          questions: [
+            MCQQuestion(
+              id: 'unconfigured-ad-question',
+              question: 'Ad unavailable?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 1,
+              explanation: '',
+            ),
+          ],
+          localStore: _MemoryLearningStore(),
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(
+            configured: false,
+          ),
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+
+    expect(find.text('Rewarded ad unavailable'), findsOneWidget);
+    expect(
+      tester
+          .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .onTap,
+      isNull,
+    );
+  });
+
   testWidgets('answer feedback stays hidden until confirmed submission', (
     tester,
   ) async {
@@ -565,11 +602,18 @@ class _MemoryLearningStore extends LocalLearningStore {
 }
 
 class _FakeRewardedHintAdGateway implements RewardedHintAdGateway {
-  _FakeRewardedHintAdGateway({this.outcome = RewardedHintAdOutcome.rewarded});
+  _FakeRewardedHintAdGateway({
+    this.outcome = RewardedHintAdOutcome.rewarded,
+    this.configured = true,
+  });
 
   RewardedHintAdOutcome outcome;
   Completer<RewardedHintAdOutcome>? pendingResult;
   final List<String> requestedQuestionIds = [];
+  final bool configured;
+
+  @override
+  bool get isConfigured => configured;
 
   @override
   Future<void> preload() async {}

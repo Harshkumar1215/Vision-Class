@@ -829,6 +829,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 isHindi: Localizations.localeOf(context).languageCode == 'hi',
                 used: _hintUsed,
                 enabled: _canUseHint && _rewardedHintAds.isConfigured,
+                configured: _rewardedHintAds.isConfigured,
                 loading: _hintAdRequestActive,
                 glowing: _hintJustUnlocked,
                 onPressed: _requestHint,
@@ -1821,6 +1822,7 @@ class _FiftyFiftyHintButton extends StatefulWidget {
     required this.isHindi,
     required this.used,
     required this.enabled,
+    required this.configured,
     required this.loading,
     required this.glowing,
     required this.onPressed,
@@ -1830,6 +1832,7 @@ class _FiftyFiftyHintButton extends StatefulWidget {
   final bool isHindi;
   final bool used;
   final bool enabled;
+  final bool configured;
   final bool loading;
   final bool glowing;
   final Future<void> Function() onPressed;
@@ -1881,6 +1884,14 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
         : '50:50 Hint';
     final subtitle = widget.used
         ? null
+        : !widget.configured
+        ? widget.isHindi
+              ? 'विज्ञापन उपलब्ध नहीं है'
+              : 'Rewarded ad unavailable'
+        : !widget.enabled && !widget.loading
+        ? widget.isHindi
+              ? 'इस प्रश्न के लिए उपलब्ध नहीं'
+              : 'Unavailable for this question'
         : widget.loading
         ? widget.isHindi
               ? 'कृपया प्रतीक्षा करें'
