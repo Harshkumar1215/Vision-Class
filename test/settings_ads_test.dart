@@ -96,5 +96,7 @@ void main() {
       find.byKey(const ValueKey('application-settings-banner-bottom')),
       findsOneWidget,
     );
+    expect(find.text('Sound Effects'), findsNothing);
+    expect(find.text('Haptic Vibration'), findsOneWidget);
   });
 }
