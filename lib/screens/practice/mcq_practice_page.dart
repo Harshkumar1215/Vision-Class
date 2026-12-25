@@ -338,10 +338,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         _currentIndex = resumeIndex;
       }
     });
-    _hintGlowTimer?.cancel();
-    _hintGlowTimer = Timer(const Duration(milliseconds: 900), () {
-      if (mounted) setState(() => _hintJustUnlocked = false);
-    });
   }
 
   Future<void> _pendingSave = Future<void>.value();
@@ -567,6 +563,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       if (selected != null && eliminated.contains(selected)) {
         _answers.remove(question.id);
       }
+    });
+    _hintGlowTimer?.cancel();
+    _hintGlowTimer = Timer(const Duration(milliseconds: 900), () {
+      if (mounted) setState(() => _hintJustUnlocked = false);
     });
 
     unawaited(_playHintFeedback());
