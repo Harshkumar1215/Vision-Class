@@ -358,6 +358,91 @@ class _StudentHomePageState extends State<StudentHomePage> {
   // SUBJECT HEADING
   // ===================================================
 
+  Widget _buildQuickActions(BuildContext context) {
+    final actions = [
+      (
+        title: 'दैनिक चुनौती',
+        subtitle: 'हर दिन 20 प्रश्न',
+        icon: Icons.bolt_rounded,
+        color: GlassColors.gold,
+        route: '/student/daily-challenge',
+      ),
+      (
+        title: 'गलत प्रश्न',
+        subtitle: 'स्मार्ट संशोधन',
+        icon: Icons.replay_circle_filled_rounded,
+        color: const Color(0xFFE60000),
+        route: '/student/incorrect-practice',
+      ),
+      (
+        title: 'परीक्षा पैटर्न',
+        subtitle: 'बोर्ड परीक्षा',
+        icon: Icons.article_outlined,
+        color: GlassColors.blue,
+        route: '/student/exam-pattern',
+      ),
+    ];
+
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final twoLine = constraints.maxWidth < 420;
+        return GridView.builder(
+          shrinkWrap: true,
+          physics: const NeverScrollableScrollPhysics(),
+          itemCount: actions.length,
+          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+            crossAxisCount: twoLine ? 2 : 3,
+            mainAxisSpacing: 10,
+            crossAxisSpacing: 10,
+            mainAxisExtent: twoLine ? 118 : 92,
+          ),
+          itemBuilder: (context, index) {
+            final action = actions[index];
+            return _GlassContainer(
+              isDark: isDark,
+              radius: 16,
+              padding: const EdgeInsets.all(10),
+              child: InkWell(
+                onTap: () => Navigator.pushNamed(context, action.route),
+                borderRadius: BorderRadius.circular(16),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Icon(action.icon, color: action.color, size: 25),
+                    const SizedBox(height: 6),
+                    Text(
+                      action.title,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 12,
+                        fontWeight: FontWeight.w800,
+                        color: isDark ? Colors.white : GlassColors.navy,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      action.subtitle,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: TextStyle(
+                        fontSize: 9,
+                        color: isDark
+                            ? GlassColors.darkText
+                            : GlassColors.lightText,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            );
+          },
+        );
+      },
+    );
+  }
+
   Widget _buildSubjectHeading() {
     return Row(
       children: [
