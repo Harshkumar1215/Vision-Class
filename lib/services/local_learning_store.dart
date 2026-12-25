@@ -92,6 +92,8 @@ class LocalLearningStore {
     required int resumeIndex,
     required bool completed,
     required int correctCount,
+    Set<String> hintedQuestionIds = const {},
+    Map<String, List<int>> eliminatedOptionIndices = const {},
   }) async {
     final progress = await readRecord(classNumber, 'progress');
     final previous = progress[key];
@@ -101,6 +103,8 @@ class LocalLearningStore {
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
+      'hintedQuestionIds': hintedQuestionIds.toList(),
+      'eliminatedOptionIndices': eliminatedOptionIndices,
       'bestScore': best is int && best > correctCount ? best : correctCount,
       'updatedAt': DateTime.now().toUtc().toIso8601String(),
     };

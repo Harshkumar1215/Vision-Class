@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
@@ -108,10 +109,15 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   late Map<String, int> _answers;
   late Set<String> _bookmarks;
 
+  final Set<String> _hintedQuestionIds = {};
+  final Map<String, Set<int>> _eliminatedOptionIndices = {};
   final Set<String> _skipped = {};
+  final Random _random = Random();
   final ScrollController _scrollController = ScrollController();
   final LocalLearningStore _localStore = LocalLearningStore();
   final DateTime _sessionStartedAt = DateTime.now();
+  bool _quizCompleted = false;
+  bool _stateRestored = false;
 
   String get _practiceKey => _localStore.practiceKey(
     subject: widget.subject,
@@ -139,6 +145,32 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       _question != null && _bookmarks.contains(_question!.id);
 
   bool get _isLast => _currentIndex == widget.questions.length - 1;
+
+  bool get _hintUsed =>
+      _question != null && _hintedQuestionIds.contains(_question!.id);
+
+  Set<int> get _eliminatedOptions => _question == null
+      ? const {}
+      : _eliminatedOptionIndices[_question!.id] ?? const {};
+
+  bool get _canUseHint {
+    final question = _question;
+    return _stateRestored &&
+        !_quizCompleted &&
+        !_answered &&
+        !_hintUsed &&
+        question != null &&
+        question.options.length == 4 &&
+        question.correctIndex >= 0 &&
+        question.correctIndex < question.options.length;
+  }
+
+  int get _answeredWithHints => _answers.keys
+      .where(_hintedQuestionIds.contains)
+      .length;
+
+  int get _answeredWithoutHints =>
+      _answers.length - _answeredWithHints;
 
   Color get _textColor => _dark ? MCQColors.darkText : MCQColors.navy;
 
@@ -183,15 +215,48 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       saved = await _localStore.loadPractice(widget.classNumber, _practiceKey);
       bookmarks = await _localStore.loadBookmarks(widget.classNumber);
     } catch (_) {
-      // A damaged/missing local progress file must never block the MCQ screen.
+      if (!mounted) return;
+      setState(() => _stateRestored = true);
+      return;
     }
     if (!mounted) return;
     final savedAnswers = saved['answers'] is Map
         ? Map<String, dynamic>.from(saved['answers'] as Map)
         : <String, dynamic>{};
+    final savedEliminated = saved['eliminatedOptionIndices'] is Map
+        ? Map<String, dynamic>.from(saved['eliminatedOptionIndices'] as Map)
+        : <String, dynamic>{};
+    final restoredEliminated = <String, Set<int>>{};
+    for (final question in widget.questions) {
+      if (question.options.length != 4 ||
+          question.correctIndex < 0 ||
+          question.correctIndex >= question.options.length) {
+        continue;
+      }
+      final values = savedEliminated[question.id];
+      if (values is! List || values.length != 2) continue;
+      final indices = values.whereType<int>().toSet();
+      if (indices.length != 2 ||
+          indices.any(
+            (index) =>
+                index < 0 ||
+                index >= question.options.length ||
+                index == question.correctIndex,
+          )) {
+        continue;
+      }
+      restoredEliminated[question.id] = indices;
+    }
+
     setState(() {
       _bookmarks.addAll(bookmarks);
-      if (saved['completed'] == true) return;
+      _eliminatedOptionIndices.addAll(restoredEliminated);
+      _hintedQuestionIds.addAll(restoredEliminated.keys);
+      if (saved['completed'] == true) {
+        _quizCompleted = true;
+        _stateRestored = true;
+        return;
+      }
       for (final question in widget.questions) {
         final answer = savedAnswers[question.id];
         if (answer is int && answer >= 0 && answer < question.options.length) {
@@ -207,6 +272,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           resumeIndex < widget.questions.length) {
         _currentIndex = resumeIndex;
       }
+      _stateRestored = true;
     });
   }
 
@@ -218,6 +284,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     final skipped = Set<String>.of(_skipped);
     final index = _currentIndex;
     final score = _correctCount;
+    final hintedQuestionIds = Set<String>.of(_hintedQuestionIds);
+    final eliminatedOptionIndices = {
+      for (final entry in _eliminatedOptionIndices.entries)
+        entry.key: entry.value.toList()..sort(),
+    };
     final save = _pendingSave.then(
       (_) => _localStore.savePractice(
         classNumber: widget.classNumber,
@@ -227,6 +298,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         resumeIndex: index,
         completed: completed,
         correctCount: score,
+        hintedQuestionIds: hintedQuestionIds,
+        eliminatedOptionIndices: eliminatedOptionIndices,
       ),
     );
     _pendingSave = save.catchError((Object error) {
@@ -358,6 +431,42 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   void _previousQuestion() {
     _goToQuestion(_currentIndex - 1);
+  }
+
+  void _useHint() {
+    final question = _question;
+    if (!_canUseHint || question == null) return;
+
+    final incorrectIndices = List.generate(
+      question.options.length,
+      (index) => index,
+    )..remove(question.correctIndex);
+    incorrectIndices.shuffle(_random);
+    final eliminated = incorrectIndices.take(2).toSet();
+    if (eliminated.length != 2) return;
+
+    setState(() {
+      _hintedQuestionIds.add(question.id);
+      _eliminatedOptionIndices[question.id] = eliminated;
+      final selected = _answers[question.id];
+      if (selected != null && eliminated.contains(selected)) {
+        _answers.remove(question.id);
+      }
+    });
+
+    unawaited(_playAnswerFeedback());
+    unawaited(_saveLocalState());
+    final isHindi = Localizations.localeOf(context).languageCode == 'hi';
+    showVisionMessage(
+      context,
+      SnackBar(
+        content: Text(
+          isHindi
+              ? '2 गलत विकल्प हटा दिए गए हैं।'
+              : '2 incorrect options eliminated.',
+        ),
+      ),
+    );
   }
 
   // ==========================================================
