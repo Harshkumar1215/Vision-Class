@@ -71,7 +71,7 @@ class VisionClassApp extends StatelessWidget {
             ],
           ),
           '/exam/सभी विषय': (_) => const ExamSubjectsScreen(),
-          '/exam/सम्पूर्ण पाठ्यक्रम': (_) => const ExamSubjectsScreen(),
+          '/exam/सम्पूर्ण पाठ्यक्रम': (_) => const ExamSyllabusScreen(),
           '/exam/परीक्षा पैटर्न': (_) => const ExamPatternScreen(),
           '/exam/अंक विभाजन': (_) => const ExamPatternScreen(),
           '/exam/MCQ पैटर्न': (_) => const McqPatternScreen(),
