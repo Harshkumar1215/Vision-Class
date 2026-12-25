@@ -193,6 +193,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
           : ListView(
               padding: const EdgeInsets.all(VisionSpacing.screen),
               children: [
+                const SizedBox(height: VisionSpacing.section),
+                const _SettingsBannerAd(
+                  key: ValueKey('settings-banner-top'),
+                ),
+                const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Appearance'),
                 const SizedBox(height: VisionSpacing.item),
                 VisionCard(
@@ -230,10 +235,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ],
                   ),
-                ),
-                const SizedBox(height: VisionSpacing.section),
-                const _SettingsBannerAd(
-                  key: ValueKey('settings-banner-appearance'),
                 ),
                 if (_privacyOptionsRequired) ...[
                   const SizedBox(height: VisionSpacing.section),
@@ -285,10 +286,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ],
                   ),
-                ),
-                const SizedBox(height: VisionSpacing.section),
-                const _SettingsBannerAd(
-                  key: ValueKey('settings-banner-practice'),
                 ),
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Local Learning Data'),
@@ -353,6 +350,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ),
                 const SizedBox(height: VisionSpacing.item),
+                const SizedBox(height: VisionSpacing.section),
+                const _SettingsBannerAd(
+                  key: ValueKey('settings-banner-bottom'),
+                ),
+                const SizedBox(height: VisionSpacing.section),
               ],
             ),
     );
