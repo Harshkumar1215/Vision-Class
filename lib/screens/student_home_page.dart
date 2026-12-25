@@ -230,10 +230,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
       'कर्म करने में ही तुम्हारा अधिकार है, उसके फल में नहीं।',
       'श्रीकृष्ण — भगवद्गीता, 2.47',
     ),
-    (
-      'हमेशा असंभव लगता है, जब तक वह पूरा नहीं हो जाता।',
-      'नेल्सन मंडेला',
-    ),
+    ('हमेशा असंभव लगता है, जब तक वह पूरा नहीं हो जाता।', 'नेल्सन मंडेला'),
   ];
 
   @override
@@ -446,9 +443,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                               height: 1.25,
                               fontSize: 13,
                               fontWeight: FontWeight.w700,
-                              color: isDark
-                                  ? Colors.white
-                                  : GlassColors.navy,
+                              color: isDark ? Colors.white : GlassColors.navy,
                             ),
                           ),
                         ),
