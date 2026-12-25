@@ -203,8 +203,7 @@ class _TestNavigationPage extends StatelessWidget {
       children: [
         const VisionPremiumBanner(
           title: 'बोर्ड परीक्षा की तैयारी',
-          description:
-              'विषयवार पूर्ण पाठ्यक्रम मॉक टेस्ट, परीक्षा पैटर्न और परिणाम समीक्षा - पूरी तरह ऑफलाइन।',
+          description: 'विषयवार पूर्ण पाठ्यक्रम मॉक टेस्ट, परीक्षा पैटर्न और परिणाम समीक्षा - पूरी तरह ऑफलाइन।',
           icon: Icons.assignment_turned_in_rounded,
         ),
         const SizedBox(height: VisionSpacing.section),

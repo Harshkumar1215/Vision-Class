@@ -96,10 +96,7 @@ class MockTestScreen extends StatelessWidget {
 }
 
 class _MockSetScreen extends StatelessWidget {
-  const _MockSetScreen({
-    required this.subject,
-    required this.questionCount,
-  });
+  const _MockSetScreen({required this.subject, required this.questionCount});
 
   final String subject;
   final String questionCount;
