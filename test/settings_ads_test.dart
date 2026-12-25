@@ -59,8 +59,12 @@ void main() {
         find.byKey(const ValueKey('application-settings-native-ad')),
         findsOneWidget,
       );
+      final bottomAd = find.byKey(
+        const ValueKey('application-settings-banner-bottom'),
+      );
+      await tester.scrollUntilVisible(bottomAd, 400);
       expect(
-        find.byKey(const ValueKey('application-settings-banner-bottom')),
+        bottomAd,
         findsOneWidget,
       );
       expect(bannerTop, findsNothing);
