@@ -3,6 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_components.dart';
 import '../../design_system/vision_spacing.dart';
+import '../../services/rewarded_hint_ad_manager.dart';
+import '../../widgets/settings_ad_placements.dart';
 
 class ExamDashboardScreen extends StatelessWidget {
   const ExamDashboardScreen({super.key});
@@ -99,84 +101,130 @@ class ExamDashboardScreen extends StatelessWidget {
                 Icons.help_outline,
               ),
             ];
-            if (compact) {
-              return Column(
-                children: [
-                  for (final item in items)
-                    Padding(
-                      padding: const EdgeInsets.only(bottom: 10),
-                      child: VisionCard(
-                        onTap: () =>
-                            Navigator.pushNamed(context, '/exam/${item.$1}'),
-                        child: ListTile(
-                          leading: Icon(item.$3, color: VisionColors.royalBlue),
-                          title: Text(
-                            item.$1,
-                            style: const TextStyle(fontWeight: FontWeight.w700),
-                          ),
-                          subtitle: Text(item.$2),
-                          trailing: const Icon(Icons.chevron_right),
-                        ),
+            final adUnitIds = AdMobConfiguration.activeExamBannerAdUnitIds;
+
+            Widget buildCard(int index) {
+              final item = items[index];
+              final card = compact
+                  ? VisionCard(
+                      onTap: () => Navigator.pushNamed(
+                        context,
+                        '/exam/${item.$1}',
                       ),
-                    ),
-                ],
+                      child: ListTile(
+                        leading: Icon(
+                          item.$3,
+                          color: VisionColors.royalBlue,
+                        ),
+                        title: Text(
+                          item.$1,
+                          style: const TextStyle(fontWeight: FontWeight.w700),
+                        ),
+                        subtitle: Text(item.$2),
+                        trailing: const Icon(Icons.chevron_right),
+                      ),
+                    )
+                  : VisionCard(
+                      onTap: () => Navigator.pushNamed(
+                        context,
+                        '/exam/${item.$1}',
+                      ),
+                      child: Row(
+                        children: [
+                          Container(
+                            width: 44,
+                            height: 44,
+                            decoration: BoxDecoration(
+                              color: VisionColors.lightBlue,
+                              borderRadius: BorderRadius.circular(12),
+                            ),
+                            child: Icon(
+                              item.$3,
+                              color: VisionColors.royalBlue,
+                            ),
+                          ),
+                          const SizedBox(width: 10),
+                          Expanded(
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.center,
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              children: [
+                                Text(
+                                  item.$1,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    fontWeight: FontWeight.w800,
+                                    fontSize: 14,
+                                  ),
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  item.$2,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: Theme.of(context).textTheme.bodySmall,
+                                ),
+                              ],
+                            ),
+                          ),
+                        ],
+                      ),
+                    );
+              return compact
+                  ? Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: card,
+                    )
+                  : card;
+            }
+
+            Widget buildBanner(int index) => InlineBannerAd(
+              key: ValueKey('exam-banner-$index'),
+              adUnitId: adUnitIds[index],
+              margin: const EdgeInsets.symmetric(
+                vertical: VisionSpacing.section,
+              ),
+            );
+
+            if (compact) {
+              final children = <Widget>[];
+              for (var index = 0; index < items.length; index++) {
+                children.add(buildCard(index));
+                if ((index + 1) % 3 == 0 && index + 1 < items.length) {
+                  children.add(buildBanner((index + 1) ~/ 3 - 1));
+                }
+              }
+              return Column(
+                children: children,
               );
             }
-            return GridView.builder(
-              shrinkWrap: true,
-              physics: const NeverScrollableScrollPhysics(),
-              itemCount: items.length,
-              gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-                crossAxisCount: 2,
-                mainAxisSpacing: 10,
-                crossAxisSpacing: 10,
-                mainAxisExtent: 118,
-              ),
-              itemBuilder: (context, index) {
-                final item = items[index];
-                return VisionCard(
-                  onTap: () => Navigator.pushNamed(context, '/exam/${item.$1}'),
-                  child: Row(
-                    children: [
-                      Container(
-                        width: 44,
-                        height: 44,
-                        decoration: BoxDecoration(
-                          color: VisionColors.lightBlue,
-                          borderRadius: BorderRadius.circular(12),
-                        ),
-                        child: Icon(item.$3, color: VisionColors.royalBlue),
+
+            final children = <Widget>[];
+            for (var start = 0; start < items.length; start += 3) {
+              final end = start + 3 < items.length
+                  ? start + 3
+                  : items.length;
+              children.add(
+                GridView.builder(
+                  shrinkWrap: true,
+                  physics: const NeverScrollableScrollPhysics(),
+                  itemCount: end - start,
+                  gridDelegate:
+                      const SliverGridDelegateWithFixedCrossAxisCount(
+                        crossAxisCount: 2,
+                        mainAxisSpacing: 10,
+                        crossAxisSpacing: 10,
+                        mainAxisExtent: 118,
                       ),
-                      const SizedBox(width: 10),
-                      Expanded(
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              item.$1,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: const TextStyle(
-                                fontWeight: FontWeight.w800,
-                                fontSize: 14,
-                              ),
-                            ),
-                            const SizedBox(height: 4),
-                            Text(
-                              item.$2,
-                              maxLines: 2,
-                              overflow: TextOverflow.ellipsis,
-                              style: Theme.of(context).textTheme.bodySmall,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                );
-              },
-            );
+                  itemBuilder: (context, index) => buildCard(start + index),
+                ),
+              );
+              if (end < items.length) {
+                children.add(buildBanner(end ~/ 3 - 1));
+              }
+            }
+            return Column(children: children);
           },
         ),
       ],
