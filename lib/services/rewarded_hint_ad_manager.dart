@@ -15,6 +15,10 @@ class AdMobConfiguration {
       'ca-app-pub-6684577535342922/2241927903';
   static const settingsNativeAdUnitId =
       'ca-app-pub-6684577535342922/5977992937';
+  static const applicationSettingsBannerAdUnitId =
+      'ca-app-pub-6684577535342922/3572989742';
+  static const applicationSettingsNativeAdUnitId =
+      'ca-app-pub-6684577535342922/5077643109';
   static const _releaseRewardedAdUnitId = String.fromEnvironment(
     'REWARDED_HINT_AD_UNIT_ID',
   );
@@ -23,6 +27,14 @@ class AdMobConfiguration {
       kReleaseMode ? settingsBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeSettingsNativeAdUnitId =>
       kReleaseMode ? settingsNativeAdUnitId : testSettingsNativeAdUnitId;
+  static String get activeApplicationSettingsBannerAdUnitId =>
+      kReleaseMode
+      ? applicationSettingsBannerAdUnitId
+      : testSettingsBannerAdUnitId;
+  static String get activeApplicationSettingsNativeAdUnitId =>
+      kReleaseMode
+      ? applicationSettingsNativeAdUnitId
+      : testSettingsNativeAdUnitId;
 
   static String? get rewardedHintAdUnitId {
     if (!kReleaseMode) return testRewardedAdUnitId;
