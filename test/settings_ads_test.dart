@@ -8,7 +8,9 @@ void main() {
   testWidgets(
     'Settings tab places banners and native ad below its settings card',
     (tester) async {
-      SharedPreferences.setMockInitialValues({});
+      SharedPreferences.setMockInitialValues({
+        'offline_uid': 'settings-ads-test',
+      });
       tester.view.physicalSize = const Size(900, 1400);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
@@ -21,6 +23,9 @@ void main() {
             displayName: 'Student',
             initialIndex: 3,
           ),
+          routes: {
+            '/settings': (_) => const SettingsScreen(),
+          },
         ),
       );
       await tester.pumpAndSettle();
@@ -69,7 +74,9 @@ void main() {
   testWidgets('Application Settings page has two banners and one native ad', (
     tester,
   ) async {
-    SharedPreferences.setMockInitialValues({});
+    SharedPreferences.setMockInitialValues({
+      'offline_uid': 'application-settings-ads-test',
+    });
     await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
     await tester.pump();
 
