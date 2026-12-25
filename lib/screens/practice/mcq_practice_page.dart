@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
+import 'quiz_result_screens.dart';
 
 // ============================================================
 // MCQ MODEL
@@ -688,9 +689,17 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                     child: FilledButton.icon(
                       onPressed: _nextQuestion,
                       icon: Icon(
-                        _isLast ? Icons.flag_outlined : Icons.chevron_right,
+                        _isLast
+                            ? Icons.upload_rounded
+                            : Icons.chevron_right,
                       ),
-                      label: Text(_isLast ? 'Finish' : 'Next'),
+                      label: Text(
+                        _isLast
+                            ? Localizations.localeOf(context).languageCode == 'hi'
+                                  ? 'टेस्ट जमा करें'
+                                  : 'Submit Test'
+                            : 'Next',
+                      ),
                     ),
                   ),
                 ],
@@ -1416,113 +1425,174 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   Future<void> _showFinishDialog() async {
+    if (_quizCompleted || _submissionPending) return;
+    _submissionPending = true;
+    final isHindi = Localizations.localeOf(context).languageCode == 'hi';
     final finish = await showVisionDialog<bool>(
       context: context,
-
       builder: (dialogContext) {
         return AlertDialog(
           backgroundColor: _glassColor,
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(22),
           ),
-
-          title: Text('Finish Practice?', style: TextStyle(color: _textColor)),
-
+          title: Text(
+            isHindi ? 'टेस्ट जमा करें?' : 'Submit Test?',
+            style: TextStyle(color: _textColor),
+          ),
           content: Column(
             mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              Text(
+                isHindi
+                    ? 'क्या आप अपना टेस्ट जमा करना चाहते हैं? टेस्ट जमा करने के बाद आप अपने उत्तर बदल नहीं सकेंगे।'
+                    : 'Are you sure you want to submit? You will not be able to change your answers afterward.',
+                style: TextStyle(color: _textColor),
+              ),
+              const SizedBox(height: 14),
               _summaryRow(
-                'Total Questions',
+                isHindi ? 'कुल प्रश्न' : 'Total questions',
                 widget.questions.length,
                 _textColor,
               ),
-
-              _summaryRow('Attempted', _answers.length, MCQColors.blue),
-
-              _summaryRow('Correct', _correctCount, MCQColors.green),
-
-              _summaryRow('Incorrect', _wrongCount, MCQColors.red),
-
               _summaryRow(
-                'Not Attempted',
+                isHindi ? 'प्रयास किए' : 'Attempted',
+                _answers.length,
+                MCQColors.blue,
+              ),
+              _summaryRow(
+                isHindi ? 'अनुत्तरित' : 'Unattempted',
                 widget.questions.length - _answers.length,
                 _secondaryColor,
               ),
-              if (_hintedQuestionIds.isNotEmpty) ...[
-                _summaryRow(
-                  'Hints Used',
-                  _hintedQuestionIds.length,
-                  MCQColors.blue,
-                ),
-                _summaryRow(
-                  'Answered with hints',
-                  _answeredWithHints,
-                  MCQColors.blue,
-                ),
-                _summaryRow(
-                  'Answered without hints',
-                  _answeredWithoutHints,
-                  _secondaryColor,
-                ),
-              ],
             ],
           ),
-
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(dialogContext, false),
-              child: const Text('Continue'),
+              child: Text(isHindi ? 'टेस्ट जारी रखें' : 'Continue Test'),
             ),
-
             ElevatedButton(
               onPressed: () => Navigator.pop(dialogContext, true),
-
               style: ElevatedButton.styleFrom(
                 backgroundColor: MCQColors.navy,
                 foregroundColor: Colors.white,
               ),
-
-              child: const Text('Finish'),
+              child: Text(isHindi ? 'टेस्ट जमा करें' : 'Submit Test'),
             ),
           ],
         );
       },
     );
 
-    if (!mounted || finish != true) return;
+    if (!mounted) return;
+    _submissionPending = false;
+    if (finish != true || _quizCompleted) return;
+    await _submitTest();
+  }
 
-    final result = Map<String, int>.unmodifiable(_answers);
+  Future<void> _submitTest() async {
+    if (_quizCompleted) return;
+    setState(() => _quizCompleted = true);
+
+    final submittedAt = DateTime.now();
+    final questions = [
+      for (var index = 0; index < widget.questions.length; index++)
+        QuizQuestionResult(
+          questionId: widget.questions[index].id,
+          questionNumber: index + 1,
+          question: widget.questions[index].question,
+          options: List.unmodifiable(widget.questions[index].options),
+          selectedIndex: _answers[widget.questions[index].id],
+          correctIndex:
+              widget.questions[index].correctIndex >= 0 &&
+                  widget.questions[index].correctIndex <
+                      widget.questions[index].options.length
+              ? widget.questions[index].correctIndex
+              : null,
+          explanation: widget.questions[index].explanation,
+          hintUsed: _hintedQuestionIds.contains(
+            widget.questions[index].id,
+          ),
+          bookmarked: _bookmarks.contains(widget.questions[index].id),
+        ),
+    ];
+    final attempt = QuizAttemptResult(
+      attemptId:
+          '${widget.subject}|${widget.chapter}|${widget.setNumber}|'
+          '${submittedAt.microsecondsSinceEpoch}',
+      subject: widget.subject,
+      testName: widget.chapter,
+      startedAt: _sessionStartedAt,
+      submittedAt: submittedAt,
+      questions: questions,
+    );
+    String? persistenceWarning;
+    try {
+      await _saveLocalState(completed: true, submission: attempt.toJson());
+    } catch (error) {
+      persistenceWarning = Localizations.localeOf(context).languageCode == 'hi'
+          ? 'टेस्ट का परिणाम डिवाइस पर सेव नहीं हो सका।'
+          : 'The test result could not be saved on this device.';
+    }
+
+    if (persistenceWarning == null) {
+      try {
+        for (final question in widget.questions) {
+          final selected = _answers[question.id];
+          if (selected == null) continue;
+          final correct =
+              question.correctIndex >= 0 &&
+              question.correctIndex < question.options.length &&
+              selected == question.correctIndex;
+          widget.onAnswerSelected?.call(question, selected, correct);
+          await _localStore.recordAnswer(
+            classNumber: widget.classNumber,
+            subject: widget.subject,
+            chapter: widget.chapter,
+            correct: correct,
+          );
+          if (!correct) {
+            await _localStore.recordMistake(
+              widget.classNumber,
+              question.id,
+            );
+          }
+        }
+      } catch (error) {
+        persistenceWarning =
+            Localizations.localeOf(context).languageCode == 'hi'
+            ? 'कुछ अभ्यास आँकड़े सेव नहीं हो सके।'
+            : 'Some practice statistics could not be saved.';
+      }
+    }
 
     try {
-      await _saveLocalState(completed: true);
-    } catch (_) {
-      return;
+      await _localStore.appendHistory(widget.classNumber, {
+        'type': 'quiz_attempt',
+        ...attempt.toJson(),
+      });
+    } catch (error) {
+      persistenceWarning ??=
+          Localizations.localeOf(context).languageCode == 'hi'
+          ? 'टेस्ट का इतिहास सेव नहीं हो सका।'
+          : 'The test history could not be saved.';
     }
-    if (!mounted) return;
-    setState(() => _quizCompleted = true);
-    await _localStore.appendHistory(widget.classNumber, {
-      'subject': widget.subject,
-      'chapter': widget.chapter,
-      'setNumber': widget.setNumber,
-      'attempted': _answers.length,
-      'correct': _correctCount,
-      'incorrect': _wrongCount,
-      'total': widget.questions.length,
-      'completedAt': DateTime.now().toUtc().toIso8601String(),
-      'studySeconds': DateTime.now().difference(_sessionStartedAt).inSeconds,
-      if (_hintedQuestionIds.isNotEmpty) ...{
-        'hintsUsed': _hintedQuestionIds.length,
-        'questionsAnsweredWithHints': _answeredWithHints,
-        'questionsAnsweredWithoutHints': _answeredWithoutHints,
-      },
-    });
 
     if (!mounted) return;
 
     if (widget.onFinish != null) {
-      widget.onFinish!(result);
+      widget.onFinish!(Map<String, int>.unmodifiable(_answers));
     } else {
-      Navigator.maybePop(context, result);
+      Navigator.of(context).pushReplacement<void, void>(
+        MaterialPageRoute(
+          builder: (_) => QuizResultScreen(
+            result: attempt,
+            persistenceWarning: persistenceWarning,
+          ),
+        ),
+      );
     }
   }
 
