@@ -35,10 +35,8 @@ class DailyChallengeScreen extends StatelessWidget {
                 title: Text(day == 'मं' ? 'आज की चुनौती' : '$day की चुनौती'),
                 subtitle: const Text('20 मिश्रित प्रश्न'),
                 trailing: const Icon(Icons.chevron_right),
-                onTap: () => Navigator.pushNamed(
-                  context,
-                  '/student/subject-sets',
-                ),
+                onTap: () =>
+                    Navigator.pushNamed(context, '/student/subject-sets'),
               ),
             ),
           ),
