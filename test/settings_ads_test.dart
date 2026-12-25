@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:vision_class/navigation/student_navigation_shell.dart';
+import 'package:vision_class/screens/settings_screen.dart';
 
 void main() {
   testWidgets(
@@ -44,4 +45,17 @@ void main() {
       );
     },
   );
+
+  testWidgets('Application Settings page does not contain these ads', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: SettingsScreen()),
+    );
+    await tester.pump();
+
+    expect(find.byKey(const ValueKey('settings-banner-top')), findsNothing);
+    expect(find.byKey(const ValueKey('settings-native-ad')), findsNothing);
+    expect(find.byKey(const ValueKey('settings-banner-bottom')), findsNothing);
+  });
 }
