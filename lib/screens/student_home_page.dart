@@ -321,7 +321,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                               selectedClass: selectedClass,
                             ),
 
-                            const SizedBox(height: 22),
+                            const SizedBox(height: 34),
 
                             _buildMotivationalQuote(),
 
