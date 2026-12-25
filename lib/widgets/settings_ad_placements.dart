@@ -21,7 +21,7 @@ class SettingsAdPlacements extends StatelessWidget {
     mainAxisSize: MainAxisSize.min,
     children: [
       SizedBox(height: VisionSpacing.section),
-      SettingsBannerAd(
+      InlineBannerAd(
         key: ValueKey('settings-banner-top'),
         adUnitId: bannerAdUnitId,
       ),
@@ -31,7 +31,7 @@ class SettingsAdPlacements extends StatelessWidget {
         adUnitId: nativeAdUnitId,
       ),
       SizedBox(height: VisionSpacing.section),
-      SettingsBannerAd(
+      InlineBannerAd(
         key: ValueKey('settings-banner-bottom'),
         adUnitId: bannerAdUnitId,
       ),
@@ -39,16 +39,21 @@ class SettingsAdPlacements extends StatelessWidget {
   );
 }
 
-class SettingsBannerAd extends StatefulWidget {
-  const SettingsBannerAd({super.key, required this.adUnitId});
+class InlineBannerAd extends StatefulWidget {
+  const InlineBannerAd({
+    super.key,
+    required this.adUnitId,
+    this.margin = EdgeInsets.zero,
+  });
 
   final String adUnitId;
+  final EdgeInsets margin;
 
   @override
-  State<SettingsBannerAd> createState() => _SettingsBannerAdState();
+  State<InlineBannerAd> createState() => _InlineBannerAdState();
 }
 
-class _SettingsBannerAdState extends State<SettingsBannerAd> {
+class _InlineBannerAdState extends State<InlineBannerAd> {
   BannerAd? _bannerAd;
   AdSize? _adSize;
   double? _lastWidth;
@@ -79,7 +84,7 @@ class _SettingsBannerAdState extends State<SettingsBannerAd> {
     final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (!mounted || generation != _loadGeneration) return;
     if (size == null) {
-      debugPrint('Could not determine the Settings banner ad size.');
+      debugPrint('Could not determine the banner ad size.');
       return;
     }
 
@@ -101,7 +106,7 @@ class _SettingsBannerAdState extends State<SettingsBannerAd> {
           });
         },
         onAdFailedToLoad: (ad, error) {
-          debugPrint('Settings banner ad failed to load: $error');
+          debugPrint('Banner ad failed to load: $error');
           unawaited(ad.dispose());
           if (mounted && generation == _loadGeneration) {
             setState(() {
@@ -118,7 +123,7 @@ class _SettingsBannerAdState extends State<SettingsBannerAd> {
     try {
       await banner.load();
     } catch (error) {
-      debugPrint('Settings banner ad request failed: $error');
+      debugPrint('Banner ad request failed: $error');
       await banner.dispose();
       if (mounted && generation == _loadGeneration) {
         setState(() {
@@ -146,18 +151,21 @@ class _SettingsBannerAdState extends State<SettingsBannerAd> {
       return const SizedBox.shrink();
     }
 
-    return Column(
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        _AdvertisementLabel(),
-        Center(
-          child: SizedBox(
-            width: size.width.toDouble(),
-            height: size.height.toDouble(),
-            child: AdWidget(ad: banner),
+    return Padding(
+      padding: widget.margin,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          _AdvertisementLabel(),
+          Center(
+            child: SizedBox(
+              width: size.width.toDouble(),
+              height: size.height.toDouble(),
+              child: AdWidget(ad: banner),
+            ),
           ),
-        ),
-      ],
+        ],
+      ),
     );
   }
 }
