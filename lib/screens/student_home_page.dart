@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
@@ -197,6 +198,7 @@ class StudentHomePage extends StatefulWidget {
 class _StudentHomePageState extends State<StudentHomePage> {
   late int selectedClass;
   late final PageController _quoteController;
+  Timer? _quoteTimer;
   int _quoteIndex = 0;
 
   static const _quotes = [
@@ -238,10 +240,21 @@ class _StudentHomePageState extends State<StudentHomePage> {
     super.initState();
     selectedClass = widget.initialClass;
     _quoteController = PageController();
+    _quoteTimer = Timer.periodic(const Duration(seconds: 2), (_) {
+      if (!mounted || !_quoteController.hasClients) return;
+
+      final nextIndex = (_quoteIndex + 1) % _quotes.length;
+      _quoteController.animateToPage(
+        nextIndex,
+        duration: const Duration(milliseconds: 400),
+        curve: Curves.easeInOut,
+      );
+    });
   }
 
   @override
   void dispose() {
+    _quoteTimer?.cancel();
     _quoteController.dispose();
     super.dispose();
   }
