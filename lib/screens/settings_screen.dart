@@ -290,6 +290,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ],
                   ),
                 ),
+                const SizedBox(height: VisionSpacing.section),
+                SettingsNativeAd(
+                  key: const ValueKey('application-settings-native-ad'),
+                  adUnitId:
+                      AdMobConfiguration
+                          .activeApplicationSettingsNativeAdUnitId,
+                ),
+                const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Local Learning Data'),
                 const SizedBox(height: VisionSpacing.item),
                 VisionCard(
