@@ -205,7 +205,6 @@ class SciencePracticeInterfaceScreen extends StatelessWidget {
             ),
           )
           .toList(),
-      onFinish: (_) => Navigator.pop(context),
     );
   }
 }

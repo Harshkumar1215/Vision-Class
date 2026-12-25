@@ -215,6 +215,5 @@ class HindiPracticeInterfaceScreen extends StatelessWidget {
           ),
         )
         .toList(growable: false),
-    onFinish: (_) => Navigator.pop(context),
   );
 }

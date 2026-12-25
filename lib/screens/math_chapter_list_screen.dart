@@ -205,7 +205,6 @@ class MathPracticeInterfaceScreen extends StatelessWidget {
             ),
           )
           .toList(),
-      onFinish: (_) => Navigator.pop(context),
     );
   }
 }
