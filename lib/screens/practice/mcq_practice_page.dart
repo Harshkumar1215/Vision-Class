@@ -1526,6 +1526,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     if (_quizCompleted) return;
     setState(() => _quizCompleted = true);
 
+    final isHindi = Localizations.localeOf(context).languageCode == 'hi';
     final submittedAt = DateTime.now();
     final questions = [
       for (var index = 0; index < widget.questions.length; index++)
@@ -1562,7 +1563,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     try {
       await _saveLocalState(completed: true, submission: attempt.toJson());
     } catch (error) {
-      persistenceWarning = Localizations.localeOf(context).languageCode == 'hi'
+      persistenceWarning = isHindi
           ? 'टेस्ट का परिणाम डिवाइस पर सेव नहीं हो सका।'
           : 'The test result could not be saved on this device.';
     }
@@ -1592,7 +1593,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         }
       } catch (error) {
         persistenceWarning =
-            Localizations.localeOf(context).languageCode == 'hi'
+            isHindi
             ? 'कुछ अभ्यास आँकड़े सेव नहीं हो सके।'
             : 'Some practice statistics could not be saved.';
       }
@@ -1605,7 +1606,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       });
     } catch (error) {
       persistenceWarning ??=
-          Localizations.localeOf(context).languageCode == 'hi'
+          isHindi
           ? 'टेस्ट का इतिहास सेव नहीं हो सका।'
           : 'The test history could not be saved.';
     }
