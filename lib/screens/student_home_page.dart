@@ -615,12 +615,14 @@ class _GlassContainer extends StatelessWidget {
   final bool isDark;
   final double radius;
   final EdgeInsetsGeometry padding;
+  final Color? surfaceColor;
 
   const _GlassContainer({
     required this.child,
     required this.isDark,
     this.radius = 20,
     this.padding = const EdgeInsets.all(12),
+    this.surfaceColor,
   });
 
   @override
@@ -628,46 +630,27 @@ class _GlassContainer extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(radius),
+        border: Border.all(
+          color: isDark ? VisionColors.darkBorder : VisionColors.cardBorder,
+        ),
         boxShadow: [
           BoxShadow(
             color: isDark
-                ? Colors.black.withOpacity(0.15)
-                : GlassColors.navy.withOpacity(0.06),
-            blurRadius: 14,
-            offset: const Offset(0, 5),
+                ? Colors.black.withOpacity(0.12)
+                : GlassColors.navy.withOpacity(0.035),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
           ),
         ],
       ),
       child: ClipRRect(
         borderRadius: BorderRadius.circular(radius),
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 14, sigmaY: 14),
-          child: Container(
-            padding: padding,
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(radius),
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: isDark
-                    ? [
-                        const Color(0xFF24435F).withOpacity(0.78),
-                        const Color(0xFF142F48).withOpacity(0.85),
-                      ]
-                    : [
-                        Colors.white.withOpacity(0.92),
-                        const Color(0xFFF8FBFF).withOpacity(0.65),
-                      ],
-              ),
-              border: Border.all(
-                width: 1.2,
-                color: isDark
-                    ? Colors.white.withOpacity(0.13)
-                    : Colors.white.withOpacity(0.95),
-              ),
-            ),
-            child: child,
-          ),
+        child: Container(
+          padding: padding,
+          color: isDark
+              ? GlassColors.darkGlass
+              : surfaceColor ?? GlassColors.lightGlass,
+          child: child,
         ),
       ),
     );
@@ -695,14 +678,12 @@ class _LiquidBackground extends StatelessWidget {
                 end: Alignment.bottomRight,
                 colors: isDark
                     ? const [
-                        Color(0xFF071B30),
-                        Color(0xFF102C48),
-                        Color(0xFF071B30),
+                        VisionColors.darkBackground,
+                        VisionColors.darkSecondarySurface,
                       ]
                     : const [
-                        Color(0xFFE8EFF8),
-                        Color(0xFFF3F7FD),
-                        Color(0xFFDCE8F7),
+                        VisionColors.appBackground,
+                        VisionColors.secondarySurface,
                       ],
               ),
             ),
@@ -714,7 +695,7 @@ class _LiquidBackground extends StatelessWidget {
           right: -85,
           child: _orb(
             size: 220,
-            color: const Color(0xFF78B8E8).withOpacity(isDark ? 0.13 : 0.26),
+            color: VisionColors.softBlue.withOpacity(isDark ? 0.05 : 0.35),
           ),
         ),
 
@@ -763,14 +744,9 @@ class _VisionHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ClipRect(
-      child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 18, sigmaY: 18),
-        child: Container(
+    return Container(
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-          color: isDark
-              ? const Color(0xFF142D47).withOpacity(0.85)
-              : Colors.white.withOpacity(0.85),
+          color: isDark ? GlassColors.darkGlass : GlassColors.lightGlass,
           child: Row(
             children: [
               // ORIGINAL LOGO.PNG
@@ -816,8 +792,8 @@ class _VisionHeader extends StatelessWidget {
                               text: 'CLASS',
                               style: TextStyle(
                                 color: isDark
-                                    ? const Color(0xFFFF6565)
-                                    : GlassColors.red,
+                                    ? VisionColors.darkSage
+                                    : VisionColors.sageGreen,
                               ),
                             ),
                           ],
@@ -841,12 +817,12 @@ class _VisionHeader extends StatelessWidget {
                             const TextSpan(text: 'Learn '),
                             const TextSpan(
                               text: '•',
-                              style: TextStyle(color: Color(0xFFD4A500)),
+                              style: TextStyle(color: VisionColors.warmGold),
                             ),
                             const TextSpan(text: ' Grow '),
                             const TextSpan(
                               text: '•',
-                              style: TextStyle(color: Color(0xFFD4A500)),
+                              style: TextStyle(color: VisionColors.warmGold),
                             ),
                             const TextSpan(text: ' Succeed'),
                           ],
@@ -855,7 +831,7 @@ class _VisionHeader extends StatelessWidget {
                           fontSize: 11,
                           fontWeight: FontWeight.w600,
                           color: isDark
-                              ? const Color(0xFFDCE8F7)
+                              ? VisionColors.darkSecondaryText
                               : GlassColors.navy,
                         ),
                       ),
@@ -883,8 +859,6 @@ class _VisionHeader extends StatelessWidget {
               ),
             ],
           ),
-        ),
-      ),
     );
   }
 }
