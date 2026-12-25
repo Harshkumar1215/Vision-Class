@@ -385,7 +385,6 @@ final studentScreens = <ScreenSpec>[
       'Password / email',
       'Privacy',
       'Cache',
-      'About',
     ]),
   ]),
   s('ST-41', '/student/achievements', 'Achievements', [

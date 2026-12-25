@@ -297,32 +297,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ),
                 const SizedBox(height: VisionSpacing.section),
-                const VisionSectionTitle('About Application'),
-                const SizedBox(height: VisionSpacing.item),
-                const VisionCard(
-                  child: Column(
-                    children: [
-                      ListTile(
-                        leading: Icon(
-                          Icons.info_outline,
-                          color: VisionColors.royalBlue,
-                        ),
-                        title: Text('Vision Class'),
-                        subtitle: Text('Version 1.0.0+1 · Bihar Board Edition'),
-                      ),
-                      Divider(),
-                      ListTile(
-                        leading: Icon(
-                          Icons.storage_outlined,
-                          color: VisionColors.royalBlue,
-                        ),
-                        title: Text('Inbuilt Dart Question Engine'),
-                        subtitle: Text('Local JSON · 100% Offline Practice'),
-                      ),
-                    ],
-                  ),
-                ),
-                const SizedBox(height: VisionSpacing.section),
                 ElevatedButton(
                   onPressed: _saving ? null : _save,
                   child: Text(
