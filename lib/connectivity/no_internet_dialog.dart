@@ -1,6 +1,6 @@
-import 'dart:ui';
-
 import 'package:material_ui/material_ui.dart';
+
+import '../design_system/vision_colors.dart';
 
 class NoInternetDialog extends StatelessWidget {
   const NoInternetDialog({
@@ -12,23 +12,21 @@ class NoInternetDialog extends StatelessWidget {
   final VoidCallback onRetry;
   final bool isChecking;
 
-  static const navy = Color(0xFF00264D);
-  static const blue = Color(0xFF0074C8);
-  static const gold = Color(0xFFFFCA08);
+  static const navy = VisionColors.primaryText;
+  static const blue = VisionColors.oceanBlue;
+  static const gold = VisionColors.warmGold;
 
   @override
   Widget build(BuildContext context) {
     final isDark = Theme.of(context).brightness == Brightness.dark;
-    final textColor = isDark ? const Color(0xFFF1F7FF) : navy;
+    final textColor = isDark ? VisionColors.darkPrimaryText : navy;
     final mutedColor = isDark
-        ? const Color(0xFFA7C3DF)
-        : const Color(0xFF647D99);
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
 
     return PopScope(
       canPop: false,
-      child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 14, sigmaY: 14),
-        child: Dialog(
+      child: Dialog(
           elevation: 0,
           backgroundColor: Colors.transparent,
           insetPadding: const EdgeInsets.symmetric(
@@ -44,19 +42,26 @@ class NoInternetDialog extends StatelessWidget {
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                   colors: isDark
-                      ? const [Color(0xFF1C3953), Color(0xFF142F48)]
-                      : const [Color(0xFFFFFFFF), Color(0xFFF0F6FF)],
+                      ? const [
+                          VisionColors.darkSecondarySurface,
+                          VisionColors.darkCard,
+                        ]
+                      : const [
+                          VisionColors.cardBackground,
+                          VisionColors.secondarySurface,
+                        ],
                 ),
-                borderRadius: BorderRadius.circular(26),
+                borderRadius: BorderRadius.circular(24),
                 border: Border.all(
-                  color: isDark ? const Color(0xFF34536F) : Colors.white,
-                  width: 1.3,
+                  color: isDark
+                      ? VisionColors.darkBorder
+                      : VisionColors.cardBorder,
                 ),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withValues(alpha: 0.16),
-                    blurRadius: 30,
-                    offset: const Offset(0, 12),
+                    color: Colors.black.withValues(alpha: 0.08),
+                    blurRadius: 16,
+                    offset: const Offset(0, 6),
                   ),
                 ],
               ),
@@ -91,15 +96,15 @@ class NoInternetDialog extends StatelessWidget {
                       padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
                         color: isDark
-                            ? const Color(0xFF10283E)
-                            : const Color(0xFFE8EFF8),
-                        borderRadius: BorderRadius.circular(13),
+                            ? VisionColors.darkSecondarySurface
+                            : VisionColors.secondarySurface,
+                        borderRadius: BorderRadius.circular(14),
                       ),
                       child: Row(
                         children: [
                           Icon(
                             Icons.verified_user_outlined,
-                            color: isDark ? const Color(0xFF8EC5FF) : blue,
+                            color: isDark ? VisionColors.darkPrimary : blue,
                           ),
                           const SizedBox(width: 9),
                           Expanded(
@@ -118,9 +123,11 @@ class NoInternetDialog extends StatelessWidget {
                         onPressed: isChecking ? null : onRetry,
                         style: ElevatedButton.styleFrom(
                           backgroundColor: isDark
-                              ? const Color(0xFF245A89)
-                              : navy,
-                          foregroundColor: Colors.white,
+                              ? VisionColors.darkPrimary
+                              : VisionColors.oceanBlue,
+                          foregroundColor: isDark
+                              ? VisionColors.darkBackground
+                              : VisionColors.white,
                           shape: RoundedRectangleBorder(
                             borderRadius: BorderRadius.circular(14),
                           ),
@@ -183,17 +190,22 @@ class NoInternetDialog extends StatelessWidget {
             borderRadius: BorderRadius.circular(28),
             gradient: LinearGradient(
               colors: isDark
-                  ? const [Color(0xFF345D82), Color(0xFF1B3853)]
-                  : const [Colors.white, Color(0xFFDCE9F8), Color(0xFFB9D3F0)],
+                  ? const [
+                      VisionColors.darkSecondarySurface,
+                      VisionColors.darkCard,
+                    ]
+                  : const [VisionColors.softMint, VisionColors.softBlue],
             ),
             border: Border.all(
-              color: isDark ? const Color(0xFF527CA0) : Colors.white,
+              color: isDark
+                  ? VisionColors.darkBorder
+                  : VisionColors.cardBorder,
             ),
           ),
           child: Icon(
             Icons.wifi_off_rounded,
             size: 52,
-            color: isDark ? const Color(0xFFD5E7F9) : navy,
+            color: isDark ? VisionColors.darkPrimary : navy,
           ),
         ),
         Positioned(
@@ -204,9 +216,11 @@ class NoInternetDialog extends StatelessWidget {
             height: 33,
             decoration: BoxDecoration(
               shape: BoxShape.circle,
-              color: const Color(0xFFD93636),
+              color: VisionColors.error,
               border: Border.all(
-                color: isDark ? const Color(0xFF142F48) : Colors.white,
+                color: isDark
+                    ? VisionColors.darkCard
+                    : VisionColors.cardBackground,
                 width: 3,
               ),
             ),
@@ -214,6 +228,5 @@ class NoInternetDialog extends StatelessWidget {
           ),
         ),
       ],
-    ),
   );
 }
