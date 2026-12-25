@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'vision_colors.dart';
+import 'vision_motion.dart';
 import 'vision_spacing.dart';
 import 'vision_typography.dart';
 

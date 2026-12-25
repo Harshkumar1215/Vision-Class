@@ -423,7 +423,7 @@ class ExamPatternScreen extends StatelessWidget {
                           const SizedBox(height: 4),
                           Text(
                             row.$3,
-                            style: const TextStyle(
+                            style: TextStyle(
                               color: Theme.of(context).colorScheme.primary,
                               fontWeight: FontWeight.w700,
                             ),
@@ -450,7 +450,7 @@ class ExamPatternScreen extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 8),
-        const Text(
+        Text(
           'यह मॉडल प्रश्नपत्रों पर आधारित प्रस्तावित संरचना है। आधिकारिक नियमों की पुष्टि के बाद अद्यतन करें।',
           style: Theme.of(context).textTheme.bodyMedium,
         ),
@@ -528,7 +528,7 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
         const SizedBox(height: VisionSpacing.section),
         ExamAdSection(
           sectionId: 'omr-practice',
-          footer: const [
+          footer: [
             SizedBox(height: VisionSpacing.item),
             Text(
               'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
@@ -1049,7 +1049,6 @@ class ModelPaperScreen extends StatelessWidget {
             SizedBox(height: 8),
             Text(
               'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
-              style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
           children: [
@@ -1136,7 +1135,6 @@ class OtherExamSubjectsScreen extends StatelessWidget {
             SizedBox(height: 8),
             Text(
               'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
-              style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
           children: [

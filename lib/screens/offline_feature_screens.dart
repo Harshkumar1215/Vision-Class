@@ -296,7 +296,7 @@ class _HeroBanner extends StatelessWidget {
                       children: [
                         Text(
                           'हर दिन $dailyQuestionTarget प्रश्न',
-                          style: const TextStyle(
+                          style: TextStyle(
                             color: isDark
                                 ? VisionColors.darkPrimaryText
                                 : VisionColors.primaryText,
@@ -421,7 +421,7 @@ class _GoalStat extends StatelessWidget {
                 value,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
-                style: const TextStyle(
+                style: TextStyle(
                   color: isDark
                       ? VisionColors.darkPrimaryText
                       : VisionColors.primaryText,
