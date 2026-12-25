@@ -146,7 +146,7 @@ class _PracticeNavigationPage extends StatelessWidget {
           accentColor: VisionColors.royalBlue,
         ),
         const SizedBox(height: VisionSpacing.section),
-        const _NavigationCardTile(
+        _NavigationCardTile(
           title: 'Subject Practice Sets',
           subtitle: 'Practice questions across chapters in one subject',
           icon: Icons.library_books_outlined,
