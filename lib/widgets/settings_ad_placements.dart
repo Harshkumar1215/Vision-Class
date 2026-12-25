@@ -7,30 +7,48 @@ import '../design_system/vision_spacing.dart';
 import '../services/rewarded_hint_ad_manager.dart';
 
 class SettingsAdPlacements extends StatelessWidget {
-  const SettingsAdPlacements({super.key});
+  const SettingsAdPlacements({
+    super.key,
+    required this.bannerAdUnitId,
+    required this.nativeAdUnitId,
+  });
+
+  final String bannerAdUnitId;
+  final String nativeAdUnitId;
 
   @override
   Widget build(BuildContext context) => const Column(
     mainAxisSize: MainAxisSize.min,
     children: [
       SizedBox(height: VisionSpacing.section),
-      _SettingsBannerAd(key: ValueKey('settings-banner-top')),
+      SettingsBannerAd(
+        key: ValueKey('settings-banner-top'),
+        adUnitId: bannerAdUnitId,
+      ),
       SizedBox(height: VisionSpacing.section),
-      _SettingsNativeAd(key: ValueKey('settings-native-ad')),
+      SettingsNativeAd(
+        key: ValueKey('settings-native-ad'),
+        adUnitId: nativeAdUnitId,
+      ),
       SizedBox(height: VisionSpacing.section),
-      _SettingsBannerAd(key: ValueKey('settings-banner-bottom')),
+      SettingsBannerAd(
+        key: ValueKey('settings-banner-bottom'),
+        adUnitId: bannerAdUnitId,
+      ),
     ],
   );
 }
 
-class _SettingsBannerAd extends StatefulWidget {
-  const _SettingsBannerAd({super.key});
+class SettingsBannerAd extends StatefulWidget {
+  const SettingsBannerAd({super.key, required this.adUnitId});
+
+  final String adUnitId;
 
   @override
-  State<_SettingsBannerAd> createState() => _SettingsBannerAdState();
+  State<SettingsBannerAd> createState() => _SettingsBannerAdState();
 }
 
-class _SettingsBannerAdState extends State<_SettingsBannerAd> {
+class _SettingsBannerAdState extends State<SettingsBannerAd> {
   BannerAd? _bannerAd;
   AdSize? _adSize;
   double? _lastWidth;
@@ -67,7 +85,7 @@ class _SettingsBannerAdState extends State<_SettingsBannerAd> {
 
     late final BannerAd banner;
     banner = BannerAd(
-      adUnitId: AdMobConfiguration.activeSettingsBannerAdUnitId,
+      adUnitId: widget.adUnitId,
       size: size,
       request: const AdRequest(),
       listener: BannerAdListener(
@@ -144,14 +162,16 @@ class _SettingsBannerAdState extends State<_SettingsBannerAd> {
   }
 }
 
-class _SettingsNativeAd extends StatefulWidget {
-  const _SettingsNativeAd({super.key});
+class SettingsNativeAd extends StatefulWidget {
+  const SettingsNativeAd({super.key, required this.adUnitId});
+
+  final String adUnitId;
 
   @override
-  State<_SettingsNativeAd> createState() => _SettingsNativeAdState();
+  State<SettingsNativeAd> createState() => _SettingsNativeAdState();
 }
 
-class _SettingsNativeAdState extends State<_SettingsNativeAd> {
+class _SettingsNativeAdState extends State<SettingsNativeAd> {
   NativeAd? _nativeAd;
   bool _loaded = false;
   int _loadGeneration = 0;
@@ -170,7 +190,7 @@ class _SettingsNativeAdState extends State<_SettingsNativeAd> {
     final colors = Theme.of(context).colorScheme;
     late final NativeAd ad;
     ad = NativeAd(
-      adUnitId: AdMobConfiguration.activeSettingsNativeAdUnitId,
+      adUnitId: widget.adUnitId,
       request: const AdRequest(),
       nativeTemplateStyle: NativeTemplateStyle(
         templateType: TemplateType.small,
