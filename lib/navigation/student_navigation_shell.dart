@@ -298,9 +298,9 @@ class _ProfileNavigationPage extends StatelessWidget {
           title: 'Profile',
           subtitle: 'View and edit your account details',
           icon: Icons.account_circle_outlined,
-          onTap: () => Navigator.of(context).push(
-            MaterialPageRoute(builder: (_) => ProfileScreen()),
-          ),
+          onTap: () =>
+              Navigator.of(context)
+                  .push(MaterialPageRoute(builder: (_) => ProfileScreen())),
           accentColor: VisionColors.royalBlue,
         ),
         const _NavigationCardTile(

@@ -104,8 +104,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         if (!_loaded) {
           _name.text = snapshot.data!['displayName'] as String? ?? '';
           _school.text = snapshot.data!['schoolName'] as String? ?? '';
-          _selectedClass =
-              snapshot.data!['selectedClass'] as int? ?? 10;
+          _selectedClass = snapshot.data!['selectedClass'] as int? ?? 10;
           _initialClass = _selectedClass;
           _loaded = true;
         }
