@@ -353,57 +353,62 @@ class ExamPatternScreen extends StatelessWidget {
           icon: Icons.article_outlined,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (final row in const [
-          ('गणित', 'लिखित 100', 'MCQ 100 / हल 50'),
-          ('विज्ञान', 'लिखित 80 + प्रायोगिक 20', 'MCQ 80 / हल 40'),
-          ('हिन्दी', 'लिखित 100', 'MCQ 100 / हल 50'),
-          ('अंग्रेजी', 'लिखित 100', 'MCQ 100 / हल 50'),
-          ('संस्कृत', 'लिखित 100', 'MCQ 100 / हल 50'),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: LayoutBuilder(
-                builder: (context, constraints) {
-                  final compact = constraints.maxWidth < 330;
-                  final title = Text(
-                    row.$1,
-                    style: const TextStyle(
-                      fontWeight: FontWeight.w800,
-                      fontSize: 16,
-                    ),
-                  );
-                  final details = Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(row.$2),
-                      const SizedBox(height: 4),
-                      Text(
-                        row.$3,
+        ExamAdSection(
+          sectionId: 'exam-pattern',
+          children: [
+            for (final row in const [
+              ('गणित', 'लिखित 100', 'MCQ 100 / हल 50'),
+              ('विज्ञान', 'लिखित 80 + प्रायोगिक 20', 'MCQ 80 / हल 40'),
+              ('हिन्दी', 'लिखित 100', 'MCQ 100 / हल 50'),
+              ('अंग्रेजी', 'लिखित 100', 'MCQ 100 / हल 50'),
+              ('संस्कृत', 'लिखित 100', 'MCQ 100 / हल 50'),
+            ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: LayoutBuilder(
+                    builder: (context, constraints) {
+                      final compact = constraints.maxWidth < 330;
+                      final title = Text(
+                        row.$1,
                         style: const TextStyle(
-                          color: VisionColors.royalBlue,
-                          fontWeight: FontWeight.w700,
+                          fontWeight: FontWeight.w800,
+                          fontSize: 16,
                         ),
-                      ),
-                    ],
-                  );
-                  if (compact) {
-                    return Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [title, const SizedBox(height: 8), details],
-                    );
-                  }
-                  return Row(
-                    children: [
-                      Expanded(flex: 2, child: title),
-                      const SizedBox(width: 8),
-                      Expanded(flex: 3, child: details),
-                    ],
-                  );
-                },
+                      );
+                      final details = Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(row.$2),
+                          const SizedBox(height: 4),
+                          Text(
+                            row.$3,
+                            style: const TextStyle(
+                              color: VisionColors.royalBlue,
+                              fontWeight: FontWeight.w700,
+                            ),
+                          ),
+                        ],
+                      );
+                      if (compact) {
+                        return Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [title, const SizedBox(height: 8), details],
+                        );
+                      }
+                      return Row(
+                        children: [
+                          Expanded(flex: 2, child: title),
+                          const SizedBox(width: 8),
+                          Expanded(flex: 3, child: details),
+                        ],
+                      );
+                    },
+                  ),
+                ),
               ),
-            ),
-          ),
+          ],
+        ),
         const SizedBox(height: 8),
         const Text(
           'यह मॉडल प्रश्नपत्रों पर आधारित प्रस्तावित संरचना है। आधिकारिक नियमों की पुष्टि के बाद अद्यतन करें।',
