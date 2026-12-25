@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:io';
 
 import 'package:flutter/services.dart';
@@ -6,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/services/local_learning_store.dart';
+import 'package:vision_class/services/rewarded_hint_ad_manager.dart';
 
 void main() {
   testWidgets('practice store persists hint state', (tester) async {
@@ -21,7 +23,9 @@ void main() {
         completed: false,
         correctCount: 0,
         startedAt: DateTime(2026),
+        quizSessionId: 'session-one',
         hintedQuestionIds: const {'q1'},
+        rewardEarnedQuestionIds: const {'q1'},
         eliminatedOptionIndices: const {
           'q1': [1, 3],
         },
@@ -37,7 +41,9 @@ void main() {
         ) ??
         const <String, dynamic>{};
     expect(progress['resumeIndex'], 1);
+    expect(progress['quizSessionId'], 'session-one');
     expect(progress['hintedQuestionIds'], ['q1']);
+    expect(progress['rewardEarnedQuestionIds'], ['q1']);
     expect(progress['eliminatedOptionIndices'], {
       'q1': [1, 3],
     });
@@ -77,6 +83,7 @@ void main() {
           setNumber: 1,
           questions: questions,
           localStore: store,
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
         ),
       ),
     );
@@ -96,7 +103,7 @@ void main() {
     expect(firstEliminated, hasLength(2));
     expect(firstEliminated, isNot(contains(0)));
     expect(find.text('0 attempted'), findsOneWidget);
-    expect(find.text('2 incorrect options eliminated.'), findsOneWidget);
+    expect(find.text('50:50 Hint Unlocked!'), findsOneWidget);
 
     final originalOrder = [
       'Correct one',
@@ -173,6 +180,7 @@ void main() {
           setNumber: 1,
           questions: questions,
           localStore: store,
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
         ),
       ),
     );
@@ -206,6 +214,7 @@ void main() {
           ],
           initialAnswers: const {'answered-question': 0},
           localStore: store,
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
         ),
       ),
     );
@@ -257,6 +266,7 @@ void main() {
             ),
           ],
           localStore: store,
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
         ),
       ),
     );
@@ -307,6 +317,7 @@ void main() {
             ),
           ],
           localStore: store,
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
         ),
       ),
     );
