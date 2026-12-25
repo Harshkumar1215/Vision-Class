@@ -28,7 +28,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
 
   Future<Map<String, dynamic>> _loadProfile() async {
     final profile = await _local.loadCachedAccountProfile();
-    return profile;
+    return profile ?? <String, dynamic>{};
   }
 
   @override
@@ -92,8 +92,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
         if (snapshot.hasError) {
           return Center(
             child: TextButton(
-              onPressed: () =>
-                  setState(() => _profile = _local.loadCachedAccountProfile()),
+              onPressed: () => setState(() => _profile = _loadProfile()),
               child: const Text('Could not load profile. Retry'),
             ),
           );
