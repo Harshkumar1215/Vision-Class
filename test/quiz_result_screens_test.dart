@@ -111,8 +111,10 @@ void main() {
     await tester.tap(find.text('Finish Review'));
     await tester.pumpAndSettle();
     expect(find.text('Test Result'), findsOneWidget);
-    await tester.ensureVisible(
+    await tester.scrollUntilVisible(
       find.byKey(const ValueKey('quiz-result-action-banner')),
+      300,
+      scrollable: find.byType(Scrollable).first,
     );
     await tester.pumpAndSettle();
     expect(find.byType(InlineBannerAd), findsOneWidget);
