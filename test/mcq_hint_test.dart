@@ -87,6 +87,24 @@ void main() {
     await tester.pump();
     expect(find.text('1 attempted'), findsOneWidget);
     expect(find.text('Hint Used'), findsOneWidget);
+    expect(find.text('Explanation one.'), findsNothing);
+
+    final remainingWrong = [1, 2, 3].firstWhere(
+      (index) => !firstEliminated.contains(index),
+    );
+    await tester.tap(
+      find.byKey(ValueKey('answer-option-hint-q1-$remainingWrong')),
+    );
+    await tester.pump();
+    expect(
+      find.byKey(ValueKey('selected-option-hint-q1-$remainingWrong')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('selected-option-hint-q1-0')),
+      findsNothing,
+    );
+    expect(find.text('1 attempted'), findsOneWidget);
 
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
@@ -104,9 +122,28 @@ void main() {
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
+    await _waitForLocalState(tester);
+
+    await tester.pumpWidget(const SizedBox.shrink());
+    await tester.pump();
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Mathematics',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 1,
+          questions: questions,
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+    expect(find.text('Question 2 of 2'), findsOneWidget);
+    expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
+    expect(find.text('Hint Used'), findsOneWidget);
   });
 
-  testWidgets('hint is disabled when the current answer is evaluated', (
+  testWidgets('hint works with an unsubmitted selected answer', (
     tester,
   ) async {
     await _configureLocalStorage(tester);
@@ -133,13 +170,55 @@ void main() {
     await _waitForLocalState(tester);
 
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
-    await tester.pump();
+    await tester.pumpAndSettle();
+
+    final eliminated = _eliminatedIndices(tester, 'answered-question');
+    expect(eliminated, hasLength(2));
+    expect(eliminated, isNot(contains(1)));
+    expect(find.text('Hint Used'), findsOneWidget);
+    expect(find.text('Explanation.'), findsNothing);
+    expect(
+      find.byKey(const ValueKey('selected-option-answered-question-1')),
+      findsOneWidget,
+    );
+    expect(find.text(eliminated.contains(1) ? '0 attempted' : '1 attempted'), findsOneWidget);
+  });
+
+  testWidgets('hint is disabled for unsupported question formats', (
+    tester,
+  ) async {
+    await _configureLocalStorage(tester);
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Science',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 2,
+          questions: [
+            MCQQuestion(
+              id: 'unsupported-question',
+              question: 'Three options?',
+              options: ['A', 'B', 'C'],
+              correctIndex: 1,
+              explanation: '',
+            ),
+          ],
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
 
     expect(
-      find.byKey(const ValueKey('eliminated-option-answered-question-0')),
+      tester
+          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .hasFlag(SemanticsFlag.isEnabled),
+      isFalse,
+    );
+    expect(
+      find.byKey(const ValueKey('eliminated-option-unsupported-question-0')),
       findsNothing,
     );
-    expect(find.text('Hint Used'), findsNothing);
   });
 }
 
