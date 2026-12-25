@@ -1,21 +1,22 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_colors.dart';
 import '../design_system/vision_spacing.dart';
 
-const _navy = Color(0xFF14265C);
-const _royalBlue = Color(0xFF2547D9);
-const _primaryBlue = Color(0xFF3459CE);
-const _gold = Color(0xFFFFC857);
-const _lightBackground = Color(0xFFF4F6FC);
-const _darkBackground = Color(0xFF0B1120);
-const _lightCard = Color(0xFFFFFFFF);
-const _darkCard = Color(0xFF151E30);
-const _lightText = Color(0xFF172344);
-const _darkText = Color(0xFFF8FAFC);
-const _lightSecondary = Color(0xFF64748B);
-const _darkSecondary = Color(0xFF94A3B8);
-const _lightBorder = Color(0xFFE2E8F0);
-const _darkBorder = Color(0xFF263247);
+const _navy = VisionColors.primaryText;
+const _royalBlue = VisionColors.oceanBlue;
+const _primaryBlue = VisionColors.oceanBlue;
+const _gold = VisionColors.warmGold;
+const _lightBackground = VisionColors.appBackground;
+const _darkBackground = VisionColors.darkBackground;
+const _lightCard = VisionColors.cardBackground;
+const _darkCard = VisionColors.darkCard;
+const _lightText = VisionColors.primaryText;
+const _darkText = VisionColors.darkPrimaryText;
+const _lightSecondary = VisionColors.secondaryText;
+const _darkSecondary = VisionColors.darkSecondaryText;
+const _lightBorder = VisionColors.cardBorder;
+const _darkBorder = VisionColors.darkBorder;
 
 class DailyChallengeScreen extends StatefulWidget {
   const DailyChallengeScreen({super.key});
@@ -233,14 +234,15 @@ class _HeroBanner extends StatelessWidget {
       gradient: const LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
-        colors: [_navy, _royalBlue],
+        colors: [VisionColors.softMint, VisionColors.softBlue],
       ),
       borderRadius: BorderRadius.circular(24),
+      border: Border.all(color: VisionColors.cardBorder),
       boxShadow: [
         BoxShadow(
-          color: _royalBlue.withValues(alpha: isDark ? 0.22 : 0.18),
-          blurRadius: 24,
-          offset: const Offset(0, 10),
+          color: VisionColors.primaryText.withValues(alpha: 0.05),
+          blurRadius: 10,
+          offset: const Offset(0, 3),
         ),
       ],
     ),
@@ -250,9 +252,13 @@ class _HeroBanner extends StatelessWidget {
         Positioned(
           top: -38,
           right: -24,
-          child: _DecorationCircle(diameter: 150),
+          child: _DecorationCircle(diameter: 150, isDark: isDark),
         ),
-        Positioned(top: 72, right: 86, child: _DecorationCircle(diameter: 36)),
+        Positioned(
+          top: 72,
+          right: 86,
+          child: _DecorationCircle(diameter: 36, isDark: isDark),
+        ),
         Padding(
           padding: const EdgeInsets.all(20),
           child: Column(
@@ -289,7 +295,7 @@ class _HeroBanner extends StatelessWidget {
                         Text(
                           'हर दिन $dailyQuestionTarget प्रश्न',
                           style: const TextStyle(
-                            color: Colors.white,
+                            color: VisionColors.primaryText,
                             fontSize: 24,
                             height: 1.2,
                             fontWeight: FontWeight.w800,
@@ -299,7 +305,7 @@ class _HeroBanner extends StatelessWidget {
                         Text(
                           'रोज़ अभ्यास करें और अपनी तैयारी मजबूत बनाएं।',
                           style: TextStyle(
-                            color: Colors.white.withValues(alpha: 0.84),
+                            color: VisionColors.secondaryText,
                             fontSize: 14,
                             height: 1.4,
                           ),
@@ -317,6 +323,7 @@ class _HeroBanner extends StatelessWidget {
                       icon: Icons.my_location_rounded,
                       label: 'दैनिक लक्ष्य',
                       value: '$dailyQuestionTarget प्रश्न',
+                      isDark: isDark,
                     ),
                   ),
                   const SizedBox(width: 10),
@@ -325,6 +332,7 @@ class _HeroBanner extends StatelessWidget {
                       icon: Icons.calendar_view_week_rounded,
                       label: 'साप्ताहिक लक्ष्य',
                       value: '$weeklyQuestionTarget प्रश्न',
+                      isDark: isDark,
                     ),
                   ),
                 ],
@@ -338,9 +346,10 @@ class _HeroBanner extends StatelessWidget {
 }
 
 class _DecorationCircle extends StatelessWidget {
-  const _DecorationCircle({required this.diameter});
+  const _DecorationCircle({required this.diameter, required this.isDark});
 
   final double diameter;
+  final bool isDark;
 
   @override
   Widget build(BuildContext context) => Container(
@@ -348,8 +357,10 @@ class _DecorationCircle extends StatelessWidget {
     height: diameter,
     decoration: BoxDecoration(
       shape: BoxShape.circle,
-      border: Border.all(color: Colors.white.withValues(alpha: 0.10)),
-      color: Colors.white.withValues(alpha: 0.035),
+      border: Border.all(
+        color: VisionColors.sageGreen.withValues(alpha: isDark ? 0.12 : 0.20),
+      ),
+      color: VisionColors.sageGreen.withValues(alpha: isDark ? 0.04 : 0.08),
     ),
   );
 }
@@ -359,20 +370,22 @@ class _GoalStat extends StatelessWidget {
     required this.icon,
     required this.label,
     required this.value,
+    required this.isDark,
   });
 
   final IconData icon;
   final String label;
   final String value;
+  final bool isDark;
 
   @override
   Widget build(BuildContext context) => Container(
     constraints: const BoxConstraints(minHeight: 64),
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
     decoration: BoxDecoration(
-      color: Colors.white.withValues(alpha: 0.10),
+      color: VisionColors.cardBackground.withValues(alpha: 0.42),
       borderRadius: BorderRadius.circular(14),
-      border: Border.all(color: Colors.white.withValues(alpha: 0.13)),
+      border: Border.all(color: VisionColors.sageGreen.withValues(alpha: 0.18)),
     ),
     child: Row(
       children: [
@@ -388,7 +401,7 @@ class _GoalStat extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  color: Colors.white.withValues(alpha: 0.78),
+                  color: VisionColors.secondaryText,
                   fontSize: 11,
                   fontWeight: FontWeight.w500,
                 ),
@@ -399,7 +412,7 @@ class _GoalStat extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
-                  color: Colors.white,
+                  color: VisionColors.primaryText,
                   fontSize: 13,
                   fontWeight: FontWeight.w700,
                 ),
@@ -503,16 +516,16 @@ class _TrackerTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tileColor = isToday
-        ? _royalBlue
+        ? VisionColors.softMint
         : isDark
         ? _darkCard
         : Colors.white;
     final foreground = isToday
-        ? Colors.white
+        ? _lightText
         : isDark
         ? _darkSecondary
         : _lightSecondary;
-    final statusColor = isToday ? _gold : foreground;
+    final statusColor = isToday ? VisionColors.sageGreen : foreground;
     final statusIcon = isToday
         ? Icons.bolt_rounded
         : isPast
@@ -577,8 +590,8 @@ class _TodayChallengeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final cardColor = isDark
-        ? const Color(0xFF16243F)
-        : const Color(0xFFEAF0FF);
+        ? VisionColors.darkSecondarySurface
+        : VisionColors.softCream;
     final titleColor = isDark ? _darkText : _navy;
     final secondaryColor = isDark ? _darkSecondary : _lightSecondary;
 
@@ -589,13 +602,13 @@ class _TodayChallengeCard extends StatelessWidget {
         color: cardColor,
         borderRadius: BorderRadius.circular(20),
         border: Border.all(
-          color: _primaryBlue.withValues(alpha: isDark ? 0.55 : 0.32),
+          color: VisionColors.sageGreen.withValues(alpha: isDark ? 0.45 : 0.32),
         ),
         boxShadow: [
           BoxShadow(
-            color: _primaryBlue.withValues(alpha: isDark ? 0.12 : 0.08),
-            blurRadius: 18,
-            offset: const Offset(0, 6),
+            color: VisionColors.primaryText.withValues(alpha: 0.04),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
           ),
         ],
       ),
@@ -722,8 +735,8 @@ class _WeeklyChallengeCard extends StatelessWidget {
     final isPast = day.date.weekday < todayWeekday;
     final surface = isToday
         ? isDark
-              ? const Color(0xFF17294A)
-              : const Color(0xFFEAF0FF)
+              ? VisionColors.darkSecondarySurface
+              : VisionColors.softMint
         : isDark
         ? _darkCard
         : _lightCard;
@@ -768,8 +781,8 @@ class _WeeklyChallengeCard extends StatelessWidget {
                   color: isToday
                       ? _gold.withValues(alpha: isDark ? 0.18 : 0.24)
                       : isDark
-                      ? const Color(0xFF202C41)
-                      : const Color(0xFFF1F5F9),
+                      ? VisionColors.darkBackground
+                      : VisionColors.secondarySurface,
                   borderRadius: BorderRadius.circular(14),
                 ),
                 child: Icon(
