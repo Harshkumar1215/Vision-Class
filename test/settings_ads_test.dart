@@ -73,6 +73,10 @@ void main() {
   testWidgets('Application Settings page has two banners and one native ad', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(900, 2000);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
     SharedPreferences.setMockInitialValues({
       'offline_uid': 'application-settings-ads-test',
     });
