@@ -165,12 +165,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         question.correctIndex < question.options.length;
   }
 
-  int get _answeredWithHints => _answers.keys
-      .where(_hintedQuestionIds.contains)
-      .length;
+  int get _answeredWithHints =>
+      _answers.keys.where(_hintedQuestionIds.contains).length;
 
-  int get _answeredWithoutHints =>
-      _answers.length - _answeredWithHints;
+  int get _answeredWithoutHints => _answers.length - _answeredWithHints;
 
   Color get _textColor => _dark ? MCQColors.darkText : MCQColors.navy;
 
@@ -676,10 +674,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             ),
           ),
           const SizedBox(height: 14),
-          ...List.generate(
-            _question!.options.length,
-            _buildAnswerOption,
-          ),
+          ...List.generate(_question!.options.length, _buildAnswerOption),
           if (_answered) ...[
             const SizedBox(height: 6),
             Card(
@@ -1829,17 +1824,13 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                 children: [
                   AnimatedSwitcher(
                     duration: const Duration(milliseconds: 300),
-                    transitionBuilder: (child, animation) =>
-                        RotationTransition(
-                          turns: Tween<double>(
-                            begin: -0.06,
-                            end: 0,
-                          ).animate(animation),
-                          child: ScaleTransition(
-                            scale: animation,
-                            child: child,
-                          ),
-                        ),
+                    transitionBuilder: (child, animation) => RotationTransition(
+                      turns: Tween<double>(
+                        begin: -0.06,
+                        end: 0,
+                      ).animate(animation),
+                      child: ScaleTransition(scale: animation, child: child),
+                    ),
                     child: Icon(
                       icon,
                       key: ValueKey(widget.used),

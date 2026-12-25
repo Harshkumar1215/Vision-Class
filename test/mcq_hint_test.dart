@@ -56,14 +56,14 @@ void main() {
     for (var index = 0; index < originalOrder.length - 1; index++) {
       expect(
         tester.getTopLeft(find.text(originalOrder[index])).dy,
-        lessThan(
-          tester.getTopLeft(find.text(originalOrder[index + 1])).dy,
-        ),
+        lessThan(tester.getTopLeft(find.text(originalOrder[index + 1])).dy),
       );
     }
 
     await tester.tap(
-      find.byKey(ValueKey('eliminated-option-hint-q1-${firstEliminated.first}')),
+      find.byKey(
+        ValueKey('eliminated-option-hint-q1-${firstEliminated.first}'),
+      ),
     );
     await tester.pump();
     expect(find.text('0 attempted'), findsOneWidget);
