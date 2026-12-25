@@ -84,17 +84,14 @@ class ScienceChapterListScreen extends StatelessWidget {
                             (ch['questionCount'] as int) == 0
                                 ? 'Questions coming soon'
                                 : "${ch['questionCount']} MCQs",
-                            style: Theme.of(context).textTheme.bodySmall
-                                ?.copyWith(
-                              color: VisionColors.secondaryText,
-                            ),
+                            style: Theme.of(context).textTheme.bodySmall,
                           ),
                         ],
                       ),
                     ),
-                    const Icon(
+                    Icon(
                       Icons.chevron_right,
-                      color: VisionColors.secondaryText,
+                      color: Theme.of(context).colorScheme.onSurfaceVariant,
                     ),
                   ],
                 ),
