@@ -178,238 +178,240 @@ class QuizResultScreen extends StatelessWidget {
           surfaceTintColor: Colors.transparent,
         ),
         body: ListView(
-        padding: const EdgeInsets.all(16),
-        children: [
-          Container(
-            padding: const EdgeInsets.all(20),
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                colors: isDark
-                    ? const [
-                        VisionColors.darkSecondarySurface,
-                        VisionColors.darkCard,
-                      ]
-                    : const [VisionColors.softMint, VisionColors.softBlue],
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-              ),
-              borderRadius: BorderRadius.circular(22),
-              border: Border.all(
-                color: isDark
-                    ? VisionColors.darkBorder
-                    : VisionColors.cardBorder,
-              ),
-            ),
-            child: Column(
-              children: [
-                const Icon(
-                  Icons.emoji_events_rounded,
-                  size: 42,
-                  color: VisionColors.warmGold,
+          padding: const EdgeInsets.all(16),
+          children: [
+            Container(
+              padding: const EdgeInsets.all(20),
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  colors: isDark
+                      ? const [
+                          VisionColors.darkSecondarySurface,
+                          VisionColors.darkCard,
+                        ]
+                      : const [VisionColors.softMint, VisionColors.softBlue],
+                  begin: Alignment.topLeft,
+                  end: Alignment.bottomRight,
                 ),
-                const SizedBox(height: 8),
-                Text(
-                  isHindi ? 'टेस्ट पूरा हुआ' : 'Test Completed',
-                  style: TextStyle(
-                    color: primaryText,
-                    fontSize: 22,
-                    fontWeight: FontWeight.w800,
-                  ),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  '${result.subject} · ${result.testName}',
-                  textAlign: TextAlign.center,
-                  style: TextStyle(color: secondaryText, fontSize: 13),
-                ),
-                const SizedBox(height: 18),
-                SizedBox(
-                  width: 148,
-                  height: 148,
-                  child: Stack(
-                    alignment: Alignment.center,
-                    children: [
-                      TweenAnimationBuilder<double>(
-                        tween: Tween<double>(
-                          begin: 0,
-                          end: result.scorePercentage / 100,
-                        ),
-                        duration: MediaQuery.disableAnimationsOf(context)
-                            ? Duration.zero
-                            : const Duration(milliseconds: 700),
-                        curve: Curves.easeOutCubic,
-                        builder: (context, value, _) => SizedBox.expand(
-                          child: CircularProgressIndicator(
-                            value: value,
-                            strokeWidth: 10,
-                            backgroundColor: Colors.white.withValues(
-                              alpha: 0.18,
-                            ),
-                            valueColor: const AlwaysStoppedAnimation(
-                              VisionColors.warmGold,
-                            ),
-                          ),
-                        ),
-                      ),
-                      Column(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Text(
-                            '${result.scorePercentage.toStringAsFixed(0)}%',
-                            style: TextStyle(
-                              color: primaryText,
-                              fontSize: 30,
-                              fontWeight: FontWeight.w800,
-                            ),
-                          ),
-                          Text(
-                            '${result.finalScore}/${result.totalQuestions}',
-                            style: TextStyle(
-                              color: secondaryText,
-                              fontSize: 13,
-                            ),
-                          ),
-                        ],
-                      ),
-                    ],
-                  ),
-                ),
-              ],
-            ),
-          ),
-          if (persistenceWarning != null) ...[
-            const SizedBox(height: 12),
-            _ResultCard(
-              color: card,
-              child: Text(
-                persistenceWarning!,
-                style: TextStyle(color: secondaryText),
-              ),
-            ),
-          ],
-          const SizedBox(height: 16),
-          Wrap(
-            spacing: 10,
-            runSpacing: 10,
-            children: [
-              _ResultMetric(
-                title: isHindi ? 'सही' : 'Correct',
-                value: result.correctAnswers,
-                color: isDark ? VisionColors.darkSuccess : VisionColors.success,
-                background: card,
-              ),
-              _ResultMetric(
-                title: isHindi ? 'गलत' : 'Incorrect',
-                value: result.incorrectAnswers,
-                color: isDark ? VisionColors.darkError : VisionColors.error,
-                background: card,
-              ),
-              _ResultMetric(
-                title: isHindi ? 'छोड़े गए' : 'Unattempted',
-                value: result.unattemptedQuestions,
-                color: secondaryText,
-                background: card,
-              ),
-              _ResultMetric(
-                title: isHindi ? 'प्रयास किए' : 'Attempted',
-                value: result.attemptedQuestions,
-                color: scoreColor,
-                background: card,
-              ),
-              _ResultMetric(
-                title: isHindi ? 'कुल प्रश्न' : 'Total Questions',
-                value: result.totalQuestions,
-                color: scoreColor,
-                background: card,
-              ),
-            ],
-          ),
-          const SizedBox(height: 12),
-          _ResultCard(
-            color: card,
-            child: Column(
-              children: [
-                _ResultLine(
-                  label: isHindi ? 'अंतिम अंक' : 'Final Score',
-                  value: '${result.finalScore}/${result.totalQuestions}',
-                  textColor: primaryText,
-                ),
-                _ResultLine(
-                  label: isHindi ? 'सटीकता' : 'Accuracy',
-                  value: '${result.accuracyPercentage.toStringAsFixed(1)}%',
-                  textColor: primaryText,
-                ),
-                _ResultLine(
-                  label: isHindi ? 'अंक प्रतिशत' : 'Score Percentage',
-                  value: '${result.scorePercentage.toStringAsFixed(1)}%',
-                  textColor: primaryText,
-                ),
-                _ResultLine(
-                  label: isHindi ? 'समय' : 'Time Taken',
-                  value: _formatDuration(result.totalTimeSeconds),
-                  textColor: primaryText,
-                ),
-                _ResultLine(
-                  label: isHindi ? 'संकेत इस्तेमाल' : 'Hints Used',
-                  value: '${result.hintsUsed}',
-                  textColor: primaryText,
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 18),
-          if (result.mistakeQuestions.isNotEmpty)
-            FilledButton.icon(
-              onPressed: () => Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (_) => MistakeReviewScreen(result: result),
+                borderRadius: BorderRadius.circular(22),
+                border: Border.all(
+                  color: isDark
+                      ? VisionColors.darkBorder
+                      : VisionColors.cardBorder,
                 ),
               ),
-              icon: const Icon(Icons.menu_book_rounded),
-              label: Text(
-                isHindi
-                    ? '${result.incorrectAnswers} गलत प्रश्नों के समाधान देखें'
-                    : 'Review Your Mistakes (${result.incorrectAnswers})',
-              ),
-              style: FilledButton.styleFrom(
-                minimumSize: const Size.fromHeight(52),
-                backgroundColor: scoreColor,
-                foregroundColor: isDark
-                    ? VisionColors.darkBackground
-                    : VisionColors.white,
-                shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(16),
-                ),
-              ),
-            )
-          else
-            _ResultCard(
-              color: card,
-              child: Row(
+              child: Column(
                 children: [
-                  Icon(
-                    Icons.check_circle,
-                    color: isDark
-                        ? VisionColors.darkSuccess
-                        : VisionColors.success,
+                  const Icon(
+                    Icons.emoji_events_rounded,
+                    size: 42,
+                    color: VisionColors.warmGold,
                   ),
-                  const SizedBox(width: 10),
-                  Expanded(
-                    child: Text(
-                      isHindi
-                          ? 'बहुत बढ़िया! समीक्षा के लिए कोई गलत उत्तर नहीं है।'
-                          : 'Great work! There are no incorrect answers to review.',
-                      style: TextStyle(
-                        color: primaryText,
-                        fontWeight: FontWeight.w600,
-                      ),
+                  const SizedBox(height: 8),
+                  Text(
+                    isHindi ? 'टेस्ट पूरा हुआ' : 'Test Completed',
+                    style: TextStyle(
+                      color: primaryText,
+                      fontSize: 22,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    '${result.subject} · ${result.testName}',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(color: secondaryText, fontSize: 13),
+                  ),
+                  const SizedBox(height: 18),
+                  SizedBox(
+                    width: 148,
+                    height: 148,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        TweenAnimationBuilder<double>(
+                          tween: Tween<double>(
+                            begin: 0,
+                            end: result.scorePercentage / 100,
+                          ),
+                          duration: MediaQuery.disableAnimationsOf(context)
+                              ? Duration.zero
+                              : const Duration(milliseconds: 700),
+                          curve: Curves.easeOutCubic,
+                          builder: (context, value, _) => SizedBox.expand(
+                            child: CircularProgressIndicator(
+                              value: value,
+                              strokeWidth: 10,
+                              backgroundColor: Colors.white.withValues(
+                                alpha: 0.18,
+                              ),
+                              valueColor: const AlwaysStoppedAnimation(
+                                VisionColors.warmGold,
+                              ),
+                            ),
+                          ),
+                        ),
+                        Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              '${result.scorePercentage.toStringAsFixed(0)}%',
+                              style: TextStyle(
+                                color: primaryText,
+                                fontSize: 30,
+                                fontWeight: FontWeight.w800,
+                              ),
+                            ),
+                            Text(
+                              '${result.finalScore}/${result.totalQuestions}',
+                              style: TextStyle(
+                                color: secondaryText,
+                                fontSize: 13,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
                     ),
                   ),
                 ],
               ),
             ),
-          const SizedBox(height: 24),
-        ],
+            if (persistenceWarning != null) ...[
+              const SizedBox(height: 12),
+              _ResultCard(
+                color: card,
+                child: Text(
+                  persistenceWarning!,
+                  style: TextStyle(color: secondaryText),
+                ),
+              ),
+            ],
+            const SizedBox(height: 16),
+            Wrap(
+              spacing: 10,
+              runSpacing: 10,
+              children: [
+                _ResultMetric(
+                  title: isHindi ? 'सही' : 'Correct',
+                  value: result.correctAnswers,
+                  color: isDark
+                      ? VisionColors.darkSuccess
+                      : VisionColors.success,
+                  background: card,
+                ),
+                _ResultMetric(
+                  title: isHindi ? 'गलत' : 'Incorrect',
+                  value: result.incorrectAnswers,
+                  color: isDark ? VisionColors.darkError : VisionColors.error,
+                  background: card,
+                ),
+                _ResultMetric(
+                  title: isHindi ? 'छोड़े गए' : 'Unattempted',
+                  value: result.unattemptedQuestions,
+                  color: secondaryText,
+                  background: card,
+                ),
+                _ResultMetric(
+                  title: isHindi ? 'प्रयास किए' : 'Attempted',
+                  value: result.attemptedQuestions,
+                  color: scoreColor,
+                  background: card,
+                ),
+                _ResultMetric(
+                  title: isHindi ? 'कुल प्रश्न' : 'Total Questions',
+                  value: result.totalQuestions,
+                  color: scoreColor,
+                  background: card,
+                ),
+              ],
+            ),
+            const SizedBox(height: 12),
+            _ResultCard(
+              color: card,
+              child: Column(
+                children: [
+                  _ResultLine(
+                    label: isHindi ? 'अंतिम अंक' : 'Final Score',
+                    value: '${result.finalScore}/${result.totalQuestions}',
+                    textColor: primaryText,
+                  ),
+                  _ResultLine(
+                    label: isHindi ? 'सटीकता' : 'Accuracy',
+                    value: '${result.accuracyPercentage.toStringAsFixed(1)}%',
+                    textColor: primaryText,
+                  ),
+                  _ResultLine(
+                    label: isHindi ? 'अंक प्रतिशत' : 'Score Percentage',
+                    value: '${result.scorePercentage.toStringAsFixed(1)}%',
+                    textColor: primaryText,
+                  ),
+                  _ResultLine(
+                    label: isHindi ? 'समय' : 'Time Taken',
+                    value: _formatDuration(result.totalTimeSeconds),
+                    textColor: primaryText,
+                  ),
+                  _ResultLine(
+                    label: isHindi ? 'संकेत इस्तेमाल' : 'Hints Used',
+                    value: '${result.hintsUsed}',
+                    textColor: primaryText,
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 18),
+            if (result.mistakeQuestions.isNotEmpty)
+              FilledButton.icon(
+                onPressed: () => Navigator.of(context).push<void>(
+                  MaterialPageRoute(
+                    builder: (_) => MistakeReviewScreen(result: result),
+                  ),
+                ),
+                icon: const Icon(Icons.menu_book_rounded),
+                label: Text(
+                  isHindi
+                      ? '${result.incorrectAnswers} गलत प्रश्नों के समाधान देखें'
+                      : 'Review Your Mistakes (${result.incorrectAnswers})',
+                ),
+                style: FilledButton.styleFrom(
+                  minimumSize: const Size.fromHeight(52),
+                  backgroundColor: scoreColor,
+                  foregroundColor: isDark
+                      ? VisionColors.darkBackground
+                      : VisionColors.white,
+                  shape: RoundedRectangleBorder(
+                    borderRadius: BorderRadius.circular(16),
+                  ),
+                ),
+              )
+            else
+              _ResultCard(
+                color: card,
+                child: Row(
+                  children: [
+                    Icon(
+                      Icons.check_circle,
+                      color: isDark
+                          ? VisionColors.darkSuccess
+                          : VisionColors.success,
+                    ),
+                    const SizedBox(width: 10),
+                    Expanded(
+                      child: Text(
+                        isHindi
+                            ? 'बहुत बढ़िया! समीक्षा के लिए कोई गलत उत्तर नहीं है।'
+                            : 'Great work! There are no incorrect answers to review.',
+                        style: TextStyle(
+                          color: primaryText,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            const SizedBox(height: 24),
+          ],
         ),
       ),
     );

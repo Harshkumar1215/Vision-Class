@@ -204,7 +204,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     _rewardedHintAds =
         widget.rewardedHintAdGateway ?? RewardedHintAdManager.instance;
     _resultInterstitialAds =
-        widget.resultInterstitialAdGateway ?? ResultInterstitialAdManager.instance;
+        widget.resultInterstitialAdGateway ??
+        ResultInterstitialAdManager.instance;
     _quizSessionId = '$_practiceKey|${DateTime.now().microsecondsSinceEpoch}';
     _answers = {};
 
