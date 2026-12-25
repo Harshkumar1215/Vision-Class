@@ -19,26 +19,47 @@ class ExamDashboardScreen extends StatelessWidget {
         ),
         const SizedBox(height: VisionSpacing.section),
         for (final item in const [
-          ('परीक्षा परिचय', 'बोर्ड और मैट्रिक परीक्षा की जानकारी', Icons.info_outline),
-          ('सभी विषय', 'अनिवार्य, मातृभाषा और ऐच्छिक विषय', Icons.grid_view_rounded),
-          ('सम्पूर्ण पाठ्यक्रम', 'विषय एवं अध्यायवार पाठ्यक्रम', Icons.menu_book_outlined),
+          (
+            'परीक्षा परिचय',
+            'बोर्ड और मैट्रिक परीक्षा की जानकारी',
+            Icons.info_outline,
+          ),
+          (
+            'सभी विषय',
+            'अनिवार्य, मातृभाषा और ऐच्छिक विषय',
+            Icons.grid_view_rounded,
+          ),
+          (
+            'सम्पूर्ण पाठ्यक्रम',
+            'विषय एवं अध्यायवार पाठ्यक्रम',
+            Icons.menu_book_outlined,
+          ),
           ('परीक्षा पैटर्न', 'प्रश्नपत्र की संरचना', Icons.article_outlined),
           ('अंक विभाजन', 'अध्यायवार एवं विषयवार अंक', Icons.pie_chart_outline),
           ('MCQ पैटर्न', 'वस्तुनिष्ठ प्रश्नों की जानकारी', Icons.quiz_outlined),
           ('OMR शीट', 'उत्तर भरने का अभ्यास और नियम', Icons.ballot_outlined),
-          ('उत्तीर्णता एवं श्रेणी', 'पास होने के नियम और कैलकुलेटर', Icons.emoji_events_outlined),
-          ('प्रायोगिक परीक्षा', 'प्रैक्टिकल और प्रोजेक्ट की जानकारी', Icons.science_outlined),
+          (
+            'उत्तीर्णता एवं श्रेणी',
+            'पास होने के नियम और कैलकुलेटर',
+            Icons.emoji_events_outlined,
+          ),
+          (
+            'प्रायोगिक परीक्षा',
+            'प्रैक्टिकल और प्रोजेक्ट की जानकारी',
+            Icons.science_outlined,
+          ),
           ('परीक्षा के नियम', 'क्या करें और क्या नहीं', Icons.rule_outlined),
           ('परीक्षा की तैयारी', 'तैयारी की checklist', Icons.checklist_rtl),
-          ('सामान्य प्रश्न', 'विद्यार्थियों के प्रश्न और उत्तर', Icons.help_outline),
+          (
+            'सामान्य प्रश्न',
+            'विद्यार्थियों के प्रश्न और उत्तर',
+            Icons.help_outline,
+          ),
         ])
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: VisionCard(
-              onTap: () => Navigator.pushNamed(
-                context,
-                '/exam/${item.$1}',
-              ),
+              onTap: () => Navigator.pushNamed(context, '/exam/${item.$1}'),
               child: ListTile(
                 leading: Icon(item.$3, color: VisionColors.royalBlue),
                 title: Text(item.$1),
@@ -67,10 +88,7 @@ class ExamInfoScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: VisionCard(
-              child: ListTile(
-                title: Text(item.$1),
-                subtitle: Text(item.$2),
-              ),
+              child: ListTile(title: Text(item.$1), subtitle: Text(item.$2)),
             ),
           ),
       ],
@@ -263,9 +281,8 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
                     Expanded(
                       child: IconButton(
                         tooltip: ['क', 'ख', 'ग', 'घ'][option],
-                        onPressed: () => setState(
-                          () => _answers[question] = option,
-                        ),
+                        onPressed: () =>
+                            setState(() => _answers[question] = option),
                         icon: Icon(
                           _answers[question] == option
                               ? Icons.circle
@@ -319,14 +336,18 @@ class PracticalExamScreen extends StatelessWidget {
         VisionCard(
           child: ListTile(
             title: Text('विज्ञान में'),
-            subtitle: Text('प्रयोग, प्रायोगिक पुस्तिका, मौखिक प्रश्न और गतिविधियाँ'),
+            subtitle: Text(
+              'प्रयोग, प्रायोगिक पुस्तिका, मौखिक प्रश्न और गतिविधियाँ',
+            ),
           ),
         ),
         SizedBox(height: 10),
         VisionCard(
           child: ListTile(
             title: Text('सामाजिक विज्ञान में'),
-            subtitle: Text('प्रोजेक्ट, मानचित्र कार्य और विद्यालय की निर्धारित गतिविधियाँ'),
+            subtitle: Text(
+              'प्रोजेक्ट, मानचित्र कार्य और विद्यालय की निर्धारित गतिविधियाँ',
+            ),
           ),
         ),
       ],
