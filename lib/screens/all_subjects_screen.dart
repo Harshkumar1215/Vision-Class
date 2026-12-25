@@ -97,6 +97,28 @@ class AllSubjectsScreen extends StatelessWidget {
                 }
               },
             ),
+          const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('Grammar'),
+          const SizedBox(height: VisionSpacing.item),
+          for (final curriculum in const [
+            GrammarCurriculum.hindi,
+            GrammarCurriculum.sanskrit,
+          ])
+            _SubjectRow(
+              title: curriculum.title,
+              subtitle: 'Grammar topics & practice sets for Class $selectedClass',
+              icon: Icons.translate_outlined,
+              color: VisionColors.royalBlue,
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => GrammarCurriculumScreen(
+                    selectedClass: selectedClass,
+                    curriculum: curriculum,
+                  ),
+                ),
+              ),
+            ),
         ],
       ),
     );
