@@ -15,7 +15,7 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    await _configureLocalStorage(tester);
+    final storageDirectory = await _configureLocalStorage(tester);
     final questions = [
       MCQQuestion(
         id: 'hint-q1',
@@ -123,6 +123,17 @@ void main() {
     await tester.pumpAndSettle();
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
     await _waitForLocalState(tester);
+    final savedFiles = await tester.runAsync(() async {
+      final files = await storageDirectory
+          .list(recursive: true)
+          .where((entry) => entry is File)
+          .cast<File>()
+          .toList();
+      return Future.wait(
+        files.map((file) async => '${file.path}: ${await file.readAsString()}'),
+      );
+    });
+    print('Saved practice files: $savedFiles');
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();
@@ -272,7 +283,7 @@ void main() {
     await _waitForLocalState(tester);
 
     print(
-      'After submit: dialog=${find.text('Submit Test?').evaluate().length}, result=${find.text('Test Result').evaluate().length}, completed=${find.text('Test Completed').evaluate().length}',
+      'After submit: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
     );
     expect(find.text('Test Completed'), findsOneWidget);
     await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
