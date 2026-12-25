@@ -196,11 +196,57 @@ class StudentHomePage extends StatefulWidget {
 
 class _StudentHomePageState extends State<StudentHomePage> {
   late int selectedClass;
+  late final PageController _quoteController;
+  int _quoteIndex = 0;
+
+  static const _quotes = [
+    (
+      'उठो, जागो और तब तक मत रुको, जब तक लक्ष्य प्राप्त न हो जाए।',
+      'स्वामी विवेकानंद',
+    ),
+    (
+      'शिक्षा सबसे शक्तिशाली हथियार है, जिससे आप दुनिया बदल सकते हैं।',
+      'नेल्सन मंडेला',
+    ),
+    (
+      'सपने वे नहीं हैं जो आप सोते समय देखते हैं, सपने वे हैं जो आपको सोने नहीं देते।',
+      'डॉ. ए.पी.जे. अब्दुल कलाम',
+    ),
+    (
+      'जीवन साइकिल चलाने जैसा है। संतुलन बनाए रखने के लिए आगे बढ़ते रहना पड़ता है।',
+      'अल्बर्ट आइंस्टीन',
+    ),
+    ('हजारों मील की यात्रा एक कदम से शुरू होती है।', 'लाओ त्से'),
+    (
+      'अपने जीवन को ऐसे जियो जैसे कल मरना हो, और ऐसे सीखो जैसे हमेशा जीवित रहना हो।',
+      'महात्मा गांधी',
+    ),
+    (
+      'इससे कोई फर्क नहीं पड़ता कि आप कितनी धीरे चलते हैं, जब तक आप रुकते नहीं हैं।',
+      'कन्फ्यूशियस',
+    ),
+    ('शिक्षित बनो, संगठित रहो और संघर्ष करो।', 'डॉ. बी.आर. आंबेडकर'),
+    (
+      'कर्म करने में ही तुम्हारा अधिकार है, उसके फल में नहीं।',
+      'श्रीकृष्ण — भगवद्गीता, 2.47',
+    ),
+    (
+      'हमेशा असंभव लगता है, जब तक वह पूरा नहीं हो जाता।',
+      'नेल्सन मंडेला',
+    ),
+  ];
 
   @override
   void initState() {
     super.initState();
     selectedClass = widget.initialClass;
+    _quoteController = PageController();
+  }
+
+  @override
+  void dispose() {
+    _quoteController.dispose();
+    super.dispose();
   }
 
   @override
@@ -277,6 +323,10 @@ class _StudentHomePageState extends State<StudentHomePage> {
                               isDark: isDark,
                               selectedClass: selectedClass,
                             ),
+
+                            const SizedBox(height: 22),
+
+                            _buildMotivationalQuote(),
 
                             const SizedBox(height: 22),
 
