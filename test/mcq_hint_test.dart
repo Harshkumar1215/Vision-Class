@@ -584,6 +584,8 @@ class _FakeRewardedHintAdGateway implements RewardedHintAdGateway {
   }) async {
     requestedQuestionIds.add(questionId);
     if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
-    return pendingResult?.future ?? outcome;
+    final pending = pendingResult;
+    if (pending != null) return pending.future;
+    return outcome;
   }
 }
