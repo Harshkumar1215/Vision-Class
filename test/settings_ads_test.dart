@@ -49,9 +49,7 @@ void main() {
   testWidgets('Application Settings page does not contain these ads', (
     tester,
   ) async {
-    await tester.pumpWidget(
-      const MaterialApp(home: SettingsScreen()),
-    );
+    await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
     await tester.pump();
 
     expect(find.byKey(const ValueKey('settings-banner-top')), findsNothing);
