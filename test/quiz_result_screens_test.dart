@@ -68,12 +68,19 @@ void main() {
         explanation: 'Second explanation.',
       ),
     ]);
+    expect(result.incorrectAnswers, 2);
+    expect(result.mistakeQuestions, hasLength(2));
 
     await tester.pumpWidget(
       MaterialApp(home: QuizResultScreen(result: result)),
     );
     await tester.pumpAndSettle();
 
+    await tester.scrollUntilVisible(
+      find.text('Review Your Mistakes (2)'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('Review Your Mistakes (2)'), findsOneWidget);
     await tester.tap(find.text('Review Your Mistakes (2)'));
     await tester.pumpAndSettle();
