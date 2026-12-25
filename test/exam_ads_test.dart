@@ -65,6 +65,44 @@ void main() {
     expect(find.byKey(const ValueKey('exam-banner-0')), findsNothing);
   });
 
+  testWidgets('dashboard ads are replaced by the current Exam section ads', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: const ExamDashboardScreen(),
+        routes: {
+          '/exam/परीक्षा परिचय': (_) => const ExamInfoScreen(
+            title: 'परीक्षा का परिचय',
+            items: [
+              ('परीक्षा बोर्ड', 'बिहार विद्यालय परीक्षा समिति'),
+              ('परीक्षा', 'मैट्रिक'),
+              ('कक्षा', '10वीं'),
+              ('परीक्षा माध्यम', 'ऑफलाइन'),
+              ('प्रश्न पढ़ने का समय', '15 मिनट'),
+              ('वस्तुनिष्ठ प्रश्न', 'OMR शीट'),
+              ('विषयनिष्ठ प्रश्न', 'उत्तर पुस्तिका'),
+            ],
+          ),
+        },
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('परीक्षा परिचय'));
+    await tester.pumpAndSettle();
+
+    expect(find.byKey(const ValueKey('exam-banner-0')), findsNothing);
+    expect(find.byKey(const ValueKey('exam-dashboard-native')), findsNothing);
+    expect(
+      find.byKey(const ValueKey('exam-info-परीक्षा का परिचय-banner-1')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-info-परीक्षा का परिचय-native')),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('Exam subpages place ads in each section', (tester) async {
     await tester.pumpWidget(const MaterialApp(home: ExamSubjectsScreen()));
     await tester.pumpAndSettle();
