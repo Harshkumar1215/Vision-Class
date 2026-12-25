@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../design_system/vision_feedback.dart';
@@ -44,6 +46,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   Future<void> _showPrivacyOptions() async {
     try {
       await AdMobConsentManager.instance.showPrivacyOptionsForm();
+      await _loadPrivacyOptionsRequirement();
     } catch (error) {
       debugPrint('Could not show AdMob privacy options: $error');
       _message('Privacy choices could not be opened. Try again later.');
