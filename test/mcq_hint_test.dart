@@ -47,7 +47,7 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    final storageDirectory = await _configureLocalStorage(tester);
+    final store = _MemoryLearningStore();
     final questions = [
       MCQQuestion(
         id: 'hint-q1',
@@ -73,6 +73,7 @@ void main() {
           classNumber: 10,
           setNumber: 1,
           questions: questions,
+          localStore: store,
         ),
       ),
     );
@@ -155,23 +156,6 @@ void main() {
     await tester.pumpAndSettle();
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
     await _waitForLocalState(tester);
-    await tester.runAsync(
-      () => Future<void>.delayed(const Duration(seconds: 2)),
-    );
-    print(
-      'Before recreate: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
-    );
-    final savedFiles = await tester.runAsync(() async {
-      final files = await storageDirectory
-          .list(recursive: true)
-          .where((entry) => entry is File)
-          .cast<File>()
-          .toList();
-      return Future.wait(
-        files.map((file) async => '${file.path}: ${await file.readAsString()}'),
-      );
-    });
-    print('Saved practice files: $savedFiles');
 
     await tester.pumpWidget(const SizedBox.shrink());
     await tester.pump();
@@ -183,13 +167,11 @@ void main() {
           classNumber: 10,
           setNumber: 1,
           questions: questions,
+          localStore: store,
         ),
       ),
     );
     await _waitForLocalState(tester);
-    print(
-      'Restored quiz header: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
-    );
     expect(find.text('Question 2 of 2'), findsOneWidget);
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
     expect(find.text('Hint Used'), findsOneWidget);
@@ -202,7 +184,7 @@ void main() {
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
     addTearDown(tester.view.resetDevicePixelRatio);
-    await _configureLocalStorage(tester);
+    final store = _MemoryLearningStore();
     await tester.pumpWidget(
       MaterialApp(
         home: MCQPracticePage(
@@ -220,6 +202,7 @@ void main() {
             ),
           ],
           initialAnswers: const {'answered-question': 1},
+          localStore: store,
         ),
       ),
     );
@@ -243,7 +226,7 @@ void main() {
   testWidgets('hint is disabled for unsupported question formats', (
     tester,
   ) async {
-    await _configureLocalStorage(tester);
+    final store = _MemoryLearningStore();
     await tester.pumpWidget(
       MaterialApp(
         home: MCQPracticePage(
@@ -260,6 +243,7 @@ void main() {
               explanation: '',
             ),
           ],
+          localStore: store,
         ),
       ),
     );
@@ -280,7 +264,7 @@ void main() {
   testWidgets('answer feedback stays hidden until confirmed submission', (
     tester,
   ) async {
-    await _configureLocalStorage(tester);
+    final store = _MemoryLearningStore();
     await tester.pumpWidget(
       MaterialApp(
         home: MCQPracticePage(
@@ -297,6 +281,7 @@ void main() {
               explanation: 'Actual explanation.',
             ),
           ],
+          localStore: store,
         ),
       ),
     );
@@ -320,9 +305,6 @@ void main() {
     await tester.tap(find.widgetWithText(ElevatedButton, 'Submit Test'));
     await _waitForLocalState(tester);
 
-    print(
-      'After submit: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
-    );
     expect(find.text('Test Completed'), findsOneWidget);
     await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
     await tester.pumpAndSettle();
