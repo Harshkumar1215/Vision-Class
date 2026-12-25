@@ -62,6 +62,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final chapters = _chapters[hindiTitle] ?? const <String>[];
+    final isDark = Theme.of(context).brightness == Brightness.dark;
     return Scaffold(
       appBar: AppBar(title: Text('$title ($hindiTitle)')),
       body: VisionScreenBody(
@@ -80,8 +81,12 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
               child: VisionCard(
                 child: ListTile(
                   leading: CircleAvatar(
-                    backgroundColor: VisionColors.lightBlue,
-                    foregroundColor: VisionColors.royalBlue,
+                    backgroundColor: isDark
+                        ? VisionColors.darkSelectedOption
+                        : VisionColors.softBlue,
+                    foregroundColor: isDark
+                        ? VisionColors.darkPrimary
+                        : VisionColors.oceanBlue,
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
                   title: Text(chapters[i]),

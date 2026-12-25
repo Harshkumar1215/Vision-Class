@@ -140,7 +140,10 @@ class ExamDashboardScreen extends StatelessWidget {
                         onTap: () =>
                             Navigator.pushNamed(context, '/exam/${item.$1}'),
                         child: ListTile(
-                          leading: Icon(item.$3, color: VisionColors.royalBlue),
+                          leading: Icon(
+                            item.$3,
+                            color: Theme.of(context).colorScheme.primary,
+                          ),
                           title: Text(
                             item.$1,
                             style: const TextStyle(fontWeight: FontWeight.w700),
@@ -158,12 +161,15 @@ class ExamDashboardScreen extends StatelessWidget {
                               width: 44,
                               height: 44,
                               decoration: BoxDecoration(
-                                color: VisionColors.lightBlue,
+                                color: Theme.of(context).brightness ==
+                                        Brightness.dark
+                                    ? VisionColors.darkSelectedOption
+                                    : VisionColors.softBlue,
                                 borderRadius: BorderRadius.circular(12),
                               ),
                               child: Icon(
                                 item.$3,
-                                color: VisionColors.royalBlue,
+                                color: Theme.of(context).colorScheme.primary,
                               ),
                             ),
                             const SizedBox(width: 10),
@@ -320,8 +326,11 @@ class ExamSubjectsScreen extends StatelessWidget {
                 child: VisionCard(
                   child: ListTile(
                     leading: CircleAvatar(
-                      backgroundColor: VisionColors.lightBlue,
-                      foregroundColor: VisionColors.royalBlue,
+                      backgroundColor: Theme.of(context).brightness ==
+                              Brightness.dark
+                          ? VisionColors.darkSelectedOption
+                          : VisionColors.softBlue,
+                      foregroundColor: Theme.of(context).colorScheme.primary,
                       child: Text(subject.$1),
                     ),
                     title: Text(subject.$2),
@@ -414,7 +423,7 @@ class ExamPatternScreen extends StatelessWidget {
                           Text(
                             row.$3,
                             style: const TextStyle(
-                              color: VisionColors.royalBlue,
+                              color: Theme.of(context).colorScheme.primary,
                               fontWeight: FontWeight.w700,
                             ),
                           ),
@@ -442,7 +451,7 @@ class ExamPatternScreen extends StatelessWidget {
         const SizedBox(height: 8),
         const Text(
           'यह मॉडल प्रश्नपत्रों पर आधारित प्रस्तावित संरचना है। आधिकारिक नियमों की पुष्टि के बाद अद्यतन करें।',
-          style: TextStyle(color: VisionColors.secondaryText),
+          style: Theme.of(context).textTheme.bodyMedium,
         ),
       ],
     ),
@@ -522,7 +531,7 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
             SizedBox(height: VisionSpacing.item),
             Text(
               'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
-              style: TextStyle(color: VisionColors.secondaryText),
+              style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
           children: [
@@ -550,8 +559,10 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
                                   ? Icons.circle
                                   : Icons.circle_outlined,
                               color: _answers[question] == option
-                                  ? VisionColors.royalBlue
-                                  : VisionColors.secondaryText,
+                                  ? Theme.of(context).colorScheme.primary
+                                  : Theme.of(
+                                      context,
+                                    ).colorScheme.onSurfaceVariant,
                             ),
                           ),
                         ),
@@ -661,7 +672,10 @@ class ExamSyllabusScreen extends StatelessWidget {
                     ),
                   ),
                   child: ListTile(
-                    leading: Icon(subject.$5, color: VisionColors.royalBlue),
+                    leading: Icon(
+                      subject.$5,
+                      color: Theme.of(context).colorScheme.primary,
+                    ),
                     title: Text('${subject.$1} — विषय कोड ${subject.$2}'),
                     subtitle: Text('${subject.$3}\n${subject.$4}'),
                     isThreeLine: true,
@@ -1034,7 +1048,7 @@ class ModelPaperScreen extends StatelessWidget {
             SizedBox(height: 8),
             Text(
               'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
-              style: TextStyle(color: VisionColors.secondaryText),
+              style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
           children: [
@@ -1121,7 +1135,7 @@ class OtherExamSubjectsScreen extends StatelessWidget {
             SizedBox(height: 8),
             Text(
               'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
-              style: TextStyle(color: VisionColors.secondaryText),
+              style: Theme.of(context).textTheme.bodyMedium,
             ),
           ],
           children: [
