@@ -583,7 +583,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       context,
       SnackBar(
         content: Text(
-          isHindi ? '2 गलत विकल्प हटा दिए गए हैं।' : '50:50 Hint Unlocked!',
+          isHindi
+              ? '2 गलत विकल्प हटा दिए गए हैं।'
+              : '2 incorrect options eliminated.',
         ),
       ),
     );
@@ -1880,7 +1882,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
               ? 'विज्ञापन लोड हो रहा है...'
               : 'Loading Ad...'
         : widget.isHindi
-        ? '50:50 संकेत'
+        ? 'संकेत (50:50)'
         : '50:50 Hint';
     final subtitle = widget.used
         ? null

@@ -103,7 +103,7 @@ void main() {
     expect(firstEliminated, hasLength(2));
     expect(firstEliminated, isNot(contains(0)));
     expect(find.text('0 attempted'), findsOneWidget);
-    expect(find.text('50:50 Hint Unlocked!'), findsOneWidget);
+    expect(find.text('2 incorrect options eliminated.'), findsOneWidget);
 
     final originalOrder = [
       'Correct one',
