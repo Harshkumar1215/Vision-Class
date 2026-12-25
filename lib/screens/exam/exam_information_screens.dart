@@ -276,17 +276,44 @@ class ExamPatternScreen extends StatelessWidget {
           Padding(
             padding: const EdgeInsets.only(bottom: 8),
             child: VisionCard(
-              child: ListTile(
-                title: Text(row.$1),
-                subtitle: Text(row.$2),
-                trailing: Text(
-                  row.$3,
-                  textAlign: TextAlign.right,
-                  style: const TextStyle(
-                    color: VisionColors.royalBlue,
-                    fontWeight: FontWeight.w700,
-                  ),
-                ),
+              child: LayoutBuilder(
+                builder: (context, constraints) {
+                  final compact = constraints.maxWidth < 330;
+                  final title = Text(
+                    row.$1,
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w800,
+                      fontSize: 16,
+                    ),
+                  );
+                  final details = Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(row.$2),
+                      const SizedBox(height: 4),
+                      Text(
+                        row.$3,
+                        style: const TextStyle(
+                          color: VisionColors.royalBlue,
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                    ],
+                  );
+                  if (compact) {
+                    return Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [title, const SizedBox(height: 8), details],
+                    );
+                  }
+                  return Row(
+                    children: [
+                      Expanded(flex: 2, child: title),
+                      const SizedBox(width: 8),
+                      Expanded(flex: 3, child: details),
+                    ],
+                  );
+                },
               ),
             ),
           ),
