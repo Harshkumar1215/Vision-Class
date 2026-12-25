@@ -283,6 +283,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   Future<void> _saveLocalState({
     bool completed = false,
     Map<String, dynamic>? submission,
+    Map<String, dynamic>? submission,
   }) {
     final save = _pendingSave.then((_) async {
       await _restoreFuture;
@@ -303,6 +304,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         correctCount: _correctCount,
         hintedQuestionIds: hintedQuestionIds,
         eliminatedOptionIndices: eliminatedOptionIndices,
+        submission: submission,
         submission: submission,
       );
     });
