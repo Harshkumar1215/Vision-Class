@@ -1353,7 +1353,7 @@ class GlassBottomNavigation extends StatelessWidget {
     final items = <_VisionNavItem>[
       const _VisionNavItem(
         id: 'home',
-        label: 'होम',
+        label: 'Home',
         icon: Icons.home_outlined,
         activeIcon: Icons.home_rounded,
       ),
@@ -1361,7 +1361,7 @@ class GlassBottomNavigation extends StatelessWidget {
       if (isSubjectsVisible)
         const _VisionNavItem(
           id: 'subjects',
-          label: 'विषय',
+          label: 'Subjects',
           icon: Icons.grid_view_outlined,
           activeIcon: Icons.grid_view_rounded,
         ),
@@ -1369,14 +1369,14 @@ class GlassBottomNavigation extends StatelessWidget {
       if (isTestVisible)
         const _VisionNavItem(
           id: 'exam',
-          label: 'परीक्षा',
+          label: 'Exam',
           icon: Icons.assignment_outlined,
           activeIcon: Icons.assignment_rounded,
         ),
 
       const _VisionNavItem(
         id: 'settings',
-        label: 'सेटिंग्स',
+        label: 'Settings',
         icon: Icons.settings_outlined,
         activeIcon: Icons.settings_rounded,
       ),
