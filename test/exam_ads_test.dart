@@ -20,16 +20,11 @@ void main() {
     for (final size in [const Size(390, 1000), const Size(900, 1400)]) {
       tester.view.physicalSize = size;
       tester.view.devicePixelRatio = 1;
-      await tester.pumpWidget(
-        const MaterialApp(home: ExamDashboardScreen()),
-      );
+      await tester.pumpWidget(const MaterialApp(home: ExamDashboardScreen()));
       await tester.pumpAndSettle();
 
       for (var index = 0; index < 5; index++) {
-        expect(
-          find.byKey(ValueKey('exam-banner-$index')),
-          findsOneWidget,
-        );
+        expect(find.byKey(ValueKey('exam-banner-$index')), findsOneWidget);
       }
 
       const cardTitlesAfterGroups = [
@@ -43,9 +38,7 @@ void main() {
         expect(
           tester.getTopLeft(find.byKey(ValueKey('exam-banner-$index'))).dy,
           greaterThan(
-            tester.getBottomLeft(
-              find.text(cardTitlesAfterGroups[index]),
-            ).dy,
+            tester.getBottomLeft(find.text(cardTitlesAfterGroups[index])).dy,
           ),
         );
       }

@@ -109,15 +109,10 @@ class ExamDashboardScreen extends StatelessWidget {
               final item = items[index];
               final card = compact
                   ? VisionCard(
-                      onTap: () => Navigator.pushNamed(
-                        context,
-                        '/exam/${item.$1}',
-                      ),
+                      onTap: () =>
+                          Navigator.pushNamed(context, '/exam/${item.$1}'),
                       child: ListTile(
-                        leading: Icon(
-                          item.$3,
-                          color: VisionColors.royalBlue,
-                        ),
+                        leading: Icon(item.$3, color: VisionColors.royalBlue),
                         title: Text(
                           item.$1,
                           style: const TextStyle(fontWeight: FontWeight.w700),
@@ -127,10 +122,8 @@ class ExamDashboardScreen extends StatelessWidget {
                       ),
                     )
                   : VisionCard(
-                      onTap: () => Navigator.pushNamed(
-                        context,
-                        '/exam/${item.$1}',
-                      ),
+                      onTap: () =>
+                          Navigator.pushNamed(context, '/exam/${item.$1}'),
                       child: Row(
                         children: [
                           Container(
@@ -140,10 +133,7 @@ class ExamDashboardScreen extends StatelessWidget {
                               color: VisionColors.lightBlue,
                               borderRadius: BorderRadius.circular(12),
                             ),
-                            child: Icon(
-                              item.$3,
-                              color: VisionColors.royalBlue,
-                            ),
+                            child: Icon(item.$3, color: VisionColors.royalBlue),
                           ),
                           const SizedBox(width: 10),
                           Expanded(
@@ -199,29 +189,24 @@ class ExamDashboardScreen extends StatelessWidget {
                   children.add(buildBanner((index + 1) ~/ 3 - 1));
                 }
               }
-              return Column(
-                children: children,
-              );
+              return Column(children: children);
             }
 
             final children = <Widget>[];
             for (var start = 0; start < items.length; start += 3) {
               final groupStart = start;
-              final end = start + 3 < items.length
-                  ? start + 3
-                  : items.length;
+              final end = start + 3 < items.length ? start + 3 : items.length;
               children.add(
                 GridView.builder(
                   shrinkWrap: true,
                   physics: const NeverScrollableScrollPhysics(),
                   itemCount: end - start,
-                  gridDelegate:
-                      const SliverGridDelegateWithFixedCrossAxisCount(
-                        crossAxisCount: 2,
-                        mainAxisSpacing: 10,
-                        crossAxisSpacing: 10,
-                        mainAxisExtent: 118,
-                      ),
+                  gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                    crossAxisCount: 2,
+                    mainAxisSpacing: 10,
+                    crossAxisSpacing: 10,
+                    mainAxisExtent: 118,
+                  ),
                   itemBuilder: (context, index) =>
                       buildCard(groupStart + index),
                 ),
