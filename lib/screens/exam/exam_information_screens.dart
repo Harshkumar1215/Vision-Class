@@ -18,6 +18,18 @@ Widget _withExamReadableText(BuildContext context, Widget child) {
   );
 }
 
+class _ExamReadableScreenBody extends StatelessWidget {
+  const _ExamReadableScreenBody({required this.children});
+
+  final List<Widget> children;
+
+  @override
+  Widget build(BuildContext context) => _withExamReadableText(
+    context,
+    VisionScreenBody(children: children),
+  );
+}
+
 class ExamDashboardScreen extends StatelessWidget {
   const ExamDashboardScreen({super.key, this.isSelected = true});
 
@@ -26,11 +38,9 @@ class ExamDashboardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final showAds = isSelected && (ModalRoute.of(context)?.isCurrent ?? true);
-    return _withExamReadableText(
-      context,
-      Scaffold(
-        appBar: AppBar(title: const Text('परीक्षा')),
-        body: _ExamReadableScreenBody(
+    return Scaffold(
+      appBar: AppBar(title: const Text('परीक्षा')),
+      body: _ExamReadableScreenBody(
         children: [
           const VisionPremiumBanner(
             title: 'अपनी परीक्षा को समझें',
@@ -251,7 +261,6 @@ class ExamDashboardScreen extends StatelessWidget {
               margin: const EdgeInsets.only(top: VisionSpacing.section),
             ),
         ],
-        ),
       ),
     );
   }
@@ -396,7 +405,7 @@ class ExamPatternScreen extends StatelessWidget {
                         row.$1,
                         style: const TextStyle(
                           fontWeight: FontWeight.w800,
-                          fontSize: 16,
+                          fontSize: 18,
                         ),
                       );
                       final details = Column(
