@@ -65,6 +65,64 @@ void main() {
     expect(find.byKey(const ValueKey('exam-banner-0')), findsNothing);
   });
 
+  testWidgets('Exam subpages place ads in each section', (tester) async {
+    await tester.pumpWidget(const MaterialApp(home: ExamSubjectsScreen()));
+    await tester.pumpAndSettle();
+
+    for (final sectionId in [
+      'subjects-compulsory',
+      'subjects-mother-tongue',
+      'subjects-second-language',
+      'subjects-elective',
+    ]) {
+      expect(find.byKey(ValueKey('exam-$sectionId-banner-1')), findsOneWidget);
+      expect(find.byKey(ValueKey('exam-$sectionId-banner-2')), findsOneWidget);
+      expect(find.byKey(ValueKey('exam-$sectionId-native')), findsOneWidget);
+    }
+
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: ExamInfoScreen(
+          title: 'Frequently asked questions',
+          items: [
+            ('Question 1', 'Answer 1'),
+            ('Question 2', 'Answer 2'),
+            ('Question 3', 'Answer 3'),
+            ('Question 4', 'Answer 4'),
+            ('Question 5', 'Answer 5'),
+            ('Question 6', 'Answer 6'),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(
+      find.byKey(
+        const ValueKey('exam-info-Frequently asked questions-banner-1'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(
+        const ValueKey('exam-info-Frequently asked questions-banner-2'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(
+        const ValueKey('exam-info-Frequently asked questions-banner-3'),
+      ),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(
+        const ValueKey('exam-info-Frequently asked questions-native'),
+      ),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('Exam screen shows five banner placements after each 3 cards', (
     tester,
   ) async {
