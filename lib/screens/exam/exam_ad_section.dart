@@ -18,6 +18,14 @@ class ExamAdSection extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (ModalRoute.of(context)?.isCurrent == false) {
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        mainAxisSize: MainAxisSize.min,
+        children: [...children, ...footer],
+      );
+    }
+
     final middleBannerPositions = children.length > 5
         ? [children.length ~/ 3, children.length * 2 ~/ 3]
         : [children.length ~/ 2];
