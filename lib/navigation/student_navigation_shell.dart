@@ -42,10 +42,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     AllSubjectsScreen(selectedClass: widget.selectedClass),
     const ExamDashboardScreen(),
     const _ProgressNavigationPage(),
-    _ProfileNavigationPage(
-      displayName: widget.displayName,
-      selectedClass: widget.selectedClass,
-    ),
+    const _ProfileNavigationPage(),
   ];
 
   void _selectTab(String tabId) {
@@ -236,13 +233,7 @@ class _ProgressNavigationPage extends StatelessWidget {
 }
 
 class _ProfileNavigationPage extends StatelessWidget {
-  const _ProfileNavigationPage({
-    required this.displayName,
-    required this.selectedClass,
-  });
-
-  final String displayName;
-  final int selectedClass;
+  const _ProfileNavigationPage();
 
   @override
   Widget build(BuildContext context) => Scaffold(
