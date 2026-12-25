@@ -878,11 +878,14 @@ class _VisionBanner extends StatelessWidget {
     return Container(
       decoration: BoxDecoration(
         borderRadius: BorderRadius.circular(22),
+        border: Border.all(
+          color: isDark ? VisionColors.darkBorder : VisionColors.cardBorder,
+        ),
         boxShadow: [
           BoxShadow(
-            color: GlassColors.navy.withOpacity(0.17),
-            blurRadius: 18,
-            offset: const Offset(0, 7),
+            color: GlassColors.navy.withOpacity(0.05),
+            blurRadius: 10,
+            offset: const Offset(0, 3),
           ),
         ],
       ),
@@ -890,11 +893,16 @@ class _VisionBanner extends StatelessWidget {
         borderRadius: BorderRadius.circular(22),
         child: Container(
           constraints: const BoxConstraints(minHeight: 142),
-          decoration: const BoxDecoration(
+          decoration: BoxDecoration(
             gradient: LinearGradient(
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
-              colors: [Color(0xFF00264D), Color(0xFF075B9C), Color(0xFF78B8E8)],
+              colors: isDark
+                  ? const [
+                      VisionColors.darkSecondarySurface,
+                      VisionColors.darkCard,
+                    ]
+                  : const [VisionColors.softMint, VisionColors.softBlue],
               stops: [0, 0.60, 1],
             ),
           ),
@@ -910,8 +918,10 @@ class _VisionBanner extends StatelessWidget {
                   height: 190,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: Colors.white.withOpacity(0.10),
-                    border: Border.all(color: Colors.white.withOpacity(0.12)),
+                    color: VisionColors.sageGreen.withOpacity(0.07),
+                    border: Border.all(
+                      color: VisionColors.sageGreen.withOpacity(0.08),
+                    ),
                   ),
                 ),
               ),
@@ -924,7 +934,7 @@ class _VisionBanner extends StatelessWidget {
                   height: 210,
                   decoration: BoxDecoration(
                     shape: BoxShape.circle,
-                    color: GlassColors.gold.withOpacity(0.12),
+                    color: VisionColors.warmGold.withOpacity(0.10),
                   ),
                 ),
               ),
@@ -947,31 +957,37 @@ class _VisionBanner extends StatelessWidget {
                           Text(
                             'CLASS $selectedClass BIHAR BOARD',
                             style: const TextStyle(
-                              fontSize: 9,
+                              fontSize: 12,
                               fontWeight: FontWeight.w700,
                               letterSpacing: 1.2,
-                              color: Color(0xFFFFDF60),
+                              color: isDark
+                                  ? VisionColors.darkSage
+                                  : VisionColors.sageGreen,
                             ),
                           ),
 
                           const SizedBox(height: 9),
 
-                          const Text(
+                          Text(
                             'Your Vision.',
                             style: TextStyle(
-                              fontSize: 23,
+                              fontSize: 24,
                               fontWeight: FontWeight.w900,
-                              color: Colors.white,
+                              color: isDark
+                                  ? VisionColors.darkPrimaryText
+                                  : VisionColors.primaryText,
                               height: 1.15,
                             ),
                           ),
 
-                          const Text(
+                          Text(
                             'Your Future.',
                             style: TextStyle(
-                              fontSize: 23,
+                              fontSize: 24,
                               fontWeight: FontWeight.w900,
-                              color: Color(0xFFFFDF60),
+                              color: isDark
+                                  ? VisionColors.darkSage
+                                  : VisionColors.oceanBlue,
                               height: 1.15,
                             ),
                           ),
@@ -981,8 +997,10 @@ class _VisionBanner extends StatelessWidget {
                           Text(
                             'Learn • Grow • Succeed',
                             style: TextStyle(
-                              fontSize: 10,
-                              color: Colors.white.withOpacity(0.90),
+                              fontSize: 14,
+                              color: isDark
+                                  ? VisionColors.darkSecondaryText
+                                  : VisionColors.secondaryText,
                               fontWeight: FontWeight.w500,
                             ),
                           ),
@@ -992,7 +1010,7 @@ class _VisionBanner extends StatelessWidget {
 
                     const SizedBox(width: 8),
 
-                    const _GlassEducationIcon(),
+                    _GlassEducationIcon(isDark: isDark),
                   ],
                 ),
               ),
@@ -1009,7 +1027,9 @@ class _VisionBanner extends StatelessWidget {
 // =====================================================
 
 class _GlassEducationIcon extends StatelessWidget {
-  const _GlassEducationIcon();
+  const _GlassEducationIcon({required this.isDark});
+
+  final bool isDark;
 
   @override
   Widget build(BuildContext context) {
@@ -1026,17 +1046,23 @@ class _GlassEducationIcon extends StatelessWidget {
               shape: BoxShape.circle,
               gradient: LinearGradient(
                 colors: [
-                  Colors.white.withOpacity(0.25),
-                  Colors.white.withOpacity(0.06),
+                  VisionColors.sageGreen.withOpacity(0.16),
+                  VisionColors.oceanBlue.withOpacity(0.06),
                 ],
               ),
-              border: Border.all(color: Colors.white.withOpacity(0.40)),
+              border: Border.all(
+                color: VisionColors.sageGreen.withOpacity(0.18),
+              ),
             ),
           ),
 
           const Positioned(
             bottom: 10,
-            child: Icon(Icons.menu_book_rounded, size: 68, color: Colors.white),
+            child: Icon(
+              Icons.menu_book_rounded,
+              size: 68,
+              color: isDark ? VisionColors.darkPrimary : VisionColors.oceanBlue,
+            ),
           ),
 
           const Positioned(
@@ -1044,10 +1070,10 @@ class _GlassEducationIcon extends StatelessWidget {
             child: Icon(
               Icons.school_rounded,
               size: 68,
-              color: GlassColors.gold,
+              color: VisionColors.warmGold,
               shadows: [
                 Shadow(
-                  color: Color(0x6600264D),
+                  color: Color(0x33203A45),
                   blurRadius: 8,
                   offset: Offset(0, 5),
                 ),
@@ -1061,7 +1087,7 @@ class _GlassEducationIcon extends StatelessWidget {
             child: Icon(
               Icons.auto_awesome_rounded,
               size: 16,
-              color: Color(0xFFFFEBA0),
+              color: VisionColors.warmGold,
             ),
           ),
 
@@ -1071,7 +1097,7 @@ class _GlassEducationIcon extends StatelessWidget {
             child: Icon(
               Icons.auto_awesome_rounded,
               size: 12,
-              color: Color(0xFFFFEBA0),
+              color: VisionColors.warmGold,
             ),
           ),
         ],
@@ -1108,7 +1134,7 @@ class _LiquidWavePainter extends CustomPainter {
     canvas.drawPath(
       wave,
       Paint()
-        ..color = Colors.white.withOpacity(0.10)
+        ..color = VisionColors.sageGreen.withOpacity(0.07)
         ..style = PaintingStyle.fill,
     );
 
@@ -1130,7 +1156,7 @@ class _LiquidWavePainter extends CustomPainter {
     canvas.drawPath(
       highlight,
       Paint()
-        ..color = Colors.white.withOpacity(0.30)
+        ..color = VisionColors.sageGreen.withOpacity(0.16)
         ..strokeWidth = 1
         ..style = PaintingStyle.stroke,
     );
