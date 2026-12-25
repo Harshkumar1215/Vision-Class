@@ -53,6 +53,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         'home' => 0,
         'subjects' => 1,
         'test' => 2,
+        'practice' => 2,
         'progress' => 3,
         'profile' => 4,
         _ => _index,
