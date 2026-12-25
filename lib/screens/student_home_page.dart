@@ -534,6 +534,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                 onTap: () => Navigator.pushNamed(context, action.route),
                 borderRadius: BorderRadius.circular(16),
                 child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.center,
                   children: [
                     Container(
@@ -548,7 +549,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                     const SizedBox(width: 8),
                     Expanded(
                       child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                        crossAxisAlignment: CrossAxisAlignment.center,
                         mainAxisAlignment: MainAxisAlignment.center,
                         mainAxisSize: MainAxisSize.min,
                         children: [
