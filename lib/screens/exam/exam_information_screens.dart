@@ -22,62 +22,82 @@ class ExamDashboardScreen extends StatelessWidget {
           builder: (context, constraints) {
             final compact = constraints.maxWidth < 420;
             final items = const [
-          (
-            'परीक्षा परिचय',
-            'बोर्ड और मैट्रिक परीक्षा की जानकारी',
-            Icons.info_outline,
-          ),
-          (
-            'सभी विषय',
-            'अनिवार्य, मातृभाषा और ऐच्छिक विषय',
-            Icons.grid_view_rounded,
-          ),
-          (
-            'सम्पूर्ण पाठ्यक्रम',
-            'विषय एवं अध्यायवार पाठ्यक्रम',
-            Icons.menu_book_outlined,
-          ),
-          ('परीक्षा पैटर्न', 'प्रश्नपत्र की संरचना', Icons.article_outlined),
-          ('अंक विभाजन', 'अध्यायवार एवं विषयवार अंक', Icons.pie_chart_outline),
-          ('MCQ पैटर्न', 'वस्तुनिष्ठ प्रश्नों की जानकारी', Icons.quiz_outlined),
-          ('OMR शीट', 'उत्तर भरने का अभ्यास और नियम', Icons.ballot_outlined),
-          (
-            'उत्तीर्णता एवं श्रेणी',
-            'पास होने के नियम और कैलकुलेटर',
-            Icons.emoji_events_outlined,
-          ),
-          (
-            'लघु उत्तरीय प्रश्न',
-            'संक्षिप्त उत्तर का अंक और संरचना',
-            Icons.short_text,
-          ),
-          (
-            'दीर्घ उत्तरीय प्रश्न',
-            'विस्तृत उत्तर का अंक और संरचना',
-            Icons.menu_book_outlined,
-          ),
-          (
-            'मॉडल प्रश्नपत्र',
-            'प्रश्नपत्र का स्वरूप और खंड',
-            Icons.description_outlined,
-          ),
-          (
-            'अन्य एवं ऐच्छिक विषय',
-            'भाषा और वैकल्पिक विषयों की सूची',
-            Icons.category_outlined,
-          ),
-          (
-            'प्रायोगिक परीक्षा',
-            'प्रैक्टिकल और प्रोजेक्ट की जानकारी',
-            Icons.science_outlined,
-          ),
-          ('परीक्षा के नियम', 'क्या करें और क्या नहीं', Icons.rule_outlined),
-          ('परीक्षा की तैयारी', 'तैयारी की checklist', Icons.checklist_rtl),
-          (
-            'सामान्य प्रश्न',
-            'विद्यार्थियों के प्रश्न और उत्तर',
-            Icons.help_outline,
-          ),
+              (
+                'परीक्षा परिचय',
+                'बोर्ड और मैट्रिक परीक्षा की जानकारी',
+                Icons.info_outline,
+              ),
+              (
+                'सभी विषय',
+                'अनिवार्य, मातृभाषा और ऐच्छिक विषय',
+                Icons.grid_view_rounded,
+              ),
+              (
+                'सम्पूर्ण पाठ्यक्रम',
+                'विषय एवं अध्यायवार पाठ्यक्रम',
+                Icons.menu_book_outlined,
+              ),
+              (
+                'परीक्षा पैटर्न',
+                'प्रश्नपत्र की संरचना',
+                Icons.article_outlined,
+              ),
+              (
+                'अंक विभाजन',
+                'अध्यायवार एवं विषयवार अंक',
+                Icons.pie_chart_outline,
+              ),
+              (
+                'MCQ पैटर्न',
+                'वस्तुनिष्ठ प्रश्नों की जानकारी',
+                Icons.quiz_outlined,
+              ),
+              (
+                'OMR शीट',
+                'उत्तर भरने का अभ्यास और नियम',
+                Icons.ballot_outlined,
+              ),
+              (
+                'उत्तीर्णता एवं श्रेणी',
+                'पास होने के नियम और कैलकुलेटर',
+                Icons.emoji_events_outlined,
+              ),
+              (
+                'लघु उत्तरीय प्रश्न',
+                'संक्षिप्त उत्तर का अंक और संरचना',
+                Icons.short_text,
+              ),
+              (
+                'दीर्घ उत्तरीय प्रश्न',
+                'विस्तृत उत्तर का अंक और संरचना',
+                Icons.menu_book_outlined,
+              ),
+              (
+                'मॉडल प्रश्नपत्र',
+                'प्रश्नपत्र का स्वरूप और खंड',
+                Icons.description_outlined,
+              ),
+              (
+                'अन्य एवं ऐच्छिक विषय',
+                'भाषा और वैकल्पिक विषयों की सूची',
+                Icons.category_outlined,
+              ),
+              (
+                'प्रायोगिक परीक्षा',
+                'प्रैक्टिकल और प्रोजेक्ट की जानकारी',
+                Icons.science_outlined,
+              ),
+              (
+                'परीक्षा के नियम',
+                'क्या करें और क्या नहीं',
+                Icons.rule_outlined,
+              ),
+              ('परीक्षा की तैयारी', 'तैयारी की checklist', Icons.checklist_rtl),
+              (
+                'सामान्य प्रश्न',
+                'विद्यार्थियों के प्रश्न और उत्तर',
+                Icons.help_outline,
+              ),
             ];
             if (compact) {
               return Column(
@@ -86,15 +106,10 @@ class ExamDashboardScreen extends StatelessWidget {
                     Padding(
                       padding: const EdgeInsets.only(bottom: 10),
                       child: VisionCard(
-                        onTap: () => Navigator.pushNamed(
-                          context,
-                          '/exam/${item.$1}',
-                        ),
+                        onTap: () =>
+                            Navigator.pushNamed(context, '/exam/${item.$1}'),
                         child: ListTile(
-                          leading: Icon(
-                            item.$3,
-                            color: VisionColors.royalBlue,
-                          ),
+                          leading: Icon(item.$3, color: VisionColors.royalBlue),
                           title: Text(
                             item.$1,
                             style: const TextStyle(fontWeight: FontWeight.w700),
@@ -120,8 +135,7 @@ class ExamDashboardScreen extends StatelessWidget {
               itemBuilder: (context, index) {
                 final item = items[index];
                 return VisionCard(
-                  onTap: () =>
-                      Navigator.pushNamed(context, '/exam/${item.$1}'),
+                  onTap: () => Navigator.pushNamed(context, '/exam/${item.$1}'),
                   child: Row(
                     children: [
                       Container(
@@ -131,10 +145,7 @@ class ExamDashboardScreen extends StatelessWidget {
                           color: VisionColors.lightBlue,
                           borderRadius: BorderRadius.circular(12),
                         ),
-                        child: Icon(
-                          item.$3,
-                          color: VisionColors.royalBlue,
-                        ),
+                        child: Icon(item.$3, color: VisionColors.royalBlue),
                       ),
                       const SizedBox(width: 10),
                       Expanded(
