@@ -62,14 +62,11 @@ class _SplashScreenState extends State<SplashScreen> {
               Image.asset(
                 'lib/logo.png',
                 height: 120,
-                errorBuilder: (context, error, stackTrace) => const Icon(
-                  Icons.school_outlined,
-                  size: 96,
-                  color: textColor,
-                ),
+                errorBuilder: (context, error, stackTrace) =>
+                    Icon(Icons.school_outlined, size: 96, color: textColor),
               ),
               const SizedBox(height: VisionSpacing.item),
-              const Text(
+              Text(
                 'Vision Class',
                 style: TextStyle(
                   color: textColor,
@@ -78,7 +75,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 ),
               ),
               const SizedBox(height: VisionSpacing.tiny),
-              const Text(
+              Text(
                 'पढ़ें • अभ्यास करें • सफलता पाएं',
                 style: TextStyle(
                   color: secondaryText,
@@ -87,7 +84,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 ),
               ),
               const SizedBox(height: VisionSpacing.section),
-              const Text(
+              Text(
                 'बिहार बोर्ड • कक्षा 10वीं',
                 style: TextStyle(
                   color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
@@ -96,7 +93,7 @@ class _SplashScreenState extends State<SplashScreen> {
                 ),
               ),
               const SizedBox(height: VisionSpacing.section),
-              const SizedBox(
+              SizedBox(
                 width: 28,
                 height: 28,
                 child: CircularProgressIndicator(

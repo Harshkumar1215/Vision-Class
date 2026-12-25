@@ -27,7 +27,7 @@ class WelcomeScreen extends StatelessWidget {
               child: Image.asset(
                 'lib/logo.png',
                 height: 110,
-                errorBuilder: (context, error, stackTrace) => const Icon(
+                errorBuilder: (context, error, stackTrace) => Icon(
                   Icons.school_outlined,
                   size: 80,
                   color: dark
@@ -53,7 +53,7 @@ class WelcomeScreen extends StatelessWidget {
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: VisionSpacing.small),
-            const Center(
+            Center(
               child: VisionBadge(
                 label: 'बिहार बोर्ड · कक्षा 10वीं',
                 color: dark

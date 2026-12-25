@@ -64,7 +64,7 @@ class ProfileScreen extends StatelessWidget {
               ),
               child: Column(
                 children: [
-                  const CircleAvatar(
+                  CircleAvatar(
                     radius: 40,
                     backgroundColor: dark
                         ? VisionColors.darkSecondarySurface
@@ -143,7 +143,6 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: VisionSpacing.item),
           ],
         );
-        }
       },
     ),
   );

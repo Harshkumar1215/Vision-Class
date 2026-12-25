@@ -27,152 +27,147 @@ class NoInternetDialog extends StatelessWidget {
     return PopScope(
       canPop: false,
       child: Dialog(
-          elevation: 0,
-          backgroundColor: Colors.transparent,
-          insetPadding: const EdgeInsets.symmetric(
-            horizontal: 28,
-            vertical: 24,
-          ),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 340),
-            child: Container(
-              padding: const EdgeInsets.fromLTRB(22, 26, 22, 20),
-              decoration: BoxDecoration(
-                gradient: LinearGradient(
-                  begin: Alignment.topLeft,
-                  end: Alignment.bottomRight,
-                  colors: isDark
-                      ? const [
-                          VisionColors.darkSecondarySurface,
-                          VisionColors.darkCard,
-                        ]
-                      : const [
-                          VisionColors.cardBackground,
-                          VisionColors.secondarySurface,
-                        ],
-                ),
-                borderRadius: BorderRadius.circular(24),
-                border: Border.all(
-                  color: isDark
-                      ? VisionColors.darkBorder
-                      : VisionColors.cardBorder,
-                ),
-                boxShadow: [
-                  BoxShadow(
-                    color: Colors.black.withValues(alpha: 0.08),
-                    blurRadius: 16,
-                    offset: const Offset(0, 6),
-                  ),
-                ],
+        elevation: 0,
+        backgroundColor: Colors.transparent,
+        insetPadding: const EdgeInsets.symmetric(horizontal: 28, vertical: 24),
+        child: ConstrainedBox(
+          constraints: const BoxConstraints(maxWidth: 340),
+          child: Container(
+            padding: const EdgeInsets.fromLTRB(22, 26, 22, 20),
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: isDark
+                    ? const [
+                        VisionColors.darkSecondarySurface,
+                        VisionColors.darkCard,
+                      ]
+                    : const [
+                        VisionColors.cardBackground,
+                        VisionColors.secondarySurface,
+                      ],
               ),
-              child: SingleChildScrollView(
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [
-                    Center(child: _wifiIcon(isDark)),
-                    const SizedBox(height: 22),
-                    Text(
-                      'Internet Connection Required',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 22,
-                        fontWeight: FontWeight.w800,
-                        color: textColor,
-                      ),
+              borderRadius: BorderRadius.circular(24),
+              border: Border.all(
+                color: isDark
+                    ? VisionColors.darkBorder
+                    : VisionColors.cardBorder,
+              ),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.black.withValues(alpha: 0.08),
+                  blurRadius: 16,
+                  offset: const Offset(0, 6),
+                ),
+              ],
+            ),
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  Center(child: _wifiIcon(isDark)),
+                  const SizedBox(height: 22),
+                  Text(
+                    'Internet Connection Required',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 22,
+                      fontWeight: FontWeight.w800,
+                      color: textColor,
                     ),
-                    const SizedBox(height: 12),
-                    Text(
-                      'Please connect to the internet to continue using Vision Class.',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(
-                        fontSize: 14,
-                        height: 1.55,
-                        color: mutedColor,
-                      ),
+                  ),
+                  const SizedBox(height: 12),
+                  Text(
+                    'Please connect to the internet to continue using Vision Class.',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontSize: 14,
+                      height: 1.55,
+                      color: mutedColor,
                     ),
-                    const SizedBox(height: 18),
-                    Container(
-                      padding: const EdgeInsets.all(12),
-                      decoration: BoxDecoration(
-                        color: isDark
-                            ? VisionColors.darkSecondarySurface
-                            : VisionColors.secondarySurface,
-                        borderRadius: BorderRadius.circular(14),
+                  ),
+                  const SizedBox(height: 18),
+                  Container(
+                    padding: const EdgeInsets.all(12),
+                    decoration: BoxDecoration(
+                      color: isDark
+                          ? VisionColors.darkSecondarySurface
+                          : VisionColors.secondarySurface,
+                      borderRadius: BorderRadius.circular(14),
+                    ),
+                    child: Row(
+                      children: [
+                        Icon(
+                          Icons.verified_user_outlined,
+                          color: isDark ? VisionColors.darkPrimary : blue,
+                        ),
+                        const SizedBox(width: 9),
+                        Expanded(
+                          child: Text(
+                            'Your progress is safe. The application will automatically resume once your internet connection is restored.',
+                            style: TextStyle(fontSize: 12, color: textColor),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 20),
+                  SizedBox(
+                    height: 54,
+                    child: ElevatedButton(
+                      onPressed: isChecking ? null : onRetry,
+                      style: ElevatedButton.styleFrom(
+                        backgroundColor: isDark
+                            ? VisionColors.darkPrimary
+                            : VisionColors.oceanBlue,
+                        foregroundColor: isDark
+                            ? VisionColors.darkBackground
+                            : VisionColors.white,
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(14),
+                        ),
                       ),
                       child: Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          Icon(
-                            Icons.verified_user_outlined,
-                            color: isDark ? VisionColors.darkPrimary : blue,
-                          ),
-                          const SizedBox(width: 9),
-                          Expanded(
-                            child: Text(
-                              'Your progress is safe. The application will automatically resume once your internet connection is restored.',
-                              style: TextStyle(fontSize: 12, color: textColor),
-                            ),
+                          if (isChecking)
+                            const SizedBox(
+                              width: 19,
+                              height: 19,
+                              child: CircularProgressIndicator(
+                                strokeWidth: 2,
+                                color: gold,
+                              ),
+                            )
+                          else
+                            const Icon(Icons.refresh_rounded, color: gold),
+                          const SizedBox(width: 10),
+                          Text(
+                            isChecking
+                                ? 'Checking Connection...'
+                                : 'Retry Connection',
+                            style: const TextStyle(fontWeight: FontWeight.w700),
                           ),
                         ],
                       ),
                     ),
-                    const SizedBox(height: 20),
-                    SizedBox(
-                      height: 54,
-                      child: ElevatedButton(
-                        onPressed: isChecking ? null : onRetry,
-                        style: ElevatedButton.styleFrom(
-                          backgroundColor: isDark
-                              ? VisionColors.darkPrimary
-                              : VisionColors.oceanBlue,
-                          foregroundColor: isDark
-                              ? VisionColors.darkBackground
-                              : VisionColors.white,
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(14),
-                          ),
-                        ),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: [
-                            if (isChecking)
-                              const SizedBox(
-                                width: 19,
-                                height: 19,
-                                child: CircularProgressIndicator(
-                                  strokeWidth: 2,
-                                  color: gold,
-                                ),
-                              )
-                            else
-                              const Icon(Icons.refresh_rounded, color: gold),
-                            const SizedBox(width: 10),
-                            Text(
-                              isChecking
-                                  ? 'Checking Connection...'
-                                  : 'Retry Connection',
-                              style: const TextStyle(
-                                fontWeight: FontWeight.w700,
-                              ),
-                            ),
-                          ],
-                        ),
-                      ),
-                    ),
-                    const SizedBox(height: 17),
-                    Text(
-                      isChecking
-                          ? 'Checking internet connection...'
-                          : 'Waiting for internet connection...',
-                      textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 11, color: mutedColor),
-                    ),
-                  ],
-                ),
+                  ),
+                  const SizedBox(height: 17),
+                  Text(
+                    isChecking
+                        ? 'Checking internet connection...'
+                        : 'Waiting for internet connection...',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(fontSize: 11, color: mutedColor),
+                  ),
+                ],
               ),
             ),
           ),
         ),
+      ),
     );
   }
 
@@ -196,9 +191,7 @@ class NoInternetDialog extends StatelessWidget {
                   : const [VisionColors.softMint, VisionColors.softBlue],
             ),
             border: Border.all(
-              color: isDark
-                  ? VisionColors.darkBorder
-                  : VisionColors.cardBorder,
+              color: isDark ? VisionColors.darkBorder : VisionColors.cardBorder,
             ),
           ),
           child: Icon(
@@ -227,5 +220,6 @@ class NoInternetDialog extends StatelessWidget {
           ),
         ),
       ],
+    ),
   );
 }
