@@ -1,6 +1,5 @@
 import 'dart:io';
 
-import 'package:flutter/semantics.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
@@ -84,10 +83,10 @@ void main() {
     await _waitForLocalState(tester);
 
     expect(
-      tester
-          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
-          .hasFlag(SemanticsFlag.isEnabled),
-      isTrue,
+      tester.widget<InkWell>(
+        find.byKey(const ValueKey('fifty-fifty-hint')),
+      ).onTap,
+      isNotNull,
     );
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
     await tester.pump();
@@ -261,10 +260,10 @@ void main() {
     await _waitForLocalState(tester);
 
     expect(
-      tester
-          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
-          .hasFlag(SemanticsFlag.isEnabled),
-      isFalse,
+      tester.widget<InkWell>(
+        find.byKey(const ValueKey('fifty-fifty-hint')),
+      ).onTap,
+      isNull,
     );
     expect(
       find.byKey(const ValueKey('eliminated-option-unsupported-question-0')),
@@ -273,10 +272,10 @@ void main() {
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
     expect(
-      tester
-          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
-          .hasFlag(SemanticsFlag.isEnabled),
-      isFalse,
+      tester.widget<InkWell>(
+        find.byKey(const ValueKey('fifty-fifty-hint')),
+      ).onTap,
+      isNull,
     );
     expect(
       find.byKey(
