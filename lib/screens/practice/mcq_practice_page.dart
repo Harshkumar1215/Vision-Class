@@ -207,7 +207,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     try {
       saved = await _localStore.loadPractice(widget.classNumber, _practiceKey);
       bookmarks = await _localStore.loadBookmarks(widget.classNumber);
-    } catch (_) {
+    } catch (error) {
+      debugPrint('Failed to restore practice progress: $error');
       if (mounted) {
         final isHindi = Localizations.localeOf(context).languageCode == 'hi';
         showVisionMessage(
