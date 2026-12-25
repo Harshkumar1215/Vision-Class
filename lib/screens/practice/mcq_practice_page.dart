@@ -8,6 +8,7 @@ import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
+import '../../services/result_interstitial_ad_manager.dart';
 import '../../services/rewarded_hint_ad_manager.dart';
 import '../../widgets/settings_ad_placements.dart';
 import 'quiz_result_screens.dart';
@@ -80,6 +81,7 @@ class MCQPracticePage extends StatefulWidget {
   final Set<String> initialBookmarks;
   final LocalLearningStore? localStore;
   final RewardedHintAdGateway? rewardedHintAdGateway;
+  final ResultInterstitialAdGateway? resultInterstitialAdGateway;
 
   final void Function(MCQQuestion question, int selectedIndex, bool isCorrect)?
   onAnswerSelected;
@@ -101,6 +103,7 @@ class MCQPracticePage extends StatefulWidget {
     this.initialBookmarks = const {},
     this.localStore,
     this.rewardedHintAdGateway,
+    this.resultInterstitialAdGateway,
     this.onAnswerSelected,
     this.onBookmarkChanged,
     this.onFinish,
@@ -124,6 +127,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   final ScrollController _scrollController = ScrollController();
   late final LocalLearningStore _localStore;
   late final RewardedHintAdGateway _rewardedHintAds;
+  late final ResultInterstitialAdGateway _resultInterstitialAds;
   DateTime _sessionStartedAt = DateTime.now();
   late String _quizSessionId;
   late final Future<void> _restoreFuture;
@@ -199,6 +203,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     _localStore = widget.localStore ?? LocalLearningStore();
     _rewardedHintAds =
         widget.rewardedHintAdGateway ?? RewardedHintAdManager.instance;
+    _resultInterstitialAds =
+        widget.resultInterstitialAdGateway ?? ResultInterstitialAdManager.instance;
     _quizSessionId = '$_practiceKey|${DateTime.now().microsecondsSinceEpoch}';
     _answers = {};
 
@@ -1664,6 +1670,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   Future<void> _submitTest() async {
     if (_quizCompleted) return;
     _cancelHintAdRequest();
+    if (widget.onFinish == null) {
+      unawaited(_preloadResultInterstitialAd());
+    }
     setState(() => _quizCompleted = true);
 
     final isHindi = Localizations.localeOf(context).languageCode == 'hi';
@@ -1754,9 +1763,18 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           builder: (_) => QuizResultScreen(
             result: attempt,
             persistenceWarning: persistenceWarning,
+            onExit: _resultInterstitialAds.show,
           ),
         ),
       );
+    }
+  }
+
+  Future<void> _preloadResultInterstitialAd() async {
+    try {
+      await _resultInterstitialAds.preload();
+    } catch (error) {
+      debugPrint('Could not preload the result interstitial ad: $error');
     }
   }
 

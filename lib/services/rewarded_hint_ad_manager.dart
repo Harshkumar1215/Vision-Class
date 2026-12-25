@@ -7,6 +7,8 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 class AdMobConfiguration {
   static const applicationId = 'ca-app-pub-6684577535342922~1655283745';
   static const testRewardedAdUnitId = 'ca-app-pub-3940256099942544/5224354917';
+  static const testResultInterstitialAdUnitId =
+      'ca-app-pub-3940256099942544/1033173712';
   static const testSettingsBannerAdUnitId =
       'ca-app-pub-3940256099942544/9214589741';
   static const testSettingsNativeAdUnitId =
@@ -18,6 +20,8 @@ class AdMobConfiguration {
   static const applicationSettingsBannerAdUnitId =
       'ca-app-pub-6684577535342922/3572989742';
   static const mcqHintBannerAdUnitId = 'ca-app-pub-6684577535342922/9223937529';
+  static const resultInterstitialAdUnitId =
+      'ca-app-pub-6684577535342922/5305387162';
   static const examSectionBannerAdUnitId =
       'ca-app-pub-6684577535342922/1841105678';
   static const examSectionNativeAdUnitId =
@@ -44,6 +48,9 @@ class AdMobConfiguration {
       : testSettingsBannerAdUnitId;
   static String get activeMcqHintBannerAdUnitId =>
       kReleaseMode ? mcqHintBannerAdUnitId : testSettingsBannerAdUnitId;
+  static String get activeResultInterstitialAdUnitId => kReleaseMode
+      ? resultInterstitialAdUnitId
+      : testResultInterstitialAdUnitId;
   static String get activeExamSectionBannerAdUnitId =>
       kReleaseMode ? examSectionBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeExamSectionNativeAdUnitId =>

@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:material_ui/material_ui.dart';
 
 import '../../design_system/vision_colors.dart';
@@ -135,10 +137,12 @@ class QuizResultScreen extends StatelessWidget {
     super.key,
     required this.result,
     this.persistenceWarning,
+    this.onExit,
   });
 
   final QuizAttemptResult result;
   final String? persistenceWarning;
+  final Future<void> Function()? onExit;
 
   @override
   Widget build(BuildContext context) {
@@ -158,14 +162,22 @@ class QuizResultScreen extends StatelessWidget {
         ? VisionColors.darkPrimary
         : VisionColors.oceanBlue;
 
-    return Scaffold(
-      backgroundColor: background,
-      appBar: AppBar(
-        title: Text(isHindi ? 'टेस्ट का परिणाम' : 'Test Result'),
+    return PopScope<void>(
+      onPopInvokedWithResult: (didPop, _) {
+        final onExit = this.onExit;
+        if (!didPop || onExit == null) return;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          unawaited(onExit());
+        });
+      },
+      child: Scaffold(
         backgroundColor: background,
-        surfaceTintColor: Colors.transparent,
-      ),
-      body: ListView(
+        appBar: AppBar(
+          title: Text(isHindi ? 'टेस्ट का परिणाम' : 'Test Result'),
+          backgroundColor: background,
+          surfaceTintColor: Colors.transparent,
+        ),
+        body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           Container(
@@ -398,6 +410,7 @@ class QuizResultScreen extends StatelessWidget {
             ),
           const SizedBox(height: 24),
         ],
+        ),
       ),
     );
   }

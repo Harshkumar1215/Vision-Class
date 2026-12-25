@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/services/local_learning_store.dart';
+import 'package:vision_class/services/result_interstitial_ad_manager.dart';
 import 'package:vision_class/services/rewarded_hint_ad_manager.dart';
 
 void main() {
@@ -551,6 +552,65 @@ void main() {
     expect(find.text('A. Correct answer'), findsOneWidget);
     expect(find.text('Actual explanation.'), findsOneWidget);
   });
+
+  testWidgets('shows the result interstitial after leaving the result screen', (
+    tester,
+  ) async {
+    final interstitialAds = _FakeResultInterstitialAdGateway();
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Builder(
+          builder: (context) => Scaffold(
+            body: Center(
+              child: ElevatedButton(
+                onPressed: () => Navigator.of(context).push<void>(
+                  MaterialPageRoute(
+                    builder: (_) => MCQPracticePage(
+                      subject: 'Science',
+                      chapter: 'Interstitial Test',
+                      classNumber: 10,
+                      setNumber: 4,
+                      questions: const [
+                        MCQQuestion(
+                          id: 'interstitial-question',
+                          question: 'Interstitial test question?',
+                          options: ['A', 'B', 'C', 'D'],
+                          correctIndex: 0,
+                          explanation: '',
+                        ),
+                      ],
+                      localStore: _MemoryLearningStore(),
+                      rewardedHintAdGateway: _FakeRewardedHintAdGateway(),
+                      resultInterstitialAdGateway: interstitialAds,
+                    ),
+                  ),
+                ),
+                child: const Text('Start test'),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.tap(find.text('Start test'));
+    await tester.pumpAndSettle();
+    await _waitForLocalState(tester);
+
+    await tester.tap(find.widgetWithText(FilledButton, 'Submit Test'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.widgetWithText(ElevatedButton, 'Submit Test'));
+    await _waitForLocalState(tester);
+
+    expect(find.text('Test Completed'), findsOneWidget);
+    expect(interstitialAds.preloadCalls, 1);
+    expect(interstitialAds.showCalls, 0);
+
+    await tester.tap(find.byType(BackButton).first);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Start test'), findsOneWidget);
+    expect(interstitialAds.showCalls, 1);
+  });
 }
 
 Future<Directory> _configureLocalStorage(WidgetTester tester) async {
@@ -692,5 +752,20 @@ class _FakeRewardedHintAdGateway implements RewardedHintAdGateway {
     final pending = pendingResult;
     if (pending != null) return pending.future;
     return outcome;
+  }
+}
+
+class _FakeResultInterstitialAdGateway implements ResultInterstitialAdGateway {
+  int preloadCalls = 0;
+  int showCalls = 0;
+
+  @override
+  Future<void> preload() async {
+    preloadCalls++;
+  }
+
+  @override
+  Future<void> show() async {
+    showCalls++;
   }
 }
