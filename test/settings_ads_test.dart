@@ -63,10 +63,7 @@ void main() {
         const ValueKey('application-settings-banner-bottom'),
       );
       await tester.scrollUntilVisible(bottomAd, 400);
-      expect(
-        bottomAd,
-        findsOneWidget,
-      );
+      expect(bottomAd, findsOneWidget);
       expect(bannerTop, findsNothing);
       expect(nativeAd, findsNothing);
       expect(bannerBottom, findsNothing);
