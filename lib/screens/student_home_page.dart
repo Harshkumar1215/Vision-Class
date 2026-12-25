@@ -903,7 +903,6 @@ class _VisionBanner extends StatelessWidget {
                       VisionColors.darkCard,
                     ]
                   : const [VisionColors.softMint, VisionColors.softBlue],
-              stops: [0, 0.60, 1],
             ),
           ),
           child: Stack(

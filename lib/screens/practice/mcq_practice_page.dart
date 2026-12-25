@@ -1126,7 +1126,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             child: Text(
               String.fromCharCode(65 + index),
               style: TextStyle(
-                fontSize: 17,
+                fontSize: 16,
                 fontWeight: FontWeight.w700,
                 color: correct || wrong || _dark
                     ? Colors.white
