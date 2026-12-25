@@ -7,6 +7,7 @@ import 'package:material_ui/material_ui.dart';
 import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
+import '../../services/rewarded_hint_ad_manager.dart';
 import 'quiz_result_screens.dart';
 
 // ============================================================
@@ -76,6 +77,7 @@ class MCQPracticePage extends StatefulWidget {
   final Map<String, int> initialAnswers;
   final Set<String> initialBookmarks;
   final LocalLearningStore? localStore;
+  final RewardedHintAdGateway? rewardedHintAdGateway;
 
   final void Function(MCQQuestion question, int selectedIndex, bool isCorrect)?
   onAnswerSelected;
@@ -96,6 +98,7 @@ class MCQPracticePage extends StatefulWidget {
     this.initialAnswers = const {},
     this.initialBookmarks = const {},
     this.localStore,
+    this.rewardedHintAdGateway,
     this.onAnswerSelected,
     this.onBookmarkChanged,
     this.onFinish,
@@ -112,16 +115,21 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   late Set<String> _bookmarks;
 
   final Set<String> _hintedQuestionIds = {};
+  final Set<String> _rewardEarnedQuestionIds = {};
   final Map<String, Set<int>> _eliminatedOptionIndices = {};
   final Set<String> _skipped = {};
   final Random _random = Random();
   final ScrollController _scrollController = ScrollController();
   late final LocalLearningStore _localStore;
+  late final RewardedHintAdGateway _rewardedHintAds;
   DateTime _sessionStartedAt = DateTime.now();
+  late String _quizSessionId;
   late final Future<void> _restoreFuture;
   bool _quizCompleted = false;
   bool _didNavigateQuestion = false;
   bool _submissionPending = false;
+  bool _hintAdRequestActive = false;
+  int _hintAdRequestGeneration = 0;
 
   String get _practiceKey => _localStore.practiceKey(
     subject: widget.subject,
@@ -187,6 +195,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     super.initState();
 
     _localStore = widget.localStore ?? LocalLearningStore();
+    _rewardedHintAds =
+        widget.rewardedHintAdGateway ?? RewardedHintAdManager.instance;
+    _quizSessionId = '$_practiceKey|${DateTime.now().microsecondsSinceEpoch}';
     _answers = {};
 
     for (final question in widget.questions) {
@@ -202,6 +213,15 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         if (widget.initialBookmarks.contains(question.id)) question.id,
     };
     _restoreFuture = _restoreLocalState();
+    unawaited(_preloadHintAd());
+  }
+
+  Future<void> _preloadHintAd() async {
+    try {
+      await _rewardedHintAds.preload();
+    } catch (error) {
+      debugPrint('Could not preload the rewarded Hint ad: $error');
+    }
   }
 
   Future<void> _restoreLocalState() async {
@@ -237,10 +257,15 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     final savedHintedIds = (saved['hintedQuestionIds'] as List? ?? const [])
         .whereType<String>()
         .toSet();
+    final savedRewardEarnedIds =
+        (saved['rewardEarnedQuestionIds'] as List? ?? const [])
+            .whereType<String>()
+            .toSet();
     final savedStartedAt = saved['startedAt'];
     final restoredStartedAt = savedStartedAt is String
         ? DateTime.tryParse(savedStartedAt)
         : null;
+    final restoredSessionId = saved['quizSessionId'];
     final restoredEliminated = <String, Set<int>>{};
     for (final question in widget.questions) {
       if (question.options.length != 4 ||
@@ -272,11 +297,20 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       if (saved['completed'] == true) {
         return;
       }
+      if (restoredSessionId is String && restoredSessionId.isNotEmpty) {
+        _quizSessionId = restoredSessionId;
+      }
       for (final entry in restoredEliminated.entries) {
         if (_eliminatedOptionIndices.containsKey(entry.key)) continue;
         _eliminatedOptionIndices[entry.key] = entry.value;
         _hintedQuestionIds.add(entry.key);
+        _rewardEarnedQuestionIds.add(
+          entry.key,
+        );
       }
+      _rewardEarnedQuestionIds.addAll(
+        savedRewardEarnedIds.where(_hintedQuestionIds.contains),
+      );
       for (final question in widget.questions) {
         final answer = savedAnswers[question.id];
         if (!_answers.containsKey(question.id) &&
@@ -315,6 +349,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       final answers = Map<String, int>.of(_answers);
       final skipped = Set<String>.of(_skipped);
       final hintedQuestionIds = Set<String>.of(_hintedQuestionIds);
+      final rewardEarnedQuestionIds = Set<String>.of(
+        _rewardEarnedQuestionIds,
+      );
       final eliminatedOptionIndices = {
         for (final entry in _eliminatedOptionIndices.entries)
           entry.key: entry.value.toList()..sort(),
@@ -327,7 +364,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         resumeIndex: _currentIndex,
         completed: completed,
         correctCount: _correctCount,
+        quizSessionId: _quizSessionId,
         hintedQuestionIds: hintedQuestionIds,
+        rewardEarnedQuestionIds: rewardEarnedQuestionIds,
         eliminatedOptionIndices: eliminatedOptionIndices,
         submission: submission,
         startedAt: _sessionStartedAt,
