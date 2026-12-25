@@ -431,7 +431,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                           size: 22,
                           color: isDark
                               ? GlassColors.gold
-                              : GlassColors.royalBlue,
+                              : GlassColors.navy,
                         ),
                         const SizedBox(width: 8),
                         Expanded(
@@ -481,7 +481,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                 height: 5,
                 decoration: BoxDecoration(
                   color: _quoteIndex == index
-                      ? (isDark ? GlassColors.gold : GlassColors.royalBlue)
+                      ? (isDark ? GlassColors.gold : GlassColors.navy)
                       : (isDark
                             ? GlassColors.darkText
                             : GlassColors.lightText.withOpacity(0.35)),
