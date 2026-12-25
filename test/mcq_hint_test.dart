@@ -344,9 +344,6 @@ Future<Directory> _configureLocalStorage(WidgetTester tester) async {
 
 Future<void> _waitForLocalState(WidgetTester tester) async {
   await tester.pump();
-  await tester.runAsync(
-    () => Future<void>.delayed(const Duration(milliseconds: 500)),
-  );
   await tester.pump();
   await tester.pumpAndSettle();
 }
@@ -359,3 +356,68 @@ List<int> _eliminatedIndices(WidgetTester tester, String questionId) => [
         .isNotEmpty)
       index,
 ];
+
+class _MemoryLearningStore extends LocalLearningStore {
+  Map<String, dynamic> savedPractice = {};
+  Set<String> savedBookmarks = {};
+
+  @override
+  Future<Map<String, dynamic>> loadPractice(int classNumber, String key) async =>
+      savedPractice;
+
+  @override
+  Future<Set<String>> loadBookmarks(int classNumber) async => savedBookmarks;
+
+  @override
+  Future<void> savePractice({
+    required int classNumber,
+    required String key,
+    required Map<String, int> answers,
+    required Set<String> skipped,
+    required int resumeIndex,
+    required bool completed,
+    required int correctCount,
+    required DateTime startedAt,
+    Set<String> hintedQuestionIds = const {},
+    Map<String, List<int>> eliminatedOptionIndices = const {},
+    Map<String, dynamic>? submission,
+  }) async {
+    savedPractice = {
+      'answers': answers,
+      'skipped': skipped.toList(),
+      'resumeIndex': resumeIndex,
+      'completed': completed,
+      'hintedQuestionIds': hintedQuestionIds.toList(),
+      'eliminatedOptionIndices': eliminatedOptionIndices,
+      'startedAt': startedAt.toUtc().toIso8601String(),
+      if (submission != null) 'submission': submission,
+    };
+  }
+
+  @override
+  Future<void> saveBookmarks(int classNumber, Set<String> ids) async {
+    savedBookmarks = ids;
+  }
+
+  @override
+  Future<Map<String, dynamic>> loadSettings() async => const {
+    'vibration': false,
+  };
+
+  @override
+  Future<void> recordAnswer({
+    required int classNumber,
+    required String subject,
+    required String chapter,
+    required bool correct,
+  }) async {}
+
+  @override
+  Future<void> recordMistake(int classNumber, String questionId) async {}
+
+  @override
+  Future<void> appendHistory(
+    int classNumber,
+    Map<String, dynamic> entry,
+  ) async {}
+}
