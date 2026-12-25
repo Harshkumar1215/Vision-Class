@@ -7,6 +7,7 @@ import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
+import '../screens/profile_screen.dart';
 import '../screens/exam/exam_information_screens.dart';
 
 class StudentNavigationShell extends StatefulWidget {
@@ -293,11 +294,13 @@ class _ProfileNavigationPage extends StatelessWidget {
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('Account Controls'),
         const SizedBox(height: VisionSpacing.item),
-        const _NavigationCardTile(
+        _NavigationCardTile(
           title: 'Profile',
           subtitle: 'View and edit your account details',
           icon: Icons.account_circle_outlined,
-          route: '/profile',
+          onTap: () => Navigator.of(context).push(
+            MaterialPageRoute(builder: (_) => ProfileScreen()),
+          ),
           accentColor: VisionColors.royalBlue,
         ),
         const _NavigationCardTile(
