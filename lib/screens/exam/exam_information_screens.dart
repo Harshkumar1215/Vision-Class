@@ -24,10 +24,8 @@ class _ExamReadableScreenBody extends StatelessWidget {
   final List<Widget> children;
 
   @override
-  Widget build(BuildContext context) => _withExamReadableText(
-    context,
-    VisionScreenBody(children: children),
-  );
+  Widget build(BuildContext context) =>
+      _withExamReadableText(context, VisionScreenBody(children: children));
 }
 
 class ExamDashboardScreen extends StatelessWidget {
