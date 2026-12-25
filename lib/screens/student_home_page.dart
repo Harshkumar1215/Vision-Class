@@ -1403,6 +1403,7 @@ class _VisionNavItem {
 class GlassBottomNavigation extends StatelessWidget {
   final bool isDark;
   final bool isTestVisible;
+  final bool isSubjectsVisible;
   final ValueChanged<String>? onNavigationTap;
   final String currentTabId;
 
@@ -1410,6 +1411,7 @@ class GlassBottomNavigation extends StatelessWidget {
     super.key,
     required this.isDark,
     required this.isTestVisible,
+    this.isSubjectsVisible = false,
     this.onNavigationTap,
     this.currentTabId = 'home',
   });
@@ -1419,36 +1421,37 @@ class GlassBottomNavigation extends StatelessWidget {
     final items = <_VisionNavItem>[
       const _VisionNavItem(
         id: 'home',
-        label: 'Home',
+        label: 'होम',
         icon: Icons.home_outlined,
         activeIcon: Icons.home_rounded,
       ),
 
-      const _VisionNavItem(
-        id: 'practice',
-        label: 'Practice',
-        icon: Icons.menu_book_outlined,
-        activeIcon: Icons.menu_book_rounded,
-      ),
+      if (isSubjectsVisible)
+        const _VisionNavItem(
+          id: 'subjects',
+          label: 'विषय',
+          icon: Icons.grid_view_outlined,
+          activeIcon: Icons.grid_view_rounded,
+        ),
 
       if (isTestVisible)
         const _VisionNavItem(
           id: 'test',
-          label: 'Test',
+          label: 'परीक्षा',
           icon: Icons.assignment_outlined,
           activeIcon: Icons.assignment_rounded,
         ),
 
       const _VisionNavItem(
         id: 'progress',
-        label: 'Progress',
+        label: 'प्रगति',
         icon: Icons.bar_chart_outlined,
         activeIcon: Icons.bar_chart_rounded,
       ),
 
       const _VisionNavItem(
         id: 'profile',
-        label: 'Settings',
+        label: 'प्रोफाइल',
         icon: Icons.person_outline_rounded,
         activeIcon: Icons.person_rounded,
       ),

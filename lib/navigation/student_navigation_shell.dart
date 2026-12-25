@@ -38,7 +38,8 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       displayName: widget.displayName,
       onTabSelected: _selectTab,
     ),
-    _PracticeNavigationPage(selectedClass: widget.selectedClass),
+    AllSubjectsScreen(selectedClass: widget.selectedClass),
+    const _TestNavigationPage(),
     const _ProgressNavigationPage(),
     _ProfileNavigationPage(
       displayName: widget.displayName,
@@ -50,9 +51,10 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     setState(() {
       _index = switch (tabId) {
         'home' => 0,
-        'practice' => 1,
-        'progress' => 2,
-        'profile' => 3,
+        'subjects' => 1,
+        'test' => 2,
+        'progress' => 3,
+        'profile' => 4,
         _ => _index,
       };
     });
@@ -66,10 +68,12 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
 
     String currentTabId = 'home';
     if (_index == 1) {
-      currentTabId = 'practice';
+      currentTabId = 'subjects';
     } else if (_index == 2) {
-      currentTabId = 'progress';
+      currentTabId = 'test';
     } else if (_index == 3) {
+      currentTabId = 'progress';
+    } else if (_index == 4) {
       currentTabId = 'profile';
     }
 
@@ -82,7 +86,8 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         body: IndexedStack(index: _index, children: pages),
         bottomNavigationBar: GlassBottomNavigation(
           isDark: isDark,
-          isTestVisible: false,
+          isTestVisible: true,
+          isSubjectsVisible: true,
           currentTabId: currentTabId,
           onNavigationTap: _selectTab,
         ),
