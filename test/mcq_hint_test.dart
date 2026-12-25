@@ -220,6 +220,58 @@ void main() {
       findsNothing,
     );
   });
+
+  testWidgets('answer feedback stays hidden until confirmed submission', (
+    tester,
+  ) async {
+    await _configureLocalStorage(tester);
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Science',
+          chapter: 'Exam Test',
+          classNumber: 10,
+          setNumber: 3,
+          questions: [
+            MCQQuestion(
+              id: 'exam-question',
+              question: 'Exam question?',
+              options: ['Correct answer', 'Selected wrong', 'Other', 'Other'],
+              correctIndex: 0,
+              explanation: 'Actual explanation.',
+            ),
+          ],
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+
+    await tester.tap(
+      find.byKey(const ValueKey('answer-option-exam-question-1')),
+    );
+    await tester.pump();
+    expect(
+      find.byKey(const ValueKey('selected-option-exam-question-1')),
+      findsOneWidget,
+    );
+    expect(find.text('Actual explanation.'), findsNothing);
+    expect(find.text('Correct answer'), findsOneWidget);
+
+    await tester.tap(find.widgetWithText(FilledButton, 'Submit Test'));
+    await tester.pumpAndSettle();
+    expect(find.text('Submit Test?'), findsOneWidget);
+    expect(find.text('Attempted'), findsOneWidget);
+    await tester.tap(find.widgetWithText(ElevatedButton, 'Submit Test'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Test Completed'), findsOneWidget);
+    expect(find.text('Review Your Mistakes (1)'), findsOneWidget);
+    await tester.tap(find.text('Review Your Mistakes (1)'));
+    await tester.pumpAndSettle();
+    expect(find.text('B. Selected wrong'), findsOneWidget);
+    expect(find.text('A. Correct answer'), findsOneWidget);
+    expect(find.text('Actual explanation.'), findsOneWidget);
+  });
 }
 
 Future<Directory> _configureLocalStorage(WidgetTester tester) async {
