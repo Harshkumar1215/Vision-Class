@@ -475,9 +475,12 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   }
 
   Future<void> _requestHint() async {
-    final question = _question;
-    if (!_canUseHint || _hintAdRequestActive || question == null) return;
+    if (!_canUseHint || _hintAdRequestActive) return;
+    await _restoreFuture;
+    if (!mounted || !_canUseHint || _hintAdRequestActive) return;
 
+    final question = _question;
+    if (question == null) return;
     final requestGeneration = ++_hintAdRequestGeneration;
     final sessionId = _quizSessionId;
     setState(() => _hintAdRequestActive = true);
