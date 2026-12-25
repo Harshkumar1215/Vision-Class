@@ -118,27 +118,28 @@ void main() {
     expect(find.byType(InlineBannerAd), findsOneWidget);
   });
 
-  testWidgets('result without mistakes shows banner below the great-work card', (
-    tester,
-  ) async {
-    final result = _attempt([_question('right', 0, 0)]);
+  testWidgets(
+    'result without mistakes shows banner below the great-work card',
+    (tester) async {
+      final result = _attempt([_question('right', 0, 0)]);
 
-    await tester.pumpWidget(
-      MaterialApp(home: QuizResultScreen(result: result)),
-    );
-    await tester.pumpAndSettle();
+      await tester.pumpWidget(
+        MaterialApp(home: QuizResultScreen(result: result)),
+      );
+      await tester.pumpAndSettle();
 
-    expect(
-      find.text('Great work! There are no incorrect answers to review.'),
-      findsOneWidget,
-    );
-    await tester.ensureVisible(
-      find.byKey(const ValueKey('quiz-result-action-banner')),
-    );
-    await tester.pumpAndSettle();
+      expect(
+        find.text('Great work! There are no incorrect answers to review.'),
+        findsOneWidget,
+      );
+      await tester.ensureVisible(
+        find.byKey(const ValueKey('quiz-result-action-banner')),
+      );
+      await tester.pumpAndSettle();
 
-    expect(find.byType(InlineBannerAd), findsOneWidget);
-  });
+      expect(find.byType(InlineBannerAd), findsOneWidget);
+    },
+  );
 }
 
 QuizAttemptResult _attempt(List<QuizQuestionResult> questions) {
