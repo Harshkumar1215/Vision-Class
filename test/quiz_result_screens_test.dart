@@ -128,15 +128,15 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      expect(
-        find.text('Great work! There are no incorrect answers to review.'),
-        findsOneWidget,
-      );
       await tester.ensureVisible(
         find.byKey(const ValueKey('quiz-result-action-banner')),
       );
       await tester.pumpAndSettle();
 
+      expect(
+        find.text('Great work! There are no incorrect answers to review.'),
+        findsOneWidget,
+      );
       expect(find.byType(InlineBannerAd), findsOneWidget);
     },
   );
