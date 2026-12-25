@@ -191,8 +191,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     }).length;
   }
 
-  int get _wrongCount => _answers.length - _correctCount;
-
   @override
   void initState() {
     super.initState();
