@@ -138,6 +138,9 @@ void main() {
       ),
     );
     await _waitForLocalState(tester);
+    print(
+      'Restored quiz header: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
+    );
     expect(find.text('Question 2 of 2'), findsOneWidget);
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
     expect(find.text('Hint Used'), findsOneWidget);
@@ -146,6 +149,10 @@ void main() {
   testWidgets('hint works with an unsubmitted selected answer', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
     await _configureLocalStorage(tester);
     await tester.pumpWidget(
       MaterialApp(
@@ -264,6 +271,9 @@ void main() {
     await tester.tap(find.widgetWithText(ElevatedButton, 'Submit Test'));
     await _waitForLocalState(tester);
 
+    print(
+      'After submit: dialog=${find.text('Submit Test?').evaluate().length}, result=${find.text('Test Result').evaluate().length}, completed=${find.text('Test Completed').evaluate().length}',
+    );
     expect(find.text('Test Completed'), findsOneWidget);
     await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
     await tester.pumpAndSettle();
