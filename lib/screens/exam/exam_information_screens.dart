@@ -486,47 +486,54 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
           icon: Icons.ballot_outlined,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (var question = 1; question <= 10; question++)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: Row(
-                children: [
-                  SizedBox(
-                    width: 28,
-                    child: Text(
-                      question.toString().padLeft(2, '0'),
-                      style: const TextStyle(fontWeight: FontWeight.bold),
-                    ),
-                  ),
-                  for (var option = 0; option < 4; option++)
-                    Expanded(
-                      child: IconButton(
-                        tooltip: ['क', 'ख', 'ग', 'घ'][option],
-                        onPressed: () =>
-                            setState(() => _answers[question] = option),
-                        icon: Icon(
-                          _answers[question] == option
-                              ? Icons.circle
-                              : Icons.circle_outlined,
-                          color: _answers[question] == option
-                              ? VisionColors.royalBlue
-                              : VisionColors.secondaryText,
+        ExamAdSection(
+          sectionId: 'omr-practice',
+          children: [
+            for (var question = 1; question <= 10; question++)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: Row(
+                    children: [
+                      SizedBox(
+                        width: 28,
+                        child: Text(
+                          question.toString().padLeft(2, '0'),
+                          style: const TextStyle(fontWeight: FontWeight.bold),
                         ),
                       ),
-                    ),
-                ],
+                      for (var option = 0; option < 4; option++)
+                        Expanded(
+                          child: IconButton(
+                            tooltip: ['क', 'ख', 'ग', 'घ'][option],
+                            onPressed: () =>
+                                setState(() => _answers[question] = option),
+                            icon: Icon(
+                              _answers[question] == option
+                                  ? Icons.circle
+                                  : Icons.circle_outlined,
+                              color: _answers[question] == option
+                                  ? VisionColors.royalBlue
+                                  : VisionColors.secondaryText,
+                            ),
+                          ),
+                        ),
+                    ],
+                  ),
+                ),
               ),
+            OutlinedButton(
+              onPressed: () => setState(_answers.clear),
+              child: const Text('Reset'),
             ),
-          ),
-        OutlinedButton(
-          onPressed: () => setState(_answers.clear),
-          child: const Text('Reset'),
-        ),
-        const SizedBox(height: VisionSpacing.item),
-        const Text(
-          'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
-          style: TextStyle(color: VisionColors.secondaryText),
+          ],
+          footer: const [
+            SizedBox(height: VisionSpacing.item),
+            Text(
+              'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
+              style: TextStyle(color: VisionColors.secondaryText),
+            ),
+          ],
         ),
       ],
     ),
@@ -541,22 +548,25 @@ class PracticalExamScreen extends StatelessWidget {
     appBar: AppBar(title: const Text('प्रायोगिक एवं आंतरिक परीक्षा')),
     body: VisionScreenBody(
       children: const [
-        VisionCard(
-          child: ListTile(
-            title: Text('विज्ञान'),
-            subtitle: Text('लिखित 80 अंक • प्रायोगिक/आंतरिक 20 अंक'),
-          ),
-        ),
-        SizedBox(height: 10),
-        VisionCard(
-          child: ListTile(
-            title: Text('विज्ञान में'),
-            subtitle: Text(
-              'प्रयोग, प्रायोगिक पुस्तिका, मौखिक प्रश्न और गतिविधियाँ',
+        ExamAdSection(
+          sectionId: 'practical-exam',
+          children: [
+            VisionCard(
+              child: ListTile(
+                title: Text('विज्ञान'),
+                subtitle: Text('लिखित 80 अंक • प्रायोगिक/आंतरिक 20 अंक'),
+              ),
             ),
-          ),
+            VisionCard(
+              child: ListTile(
+                title: Text('विज्ञान में'),
+                subtitle: Text(
+                  'प्रयोग, प्रायोगिक पुस्तिका, मौखिक प्रश्न और गतिविधियाँ',
+                ),
+              ),
+            ),
+          ],
         ),
-        SizedBox(height: 10),
       ],
     ),
   );
