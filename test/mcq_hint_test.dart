@@ -123,6 +123,9 @@ void main() {
     await tester.pumpAndSettle();
     expect(_eliminatedIndices(tester, 'hint-q2'), secondEliminated);
     await _waitForLocalState(tester);
+    print(
+      'Before recreate: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
+    );
     final savedFiles = await tester.runAsync(() async {
       final files = await storageDirectory
           .list(recursive: true)
