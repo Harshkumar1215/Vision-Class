@@ -91,10 +91,7 @@ void main() {
 
     expect(find.byKey(const ValueKey('mcq-hint-banner')), findsOneWidget);
     expect(find.text('Watch Ad to Unlock'), findsNothing);
-    expect(
-      tester.widget<Text>(find.text('50:50 Hint')).style?.fontSize,
-      16,
-    );
+    expect(tester.widget<Text>(find.text('50:50 Hint')).style?.fontSize, 16);
     final hintContainer = tester.widget<AnimatedContainer>(
       find
           .ancestor(
