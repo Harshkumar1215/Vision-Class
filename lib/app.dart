@@ -73,6 +73,10 @@ class VisionClassApp extends StatelessWidget {
           '/exam/सभी विषय': (_) => const ExamSubjectsScreen(),
           '/exam/सम्पूर्ण पाठ्यक्रम': (_) => const ExamSyllabusScreen(),
           '/exam/परीक्षा पैटर्न': (_) => const ExamPatternScreen(),
+          '/exam/लघु उत्तरीय प्रश्न': (_) =>
+              const AnswerPatternScreen(shortAnswer: true),
+          '/exam/दीर्घ उत्तरीय प्रश्न': (_) =>
+              const AnswerPatternScreen(shortAnswer: false),
           '/exam/अंक विभाजन': (_) => const ExamInfoScreen(
             title: 'अध्यायवार एवं विषयवार अंक',
             items: [
