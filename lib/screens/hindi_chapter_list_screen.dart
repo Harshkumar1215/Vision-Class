@@ -21,9 +21,7 @@ class HindiChapterListScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final chapters = HindiQuestionService.getChapters(selectedClass)
-        .where(
-          (chapter) => (chapter['section'] == 'व्याकरण') == grammarOnly,
-        )
+        .where((chapter) => (chapter['section'] == 'व्याकरण') == grammarOnly)
         .toList();
     return Scaffold(
       appBar: AppBar(
@@ -34,9 +32,7 @@ class HindiChapterListScreen extends StatelessWidget {
       body: VisionScreenBody(
         children: [
           VisionPremiumBanner(
-            title: grammarOnly
-                ? 'Common Hindi Grammar'
-                : 'Hindi Literature',
+            title: grammarOnly ? 'Common Hindi Grammar' : 'Hindi Literature',
             description:
                 '${chapters.fold<int>(0, (total, chapter) => total + (chapter['questionCount'] as int))} MCQs · ${chapters.length} units',
             icon: Icons.menu_book_rounded,
@@ -73,9 +69,7 @@ class HindiChapterListScreen extends StatelessWidget {
                       width: 44,
                       height: 44,
                       decoration: BoxDecoration(
-                        color: VisionColors.crimsonRed.withValues(
-                          alpha: 0.12,
-                        ),
+                        color: VisionColors.crimsonRed.withValues(alpha: 0.12),
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: Center(
@@ -102,9 +96,7 @@ class HindiChapterListScreen extends StatelessWidget {
                           Text(
                             '${chapter['section']} · ${chapter['questionCount']} MCQs · 10 Sets',
                             style: Theme.of(context).textTheme.bodySmall
-                                ?.copyWith(
-                              color: VisionColors.secondaryText,
-                            ),
+                                ?.copyWith(color: VisionColors.secondaryText),
                           ),
                         ],
                       ),

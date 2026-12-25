@@ -6,9 +6,7 @@ import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/practice/practice_collections_screen.dart';
 
 void main() {
-  testWidgets('Hindi grammar screens do not show class labels', (
-    tester,
-  ) async {
+  testWidgets('Hindi grammar screens do not show class labels', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(
         home: HindiChapterListScreen(selectedClass: 10, grammarOnly: true),
