@@ -798,7 +798,7 @@ class _VisionHeader extends StatelessWidget {
                         ),
                       ],
                     ),
-                    style: const TextStyle(
+                    style: TextStyle(
                       fontSize: 23,
                       fontWeight: FontWeight.w900,
                       letterSpacing: 0.3,
@@ -956,7 +956,7 @@ class _VisionBanner extends StatelessWidget {
                         children: [
                           Text(
                             'CLASS $selectedClass BIHAR BOARD',
-                            style: const TextStyle(
+                            style: TextStyle(
                               fontSize: 12,
                               fontWeight: FontWeight.w700,
                               letterSpacing: 1.2,
@@ -1056,7 +1056,7 @@ class _GlassEducationIcon extends StatelessWidget {
             ),
           ),
 
-          const Positioned(
+          Positioned(
             bottom: 10,
             child: Icon(
               Icons.menu_book_rounded,
