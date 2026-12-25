@@ -10,6 +10,10 @@ void main() {
   testWidgets('50:50 removes two wrong options and persists per question', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(800, 1200);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
     await _configureLocalStorage(tester);
     final questions = [
       MCQQuestion(
