@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
+import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../design_system/vision_feedback.dart';
 
@@ -230,6 +231,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ],
                   ),
                 ),
+                const SizedBox(height: VisionSpacing.section),
+                const _SettingsBannerAd(
+                  key: ValueKey('settings-banner-appearance'),
+                ),
                 if (_privacyOptionsRequired) ...[
                   const SizedBox(height: VisionSpacing.section),
                   const VisionSectionTitle('Privacy'),
@@ -280,6 +285,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ),
                     ],
                   ),
+                ),
+                const SizedBox(height: VisionSpacing.section),
+                const _SettingsBannerAd(
+                  key: ValueKey('settings-banner-practice'),
                 ),
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Local Learning Data'),
@@ -346,6 +355,140 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 const SizedBox(height: VisionSpacing.item),
               ],
             ),
+    );
+  }
+}
+
+class _SettingsBannerAd extends StatefulWidget {
+  const _SettingsBannerAd({super.key});
+
+  @override
+  State<_SettingsBannerAd> createState() => _SettingsBannerAdState();
+}
+
+class _SettingsBannerAdState extends State<_SettingsBannerAd> {
+  BannerAd? _bannerAd;
+  AdSize? _adSize;
+  double? _lastWidth;
+  int _loadGeneration = 0;
+  bool _loaded = false;
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final width = MediaQuery.sizeOf(context).width - 2 * VisionSpacing.screen;
+    if (width > 0 && width != _lastWidth) {
+      _lastWidth = width;
+      unawaited(_loadBanner(width.truncate()));
+    }
+  }
+
+  Future<void> _loadBanner(int width) async {
+    final generation = ++_loadGeneration;
+    final oldAd = _bannerAd;
+    _bannerAd = null;
+    _adSize = null;
+    _loaded = false;
+    if (oldAd != null) unawaited(oldAd.dispose());
+
+    final canRequestAds = await AdMobConsentManager.instance.canRequestAds();
+    if (!mounted || generation != _loadGeneration || !canRequestAds) return;
+
+    final size = await AdSize.getCurrentOrientationAnchoredAdaptiveBannerAdSize(
+      width,
+    );
+    if (!mounted || generation != _loadGeneration) return;
+    if (size == null) {
+      debugPrint('Could not determine the Settings banner ad size.');
+      return;
+    }
+
+    late final BannerAd banner;
+    banner = BannerAd(
+      adUnitId: AdMobConfiguration.activeSettingsBannerAdUnitId,
+      size: size,
+      request: const AdRequest(),
+      listener: BannerAdListener(
+        onAdLoaded: (_) {
+          if (!mounted || generation != _loadGeneration) {
+            unawaited(banner.dispose());
+            return;
+          }
+          setState(() {
+            _bannerAd = banner;
+            _adSize = size;
+            _loaded = true;
+          });
+        },
+        onAdFailedToLoad: (ad, error) {
+          debugPrint('Settings banner ad failed to load: $error');
+          unawaited(ad.dispose());
+          if (mounted && generation == _loadGeneration) {
+            setState(() {
+              _bannerAd = null;
+              _adSize = null;
+              _loaded = false;
+            });
+          }
+        },
+      ),
+    );
+    _bannerAd = banner;
+    _adSize = size;
+    try {
+      await banner.load();
+    } catch (error) {
+      debugPrint('Settings banner ad request failed: $error');
+      await banner.dispose();
+      if (mounted && generation == _loadGeneration) {
+        setState(() {
+          _bannerAd = null;
+          _adSize = null;
+          _loaded = false;
+        });
+      }
+    }
+  }
+
+  @override
+  void dispose() {
+    _loadGeneration++;
+    final ad = _bannerAd;
+    if (ad != null) unawaited(ad.dispose());
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final banner = _bannerAd;
+    final size = _adSize;
+    if (!_loaded || banner == null || size == null) {
+      return const SizedBox.shrink();
+    }
+
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Align(
+          alignment: Alignment.centerLeft,
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: VisionSpacing.tiny),
+            child: Text(
+              'Advertisement',
+              style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+              ),
+            ),
+          ),
+        ),
+        Center(
+          child: SizedBox(
+            width: size.width.toDouble(),
+            height: size.height.toDouble(),
+            child: AdWidget(ad: banner),
+          ),
+        ),
+      ],
     );
   }
 }
