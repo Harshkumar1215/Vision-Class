@@ -351,7 +351,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   void _toggleBookmark() {
-    if (_question == null) return;
+    if (_quizCompleted || _question == null) return;
     final question = _question!;
 
     setState(() {
@@ -371,7 +371,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   void _goToQuestion(int index) {
-    if (index < 0 || index >= widget.questions.length) {
+    if (_quizCompleted || index < 0 || index >= widget.questions.length) {
       return;
     }
 
@@ -387,6 +387,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   }
 
   void _nextQuestion() {
+    if (_quizCompleted || _submissionPending) return;
     if (_question != null && !_answers.containsKey(_question!.id)) {
       _skipped.add(_question!.id);
     }
@@ -681,7 +682,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 children: [
                   Expanded(
                     child: OutlinedButton.icon(
-                      onPressed: _currentIndex == 0 ? null : _previousQuestion,
+                      onPressed: _quizCompleted || _currentIndex == 0
+                          ? null
+                          : _previousQuestion,
                       icon: const Icon(Icons.chevron_left),
                       label: const Text('Previous'),
                     ),
