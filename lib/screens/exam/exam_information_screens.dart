@@ -275,44 +275,64 @@ class ExamSubjectsScreen extends StatelessWidget {
       children: [
         const VisionSectionTitle('अनिवार्य विषय'),
         const SizedBox(height: VisionSpacing.item),
-        for (final subject in const [
-          ('110', 'गणित', '100'),
-          ('112', 'विज्ञान', '100'),
-          ('113', 'अंग्रेजी', '100'),
-          ('101', 'हिन्दी', '100'),
-          ('105', 'संस्कृत', '100'),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: ListTile(
-                leading: CircleAvatar(
-                  backgroundColor: VisionColors.lightBlue,
-                  foregroundColor: VisionColors.royalBlue,
-                  child: Text(subject.$1),
+        ExamAdSection(
+          sectionId: 'subjects-compulsory',
+          children: [
+            for (final subject in const [
+              ('110', 'गणित', '100'),
+              ('112', 'विज्ञान', '100'),
+              ('113', 'अंग्रेजी', '100'),
+              ('101', 'हिन्दी', '100'),
+              ('105', 'संस्कृत', '100'),
+            ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    leading: CircleAvatar(
+                      backgroundColor: VisionColors.lightBlue,
+                      foregroundColor: VisionColors.royalBlue,
+                      child: Text(subject.$1),
+                    ),
+                    title: Text(subject.$2),
+                    trailing: Text('${subject.$3} अंक'),
+                  ),
                 ),
-                title: Text(subject.$2),
-                trailing: Text('${subject.$3} अंक'),
               ),
-            ),
-          ),
+          ],
+        ),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('मातृभाषा'),
         const SizedBox(height: VisionSpacing.item),
-        const VisionCard(child: Text('हिन्दी • बांग्ला • मैथिली')),
+        const ExamAdSection(
+          sectionId: 'subjects-mother-tongue',
+          children: [VisionCard(child: Text('हिन्दी • बांग्ला • मैथिली'))],
+        ),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('द्वितीय भारतीय भाषा'),
         const SizedBox(height: VisionSpacing.item),
-        const VisionCard(
-          child: Text('संस्कृत • राष्ट्रभाषा हिन्दी • अरबी • फारसी • भोजपुरी'),
+        const ExamAdSection(
+          sectionId: 'subjects-second-language',
+          children: [
+            VisionCard(
+              child: Text(
+                'संस्कृत • राष्ट्रभाषा हिन्दी • अरबी • फारसी • भोजपुरी',
+              ),
+            ),
+          ],
         ),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('ऐच्छिक विषय'),
         const SizedBox(height: VisionSpacing.item),
-        const VisionCard(
-          child: Text(
-            'उच्च गणित • वाणिज्य • अर्थशास्त्र • ललित कला • गृह विज्ञान • नृत्य • संगीत',
-          ),
+        const ExamAdSection(
+          sectionId: 'subjects-elective',
+          children: [
+            VisionCard(
+              child: Text(
+                'उच्च गणित • वाणिज्य • अर्थशास्त्र • ललित कला • गृह विज्ञान • नृत्य • संगीत',
+              ),
+            ),
+          ],
         ),
       ],
     ),
