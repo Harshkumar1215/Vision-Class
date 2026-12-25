@@ -5,18 +5,19 @@ import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class LocalLearningStore {
-  String get _uid {
-    final prefs = SharedPreferences.getInstance();
+  Future<String> get _uid async {
+    final prefs = await SharedPreferences.getInstance();
     final value = prefs.getString('offline_uid');
     if (value == null) throw StateError('Offline user id is required.');
     return value;
   }
 
   Future<Directory> _classDirectory(int classNumber) async {
+    final uid = await _uid;
     final root = await getApplicationSupportDirectory();
     final directory = Directory(
       '${root.path}${Platform.pathSeparator}local_data${Platform.pathSeparator}'
-      'users${Platform.pathSeparator}$_uid${Platform.pathSeparator}'
+      'users${Platform.pathSeparator}$uid${Platform.pathSeparator}'
       'class_$classNumber',
     );
     await directory.create(recursive: true);

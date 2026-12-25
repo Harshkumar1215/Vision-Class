@@ -2,5 +2,6 @@
     "vscode-autoGit.enabled": true,
     "vscode-autoGit.syncAfterCommit": true,
     "files.autoSave": "afterDelay",
-    "files.autoSaveDelay": 1000
+    "files.autoSaveDelay": 1000,
+    "autoGitCopilot.enabled": true
 }
