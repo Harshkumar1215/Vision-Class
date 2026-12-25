@@ -354,3 +354,294 @@ class PracticalExamScreen extends StatelessWidget {
     ),
   );
 }
+
+class ExamSyllabusScreen extends StatelessWidget {
+  const ExamSyllabusScreen({super.key});
+
+  static const subjects = [
+    ('गणित', '110', '15 अध्याय', '100 अंक', Icons.calculate_rounded),
+    ('विज्ञान', '112', '16 अध्याय', '80 + 20 अंक', Icons.science_rounded),
+    ('सामाजिक विज्ञान', '111', 'इतिहास/राजनीति/अर्थशास्त्र/भूगोल', '80 + 20 अंक', Icons.public_rounded),
+    ('हिन्दी', '101', 'गद्य, पद्य, वर्णिका, व्याकरण', '100 अंक', Icons.translate_rounded),
+    ('अंग्रेजी', '113', 'Prose, Poetry, Supplementary, Grammar', '100 अंक', Icons.abc_rounded),
+    ('संस्कृत', '105', 'पीयूषम् और संस्कृत व्याकरण', '100 अंक', Icons.menu_book_rounded),
+  ];
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('सम्पूर्ण पाठ्यक्रम')),
+    body: VisionScreenBody(
+      children: [
+        const VisionPremiumBanner(
+          title: 'विषय एवं अध्यायवार पाठ्यक्रम',
+          description: 'कक्षा 10वीं के मुख्य विषयों की विषय-वस्तु और अध्याय सूचियाँ',
+          icon: Icons.menu_book_outlined,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        for (final subject in subjects)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: VisionCard(
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => SubjectExamDetailScreen(
+                    name: subject.$1,
+                    code: subject.$2,
+                    summary: subject.$3,
+                  ),
+                ),
+              ),
+              child: ListTile(
+                leading: Icon(subject.$5, color: VisionColors.royalBlue),
+                title: Text('${subject.$1} — विषय कोड ${subject.$2}'),
+                subtitle: Text('${subject.$3}\n${subject.$4}'),
+                isThreeLine: true,
+                trailing: const Icon(Icons.chevron_right),
+              ),
+            ),
+          ),
+      ],
+    ),
+  );
+}
+
+class SubjectExamDetailScreen extends StatelessWidget {
+  const SubjectExamDetailScreen({
+    super.key,
+    required this.name,
+    required this.code,
+    required this.summary,
+  });
+
+  final String name;
+  final String code;
+  final String summary;
+
+  List<(String, String)> get sections => switch (name) {
+    'गणित' => const [
+      ('01-15', 'वास्तविक संख्याएँ • बहुपद • रैखिक समीकरण • द्विघात समीकरण • समांतर श्रेढ़ियाँ • त्रिभुज • निर्देशांक ज्यामिति • त्रिकोणमिति • ऊँचाई एवं दूरी • वृत्त • रचनाएँ • वृत्तों का क्षेत्रफल • पृष्ठीय क्षेत्रफल और आयतन • सांख्यिकी • प्रायिकता'),
+      ('परीक्षा सूचना', '100 अंक • 195 मिनट • वस्तुनिष्ठ 50 अंक • विषयनिष्ठ 50 अंक'),
+      ('अध्याय अभ्यास', 'कुल 100 प्रस्तावित अभ्यास MCQ; अध्याय वितरण 6, 6, 8, 8, 7, 8, 6, 8, 5, 6, 3, 6, 8, 9, 6'),
+      ('परीक्षा प्रकार', 'MCQ 100 दिए, 50 हल; लघु उत्तरीय 30 दिए, 15 हल; दीर्घ उत्तरीय 8 दिए, 4 हल'),
+    ],
+    'विज्ञान' => const [
+      ('रसायन विज्ञान', 'रासायनिक अभिक्रियाएँ • अम्ल, क्षारक एवं लवण • धातु एवं अधातु • कार्बन • आवर्त वर्गीकरण'),
+      ('जीव विज्ञान', 'जैव प्रक्रम • नियंत्रण एवं समन्वय • जीव जनन • आनुवंशिकता एवं जैव विकास • हमारा पर्यावरण • प्राकृतिक संसाधनों का प्रबंधन'),
+      ('भौतिक विज्ञान', 'प्रकाश • मानव नेत्र • विद्युत • चुंबकीय प्रभाव • ऊर्जा के स्रोत'),
+      ('परीक्षा सूचना', 'लिखित 80 अंक • प्रायोगिक/आंतरिक 20 अंक • वस्तुनिष्ठ 40, लघु 24, दीर्घ 16'),
+      ('भागवार अंक', 'भौतिक विज्ञान 14 • रसायन विज्ञान 13 • जीव विज्ञान 13'),
+    ],
+    'सामाजिक विज्ञान' => const [
+      ('इतिहास', 'यूरोप में राष्ट्रवाद • समाजवाद • हिन्द-चीन • भारत में राष्ट्रवाद • अर्थव्यवस्था • शहरीकरण • व्यापार और भूमंडलीकरण • प्रेस-संस्कृति'),
+      ('राजनीति विज्ञान', 'सत्ता की साझेदारी • कार्यप्रणाली • प्रतिस्पर्धा एवं संघर्ष • उपलब्धियाँ • चुनौतियाँ'),
+      ('अर्थशास्त्र', 'आर्थिक विकास • आय • मुद्रा, बचत एवं साख • वित्तीय संस्थाएँ • रोजगार • वैश्वीकरण • उपभोक्ता संरक्षण'),
+      ('भूगोल', 'भारत के संसाधन • कृषि • उद्योग • परिवहन • बिहार के संसाधन • मानचित्र अध्ययन'),
+      ('आपदा प्रबंधन', 'प्राकृतिक आपदा • बाढ़ और सूखा • भूकंप और सुनामी • आपात प्रबंधन • वैकल्पिक संचार • सह-अस्तित्व'),
+      ('परीक्षा सूचना', 'लिखित 80 + प्रोजेक्ट/आंतरिक 20 • MCQ 40 • लघु 24 • दीर्घ 16'),
+    ],
+    'हिन्दी' => const [
+      ('गद्य खंड', 'श्रम विभाजन और जाति प्रथा • विष के दाँत • भारत से हम क्या सीखें • नागरी लिपि • बहादुर • परंपरा का मूल्यांकन • मछली • नौबतखाना • शिक्षा और संस्कृति'),
+      ('पद्य खंड', 'राम नाम • प्रेम-अयनि • सनेह का मार्ग • स्वदेशी • भारतमाता • जनतंत्र • हिरोशिमा • वृक्ष की हत्या • नींद • अक्षर ज्ञान • लौटकर आऊँगा • मेरे बिना तुम प्रभु'),
+      ('वर्णिका', 'दही वाली मंगम्मा • ढहते विश्वास • माँ • नगर • धरती कब तक घूमेगी'),
+      ('व्याकरण और लेखन', 'संधि • समास • लिंग • वचन • कारक • वाक्य शुद्धि • मुहावरा • पत्र • आवेदन • निबंध • अपठित गद्यांश'),
+      ('MCQ वितरण', 'गद्य 30 • पद्य 25 • वर्णिका 15 • व्याकरण 30'),
+    ],
+    'अंग्रेजी' => const [
+      ('Prose', 'The Pace for Living • Me and the Ecology Bit • Gillu • Indian Films • Acceptance Speech • Once Upon a Time • Unity • Little Girls'),
+      ('Poetry', 'God Made the Country • Ode on Solitude • Polythene Bag • Crescent • Empty Heart • Koel • Sleeping Porter'),
+      ('Supplementary', 'January Night • Allergy • The Bet • Quality • The Last Leaf'),
+      ('Grammar & Writing', 'Tenses • Voice • Narration • Articles • Prepositions • Modals • Agreement • Vocabulary • Unseen Passage • Letter • Essay • Translation'),
+      ('MCQ वितरण', 'Prose 30 • Poetry 20 • Supplementary 15 • Grammar/Vocabulary 35'),
+    ],
+    'संस्कृत' => const [
+      ('पीयूषम्', 'मङ्गलम् से विश्वशान्तिः तथा शास्त्रकाराः तक 14 पाठ'),
+      ('व्याकरण', 'स्वर/व्यंजन/विसर्ग संधि • समास • शब्द रूप • धातु रूप • कारक • उपसर्ग • प्रत्यय • अव्यय • लकार • अनुवाद • पत्र • अपठित'),
+      ('MCQ वितरण', 'पाठ्यपुस्तक 50 • व्याकरण 40 • शब्दार्थ एवं भाषा ज्ञान 10'),
+    ],
+    _ => const [('सूचना', 'इस विषय का विवरण मूल पाठ्यपुस्तक सत्यापन के बाद अपडेट करें')],
+  };
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text('$name – कक्षा 10वीं')),
+    body: VisionScreenBody(
+      children: [
+        VisionPremiumBanner(
+          title: '$name – विषय कोड $code',
+          description: summary,
+          icon: Icons.school_outlined,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        for (final section in sections)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: VisionCard(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(section.$1, style: Theme.of(context).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.bold)),
+                  const SizedBox(height: 6),
+                  Text(section.$2),
+                ],
+              ),
+            ),
+          ),
+      ],
+    ),
+  );
+}
+
+class AnswerPatternScreen extends StatelessWidget {
+  const AnswerPatternScreen({super.key, required this.shortAnswer});
+  final bool shortAnswer;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text(shortAnswer ? 'लघु उत्तरीय प्रश्न' : 'दीर्घ उत्तरीय प्रश्न')),
+    body: VisionScreenBody(
+      children: [
+        VisionPremiumBanner(
+          title: shortAnswer ? 'लघु उत्तरीय प्रश्न संरचना' : 'दीर्घ उत्तरीय प्रश्न संरचना',
+          description: shortAnswer
+              ? 'संक्षिप्त और तथ्यपरक उत्तर • सामान्यतः 2 अंक'
+              : 'तर्कयुक्त, विस्तृत और क्रमबद्ध उत्तर • सामान्यतः 5 अंक',
+          icon: shortAnswer ? Icons.subject : Icons.menu_book,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        for (final row in shortAnswer
+            ? const [('गणित', '30 दिए / 15 हल / 2 अंक'), ('विज्ञान', '24 दिए / 12 हल / 2 अंक'), ('सामाजिक विज्ञान', '24 दिए / 12 हल / 2 अंक')]
+            : const [('गणित', '8 दिए / 4 हल / 5 अंक'), ('विज्ञान', '6 दिए / 3 हल / 16 कुल अंक'), ('सामाजिक विज्ञान', '8 दिए / 4 हल / 4 अंक प्रति भाग')])
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: VisionCard(child: ListTile(title: Text(row.$1), trailing: Text(row.$2))),
+          ),
+      ],
+    ),
+  );
+}
+
+class PercentageCalculatorScreen extends StatefulWidget {
+  const PercentageCalculatorScreen({super.key});
+
+  @override
+  State<PercentageCalculatorScreen> createState() => _PercentageCalculatorScreenState();
+}
+
+class _PercentageCalculatorScreenState extends State<PercentageCalculatorScreen> {
+  final _controllers = List.generate(5, (_) => TextEditingController());
+
+  @override
+  void dispose() {
+    for (final controller in _controllers) controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final labels = const ['गणित', 'विज्ञान', 'सामाजिक विज्ञान', 'मातृभाषा', 'द्वितीय भारतीय भाषा'];
+    final marks = _controllers.map((c) => int.tryParse(c.text) ?? 0).toList();
+    final total = marks.fold<int>(0, (sum, value) => sum + value.clamp(0, 100));
+    final percentage = total / 5;
+    final grade = percentage >= 60
+        ? 'प्रथम श्रेणी'
+        : percentage >= 45
+            ? 'द्वितीय श्रेणी'
+            : percentage >= 30
+                ? 'तृतीय श्रेणी'
+                : 'अनुत्तीर्ण';
+
+    return Scaffold(
+      appBar: AppBar(title: const Text('उत्तीर्णता एवं प्रतिशत')),
+      body: VisionScreenBody(
+        children: [
+          const VisionPremiumBanner(
+            title: 'अभ्यास प्रतिशत कैलकुलेटर',
+            description: 'यह पाँच विषयों का अनुमानित कैलकुलेटर है, आधिकारिक परिणाम नहीं',
+            icon: Icons.calculate_outlined,
+          ),
+          const SizedBox(height: VisionSpacing.section),
+          for (var i = 0; i < labels.length; i++)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 10),
+              child: TextField(
+                controller: _controllers[i],
+                keyboardType: TextInputType.number,
+                decoration: InputDecoration(
+                  labelText: labels[i],
+                  suffixText: '/100',
+                ),
+                onChanged: (_) => setState(() {}),
+              ),
+            ),
+          const SizedBox(height: 8),
+          VisionCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text('$total / 500', style: Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold)),
+                const SizedBox(height: 6),
+                Text('प्रतिशत: ${percentage.toStringAsFixed(2)}%'),
+                Text('अनुमानित श्रेणी: $grade'),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class ExamPreparationScreen extends StatefulWidget {
+  const ExamPreparationScreen({super.key});
+
+  @override
+  State<ExamPreparationScreen> createState() => _ExamPreparationScreenState();
+}
+
+class _ExamPreparationScreenState extends State<ExamPreparationScreen> {
+  final _checked = <int>{};
+
+  static const items = [
+    'सभी विषयों का पाठ्यक्रम समझें',
+    'प्रत्येक अध्याय की पाठ्यपुस्तक पढ़ें',
+    'अध्यायवार MCQ अभ्यास करें',
+    'महत्त्वपूर्ण सूत्र और नियम याद करें',
+    'लघु उत्तरीय प्रश्नों का अभ्यास करें',
+    'दीर्घ उत्तरीय उत्तर लिखकर अभ्यास करें',
+    'गलत प्रश्नों का पुनः अभ्यास करें',
+    'पूर्ण पाठ्यक्रम Mock Test दें',
+    'OMR शीट भरने का अभ्यास करें',
+    'मॉडल प्रश्नपत्र हल करें',
+    'प्रायोगिक पुस्तिका पूरी करें',
+    'प्रवेश पत्र और परीक्षा केंद्र जांचें',
+  ];
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('परीक्षा की तैयारी')),
+    body: VisionScreenBody(
+      children: [
+        VisionPremiumBanner(
+          title: 'तैयारी Checklist',
+          description: 'पूरी तैयारी हुई: ${_checked.length}/${items.length}',
+          icon: Icons.checklist_rtl,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        for (var i = 0; i < items.length; i++)
+          CheckboxListTile(
+            value: _checked.contains(i),
+            controlAffinity: ListTileControlAffinity.leading,
+            title: Text(items[i]),
+            onChanged: (value) => setState(() {
+              if (value == true) {
+                _checked.add(i);
+              } else {
+                _checked.remove(i);
+              }
+            }),
+          ),
+      ],
+    ),
+  );
+}
