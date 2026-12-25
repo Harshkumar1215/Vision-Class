@@ -176,16 +176,6 @@ class VisionClassApp extends StatelessWidget {
             title: 'Practice History',
             recordName: 'practice_history',
           ),
-          '/student/progress': (_) => const LocalLearningRecordsScreen(
-            title: 'Offline Progress',
-            recordName: 'statistics',
-          ),
-          '/student/subject-performance': (_) =>
-              const LocalLearningRecordsScreen(
-                title: 'Subject Performance',
-                recordName: 'statistics',
-                bySubject: true,
-              ),
         },
       ),
     );

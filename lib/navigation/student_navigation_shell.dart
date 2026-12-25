@@ -41,7 +41,6 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     ),
     AllSubjectsScreen(selectedClass: widget.selectedClass),
     const ExamDashboardScreen(),
-    const _ProgressNavigationPage(),
     const _ProfileNavigationPage(),
   ];
 
@@ -51,8 +50,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         'home' => 0,
         'subjects' => 1,
         'exam' => 2,
-        'progress' => 3,
-        'settings' => 4,
+        'settings' => 3,
         _ => _index,
       };
     });
@@ -70,8 +68,6 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     } else if (_index == 2) {
       currentTabId = 'exam';
     } else if (_index == 3) {
-      currentTabId = 'progress';
-    } else if (_index == 4) {
       currentTabId = 'settings';
     }
 
@@ -184,48 +180,6 @@ class _PracticeNavigationPage extends StatelessWidget {
           icon: Icons.history_rounded,
           route: '/student/practice-history',
           accentColor: VisionColors.royalBlue,
-        ),
-      ],
-    ),
-  );
-}
-
-class _ProgressNavigationPage extends StatelessWidget {
-  const _ProgressNavigationPage();
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('Progress Analytics')),
-    body: VisionScreenBody(
-      children: const [
-        VisionPremiumBanner(
-          title: 'Academic Analytics',
-          description: 'Track practice accuracy and review your results.',
-          icon: Icons.insights_rounded,
-        ),
-        SizedBox(height: VisionSpacing.section),
-        VisionSectionTitle('Performance Reports'),
-        SizedBox(height: VisionSpacing.item),
-        _NavigationCardTile(
-          title: 'Progress Dashboard',
-          subtitle: 'Overall accuracy and answer totals',
-          icon: Icons.dashboard_customize_outlined,
-          route: '/student/progress',
-          accentColor: VisionColors.royalBlue,
-        ),
-        _NavigationCardTile(
-          title: 'Subject Performance',
-          subtitle: 'Accuracy and answer totals for each practiced subject',
-          icon: Icons.pie_chart_outline_rounded,
-          route: '/student/subject-performance',
-          accentColor: VisionColors.emeraldGreen,
-        ),
-        _NavigationCardTile(
-          title: 'Practice History',
-          subtitle: 'Logs of completed practice sets & accuracy',
-          icon: Icons.history_toggle_off_rounded,
-          route: '/student/practice-history',
-          accentColor: VisionColors.purple,
         ),
       ],
     ),

@@ -93,8 +93,6 @@ class StudentHomeScreen extends StatelessWidget {
             Navigator.pushNamed(context, '/settings');
           } else if (tabId == 'practice') {
             Navigator.pushNamed(context, '/student/subjects');
-          } else if (tabId == 'progress') {
-            Navigator.pushNamed(context, '/student/progress');
           }
         }
       },

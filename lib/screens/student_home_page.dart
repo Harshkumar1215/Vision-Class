@@ -1375,13 +1375,6 @@ class GlassBottomNavigation extends StatelessWidget {
         ),
 
       const _VisionNavItem(
-        id: 'progress',
-        label: 'प्रगति',
-        icon: Icons.bar_chart_outlined,
-        activeIcon: Icons.bar_chart_rounded,
-      ),
-
-      const _VisionNavItem(
         id: 'settings',
         label: 'सेटिंग्स',
         icon: Icons.settings_outlined,
