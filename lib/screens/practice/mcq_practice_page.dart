@@ -606,33 +606,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             ),
           ),
           const SizedBox(height: 14),
-          ...List.generate(_question!.options.length, (index) {
-            final isCorrect = _answered && index == _question!.correctIndex;
-            final isWrong = _answered && _selectedIndex == index && !isCorrect;
-            return Padding(
-              padding: const EdgeInsets.only(bottom: 10),
-              child: Card(
-                color: isCorrect
-                    ? (_dark ? MCQColors.darkCorrect : MCQColors.lightCorrect)
-                    : isWrong
-                    ? (_dark ? MCQColors.darkWrong : MCQColors.lightWrong)
-                    : null,
-                child: ListTile(
-                  minTileHeight: 64,
-                  onTap: _answered ? null : () => _selectAnswer(index),
-                  leading: CircleAvatar(
-                    child: Text(String.fromCharCode(65 + index)),
-                  ),
-                  title: Text(_question!.options[index]),
-                  trailing: isCorrect
-                      ? const Icon(Icons.check_circle, color: MCQColors.green)
-                      : isWrong
-                      ? const Icon(Icons.cancel, color: MCQColors.red)
-                      : const Icon(Icons.radio_button_unchecked),
-                ),
-              ),
-            );
-          }),
+          ...List.generate(
+            _question!.options.length,
+            _buildAnswerOption,
+          ),
           if (_answered) ...[
             const SizedBox(height: 6),
             Card(
@@ -650,24 +627,36 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       bottomNavigationBar: SafeArea(
         child: Padding(
           padding: const EdgeInsets.fromLTRB(12, 8, 12, 12),
-          child: Row(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
             children: [
-              Expanded(
-                child: OutlinedButton.icon(
-                  onPressed: _currentIndex == 0 ? null : _previousQuestion,
-                  icon: const Icon(Icons.chevron_left),
-                  label: const Text('Previous'),
-                ),
+              _FiftyFiftyHintButton(
+                isHindi: Localizations.localeOf(context).languageCode == 'hi',
+                used: _hintUsed,
+                enabled: _canUseHint,
+                onPressed: _useHint,
               ),
-              const SizedBox(width: 12),
-              Expanded(
-                child: FilledButton.icon(
-                  onPressed: _nextQuestion,
-                  icon: Icon(
-                    _isLast ? Icons.flag_outlined : Icons.chevron_right,
+              const SizedBox(height: 10),
+              Row(
+                children: [
+                  Expanded(
+                    child: OutlinedButton.icon(
+                      onPressed: _currentIndex == 0 ? null : _previousQuestion,
+                      icon: const Icon(Icons.chevron_left),
+                      label: const Text('Previous'),
+                    ),
                   ),
-                  label: Text(_isLast ? 'Finish' : 'Next'),
-                ),
+                  const SizedBox(width: 12),
+                  Expanded(
+                    child: FilledButton.icon(
+                      onPressed: _nextQuestion,
+                      icon: Icon(
+                        _isLast ? Icons.flag_outlined : Icons.chevron_right,
+                      ),
+                      label: Text(_isLast ? 'Finish' : 'Next'),
+                    ),
+                  ),
+                ],
               ),
             ],
           ),
