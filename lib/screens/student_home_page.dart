@@ -282,11 +282,6 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
                             _buildQuickActions(context),
 
-                            const SizedBox(height: 22),
-
-                            // SINGLE SUBJECTS ENTRY
-                            _buildSubjectsCard(context),
-
                             const SizedBox(height: 24),
 
                             // BRAND FOOTER
@@ -440,50 +435,6 @@ class _StudentHomePageState extends State<StudentHomePage> {
     );
   }
 
-  Widget _buildSubjectsCard(BuildContext context) {
-    return InkWell(
-      onTap: () => Navigator.pushNamed(context, '/student/subjects'),
-      borderRadius: BorderRadius.circular(18),
-      child: _GlassContainer(
-        isDark: isDark,
-        radius: 18,
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
-        child: Row(
-          children: [
-            Container(
-              width: 48,
-              height: 48,
-              decoration: BoxDecoration(
-                color: isDark
-                    ? GlassColors.gold.withOpacity(0.16)
-                    : GlassColors.lightGlass,
-                borderRadius: BorderRadius.circular(14),
-              ),
-              child: Icon(
-                Icons.grid_view_rounded,
-                color: isDark ? GlassColors.gold : GlassColors.navy,
-              ),
-            ),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Text(
-                'Subjects',
-                style: TextStyle(
-                  fontSize: 18,
-                  fontWeight: FontWeight.w800,
-                  color: isDark ? Colors.white : GlassColors.navy,
-                ),
-              ),
-            ),
-            Icon(
-              Icons.chevron_right_rounded,
-              color: isDark ? GlassColors.darkText : GlassColors.lightText,
-            ),
-          ],
-        ),
-      ),
-    );
-  }
 }
 
 // =====================================================
