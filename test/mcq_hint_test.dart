@@ -6,8 +6,40 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vision_class/screens/practice/mcq_practice_page.dart';
+import 'package:vision_class/services/local_learning_store.dart';
 
 void main() {
+  testWidgets('practice store persists hint state', (tester) async {
+    final directory = await _configureLocalStorage(tester);
+    final store = LocalLearningStore();
+    await tester.runAsync(
+      () => store.savePractice(
+        classNumber: 10,
+        key: 'subject|chapter|1',
+        answers: const {'q1': 2},
+        skipped: const {},
+        resumeIndex: 1,
+        completed: false,
+        correctCount: 0,
+        startedAt: DateTime(2026),
+        hintedQuestionIds: const {'q1'},
+        eliminatedOptionIndices: const {
+          'q1': [1, 3],
+        },
+      ),
+    );
+    final files = await tester.runAsync(
+      () => directory.list(recursive: true).toList(),
+    );
+    expect(files, isNotEmpty);
+    final progress = await tester.runAsync(
+      () => store.loadPractice(10, 'subject|chapter|1'),
+    );
+    expect(progress['resumeIndex'], 1);
+    expect(progress['hintedQuestionIds'], ['q1']);
+    expect(progress['eliminatedOptionIndices'], {'q1': [1, 3]});
+  });
+
   testWidgets('50:50 removes two wrong options and persists per question', (
     tester,
   ) async {
