@@ -449,7 +449,7 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                   ),
                 ),
                 const SizedBox(height: 12),
-                _ReviewCard(
+                _ResultCard(
                   color: card,
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -522,7 +522,7 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                       : 'Correct answer unavailable.',
                 ),
                 const SizedBox(height: 12),
-                _ReviewCard(
+                _ResultCard(
                   color: card,
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
@@ -627,7 +627,7 @@ class _AnswerReviewCard extends StatelessWidget {
             optionIndex! < options.length
         ? optionIndex
         : null;
-    return _ReviewCard(
+    return _ResultCard(
       color: background,
       child: Row(
         crossAxisAlignment: CrossAxisAlignment.start,
