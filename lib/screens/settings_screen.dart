@@ -194,7 +194,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               padding: const EdgeInsets.all(VisionSpacing.screen),
               children: [
                 const SizedBox(height: VisionSpacing.section),
-                SettingsBannerAd(
+                InlineBannerAd(
                   key: const ValueKey('application-settings-banner-top'),
                   adUnitId: AdMobConfiguration
                       .activeApplicationSettingsBannerAdUnitId,
@@ -349,7 +349,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 ),
                 const SizedBox(height: VisionSpacing.item),
                 const SizedBox(height: VisionSpacing.section),
-                SettingsBannerAd(
+                InlineBannerAd(
                   key: const ValueKey('application-settings-banner-bottom'),
                   adUnitId: AdMobConfiguration
                       .activeApplicationSettingsBannerAdUnitId,
