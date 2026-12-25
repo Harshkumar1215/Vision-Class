@@ -231,10 +231,15 @@ class _HeroBanner extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Container(
     decoration: BoxDecoration(
-      gradient: const LinearGradient(
+      gradient: LinearGradient(
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
-        colors: [VisionColors.softMint, VisionColors.softBlue],
+        colors: isDark
+            ? const [
+                VisionColors.darkSecondarySurface,
+                VisionColors.darkCard,
+              ]
+            : const [VisionColors.softMint, VisionColors.softBlue],
       ),
       borderRadius: BorderRadius.circular(24),
       border: Border.all(color: VisionColors.cardBorder),
@@ -295,7 +300,9 @@ class _HeroBanner extends StatelessWidget {
                         Text(
                           'हर दिन $dailyQuestionTarget प्रश्न',
                           style: const TextStyle(
-                            color: VisionColors.primaryText,
+                            color: isDark
+                                ? VisionColors.darkPrimaryText
+                                : VisionColors.primaryText,
                             fontSize: 24,
                             height: 1.2,
                             fontWeight: FontWeight.w800,
@@ -305,7 +312,9 @@ class _HeroBanner extends StatelessWidget {
                         Text(
                           'रोज़ अभ्यास करें और अपनी तैयारी मजबूत बनाएं।',
                           style: TextStyle(
-                            color: VisionColors.secondaryText,
+                            color: isDark
+                                ? VisionColors.darkSecondaryText
+                                : VisionColors.secondaryText,
                             fontSize: 14,
                             height: 1.4,
                           ),
@@ -383,7 +392,10 @@ class _GoalStat extends StatelessWidget {
     constraints: const BoxConstraints(minHeight: 64),
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
     decoration: BoxDecoration(
-      color: VisionColors.cardBackground.withValues(alpha: 0.42),
+      color: (isDark
+              ? VisionColors.darkBackground
+              : VisionColors.cardBackground)
+          .withValues(alpha: 0.42),
       borderRadius: BorderRadius.circular(14),
       border: Border.all(color: VisionColors.sageGreen.withValues(alpha: 0.18)),
     ),
@@ -401,7 +413,9 @@ class _GoalStat extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
-                  color: VisionColors.secondaryText,
+                  color: isDark
+                      ? VisionColors.darkSecondaryText
+                      : VisionColors.secondaryText,
                   fontSize: 11,
                   fontWeight: FontWeight.w500,
                 ),
@@ -412,7 +426,9 @@ class _GoalStat extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: const TextStyle(
-                  color: VisionColors.primaryText,
+                  color: isDark
+                      ? VisionColors.darkPrimaryText
+                      : VisionColors.primaryText,
                   fontSize: 13,
                   fontWeight: FontWeight.w700,
                 ),
@@ -516,16 +532,24 @@ class _TrackerTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final tileColor = isToday
-        ? VisionColors.softMint
+        ? isDark
+              ? VisionColors.darkSelectedOption
+              : VisionColors.softMint
         : isDark
         ? _darkCard
         : Colors.white;
     final foreground = isToday
-        ? _lightText
+        ? isDark
+              ? VisionColors.darkPrimaryText
+              : _lightText
         : isDark
         ? _darkSecondary
         : _lightSecondary;
-    final statusColor = isToday ? VisionColors.sageGreen : foreground;
+    final statusColor = isToday
+        ? isDark
+              ? VisionColors.darkSage
+              : VisionColors.sageGreen
+        : foreground;
     final statusIcon = isToday
         ? Icons.bolt_rounded
         : isPast
