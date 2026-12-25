@@ -2,6 +2,8 @@ import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
 
+import 'vision_colors.dart';
+import 'vision_motion.dart';
 import '../services/local_learning_store.dart';
 
 class PracticeSetsGUI extends StatefulWidget {
@@ -65,7 +67,9 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Container(
-      color: isDark ? const Color(0xFF0B1220) : const Color(0xFFF3F6FC),
+      color: isDark
+          ? VisionColors.darkBackground
+          : VisionColors.appBackground,
       padding: const EdgeInsets.all(12),
       child: LayoutBuilder(
         builder: (context, constraints) {
@@ -151,58 +155,62 @@ class _PracticeSetCard extends StatelessWidget {
         ? 1.0
         : (attempted / questionCount).clamp(0.0, 1.0).toDouble();
 
-    const blue = Color(0xFF2456D8);
-    const green = Color(0xFF16A34A);
+    const blue = VisionColors.oceanBlue;
+    const green = VisionColors.success;
 
     final accent = completed ? green : blue;
 
-    final textColor = isDark ? Colors.white : const Color(0xFF142650);
+    final textColor = isDark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
 
     final secondaryColor = isDark
-        ? const Color(0xFFAABBD7)
-        : const Color(0xFF64748B);
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
 
-    final cardColor = isDark ? const Color(0xFF172338) : Colors.white;
+    final cardColor = isDark
+        ? VisionColors.darkCard
+        : VisionColors.cardBackground;
 
     final borderColor = ongoing
         ? blue
         : isDark
-        ? const Color(0xFF30425F)
-        : const Color(0xFFE2E8F0);
+        ? VisionColors.darkBorder
+        : VisionColors.cardBorder;
 
     final buttonColor = completed
         ? isDark
-              ? const Color(0xFF174B3B)
-              : const Color(0xFFE8F8EE)
+              ? VisionColors.darkSelectedOption
+              : VisionColors.softMint
         : ongoing
         ? blue
         : isDark
-        ? const Color(0xFF233D6C)
-        : const Color(0xFFE3EBFF);
+        ? VisionColors.darkSecondarySurface
+        : VisionColors.softBlue;
 
     final buttonTextColor = completed
         ? isDark
-              ? const Color(0xFF6EE7B7)
-              : const Color(0xFF15803D)
+              ? VisionColors.darkSuccess
+              : VisionColors.success
         : ongoing
         ? Colors.white
         : isDark
-        ? const Color(0xFF93C5FD)
+        ? VisionColors.darkPrimary
         : blue;
 
     return AnimatedContainer(
       duration: MediaQuery.disableAnimationsOf(context)
           ? Duration.zero
-          : const Duration(milliseconds: 300),
+          : VisionMotion.standard,
       padding: const EdgeInsets.only(bottom: 3),
       decoration: BoxDecoration(
         color: completed
             ? isDark
-                  ? const Color(0xFF174B3B)
-                  : const Color(0xFFC4E3D1)
+                  ? VisionColors.darkSelectedOption
+                  : VisionColors.softMint
             : isDark
-            ? const Color(0xFF263D65)
-            : const Color(0xFFC6D5EE),
+            ? VisionColors.darkSecondarySurface
+            : VisionColors.softBlue,
         borderRadius: BorderRadius.circular(14),
       ),
       child: Material(
@@ -261,11 +269,11 @@ class _PracticeSetCard extends StatelessWidget {
                                 fontWeight: FontWeight.w600,
                                 color: completed
                                     ? isDark
-                                          ? const Color(0xFF6EE7B7)
+                                          ? VisionColors.darkSuccess
                                           : green
                                     : ongoing
                                     ? isDark
-                                          ? const Color(0xFF93C5FD)
+                                          ? VisionColors.darkPrimary
                                           : blue
                                     : secondaryColor,
                               ),
@@ -307,8 +315,8 @@ class _PracticeSetCard extends StatelessWidget {
                         value: value,
                         minHeight: 4,
                         backgroundColor: isDark
-                            ? const Color(0xFF30425F)
-                            : const Color(0xFFE8EDF5),
+                            ? VisionColors.darkBorder
+                            : VisionColors.secondarySurface,
                         valueColor: AlwaysStoppedAnimation<Color>(accent),
                       ),
                     );
@@ -381,16 +389,16 @@ class _ThreeDNumber extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final gradientStart = completed
-        ? const Color(0xFF6EE7B7)
-        : const Color(0xFF91B6FF);
+        ? VisionColors.darkSage
+        : VisionColors.softMint;
 
     final gradientEnd = completed
-        ? const Color(0xFF059669)
-        : const Color(0xFF2456D8);
+        ? VisionColors.success
+        : VisionColors.oceanBlue;
 
     final depthColor = completed
-        ? const Color(0xFF047857)
-        : const Color(0xFF183D9C);
+        ? VisionColors.sageGreen
+        : VisionColors.primaryText;
 
     return SizedBox(
       width: 56,
@@ -483,7 +491,7 @@ class _ThreeDNumber extends StatelessWidget {
                   width: 17,
                   height: 17,
                   decoration: BoxDecoration(
-                    color: const Color(0xFF16A34A),
+                    color: VisionColors.success,
                     shape: BoxShape.circle,
                     border: Border.all(color: Colors.white, width: 1.5),
                   ),
