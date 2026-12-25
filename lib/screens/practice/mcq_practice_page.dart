@@ -1370,7 +1370,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                                     child: Icon(
                                       Icons.bookmark_rounded,
                                       size: 12,
-                                      color: const Color(0xFF7C3AED),
+                                      color: Color(0xFF7C3AED),
                                     ),
                                   ),
                               ],
