@@ -429,9 +429,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                         Icon(
                           Icons.format_quote_rounded,
                           size: 22,
-                          color: isDark
-                              ? GlassColors.gold
-                              : GlassColors.navy,
+                          color: isDark ? GlassColors.gold : GlassColors.navy,
                         ),
                         const SizedBox(width: 8),
                         Expanded(
