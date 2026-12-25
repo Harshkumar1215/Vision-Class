@@ -147,6 +147,7 @@ class ProfileScreen extends StatelessWidget {
     ),
   );
 }
+}
 
 class _ProfileOptionTile extends StatelessWidget {
   const _ProfileOptionTile({
