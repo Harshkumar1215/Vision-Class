@@ -885,105 +885,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   // ==========================================================
 
   Widget _buildOption(int index) {
-    if (_question == null) return const SizedBox.shrink();
-
-    final bool correctOption = _answered && index == _question!.correctIndex;
-
-    final bool wrongOption =
-        _answered &&
-        _selectedIndex == index &&
-        index != _question!.correctIndex;
-
-    Color backgroundColor = _glassColor;
-
-    Color borderColor = _dark ? const Color(0xFF34536F) : Colors.white;
-
-    Color iconColor = _dark ? const Color(0xFF6484A3) : const Color(0xFFA4BAD1);
-
-    IconData icon = Icons.radio_button_unchecked;
-
-    if (correctOption) {
-      backgroundColor = _dark ? MCQColors.darkCorrect : MCQColors.lightCorrect;
-
-      borderColor = const Color(0xFF39B980);
-      iconColor = MCQColors.green;
-      icon = Icons.check_circle_rounded;
-    }
-
-    if (wrongOption) {
-      backgroundColor = _dark ? MCQColors.darkWrong : MCQColors.lightWrong;
-
-      borderColor = const Color(0xFFE46C79);
-      iconColor = MCQColors.red;
-      icon = Icons.cancel_rounded;
-    }
-
-    return Semantics(
-      button: true,
-      enabled: !_answered,
-      selected: _selectedIndex == index,
-      child: AnimatedContainer(
-        duration: const Duration(milliseconds: 180),
-        curve: Curves.easeOut,
-        constraints: const BoxConstraints(minHeight: 64),
-
-        decoration: BoxDecoration(
-          color: backgroundColor.withValues(alpha: 0.94),
-          borderRadius: BorderRadius.circular(16),
-          border: Border.all(
-            color: borderColor,
-            width: correctOption || wrongOption ? 1.4 : 1,
-          ),
-
-          boxShadow: [
-            BoxShadow(
-              color: _dark
-                  ? Colors.black.withValues(alpha: 0.08)
-                  : MCQColors.navy.withValues(alpha: 0.035),
-              blurRadius: 10,
-              offset: const Offset(0, 3),
-            ),
-          ],
-        ),
-
-        child: Material(
-          color: Colors.transparent,
-          borderRadius: BorderRadius.circular(16),
-
-          child: InkWell(
-            borderRadius: BorderRadius.circular(16),
-            onTap: _answered ? null : () => _selectAnswer(index),
-
-            child: Padding(
-              padding: const EdgeInsets.all(12),
-              child: Row(
-                children: [
-                  _buildOptionLetter(index, correctOption, wrongOption),
-
-                  const SizedBox(width: 13),
-
-                  Expanded(
-                    child: Text(
-                      _question!.options[index],
-                      style: TextStyle(
-                        fontSize: 16,
-                        height: 1.5,
-                        fontWeight: FontWeight.w500,
-                        color: _dark ? MCQColors.darkText : MCQColors.lightText,
-                      ),
-                    ),
-                  ),
-
-                  const SizedBox(width: 8),
-
-                  Icon(icon, size: 23, color: iconColor),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
-    );
+    return _buildAnswerOption(index);
   }
 
   // ==========================================================
@@ -1364,33 +1266,20 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
                       final current = index == _currentIndex;
 
-                      Color background = _glassColor;
+                      Color background = _dark
+                          ? const Color(0xFF1E293B)
+                          : const Color(0xFFF1F5F9);
                       Color foreground = _textColor;
-
                       Color border = _secondaryColor.withValues(alpha: 0.15);
 
                       if (selected != null) {
-                        final correct = selected == question.correctIndex;
-
-                        background = correct
-                            ? (_dark
-                                  ? MCQColors.darkCorrect
-                                  : MCQColors.lightCorrect)
-                            : (_dark
-                                  ? MCQColors.darkWrong
-                                  : MCQColors.lightWrong);
-
-                        foreground = correct ? MCQColors.green : MCQColors.red;
-
-                        border = foreground.withValues(alpha: 0.5);
-                      } else if (_skipped.contains(question.id)) {
                         background = _dark
-                            ? const Color(0xFF453B20)
-                            : const Color(0xFFFFF3CD);
-
+                            ? const Color(0xFF1D3260)
+                            : const Color(0xFFDCE6FF);
                         foreground = _dark
-                            ? MCQColors.gold
-                            : const Color(0xFF926500);
+                            ? const Color(0xFFB9C9FF)
+                            : const Color(0xFF2547D9);
+                        border = const Color(0xFF3459CE);
                       }
 
                       if (current) {
@@ -1438,7 +1327,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                                     child: Icon(
                                       Icons.bookmark_rounded,
                                       size: 12,
-                                      color: MCQColors.blue,
+                                      color: const Color(0xFF7C3AED),
                                     ),
                                   ),
                               ],
@@ -1456,11 +1345,15 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   spacing: 14,
                   runSpacing: 10,
                   children: [
-                    _legend(MCQColors.green, 'Correct'),
-                    _legend(MCQColors.red, 'Wrong'),
-                    _legend(MCQColors.gold, 'Skipped'),
+                    _legend(
+                      _dark
+                          ? const Color(0xFF1D3260)
+                          : const Color(0xFFDCE6FF),
+                      'Attempted',
+                    ),
                     _legend(MCQColors.blue, 'Current'),
                     _legend(Colors.grey, 'Not attempted'),
+                    _legend(const Color(0xFF7C3AED), 'Bookmarked'),
                   ],
                 ),
               ],
