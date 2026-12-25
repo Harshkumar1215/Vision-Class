@@ -7,7 +7,6 @@ import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
-import '../screens/profile_screen.dart';
 import '../screens/exam/exam_information_screens.dart';
 
 class StudentNavigationShell extends StatefulWidget {
@@ -56,7 +55,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         'subjects' => 1,
         'exam' => 2,
         'progress' => 3,
-        'profile' => 4,
+        'settings' => 4,
         _ => _index,
       };
     });
@@ -76,7 +75,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     } else if (_index == 3) {
       currentTabId = 'progress';
     } else if (_index == 4) {
-      currentTabId = 'profile';
+      currentTabId = 'settings';
     }
 
     return PopScope(
@@ -250,59 +249,6 @@ class _ProfileNavigationPage extends StatelessWidget {
     appBar: AppBar(title: const Text('Settings')),
     body: VisionScreenBody(
       children: [
-        Container(
-          padding: const EdgeInsets.all(VisionSpacing.card),
-          decoration: BoxDecoration(
-            gradient: VisionColors.premiumGradient,
-            borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
-          ),
-          child: Row(
-            children: [
-              const CircleAvatar(
-                radius: 32,
-                backgroundColor: VisionColors.white,
-                child: Icon(
-                  Icons.person,
-                  size: 36,
-                  color: VisionColors.royalBlue,
-                ),
-              ),
-              const SizedBox(width: VisionSpacing.item),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      displayName,
-                      style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        color: VisionColors.white,
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    VisionBadge(
-                      label: 'Class $selectedClass · Bihar Board',
-                      color: VisionColors.goldenYellow,
-                      textColor: VisionColors.deepNavy,
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(height: VisionSpacing.section),
-        const VisionSectionTitle('Account Controls'),
-        const SizedBox(height: VisionSpacing.item),
-        _NavigationCardTile(
-          title: 'Profile',
-          subtitle: 'View and edit your account details',
-          icon: Icons.account_circle_outlined,
-          onTap: () =>
-              Navigator.of(context)
-                  .push(MaterialPageRoute(builder: (_) => ProfileScreen())),
-          accentColor: VisionColors.royalBlue,
-        ),
         const _NavigationCardTile(
           title: 'Application Settings',
           subtitle: 'Theme, practice feedback & local data',

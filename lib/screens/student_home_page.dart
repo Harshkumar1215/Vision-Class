@@ -1382,10 +1382,10 @@ class GlassBottomNavigation extends StatelessWidget {
       ),
 
       const _VisionNavItem(
-        id: 'profile',
-        label: 'प्रोफाइल',
-        icon: Icons.person_outline_rounded,
-        activeIcon: Icons.person_rounded,
+        id: 'settings',
+        label: 'सेटिंग्स',
+        icon: Icons.settings_outlined,
+        activeIcon: Icons.settings_rounded,
       ),
     ];
 
