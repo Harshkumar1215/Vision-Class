@@ -260,16 +260,6 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   child: Column(
                     children: [
                       SwitchListTile(
-                        title: const Text('Sound Effects'),
-                        subtitle: const Text(
-                          'Play sound on correct/incorrect answers',
-                        ),
-                        secondary: const Icon(Icons.volume_up_outlined),
-                        value: values['sound'] as bool? ?? true,
-                        onChanged: (value) => _set('sound', value),
-                      ),
-                      const Divider(),
-                      SwitchListTile(
                         title: const Text('Haptic Vibration'),
                         subtitle: const Text(
                           'Vibrate device on button presses',
