@@ -22,17 +22,17 @@ class AllSubjectsScreen extends StatelessWidget {
     final subjects = getSubjectsForClass(selectedClass);
 
     return Scaffold(
-      appBar: AppBar(title: Text('Class $selectedClass Bihar Board Subjects')),
+      appBar: AppBar(title: const Text('Bihar Board Subject')),
       body: VisionScreenBody(
         children: [
           VisionPremiumBanner(
-            title: 'Class $selectedClass Subject Question Bank',
+            title: 'Subject Question Bank',
             description:
-                'Select a subject to explore chapters, MCQs and practice sets tailored for Class $selectedClass.',
+                'Select a subject to explore chapters, MCQs and practice sets.',
             icon: Icons.menu_book_rounded,
           ),
           const SizedBox(height: VisionSpacing.section),
-          const VisionSectionTitle('Core Subjects'),
+          const VisionSectionTitle('Class 10 Subjects'),
           const SizedBox(height: VisionSpacing.item),
           for (final subject in subjects)
             _SubjectRow(
