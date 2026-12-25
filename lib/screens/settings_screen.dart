@@ -394,9 +394,7 @@ class _SettingsBannerAdState extends State<_SettingsBannerAd> {
     final canRequestAds = await AdMobConsentManager.instance.canRequestAds();
     if (!mounted || generation != _loadGeneration || !canRequestAds) return;
 
-    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(
-      width,
-    );
+    final size = await AdSize.getLargeAnchoredAdaptiveBannerAdSize(width);
     if (!mounted || generation != _loadGeneration) return;
     if (size == null) {
       debugPrint('Could not determine the Settings banner ad size.');
