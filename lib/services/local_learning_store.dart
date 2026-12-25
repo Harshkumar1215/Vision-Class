@@ -93,7 +93,9 @@ class LocalLearningStore {
     required bool completed,
     required int correctCount,
     required DateTime startedAt,
+    required String quizSessionId,
     Set<String> hintedQuestionIds = const {},
+    Set<String> rewardEarnedQuestionIds = const {},
     Map<String, List<int>> eliminatedOptionIndices = const {},
     Map<String, dynamic>? submission,
   }) async {
@@ -106,7 +108,9 @@ class LocalLearningStore {
       'resumeIndex': resumeIndex,
       'completed': completed,
       'startedAt': startedAt.toUtc().toIso8601String(),
+      'quizSessionId': quizSessionId,
       'hintedQuestionIds': hintedQuestionIds.toList(),
+      'rewardEarnedQuestionIds': rewardEarnedQuestionIds.toList(),
       'eliminatedOptionIndices': eliminatedOptionIndices,
       if (completed)
         'bestScore': best is int && best > correctCount ? best : correctCount

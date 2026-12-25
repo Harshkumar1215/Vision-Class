@@ -177,6 +177,7 @@ class RewardedAdRewardGate {
   bool _dismissed = false;
 
   bool get rewardEarned => _rewardEarned;
+  bool get outcomeIsComplete => _completer.isCompleted;
   Future<RewardedHintAdOutcome> get outcome => _completer.future;
 
   void markRewardEarned() {
