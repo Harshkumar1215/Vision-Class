@@ -103,7 +103,6 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
     final isDark = Theme.of(context).brightness == Brightness.dark;
     final background = isDark ? _darkBackground : _lightBackground;
     final textColor = isDark ? _darkText : _lightText;
-    final secondaryColor = isDark ? _darkSecondary : _lightSecondary;
     final days = _weekDays;
 
     return Scaffold(
@@ -160,7 +159,7 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
           const SizedBox(height: VisionSpacing.section),
           _SectionHeading(
             title: 'इस सप्ताह की चुनौतियाँ',
-            subtitle: 'हर दिन ${_dailyQuestionTarget} मिश्रित प्रश्न',
+            subtitle: 'हर दिन $_dailyQuestionTarget मिश्रित प्रश्न',
             isDark: isDark,
           ),
           const SizedBox(height: 12),
