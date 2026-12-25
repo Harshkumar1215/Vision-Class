@@ -9,26 +9,24 @@ class ExamAdSection extends StatelessWidget {
     super.key,
     required this.sectionId,
     required this.children,
+    this.footer = const [],
   });
 
   final String sectionId;
   final List<Widget> children;
+  final List<Widget> footer;
 
   @override
   Widget build(BuildContext context) {
-    final bannerPositions = children.length > 5
-        ? [
-            children.length ~/ 3,
-            children.length * 2 ~/ 3,
-            children.length,
-          ]
-        : [children.length ~/ 2, children.length];
+    final middleBannerPositions = children.length > 5
+        ? [children.length ~/ 3, children.length * 2 ~/ 3]
+        : [children.length ~/ 2];
     final sectionChildren = <Widget>[];
     var nextBanner = 0;
 
     for (var index = 0; index <= children.length; index++) {
-      while (nextBanner < bannerPositions.length &&
-          bannerPositions[nextBanner] == index) {
+      while (nextBanner < middleBannerPositions.length &&
+          middleBannerPositions[nextBanner] == index) {
         sectionChildren.add(
           InlineBannerAd(
             key: ValueKey('exam-$sectionId-banner-${nextBanner + 1}'),
@@ -43,6 +41,14 @@ class ExamAdSection extends StatelessWidget {
       if (index < children.length) sectionChildren.add(children[index]);
     }
 
+    sectionChildren.addAll(footer);
+    sectionChildren.add(
+      InlineBannerAd(
+        key: ValueKey('exam-$sectionId-banner-${middleBannerPositions.length + 1}'),
+        adUnitId: AdMobConfiguration.activeExamSectionBannerAdUnitId,
+        margin: const EdgeInsets.symmetric(vertical: VisionSpacing.section),
+      ),
+    );
     sectionChildren.add(
       InlineNativeAd(
         key: ValueKey('exam-$sectionId-native'),
