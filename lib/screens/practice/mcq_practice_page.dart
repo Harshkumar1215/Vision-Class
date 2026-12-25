@@ -1588,6 +1588,23 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 widget.questions.length - _answers.length,
                 _secondaryColor,
               ),
+              if (_hintedQuestionIds.isNotEmpty) ...[
+                _summaryRow(
+                  'Hints Used',
+                  _hintedQuestionIds.length,
+                  MCQColors.blue,
+                ),
+                _summaryRow(
+                  'Answered with hints',
+                  _answeredWithHints,
+                  MCQColors.blue,
+                ),
+                _summaryRow(
+                  'Answered without hints',
+                  _answeredWithoutHints,
+                  _secondaryColor,
+                ),
+              ],
             ],
           ),
 
@@ -1621,6 +1638,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     } catch (_) {
       return;
     }
+    if (!mounted) return;
+    setState(() => _quizCompleted = true);
     await _localStore.appendHistory(widget.classNumber, {
       'subject': widget.subject,
       'chapter': widget.chapter,
@@ -1631,6 +1650,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       'total': widget.questions.length,
       'completedAt': DateTime.now().toUtc().toIso8601String(),
       'studySeconds': DateTime.now().difference(_sessionStartedAt).inSeconds,
+      if (_hintedQuestionIds.isNotEmpty) ...{
+        'hintsUsed': _hintedQuestionIds.length,
+        'questionsAnsweredWithHints': _answeredWithHints,
+        'questionsAnsweredWithoutHints': _answeredWithoutHints,
+      },
     });
 
     if (!mounted) return;
