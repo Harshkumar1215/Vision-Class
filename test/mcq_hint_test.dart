@@ -44,7 +44,7 @@ void main() {
         ),
       ),
     );
-    await tester.pumpAndSettle();
+    await _waitForLocalState(tester);
 
     expect(
       tester
@@ -130,7 +130,7 @@ void main() {
         ),
       ),
     );
-    await tester.pumpAndSettle();
+    await _waitForLocalState(tester);
 
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
     await tester.pump();
@@ -166,6 +166,15 @@ Future<Directory> _configureLocalStorage(WidgetTester tester) async {
     await tester.runAsync(() => directory.delete(recursive: true));
   });
   return directory;
+}
+
+Future<void> _waitForLocalState(WidgetTester tester) async {
+  await tester.pump();
+  await tester.runAsync(
+    () => Future<void>.delayed(const Duration(milliseconds: 100)),
+  );
+  await tester.pump();
+  await tester.pumpAndSettle();
 }
 
 List<int> _eliminatedIndices(WidgetTester tester, String questionId) => [
