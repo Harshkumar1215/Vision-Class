@@ -5,7 +5,6 @@ abstract final class VisionIcons {
     return switch (subjectId.toLowerCase()) {
       'mathematics' || 'math' => Icons.calculate_outlined,
       'science' => Icons.science_outlined,
-      'social_science' || 'social science' => Icons.public_outlined,
       'hindi' => Icons.menu_book_outlined,
       'english' => Icons.translate_outlined,
       'sanskrit' => Icons.auto_stories_outlined,

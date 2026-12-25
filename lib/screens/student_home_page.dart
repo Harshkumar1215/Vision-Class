@@ -76,16 +76,6 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFF8BD9BE),
   );
 
-  final socialScience = const VisionSubject(
-    id: 'social_science',
-    name: 'Social Science',
-    hindiName: 'सामाजिक विज्ञान',
-    icon: Icons.public_rounded,
-    color: Color(0xFFA67400),
-    lightColor: Color(0xFFFFF0BF),
-    gradientColor: Color(0xFFF5D575),
-  );
-
   final hindi = const VisionSubject(
     id: 'hindi',
     name: 'Hindi',
@@ -116,7 +106,7 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFFF8C58C),
   );
 
-  return [math, science, socialScience, hindi, english, sanskrit];
+  return [math, science, hindi, english, sanskrit];
 }
 
 // =====================================================

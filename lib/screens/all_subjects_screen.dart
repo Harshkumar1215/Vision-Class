@@ -9,7 +9,6 @@ import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
 import 'student_home_page.dart' show getSubjectsForClass;
-import 'social_science_outline_screen.dart';
 import 'practice/grammar_curriculum_screen.dart';
 
 class AllSubjectsScreen extends StatelessWidget {
@@ -64,15 +63,6 @@ class AllSubjectsScreen extends StatelessWidget {
                     MaterialPageRoute(
                       builder: (_) =>
                           HindiChapterListScreen(selectedClass: selectedClass),
-                    ),
-                  );
-                } else if (subject.id == 'social_science') {
-                  Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                      builder: (_) => SocialScienceOutlineScreen(
-                        selectedClass: selectedClass,
-                      ),
                     ),
                   );
                 } else if (subject.id == 'english') {
