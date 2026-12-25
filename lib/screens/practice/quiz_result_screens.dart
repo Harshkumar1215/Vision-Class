@@ -412,6 +412,11 @@ class QuizResultScreen extends StatelessWidget {
                   ],
                 ),
               ),
+            const SizedBox(height: 12),
+            InlineBannerAd(
+              key: const ValueKey('quiz-result-action-banner'),
+              adUnitId: AdMobConfiguration.activeQuizResultBannerAdUnitId,
+            ),
             const SizedBox(height: 24),
           ],
         ),
