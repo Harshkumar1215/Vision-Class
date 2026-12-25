@@ -649,3 +649,101 @@ class _ExamPreparationScreenState extends State<ExamPreparationScreen> {
     ),
   );
 }
+
+class ModelPaperScreen extends StatelessWidget {
+  const ModelPaperScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('मॉडल प्रश्नपत्र')),
+    body: VisionScreenBody(
+      children: [
+        const VisionPremiumBanner(
+          title: 'प्रश्नपत्र का प्रारूप',
+          description: 'वस्तुनिष्ठ, लघु उत्तरीय और दीर्घ उत्तरीय खंडों का मॉडल',
+          icon: Icons.description_outlined,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('आदर्श प्रश्नपत्र संरचना'),
+        const SizedBox(height: VisionSpacing.item),
+        for (final section in const [
+          ('खंड-क: वस्तुनिष्ठ', '100 प्रश्न दिए जाएँगे • 50 हल करें • 1 अंक प्रति प्रश्न'),
+          ('खंड-ख: लघु उत्तरीय', 'विषय के निर्देश के अनुसार संक्षिप्त उत्तर • 2 अंक'),
+          ('खंड-ग: दीर्घ उत्तरीय', 'विस्तृत उत्तर और हल सहित उत्तर • 5 अंक'),
+          ('OMR निर्देश', 'प्रश्न संख्या के सामने सही विकल्प का गोला भरें'),
+          ('उत्तर पुस्तिका', 'लघु और दीर्घ उत्तर अलग-अलग निर्धारित स्थान में लिखें'),
+        ])
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: VisionCard(child: ListTile(title: Text(section.$1), subtitle: Text(section.$2))),
+          ),
+        const SizedBox(height: 8),
+        const Text(
+          'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
+          style: TextStyle(color: VisionColors.secondaryText),
+        ),
+      ],
+    ),
+  );
+}
+
+class OtherExamSubjectsScreen extends StatelessWidget {
+  const OtherExamSubjectsScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('अन्य एवं ऐच्छिक विषय')),
+    body: VisionScreenBody(
+      children: [
+        const VisionPremiumBanner(
+          title: 'भाषा और वैकल्पिक विषय',
+          description: 'पंजीकरण के अनुसार भाषा एवं ऐच्छिक विषय उपलब्ध होते हैं',
+          icon: Icons.category_outlined,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('अन्य भाषा'),
+        const SizedBox(height: VisionSpacing.item),
+        for (final subject in const ['उर्दू', 'बांग्ला', 'मैथिली', 'भोजपुरी', 'अरबी', 'फारसी'])
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: VisionCard(
+              child: ListTile(
+                title: Text(subject),
+                subtitle: const Text('पाठ्यक्रम और परीक्षा पैटर्न मूल पुस्तक सत्यापन बाद प्रकाशित करें'),
+              ),
+            ),
+          ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('ऐच्छिक विषय'),
+        const SizedBox(height: VisionSpacing.item),
+        for (final subject in const [
+          ('114', 'उच्च गणित'),
+          ('115', 'वाणिज्य'),
+          ('116', 'अर्थशास्त्र'),
+          ('117', 'ललित कला'),
+          ('118', 'गृह विज्ञान'),
+          ('119', 'नृत्य'),
+          ('120', 'संगीत'),
+          ('121', 'फारसी'),
+          ('122', 'संस्कृत'),
+          ('123', 'अरबी'),
+          ('124', 'मैथिली'),
+        ])
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: VisionCard(
+              child: ListTile(
+                leading: Text(subject.$1, style: const TextStyle(fontWeight: FontWeight.bold)),
+                title: Text(subject.$2),
+              ),
+            ),
+          ),
+        const SizedBox(height: 8),
+        const Text(
+          'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
+          style: TextStyle(color: VisionColors.secondaryText),
+        ),
+      ],
+    ),
+  );
+}
