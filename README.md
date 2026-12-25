@@ -46,7 +46,8 @@ The app has no login or registration requirement and does not require a Firebase
 | Mathematics | 15 |
 | Science | 16 |
 | Hindi | 34 |
-| English | 13 |
+| English | 20 |
+| Sanskrit | 14 |
 | History | 8 |
 | Geography | 6 |
 | Political Science | 5 |
