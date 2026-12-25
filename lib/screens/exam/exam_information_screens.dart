@@ -1002,35 +1002,42 @@ class ModelPaperScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('आदर्श प्रश्नपत्र संरचना'),
         const SizedBox(height: VisionSpacing.item),
-        for (final section in const [
-          (
-            'खंड-क: वस्तुनिष्ठ',
-            '100 प्रश्न दिए जाएँगे • 50 हल करें • 1 अंक प्रति प्रश्न',
-          ),
-          (
-            'खंड-ख: लघु उत्तरीय',
-            'विषय के निर्देश के अनुसार संक्षिप्त उत्तर • 2 अंक',
-          ),
-          ('खंड-ग: दीर्घ उत्तरीय', 'विस्तृत उत्तर और हल सहित उत्तर • 5 अंक'),
-          ('OMR निर्देश', 'प्रश्न संख्या के सामने सही विकल्प का गोला भरें'),
-          (
-            'उत्तर पुस्तिका',
-            'लघु और दीर्घ उत्तर अलग-अलग निर्धारित स्थान में लिखें',
-          ),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: ListTile(
-                title: Text(section.$1),
-                subtitle: Text(section.$2),
+        ExamAdSection(
+          sectionId: 'model-paper',
+          children: [
+            for (final section in const [
+              (
+                'खंड-क: वस्तुनिष्ठ',
+                '100 प्रश्न दिए जाएँगे • 50 हल करें • 1 अंक प्रति प्रश्न',
               ),
+              (
+                'खंड-ख: लघु उत्तरीय',
+                'विषय के निर्देश के अनुसार संक्षिप्त उत्तर • 2 अंक',
+              ),
+              ('खंड-ग: दीर्घ उत्तरीय', 'विस्तृत उत्तर और हल सहित उत्तर • 5 अंक'),
+              ('OMR निर्देश', 'प्रश्न संख्या के सामने सही विकल्प का गोला भरें'),
+              (
+                'उत्तर पुस्तिका',
+                'लघु और दीर्घ उत्तर अलग-अलग निर्धारित स्थान में लिखें',
+              ),
+            ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    title: Text(section.$1),
+                    subtitle: Text(section.$2),
+                  ),
+                ),
+              ),
+          ],
+          footer: const [
+            SizedBox(height: 8),
+            Text(
+              'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
+              style: TextStyle(color: VisionColors.secondaryText),
             ),
-          ),
-        const SizedBox(height: 8),
-        const Text(
-          'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
-          style: TextStyle(color: VisionColors.secondaryText),
+          ],
         ),
       ],
     ),
