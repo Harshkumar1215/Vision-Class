@@ -32,6 +32,29 @@ class AllSubjectsScreen extends StatelessWidget {
             icon: Icons.menu_book_rounded,
           ),
           const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('Grammar'),
+          const SizedBox(height: VisionSpacing.item),
+          for (final curriculum in const [
+            GrammarCurriculum.hindi,
+            GrammarCurriculum.sanskrit,
+          ])
+            _SubjectRow(
+              title: curriculum.title,
+              subtitle:
+                  'Grammar topics & practice sets for Class $selectedClass',
+              icon: Icons.translate_outlined,
+              color: VisionColors.royalBlue,
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => GrammarCurriculumScreen(
+                    selectedClass: selectedClass,
+                    curriculum: curriculum,
+                  ),
+                ),
+              ),
+            ),
+          const SizedBox(height: VisionSpacing.section),
           const VisionSectionTitle('Class 10 Subjects'),
           const SizedBox(height: VisionSpacing.item),
           for (final subject in subjects)
@@ -96,29 +119,6 @@ class AllSubjectsScreen extends StatelessWidget {
                   _showPreparing(context, subject.name);
                 }
               },
-            ),
-          const SizedBox(height: VisionSpacing.section),
-          const VisionSectionTitle('Grammar'),
-          const SizedBox(height: VisionSpacing.item),
-          for (final curriculum in const [
-            GrammarCurriculum.hindi,
-            GrammarCurriculum.sanskrit,
-          ])
-            _SubjectRow(
-              title: curriculum.title,
-              subtitle:
-                  'Grammar topics & practice sets for Class $selectedClass',
-              icon: Icons.translate_outlined,
-              color: VisionColors.royalBlue,
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => GrammarCurriculumScreen(
-                    selectedClass: selectedClass,
-                    curriculum: curriculum,
-                  ),
-                ),
-              ),
             ),
         ],
       ),
