@@ -53,7 +53,7 @@ void main() {
       'Wrong one B',
       'Wrong one C',
     ];
-    for (var index = 0; index < originalOrder.length; index++) {
+    for (var index = 0; index < originalOrder.length - 1; index++) {
       expect(
         tester.getTopLeft(find.text(originalOrder[index])).dy,
         lessThan(
