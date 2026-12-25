@@ -613,29 +613,37 @@ class ExamSyllabusScreen extends StatelessWidget {
           icon: Icons.menu_book_outlined,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (final subject in subjects)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: VisionCard(
-              onTap: () => Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (_) => SubjectExamDetailScreen(
-                    name: subject.$1,
-                    code: subject.$2,
-                    summary: subject.$3,
+        ExamAdSection(
+          sectionId: 'syllabus-subjects',
+          children: [
+            for (final subject in subjects)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: VisionCard(
+                  onTap: () => Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => SubjectExamDetailScreen(
+                        name: subject.$1,
+                        code: subject.$2,
+                        summary: subject.$3,
+                      ),
+                    ),
+                  ),
+                  child: ListTile(
+                    leading: Icon(
+                      subject.$5,
+                      color: VisionColors.royalBlue,
+                    ),
+                    title: Text('${subject.$1} — विषय कोड ${subject.$2}'),
+                    subtitle: Text('${subject.$3}\n${subject.$4}'),
+                    isThreeLine: true,
+                    trailing: const Icon(Icons.chevron_right),
                   ),
                 ),
               ),
-              child: ListTile(
-                leading: Icon(subject.$5, color: VisionColors.royalBlue),
-                title: Text('${subject.$1} — विषय कोड ${subject.$2}'),
-                subtitle: Text('${subject.$3}\n${subject.$4}'),
-                isThreeLine: true,
-                trailing: const Icon(Icons.chevron_right),
-              ),
-            ),
-          ),
+          ],
+        ),
       ],
     ),
   );
@@ -756,24 +764,29 @@ class SubjectExamDetailScreen extends StatelessWidget {
           icon: Icons.school_outlined,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (final section in sections)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: VisionCard(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    section.$1,
-                    style: Theme.of(context).textTheme.titleMedium
-                        ?.copyWith(fontWeight: FontWeight.bold),
+        ExamAdSection(
+          sectionId: 'syllabus-detail-$code',
+          children: [
+            for (final section in sections)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: VisionCard(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        section.$1,
+                        style: Theme.of(context).textTheme.titleMedium
+                            ?.copyWith(fontWeight: FontWeight.bold),
+                      ),
+                      const SizedBox(height: 6),
+                      Text(section.$2),
+                    ],
                   ),
-                  const SizedBox(height: 6),
-                  Text(section.$2),
-                ],
+                ),
               ),
-            ),
-          ),
+          ],
+        ),
       ],
     ),
   );
