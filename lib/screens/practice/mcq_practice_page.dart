@@ -129,7 +129,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   bool _didNavigateQuestion = false;
   bool _submissionPending = false;
   bool _hintAdRequestActive = false;
+  bool _hintJustUnlocked = false;
   int _hintAdRequestGeneration = 0;
+  Timer? _hintGlowTimer;
 
   String get _practiceKey => _localStore.practiceKey(
     subject: widget.subject,
@@ -336,6 +338,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         _currentIndex = resumeIndex;
       }
     });
+    _hintGlowTimer?.cancel();
+    _hintGlowTimer = Timer(const Duration(milliseconds: 900), () {
+      if (mounted) setState(() => _hintJustUnlocked = false);
+    });
   }
 
   Future<void> _pendingSave = Future<void>.value();
@@ -388,6 +394,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   @override
   void dispose() {
     _hintAdRequestGeneration++;
+    _hintGlowTimer?.cancel();
     _scrollController.dispose();
     super.dispose();
   }
@@ -555,6 +562,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       _hintedQuestionIds.add(question.id);
       _rewardEarnedQuestionIds.add(question.id);
       _eliminatedOptionIndices[question.id] = eliminated;
+      _hintJustUnlocked = true;
       final selected = _answers[question.id];
       if (selected != null && eliminated.contains(selected)) {
         _answers.remove(question.id);
@@ -817,6 +825,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 used: _hintUsed,
                 enabled: _canUseHint,
                 loading: _hintAdRequestActive,
+                glowing: _hintJustUnlocked,
                 onPressed: _requestHint,
                 onCancel: _cancelHintAdRequest,
               ),
