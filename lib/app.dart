@@ -11,6 +11,7 @@ import 'screens/local_learning_records_screen.dart';
 import 'screens/practice/practice_collections_screen.dart';
 import 'screens/splash_screen.dart';
 import 'screens/all_subjects_screen.dart';
+import 'screens/offline_feature_screens.dart';
 import 'navigation/student_navigation_shell.dart';
 
 class VisionClassApp extends StatelessWidget {
@@ -55,6 +56,8 @@ class VisionClassApp extends StatelessWidget {
           ),
           '/student/subjects': (_) =>
               const AllSubjectsScreen(selectedClass: 10),
+          '/student/daily-challenge': (_) => const DailyChallengeScreen(),
+          '/student/exam-pattern': (_) => const ExamPatternScreen(),
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),

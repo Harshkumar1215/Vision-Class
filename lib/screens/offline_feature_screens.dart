@@ -65,7 +65,6 @@ class ExamPatternScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.item),
         const VisionCard(
           child: Column(
-            crossAxisSpacing: 0,
             mainAxisSize: MainAxisSize.min,
             children: [
               ListTile(
