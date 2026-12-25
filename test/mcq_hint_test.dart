@@ -414,9 +414,7 @@ void main() {
             ),
           ],
           localStore: _MemoryLearningStore(),
-          rewardedHintAdGateway: _FakeRewardedHintAdGateway(
-            configured: false,
-          ),
+          rewardedHintAdGateway: _FakeRewardedHintAdGateway(configured: false),
         ),
       ),
     );
