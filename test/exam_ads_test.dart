@@ -65,6 +65,24 @@ void main() {
     expect(find.byKey(const ValueKey('exam-banner-0')), findsNothing);
   });
 
+  testWidgets('Exam content uses larger readable text styles', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: ExamInfoScreen(
+          title: 'Readability',
+          items: [('Question', 'Details')],
+        ),
+      ),
+    );
+
+    final scaffoldTheme = Theme.of(tester.element(find.byType(Scaffold)));
+    final cardTheme = Theme.of(tester.element(find.text('Question')));
+    expect(
+      cardTheme.textTheme.bodyMedium!.fontSize!,
+      closeTo(scaffoldTheme.textTheme.bodyMedium!.fontSize! * 1.15, 0.01),
+    );
+  });
+
   testWidgets('dashboard ads are replaced by the current Exam section ads', (
     tester,
   ) async {
