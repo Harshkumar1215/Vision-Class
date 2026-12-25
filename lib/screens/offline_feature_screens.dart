@@ -133,7 +133,7 @@ class _MockSetScreen extends StatelessWidget {
                 ),
                 title: Text('मॉक टेस्ट ${set.toString().padLeft(2, '0')}'),
                 subtitle: const Text(
-                  'संपूर्ण पाठ्यक्रम • बोर्ड परीक्षा पैट Pattern',
+                  'संपूर्ण पाठ्यक्रम • बोर्ड परीक्षा पैटर्न',
                 ),
                 trailing: const Text(
                   'परीक्षा शुरू करें →',

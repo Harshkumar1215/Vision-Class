@@ -58,6 +58,7 @@ class VisionClassApp extends StatelessWidget {
               const AllSubjectsScreen(selectedClass: 10),
           '/student/daily-challenge': (_) => const DailyChallengeScreen(),
           '/student/exam-pattern': (_) => const ExamPatternScreen(),
+          '/student/mock-tests': (_) => const MockTestScreen(),
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),
