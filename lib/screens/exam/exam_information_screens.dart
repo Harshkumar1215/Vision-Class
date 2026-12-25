@@ -813,22 +813,30 @@ class AnswerPatternScreen extends StatelessWidget {
           icon: shortAnswer ? Icons.subject : Icons.menu_book,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (final row
-            in shortAnswer
-                ? const [
-                    ('गणित', '30 दिए / 15 हल / 2 अंक'),
-                    ('विज्ञान', '24 दिए / 12 हल / 2 अंक'),
-                  ]
-                : const [
-                    ('गणित', '8 दिए / 4 हल / 5 अंक'),
-                    ('विज्ञान', '6 दिए / 3 हल / 16 कुल अंक'),
-                  ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: ListTile(title: Text(row.$1), trailing: Text(row.$2)),
-            ),
-          ),
+        ExamAdSection(
+          sectionId: shortAnswer ? 'short-answer-pattern' : 'long-answer-pattern',
+          children: [
+            for (final row
+                in shortAnswer
+                    ? const [
+                        ('गणित', '30 दिए / 15 हल / 2 अंक'),
+                        ('विज्ञान', '24 दिए / 12 हल / 2 अंक'),
+                      ]
+                    : const [
+                        ('गणित', '8 दिए / 4 हल / 5 अंक'),
+                        ('विज्ञान', '6 दिए / 3 हल / 16 कुल अंक'),
+                      ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    title: Text(row.$1),
+                    trailing: Text(row.$2),
+                  ),
+                ),
+              ),
+          ],
+        ),
       ],
     ),
   );
