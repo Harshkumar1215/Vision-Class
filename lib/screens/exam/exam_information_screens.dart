@@ -745,12 +745,7 @@ class _PercentageCalculatorScreenState
 
   @override
   Widget build(BuildContext context) {
-    final labels = const [
-      'गणित',
-      'विज्ञान',
-      'मातृभाषा',
-      'द्वितीय भारतीय भाषा',
-    ];
+    final labels = const ['गणित', 'विज्ञान', 'मातृभाषा', 'द्वितीय भारतीय भाषा'];
     final marks = _controllers.map((c) => int.tryParse(c.text) ?? 0).toList();
     final total = marks.fold<int>(0, (sum, value) => sum + value.clamp(0, 100));
     final percentage = total / 5;
