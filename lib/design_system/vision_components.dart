@@ -56,19 +56,28 @@ class VisionPremiumBanner extends StatelessWidget {
     required this.description,
     this.action,
     this.icon = Icons.school_outlined,
+    this.backgroundGradient = VisionColors.premiumGradient,
+    this.foregroundColor = VisionColors.primaryText,
   });
 
   final String title;
   final String description;
   final Widget? action;
   final IconData icon;
+  final Gradient backgroundGradient;
+  final Color foregroundColor;
 
   @override
   Widget build(BuildContext context) => Container(
     padding: const EdgeInsets.all(VisionSpacing.card),
     decoration: BoxDecoration(
-      gradient: VisionColors.premiumGradient,
+      gradient: backgroundGradient,
       borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
+      border: Border.all(
+        color: Theme.of(context).brightness == Brightness.dark
+            ? VisionColors.darkBorder
+            : VisionColors.cardBorder,
+      ),
     ),
     child: Row(
       children: [
@@ -79,13 +88,13 @@ class VisionPremiumBanner extends StatelessWidget {
               Text(
                 title,
                 style: Theme.of(context).textTheme.titleLarge
-                    ?.copyWith(color: VisionColors.white),
+                    ?.copyWith(color: foregroundColor),
               ),
               const SizedBox(height: VisionSpacing.small),
               Text(
                 description,
                 style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: VisionColors.white.withValues(alpha: 0.85),
+                  color: foregroundColor.withValues(alpha: 0.78),
                 ),
               ),
               if (action != null) ...[
@@ -96,7 +105,7 @@ class VisionPremiumBanner extends StatelessWidget {
           ),
         ),
         const SizedBox(width: VisionSpacing.item),
-        Icon(icon, size: 56, color: VisionColors.goldenYellow),
+        Icon(icon, size: 56, color: VisionColors.sageGreen),
       ],
     ),
   );
@@ -307,16 +316,17 @@ class VisionLiveExamBanner extends StatelessWidget {
     padding: const EdgeInsets.all(VisionSpacing.card),
     decoration: BoxDecoration(
       gradient: const LinearGradient(
-        colors: [VisionColors.orange, Color(0xFFEA580C)],
+        colors: [VisionColors.softBlue, VisionColors.softMint],
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
       ),
       borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
+      border: Border.all(color: VisionColors.cardBorder),
       boxShadow: [
         BoxShadow(
-          color: VisionColors.orange.withValues(alpha: 0.3),
-          blurRadius: 12,
-          offset: const Offset(0, 4),
+          color: VisionColors.primaryText.withValues(alpha: 0.04),
+          blurRadius: 8,
+          offset: const Offset(0, 2),
         ),
       ],
     ),
@@ -325,12 +335,12 @@ class VisionLiveExamBanner extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(
-            color: VisionColors.white.withValues(alpha: 0.2),
+            color: VisionColors.oceanBlue.withValues(alpha: 0.10),
             shape: BoxShape.circle,
           ),
           child: const Icon(
             Icons.sensors_outlined,
-            color: VisionColors.white,
+            color: VisionColors.oceanBlue,
             size: 28,
           ),
         ),
@@ -353,7 +363,7 @@ class VisionLiveExamBanner extends StatelessWidget {
                   const Text(
                     'LIVE EXAMINATION',
                     style: TextStyle(
-                      color: VisionColors.white,
+                      color: VisionColors.sageGreen,
                       fontSize: 11,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 0.8,
@@ -365,7 +375,7 @@ class VisionLiveExamBanner extends StatelessWidget {
               Text(
                 title,
                 style: const TextStyle(
-                  color: VisionColors.white,
+                  color: VisionColors.primaryText,
                   fontWeight: FontWeight.bold,
                   fontSize: 16,
                 ),
