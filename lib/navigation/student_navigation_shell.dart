@@ -43,7 +43,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       onTabSelected: _selectTab,
     ),
     AllSubjectsScreen(selectedClass: widget.selectedClass),
-    const ExamDashboardScreen(),
+    ExamDashboardScreen(isSelected: _index == 2),
     _ProfileNavigationPage(
       isSelected: _index == 3 && !_applicationSettingsOpen,
       onApplicationSettingsTap: _openApplicationSettings,
