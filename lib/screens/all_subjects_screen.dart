@@ -22,80 +22,77 @@ class AllSubjectsScreen extends StatelessWidget {
     final subjects = getSubjectsForClass(selectedClass);
 
     return Scaffold(
-        appBar: AppBar(
-          title: Text('Class $selectedClass Bihar Board Subjects'),
-        ),
-        body: VisionScreenBody(
-          children: [
-            VisionPremiumBanner(
-              title: 'Class $selectedClass Subject Question Bank',
-              description:
-                  'Select a subject to explore chapters, MCQs and practice sets tailored for Class $selectedClass.',
-              icon: Icons.menu_book_rounded,
+      appBar: AppBar(title: Text('Class $selectedClass Bihar Board Subjects')),
+      body: VisionScreenBody(
+        children: [
+          VisionPremiumBanner(
+            title: 'Class $selectedClass Subject Question Bank',
+            description:
+                'Select a subject to explore chapters, MCQs and practice sets tailored for Class $selectedClass.',
+            icon: Icons.menu_book_rounded,
+          ),
+          const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('Core Subjects'),
+          const SizedBox(height: VisionSpacing.item),
+          for (final subject in subjects)
+            _SubjectRow(
+              title: '${subject.name} (${subject.hindiName})',
+              subtitle: 'Chapters & Practice Sets for Class $selectedClass',
+              icon: subject.icon,
+              color: subject.color,
+              onTap: () {
+                if (subject.id == 'mathematics') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) =>
+                          MathChapterListScreen(selectedClass: selectedClass),
+                    ),
+                  );
+                } else if (subject.id == 'science') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => ScienceChapterListScreen(
+                        selectedClass: selectedClass,
+                      ),
+                    ),
+                  );
+                } else if (subject.id == 'hindi') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) =>
+                          HindiChapterListScreen(selectedClass: selectedClass),
+                    ),
+                  );
+                } else if (subject.id == 'social_science') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => SocialScienceOutlineScreen(
+                        selectedClass: selectedClass,
+                      ),
+                    ),
+                  );
+                } else if (subject.id == 'english') {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => GrammarCurriculumScreen(
+                        selectedClass: selectedClass,
+                        curriculum: GrammarCurriculum.english,
+                      ),
+                    ),
+                  );
+                } else {
+                  _showPreparing(context, subject.name);
+                }
+              },
             ),
-            const SizedBox(height: VisionSpacing.section),
-            const VisionSectionTitle('Core Subjects'),
-            const SizedBox(height: VisionSpacing.item),
-            for (final subject in subjects)
-              _SubjectRow(
-                title: '${subject.name} (${subject.hindiName})',
-                subtitle: 'Chapters & Practice Sets for Class $selectedClass',
-                icon: subject.icon,
-                color: subject.color,
-                onTap: () {
-                  if (subject.id == 'mathematics') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) =>
-                            MathChapterListScreen(selectedClass: selectedClass),
-                      ),
-                    );
-                  } else if (subject.id == 'science') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => ScienceChapterListScreen(
-                          selectedClass: selectedClass,
-                        ),
-                      ),
-                    );
-                  } else if (subject.id == 'hindi') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => HindiChapterListScreen(
-                          selectedClass: selectedClass,
-                        ),
-                      ),
-                    );
-                  } else if (subject.id == 'social_science') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => SocialScienceOutlineScreen(
-                          selectedClass: selectedClass,
-                        ),
-                      ),
-                    );
-                  } else if (subject.id == 'english') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => GrammarCurriculumScreen(
-                          selectedClass: selectedClass,
-                          curriculum: GrammarCurriculum.english,
-                        ),
-                      ),
-                    );
-                  } else {
-                    _showPreparing(context, subject.name);
-                  }
-                },
-              ),
-          ],
-        ),
-      );
+        ],
+      ),
+    );
   }
 
   static void _showPreparing(BuildContext context, String subject) {
