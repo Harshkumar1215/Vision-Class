@@ -83,9 +83,9 @@ void main() {
     await _waitForLocalState(tester);
 
     expect(
-      tester.widget<InkWell>(
-        find.byKey(const ValueKey('fifty-fifty-hint')),
-      ).onTap,
+      tester
+          .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .onTap,
       isNotNull,
     );
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
@@ -223,7 +223,10 @@ void main() {
       find.byKey(const ValueKey('selected-option-answered-question-0')),
       eliminated.contains(0) ? findsNothing : findsOneWidget,
     );
-    expect(find.text(eliminated.contains(0) ? '0 attempted' : '1 attempted'), findsOneWidget);
+    expect(
+      find.text(eliminated.contains(0) ? '0 attempted' : '1 attempted'),
+      findsOneWidget,
+    );
   });
 
   testWidgets('hint is disabled for unsupported question formats', (
@@ -260,9 +263,9 @@ void main() {
     await _waitForLocalState(tester);
 
     expect(
-      tester.widget<InkWell>(
-        find.byKey(const ValueKey('fifty-fifty-hint')),
-      ).onTap,
+      tester
+          .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .onTap,
       isNull,
     );
     expect(
@@ -272,15 +275,13 @@ void main() {
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
     expect(
-      tester.widget<InkWell>(
-        find.byKey(const ValueKey('fifty-fifty-hint')),
-      ).onTap,
+      tester
+          .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .onTap,
       isNull,
     );
     expect(
-      find.byKey(
-        const ValueKey('eliminated-option-invalid-answer-question-0'),
-      ),
+      find.byKey(const ValueKey('eliminated-option-invalid-answer-question-0')),
       findsNothing,
     );
   });
