@@ -9,9 +9,7 @@ void main() {
     await tester.pumpWidget(
       MaterialApp(
         home: const SplashScreen(),
-        routes: {
-          '/home': (_) => const Scaffold(body: Text('Home Ready')),
-        },
+        routes: {'/home': (_) => const Scaffold(body: Text('Home Ready'))},
       ),
     );
 
