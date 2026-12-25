@@ -238,6 +238,104 @@ void main() {
     );
   });
 
+  testWidgets('hint stays locked when the rewarded ad closes without reward', (
+    tester,
+  ) async {
+    final gateway = _FakeRewardedHintAdGateway(
+      outcome: RewardedHintAdOutcome.closedWithoutReward,
+    );
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Science',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 1,
+          questions: [
+            MCQQuestion(
+              id: 'no-reward-question',
+              question: 'No reward?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 2,
+              explanation: '',
+            ),
+          ],
+          localStore: _MemoryLearningStore(),
+          rewardedHintAdGateway: gateway,
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+
+    await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
+    await tester.pumpAndSettle();
+
+    expect(_eliminatedIndices(tester, 'no-reward-question'), isEmpty);
+    expect(find.text('Hint Used'), findsNothing);
+    expect(
+      tester
+          .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .onTap,
+      isNotNull,
+    );
+    expect(
+      find.text('Complete the ad to unlock your 50:50 Hint.'),
+      findsOneWidget,
+    );
+    expect(gateway.requestedQuestionIds, ['no-reward-question']);
+  });
+
+  testWidgets('navigating away cancels a pending reward for that question', (
+    tester,
+  ) async {
+    final gateway = _FakeRewardedHintAdGateway();
+    final pendingResult = Completer<RewardedHintAdOutcome>();
+    gateway.pendingResult = pendingResult;
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MCQPracticePage(
+          subject: 'Science',
+          chapter: 'Test',
+          classNumber: 10,
+          setNumber: 1,
+          questions: [
+            MCQQuestion(
+              id: 'pending-question',
+              question: 'Pending?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 1,
+              explanation: '',
+            ),
+            MCQQuestion(
+              id: 'next-question',
+              question: 'Next?',
+              options: ['A', 'B', 'C', 'D'],
+              correctIndex: 3,
+              explanation: '',
+            ),
+          ],
+          localStore: _MemoryLearningStore(),
+          rewardedHintAdGateway: gateway,
+        ),
+      ),
+    );
+    await _waitForLocalState(tester);
+
+    await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
+    await tester.pump();
+    expect(find.text('Loading Ad...'), findsOneWidget);
+
+    await tester.tap(find.text('Skip Question'));
+    await tester.pumpAndSettle();
+    pendingResult.complete(RewardedHintAdOutcome.rewarded);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Question 2 of 2'), findsOneWidget);
+    expect(_eliminatedIndices(tester, 'pending-question'), isEmpty);
+    expect(find.text('Hint Used'), findsNothing);
+    expect(gateway.requestedQuestionIds, ['pending-question']);
+  });
+
   testWidgets('hint is disabled for unsupported question formats', (
     tester,
   ) async {
@@ -418,7 +516,9 @@ class _MemoryLearningStore extends LocalLearningStore {
     required bool completed,
     required int correctCount,
     required DateTime startedAt,
+    required String quizSessionId,
     Set<String> hintedQuestionIds = const {},
+    Set<String> rewardEarnedQuestionIds = const {},
     Map<String, List<int>> eliminatedOptionIndices = const {},
     Map<String, dynamic>? submission,
   }) async {
@@ -427,7 +527,9 @@ class _MemoryLearningStore extends LocalLearningStore {
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
+      'quizSessionId': quizSessionId,
       'hintedQuestionIds': hintedQuestionIds.toList(),
+      'rewardEarnedQuestionIds': rewardEarnedQuestionIds.toList(),
       'eliminatedOptionIndices': eliminatedOptionIndices,
       'startedAt': startedAt.toUtc().toIso8601String(),
       if (submission case final submissionValue?) 'submission': submissionValue,
@@ -460,4 +562,28 @@ class _MemoryLearningStore extends LocalLearningStore {
     int classNumber,
     Map<String, dynamic> entry,
   ) async {}
+}
+
+class _FakeRewardedHintAdGateway implements RewardedHintAdGateway {
+  _FakeRewardedHintAdGateway({
+    this.outcome = RewardedHintAdOutcome.rewarded,
+  });
+
+  RewardedHintAdOutcome outcome;
+  Completer<RewardedHintAdOutcome>? pendingResult;
+  final List<String> requestedQuestionIds = [];
+
+  @override
+  Future<void> preload() async {}
+
+  @override
+  Future<RewardedHintAdOutcome> showRewardedAd({
+    required String quizSessionId,
+    required String questionId,
+    required bool Function() isRequestActive,
+  }) async {
+    requestedQuestionIds.add(questionId);
+    if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
+    return pendingResult?.future ?? outcome;
+  }
 }
