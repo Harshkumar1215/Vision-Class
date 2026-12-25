@@ -265,11 +265,8 @@ void main() {
     await _waitForLocalState(tester);
 
     expect(find.text('Test Completed'), findsOneWidget);
-    await tester.scrollUntilVisible(
-      find.text('Review Your Mistakes (1)'),
-      300,
-      scrollable: find.byType(Scrollable).first,
-    );
+    await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
+    await tester.pumpAndSettle();
     expect(find.text('Review Your Mistakes (1)'), findsOneWidget);
     await tester.tap(find.text('Review Your Mistakes (1)'));
     await tester.pumpAndSettle();
