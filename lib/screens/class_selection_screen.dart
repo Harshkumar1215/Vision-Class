@@ -31,7 +31,16 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final textColor = dark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
+    final secondaryText = dark
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+
+    return Scaffold(
     appBar: AppBar(title: const Text('Choose Your Class')),
     body: ListView(
       padding: const EdgeInsets.all(VisionSpacing.screen),
@@ -39,8 +48,20 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
         Container(
           padding: const EdgeInsets.all(VisionSpacing.card),
           decoration: BoxDecoration(
-            gradient: VisionColors.premiumGradient,
+            gradient: dark
+                ? const LinearGradient(
+                    colors: [
+                      VisionColors.darkSecondarySurface,
+                      VisionColors.darkCard,
+                    ],
+                  )
+                : VisionColors.premiumGradient,
             borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
+            border: Border.all(
+              color: dark
+                  ? VisionColors.darkBorder
+                  : VisionColors.cardBorder,
+            ),
           ),
           child: Row(
             children: [
@@ -51,7 +72,7 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
                     Text(
                       'Select Academic Class',
                       style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                        color: VisionColors.white,
+                        color: textColor,
                         fontWeight: FontWeight.bold,
                       ),
                     ),
@@ -59,8 +80,8 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
                     Text(
                       'This will customize your subject lists, practice sets, and examination schedule for Bihar Board.',
                       style: TextStyle(
-                        color: VisionColors.white.withValues(alpha: 0.85),
-                        fontSize: 12,
+                        color: secondaryText,
+                        fontSize: 14,
                       ),
                     ),
                   ],
@@ -117,6 +138,7 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
       ],
     ),
   );
+  }
 }
 
 class _ClassOptionCard extends StatelessWidget {
@@ -137,7 +159,14 @@ class _ClassOptionCard extends StatelessWidget {
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => InkWell(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final primary = dark ? VisionColors.darkPrimary : VisionColors.oceanBlue;
+    final secondary = dark
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+
+    return InkWell(
     onTap: onTap,
     borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
     child: AnimatedContainer(
@@ -145,19 +174,25 @@ class _ClassOptionCard extends StatelessWidget {
       padding: const EdgeInsets.all(VisionSpacing.card),
       decoration: BoxDecoration(
         color: isSelected
-            ? VisionColors.lightBlue
+            ? dark
+                  ? VisionColors.darkSelectedOption
+                  : VisionColors.softBlue
             : Theme.of(context).cardTheme.color,
         borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
         border: Border.all(
-          color: isSelected ? VisionColors.royalBlue : VisionColors.border,
+          color: isSelected
+              ? primary
+              : dark
+              ? VisionColors.darkBorder
+              : VisionColors.cardBorder,
           width: isSelected ? 2 : 1,
         ),
         boxShadow: isSelected
             ? [
                 BoxShadow(
-                  color: VisionColors.royalBlue.withValues(alpha: 0.1),
-                  blurRadius: 10,
-                  offset: const Offset(0, 4),
+                  color: primary.withValues(alpha: 0.08),
+                  blurRadius: 8,
+                  offset: const Offset(0, 2),
                 ),
               ]
             : null,
@@ -167,14 +202,16 @@ class _ClassOptionCard extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(12),
             decoration: BoxDecoration(
-              color: isSelected
-                  ? VisionColors.royalBlue
-                  : VisionColors.royalBlue.withValues(alpha: 0.1),
+              color: primary.withValues(alpha: isSelected ? 1 : 0.10),
               borderRadius: BorderRadius.circular(12),
             ),
             child: Icon(
               icon,
-              color: isSelected ? VisionColors.white : VisionColors.royalBlue,
+              color: isSelected
+                  ? dark
+                        ? VisionColors.darkBackground
+                        : VisionColors.white
+                  : primary,
               size: 26,
             ),
           ),
@@ -194,11 +231,17 @@ class _ClassOptionCard extends StatelessWidget {
                     VisionBadge(
                       label: subtitle,
                       color: isSelected
-                          ? VisionColors.royalBlue
-                          : VisionColors.secondaryText.withValues(alpha: 0.15),
+                          ? primary
+                          : (dark
+                                    ? VisionColors.darkSecondarySurface
+                                    : VisionColors.secondarySurface),
                       textColor: isSelected
-                          ? VisionColors.white
-                          : VisionColors.primaryText,
+                          ? (dark
+                                ? VisionColors.darkBackground
+                                : VisionColors.white)
+                          : (dark
+                                ? VisionColors.darkPrimaryText
+                                : VisionColors.primaryText),
                     ),
                   ],
                 ),
@@ -206,7 +249,7 @@ class _ClassOptionCard extends StatelessWidget {
                 Text(
                   description,
                   style: Theme.of(context).textTheme.bodySmall
-                      ?.copyWith(color: VisionColors.secondaryText),
+                      ?.copyWith(color: secondary),
                 ),
               ],
             ),
@@ -215,11 +258,12 @@ class _ClassOptionCard extends StatelessWidget {
           Icon(
             isSelected ? Icons.radio_button_checked : Icons.radio_button_off,
             color: isSelected
-                ? VisionColors.royalBlue
-                : VisionColors.secondaryText,
+                ? primary
+                : secondary,
           ),
         ],
       ),
     ),
-  );
+    );
+  }
 }

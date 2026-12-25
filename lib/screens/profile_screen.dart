@@ -11,7 +11,17 @@ class ProfileScreen extends StatelessWidget {
   final LocalLearningStore local = LocalLearningStore();
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final primary = dark ? VisionColors.darkPrimary : VisionColors.oceanBlue;
+    final textColor = dark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
+    final secondaryText = dark
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+
+    return Scaffold(
     appBar: AppBar(title: const Text('Profile')),
     body: FutureBuilder<Map<String, dynamic>?>(
       future: local.loadCachedAccountProfile(),
@@ -30,13 +40,25 @@ class ProfileScreen extends StatelessWidget {
             Container(
               padding: const EdgeInsets.all(VisionSpacing.card),
               decoration: BoxDecoration(
-                gradient: VisionColors.premiumGradient,
+                gradient: dark
+                    ? const LinearGradient(
+                        colors: [
+                          VisionColors.darkSecondarySurface,
+                          VisionColors.darkCard,
+                        ],
+                      )
+                    : VisionColors.premiumGradient,
                 borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
+                border: Border.all(
+                  color: dark
+                      ? VisionColors.darkBorder
+                      : VisionColors.cardBorder,
+                ),
                 boxShadow: [
                   BoxShadow(
-                    color: VisionColors.deepNavy.withValues(alpha: 0.15),
-                    blurRadius: 16,
-                    offset: const Offset(0, 6),
+                    color: VisionColors.primaryText.withValues(alpha: 0.04),
+                    blurRadius: 8,
+                    offset: const Offset(0, 2),
                   ),
                 ],
               ),
@@ -44,14 +66,18 @@ class ProfileScreen extends StatelessWidget {
                 children: [
                   const CircleAvatar(
                     radius: 40,
-                    backgroundColor: VisionColors.white,
+                    backgroundColor: dark
+                        ? VisionColors.darkSecondarySurface
+                        : VisionColors.cardBackground,
                     child: CircleAvatar(
                       radius: 36,
-                      backgroundColor: VisionColors.royalBlue,
+                      backgroundColor: primary,
                       child: Icon(
                         Icons.person,
                         size: 44,
-                        color: VisionColors.white,
+                        color: dark
+                            ? VisionColors.darkBackground
+                            : VisionColors.white,
                       ),
                     ),
                   ),
@@ -59,7 +85,7 @@ class ProfileScreen extends StatelessWidget {
                   Text(
                     displayName,
                     style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                      color: VisionColors.white,
+                      color: textColor,
                       fontWeight: FontWeight.bold,
                     ),
                     textAlign: TextAlign.center,
@@ -70,8 +96,8 @@ class ProfileScreen extends StatelessWidget {
                     children: [
                       VisionBadge(
                         label: 'Class $selectedClass · Bihar Board',
-                        color: VisionColors.goldenYellow,
-                        textColor: VisionColors.deepNavy,
+                        color: VisionColors.warmGold,
+                        textColor: VisionColors.primaryText,
                       ),
                     ],
                   ),
@@ -79,8 +105,8 @@ class ProfileScreen extends StatelessWidget {
                   Text(
                     email,
                     style: TextStyle(
-                      color: VisionColors.white.withValues(alpha: 0.85),
-                      fontSize: 12,
+                      color: secondaryText,
+                      fontSize: 13,
                     ),
                     textAlign: TextAlign.center,
                   ),
@@ -117,6 +143,7 @@ class ProfileScreen extends StatelessWidget {
             const SizedBox(height: VisionSpacing.item),
           ],
         );
+        }
       },
     ),
   );
@@ -145,10 +172,14 @@ class _ProfileOptionTile extends StatelessWidget {
           Container(
             padding: const EdgeInsets.all(10),
             decoration: BoxDecoration(
-              color: VisionColors.royalBlue.withValues(alpha: 0.1),
+              color: Theme.of(context).colorScheme.primary.withValues(alpha: 0.1),
               borderRadius: BorderRadius.circular(10),
             ),
-            child: Icon(icon, color: VisionColors.royalBlue, size: 22),
+            child: Icon(
+              icon,
+              color: Theme.of(context).colorScheme.primary,
+              size: 22,
+            ),
           ),
           const SizedBox(width: VisionSpacing.item),
           Expanded(
@@ -162,15 +193,15 @@ class _ProfileOptionTile extends StatelessWidget {
                 ),
                 Text(
                   subtitle,
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: VisionColors.secondaryText,
-                    fontSize: 11,
-                  ),
+                  style: Theme.of(context).textTheme.bodySmall,
                 ),
               ],
             ),
           ),
-          const Icon(Icons.chevron_right, color: VisionColors.secondaryText),
+          Icon(
+            Icons.chevron_right,
+            color: Theme.of(context).colorScheme.onSurfaceVariant,
+          ),
         ],
       ),
     ),
