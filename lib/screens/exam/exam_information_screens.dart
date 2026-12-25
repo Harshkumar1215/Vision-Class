@@ -7,6 +7,17 @@ import '../../services/rewarded_hint_ad_manager.dart';
 import '../../widgets/settings_ad_placements.dart';
 import 'exam_ad_section.dart';
 
+Widget _withExamReadableText(BuildContext context, Widget child) {
+  final theme = Theme.of(context);
+  return Theme(
+    data: theme.copyWith(
+      textTheme: theme.textTheme.apply(fontSizeFactor: 1.15),
+      primaryTextTheme: theme.primaryTextTheme.apply(fontSizeFactor: 1.15),
+    ),
+    child: child,
+  );
+}
+
 class ExamDashboardScreen extends StatelessWidget {
   const ExamDashboardScreen({super.key, this.isSelected = true});
 
@@ -15,9 +26,11 @@ class ExamDashboardScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final showAds = isSelected && (ModalRoute.of(context)?.isCurrent ?? true);
-    return Scaffold(
-      appBar: AppBar(title: const Text('परीक्षा')),
-      body: VisionScreenBody(
+    return _withExamReadableText(
+      context,
+      Scaffold(
+        appBar: AppBar(title: const Text('परीक्षा')),
+        body: VisionScreenBody(
         children: [
           const VisionPremiumBanner(
             title: 'अपनी परीक्षा को समझें',
@@ -157,7 +170,7 @@ class ExamDashboardScreen extends StatelessWidget {
                                     overflow: TextOverflow.ellipsis,
                                     style: const TextStyle(
                                       fontWeight: FontWeight.w800,
-                                      fontSize: 14,
+                                      fontSize: 16,
                                     ),
                                   ),
                                   const SizedBox(height: 4),
@@ -218,7 +231,7 @@ class ExamDashboardScreen extends StatelessWidget {
                           crossAxisCount: 2,
                           mainAxisSpacing: 10,
                           crossAxisSpacing: 10,
-                          mainAxisExtent: 118,
+                          mainAxisExtent: 130,
                         ),
                     itemBuilder: (context, index) =>
                         buildCard(groupStart + index),
@@ -238,6 +251,7 @@ class ExamDashboardScreen extends StatelessWidget {
               margin: const EdgeInsets.only(top: VisionSpacing.section),
             ),
         ],
+        ),
       ),
     );
   }
