@@ -10,6 +10,7 @@ import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
 import '../services/local_learning_store.dart';
 import '../services/rewarded_hint_ad_manager.dart';
+import '../widgets/settings_ad_placements.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -192,6 +193,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
           : ListView(
               padding: const EdgeInsets.all(VisionSpacing.screen),
               children: [
+                const SizedBox(height: VisionSpacing.section),
+                SettingsBannerAd(
+                  key: const ValueKey('application-settings-banner-top'),
+                  adUnitId:
+                      AdMobConfiguration
+                          .activeApplicationSettingsBannerAdUnitId,
+                ),
+                const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Appearance'),
                 const SizedBox(height: VisionSpacing.item),
                 VisionCard(
