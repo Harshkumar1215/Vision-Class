@@ -5,6 +5,7 @@ import '../../design_system/vision_components.dart';
 import '../../design_system/vision_spacing.dart';
 import '../../services/rewarded_hint_ad_manager.dart';
 import '../../widgets/settings_ad_placements.dart';
+import 'exam_ad_section.dart';
 
 class ExamDashboardScreen extends StatelessWidget {
   const ExamDashboardScreen({super.key, this.isSelected = true});
@@ -12,17 +13,19 @@ class ExamDashboardScreen extends StatelessWidget {
   final bool isSelected;
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(title: const Text('परीक्षा')),
-    body: VisionScreenBody(
-      children: [
-        const VisionPremiumBanner(
-          title: 'अपनी परीक्षा को समझें',
-          description: 'बिहार बोर्ड कक्षा 10वीं की सम्पूर्ण परीक्षा जानकारी',
-          icon: Icons.assignment_outlined,
-        ),
-        const SizedBox(height: VisionSpacing.section),
-        LayoutBuilder(
+  Widget build(BuildContext context) {
+    final showAds = isSelected && (ModalRoute.of(context)?.isCurrent ?? true);
+    return Scaffold(
+      appBar: AppBar(title: const Text('परीक्षा')),
+      body: VisionScreenBody(
+        children: [
+          const VisionPremiumBanner(
+            title: 'अपनी परीक्षा को समझें',
+            description: 'बिहार बोर्ड कक्षा 10वीं की सम्पूर्ण परीक्षा जानकारी',
+            icon: Icons.assignment_outlined,
+          ),
+          const SizedBox(height: VisionSpacing.section),
+          LayoutBuilder(
           builder: (context, constraints) {
             final compact = constraints.maxWidth < 420;
             final items = const [
@@ -183,7 +186,7 @@ class ExamDashboardScreen extends StatelessWidget {
               final children = <Widget>[];
               for (var index = 0; index < items.length; index++) {
                 children.add(buildCard(index));
-                if (isSelected &&
+                if (showAds &&
                     (index + 1) % 3 == 0 &&
                     index + 1 < items.length) {
                   children.add(buildBanner((index + 1) ~/ 3 - 1));
@@ -211,16 +214,24 @@ class ExamDashboardScreen extends StatelessWidget {
                       buildCard(groupStart + index),
                 ),
               );
-              if (isSelected && end < items.length) {
+              if (showAds && end < items.length) {
                 children.add(buildBanner(end ~/ 3 - 1));
               }
             }
             return Column(children: children);
           },
         ),
-      ],
-    ),
-  );
+          if (showAds)
+            InlineNativeAd(
+              key: const ValueKey('exam-dashboard-native'),
+              adUnitId:
+                  AdMobConfiguration.activeExamSectionNativeAdUnitId,
+              margin: const EdgeInsets.only(top: VisionSpacing.section),
+            ),
+        ],
+      ),
+    );
+  }
 }
 
 class ExamInfoScreen extends StatelessWidget {
@@ -234,13 +245,21 @@ class ExamInfoScreen extends StatelessWidget {
     appBar: AppBar(title: Text(title)),
     body: VisionScreenBody(
       children: [
-        for (final item in items)
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: VisionCard(
-              child: ListTile(title: Text(item.$1), subtitle: Text(item.$2)),
-            ),
-          ),
+        ExamAdSection(
+          sectionId: 'info-$title',
+          children: [
+            for (final item in items)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 10),
+                child: VisionCard(
+                  child: ListTile(
+                    title: Text(item.$1),
+                    subtitle: Text(item.$2),
+                  ),
+                ),
+              ),
+          ],
+        ),
       ],
     ),
   );
