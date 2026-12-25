@@ -48,9 +48,18 @@ void main() {
 
       await tester.tap(applicationSettings);
       await tester.pumpAndSettle();
-      expect(find.byKey(const ValueKey('application-settings-banner-top')), findsOneWidget);
-      expect(find.byKey(const ValueKey('application-settings-native-ad')), findsOneWidget);
-      expect(find.byKey(const ValueKey('application-settings-banner-bottom')), findsOneWidget);
+      expect(
+        find.byKey(const ValueKey('application-settings-banner-top')),
+        findsOneWidget,
+      );
+      expect(
+        find.byKey(const ValueKey('application-settings-native-ad')),
+        findsOneWidget,
+      );
+      expect(
+        find.byKey(const ValueKey('application-settings-banner-bottom')),
+        findsOneWidget,
+      );
       expect(bannerTop, findsNothing);
       expect(nativeAd, findsNothing);
       expect(bannerBottom, findsNothing);

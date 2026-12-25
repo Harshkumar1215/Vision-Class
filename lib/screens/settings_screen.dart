@@ -196,9 +196,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 const SizedBox(height: VisionSpacing.section),
                 SettingsBannerAd(
                   key: const ValueKey('application-settings-banner-top'),
-                  adUnitId:
-                      AdMobConfiguration
-                          .activeApplicationSettingsBannerAdUnitId,
+                  adUnitId: AdMobConfiguration
+                      .activeApplicationSettingsBannerAdUnitId,
                 ),
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Appearance'),
@@ -293,9 +292,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 const SizedBox(height: VisionSpacing.section),
                 SettingsNativeAd(
                   key: const ValueKey('application-settings-native-ad'),
-                  adUnitId:
-                      AdMobConfiguration
-                          .activeApplicationSettingsNativeAdUnitId,
+                  adUnitId: AdMobConfiguration
+                      .activeApplicationSettingsNativeAdUnitId,
                 ),
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Local Learning Data'),
@@ -363,9 +361,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
                 const SizedBox(height: VisionSpacing.section),
                 SettingsBannerAd(
                   key: const ValueKey('application-settings-banner-bottom'),
-                  adUnitId:
-                      AdMobConfiguration
-                          .activeApplicationSettingsBannerAdUnitId,
+                  adUnitId: AdMobConfiguration
+                      .activeApplicationSettingsBannerAdUnitId,
                 ),
                 const SizedBox(height: VisionSpacing.section),
               ],

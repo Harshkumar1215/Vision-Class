@@ -27,12 +27,10 @@ class AdMobConfiguration {
       kReleaseMode ? settingsBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeSettingsNativeAdUnitId =>
       kReleaseMode ? settingsNativeAdUnitId : testSettingsNativeAdUnitId;
-  static String get activeApplicationSettingsBannerAdUnitId =>
-      kReleaseMode
+  static String get activeApplicationSettingsBannerAdUnitId => kReleaseMode
       ? applicationSettingsBannerAdUnitId
       : testSettingsBannerAdUnitId;
-  static String get activeApplicationSettingsNativeAdUnitId =>
-      kReleaseMode
+  static String get activeApplicationSettingsNativeAdUnitId => kReleaseMode
       ? applicationSettingsNativeAdUnitId
       : testSettingsNativeAdUnitId;
 
