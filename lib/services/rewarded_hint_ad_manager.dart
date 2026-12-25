@@ -80,7 +80,7 @@ class AdMobConsentManager {
 
   Future<bool> canRequestAds() async {
     await initialize();
-    return _canRequestAdsAndInitializeSdk();
+    return await _canRequestAdsAndInitializeSdk();
   }
 
   Future<bool> _canRequestAdsAndInitializeSdk() async {
