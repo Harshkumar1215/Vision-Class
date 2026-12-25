@@ -360,6 +360,14 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   ),
                 ),
                 const SizedBox(height: VisionSpacing.item),
+                const SizedBox(height: VisionSpacing.section),
+                SettingsBannerAd(
+                  key: const ValueKey('application-settings-banner-bottom'),
+                  adUnitId:
+                      AdMobConfiguration
+                          .activeApplicationSettingsBannerAdUnitId,
+                ),
+                const SizedBox(height: VisionSpacing.section),
               ],
             ),
     );
