@@ -10,7 +10,7 @@ void main() {
   testWidgets('50:50 removes two wrong options and persists per question', (
     tester,
   ) async {
-    await _configureLocalStorage();
+    await _configureLocalStorage(tester);
     final questions = [
       MCQQuestion(
         id: 'hint-q1',
@@ -98,7 +98,7 @@ void main() {
   testWidgets('hint is disabled when the current answer is evaluated', (
     tester,
   ) async {
-    await _configureLocalStorage();
+    await _configureLocalStorage(tester);
     await tester.pumpWidget(
       MaterialApp(
         home: MCQPracticePage(
@@ -132,9 +132,13 @@ void main() {
   });
 }
 
-Future<Directory> _configureLocalStorage() async {
-  final directory = await Directory.systemTemp.createTemp('mcq-hint-test');
-  SharedPreferences.setMockInitialValues({'offline_uid': 'mcq-hint-test'});
+Future<Directory> _configureLocalStorage(WidgetTester tester) async {
+  final userId = 'mcq-hint-${DateTime.now().microsecondsSinceEpoch}';
+  final directory = await tester.runAsync(
+    () => Directory.systemTemp.createTemp(userId),
+  );
+  if (directory == null) throw StateError('Test storage could not be created.');
+  SharedPreferences.setMockInitialValues({'offline_uid': userId});
 
   const channel = MethodChannel('plugins.flutter.io/path_provider');
   final messenger =
@@ -148,7 +152,7 @@ Future<Directory> _configureLocalStorage() async {
 
   addTearDown(() async {
     messenger.setMockMethodCallHandler(channel, null);
-    await directory.delete(recursive: true);
+    await tester.runAsync(() => directory.delete(recursive: true));
   });
   return directory;
 }
