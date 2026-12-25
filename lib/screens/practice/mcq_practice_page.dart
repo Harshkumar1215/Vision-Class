@@ -441,6 +441,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       return;
     }
 
+    _cancelHintAdRequest();
     setState(() {
       _currentIndex = index;
       _didNavigateQuestion = true;
@@ -469,10 +470,78 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     _goToQuestion(_currentIndex - 1);
   }
 
-  void _useHint() {
+  Future<void> _requestHint() async {
     final question = _question;
-    if (!_canUseHint || question == null) return;
+    if (!_canUseHint || _hintAdRequestActive || question == null) return;
 
+    final requestGeneration = ++_hintAdRequestGeneration;
+    final sessionId = _quizSessionId;
+    setState(() => _hintAdRequestActive = true);
+
+    RewardedHintAdOutcome outcome;
+    try {
+      outcome = await _rewardedHintAds.showRewardedAd(
+        quizSessionId: sessionId,
+        questionId: question.id,
+        isRequestActive:
+            () =>
+                mounted &&
+                _hintAdRequestActive &&
+                requestGeneration == _hintAdRequestGeneration &&
+                !_quizCompleted &&
+                _quizSessionId == sessionId &&
+                _question?.id == question.id,
+      );
+    } catch (error) {
+      debugPrint('Rewarded Hint request failed: $error');
+      outcome = RewardedHintAdOutcome.failed;
+    }
+
+    if (!mounted || requestGeneration != _hintAdRequestGeneration) return;
+    setState(() => _hintAdRequestActive = false);
+
+    if (_quizCompleted ||
+        _quizSessionId != sessionId ||
+        _question?.id != question.id) {
+      return;
+    }
+
+    if (outcome == RewardedHintAdOutcome.rewarded) {
+      _applyHintReward(question, sessionId);
+    } else if (outcome == RewardedHintAdOutcome.closedWithoutReward) {
+      _showHintMessage(
+        'Complete the ad to unlock your 50:50 Hint.',
+        '50:50 संकेत पाने के लिए विज्ञापन पूरा देखें।',
+      );
+    } else if (outcome == RewardedHintAdOutcome.unavailable ||
+        outcome == RewardedHintAdOutcome.failed) {
+      _showHintMessage(
+        'Ad unavailable. Please try again later.',
+        'विज्ञापन उपलब्ध नहीं है। कृपया बाद में पुनः प्रयास करें।',
+      );
+    }
+  }
+
+  void _cancelHintAdRequest() {
+    if (!_hintAdRequestActive) return;
+    _hintAdRequestGeneration++;
+    setState(() => _hintAdRequestActive = false);
+  }
+
+  void _showHintMessage(String english, String hindi) {
+    final isHindi = Localizations.localeOf(context).languageCode == 'hi';
+    showVisionMessage(
+      context,
+      SnackBar(content: Text(isHindi ? hindi : english)),
+    );
+  }
+
+  void _applyHintReward(MCQQuestion question, String sessionId) {
+    if (!_canUseHint ||
+        _question?.id != question.id ||
+        _quizSessionId != sessionId) {
+      return;
+    }
     final incorrectIndices = List.generate(
       question.options.length,
       (index) => index,
@@ -483,6 +552,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
     setState(() {
       _hintedQuestionIds.add(question.id);
+      _rewardEarnedQuestionIds.add(question.id);
       _eliminatedOptionIndices[question.id] = eliminated;
       final selected = _answers[question.id];
       if (selected != null && eliminated.contains(selected)) {
@@ -499,7 +569,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         content: Text(
           isHindi
               ? '2 गलत विकल्प हटा दिए गए हैं।'
-              : '2 incorrect options eliminated.',
+              : '50:50 Hint Unlocked!',
         ),
       ),
     );
