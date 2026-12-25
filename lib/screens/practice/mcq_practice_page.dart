@@ -387,6 +387,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   @override
   void dispose() {
+    _hintAdRequestGeneration++;
     _scrollController.dispose();
     super.dispose();
   }
@@ -815,7 +816,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 isHindi: Localizations.localeOf(context).languageCode == 'hi',
                 used: _hintUsed,
                 enabled: _canUseHint,
-                onPressed: _useHint,
+                loading: _hintAdRequestActive,
+                onPressed: _requestHint,
+                onCancel: _cancelHintAdRequest,
               ),
               const SizedBox(height: 10),
               Row(
@@ -1636,6 +1639,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   Future<void> _submitTest() async {
     if (_quizCompleted) return;
+    _cancelHintAdRequest();
     setState(() => _quizCompleted = true);
 
     final isHindi = Localizations.localeOf(context).languageCode == 'hi';
