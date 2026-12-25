@@ -39,6 +39,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       onTabSelected: _selectTab,
     ),
     AllSubjectsScreen(selectedClass: widget.selectedClass),
+    const ExamDashboardScreen(),
     const _ProgressNavigationPage(),
     _ProfileNavigationPage(
       displayName: widget.displayName,
@@ -51,8 +52,9 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       _index = switch (tabId) {
         'home' => 0,
         'subjects' => 1,
-        'progress' => 2,
-        'profile' => 3,
+        'exam' => 2,
+        'progress' => 3,
+        'profile' => 4,
         _ => _index,
       };
     });
@@ -68,8 +70,10 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     if (_index == 1) {
       currentTabId = 'subjects';
     } else if (_index == 2) {
-      currentTabId = 'progress';
+      currentTabId = 'exam';
     } else if (_index == 3) {
+      currentTabId = 'progress';
+    } else if (_index == 4) {
       currentTabId = 'profile';
     }
 
