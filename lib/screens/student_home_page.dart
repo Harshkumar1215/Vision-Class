@@ -374,13 +374,6 @@ class _StudentHomePageState extends State<StudentHomePage> {
         color: const Color(0xFFE60000),
         route: '/student/incorrect-practice',
       ),
-      (
-        title: 'परीक्षा पैटर्न',
-        subtitle: 'बोर्ड परीक्षा',
-        icon: Icons.article_outlined,
-        color: GlassColors.blue,
-        route: '/student/exam-pattern',
-      ),
     ];
 
     return LayoutBuilder(
@@ -1402,7 +1395,6 @@ class _VisionNavItem {
 
 class GlassBottomNavigation extends StatelessWidget {
   final bool isDark;
-  final bool isTestVisible;
   final bool isSubjectsVisible;
   final ValueChanged<String>? onNavigationTap;
   final String currentTabId;
@@ -1410,7 +1402,6 @@ class GlassBottomNavigation extends StatelessWidget {
   const GlassBottomNavigation({
     super.key,
     required this.isDark,
-    required this.isTestVisible,
     this.isSubjectsVisible = false,
     this.onNavigationTap,
     this.currentTabId = 'home',
@@ -1432,14 +1423,6 @@ class GlassBottomNavigation extends StatelessWidget {
           label: 'विषय',
           icon: Icons.grid_view_outlined,
           activeIcon: Icons.grid_view_rounded,
-        ),
-
-      if (isTestVisible)
-        const _VisionNavItem(
-          id: 'test',
-          label: 'परीक्षा',
-          icon: Icons.assignment_outlined,
-          activeIcon: Icons.assignment_rounded,
         ),
 
       const _VisionNavItem(

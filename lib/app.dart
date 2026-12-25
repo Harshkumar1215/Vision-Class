@@ -57,8 +57,6 @@ class VisionClassApp extends StatelessWidget {
           '/student/subjects': (_) =>
               const AllSubjectsScreen(selectedClass: 10),
           '/student/daily-challenge': (_) => const DailyChallengeScreen(),
-          '/student/exam-pattern': (_) => const ExamPatternScreen(),
-          '/student/mock-tests': (_) => const MockTestScreen(),
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),
@@ -88,10 +86,6 @@ class VisionClassApp extends StatelessWidget {
                 recordName: 'statistics',
                 bySubject: true,
               ),
-          '/student/exam-history': (_) => const LocalLearningRecordsScreen(
-            title: 'Examination History',
-            recordName: 'exam_history',
-          ),
         },
       ),
     );
