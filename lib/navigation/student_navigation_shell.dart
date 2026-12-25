@@ -8,6 +8,7 @@ import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
 import '../screens/exam/exam_information_screens.dart';
+import '../services/rewarded_hint_ad_manager.dart';
 import '../widgets/settings_ad_placements.dart';
 
 class StudentNavigationShell extends StatefulWidget {
@@ -28,6 +29,7 @@ class StudentNavigationShell extends StatefulWidget {
 
 class _StudentNavigationShellState extends State<StudentNavigationShell> {
   late int _index = widget.initialIndex;
+  bool _applicationSettingsOpen = false;
 
   @override
   void initState() {
@@ -42,8 +44,20 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     ),
     AllSubjectsScreen(selectedClass: widget.selectedClass),
     const ExamDashboardScreen(),
-    _ProfileNavigationPage(isSelected: _index == 3),
+    _ProfileNavigationPage(
+      isSelected: _index == 3 && !_applicationSettingsOpen,
+      onApplicationSettingsTap: _openApplicationSettings,
+    ),
   ];
+
+  Future<void> _openApplicationSettings() async {
+    setState(() => _applicationSettingsOpen = true);
+    try {
+      await Navigator.pushNamed(context, '/settings');
+    } finally {
+      if (mounted) setState(() => _applicationSettingsOpen = false);
+    }
+  }
 
   void _selectTab(String tabId) {
     setState(() {
@@ -188,9 +202,13 @@ class _PracticeNavigationPage extends StatelessWidget {
 }
 
 class _ProfileNavigationPage extends StatelessWidget {
-  const _ProfileNavigationPage({required this.isSelected});
+  const _ProfileNavigationPage({
+    required this.isSelected,
+    required this.onApplicationSettingsTap,
+  });
 
   final bool isSelected;
+  final VoidCallback onApplicationSettingsTap;
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -201,10 +219,14 @@ class _ProfileNavigationPage extends StatelessWidget {
           title: 'Application Settings',
           subtitle: 'Theme, practice feedback & local data',
           icon: Icons.tune_rounded,
-          route: '/settings',
+          onTap: onApplicationSettingsTap,
           accentColor: VisionColors.purple,
         ),
-        if (isSelected) const SettingsAdPlacements(),
+        if (isSelected)
+          SettingsAdPlacements(
+            bannerAdUnitId: AdMobConfiguration.activeSettingsBannerAdUnitId,
+            nativeAdUnitId: AdMobConfiguration.activeSettingsNativeAdUnitId,
+          ),
       ],
     ),
   );
