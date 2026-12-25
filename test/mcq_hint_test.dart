@@ -565,9 +565,7 @@ class _MemoryLearningStore extends LocalLearningStore {
 }
 
 class _FakeRewardedHintAdGateway implements RewardedHintAdGateway {
-  _FakeRewardedHintAdGateway({
-    this.outcome = RewardedHintAdOutcome.rewarded,
-  });
+  _FakeRewardedHintAdGateway({this.outcome = RewardedHintAdOutcome.rewarded});
 
   RewardedHintAdOutcome outcome;
   Completer<RewardedHintAdOutcome>? pendingResult;

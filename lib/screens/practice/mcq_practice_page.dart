@@ -306,9 +306,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         if (_eliminatedOptionIndices.containsKey(entry.key)) continue;
         _eliminatedOptionIndices[entry.key] = entry.value;
         _hintedQuestionIds.add(entry.key);
-        _rewardEarnedQuestionIds.add(
-          entry.key,
-        );
+        _rewardEarnedQuestionIds.add(entry.key);
       }
       _rewardEarnedQuestionIds.addAll(
         savedRewardEarnedIds.where(_hintedQuestionIds.contains),
@@ -351,9 +349,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       final answers = Map<String, int>.of(_answers);
       final skipped = Set<String>.of(_skipped);
       final hintedQuestionIds = Set<String>.of(_hintedQuestionIds);
-      final rewardEarnedQuestionIds = Set<String>.of(
-        _rewardEarnedQuestionIds,
-      );
+      final rewardEarnedQuestionIds = Set<String>.of(_rewardEarnedQuestionIds);
       final eliminatedOptionIndices = {
         for (final entry in _eliminatedOptionIndices.entries)
           entry.key: entry.value.toList()..sort(),
@@ -490,14 +486,13 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       outcome = await _rewardedHintAds.showRewardedAd(
         quizSessionId: sessionId,
         questionId: question.id,
-        isRequestActive:
-            () =>
-                mounted &&
-                _hintAdRequestActive &&
-                requestGeneration == _hintAdRequestGeneration &&
-                !_quizCompleted &&
-                _quizSessionId == sessionId &&
-                _question?.id == question.id,
+        isRequestActive: () =>
+            mounted &&
+            _hintAdRequestActive &&
+            requestGeneration == _hintAdRequestGeneration &&
+            !_quizCompleted &&
+            _quizSessionId == sessionId &&
+            _question?.id == question.id,
       );
     } catch (error) {
       debugPrint('Rewarded Hint request failed: $error');
@@ -579,9 +574,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       context,
       SnackBar(
         content: Text(
-          isHindi
-              ? '2 गलत विकल्प हटा दिए गए हैं।'
-              : '50:50 Hint Unlocked!',
+          isHindi ? '2 गलत विकल्प हटा दिए गए हैं।' : '50:50 Hint Unlocked!',
         ),
       ),
     );
