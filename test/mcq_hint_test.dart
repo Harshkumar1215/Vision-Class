@@ -1,3 +1,6 @@
+import 'dart:io';
+
+import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -7,7 +10,7 @@ void main() {
   testWidgets('50:50 removes two wrong options and persists per question', (
     tester,
   ) async {
-    SharedPreferences.setMockInitialValues({});
+    await _configureLocalStorage();
     final questions = [
       MCQQuestion(
         id: 'hint-q1',
@@ -39,7 +42,8 @@ void main() {
     await tester.pumpAndSettle();
 
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
-    await tester.pumpAndSettle();
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 350));
 
     final firstEliminated = _eliminatedIndices(tester, 'hint-q1');
     expect(firstEliminated, hasLength(2));
@@ -94,7 +98,7 @@ void main() {
   testWidgets('hint is disabled when the current answer is evaluated', (
     tester,
   ) async {
-    SharedPreferences.setMockInitialValues({});
+    await _configureLocalStorage();
     await tester.pumpWidget(
       MaterialApp(
         home: MCQPracticePage(
@@ -126,6 +130,27 @@ void main() {
     );
     expect(find.text('Hint Used'), findsNothing);
   });
+}
+
+Future<Directory> _configureLocalStorage() async {
+  final directory = await Directory.systemTemp.createTemp('mcq-hint-test');
+  SharedPreferences.setMockInitialValues({'offline_uid': 'mcq-hint-test'});
+
+  const channel = MethodChannel('plugins.flutter.io/path_provider');
+  final messenger =
+      TestDefaultBinaryMessengerBinding.instance.defaultBinaryMessenger;
+  messenger.setMockMethodCallHandler(channel, (call) async {
+    if (call.method == 'getApplicationSupportDirectory') {
+      return directory.path;
+    }
+    throw MissingPluginException('Unsupported method: ${call.method}');
+  });
+
+  addTearDown(() async {
+    messenger.setMockMethodCallHandler(channel, null);
+    await directory.delete(recursive: true);
+  });
+  return directory;
 }
 
 List<int> _eliminatedIndices(WidgetTester tester, String questionId) => [
