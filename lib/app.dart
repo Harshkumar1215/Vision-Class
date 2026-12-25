@@ -77,6 +77,8 @@ class VisionClassApp extends StatelessWidget {
               const AnswerPatternScreen(shortAnswer: true),
           '/exam/दीर्घ उत्तरीय प्रश्न': (_) =>
               const AnswerPatternScreen(shortAnswer: false),
+          '/exam/मॉडल प्रश्नपत्र': (_) => const ModelPaperScreen(),
+          '/exam/अन्य एवं ऐच्छिक विषय': (_) => const OtherExamSubjectsScreen(),
           '/exam/अंक विभाजन': (_) => const ExamInfoScreen(
             title: 'अध्यायवार एवं विषयवार अंक',
             items: [
