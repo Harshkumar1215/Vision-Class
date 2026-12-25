@@ -116,7 +116,17 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFFF8C58C),
   );
 
-  return [math, science, socialScience, hindi, english, sanskrit];
+  final urdu = const VisionSubject(
+    id: 'urdu',
+    name: 'Urdu',
+    hindiName: 'उर्दू',
+    icon: Icons.language_rounded,
+    color: Color(0xFF6D4C41),
+    lightColor: Color(0xFFEFEBE9),
+    gradientColor: Color(0xFFBCAAA4),
+  );
+
+  return [math, science, socialScience, hindi, english, sanskrit, urdu];
 }
 
 // =====================================================
@@ -233,6 +243,10 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
                             const SizedBox(height: 22),
 
+                            _buildQuickActions(context),
+
+                            const SizedBox(height: 22),
+
                             // SUBJECT HEADING
                             _buildSubjectHeading(),
 
@@ -274,7 +288,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                'WELCOME BACK',
+                'स्वागत है',
                 style: TextStyle(
                   fontSize: 10,
                   fontWeight: FontWeight.w600,
@@ -286,7 +300,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
               const SizedBox(height: 5),
 
               Text(
-                'Hello, ${widget.studentName}!',
+                'नमस्ते, ${widget.studentName}!',
                 maxLines: 2,
                 overflow: TextOverflow.ellipsis,
                 style: TextStyle(
