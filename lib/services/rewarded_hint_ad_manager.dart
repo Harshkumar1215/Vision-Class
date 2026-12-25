@@ -7,8 +7,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class AdMobConfiguration {
   static const applicationId = 'ca-app-pub-6684577535342922~1655283745';
-  static const testRewardedAdUnitId =
-      'ca-app-pub-3940256099942544/5224354917';
+  static const testRewardedAdUnitId = 'ca-app-pub-3940256099942544/5224354917';
   static const _releaseRewardedAdUnitId = String.fromEnvironment(
     'REWARDED_HINT_AD_UNIT_ID',
   );
@@ -32,8 +31,7 @@ class AdMobConsentManager {
   Future<bool>? _initialization;
   Future<void>? _sdkInitialization;
 
-  Future<bool> initialize() =>
-      _initialization ??= _initializeConsentAndAds();
+  Future<bool> initialize() => _initialization ??= _initializeConsentAndAds();
 
   Future<bool> _initializeConsentAndAds() async {
     try {
@@ -53,7 +51,9 @@ class AdMobConsentManager {
           formError = error;
         }).timeout(const Duration(seconds: 20));
         if (formError != null) {
-          _log('Consent form error ${formError!.errorCode}: ${formError!.message}');
+          _log(
+            'Consent form error ${formError!.errorCode}: ${formError!.message}',
+          );
         }
       } else {
         _log('Consent information update failed: $updateError');
@@ -88,9 +88,7 @@ class AdMobConsentManager {
     try {
       final allowed = await ConsentInformation.instance.canRequestAds();
       if (!allowed) return false;
-      _sdkInitialization ??= MobileAds.instance.initialize().then<void>(
-        (_) {},
-      );
+      _sdkInitialization ??= MobileAds.instance.initialize().then<void>((_) {});
       await _sdkInitialization;
       return true;
     } catch (error) {
