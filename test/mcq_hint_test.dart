@@ -325,7 +325,7 @@ void main() {
     await tester.pump();
     expect(find.text('Loading Ad...'), findsOneWidget);
 
-    await tester.tap(find.text('Skip Question'));
+    await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
     pendingResult.complete(RewardedHintAdOutcome.rewarded);
     await tester.pumpAndSettle();
