@@ -7,6 +7,7 @@ import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
 import '../services/local_learning_store.dart';
+import '../services/rewarded_hint_ad_manager.dart';
 
 class SettingsScreen extends StatefulWidget {
   const SettingsScreen({super.key});
@@ -21,11 +22,32 @@ class _SettingsScreenState extends State<SettingsScreen> {
   bool _loadFailed = false;
   int? _registeredClass;
   int _storageBytes = 0;
+  bool _privacyOptionsRequired = false;
 
   @override
   void initState() {
     super.initState();
     _load();
+    unawaited(_loadPrivacyOptionsRequirement());
+  }
+
+  Future<void> _loadPrivacyOptionsRequirement() async {
+    try {
+      final required = await AdMobConsentManager.instance
+          .privacyOptionsRequired();
+      if (mounted) setState(() => _privacyOptionsRequired = required);
+    } catch (error) {
+      debugPrint('Could not load AdMob privacy options status: $error');
+    }
+  }
+
+  Future<void> _showPrivacyOptions() async {
+    try {
+      await AdMobConsentManager.instance.showPrivacyOptionsForm();
+    } catch (error) {
+      debugPrint('Could not show AdMob privacy options: $error');
+      _message('Privacy choices could not be opened. Try again later.');
+    }
   }
 
   Future<void> _load() async {
@@ -205,6 +227,21 @@ class _SettingsScreenState extends State<SettingsScreen> {
                     ],
                   ),
                 ),
+                if (_privacyOptionsRequired) ...[
+                  const SizedBox(height: VisionSpacing.section),
+                  const VisionSectionTitle('Privacy'),
+                  const SizedBox(height: VisionSpacing.item),
+                  VisionCard(
+                    child: ListTile(
+                      leading: const Icon(Icons.privacy_tip_outlined),
+                      title: const Text('Privacy choices'),
+                      subtitle: const Text(
+                        'Review or change your advertising consent.',
+                      ),
+                      onTap: _showPrivacyOptions,
+                    ),
+                  ),
+                ],
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Practice & Feedback'),
                 const SizedBox(height: VisionSpacing.item),
