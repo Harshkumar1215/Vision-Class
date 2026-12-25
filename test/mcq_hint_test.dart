@@ -315,6 +315,9 @@ void main() {
     expect(find.text('Test Completed'), findsOneWidget);
     await tester.drag(find.byType(ListView).first, const Offset(0, -900));
     await tester.pumpAndSettle();
+    print(
+      'Result screen texts: ${tester.widgetList<Text>(find.byType(Text)).map((text) => text.data).where((text) => text != null).join('|')}',
+    );
     await tester.ensureVisible(find.text('Review Your Mistakes (1)'));
     await tester.pumpAndSettle();
     expect(find.text('Review Your Mistakes (1)'), findsOneWidget);
