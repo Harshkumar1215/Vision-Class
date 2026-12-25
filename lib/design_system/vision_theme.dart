@@ -28,26 +28,27 @@ abstract final class VisionTheme {
     final border = dark ? VisionColors.darkBorder : VisionColors.cardBorder;
     final onPrimary = dark ? VisionColors.darkBackground : VisionColors.white;
 
-    final scheme = ColorScheme.fromSeed(
-      seedColor: primary,
-      brightness: brightness,
-    ).copyWith(
-      primary: primary,
-      onPrimary: onPrimary,
-      secondary: secondary,
-      onSecondary: primaryText,
-      tertiary: VisionColors.warmGold,
-      onTertiary: VisionColors.primaryText,
-      error: dark ? VisionColors.darkError : VisionColors.error,
-      onError: dark ? VisionColors.darkBackground : VisionColors.white,
-      surface: surface,
-      onSurface: primaryText,
-      surfaceContainerLow: secondarySurface,
-      surfaceContainerHighest: secondarySurface,
-      outline: border,
-      outlineVariant: border,
-      surfaceTint: Colors.transparent,
-    );
+    final scheme =
+        ColorScheme.fromSeed(
+          seedColor: primary,
+          brightness: brightness,
+        ).copyWith(
+          primary: primary,
+          onPrimary: onPrimary,
+          secondary: secondary,
+          onSecondary: primaryText,
+          tertiary: VisionColors.warmGold,
+          onTertiary: VisionColors.primaryText,
+          error: dark ? VisionColors.darkError : VisionColors.error,
+          onError: dark ? VisionColors.darkBackground : VisionColors.white,
+          surface: surface,
+          onSurface: primaryText,
+          surfaceContainerLow: secondarySurface,
+          surfaceContainerHighest: secondarySurface,
+          outline: border,
+          outlineVariant: border,
+          surfaceTint: Colors.transparent,
+        );
 
     final textTheme = VisionTypography.textTheme(primaryText, secondaryText);
     final buttonShape = RoundedRectangleBorder(
@@ -162,7 +163,9 @@ abstract final class VisionTheme {
             : VisionColors.softBlue,
         iconTheme: WidgetStateProperty.resolveWith((states) {
           return IconThemeData(
-            color: states.contains(WidgetState.selected) ? primary : secondaryText,
+            color: states.contains(WidgetState.selected)
+                ? primary
+                : secondaryText,
           );
         }),
         labelTextStyle: WidgetStatePropertyAll(textTheme.labelMedium),

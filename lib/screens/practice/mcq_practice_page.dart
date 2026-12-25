@@ -1079,10 +1079,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       colors = const [VisionColors.error, Color(0xFFA94F4A)];
     } else {
       colors = _dark
-          ? const [
-              VisionColors.darkSecondarySurface,
-              VisionColors.darkCard,
-            ]
+          ? const [VisionColors.darkSecondarySurface, VisionColors.darkCard]
           : const [VisionColors.softBlue, Color(0xFFC7DDE8)];
     }
 
@@ -1191,9 +1188,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               fontSize: 15,
               height: 1.5,
               fontWeight: FontWeight.w600,
-              color: _dark
-                  ? VisionColors.darkSuccess
-                  : VisionColors.success,
+              color: _dark ? VisionColors.darkSuccess : VisionColors.success,
             ),
           ),
 
@@ -2097,10 +2092,7 @@ class LiquidGlassContainer extends StatelessWidget {
               begin: Alignment.topLeft,
               end: Alignment.bottomRight,
               colors: dark
-                  ? [
-                      VisionColors.darkCard,
-                      VisionColors.darkSecondarySurface,
-                    ]
+                  ? [VisionColors.darkCard, VisionColors.darkSecondarySurface]
                   : [
                       VisionColors.cardBackground,
                       VisionColors.secondarySurface,
@@ -2108,9 +2100,7 @@ class LiquidGlassContainer extends StatelessWidget {
             ),
             border: Border.all(
               width: 1,
-              color: dark
-                  ? VisionColors.darkBorder
-                  : VisionColors.cardBorder,
+              color: dark ? VisionColors.darkBorder : VisionColors.cardBorder,
             ),
           ),
           child: child,

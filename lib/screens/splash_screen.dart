@@ -42,72 +42,74 @@ class _SplashScreenState extends State<SplashScreen> {
         : VisionColors.secondaryText;
 
     return Scaffold(
-    body: Container(
-      width: double.infinity,
-      height: double.infinity,
-      decoration: BoxDecoration(
-        gradient: dark
-            ? const LinearGradient(
-                colors: [
-                  VisionColors.darkSecondarySurface,
-                  VisionColors.darkBackground,
-                ],
-              )
-            : VisionColors.premiumGradient,
-      ),
-      child: SafeArea(
-        child: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Image.asset(
-              'lib/logo.png',
-              height: 120,
-              errorBuilder: (context, error, stackTrace) => const Icon(
-                Icons.school_outlined,
-                size: 96,
-                color: textColor,
+      body: Container(
+        width: double.infinity,
+        height: double.infinity,
+        decoration: BoxDecoration(
+          gradient: dark
+              ? const LinearGradient(
+                  colors: [
+                    VisionColors.darkSecondarySurface,
+                    VisionColors.darkBackground,
+                  ],
+                )
+              : VisionColors.premiumGradient,
+        ),
+        child: SafeArea(
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Image.asset(
+                'lib/logo.png',
+                height: 120,
+                errorBuilder: (context, error, stackTrace) => const Icon(
+                  Icons.school_outlined,
+                  size: 96,
+                  color: textColor,
+                ),
               ),
-            ),
-            const SizedBox(height: VisionSpacing.item),
-            const Text(
-              'Vision Class',
-              style: TextStyle(
-                color: textColor,
-                fontSize: 30,
-                fontWeight: FontWeight.bold,
+              const SizedBox(height: VisionSpacing.item),
+              const Text(
+                'Vision Class',
+                style: TextStyle(
+                  color: textColor,
+                  fontSize: 30,
+                  fontWeight: FontWeight.bold,
+                ),
               ),
-            ),
-            const SizedBox(height: VisionSpacing.tiny),
-            const Text(
-              'पढ़ें • अभ्यास करें • सफलता पाएं',
-              style: TextStyle(
-                color: secondaryText,
-                fontSize: 16,
-                fontWeight: FontWeight.w600,
+              const SizedBox(height: VisionSpacing.tiny),
+              const Text(
+                'पढ़ें • अभ्यास करें • सफलता पाएं',
+                style: TextStyle(
+                  color: secondaryText,
+                  fontSize: 16,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
-            ),
-            const SizedBox(height: VisionSpacing.section),
-            const Text(
-              'बिहार बोर्ड • कक्षा 10वीं',
-              style: TextStyle(
-                color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
-                fontSize: 14,
-                fontWeight: FontWeight.w600,
+              const SizedBox(height: VisionSpacing.section),
+              const Text(
+                'बिहार बोर्ड • कक्षा 10वीं',
+                style: TextStyle(
+                  color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
+                  fontSize: 14,
+                  fontWeight: FontWeight.w600,
+                ),
               ),
-            ),
-            const SizedBox(height: VisionSpacing.section),
-            const SizedBox(
-              width: 28,
-              height: 28,
-              child: CircularProgressIndicator(
-                strokeWidth: 3,
-                color: dark ? VisionColors.darkPrimary : VisionColors.oceanBlue,
+              const SizedBox(height: VisionSpacing.section),
+              const SizedBox(
+                width: 28,
+                height: 28,
+                child: CircularProgressIndicator(
+                  strokeWidth: 3,
+                  color: dark
+                      ? VisionColors.darkPrimary
+                      : VisionColors.oceanBlue,
+                ),
               ),
-            ),
-          ],
+            ],
+          ),
         ),
       ),
-    ),
-  );
+    );
   }
 }

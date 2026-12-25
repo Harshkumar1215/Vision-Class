@@ -67,9 +67,7 @@ class _PracticeSetsGUIState extends State<PracticeSetsGUI> {
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     return Container(
-      color: isDark
-          ? VisionColors.darkBackground
-          : VisionColors.appBackground,
+      color: isDark ? VisionColors.darkBackground : VisionColors.appBackground,
       padding: const EdgeInsets.all(12),
       child: LayoutBuilder(
         builder: (context, constraints) {

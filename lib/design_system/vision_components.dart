@@ -103,16 +103,14 @@ class VisionPremiumBanner extends StatelessWidget {
               children: [
                 Text(
                   title,
-                  style: Theme.of(
-                    context,
-                  ).textTheme.titleLarge?.copyWith(color: foreground),
+                  style: Theme.of(context).textTheme.titleLarge
+                      ?.copyWith(color: foreground),
                 ),
                 const SizedBox(height: VisionSpacing.small),
                 Text(
                   description,
-                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: foreground.withValues(alpha: 0.78),
-                  ),
+                  style: Theme.of(context).textTheme.bodyMedium
+                      ?.copyWith(color: foreground.withValues(alpha: 0.78)),
                 ),
                 if (action != null) ...[
                   const SizedBox(height: VisionSpacing.item),
@@ -303,9 +301,8 @@ class VisionStatCard extends StatelessWidget {
           const SizedBox(height: VisionSpacing.small),
           Text(
             value,
-            style: Theme.of(context).textTheme.titleLarge?.copyWith(
-              fontWeight: FontWeight.bold,
-            ),
+            style: Theme.of(context).textTheme.titleLarge
+                ?.copyWith(fontWeight: FontWeight.bold),
           ),
           const SizedBox(height: VisionSpacing.tiny),
           Text(
@@ -340,108 +337,106 @@ class VisionLiveExamBanner extends StatelessWidget {
     final accent = dark ? VisionColors.darkPrimary : VisionColors.oceanBlue;
 
     return Container(
-    padding: const EdgeInsets.all(VisionSpacing.card),
-    decoration: BoxDecoration(
-      gradient: LinearGradient(
-        colors: dark
-            ? const [
-                VisionColors.darkSecondarySurface,
-                VisionColors.darkCard,
-              ]
-            : const [VisionColors.softBlue, VisionColors.softMint],
-        begin: Alignment.topLeft,
-        end: Alignment.bottomRight,
+      padding: const EdgeInsets.all(VisionSpacing.card),
+      decoration: BoxDecoration(
+        gradient: LinearGradient(
+          colors: dark
+              ? const [VisionColors.darkSecondarySurface, VisionColors.darkCard]
+              : const [VisionColors.softBlue, VisionColors.softMint],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
+        border: Border.all(
+          color: dark ? VisionColors.darkBorder : VisionColors.cardBorder,
+        ),
+        boxShadow: [
+          BoxShadow(
+            color: VisionColors.primaryText.withValues(alpha: 0.04),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
+          ),
+        ],
       ),
-      borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
-      border: Border.all(
-        color: dark ? VisionColors.darkBorder : VisionColors.cardBorder,
-      ),
-      boxShadow: [
-        BoxShadow(
-          color: VisionColors.primaryText.withValues(alpha: 0.04),
-          blurRadius: 8,
-          offset: const Offset(0, 2),
-        ),
-      ],
-    ),
-    child: Row(
-      children: [
-        Container(
-          padding: const EdgeInsets.all(10),
-          decoration: BoxDecoration(
-            color: accent.withValues(alpha: 0.10),
-            shape: BoxShape.circle,
+      child: Row(
+        children: [
+          Container(
+            padding: const EdgeInsets.all(10),
+            decoration: BoxDecoration(
+              color: accent.withValues(alpha: 0.10),
+              shape: BoxShape.circle,
+            ),
+            child: Icon(Icons.sensors_outlined, color: accent, size: 28),
           ),
-          child: Icon(
-            Icons.sensors_outlined,
-            color: accent,
-            size: 28,
-          ),
-        ),
-        const SizedBox(width: VisionSpacing.item),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Container(
-                    width: 8,
-                    height: 8,
-                    decoration: const BoxDecoration(
-                      color: VisionColors.goldenYellow,
-                      shape: BoxShape.circle,
+          const SizedBox(width: VisionSpacing.item),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Row(
+                  children: [
+                    Container(
+                      width: 8,
+                      height: 8,
+                      decoration: const BoxDecoration(
+                        color: VisionColors.goldenYellow,
+                        shape: BoxShape.circle,
+                      ),
                     ),
-                  ),
-                  const SizedBox(width: 6),
-                  Text(
-                    'LIVE EXAMINATION',
-                    style: TextStyle(
-                      color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
-                      fontSize: 11,
-                      fontWeight: FontWeight.bold,
-                      letterSpacing: 0.8,
+                    const SizedBox(width: 6),
+                    Text(
+                      'LIVE EXAMINATION',
+                      style: TextStyle(
+                        color: dark
+                            ? VisionColors.darkSage
+                            : VisionColors.sageGreen,
+                        fontSize: 11,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: 0.8,
+                      ),
                     ),
+                  ],
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  title,
+                  style: TextStyle(
+                    color: foreground,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
                   ),
-                ],
-              ),
-              const SizedBox(height: 4),
-              Text(
-                title,
-                style: TextStyle(
-                  color: foreground,
-                  fontWeight: FontWeight.bold,
-                  fontSize: 16,
                 ),
-              ),
-              Text(
-                subtitle,
-                style: TextStyle(
-                  color: foreground.withValues(alpha: 0.78),
-                  fontSize: 12,
+                Text(
+                  subtitle,
+                  style: TextStyle(
+                    color: foreground.withValues(alpha: 0.78),
+                    fontSize: 12,
+                  ),
                 ),
-              ),
-            ],
-          ),
-        ),
-        const SizedBox(width: VisionSpacing.small),
-        ElevatedButton(
-          style: ElevatedButton.styleFrom(
-            backgroundColor: accent,
-            foregroundColor: dark
-                ? VisionColors.darkBackground
-                : VisionColors.white,
-            minimumSize: const Size(80, VisionSpacing.touchTarget),
-            padding: const EdgeInsets.symmetric(horizontal: 16),
-            shape: RoundedRectangleBorder(
-              borderRadius: BorderRadius.circular(10),
+              ],
             ),
           ),
-          onPressed: onJoin,
-          child: const Text('Join Test', style: TextStyle(fontWeight: FontWeight.bold)),
-        ),
-      ],
-    ),
+          const SizedBox(width: VisionSpacing.small),
+          ElevatedButton(
+            style: ElevatedButton.styleFrom(
+              backgroundColor: accent,
+              foregroundColor: dark
+                  ? VisionColors.darkBackground
+                  : VisionColors.white,
+              minimumSize: const Size(80, VisionSpacing.touchTarget),
+              padding: const EdgeInsets.symmetric(horizontal: 16),
+              shape: RoundedRectangleBorder(
+                borderRadius: BorderRadius.circular(10),
+              ),
+            ),
+            onPressed: onJoin,
+            child: const Text(
+              'Join Test',
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -508,16 +503,14 @@ class VisionGoalCard extends StatelessWidget {
               children: [
                 Text(
                   goalText,
-                  style: Theme.of(context).textTheme.titleMedium?.copyWith(
-                    fontWeight: FontWeight.w600,
-                  ),
+                  style: Theme.of(context).textTheme.titleMedium
+                      ?.copyWith(fontWeight: FontWeight.w600),
                 ),
                 const SizedBox(height: 2),
                 Text(
                   '$completed / $total Questions Practiced Today',
-                  style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                    color: VisionColors.secondaryText,
-                  ),
+                  style: Theme.of(context).textTheme.bodySmall
+                      ?.copyWith(color: VisionColors.secondaryText),
                 ),
               ],
             ),
@@ -528,4 +521,3 @@ class VisionGoalCard extends StatelessWidget {
     );
   }
 }
-

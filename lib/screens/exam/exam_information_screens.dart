@@ -161,7 +161,8 @@ class ExamDashboardScreen extends StatelessWidget {
                               width: 44,
                               height: 44,
                               decoration: BoxDecoration(
-                                color: Theme.of(context).brightness ==
+                                color:
+                                    Theme.of(context).brightness ==
                                         Brightness.dark
                                     ? VisionColors.darkSelectedOption
                                     : VisionColors.softBlue,
@@ -326,8 +327,8 @@ class ExamSubjectsScreen extends StatelessWidget {
                 child: VisionCard(
                   child: ListTile(
                     leading: CircleAvatar(
-                      backgroundColor: Theme.of(context).brightness ==
-                              Brightness.dark
+                      backgroundColor:
+                          Theme.of(context).brightness == Brightness.dark
                           ? VisionColors.darkSelectedOption
                           : VisionColors.softBlue,
                       foregroundColor: Theme.of(context).colorScheme.primary,
@@ -560,9 +561,9 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
                                   : Icons.circle_outlined,
                               color: _answers[question] == option
                                   ? Theme.of(context).colorScheme.primary
-                                  : Theme.of(
-                                      context,
-                                    ).colorScheme.onSurfaceVariant,
+                                  : Theme.of(context)
+                                        .colorScheme
+                                        .onSurfaceVariant,
                             ),
                           ),
                         ),

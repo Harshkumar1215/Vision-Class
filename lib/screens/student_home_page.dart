@@ -745,120 +745,120 @@ class _VisionHeader extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
-          color: isDark ? GlassColors.darkGlass : GlassColors.lightGlass,
-          child: Row(
-            children: [
-              // ORIGINAL LOGO.PNG
+      padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+      color: isDark ? GlassColors.darkGlass : GlassColors.lightGlass,
+      child: Row(
+        children: [
+          // ORIGINAL LOGO.PNG
 
-              SizedBox(
-                width: 58,
-                height: 58,
-                child: Image.asset(
-                  'lib/logo.png',
-                  fit: BoxFit.contain,
-                  filterQuality: FilterQuality.high,
-                  errorBuilder: (context, error, stackTrace) {
-                    return const Icon(
-                      Icons.school_rounded,
-                      size: 48,
-                      color: GlassColors.blue,
-                    );
-                  },
-                ),
-              ),
+          SizedBox(
+            width: 58,
+            height: 58,
+            child: Image.asset(
+              'lib/logo.png',
+              fit: BoxFit.contain,
+              filterQuality: FilterQuality.high,
+              errorBuilder: (context, error, stackTrace) {
+                return const Icon(
+                  Icons.school_rounded,
+                  size: 48,
+                  color: GlassColors.blue,
+                );
+              },
+            ),
+          ),
 
-              const SizedBox(width: 10),
+          const SizedBox(width: 10),
 
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    // VISION CLASS BRAND NAME
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                // VISION CLASS BRAND NAME
 
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerLeft,
-                      child: Text.rich(
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Text.rich(
+                    TextSpan(
+                      children: [
                         TextSpan(
-                          children: [
-                            TextSpan(
-                              text: 'VISION ',
-                              style: TextStyle(
-                                color: isDark ? Colors.white : GlassColors.navy,
-                              ),
-                            ),
-                            TextSpan(
-                              text: 'CLASS',
-                              style: TextStyle(
-                                color: isDark
-                                    ? VisionColors.darkSage
-                                    : VisionColors.sageGreen,
-                              ),
-                            ),
-                          ],
+                          text: 'VISION ',
+                          style: TextStyle(
+                            color: isDark ? Colors.white : GlassColors.navy,
+                          ),
                         ),
-                        style: const TextStyle(
-                          fontSize: 23,
-                          fontWeight: FontWeight.w900,
-                          letterSpacing: 0.3,
-                        ),
-                      ),
-                    ),
-
-                    const SizedBox(height: 4),
-
-                    FittedBox(
-                      fit: BoxFit.scaleDown,
-                      alignment: Alignment.centerLeft,
-                      child: Text.rich(
                         TextSpan(
-                          children: [
-                            const TextSpan(text: 'Learn '),
-                            const TextSpan(
-                              text: '•',
-                              style: TextStyle(color: VisionColors.warmGold),
-                            ),
-                            const TextSpan(text: ' Grow '),
-                            const TextSpan(
-                              text: '•',
-                              style: TextStyle(color: VisionColors.warmGold),
-                            ),
-                            const TextSpan(text: ' Succeed'),
-                          ],
+                          text: 'CLASS',
+                          style: TextStyle(
+                            color: isDark
+                                ? VisionColors.darkSage
+                                : VisionColors.sageGreen,
+                          ),
                         ),
-                        style: TextStyle(
-                          fontSize: 11,
-                          fontWeight: FontWeight.w600,
-                          color: isDark
-                              ? VisionColors.darkSecondaryText
-                              : GlassColors.navy,
-                        ),
-                      ),
+                      ],
                     ),
-                  ],
-                ),
-              ),
-
-              const SizedBox(width: 8),
-
-              // NOTIFICATION BUTTON
-              _GlassContainer(
-                isDark: isDark,
-                radius: 50,
-                padding: EdgeInsets.zero,
-                child: IconButton(
-                  tooltip: 'Notifications',
-                  onPressed: onNotificationTap,
-                  icon: Icon(
-                    Icons.notifications_none_rounded,
-                    size: 23,
-                    color: isDark ? GlassColors.gold : GlassColors.navy,
+                    style: const TextStyle(
+                      fontSize: 23,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 0.3,
+                    ),
                   ),
                 ),
-              ),
-            ],
+
+                const SizedBox(height: 4),
+
+                FittedBox(
+                  fit: BoxFit.scaleDown,
+                  alignment: Alignment.centerLeft,
+                  child: Text.rich(
+                    TextSpan(
+                      children: [
+                        const TextSpan(text: 'Learn '),
+                        const TextSpan(
+                          text: '•',
+                          style: TextStyle(color: VisionColors.warmGold),
+                        ),
+                        const TextSpan(text: ' Grow '),
+                        const TextSpan(
+                          text: '•',
+                          style: TextStyle(color: VisionColors.warmGold),
+                        ),
+                        const TextSpan(text: ' Succeed'),
+                      ],
+                    ),
+                    style: TextStyle(
+                      fontSize: 11,
+                      fontWeight: FontWeight.w600,
+                      color: isDark
+                          ? VisionColors.darkSecondaryText
+                          : GlassColors.navy,
+                    ),
+                  ),
+                ),
+              ],
+            ),
           ),
+
+          const SizedBox(width: 8),
+
+          // NOTIFICATION BUTTON
+          _GlassContainer(
+            isDark: isDark,
+            radius: 50,
+            padding: EdgeInsets.zero,
+            child: IconButton(
+              tooltip: 'Notifications',
+              onPressed: onNotificationTap,
+              icon: Icon(
+                Icons.notifications_none_rounded,
+                size: 23,
+                color: isDark ? GlassColors.gold : GlassColors.navy,
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }
@@ -1404,7 +1404,7 @@ class _BrandFooter extends StatelessWidget {
                     fontSize: 10,
                     fontWeight: FontWeight.w700,
                     letterSpacing: 1,
-                    color:                     isDark
+                    color: isDark
                         ? VisionColors.darkSecondaryText
                         : GlassColors.navy,
                   ),

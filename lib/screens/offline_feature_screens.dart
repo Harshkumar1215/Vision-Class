@@ -235,10 +235,7 @@ class _HeroBanner extends StatelessWidget {
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
         colors: isDark
-            ? const [
-                VisionColors.darkSecondarySurface,
-                VisionColors.darkCard,
-              ]
+            ? const [VisionColors.darkSecondarySurface, VisionColors.darkCard]
             : const [VisionColors.softMint, VisionColors.softBlue],
       ),
       borderRadius: BorderRadius.circular(24),
@@ -392,10 +389,9 @@ class _GoalStat extends StatelessWidget {
     constraints: const BoxConstraints(minHeight: 64),
     padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 10),
     decoration: BoxDecoration(
-      color: (isDark
-              ? VisionColors.darkBackground
-              : VisionColors.cardBackground)
-          .withValues(alpha: 0.42),
+      color:
+          (isDark ? VisionColors.darkBackground : VisionColors.cardBackground)
+              .withValues(alpha: 0.42),
       borderRadius: BorderRadius.circular(14),
       border: Border.all(color: VisionColors.sageGreen.withValues(alpha: 0.18)),
     ),

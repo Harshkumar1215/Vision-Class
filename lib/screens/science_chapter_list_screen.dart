@@ -15,9 +15,7 @@ class ScienceChapterListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final chapters = ScienceQuestionService.getScienceChapters(
-      selectedClass,
-    );
+    final chapters = ScienceQuestionService.getScienceChapters(selectedClass);
     return Scaffold(
       appBar: AppBar(title: Text('Class $selectedClass Science (विज्ञान)')),
       body: VisionScreenBody(

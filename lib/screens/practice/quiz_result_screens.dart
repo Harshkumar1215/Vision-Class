@@ -77,8 +77,7 @@ class QuizAttemptResult {
     hintsUsed = questions.where((question) => question.hintUsed).length;
     questionsAnsweredWithHints = questions
         .where(
-          (question) =>
-              question.selectedIndex != null && question.hintUsed,
+          (question) => question.selectedIndex != null && question.hintUsed,
         )
         .length;
     questionsAnsweredWithoutHints =
@@ -209,10 +208,7 @@ class QuizResultScreen extends StatelessWidget {
                 Text(
                   '${result.subject} · ${result.testName}',
                   textAlign: TextAlign.center,
-                  style: TextStyle(
-                    color: secondaryText,
-                    fontSize: 13,
-                  ),
+                  style: TextStyle(color: secondaryText, fontSize: 13),
                 ),
                 const SizedBox(height: 18),
                 SizedBox(
@@ -550,7 +546,9 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        isHindi ? 'सही उत्तर क्यों है?' : 'Why is this correct?',
+                        isHindi
+                            ? 'सही उत्तर क्यों है?'
+                            : 'Why is this correct?',
                         style: TextStyle(
                           color: textColor,
                           fontSize: 16,
@@ -644,7 +642,8 @@ class _AnswerReviewCard extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final validIndex = optionIndex != null &&
+    final validIndex =
+        optionIndex != null &&
             optionIndex! >= 0 &&
             optionIndex! < options.length
         ? optionIndex
@@ -781,13 +780,12 @@ class _ResultLine extends StatelessWidget {
     padding: const EdgeInsets.symmetric(vertical: 6),
     child: Row(
       children: [
-        Expanded(child: Text(label, style: TextStyle(color: textColor))),
+        Expanded(
+          child: Text(label, style: TextStyle(color: textColor)),
+        ),
         Text(
           value,
-          style: TextStyle(
-            color: textColor,
-            fontWeight: FontWeight.w700,
-          ),
+          style: TextStyle(color: textColor, fontWeight: FontWeight.w700),
         ),
       ],
     ),

@@ -17,9 +17,7 @@ class MathChapterListScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final chapters = MathQuestionService.getMathChapters(selectedClass);
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Class $selectedClass Mathematics (गणित)'),
-      ),
+      appBar: AppBar(title: Text('Class $selectedClass Mathematics (गणित)')),
       body: VisionScreenBody(
         children: [
           VisionPremiumBanner(
@@ -53,9 +51,7 @@ class MathChapterListScreen extends StatelessWidget {
                       width: 44,
                       height: 44,
                       decoration: BoxDecoration(
-                        color: VisionColors.royalBlue.withValues(
-                          alpha: 0.12,
-                        ),
+                        color: VisionColors.royalBlue.withValues(alpha: 0.12),
                         borderRadius: BorderRadius.circular(12),
                       ),
                       child: Center(
