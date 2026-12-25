@@ -1,9 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 
 abstract final class VisionMotion {
-  static const fast = Duration(milliseconds: 200);
-  static const standard = Duration(milliseconds: 260);
-  static const slow = Duration(milliseconds: 300);
+  static const fast = Duration(milliseconds: 180);
+  static const standard = Duration(milliseconds: 220);
+  static const slow = Duration(milliseconds: 250);
 }
 
 class VisionPageTransitionsBuilder extends PageTransitionsBuilder {

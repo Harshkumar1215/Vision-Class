@@ -6,7 +6,7 @@ abstract final class VisionSpacing {
   static const small = 8.0;
   static const tiny = 4.0;
 
-  static const cardRadius = 16.0;
+  static const cardRadius = 18.0;
   static const bannerRadius = 24.0;
   static const buttonRadius = 14.0;
   static const inputHeight = 54.0;
