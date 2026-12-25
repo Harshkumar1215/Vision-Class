@@ -1,15 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_feedback.dart';
+
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
-import '../services/auth_service.dart';
 import '../services/local_learning_store.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class ProfileScreen extends StatelessWidget {
   ProfileScreen({super.key});
   final LocalLearningStore local = LocalLearningStore();
-  final AuthService auth = AuthService();
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -23,9 +24,7 @@ class ProfileScreen extends StatelessWidget {
         final profile = snapshot.data ?? <String, dynamic>{};
         final displayName = profile['displayName'] as String? ?? 'Student';
         final selectedClass = profile['selectedClass'] ?? '-';
-        final email =
-            profile['email'] as String? ?? auth.currentUser?.email ?? '';
-        final isVerified = auth.currentUser?.emailVerified ?? false;
+        final email = profile['email'] as String? ?? '';
 
         return ListView(
           padding: const EdgeInsets.all(VisionSpacing.screen),
@@ -76,15 +75,6 @@ class ProfileScreen extends StatelessWidget {
                         color: VisionColors.goldenYellow,
                         textColor: VisionColors.deepNavy,
                       ),
-                      if (isVerified) ...[
-                        const SizedBox(width: 8),
-                        const VisionBadge(
-                          label: 'Verified',
-                          color: VisionColors.emeraldGreen,
-                          textColor: VisionColors.white,
-                          icon: Icons.check_circle_outline,
-                        ),
-                      ],
                     ],
                   ),
                   const SizedBox(height: 6),
@@ -115,10 +105,12 @@ class ProfileScreen extends StatelessWidget {
                 side: const BorderSide(color: VisionColors.crimsonRed),
               ),
               onPressed: () async {
-                final navigator = Navigator.of(context);
-                await auth.logout();
-                if (navigator.mounted) {
-                  navigator.popUntil((route) => route.isFirst);
+                final prefs = await SharedPreferences.getInstance();
+                await prefs.remove('selected_class');
+                await prefs.remove('class_selected');
+                await prefs.remove('account.offline_user');
+                if (context.mounted) {
+                  Navigator.of(context).popUntil((route) => route.isFirst);
                 }
               },
               icon: const Icon(Icons.logout_rounded),

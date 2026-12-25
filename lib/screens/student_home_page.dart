@@ -116,45 +116,7 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFFF8C58C),
   );
 
-  // For Class 8, split Social Science into 3 parts, exclude English
-  if (classNum == 8) {
-    return [
-      math,
-      science,
-      const VisionSubject(
-        id: 'history',
-        name: 'History',
-        hindiName: 'इतिहास',
-        icon: Icons.account_balance_rounded,
-        color: Color(0xFF8C4C00),
-        lightColor: Color(0xFFFFE1C4),
-        gradientColor: Color(0xFFD99A52),
-      ),
-      const VisionSubject(
-        id: 'geography',
-        name: 'Geography',
-        hindiName: 'भूगोल',
-        icon: Icons.landscape_rounded,
-        color: Color(0xFF2E7D32),
-        lightColor: Color(0xFFC8E6C9),
-        gradientColor: Color(0xFF81C784),
-      ),
-      const VisionSubject(
-        id: 'civics',
-        name: 'Civics',
-        hindiName: 'नागरिक शास्त्र',
-        icon: Icons.gavel_rounded,
-        color: Color(0xFF5E35B1),
-        lightColor: Color(0xFFD1C4E9),
-        gradientColor: Color(0xFF9575CD),
-      ),
-      hindi,
-      sanskrit,
-    ];
-  } else {
-    // For Class 9 and 10
-    return [math, science, socialScience, hindi, english, sanskrit];
-  }
+  return [math, science, socialScience, hindi, english, sanskrit];
 }
 
 // =====================================================

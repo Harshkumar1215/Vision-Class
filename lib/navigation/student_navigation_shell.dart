@@ -7,7 +7,6 @@ import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
-import '../services/online_test_service.dart';
 
 class StudentNavigationShell extends StatefulWidget {
   const StudentNavigationShell({
@@ -27,19 +26,10 @@ class StudentNavigationShell extends StatefulWidget {
 
 class _StudentNavigationShellState extends State<StudentNavigationShell> {
   late int _index = widget.initialIndex;
-  bool _showTestTab = false;
 
   @override
   void initState() {
     super.initState();
-    _loadTestVisibility();
-  }
-
-  Future<void> _loadTestVisibility() async {
-    final visible = await OnlineTestService().hasEligibleVisibleTest(
-      widget.selectedClass,
-    );
-    if (mounted) setState(() => _showTestTab = visible);
   }
 
   List<Widget> get _pages => [
@@ -49,7 +39,6 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       onTabSelected: _selectTab,
     ),
     _PracticeNavigationPage(selectedClass: widget.selectedClass),
-    if (_showTestTab) const _TestNavigationPage(),
     const _ProgressNavigationPage(),
     _ProfileNavigationPage(
       displayName: widget.displayName,
@@ -62,9 +51,8 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
       _index = switch (tabId) {
         'home' => 0,
         'practice' => 1,
-        'test' => _showTestTab ? 2 : 1,
-        'progress' => _showTestTab ? 3 : 2,
-        'profile' => _showTestTab ? 4 : 3,
+        'progress' => 2,
+        'profile' => 3,
         _ => _index,
       };
     });
@@ -80,10 +68,8 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     if (_index == 1) {
       currentTabId = 'practice';
     } else if (_index == 2) {
-      currentTabId = _showTestTab ? 'test' : 'progress';
+      currentTabId = 'progress';
     } else if (_index == 3) {
-      currentTabId = _showTestTab ? 'progress' : 'profile';
-    } else if (_index == 4) {
       currentTabId = 'profile';
     }
 
@@ -96,7 +82,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         body: IndexedStack(index: _index, children: pages),
         bottomNavigationBar: GlassBottomNavigation(
           isDark: isDark,
-          isTestVisible: _showTestTab,
+          isTestVisible: false,
           currentTabId: currentTabId,
           onNavigationTap: _selectTab,
         ),

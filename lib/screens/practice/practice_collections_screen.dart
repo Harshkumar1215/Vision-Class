@@ -3,9 +3,8 @@ import 'package:material_ui/material_ui.dart';
 import '../../design_system/practice_sets_gui.dart';
 import '../../design_system/vision_components.dart';
 
-import '../../auth/registered_class_guard.dart';
-import '../../services/auth_service.dart';
 import '../../services/local_learning_store.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import '../../services/math_question_service.dart';
 import '../../services/science_question_service.dart';
 import '../../services/hindi_question_service.dart';
@@ -29,15 +28,12 @@ class PracticeCollectionsScreen extends StatefulWidget {
 }
 
 class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
-  final _auth = AuthService();
   final _store = LocalLearningStore();
   late Future<int?> _grade = _loadGrade();
 
   Future<int?> _loadGrade() async {
-    final user = _auth.currentUser;
-    if (user == null) return null;
-    final profile = await _auth.loadProfile(user.uid);
-    final grade = profile?['selectedClass'];
+    final prefs = await SharedPreferences.getInstance();
+    final grade = prefs.getInt('selected_class');
     return grade is int && const {8, 9, 10}.contains(grade) ? grade : null;
   }
 
@@ -102,15 +98,12 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   ) async {
     await Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => RegisteredClassGuard(
-          requiredClass: grade,
-          child: MCQPracticePage(
-            subject: subject,
-            chapter: chapter,
-            classNumber: grade,
-            setNumber: set,
-            questions: questions,
-          ),
+        builder: (_) => MCQPracticePage(
+          subject: subject,
+          chapter: chapter,
+          classNumber: grade,
+          setNumber: set,
+          questions: questions,
         ),
       ),
     );
@@ -158,99 +151,82 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
       for (final entry in banks.entries)
         if (entry.value().where((q) => ids.contains(q.id)).toList()
             case final questions when questions.isNotEmpty)
-          if (record == 'mistakes')
-            Padding(
-              padding: const EdgeInsets.only(bottom: 12),
-              child: VisionCard(
-                child: ListTile(
-                  leading: const Icon(Icons.replay_circle_filled_outlined),
-                  title: Text(entry.key),
-                  subtitle: Text('${questions.length} missed MCQs'),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () => _showMistakes(
-                    grade,
-                    entry.key,
-                    questions,
-                    mistakeCounts is Map ? mistakeCounts : const {},
-                  ),
+          Padding(
+            padding: const EdgeInsets.only(bottom: 12),
+            child: VisionCard(
+              child: ListTile(
+                leading: Icon(_collectionIcon),
+                title: Text(entry.key),
+                subtitle: Text('${questions.length} questions'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => _showRevision(
+                  grade,
+                  entry.key,
+                  questions,
+                  record == 'mistakes' && mistakeCounts is Map
+                      ? mistakeCounts
+                      : null,
                 ),
               ),
-            )
-          else
-            ExpansionTile(
-              title: Text(entry.key),
-              subtitle: Text('${questions.length} questions'),
-              children: [
-                ListTile(
-                  title: const Text('Practice all'),
-                  onTap: () =>
-                      _open(grade, entry.key, widget.title, 1, questions),
-                ),
-                for (final question in questions)
-                  ListTile(
-                    title: Text(question.question),
-                    onTap: () => _open(
-                      grade,
-                      entry.key,
-                      '${widget.title} / ${question.id}',
-                      1,
-                      [question],
-                    ),
-                  ),
-              ],
             ),
+          ),
     ];
   }
 
-  void _showMistakes(
+  IconData get _collectionIcon => switch (widget.record) {
+    'mistakes' => Icons.replay_circle_filled_outlined,
+    'bookmarks' => Icons.bookmark_outline,
+    _ => Icons.library_books_outlined,
+  };
+
+  void _showRevision(
     int grade,
     String subject,
     List<MCQQuestion> questions,
-    Map<dynamic, dynamic> counts,
+    Map<dynamic, dynamic>? counts,
   ) {
     Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => RegisteredClassGuard(
-          requiredClass: grade,
-          child: Scaffold(
-            appBar: AppBar(title: Text(subject)),
-            body: VisionScreenBody(
-              children: [
-                VisionPremiumBanner(
-                  title: widget.title,
-                  description: 'Class $grade · ${questions.length} missed MCQs',
-                  icon: Icons.replay_circle_filled_outlined,
-                ),
-                const SizedBox(height: 16),
-                FilledButton.icon(
-                  onPressed: () =>
-                      _open(grade, subject, widget.title, 1, questions),
-                  icon: const Icon(Icons.play_arrow_rounded),
-                  label: const Text('Practice all mistakes'),
-                ),
-                const SizedBox(height: 16),
-                for (final question in questions)
-                  Padding(
-                    padding: const EdgeInsets.only(bottom: 12),
-                    child: VisionCard(
-                      child: ListTile(
-                        title: Text(question.question),
-                        subtitle: Text(
-                          'Incorrect attempts: ${counts[question.id] ?? 0}',
-                        ),
-                        trailing: const Icon(Icons.chevron_right),
-                        onTap: () => _open(
-                          grade,
-                          subject,
-                          '${widget.title} / ${question.id}',
-                          1,
-                          [question],
-                        ),
+        builder: (_) => Scaffold(
+          appBar: AppBar(title: Text(subject)),
+          body: VisionScreenBody(
+            children: [
+              VisionPremiumBanner(
+                title: widget.title,
+                description: 'Class $grade · ${questions.length} questions',
+                icon: _collectionIcon,
+              ),
+              const SizedBox(height: 16),
+              FilledButton.icon(
+                onPressed: () =>
+                    _open(grade, subject, widget.title, 1, questions),
+                icon: const Icon(Icons.play_arrow_rounded),
+                label: const Text('Practice all questions'),
+              ),
+              const SizedBox(height: 16),
+              for (final question in questions)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 12),
+                  child: VisionCard(
+                    child: ListTile(
+                      title: Text(question.question),
+                      subtitle: counts == null
+                          ? null
+                          : Text(
+                              'Incorrect attempts: ${counts[question.id] ?? 0}',
+                            ),
+                      trailing: const Icon(Icons.chevron_right),
+                      onTap: () => _open(
+                        grade,
+                        subject,
+                        '${widget.title} / ${question.id}',
+                        1,
+                        [question],
                       ),
                     ),
                   ),
-              ],
-            ),
+                ),
+            ],
           ),
         ),
       ),
@@ -264,34 +240,31 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
     ];
     Navigator.of(context).push<void>(
       MaterialPageRoute(
-        builder: (_) => RegisteredClassGuard(
-          requiredClass: grade,
-          child: Scaffold(
-            appBar: AppBar(title: Text(subject)),
-            body: VisionScreenBody(
-              children: [
-                VisionPremiumBanner(
-                  title: widget.subjectFilter ?? 'Subject Practice Sets',
-                  description:
-                      'Class $grade · ${sets.length} sets · ${questions.length} MCQs',
-                  icon: Icons.library_books_outlined,
+        builder: (_) => Scaffold(
+          appBar: AppBar(title: Text(subject)),
+          body: VisionScreenBody(
+            children: [
+              VisionPremiumBanner(
+                title: widget.subjectFilter ?? 'Subject Practice Sets',
+                description:
+                    'Class $grade · ${sets.length} sets · ${questions.length} MCQs',
+                icon: Icons.library_books_outlined,
+              ),
+              const SizedBox(height: 16),
+              PracticeSetsGUI(
+                classNumber: grade,
+                subject: subject,
+                chapter: 'Subject practice',
+                questionCounts: sets.map((set) => set.length).toList(),
+                onSetTap: (set) => _open(
+                  grade,
+                  subject,
+                  'Subject practice',
+                  set,
+                  sets[set - 1],
                 ),
-                const SizedBox(height: 16),
-                PracticeSetsGUI(
-                  classNumber: grade,
-                  subject: subject,
-                  chapter: 'Subject practice',
-                  questionCounts: sets.map((set) => set.length).toList(),
-                  onSetTap: (set) => _open(
-                    grade,
-                    subject,
-                    'Subject practice',
-                    set,
-                    sets[set - 1],
-                  ),
-                ),
-              ],
-            ),
+              ),
+            ],
           ),
         ),
       ),
@@ -334,9 +307,17 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
                 ),
               );
             }
-            return widget.record == null || widget.record == 'mistakes'
-                ? VisionScreenBody(children: rows)
-                : ListView(children: rows);
+            return VisionScreenBody(
+              children: [
+                VisionPremiumBanner(
+                  title: widget.title,
+                  description: 'Class $grade · Select a subject',
+                  icon: _collectionIcon,
+                ),
+                const SizedBox(height: 16),
+                ...rows,
+              ],
+            );
           },
         );
       },

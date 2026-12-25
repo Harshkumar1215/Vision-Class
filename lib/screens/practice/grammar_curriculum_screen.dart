@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../auth/registered_class_guard.dart';
 import '../../design_system/vision_components.dart';
 import '../hindi_chapter_list_screen.dart';
 import 'practice_collections_screen.dart';
@@ -148,9 +147,8 @@ class GrammarCurriculumScreen extends StatelessWidget {
   final GrammarCurriculum curriculum;
 
   @override
-  Widget build(BuildContext context) => RegisteredClassGuard(
-    requiredClass: selectedClass,
-    child: Scaffold(
+  Widget build(BuildContext context) {
+    return Scaffold(
       appBar: AppBar(title: Text(curriculum.title)),
       body: VisionScreenBody(
         children: [
@@ -182,9 +180,23 @@ class GrammarCurriculumScreen extends StatelessWidget {
             ),
           const SizedBox(height: 16),
           const VisionSectionTitle('Study Topics'),
-          for (final topic in curriculum.topics) ListTile(title: Text(topic)),
+          const SizedBox(height: 8),
+          for (final topic in curriculum.topics)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 8),
+              child: VisionCard(
+                child: ListTile(
+                  leading: const Icon(Icons.menu_book_outlined),
+                  title: Text(topic.split(' · ').first),
+                  subtitle: topic.contains(' · ')
+                      ? Text(topic.split(' · ').last)
+                      : null,
+                ),
+              ),
+            ),
         ],
       ),
-    ),
-  );
+    );
+  }
+}
 }

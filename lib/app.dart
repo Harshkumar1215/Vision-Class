@@ -1,20 +1,18 @@
 import 'package:material_ui/material_ui.dart';
 
-import 'auth/auth_gate.dart';
 import 'design_system/theme_controller.dart';
 import 'design_system/vision_theme.dart';
 import 'layout/blueprint_screen.dart';
 import 'layout/screen_catalog.dart';
-import 'screens/forgot_password_screen.dart';
 import 'screens/edit_profile_screen.dart';
-import 'screens/login_screen.dart';
 import 'screens/profile_screen.dart';
-import 'screens/register_screen.dart';
 import 'screens/settings_screen.dart';
-import 'screens/teacher_login_screen.dart';
 import 'screens/local_learning_records_screen.dart';
 import 'screens/practice/practice_collections_screen.dart';
 import 'connectivity/mandatory_connectivity_gate.dart';
+import 'screens/welcome_screen.dart';
+import 'screens/class_selection_screen.dart';
+import 'screens/student_home_page.dart';
 
 class VisionClassApp extends StatelessWidget {
   const VisionClassApp({super.key});
@@ -44,12 +42,9 @@ class VisionClassApp extends StatelessWidget {
             );
           },
         ),
-        home: AuthGate(),
+        home: const WelcomeScreen(),
         routes: {
-          '/login': (_) => const LoginScreen(),
-          '/register': (_) => const RegisterScreen(),
-          '/forgot-password': (_) => const ForgotPasswordScreen(),
-          '/teacher-login': (_) => const TeacherLoginScreen(),
+          '/class-selection': (_) => const ClassSelectionScreen(),
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),

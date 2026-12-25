@@ -3,11 +3,11 @@ import 'package:material_ui/material_ui.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
-import '../services/auth_service.dart';
+import '../services/local_learning_store.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class ClassSelectionScreen extends StatefulWidget {
-  const ClassSelectionScreen({super.key, required this.service});
-  final AuthService service;
+  const ClassSelectionScreen({super.key});
   @override
   State<ClassSelectionScreen> createState() => _ClassSelectionScreenState();
 }
@@ -20,8 +20,9 @@ class _ClassSelectionScreenState extends State<ClassSelectionScreen> {
     if (_selected == null) return;
     setState(() => _busy = true);
     try {
-      await widget.service.claimInitialClass(_selected!);
-      await widget.service.reloadUser();
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setInt('selected_class', _selected!);
+      await prefs.setBool('class_selected', true);
       if (mounted) {
         Navigator.pushNamedAndRemoveUntil(context, '/', (_) => false);
       }

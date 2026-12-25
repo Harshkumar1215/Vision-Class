@@ -4,19 +4,19 @@ import '../design_system/vision_feedback.dart';
 
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_spacing.dart';
-import '../services/realtime_data_service.dart';
 import '../services/local_learning_store.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 
 class EditProfileScreen extends StatefulWidget {
   const EditProfileScreen({super.key, this.isOnboarding = false});
 
   final bool isOnboarding;
+
   @override
   State<EditProfileScreen> createState() => _EditProfileScreenState();
 }
 
 class _EditProfileScreenState extends State<EditProfileScreen> {
-  final _service = RealtimeDataService();
   final _local = LocalLearningStore();
   final _name = TextEditingController();
   final _school = TextEditingController();
@@ -24,6 +24,12 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
   bool _saving = false;
   int? _selectedClass;
   int? _initialClass;
+  late Future<Map<String, dynamic>> _profile = _loadProfile();
+
+  Future<Map<String, dynamic>> _loadProfile() async {
+    final profile = await _local.loadCachedAccountProfile();
+    return profile;
+  }
 
   @override
   void dispose() {
@@ -40,40 +46,19 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       );
       return;
     }
-    if (!widget.isOnboarding &&
-        _initialClass != null &&
-        _selectedClass != _initialClass) {
-      final confirmed = await showVisionDialog<bool>(
-        context: context,
-        builder: (dialogContext) => AlertDialog(
-          title: const Text('Change academic class?'),
-          content: Text(
-            'Your dashboard will switch to Class $_selectedClass. '
-            'Previous Class $_initialClass progress will stay saved separately.',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.pop(dialogContext, false),
-              child: const Text('Cancel'),
-            ),
-            FilledButton(
-              onPressed: () => Navigator.pop(dialogContext, true),
-              child: const Text('Change Class'),
-            ),
-          ],
-        ),
-      );
-      if (confirmed != true) return;
-    }
     setState(() => _saving = true);
     try {
-      await _service.updateProfile(
-        displayName: _name.text,
-        schoolName: _school.text,
-        selectedClass: _selectedClass!,
-      );
-      final profile = await _service.loadProfile();
+      final profile = <String, dynamic>{
+        'displayName': _name.text.trim(),
+        'schoolName': _school.text.trim(),
+        'selectedClass': _selectedClass!,
+        'accountStatus': 'active',
+        'email': '',
+      };
       await _local.cacheAccountProfile(profile);
+      final prefs = await SharedPreferences.getInstance();
+      await prefs.setInt('selected_class', _selectedClass!);
+      await prefs.setBool('class_selected', true);
       if (!mounted) return;
       if (widget.isOnboarding) {
         Navigator.pushNamedAndRemoveUntil(context, '/', (_) => false);
@@ -102,8 +87,17 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       ),
     ),
     body: FutureBuilder<Map<String, dynamic>>(
-      future: _service.loadProfile(),
+      future: _profile,
       builder: (context, snapshot) {
+        if (snapshot.hasError) {
+          return Center(
+            child: TextButton(
+              onPressed: () =>
+                  setState(() => _profile = _local.loadCachedAccountProfile()),
+              child: const Text('Could not load profile. Retry'),
+            ),
+          );
+        }
         if (!snapshot.hasData) {
           return const Center(child: CircularProgressIndicator());
         }
@@ -162,18 +156,19 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
             const SizedBox(height: VisionSpacing.item),
             DropdownButtonFormField<int>(
               initialValue: _selectedClass,
-              decoration: const InputDecoration(
+              decoration: InputDecoration(
                 labelText: 'Academic Class',
-                prefixIcon: Icon(Icons.class_outlined),
-                helperText:
-                    'Your dashboard and study content follow this class.',
+                prefixIcon: const Icon(Icons.class_outlined),
+                helperText: _initialClass == null
+                    ? 'Your dashboard and study content follow this class.'
+                    : 'Your registered class is locked.',
               ),
               items: const [
                 DropdownMenuItem(value: 8, child: Text('Class 8')),
                 DropdownMenuItem(value: 9, child: Text('Class 9')),
                 DropdownMenuItem(value: 10, child: Text('Class 10')),
               ],
-              onChanged: _saving
+              onChanged: _saving || _initialClass != null
                   ? null
                   : (value) => setState(() => _selectedClass = value),
             ),

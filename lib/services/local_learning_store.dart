@@ -1,19 +1,14 @@
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:firebase_auth/firebase_auth.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class LocalLearningStore {
-  LocalLearningStore({FirebaseAuth? auth})
-    : auth = auth ?? FirebaseAuth.instance;
-
-  final FirebaseAuth auth;
-
   String get _uid {
-    final value = auth.currentUser?.uid;
-    if (value == null) throw StateError('A signed-in student is required.');
+    final prefs = SharedPreferences.getInstance();
+    final value = prefs.getString('offline_uid');
+    if (value == null) throw StateError('Offline user id is required.');
     return value;
   }
 

@@ -8,12 +8,20 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:814458209685:android:0029ae22df5ef3bf1e229c",
+        "mobilesdk_app_id": "1:814458209685:android:2b47918188ccf61d1e229c",
         "android_client_info": {
-          "package_name": "com.example.vision_class"
+          "package_name": "com.harsh.vision_class"
         }
       },
       "oauth_client": [
+        {
+          "client_id": "814458209685-tjg1gbjbsnrubjbfo6v0kfm4r3icvk55.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.harsh.vision_class",
+            "certificate_hash": "0771ddf8e8f8792e04cf3fcbf2eee9dd46db319b"
+          }
+        },
         {
           "client_id": "814458209685-57cj2hgt7cq448a09ev7vg2fn1vvtnj3.apps.googleusercontent.com",
           "client_type": 3

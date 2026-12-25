@@ -102,7 +102,7 @@ class WelcomeScreen extends StatelessWidget {
           ),
           const SizedBox(height: VisionSpacing.section),
           ElevatedButton(
-            onPressed: () => Navigator.pushNamed(context, '/register'),
+            onPressed: () => Navigator.pushNamed(context, '/class-selection'),
             child: const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
@@ -113,16 +113,7 @@ class WelcomeScreen extends StatelessWidget {
             ),
           ),
           const SizedBox(height: VisionSpacing.item),
-          OutlinedButton(
-            onPressed: () => Navigator.pushNamed(context, '/login'),
-            child: const Text('Student Login'),
-          ),
-          const SizedBox(height: VisionSpacing.small),
-          TextButton.icon(
-            onPressed: () => Navigator.pushNamed(context, '/teacher-login'),
-            icon: const Icon(Icons.admin_panel_settings_outlined, size: 18),
-            label: const Text('Teacher / Admin Portal'),
-          ),
+          const SizedBox(height: VisionSpacing.item),
           const SizedBox(height: VisionSpacing.item),
         ],
       ),

@@ -58,7 +58,7 @@ class LocalLearningRecordsScreen extends StatelessWidget {
                 return const Center(child: CircularProgressIndicator());
               }
               final data = snapshot.data ?? const <String, dynamic>{};
-              final items = _buildItems(data);
+              final items = _buildItems(context, data);
               return VisionScreenBody(
                 children: [
                   VisionPremiumBanner(
@@ -103,7 +103,10 @@ class LocalLearningRecordsScreen extends StatelessWidget {
     _ => Icons.auto_graph_rounded,
   };
 
-  List<Widget> _buildItems(Map<String, dynamic> data) {
+  List<Widget> _buildItems(
+    BuildContext historyContext,
+    Map<String, dynamic> data,
+  ) {
     if (recordName == 'statistics') {
       final subjects = data['subjects'];
       if (bySubject) {
@@ -151,12 +154,39 @@ class LocalLearningRecordsScreen extends StatelessWidget {
       final items = data['items'] as List? ?? const [];
       return items.whereType<Map>().map((item) {
         final date = DateTime.tryParse('${item['completedAt']}')?.toLocal();
-        return _tile(
-          title: '${item['subject']} · Set ${item['setNumber']}',
-          subtitle:
-              '${item['chapter'] ?? ''}\n${item['correct']}/${item['total']} correct · ${item['attempted'] ?? 0} attempted'
-              '${date == null ? '' : '\n${date.day}/${date.month}/${date.year}'}',
-          icon: Icons.checklist_rounded,
+        return Padding(
+          padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+          child: VisionCard(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.checklist_rounded),
+                  title: Text('${item['subject']} · Set ${item['setNumber']}'),
+                  subtitle: Text('${item['chapter'] ?? ''}'),
+                ),
+                Wrap(
+                  spacing: 12,
+                  runSpacing: 6,
+                  children: [
+                    Chip(
+                      label: Text(
+                        '${item['correct']}/${item['total']} correct',
+                      ),
+                    ),
+                    Chip(label: Text('${item['attempted'] ?? 0} attempted')),
+                    if (date != null)
+                      Chip(
+                        label: Text(
+                          MaterialLocalizations.of(historyContext)
+                              .formatCompactDate(date),
+                        ),
+                      ),
+                  ],
+                ),
+              ],
+            ),
+          ),
         );
       }).toList();
     }

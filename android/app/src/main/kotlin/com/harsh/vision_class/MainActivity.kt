@@ -1,4 +1,4 @@
-package com.example.vision_class
+package com.harsh.vision_class
 
 import io.flutter.embedding.android.FlutterActivity
 

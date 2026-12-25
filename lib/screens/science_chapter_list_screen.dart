@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../auth/registered_class_guard.dart';
-
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
@@ -16,101 +14,96 @@ class ScienceChapterListScreen extends StatelessWidget {
   final int selectedClass;
 
   @override
-  Widget build(BuildContext context) => RegisteredClassGuard(
-    requiredClass: selectedClass,
-    child: Builder(
-      builder: (context) {
-        final chapters = ScienceQuestionService.getScienceChapters(
-          selectedClass,
-        );
-        return Scaffold(
-          appBar: AppBar(title: Text('Class $selectedClass Science (विज्ञान)')),
-          body: VisionScreenBody(
-            children: [
-              VisionPremiumBanner(
-                title: 'Bihar Board Class $selectedClass Science',
-                description:
-                    '${chapters.fold<int>(0, (total, chapter) => total + (chapter['questionCount'] as int))} MCQs · ${chapters.length} chapters',
-                icon: Icons.science_outlined,
-              ),
-              const SizedBox(height: VisionSpacing.section),
-              const VisionSectionTitle('All Chapters (अध्याय)'),
-              const SizedBox(height: VisionSpacing.item),
-              for (final ch in chapters)
-                Padding(
-                  padding: const EdgeInsets.only(bottom: VisionSpacing.item),
-                  child: VisionCard(
-                    onTap: () {
-                      Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (_) => SciencePracticeSetListScreen(
-                            classNumber: selectedClass,
-                            chapterNumber: ch['chapterNumber'] as int,
-                            chapterName: ch['name'] as String,
-                          ),
-                        ),
-                      );
-                    },
-                    child: Row(
-                      children: [
-                        Container(
-                          width: 44,
-                          height: 44,
-                          decoration: BoxDecoration(
-                            color: VisionColors.emeraldGreen.withValues(
-                              alpha: 0.12,
-                            ),
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                          child: Center(
-                            child: Text(
-                              '${ch['chapterNumber']}',
-                              style: const TextStyle(
-                                color: VisionColors.emeraldGreen,
-                                fontWeight: FontWeight.bold,
-                                fontSize: 16,
-                              ),
-                            ),
-                          ),
-                        ),
-                        const SizedBox(width: VisionSpacing.item),
-                        Expanded(
-                          child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
-                            children: [
-                              Text(
-                                ch['name'] as String,
-                                style: Theme.of(context).textTheme.titleMedium
-                                    ?.copyWith(fontWeight: FontWeight.bold),
-                              ),
-                              const SizedBox(height: 2),
-                              Text(
-                                (ch['questionCount'] as int) == 0
-                                    ? 'Questions coming soon'
-                                    : "${ch['questionCount']} MCQs",
-                                style: Theme.of(context).textTheme.bodySmall
-                                    ?.copyWith(
-                                      color: VisionColors.secondaryText,
-                                    ),
-                              ),
-                            ],
-                          ),
-                        ),
-                        const Icon(
-                          Icons.chevron_right,
-                          color: VisionColors.secondaryText,
-                        ),
-                      ],
-                    ),
-                  ),
-                ),
-            ],
+  Widget build(BuildContext context) {
+    final chapters = ScienceQuestionService.getScienceChapters(
+      selectedClass,
+    );
+    return Scaffold(
+      appBar: AppBar(title: Text('Class $selectedClass Science (विज्ञान)')),
+      body: VisionScreenBody(
+        children: [
+          VisionPremiumBanner(
+            title: 'Bihar Board Class $selectedClass Science',
+            description:
+                '${chapters.fold<int>(0, (total, chapter) => total + (chapter['questionCount'] as int))} MCQs · ${chapters.length} chapters',
+            icon: Icons.science_outlined,
           ),
-        );
-      },
-    ),
-  );
+          const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('All Chapters (अध्याय)'),
+          const SizedBox(height: VisionSpacing.item),
+          for (final ch in chapters)
+            Padding(
+              padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+              child: VisionCard(
+                onTap: () {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => SciencePracticeSetListScreen(
+                        classNumber: selectedClass,
+                        chapterNumber: ch['chapterNumber'] as int,
+                        chapterName: ch['name'] as String,
+                      ),
+                    ),
+                  );
+                },
+                child: Row(
+                  children: [
+                    Container(
+                      width: 44,
+                      height: 44,
+                      decoration: BoxDecoration(
+                        color: VisionColors.emeraldGreen.withValues(
+                          alpha: 0.12,
+                        ),
+                        borderRadius: BorderRadius.circular(12),
+                      ),
+                      child: Center(
+                        child: Text(
+                          '${ch['chapterNumber']}',
+                          style: const TextStyle(
+                            color: VisionColors.emeraldGreen,
+                            fontWeight: FontWeight.bold,
+                            fontSize: 16,
+                          ),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(width: VisionSpacing.item),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            ch['name'] as String,
+                            style: Theme.of(context).textTheme.titleMedium
+                                ?.copyWith(fontWeight: FontWeight.bold),
+                          ),
+                          const SizedBox(height: 2),
+                          Text(
+                            (ch['questionCount'] as int) == 0
+                                ? 'Questions coming soon'
+                                : "${ch['questionCount']} MCQs",
+                            style: Theme.of(context).textTheme.bodySmall
+                                ?.copyWith(
+                              color: VisionColors.secondaryText,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    const Icon(
+                      Icons.chevron_right,
+                      color: VisionColors.secondaryText,
+                    ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
 }
 
 class SciencePracticeSetListScreen extends StatelessWidget {
@@ -196,26 +189,23 @@ class SciencePracticeInterfaceScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return RegisteredClassGuard(
-      requiredClass: classNumber,
-      child: MCQPracticePage(
-        subject: 'Science (विज्ञान)',
-        chapter: chapterName,
-        classNumber: classNumber,
-        setNumber: setNumber,
-        questions: questions
-            .map(
-              (q) => MCQQuestion(
-                id: q.id,
-                question: q.question,
-                options: q.options,
-                correctIndex: q.correctIndex,
-                explanation: q.explanation,
-              ),
-            )
-            .toList(),
-        onFinish: (_) => Navigator.pop(context),
-      ),
+    return MCQPracticePage(
+      subject: 'Science (विज्ञान)',
+      chapter: chapterName,
+      classNumber: classNumber,
+      setNumber: setNumber,
+      questions: questions
+          .map(
+            (q) => MCQQuestion(
+              id: q.id,
+              question: q.question,
+              options: q.options,
+              correctIndex: q.correctIndex,
+              explanation: q.explanation,
+            ),
+          )
+          .toList(),
+      onFinish: (_) => Navigator.pop(context),
     );
   }
 }

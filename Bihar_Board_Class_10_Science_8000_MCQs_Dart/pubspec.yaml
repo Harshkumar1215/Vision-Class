@@ -1,6 +1,0 @@
-name: bihar_science_question_bank
-description: Hindi Class 10 BSEB science practice MCQs.
-version: 1.0.0
-publish_to: none
-environment:
-  sdk: '>=3.0.0 <4.0.0'
