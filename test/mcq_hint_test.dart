@@ -89,6 +89,22 @@ void main() {
     );
     await _waitForLocalState(tester);
 
+    expect(find.byKey(const ValueKey('mcq-hint-banner')), findsOneWidget);
+    expect(find.text('Watch Ad to Unlock'), findsNothing);
+    expect(
+      tester.widget<Text>(find.text('50:50 Hint')).style?.fontSize,
+      16,
+    );
+    final hintContainer = tester.widget<AnimatedContainer>(
+      find
+          .ancestor(
+            of: find.byKey(const ValueKey('fifty-fifty-hint')),
+            matching: find.byType(AnimatedContainer),
+          )
+          .first,
+    );
+    expect(hintContainer.height, 58);
+
     expect(
       tester
           .widget<InkWell>(find.byKey(const ValueKey('fifty-fifty-hint')))
