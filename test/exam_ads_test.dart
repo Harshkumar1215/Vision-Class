@@ -19,10 +19,22 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    expect(find.byKey(const ValueKey('exam-five-items-banner-1')), findsOneWidget);
-    expect(find.byKey(const ValueKey('exam-five-items-banner-2')), findsOneWidget);
-    expect(find.byKey(const ValueKey('exam-five-items-banner-3')), findsNothing);
-    expect(find.byKey(const ValueKey('exam-five-items-native')), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('exam-five-items-banner-1')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-five-items-banner-2')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-five-items-banner-3')),
+      findsNothing,
+    );
+    expect(
+      find.byKey(const ValueKey('exam-five-items-native')),
+      findsOneWidget,
+    );
 
     await tester.pumpWidget(
       MaterialApp(
@@ -37,7 +49,10 @@ void main() {
     await tester.pumpAndSettle();
 
     for (var index = 1; index <= 3; index++) {
-      expect(find.byKey(ValueKey('exam-six-items-banner-$index')), findsOneWidget);
+      expect(
+        find.byKey(ValueKey('exam-six-items-banner-$index')),
+        findsOneWidget,
+      );
     }
     expect(find.byKey(const ValueKey('exam-six-items-native')), findsOneWidget);
   });

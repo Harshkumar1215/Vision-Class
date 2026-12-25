@@ -39,9 +39,7 @@ class ExamAdSection extends StatelessWidget {
           InlineBannerAd(
             key: ValueKey('exam-$sectionId-banner-${nextBanner + 1}'),
             adUnitId: AdMobConfiguration.activeExamSectionBannerAdUnitId,
-            margin: const EdgeInsets.symmetric(
-              vertical: VisionSpacing.section,
-            ),
+            margin: const EdgeInsets.symmetric(vertical: VisionSpacing.section),
           ),
         );
         nextBanner++;
@@ -52,7 +50,9 @@ class ExamAdSection extends StatelessWidget {
     sectionChildren.addAll(footer);
     sectionChildren.add(
       InlineBannerAd(
-        key: ValueKey('exam-$sectionId-banner-${middleBannerPositions.length + 1}'),
+        key: ValueKey(
+          'exam-$sectionId-banner-${middleBannerPositions.length + 1}',
+        ),
         adUnitId: AdMobConfiguration.activeExamSectionBannerAdUnitId,
         margin: const EdgeInsets.symmetric(vertical: VisionSpacing.section),
       ),
