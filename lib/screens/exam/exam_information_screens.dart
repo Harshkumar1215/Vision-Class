@@ -426,36 +426,39 @@ class McqPatternScreen extends StatelessWidget {
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(title: const Text('MCQ पैटर्न')),
     body: VisionScreenBody(
-      children: const [
-        VisionPremiumBanner(
+      children: [
+        const VisionPremiumBanner(
           title: 'वस्तुनिष्ठ प्रश्न',
           description: 'प्रत्येक प्रश्न के चार विकल्प और एक सही उत्तर',
           icon: Icons.quiz_outlined,
         ),
-        SizedBox(height: VisionSpacing.section),
-        VisionSectionTitle('MCQ की सामान्य जानकारी'),
-        SizedBox(height: VisionSpacing.item),
-        VisionCard(
-          child: ListTile(
-            title: Text('100 अंक का प्रश्नपत्र'),
-            subtitle: Text('100 MCQ • 50 प्रश्न हल करें • 50 अंक'),
-          ),
-        ),
-        SizedBox(height: 10),
-        VisionCard(
-          child: ListTile(
-            title: Text('80 अंक का प्रश्नपत्र'),
-            subtitle: Text('80 MCQ • 40 प्रश्न हल करें • 40 अंक'),
-          ),
-        ),
-        SizedBox(height: 10),
-        VisionCard(
-          child: ListTile(
-            title: Text('उदाहरण'),
-            subtitle: Text(
-              '12 और 18 का महत्तम समापवर्तक (HCF) क्या है?\nA. 2  B. 3  C. 6  D. 9',
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('MCQ की सामान्य जानकारी'),
+        const SizedBox(height: VisionSpacing.item),
+        const ExamAdSection(
+          sectionId: 'mcq-pattern',
+          children: [
+            VisionCard(
+              child: ListTile(
+                title: Text('100 अंक का प्रश्नपत्र'),
+                subtitle: Text('100 MCQ • 50 प्रश्न हल करें • 50 अंक'),
+              ),
             ),
-          ),
+            VisionCard(
+              child: ListTile(
+                title: Text('80 अंक का प्रश्नपत्र'),
+                subtitle: Text('80 MCQ • 40 प्रश्न हल करें • 40 अंक'),
+              ),
+            ),
+            VisionCard(
+              child: ListTile(
+                title: Text('उदाहरण'),
+                subtitle: Text(
+                  '12 और 18 का महत्तम समापवर्तक (HCF) क्या है?\nA. 2  B. 3  C. 6  D. 9',
+                ),
+              ),
+            ),
+          ],
         ),
       ],
     ),
