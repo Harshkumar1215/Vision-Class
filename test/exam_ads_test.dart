@@ -116,9 +116,7 @@ void main() {
       findsOneWidget,
     );
     expect(
-      find.byKey(
-        const ValueKey('exam-info-Frequently asked questions-native'),
-      ),
+      find.byKey(const ValueKey('exam-info-Frequently asked questions-native')),
       findsOneWidget,
     );
   });
