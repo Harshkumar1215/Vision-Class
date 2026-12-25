@@ -407,6 +407,99 @@ class _StudentHomePageState extends State<StudentHomePage> {
   // SUBJECT HEADING
   // ===================================================
 
+  Widget _buildMotivationalQuote() {
+    return _GlassContainer(
+      isDark: isDark,
+      radius: 18,
+      padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
+      child: Column(
+        children: [
+          SizedBox(
+            height: 96,
+            child: PageView.builder(
+              controller: _quoteController,
+              onPageChanged: (index) => setState(() => _quoteIndex = index),
+              itemCount: _quotes.length,
+              itemBuilder: (context, index) {
+                final quote = _quotes[index];
+                return Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Row(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Icon(
+                          Icons.format_quote_rounded,
+                          size: 22,
+                          color: isDark
+                              ? GlassColors.gold
+                              : GlassColors.royalBlue,
+                        ),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(
+                            quote.$1,
+                            maxLines: 3,
+                            overflow: TextOverflow.ellipsis,
+                            style: TextStyle(
+                              height: 1.25,
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: isDark
+                                  ? Colors.white
+                                  : GlassColors.navy,
+                            ),
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 6),
+                    Align(
+                      alignment: Alignment.centerRight,
+                      child: Text(
+                        '— ${quote.$2}',
+                        textAlign: TextAlign.right,
+                        style: TextStyle(
+                          fontSize: 10,
+                          fontWeight: FontWeight.w600,
+                          color: isDark
+                              ? GlassColors.darkText
+                              : GlassColors.lightText,
+                        ),
+                      ),
+                    ),
+                  ],
+                );
+              },
+            ),
+          ),
+          const SizedBox(height: 4),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: List.generate(
+              _quotes.length,
+              (index) => AnimatedContainer(
+                duration: const Duration(milliseconds: 180),
+                margin: const EdgeInsets.symmetric(horizontal: 2),
+                width: _quoteIndex == index ? 12 : 5,
+                height: 5,
+                decoration: BoxDecoration(
+                  color: _quoteIndex == index
+                      ? (isDark ? GlassColors.gold : GlassColors.royalBlue)
+                      : (isDark
+                            ? GlassColors.darkText
+                            : GlassColors.lightText.withOpacity(0.35)),
+                  borderRadius: BorderRadius.circular(999),
+                ),
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   Widget _buildQuickActions(BuildContext context) {
     final actions = [
       (
