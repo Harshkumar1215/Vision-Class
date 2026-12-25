@@ -590,9 +590,7 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                 ),
                 const SizedBox(height: 12),
                 InlineBannerAd(
-                  key: ValueKey(
-                    'mistake-review-banner-${question.questionId}',
-                  ),
+                  key: ValueKey('mistake-review-banner-${question.questionId}'),
                   adUnitId:
                       AdMobConfiguration.activeMistakeReviewBannerAdUnitId,
                 ),
