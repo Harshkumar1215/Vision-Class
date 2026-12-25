@@ -22,6 +22,8 @@ class AdMobConfiguration {
   static const mcqHintBannerAdUnitId = 'ca-app-pub-6684577535342922/9223937529';
   static const resultInterstitialAdUnitId =
       'ca-app-pub-6684577535342922/5305387162';
+  static const mistakeReviewBannerAdUnitId =
+      'ca-app-pub-6684577535342922/3056141113';
   static const examSectionBannerAdUnitId =
       'ca-app-pub-6684577535342922/1841105678';
   static const examSectionNativeAdUnitId =
@@ -51,6 +53,8 @@ class AdMobConfiguration {
   static String get activeResultInterstitialAdUnitId => kReleaseMode
       ? resultInterstitialAdUnitId
       : testResultInterstitialAdUnitId;
+  static String get activeMistakeReviewBannerAdUnitId =>
+      kReleaseMode ? mistakeReviewBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeExamSectionBannerAdUnitId =>
       kReleaseMode ? examSectionBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeExamSectionNativeAdUnitId =>

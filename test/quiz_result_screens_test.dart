@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:vision_class/screens/practice/quiz_result_screens.dart';
+import 'package:vision_class/widgets/settings_ad_placements.dart';
 
 void main() {
   test('result calculations separate score and accuracy', () {
@@ -90,12 +91,22 @@ void main() {
     expect(find.text('First explanation.'), findsOneWidget);
     expect(find.text('Unanswered question?'), findsNothing);
     expect(find.textContaining('Question 5'), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('mistake-review-banner-wrong-one')),
+      findsOneWidget,
+    );
+    expect(find.byType(InlineBannerAd), findsOneWidget);
 
     await tester.tap(find.text('Next Mistake'));
     await tester.pumpAndSettle();
     expect(find.text('Second wrong question?'), findsOneWidget);
     expect(find.textContaining('Question 9'), findsOneWidget);
     expect(find.text('Second explanation.'), findsOneWidget);
+    expect(
+      find.byKey(const ValueKey('mistake-review-banner-wrong-two')),
+      findsOneWidget,
+    );
+    expect(find.byType(InlineBannerAd), findsOneWidget);
 
     await tester.tap(find.text('Finish Review'));
     await tester.pumpAndSettle();

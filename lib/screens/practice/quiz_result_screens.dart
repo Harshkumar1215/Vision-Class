@@ -4,6 +4,8 @@ import 'package:material_ui/material_ui.dart';
 
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_spacing.dart';
+import '../../services/rewarded_hint_ad_manager.dart';
+import '../../widgets/settings_ad_placements.dart';
 
 class QuizQuestionResult {
   const QuizQuestionResult({
@@ -585,6 +587,14 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                       ),
                     ],
                   ),
+                ),
+                const SizedBox(height: 12),
+                InlineBannerAd(
+                  key: ValueKey(
+                    'mistake-review-banner-${question.questionId}',
+                  ),
+                  adUnitId:
+                      AdMobConfiguration.activeMistakeReviewBannerAdUnitId,
                 ),
               ],
             ),
