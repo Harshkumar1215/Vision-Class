@@ -144,7 +144,7 @@ class _PracticeNavigationPage extends StatelessWidget {
         for (final curriculum in GrammarCurriculum.values)
           _NavigationCardTile(
             title: curriculum.title,
-            subtitle: 'Shared topics for Classes 8, 9 and 10',
+            subtitle: 'Browse shared grammar topics and practice sets',
             icon: Icons.translate_outlined,
             accentColor: VisionColors.royalBlue,
             onTap: () => Navigator.push(

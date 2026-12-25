@@ -11,5 +11,6 @@ void main() {
 
     expect(find.text('Hindi Grammar'), findsOneWidget);
     expect(find.text('Sanskrit Grammar'), findsOneWidget);
+    expect(find.text('Grammar topics & practice sets'), findsNWidgets(2));
   });
 }

@@ -154,7 +154,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
         children: [
           VisionPremiumBanner(
             title: curriculum.title,
-            description: 'Shared study outline for Classes 8, 9 and 10',
+            description: 'Shared grammar study outline',
             icon: Icons.translate_outlined,
           ),
           const SizedBox(height: 16),

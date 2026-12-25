@@ -240,7 +240,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
     super.initState();
     selectedClass = widget.initialClass;
     _quoteController = PageController();
-    _quoteTimer = Timer.periodic(const Duration(seconds: 2), (_) {
+    _quoteTimer = Timer.periodic(const Duration(seconds: 10), (_) {
       if (!mounted || !_quoteController.hasClients) return;
 
       final nextIndex = (_quoteIndex + 1) % _quotes.length;
