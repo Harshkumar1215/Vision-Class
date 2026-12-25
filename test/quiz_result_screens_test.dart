@@ -76,11 +76,8 @@ void main() {
     );
     await tester.pumpAndSettle();
 
-    await tester.scrollUntilVisible(
-      find.text('Review Your Mistakes (2)'),
-      300,
-      scrollable: find.byType(Scrollable).first,
-    );
+    await tester.ensureVisible(find.text('Review Your Mistakes (2)'));
+    await tester.pumpAndSettle();
     expect(find.text('Review Your Mistakes (2)'), findsOneWidget);
     await tester.tap(find.text('Review Your Mistakes (2)'));
     await tester.pumpAndSettle();

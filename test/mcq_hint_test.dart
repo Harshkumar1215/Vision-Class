@@ -307,7 +307,7 @@ Future<Directory> _configureLocalStorage(WidgetTester tester) async {
 Future<void> _waitForLocalState(WidgetTester tester) async {
   await tester.pump();
   await tester.runAsync(
-    () => Future<void>.delayed(const Duration(milliseconds: 100)),
+    () => Future<void>.delayed(const Duration(milliseconds: 500)),
   );
   await tester.pump();
   await tester.pumpAndSettle();
