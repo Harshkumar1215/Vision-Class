@@ -464,7 +464,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                 color: isDark ? GlassColors.gold : GlassColors.navy,
               ),
             ),
-            const Sized(width: 12),
+            const SizedBox(width: 12),
             Expanded(
               child: Text(
                 'Subjects',
