@@ -75,6 +75,7 @@ class MCQPracticePage extends StatefulWidget {
 
   final Map<String, int> initialAnswers;
   final Set<String> initialBookmarks;
+  final LocalLearningStore? localStore;
 
   final void Function(MCQQuestion question, int selectedIndex, bool isCorrect)?
   onAnswerSelected;
@@ -94,6 +95,7 @@ class MCQPracticePage extends StatefulWidget {
     this.showClassLabel = true,
     this.initialAnswers = const {},
     this.initialBookmarks = const {},
+    this.localStore,
     this.onAnswerSelected,
     this.onBookmarkChanged,
     this.onFinish,
@@ -114,7 +116,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   final Set<String> _skipped = {};
   final Random _random = Random();
   final ScrollController _scrollController = ScrollController();
-  final LocalLearningStore _localStore = LocalLearningStore();
+  late final LocalLearningStore _localStore;
   DateTime _sessionStartedAt = DateTime.now();
   late final Future<void> _restoreFuture;
   bool _quizCompleted = false;
@@ -184,6 +186,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   void initState() {
     super.initState();
 
+    _localStore = widget.localStore ?? LocalLearningStore();
     _answers = {};
 
     for (final question in widget.questions) {
@@ -225,7 +228,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       return;
     }
     if (!mounted) return;
-    print('RESTORE COMPLETE');
     final savedAnswers = saved['answers'] is Map
         ? Map<String, dynamic>.from(saved['answers'] as Map)
         : <String, dynamic>{};
@@ -309,9 +311,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     Map<String, dynamic>? submission,
   }) {
     final save = _pendingSave.then((_) async {
-      print('SAVE WAIT');
       await _restoreFuture;
-      print('SAVE PROCEED');
       final answers = Map<String, int>.of(_answers);
       final skipped = Set<String>.of(_skipped);
       final hintedQuestionIds = Set<String>.of(_hintedQuestionIds);
@@ -334,7 +334,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       );
     });
     _pendingSave = save.catchError((Object error) {
-      print('SAVE ERROR: $error');
       if (mounted) {
         showVisionMessage(
           context,
