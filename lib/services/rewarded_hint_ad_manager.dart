@@ -15,9 +15,8 @@ class AdMobConfiguration {
     'REWARDED_HINT_AD_UNIT_ID',
   );
 
-  static String get activeSettingsBannerAdUnitId => kReleaseMode
-      ? settingsBannerAdUnitId
-      : testSettingsBannerAdUnitId;
+  static String get activeSettingsBannerAdUnitId =>
+      kReleaseMode ? settingsBannerAdUnitId : testSettingsBannerAdUnitId;
 
   static String? get rewardedHintAdUnitId {
     if (!kReleaseMode) return testRewardedAdUnitId;
