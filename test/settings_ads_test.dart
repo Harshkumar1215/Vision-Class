@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:vision_class/navigation/student_navigation_shell.dart';
 import 'package:vision_class/screens/settings_screen.dart';
 
@@ -7,6 +8,7 @@ void main() {
   testWidgets(
     'Settings tab places banners and native ad below its settings card',
     (tester) async {
+      SharedPreferences.setMockInitialValues({});
       tester.view.physicalSize = const Size(900, 1400);
       tester.view.devicePixelRatio = 1;
       addTearDown(tester.view.resetPhysicalSize);
@@ -43,17 +45,37 @@ void main() {
         tester.getTopLeft(bannerBottom).dy,
         greaterThan(tester.getTopLeft(nativeAd).dy),
       );
+
+      await tester.tap(applicationSettings);
+      await tester.pumpAndSettle();
+      expect(find.byKey(const ValueKey('application-settings-banner-top')), findsOneWidget);
+      expect(find.byKey(const ValueKey('application-settings-native-ad')), findsOneWidget);
+      expect(find.byKey(const ValueKey('application-settings-banner-bottom')), findsOneWidget);
+      expect(bannerTop, findsNothing);
+      expect(nativeAd, findsNothing);
+      expect(bannerBottom, findsNothing);
     },
   );
 
-  testWidgets('Application Settings page does not contain these ads', (
+  testWidgets('Application Settings page has two banners and one native ad', (
     tester,
   ) async {
+    SharedPreferences.setMockInitialValues({});
     await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
     await tester.pump();
 
-    expect(find.byKey(const ValueKey('settings-banner-top')), findsNothing);
-    expect(find.byKey(const ValueKey('settings-native-ad')), findsNothing);
-    expect(find.byKey(const ValueKey('settings-banner-bottom')), findsNothing);
+    await tester.pumpAndSettle();
+    expect(
+      find.byKey(const ValueKey('application-settings-banner-top')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('application-settings-native-ad')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('application-settings-banner-bottom')),
+      findsOneWidget,
+    );
   });
 }
