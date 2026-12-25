@@ -2,7 +2,6 @@ import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:flutter/foundation.dart';
-import 'package:flutter/services.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 class AdMobConfiguration {
@@ -62,7 +61,7 @@ class AdMobConsentManager {
       _log('Consent initialization failed: $error');
     }
 
-    return _canRequestAdsAndInitializeSdk();
+    return await _canRequestAdsAndInitializeSdk();
   }
 
   Future<FormError?> _requestConsentUpdate() {
