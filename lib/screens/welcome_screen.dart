@@ -36,7 +36,7 @@ class WelcomeScreen extends StatelessWidget {
           ),
           const SizedBox(height: VisionSpacing.tiny),
           Text(
-            'Learn. Practice. Compete. Achieve.',
+            'पढ़ें • अभ्यास करें • सफलता पाएं',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
               color: VisionColors.secondaryText,
               fontWeight: FontWeight.w500,
@@ -46,7 +46,7 @@ class WelcomeScreen extends StatelessWidget {
           const SizedBox(height: VisionSpacing.small),
           const Center(
             child: VisionBadge(
-              label: 'Bihar Board · Class 8th, 9th & 10th',
+              label: 'बिहार बोर्ड · कक्षा 10वीं',
               color: VisionColors.lightBlue,
               textColor: VisionColors.royalBlue,
             ),
@@ -69,7 +69,7 @@ class WelcomeScreen extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Your Future Starts Here',
+                  'आज की मेहनत, कल की सफलता।',
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                     color: VisionColors.white,
                     fontWeight: FontWeight.bold,
@@ -77,7 +77,7 @@ class WelcomeScreen extends StatelessWidget {
                 ),
                 const SizedBox(height: VisionSpacing.small),
                 Text(
-                  'Master your Bihar Board syllabus with chapter-wise MCQs, timed test series, and instant performance analysis.',
+                  'संपूर्ण पाठ्यक्रम के अध्यायवार MCQ अभ्यास, बोर्ड पैटर्न टेस्ट और अपनी प्रगति का विश्लेषण।',
                   style: TextStyle(
                     color: VisionColors.white.withValues(alpha: 0.88),
                     fontSize: 13,
@@ -87,22 +87,26 @@ class WelcomeScreen extends StatelessWidget {
                 const SizedBox(height: VisionSpacing.item),
                 _FeatureRow(
                   icon: Icons.menu_book_outlined,
-                  text: '500+ Chapter-wise MCQs per chapter',
+                  text: 'अध्यायवार अभ्यास और विषयवार प्रश्न',
                 ),
                 _FeatureRow(
                   icon: Icons.check_circle_outline,
-                  text: '100% Inbuilt offline practice mode',
+                  text: 'पूरा अभ्यास इंटरनेट के बिना उपलब्ध',
                 ),
                 _FeatureRow(
                   icon: Icons.insights_outlined,
-                  text: 'Instant score, accuracy & explanation breakdown',
+                  text: 'तुरंत अंक, सटीकता और उत्तर समीक्षा',
                 ),
               ],
             ),
           ),
           const SizedBox(height: VisionSpacing.section),
           ElevatedButton(
-            onPressed: () => Navigator.pushNamed(context, '/class-selection'),
+            onPressed: () => Navigator.pushNamedAndRemoveUntil(
+              context,
+              '/home',
+              (_) => false,
+            ),
             child: const Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

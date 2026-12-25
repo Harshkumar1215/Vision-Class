@@ -9,10 +9,9 @@ import 'screens/profile_screen.dart';
 import 'screens/settings_screen.dart';
 import 'screens/local_learning_records_screen.dart';
 import 'screens/practice/practice_collections_screen.dart';
-import 'connectivity/mandatory_connectivity_gate.dart';
-import 'screens/welcome_screen.dart';
-import 'screens/class_selection_screen.dart';
-import 'screens/student_home_page.dart';
+import 'screens/splash_screen.dart';
+import 'screens/all_subjects_screen.dart';
+import 'navigation/student_navigation_shell.dart';
 
 class VisionClassApp extends StatelessWidget {
   const VisionClassApp({super.key});
@@ -29,9 +28,7 @@ class VisionClassApp extends StatelessWidget {
         themeMode: themeMode,
         builder: (context, child) => ValueListenableBuilder<bool>(
           valueListenable: VisionThemeController.instance.reducedMotion,
-          child: MandatoryConnectivityGate(
-            child: child ?? const SizedBox.shrink(),
-          ),
+          child: child ?? const SizedBox.shrink(),
           builder: (context, reduced, child) {
             final media = MediaQuery.of(context);
             return MediaQuery(
@@ -42,9 +39,21 @@ class VisionClassApp extends StatelessWidget {
             );
           },
         ),
-        home: const WelcomeScreen(),
+        home: const SplashScreen(),
         routes: {
-          '/class-selection': (_) => const ClassSelectionScreen(),
+          '/home': (_) => const StudentNavigationShell(
+            selectedClass: 10,
+            displayName: 'Student',
+          ),
+          '/class-selection': (_) => const StudentNavigationShell(
+            selectedClass: 10,
+            displayName: 'Student',
+          ),
+          '/student/home': (_) => const StudentNavigationShell(
+            selectedClass: 10,
+            displayName: 'Student',
+          ),
+          '/student/subjects': (_) => const AllSubjectsScreen(selectedClass: 10),
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),

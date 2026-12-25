@@ -48,7 +48,7 @@ class StudentHomeScreen extends StatelessWidget {
               builder: (_) => HindiChapterListScreen(selectedClass: classNum),
             ),
           );
-        } else if (subject.id == 'social_science' && classNum < 10) {
+        } else if (subject.id == 'social_science') {
           Navigator.push(
             context,
             MaterialPageRoute(

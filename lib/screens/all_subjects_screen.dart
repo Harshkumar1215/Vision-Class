@@ -69,8 +69,7 @@ class AllSubjectsScreen extends StatelessWidget {
                         ),
                       ),
                     );
-                  } else if (subject.id == 'social_science' &&
-                      selectedClass < 10) {
+                  } else if (subject.id == 'social_science') {
                     Navigator.push(
                       context,
                       MaterialPageRoute(
