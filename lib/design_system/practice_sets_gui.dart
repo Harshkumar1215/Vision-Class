@@ -247,7 +247,7 @@ class _PracticeSetCard extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 color: textColor,
-                                fontSize: 12,
+                                fontSize: 14,
                                 fontWeight: FontWeight.w700,
                               ),
                             ),
@@ -263,7 +263,7 @@ class _PracticeSetCard extends StatelessWidget {
                               maxLines: 1,
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
-                                fontSize: 10,
+                                fontSize: 13,
                                 fontWeight: FontWeight.w600,
                                 color: completed
                                     ? isDark
@@ -287,7 +287,7 @@ class _PracticeSetCard extends StatelessWidget {
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 color: secondaryColor,
-                                fontSize: 10,
+                                fontSize: 13,
                               ),
                             ),
                           ],
@@ -357,7 +357,7 @@ class _PracticeSetCard extends StatelessWidget {
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
                             color: buttonTextColor,
-                            fontSize: 11,
+                            fontSize: 13,
                             fontWeight: FontWeight.w600,
                           ),
                         ),

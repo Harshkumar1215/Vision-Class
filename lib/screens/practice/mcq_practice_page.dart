@@ -808,7 +808,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   Text(
                     _question!.question,
                     style: const TextStyle(
-                      fontSize: 19,
+                      fontSize: 18,
                       height: 1.45,
                       fontWeight: FontWeight.w600,
                     ),
@@ -1047,7 +1047,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           Text(
             _question!.question,
             style: TextStyle(
-              fontSize: 20,
+              fontSize: 18,
               height: 1.55,
               fontWeight: FontWeight.w600,
               color: _textColor,

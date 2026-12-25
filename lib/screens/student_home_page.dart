@@ -403,7 +403,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
               Text(
                 'Bihar Board',
                 style: TextStyle(
-                  fontSize: 14,
+                  fontSize: 15,
                   color: isDark ? GlassColors.darkText : GlassColors.lightText,
                 ),
               ),
@@ -574,7 +574,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontSize: 14,
+                              fontSize: 15,
                               fontWeight: FontWeight.w800,
                               color: isDark ? Colors.white : GlassColors.navy,
                             ),
@@ -585,7 +585,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                             maxLines: 2,
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
-                              fontSize: 11,
+                              fontSize: 13,
                               height: 1.25,
                               color: isDark
                                   ? GlassColors.darkText
@@ -997,7 +997,7 @@ class _VisionBanner extends StatelessWidget {
                           Text(
                             'Learn • Grow • Succeed',
                             style: TextStyle(
-                              fontSize: 14,
+                              fontSize: 16,
                               color: isDark
                                   ? VisionColors.darkSecondaryText
                                   : VisionColors.secondaryText,
@@ -1262,7 +1262,7 @@ class _LiquidSubjectCardState extends State<_LiquidSubjectCard> {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            fontSize: 14,
+                            fontSize: 16,
                             fontWeight: FontWeight.w700,
                             color: isDark ? Colors.white : GlassColors.navy,
                           ),
@@ -1275,7 +1275,7 @@ class _LiquidSubjectCardState extends State<_LiquidSubjectCard> {
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
                           style: TextStyle(
-                            fontSize: 11,
+                            fontSize: 13,
                             fontWeight: FontWeight.w500,
                             color: isDark
                                 ? GlassColors.darkText
