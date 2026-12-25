@@ -45,6 +45,12 @@ void main() {
     );
     await tester.pumpAndSettle();
 
+    expect(
+      tester
+          .getSemantics(find.byKey(const ValueKey('fifty-fifty-hint')))
+          .hasFlag(SemanticsFlag.isEnabled),
+      isTrue,
+    );
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 350));
