@@ -270,7 +270,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
                             _buildWelcomeSection(),
 
-                            const SizedBox(height: 18),
+                            const SizedBox(height: 10),
 
                             // EDUCATIONAL BANNER
                             _VisionBanner(
@@ -278,14 +278,11 @@ class _StudentHomePageState extends State<StudentHomePage> {
                               selectedClass: selectedClass,
                             ),
 
-                            const SizedBox(height: 22),
+                            const SizedBox(height: 12),
 
                             _buildQuickActions(context),
 
-                            const SizedBox(height: 24),
-
-                            // BRAND FOOTER
-                            _BrandFooter(isDark: isDark),
+                            const SizedBox(height: 8),
                           ],
                         ),
                       ),
@@ -386,7 +383,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
             crossAxisCount: twoLine ? 2 : 3,
             mainAxisSpacing: 10,
             crossAxisSpacing: 10,
-            mainAxisExtent: twoLine ? 118 : 92,
+            mainAxisExtent: twoLine ? 94 : 82,
           ),
           itemBuilder: (context, index) {
             final action = actions[index];
@@ -745,7 +742,7 @@ class _VisionBanner extends StatelessWidget {
       child: ClipRRect(
         borderRadius: BorderRadius.circular(22),
         child: Container(
-          constraints: const BoxConstraints(minHeight: 142),
+          constraints: const BoxConstraints(minHeight: 118),
           decoration: const BoxDecoration(
             gradient: LinearGradient(
               begin: Alignment.topLeft,
@@ -792,7 +789,7 @@ class _VisionBanner extends StatelessWidget {
 
               // BANNER CONTENT
               Padding(
-                padding: const EdgeInsets.all(16),
+                padding: const EdgeInsets.fromLTRB(14, 10, 14, 10),
                 child: Row(
                   children: [
                     Expanded(
