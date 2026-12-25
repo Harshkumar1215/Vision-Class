@@ -202,6 +202,7 @@ class ExamDashboardScreen extends StatelessWidget {
 
             final children = <Widget>[];
             for (var start = 0; start < items.length; start += 3) {
+              final groupStart = start;
               final end = start + 3 < items.length
                   ? start + 3
                   : items.length;
@@ -217,7 +218,8 @@ class ExamDashboardScreen extends StatelessWidget {
                         crossAxisSpacing: 10,
                         mainAxisExtent: 118,
                       ),
-                  itemBuilder: (context, index) => buildCard(start + index),
+                  itemBuilder: (context, index) =>
+                      buildCard(groupStart + index),
                 ),
               );
               if (end < items.length) {
