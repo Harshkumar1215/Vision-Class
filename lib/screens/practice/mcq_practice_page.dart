@@ -140,9 +140,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   bool get _answered => _selectedIndex != null;
 
-  bool get _isCorrect =>
-      _question != null && _selectedIndex == _question!.correctIndex;
-
   bool get _isBookmarked =>
       _question != null && _bookmarks.contains(_question!.id);
 
@@ -454,8 +451,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     if (question == null) return const SizedBox.shrink();
 
     final eliminated = _eliminatedOptions.contains(index);
-    final correct = _answered && index == question.correctIndex;
-    final wrong = _answered && _selectedIndex == index && !correct;
+    final selected = _selectedIndex == index;
     final disabledBackground = _dark
         ? const Color(0xFF344054)
         : const Color(0xFFE0E4ED);
@@ -474,22 +470,31 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       child: Semantics(
         key: ValueKey(optionKey),
         button: true,
-        enabled: !_answered && !eliminated,
-        selected: _selectedIndex == index,
+        enabled: !_quizCompleted && !eliminated,
+        selected: selected,
         child: AnimatedOpacity(
           opacity: eliminated ? 0.62 : 1,
           duration: const Duration(milliseconds: 300),
           child: Card(
             color: eliminated
                 ? disabledBackground
-                : correct
-                ? (_dark ? MCQColors.darkCorrect : MCQColors.lightCorrect)
-                : wrong
-                ? (_dark ? MCQColors.darkWrong : MCQColors.lightWrong)
+                : selected
+                ? const Color(0xFFDCE6FF)
                 : null,
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(12),
+              side: BorderSide(
+                color: eliminated
+                    ? disabledLetter
+                    : selected
+                    ? const Color(0xFF3459CE)
+                    : Colors.transparent,
+              ),
+            ),
             child: ListTile(
               minTileHeight: 64,
-              onTap: _answered || eliminated
+              selected: selected,
+              onTap: _quizCompleted || eliminated
                   ? null
                   : () => _selectAnswer(index),
               leading: CircleAvatar(
@@ -503,10 +508,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               ),
               trailing: eliminated
                   ? Icon(Icons.cancel_outlined, color: disabledText)
-                  : correct
-                  ? const Icon(Icons.check_circle, color: MCQColors.green)
-                  : wrong
-                  ? const Icon(Icons.cancel, color: MCQColors.red)
+                  : selected
+                  ? const Icon(
+                      Icons.radio_button_checked,
+                      color: Color(0xFF3459CE),
+                    )
                   : const Icon(Icons.radio_button_unchecked),
             ),
           ),
@@ -653,18 +659,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           ),
           const SizedBox(height: 14),
           ...List.generate(_question!.options.length, _buildAnswerOption),
-          if (_answered) ...[
-            const SizedBox(height: 6),
-            Card(
-              child: Padding(
-                padding: const EdgeInsets.all(16),
-                child: Text(
-                  'Explanation\n${_question!.explanation}',
-                  style: const TextStyle(height: 1.45),
-                ),
-              ),
-            ),
-          ],
         ],
       ),
       bottomNavigationBar: SafeArea(
