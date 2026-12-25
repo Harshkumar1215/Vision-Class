@@ -522,7 +522,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
             crossAxisCount: twoLine ? 2 : 3,
             mainAxisSpacing: 10,
             crossAxisSpacing: 10,
-            mainAxisExtent: twoLine ? 118 : 92,
+            mainAxisExtent: twoLine ? 106 : 88,
           ),
           itemBuilder: (context, index) {
             final action = actions[index];
