@@ -224,6 +224,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       return;
     }
     if (!mounted) return;
+    print('RESTORE COMPLETE');
     final savedAnswers = saved['answers'] is Map
         ? Map<String, dynamic>.from(saved['answers'] as Map)
         : <String, dynamic>{};
@@ -307,7 +308,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     Map<String, dynamic>? submission,
   }) {
     final save = _pendingSave.then((_) async {
+      print('SAVE WAIT');
       await _restoreFuture;
+      print('SAVE PROCEED');
       final answers = Map<String, int>.of(_answers);
       final skipped = Set<String>.of(_skipped);
       final hintedQuestionIds = Set<String>.of(_hintedQuestionIds);
@@ -330,6 +333,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       );
     });
     _pendingSave = save.catchError((Object error) {
+      print('SAVE ERROR: $error');
       if (mounted) {
         showVisionMessage(
           context,
