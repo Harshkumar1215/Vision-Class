@@ -471,9 +471,18 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   }
 
   Future<void> _requestHint() async {
-    if (!_canUseHint || _hintAdRequestActive) return;
+    if (!_canUseHint ||
+        !_rewardedHintAds.isConfigured ||
+        _hintAdRequestActive) {
+      return;
+    }
     await _restoreFuture;
-    if (!mounted || !_canUseHint || _hintAdRequestActive) return;
+    if (!mounted ||
+        !_canUseHint ||
+        !_rewardedHintAds.isConfigured ||
+        _hintAdRequestActive) {
+      return;
+    }
 
     final question = _question;
     if (question == null) return;
@@ -819,7 +828,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               _FiftyFiftyHintButton(
                 isHindi: Localizations.localeOf(context).languageCode == 'hi',
                 used: _hintUsed,
-                enabled: _canUseHint,
+                enabled: _canUseHint && _rewardedHintAds.isConfigured,
                 loading: _hintAdRequestActive,
                 glowing: _hintJustUnlocked,
                 onPressed: _requestHint,

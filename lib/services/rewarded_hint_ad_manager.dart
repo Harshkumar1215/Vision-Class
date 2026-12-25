@@ -152,6 +152,8 @@ enum RewardedHintAdOutcome {
 }
 
 abstract interface class RewardedHintAdGateway {
+  bool get isConfigured;
+
   Future<void> preload();
 
   Future<RewardedHintAdOutcome> showRewardedAd({
@@ -219,6 +221,8 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
   bool _isShowing = false;
 
   RewardedHintAdState get state => _state;
+  @override
+  bool get isConfigured => AdMobConfiguration.rewardedHintAdUnitId != null;
 
   @override
   Future<void> preload() async {
