@@ -7,7 +7,9 @@ import '../../services/rewarded_hint_ad_manager.dart';
 import '../../widgets/settings_ad_placements.dart';
 
 class ExamDashboardScreen extends StatelessWidget {
-  const ExamDashboardScreen({super.key});
+  const ExamDashboardScreen({super.key, this.isSelected = true});
+
+  final bool isSelected;
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -191,7 +193,9 @@ class ExamDashboardScreen extends StatelessWidget {
               final children = <Widget>[];
               for (var index = 0; index < items.length; index++) {
                 children.add(buildCard(index));
-                if ((index + 1) % 3 == 0 && index + 1 < items.length) {
+                if (isSelected &&
+                    (index + 1) % 3 == 0 &&
+                    index + 1 < items.length) {
                   children.add(buildBanner((index + 1) ~/ 3 - 1));
                 }
               }
@@ -222,7 +226,7 @@ class ExamDashboardScreen extends StatelessWidget {
                       buildCard(groupStart + index),
                 ),
               );
-              if (end < items.length) {
+              if (isSelected && end < items.length) {
                 children.add(buildBanner(end ~/ 3 - 1));
               }
             }
