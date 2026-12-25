@@ -8,7 +8,16 @@ class WelcomeScreen extends StatelessWidget {
   const WelcomeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final textColor = dark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
+    final secondaryText = dark
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
+
+    return Scaffold(
     body: SafeArea(
       child: ListView(
         padding: const EdgeInsets.all(VisionSpacing.screen),
@@ -21,7 +30,7 @@ class WelcomeScreen extends StatelessWidget {
               errorBuilder: (context, error, stackTrace) => const Icon(
                 Icons.school_outlined,
                 size: 80,
-                color: VisionColors.royalBlue,
+                color: dark ? VisionColors.darkPrimary : VisionColors.oceanBlue,
               ),
             ),
           ),
@@ -30,7 +39,7 @@ class WelcomeScreen extends StatelessWidget {
             'Vision Class',
             style: Theme.of(context).textTheme.headlineMedium?.copyWith(
               fontWeight: FontWeight.bold,
-              color: VisionColors.royalBlue,
+              color: dark ? VisionColors.darkPrimary : VisionColors.oceanBlue,
             ),
             textAlign: TextAlign.center,
           ),
@@ -38,7 +47,7 @@ class WelcomeScreen extends StatelessWidget {
           Text(
             'पढ़ें • अभ्यास करें • सफलता पाएं',
             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-              color: VisionColors.secondaryText,
+              color: secondaryText,
               fontWeight: FontWeight.w500,
             ),
             textAlign: TextAlign.center,
@@ -47,21 +56,37 @@ class WelcomeScreen extends StatelessWidget {
           const Center(
             child: VisionBadge(
               label: 'बिहार बोर्ड · कक्षा 10वीं',
-              color: VisionColors.lightBlue,
-              textColor: VisionColors.royalBlue,
+              color: dark
+                  ? VisionColors.darkSelectedOption
+                  : VisionColors.softBlue,
+              textColor: dark
+                  ? VisionColors.darkPrimaryText
+                  : VisionColors.oceanBlue,
             ),
           ),
           const SizedBox(height: VisionSpacing.section),
           Container(
             padding: const EdgeInsets.all(VisionSpacing.card),
             decoration: BoxDecoration(
-              gradient: VisionColors.premiumGradient,
+              gradient: dark
+                  ? const LinearGradient(
+                      colors: [
+                        VisionColors.darkSecondarySurface,
+                        VisionColors.darkCard,
+                      ],
+                    )
+                  : VisionColors.premiumGradient,
               borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
+              border: Border.all(
+                color: dark
+                    ? VisionColors.darkBorder
+                    : VisionColors.cardBorder,
+              ),
               boxShadow: [
                 BoxShadow(
-                  color: VisionColors.deepNavy.withValues(alpha: 0.15),
-                  blurRadius: 16,
-                  offset: const Offset(0, 6),
+                  color: VisionColors.primaryText.withValues(alpha: 0.04),
+                  blurRadius: 8,
+                  offset: const Offset(0, 2),
                 ),
               ],
             ),
@@ -71,7 +96,7 @@ class WelcomeScreen extends StatelessWidget {
                 Text(
                   'आज की मेहनत, कल की सफलता।',
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
-                    color: VisionColors.white,
+                    color: textColor,
                     fontWeight: FontWeight.bold,
                   ),
                 ),
@@ -79,8 +104,8 @@ class WelcomeScreen extends StatelessWidget {
                 Text(
                   'संपूर्ण पाठ्यक्रम के अध्यायवार MCQ अभ्यास, बोर्ड पैटर्न टेस्ट और अपनी प्रगति का विश्लेषण।',
                   style: TextStyle(
-                    color: VisionColors.white.withValues(alpha: 0.88),
-                    fontSize: 13,
+                    color: secondaryText,
+                    fontSize: 14,
                     height: 1.4,
                   ),
                 ),
@@ -123,6 +148,7 @@ class WelcomeScreen extends StatelessWidget {
       ),
     ),
   );
+  }
 }
 
 class _FeatureRow extends StatelessWidget {
@@ -135,12 +161,12 @@ class _FeatureRow extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: 6),
     child: Row(
       children: [
-        Icon(icon, size: 16, color: VisionColors.goldenYellow),
+        Icon(icon, size: 18, color: VisionColors.warmGold),
         const SizedBox(width: 8),
         Expanded(
           child: Text(
             text,
-            style: const TextStyle(color: VisionColors.white, fontSize: 12),
+            style: Theme.of(context).textTheme.bodyMedium,
           ),
         ),
       ],
