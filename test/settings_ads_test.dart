@@ -17,8 +17,8 @@ void main() {
       addTearDown(tester.view.resetDevicePixelRatio);
 
       await tester.pumpWidget(
-        const MaterialApp(
-          home: StudentNavigationShell(
+        MaterialApp(
+          home: const StudentNavigationShell(
             selectedClass: 10,
             displayName: 'Student',
             initialIndex: 3,
