@@ -3,6 +3,14 @@ import 'package:material_ui/material_ui.dart';
 import 'package:vision_class/screens/exam/exam_information_screens.dart';
 
 void main() {
+  testWidgets('inactive Exam screen does not mount banner ads', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: ExamDashboardScreen(isSelected: false)),
+    );
+
+    expect(find.byKey(const ValueKey('exam-banner-0')), findsNothing);
+  });
+
   testWidgets('Exam screen shows five banner placements after each 3 cards', (
     tester,
   ) async {
