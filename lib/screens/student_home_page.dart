@@ -3,6 +3,7 @@ import 'dart:ui';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../design_system/vision_colors.dart';
 import '../design_system/vision_feedback.dart';
 
 import 'math_chapter_list_screen.dart';
@@ -13,19 +14,19 @@ import 'science_chapter_list_screen.dart';
 // =====================================================
 
 class GlassColors {
-  static const navy = Color(0xFF00264D);
-  static const gold = Color(0xFFFFCA08);
-  static const red = Color(0xFFE60000);
-  static const blue = Color(0xFF0074C8);
+  static const navy = VisionColors.primaryText;
+  static const gold = VisionColors.warmGold;
+  static const red = VisionColors.error;
+  static const blue = VisionColors.oceanBlue;
 
-  static const lightBackground = Color(0xFFE8EFF8);
-  static const lightGlass = Color(0xFFF8FBFF);
+  static const lightBackground = VisionColors.appBackground;
+  static const lightGlass = VisionColors.cardBackground;
 
-  static const darkBackground = Color(0xFF071B30);
-  static const darkGlass = Color(0xFF142F48);
+  static const darkBackground = VisionColors.darkBackground;
+  static const darkGlass = VisionColors.darkCard;
 
-  static const lightText = Color(0xFF64748B);
-  static const darkText = Color(0xFFA9C3DE);
+  static const lightText = VisionColors.secondaryText;
+  static const darkText = VisionColors.darkSecondaryText;
 }
 
 // =====================================================
@@ -62,9 +63,9 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'Mathematics',
     hindiName: 'गणित',
     icon: Icons.calculate_rounded,
-    color: Color(0xFF006AC3),
-    lightColor: Color(0xFFD4E9FF),
-    gradientColor: Color(0xFF8AC5F5),
+    color: VisionColors.oceanBlue,
+    lightColor: VisionColors.softBlue,
+    gradientColor: Color(0xFFC7DDE8),
   );
 
   final science = const VisionSubject(
@@ -72,9 +73,9 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'Science',
     hindiName: 'विज्ञान',
     icon: Icons.science_rounded,
-    color: Color(0xFF008C65),
-    lightColor: Color(0xFFD8F5EA),
-    gradientColor: Color(0xFF8BD9BE),
+    color: VisionColors.sageGreen,
+    lightColor: VisionColors.softMint,
+    gradientColor: Color(0xFFC3D9CC),
   );
 
   final hindi = const VisionSubject(
@@ -82,9 +83,9 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'Hindi',
     hindiName: 'हिन्दी',
     icon: Icons.translate_rounded,
-    color: Color(0xFFD90000),
-    lightColor: Color(0xFFFFE0E0),
-    gradientColor: Color(0xFFF6AAAA),
+    color: VisionColors.error,
+    lightColor: Color(0xFFF6E7E4),
+    gradientColor: Color(0xFFE8C9C4),
   );
 
   final english = const VisionSubject(
@@ -92,9 +93,9 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'English',
     hindiName: 'अंग्रेज़ी',
     icon: Icons.abc_rounded,
-    color: Color(0xFF5348B5),
-    lightColor: Color(0xFFE7E3FF),
-    gradientColor: Color(0xFFBDB4F4),
+    color: VisionColors.purple,
+    lightColor: VisionColors.softLavender,
+    gradientColor: Color(0xFFD3CEE3),
   );
 
   final sanskrit = const VisionSubject(
@@ -102,9 +103,9 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'Sanskrit',
     hindiName: 'संस्कृत',
     icon: Icons.menu_book_rounded,
-    color: Color(0xFFC46B00),
-    lightColor: Color(0xFFFFE9D2),
-    gradientColor: Color(0xFFF8C58C),
+    color: VisionColors.orange,
+    lightColor: VisionColors.softCream,
+    gradientColor: Color(0xFFEAD5B2),
   );
 
   final history = const VisionSubject(
@@ -112,45 +113,45 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     name: 'History',
     hindiName: 'इतिहास',
     icon: Icons.history_edu_rounded,
-    color: Color(0xFFA67400),
-    lightColor: Color(0xFFFFF0BF),
-    gradientColor: Color(0xFFF5D575),
+    color: Color(0xFF8A6B2C),
+    lightColor: Color(0xFFF5EDCF),
+    gradientColor: Color(0xFFE2D49F),
   );
   final geography = const VisionSubject(
     id: 'geography',
     name: 'Geography',
     hindiName: 'भूगोल',
     icon: Icons.map_outlined,
-    color: Color(0xFF4D8D56),
-    lightColor: Color(0xFFDFF4E2),
-    gradientColor: Color(0xFFA5D6A7),
+    color: VisionColors.success,
+    lightColor: VisionColors.softMint,
+    gradientColor: Color(0xFFC3D9CC),
   );
   final civics = const VisionSubject(
     id: 'civics',
     name: 'Civics',
     hindiName: 'राजनीति विज्ञान',
     icon: Icons.account_balance_outlined,
-    color: Color(0xFF5348B5),
-    lightColor: Color(0xFFE7E3FF),
-    gradientColor: Color(0xFFBDB4F4),
+    color: VisionColors.purple,
+    lightColor: VisionColors.softLavender,
+    gradientColor: Color(0xFFD3CEE3),
   );
   final economics = const VisionSubject(
     id: 'economics',
     name: 'Economics',
     hindiName: 'अर्थशास्त्र',
     icon: Icons.currency_rupee_rounded,
-    color: Color(0xFF008C65),
-    lightColor: Color(0xFFD8F5EA),
-    gradientColor: Color(0xFF8BD9BE),
+    color: VisionColors.sageGreen,
+    lightColor: VisionColors.softMint,
+    gradientColor: Color(0xFFC3D9CC),
   );
   final disaster = const VisionSubject(
     id: 'disaster_management',
     name: 'Disaster Management',
     hindiName: 'आपदा प्रबंधन',
     icon: Icons.warning_amber_rounded,
-    color: Color(0xFFC96A36),
-    lightColor: Color(0xFFFFE7D6),
-    gradientColor: Color(0xFFF1B289),
+    color: VisionColors.error,
+    lightColor: Color(0xFFF6E7E4),
+    gradientColor: Color(0xFFE8C9C4),
   );
 
   return [
