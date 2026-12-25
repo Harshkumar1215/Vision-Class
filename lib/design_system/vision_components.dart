@@ -310,9 +310,7 @@ class VisionStatCard extends StatelessWidget {
           const SizedBox(height: VisionSpacing.tiny),
           Text(
             label,
-            style: Theme.of(context).textTheme.bodySmall?.copyWith(
-              color: VisionColors.secondaryText,
-            ),
+            style: Theme.of(context).textTheme.bodySmall,
             textAlign: TextAlign.center,
           ),
         ],
@@ -374,7 +372,7 @@ class VisionLiveExamBanner extends StatelessWidget {
             color: accent.withValues(alpha: 0.10),
             shape: BoxShape.circle,
           ),
-          child: const Icon(
+          child: Icon(
             Icons.sensors_outlined,
             color: accent,
             size: 28,
@@ -396,7 +394,7 @@ class VisionLiveExamBanner extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 6),
-                  const Text(
+                  Text(
                     'LIVE EXAMINATION',
                     style: TextStyle(
                       color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
@@ -410,7 +408,7 @@ class VisionLiveExamBanner extends StatelessWidget {
               const SizedBox(height: 4),
               Text(
                 title,
-                style: const TextStyle(
+                style: TextStyle(
                   color: foreground,
                   fontWeight: FontWeight.bold,
                   fontSize: 16,
@@ -433,7 +431,7 @@ class VisionLiveExamBanner extends StatelessWidget {
             foregroundColor: dark
                 ? VisionColors.darkBackground
                 : VisionColors.white,
-            minimumSize: const Size(80, 40),
+            minimumSize: const Size(80, VisionSpacing.touchTarget),
             padding: const EdgeInsets.symmetric(horizontal: 16),
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(10),
@@ -483,8 +481,13 @@ class VisionGoalCard extends StatelessWidget {
                 CircularProgressIndicator(
                   value: progress,
                   strokeWidth: 5,
-                  backgroundColor: VisionColors.lightBlue,
-                  color: VisionColors.royalBlue,
+                  backgroundColor:
+                      Theme.of(context).brightness == Brightness.dark
+                      ? VisionColors.darkSecondarySurface
+                      : VisionColors.softBlue,
+                  color: Theme.of(context).brightness == Brightness.dark
+                      ? VisionColors.darkPrimary
+                      : VisionColors.oceanBlue,
                 ),
                 Center(
                   child: Text(

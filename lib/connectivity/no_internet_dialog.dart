@@ -173,7 +173,6 @@ class NoInternetDialog extends StatelessWidget {
             ),
           ),
         ),
-      ),
     );
   }
 
