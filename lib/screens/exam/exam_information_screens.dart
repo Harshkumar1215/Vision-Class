@@ -1060,56 +1060,68 @@ class OtherExamSubjectsScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('अन्य भाषा'),
         const SizedBox(height: VisionSpacing.item),
-        for (final subject in const [
-          'बांग्ला',
-          'मैथिली',
-          'भोजपुरी',
-          'अरबी',
-          'फारसी',
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: ListTile(
-                title: Text(subject),
-                subtitle: const Text(
-                  'पाठ्यक्रम और परीक्षा पैटर्न मूल पुस्तक सत्यापन बाद प्रकाशित करें',
+        ExamAdSection(
+          sectionId: 'other-languages',
+          children: [
+            for (final subject in const [
+              'बांग्ला',
+              'मैथिली',
+              'भोजपुरी',
+              'अरबी',
+              'फारसी',
+            ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    title: Text(subject),
+                    subtitle: const Text(
+                      'पाठ्यक्रम और परीक्षा पैटर्न मूल पुस्तक सत्यापन बाद प्रकाशित करें',
+                    ),
+                  ),
                 ),
               ),
-            ),
-          ),
+          ],
+        ),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('ऐच्छिक विषय'),
         const SizedBox(height: VisionSpacing.item),
-        for (final subject in const [
-          ('114', 'उच्च गणित'),
-          ('115', 'वाणिज्य'),
-          ('116', 'अर्थशास्त्र'),
-          ('117', 'ललित कला'),
-          ('118', 'गृह विज्ञान'),
-          ('119', 'नृत्य'),
-          ('120', 'संगीत'),
-          ('121', 'फारसी'),
-          ('122', 'संस्कृत'),
-          ('123', 'अरबी'),
-          ('124', 'मैथिली'),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: VisionCard(
-              child: ListTile(
-                leading: Text(
-                  subject.$1,
-                  style: const TextStyle(fontWeight: FontWeight.bold),
+        ExamAdSection(
+          sectionId: 'optional-subjects',
+          children: [
+            for (final subject in const [
+              ('114', 'उच्च गणित'),
+              ('115', 'वाणिज्य'),
+              ('116', 'अर्थशास्त्र'),
+              ('117', 'ललित कला'),
+              ('118', 'गृह विज्ञान'),
+              ('119', 'नृत्य'),
+              ('120', 'संगीत'),
+              ('121', 'फारसी'),
+              ('122', 'संस्कृत'),
+              ('123', 'अरबी'),
+              ('124', 'मैथिली'),
+            ])
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    leading: Text(
+                      subject.$1,
+                      style: const TextStyle(fontWeight: FontWeight.bold),
+                    ),
+                    title: Text(subject.$2),
+                  ),
                 ),
-                title: Text(subject.$2),
               ),
+          ],
+          footer: const [
+            SizedBox(height: 8),
+            Text(
+              'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
+              style: TextStyle(color: VisionColors.secondaryText),
             ),
-          ),
-        const SizedBox(height: 8),
-        const Text(
-          'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
-          style: TextStyle(color: VisionColors.secondaryText),
+          ],
         ),
       ],
     ),
