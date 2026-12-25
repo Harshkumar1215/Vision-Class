@@ -8,6 +8,7 @@ import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
 import '../../services/rewarded_hint_ad_manager.dart';
+import '../../widgets/settings_ad_placements.dart';
 import 'quiz_result_screens.dart';
 
 // ============================================================
@@ -827,6 +828,11 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
+              InlineBannerAd(
+                key: const ValueKey('mcq-hint-banner'),
+                adUnitId: AdMobConfiguration.activeMcqHintBannerAdUnitId,
+                margin: const EdgeInsets.only(bottom: 8),
+              ),
               _FiftyFiftyHintButton(
                 isHindi: Localizations.localeOf(context).languageCode == 'hi',
                 used: _hintUsed,
@@ -1898,9 +1904,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
         ? widget.isHindi
               ? 'कृपया प्रतीक्षा करें'
               : 'Please wait'
-        : widget.isHindi
-        ? 'विज्ञापन देखें और 2 गलत विकल्प हटाएं'
-        : 'Watch Ad to Unlock';
+        : null;
     final icon = widget.used
         ? Icons.check_circle_rounded
         : Icons.lightbulb_outline_rounded;
@@ -1996,7 +2000,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
                               color: foreground,
-                              fontSize: 14,
+                              fontSize: 16,
                               fontWeight: FontWeight.w700,
                             ),
                           ),
