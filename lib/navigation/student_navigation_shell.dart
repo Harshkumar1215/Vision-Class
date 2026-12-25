@@ -8,6 +8,7 @@ import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
 import '../screens/exam/exam_information_screens.dart';
+import '../widgets/settings_ad_placements.dart';
 
 class StudentNavigationShell extends StatefulWidget {
   const StudentNavigationShell({
@@ -41,7 +42,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     ),
     AllSubjectsScreen(selectedClass: widget.selectedClass),
     const ExamDashboardScreen(),
-    const _ProfileNavigationPage(),
+    _ProfileNavigationPage(isSelected: _index == 3),
   ];
 
   void _selectTab(String tabId) {
@@ -187,7 +188,9 @@ class _PracticeNavigationPage extends StatelessWidget {
 }
 
 class _ProfileNavigationPage extends StatelessWidget {
-  const _ProfileNavigationPage();
+  const _ProfileNavigationPage({required this.isSelected});
+
+  final bool isSelected;
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -201,6 +204,7 @@ class _ProfileNavigationPage extends StatelessWidget {
           route: '/settings',
           accentColor: VisionColors.purple,
         ),
+        if (isSelected) const SettingsAdPlacements(),
       ],
     ),
   );
