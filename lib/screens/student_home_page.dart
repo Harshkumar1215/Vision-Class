@@ -322,34 +322,6 @@ class _StudentHomePageState extends State<StudentHomePage> {
             ],
           ),
         ),
-
-        const SizedBox(width: 8),
-
-        // REGISTERED CLASS (LOCKED)
-        _GlassContainer(
-          isDark: isDark,
-          radius: 16,
-          padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 2),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Icon(
-                Icons.lock_outline_rounded,
-                size: 16,
-                color: isDark ? GlassColors.gold : GlassColors.navy,
-              ),
-              const SizedBox(width: 7),
-              Text(
-                'Class $selectedClass',
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w700,
-                  color: isDark ? Colors.white : GlassColors.navy,
-                ),
-              ),
-            ],
-          ),
-        ),
       ],
     );
   }
