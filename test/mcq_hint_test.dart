@@ -100,7 +100,7 @@ void main() {
           )
           .first,
     );
-    expect(hintContainer.height, 58);
+    expect(hintContainer.constraints?.maxHeight, 58);
 
     expect(
       tester
