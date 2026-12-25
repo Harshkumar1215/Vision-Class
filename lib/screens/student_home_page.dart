@@ -434,7 +434,6 @@ class _StudentHomePageState extends State<StudentHomePage> {
       },
     );
   }
-
 }
 
 // =====================================================
