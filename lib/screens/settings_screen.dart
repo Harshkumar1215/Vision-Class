@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
-
 import '../design_system/vision_feedback.dart';
 
 import '../design_system/theme_controller.dart';
@@ -349,4 +348,3 @@ class _SettingsScreenState extends State<SettingsScreen> {
     );
   }
 }
-

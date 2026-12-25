@@ -268,9 +268,8 @@ class _AdvertisementLabel extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: VisionSpacing.tiny),
       child: Text(
         'Advertisement',
-        style: Theme.of(context).textTheme.labelSmall?.copyWith(
-          color: Theme.of(context).colorScheme.onSurfaceVariant,
-        ),
+        style: Theme.of(context).textTheme.labelSmall
+            ?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant),
       ),
     ),
   );
