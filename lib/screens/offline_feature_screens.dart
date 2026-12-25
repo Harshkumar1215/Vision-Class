@@ -459,20 +459,30 @@ class _WeeklyTracker extends StatelessWidget {
   final bool isDark;
 
   @override
-  Widget build(BuildContext context) => SingleChildScrollView(
-    scrollDirection: Axis.horizontal,
-    child: Row(
-      children: [
-        for (var index = 0; index < days.length; index++) ...[
-          _TrackerTile(
-            day: days[index],
-            isToday: days[index].date.weekday == todayWeekday,
-            isPast: days[index].date.weekday < todayWeekday,
-            isDark: isDark,
+  Widget build(BuildContext context) => LayoutBuilder(
+    builder: (context, constraints) => SingleChildScrollView(
+      key: const ValueKey('weekly-tracker-scroll'),
+      scrollDirection: Axis.horizontal,
+      child: ConstrainedBox(
+        constraints: BoxConstraints(minWidth: constraints.maxWidth),
+        child: Center(
+          child: Row(
+            key: const ValueKey('weekly-tracker-row'),
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (var index = 0; index < days.length; index++) ...[
+                _TrackerTile(
+                  day: days[index],
+                  isToday: days[index].date.weekday == todayWeekday,
+                  isPast: days[index].date.weekday < todayWeekday,
+                  isDark: isDark,
+                ),
+                if (index < days.length - 1) const SizedBox(width: 5),
+              ],
+            ],
           ),
-          if (index < days.length - 1) const SizedBox(width: 5),
-        ],
-      ],
+        ),
+      ),
     ),
   );
 }

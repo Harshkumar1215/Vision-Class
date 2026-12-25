@@ -6,6 +6,11 @@ void main() {
   testWidgets('daily challenge shows goal and highlights the current weekday', (
     tester,
   ) async {
+    tester.view.physicalSize = const Size(414, 896);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
     await tester.pumpWidget(const MaterialApp(home: DailyChallengeScreen()));
     await tester.pump(const Duration(milliseconds: 900));
 
@@ -19,6 +24,13 @@ void main() {
       find.byKey(ValueKey('challenge-day-${DateTime.now().weekday}')),
       findsOneWidget,
     );
+    final tracker = tester.getRect(
+      find.byKey(const ValueKey('weekly-tracker-scroll')),
+    );
+    final trackerRow = tester.getRect(
+      find.byKey(const ValueKey('weekly-tracker-row')),
+    );
+    expect(trackerRow.center.dx, closeTo(tracker.center.dx, 0.5));
     expect(find.text('पूर्ण'), findsNothing);
     expect(find.text('साप्ताहिक प्रगति'), findsNothing);
     expect(tester.takeException(), isNull);
