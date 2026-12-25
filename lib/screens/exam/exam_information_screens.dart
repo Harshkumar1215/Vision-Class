@@ -18,7 +18,10 @@ class ExamDashboardScreen extends StatelessWidget {
           icon: Icons.assignment_outlined,
         ),
         const SizedBox(height: VisionSpacing.section),
-        for (final item in const [
+        LayoutBuilder(
+          builder: (context, constraints) {
+            final compact = constraints.maxWidth < 420;
+            final items = const [
           (
             'परीक्षा परिचय',
             'बोर्ड और मैट्रिक परीक्षा की जानकारी',
@@ -75,19 +78,96 @@ class ExamDashboardScreen extends StatelessWidget {
             'विद्यार्थियों के प्रश्न और उत्तर',
             Icons.help_outline,
           ),
-        ])
-          Padding(
-            padding: const EdgeInsets.only(bottom: 10),
-            child: VisionCard(
-              onTap: () => Navigator.pushNamed(context, '/exam/${item.$1}'),
-              child: ListTile(
-                leading: Icon(item.$3, color: VisionColors.royalBlue),
-                title: Text(item.$1),
-                subtitle: Text(item.$2),
-                trailing: const Icon(Icons.chevron_right),
+            ];
+            if (compact) {
+              return Column(
+                children: [
+                  for (final item in items)
+                    Padding(
+                      padding: const EdgeInsets.only(bottom: 10),
+                      child: VisionCard(
+                        onTap: () => Navigator.pushNamed(
+                          context,
+                          '/exam/${item.$1}',
+                        ),
+                        child: ListTile(
+                          leading: Icon(
+                            item.$3,
+                            color: VisionColors.royalBlue,
+                          ),
+                          title: Text(
+                            item.$1,
+                            style: const TextStyle(fontWeight: FontWeight.w700),
+                          ),
+                          subtitle: Text(item.$2),
+                          trailing: const Icon(Icons.chevron_right),
+                        ),
+                      ),
+                    ),
+                ],
+              );
+            }
+            return GridView.builder(
+              shrinkWrap: true,
+              physics: const NeverScrollableScrollPhysics(),
+              itemCount: items.length,
+              gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
+                crossAxisCount: 2,
+                mainAxisSpacing: 10,
+                crossAxisSpacing: 10,
+                mainAxisExtent: 118,
               ),
-            ),
-          ),
+              itemBuilder: (context, index) {
+                final item = items[index];
+                return VisionCard(
+                  onTap: () =>
+                      Navigator.pushNamed(context, '/exam/${item.$1}'),
+                  child: Row(
+                    children: [
+                      Container(
+                        width: 44,
+                        height: 44,
+                        decoration: BoxDecoration(
+                          color: VisionColors.lightBlue,
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        child: Icon(
+                          item.$3,
+                          color: VisionColors.royalBlue,
+                        ),
+                      ),
+                      const SizedBox(width: 10),
+                      Expanded(
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              item.$1,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w800,
+                                fontSize: 14,
+                              ),
+                            ),
+                            const SizedBox(height: 4),
+                            Text(
+                              item.$2,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: Theme.of(context).textTheme.bodySmall,
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                  ),
+                );
+              },
+            );
+          },
+        ),
       ],
     ),
   );
