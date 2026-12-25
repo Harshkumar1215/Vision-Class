@@ -43,6 +43,8 @@ class ExamDashboardScreen extends StatelessWidget {
             'पास होने के नियम और कैलकुलेटर',
             Icons.emoji_events_outlined,
           ),
+          ('लघु उत्तरीय प्रश्न', 'संक्षिप्त उत्तर का अंक और संरचना', Icons.short_text),
+          ('दीर्घ उत्तरीय प्रश्न', 'विस्तृत उत्तर का अंक और संरचना', Icons.menu_book_outlined),
           (
             'प्रायोगिक परीक्षा',
             'प्रैक्टिकल और प्रोजेक्ट की जानकारी',

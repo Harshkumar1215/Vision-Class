@@ -73,7 +73,17 @@ class VisionClassApp extends StatelessWidget {
           '/exam/सभी विषय': (_) => const ExamSubjectsScreen(),
           '/exam/सम्पूर्ण पाठ्यक्रम': (_) => const ExamSyllabusScreen(),
           '/exam/परीक्षा पैटर्न': (_) => const ExamPatternScreen(),
-          '/exam/अंक विभाजन': (_) => const ExamPatternScreen(),
+          '/exam/अंक विभाजन': (_) => const ExamInfoScreen(
+            title: 'अध्यायवार एवं विषयवार अंक',
+            items: [
+              ('गणित', 'वस्तुनिष्ठ 50 • लघु 30 • दीर्घ 20'),
+              ('विज्ञान', 'वस्तुनिष्ठ 40 • लघु 24 • दीर्घ 16 • प्रायोगिक 20'),
+              ('सामाजिक विज्ञान', 'वस्तुनिष्ठ 40 • लघु 24 • दीर्घ 16 • प्रोजेक्ट/आंतरिक 20'),
+              ('हिन्दी', 'वस्तुनिष्ठ 50 • विषयनिष्ठ एवं लेखन 50'),
+              ('अंग्रेजी', 'वस्तुनिष्ठ एवं विषयनिष्ठ प्रश्नों का विषयवार अंक विभाजन'),
+              ('संस्कृत', 'वस्तुनिष्ठ एवं विषयनिष्ठ/व्याकरण आधारित अंक विभाजन'),
+            ],
+          ),
           '/exam/MCQ पैटर्न': (_) => const McqPatternScreen(),
           '/exam/OMR शीट': (_) => const OmrPracticeScreen(),
           '/exam/उत्तीर्णता एवं श्रेणी': (_) => const ExamInfoScreen(
