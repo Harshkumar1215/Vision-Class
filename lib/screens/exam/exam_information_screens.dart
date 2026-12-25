@@ -497,6 +497,13 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
         const SizedBox(height: VisionSpacing.section),
         ExamAdSection(
           sectionId: 'omr-practice',
+          footer: const [
+            SizedBox(height: VisionSpacing.item),
+            Text(
+              'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
+              style: TextStyle(color: VisionColors.secondaryText),
+            ),
+          ],
           children: [
             for (var question = 1; question <= 10; question++)
               Padding(
@@ -534,13 +541,6 @@ class _OmrPracticeScreenState extends State<OmrPracticeScreen> {
             OutlinedButton(
               onPressed: () => setState(_answers.clear),
               child: const Text('Reset'),
-            ),
-          ],
-          footer: const [
-            SizedBox(height: VisionSpacing.item),
-            Text(
-              'काला या नीला बॉल पेन उपयोग करें। सही गोला भरें और किसी गोले में व्हाइटनर न लगाएँ।',
-              style: TextStyle(color: VisionColors.secondaryText),
             ),
           ],
         ),
@@ -1009,6 +1009,13 @@ class ModelPaperScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.item),
         ExamAdSection(
           sectionId: 'model-paper',
+          footer: const [
+            SizedBox(height: 8),
+            Text(
+              'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
+              style: TextStyle(color: VisionColors.secondaryText),
+            ),
+          ],
           children: [
             for (final section in const [
               (
@@ -1038,13 +1045,6 @@ class ModelPaperScreen extends StatelessWidget {
                   ),
                 ),
               ),
-          ],
-          footer: const [
-            SizedBox(height: 8),
-            Text(
-              'मॉडल प्रश्नपत्र केवल अभ्यास का स्वरूप दिखाता है। वास्तविक प्रश्न और अंक आधिकारिक प्रश्नपत्र से सत्यापित किए जाने चाहिए।',
-              style: TextStyle(color: VisionColors.secondaryText),
-            ),
           ],
         ),
       ],
@@ -1096,6 +1096,13 @@ class OtherExamSubjectsScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.item),
         ExamAdSection(
           sectionId: 'optional-subjects',
+          footer: const [
+            SizedBox(height: 8),
+            Text(
+              'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
+              style: TextStyle(color: VisionColors.secondaryText),
+            ),
+          ],
           children: [
             for (final subject in const [
               ('114', 'उच्च गणित'),
@@ -1122,13 +1129,6 @@ class OtherExamSubjectsScreen extends StatelessWidget {
                   ),
                 ),
               ),
-          ],
-          footer: const [
-            SizedBox(height: 8),
-            Text(
-              'भाषा और ऐच्छिक विषय विद्यार्थी के पंजीकरण के अनुसार निर्धारित होते हैं। अनुमानित अध्यायों को आधिकारिक पाठ्यक्रम बताकर प्रकाशित न करें।',
-              style: TextStyle(color: VisionColors.secondaryText),
-            ),
           ],
         ),
       ],
