@@ -33,11 +33,15 @@ void main() {
         const [];
     expect(files, isNotEmpty);
     final progress =
-        await tester.runAsync(() => store.loadPractice(10, 'subject|chapter|1')) ??
+        await tester.runAsync(
+          () => store.loadPractice(10, 'subject|chapter|1'),
+        ) ??
         const <String, dynamic>{};
     expect(progress['resumeIndex'], 1);
     expect(progress['hintedQuestionIds'], ['q1']);
-    expect(progress['eliminatedOptionIndices'], {'q1': [1, 3]});
+    expect(progress['eliminatedOptionIndices'], {
+      'q1': [1, 3],
+    });
   });
 
   testWidgets('50:50 removes two wrong options and persists per question', (
@@ -122,9 +126,11 @@ void main() {
     expect(find.text('Hint Used'), findsOneWidget);
     expect(find.text('Explanation one.'), findsNothing);
 
-    final remainingWrong = [1, 2, 3].firstWhere(
-      (index) => !firstEliminated.contains(index),
-    );
+    final remainingWrong = [
+      1,
+      2,
+      3,
+    ].firstWhere((index) => !firstEliminated.contains(index));
     await tester.tap(
       find.byKey(ValueKey('answer-option-hint-q1-$remainingWrong')),
     );
@@ -177,9 +183,7 @@ void main() {
     expect(find.text('Hint Used'), findsOneWidget);
   });
 
-  testWidgets('hint works with an unsubmitted selected answer', (
-    tester,
-  ) async {
+  testWidgets('hint works with an unsubmitted selected answer', (tester) async {
     tester.view.physicalSize = const Size(800, 1200);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.resetPhysicalSize);
@@ -220,7 +224,10 @@ void main() {
       find.byKey(const ValueKey('selected-option-answered-question-1')),
       findsOneWidget,
     );
-    expect(find.text(eliminated.contains(1) ? '0 attempted' : '1 attempted'), findsOneWidget);
+    expect(
+      find.text(eliminated.contains(1) ? '0 attempted' : '1 attempted'),
+      findsOneWidget,
+    );
   });
 
   testWidgets('hint is disabled for unsupported question formats', (
@@ -364,8 +371,10 @@ class _MemoryLearningStore extends LocalLearningStore {
   Set<String> savedBookmarks = {};
 
   @override
-  Future<Map<String, dynamic>> loadPractice(int classNumber, String key) async =>
-      savedPractice;
+  Future<Map<String, dynamic>> loadPractice(
+    int classNumber,
+    String key,
+  ) async => savedPractice;
 
   @override
   Future<Set<String>> loadBookmarks(int classNumber) async => savedBookmarks;
