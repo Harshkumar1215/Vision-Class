@@ -94,18 +94,23 @@ class LocalLearningStore {
     required int correctCount,
     Set<String> hintedQuestionIds = const {},
     Map<String, List<int>> eliminatedOptionIndices = const {},
+    Map<String, dynamic>? submission,
   }) async {
     final progress = await readRecord(classNumber, 'progress');
     final previous = progress[key];
     final best = previous is Map ? previous['bestScore'] : null;
-    progress[key] = {
+    progress[key] = <String, dynamic>{
       'answers': answers,
       'skipped': skipped.toList(),
       'resumeIndex': resumeIndex,
       'completed': completed,
       'hintedQuestionIds': hintedQuestionIds.toList(),
       'eliminatedOptionIndices': eliminatedOptionIndices,
-      'bestScore': best is int && best > correctCount ? best : correctCount,
+      if (completed)
+        'bestScore': best is int && best > correctCount ? best : correctCount
+      else if (best is int)
+        'bestScore': best,
+      if (submission != null) 'submission': submission,
       'updatedAt': DateTime.now().toUtc().toIso8601String(),
     };
     await writeRecord(classNumber, 'progress', progress);
