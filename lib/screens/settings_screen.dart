@@ -194,9 +194,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
               padding: const EdgeInsets.all(VisionSpacing.screen),
               children: [
                 const SizedBox(height: VisionSpacing.section),
-                const _SettingsBannerAd(
-                  key: ValueKey('settings-banner-top'),
-                ),
+                const _SettingsBannerAd(key: ValueKey('settings-banner-top')),
                 const SizedBox(height: VisionSpacing.section),
                 const VisionSectionTitle('Appearance'),
                 const SizedBox(height: VisionSpacing.item),
