@@ -1,7 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
 import 'vision_colors.dart';
-import 'vision_motion.dart';
 import 'vision_spacing.dart';
 import 'vision_typography.dart';
 
@@ -202,14 +201,12 @@ abstract final class VisionTheme {
       splashFactory: InkSparkle.splashFactory,
       visualDensity: VisualDensity.standard,
       materialTapTargetSize: MaterialTapTargetSize.padded,
-      extensions: const <ThemeExtension<dynamic>>[],
       splashColor: primary.withValues(alpha: 0.08),
       highlightColor: primary.withValues(alpha: 0.04),
       hoverColor: primary.withValues(alpha: 0.04),
       focusColor: primary.withValues(alpha: 0.08),
       dividerColor: border,
       applyElevationOverlayColor: dark,
-      animationDuration: VisionMotion.standard,
     );
   }
 }

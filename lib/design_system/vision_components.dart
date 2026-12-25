@@ -56,59 +56,81 @@ class VisionPremiumBanner extends StatelessWidget {
     required this.description,
     this.action,
     this.icon = Icons.school_outlined,
-    this.backgroundGradient = VisionColors.premiumGradient,
-    this.foregroundColor = VisionColors.primaryText,
+    this.backgroundGradient,
+    this.foregroundColor,
   });
 
   final String title;
   final String description;
   final Widget? action;
   final IconData icon;
-  final Gradient backgroundGradient;
-  final Color foregroundColor;
+  final Gradient? backgroundGradient;
+  final Color? foregroundColor;
 
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.all(VisionSpacing.card),
-    decoration: BoxDecoration(
-      gradient: backgroundGradient,
-      borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
-      border: Border.all(
-        color: Theme.of(context).brightness == Brightness.dark
-            ? VisionColors.darkBorder
-            : VisionColors.cardBorder,
-      ),
-    ),
-    child: Row(
-      children: [
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                title,
-                style: Theme.of(context).textTheme.titleLarge
-                    ?.copyWith(color: foregroundColor),
-              ),
-              const SizedBox(height: VisionSpacing.small),
-              Text(
-                description,
-                style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                  color: foregroundColor.withValues(alpha: 0.78),
-                ),
-              ),
-              if (action != null) ...[
-                const SizedBox(height: VisionSpacing.item),
-                action!,
-              ],
-            ],
-          ),
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final foreground =
+        foregroundColor ??
+        (dark ? VisionColors.darkPrimaryText : VisionColors.primaryText);
+    final gradient =
+        backgroundGradient ??
+        (dark
+            ? const LinearGradient(
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+                colors: [
+                  VisionColors.darkSecondarySurface,
+                  VisionColors.darkCard,
+                ],
+              )
+            : VisionColors.premiumGradient);
+
+    return Container(
+      padding: const EdgeInsets.all(VisionSpacing.card),
+      decoration: BoxDecoration(
+        gradient: gradient,
+        borderRadius: BorderRadius.circular(VisionSpacing.bannerRadius),
+        border: Border.all(
+          color: dark ? VisionColors.darkBorder : VisionColors.cardBorder,
         ),
-        const SizedBox(width: VisionSpacing.item),
-        Icon(icon, size: 56, color: VisionColors.sageGreen),
-      ],
-    ),
-  );
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  title,
+                  style: Theme.of(
+                    context,
+                  ).textTheme.titleLarge?.copyWith(color: foreground),
+                ),
+                const SizedBox(height: VisionSpacing.small),
+                Text(
+                  description,
+                  style: Theme.of(context).textTheme.bodyMedium?.copyWith(
+                    color: foreground.withValues(alpha: 0.78),
+                  ),
+                ),
+                if (action != null) ...[
+                  const SizedBox(height: VisionSpacing.item),
+                  action!,
+                ],
+              ],
+            ),
+          ),
+          const SizedBox(width: VisionSpacing.item),
+          Icon(
+            icon,
+            size: 56,
+            color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 enum VisionStatus { correct, incorrect, review, warning }
@@ -312,16 +334,30 @@ class VisionLiveExamBanner extends StatelessWidget {
   final VoidCallback onJoin;
 
   @override
-  Widget build(BuildContext context) => Container(
+  Widget build(BuildContext context) {
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final foreground = dark
+        ? VisionColors.darkPrimaryText
+        : VisionColors.primaryText;
+    final accent = dark ? VisionColors.darkPrimary : VisionColors.oceanBlue;
+
+    return Container(
     padding: const EdgeInsets.all(VisionSpacing.card),
     decoration: BoxDecoration(
-      gradient: const LinearGradient(
-        colors: [VisionColors.softBlue, VisionColors.softMint],
+      gradient: LinearGradient(
+        colors: dark
+            ? const [
+                VisionColors.darkSecondarySurface,
+                VisionColors.darkCard,
+              ]
+            : const [VisionColors.softBlue, VisionColors.softMint],
         begin: Alignment.topLeft,
         end: Alignment.bottomRight,
       ),
       borderRadius: BorderRadius.circular(VisionSpacing.cardRadius),
-      border: Border.all(color: VisionColors.cardBorder),
+      border: Border.all(
+        color: dark ? VisionColors.darkBorder : VisionColors.cardBorder,
+      ),
       boxShadow: [
         BoxShadow(
           color: VisionColors.primaryText.withValues(alpha: 0.04),
@@ -335,12 +371,12 @@ class VisionLiveExamBanner extends StatelessWidget {
         Container(
           padding: const EdgeInsets.all(10),
           decoration: BoxDecoration(
-            color: VisionColors.oceanBlue.withValues(alpha: 0.10),
+            color: accent.withValues(alpha: 0.10),
             shape: BoxShape.circle,
           ),
           child: const Icon(
             Icons.sensors_outlined,
-            color: VisionColors.oceanBlue,
+            color: accent,
             size: 28,
           ),
         ),
@@ -363,7 +399,7 @@ class VisionLiveExamBanner extends StatelessWidget {
                   const Text(
                     'LIVE EXAMINATION',
                     style: TextStyle(
-                      color: VisionColors.sageGreen,
+                      color: dark ? VisionColors.darkSage : VisionColors.sageGreen,
                       fontSize: 11,
                       fontWeight: FontWeight.bold,
                       letterSpacing: 0.8,
@@ -375,7 +411,7 @@ class VisionLiveExamBanner extends StatelessWidget {
               Text(
                 title,
                 style: const TextStyle(
-                  color: VisionColors.primaryText,
+                  color: foreground,
                   fontWeight: FontWeight.bold,
                   fontSize: 16,
                 ),
@@ -383,7 +419,7 @@ class VisionLiveExamBanner extends StatelessWidget {
               Text(
                 subtitle,
                 style: TextStyle(
-                  color: VisionColors.white.withValues(alpha: 0.9),
+                  color: foreground.withValues(alpha: 0.78),
                   fontSize: 12,
                 ),
               ),
@@ -393,8 +429,10 @@ class VisionLiveExamBanner extends StatelessWidget {
         const SizedBox(width: VisionSpacing.small),
         ElevatedButton(
           style: ElevatedButton.styleFrom(
-            backgroundColor: VisionColors.white,
-            foregroundColor: VisionColors.orange,
+            backgroundColor: accent,
+            foregroundColor: dark
+                ? VisionColors.darkBackground
+                : VisionColors.white,
             minimumSize: const Size(80, 40),
             padding: const EdgeInsets.symmetric(horizontal: 16),
             shape: RoundedRectangleBorder(
@@ -406,7 +444,8 @@ class VisionLiveExamBanner extends StatelessWidget {
         ),
       ],
     ),
-  );
+    );
+  }
 }
 
 class VisionGoalCard extends StatelessWidget {
