@@ -26,8 +26,7 @@ class MCQQuestion {
     required this.options,
     required this.correctIndex,
     required this.explanation,
-  }) : assert(options.length == 4),
-       assert(correctIndex >= 0 && correctIndex < 4);
+  });
 }
 
 // ============================================================
@@ -465,6 +464,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         : const Color(0xFFC7CDDA);
     final optionKey = eliminated
         ? 'eliminated-option-${question.id}-$index'
+        : selected
+        ? 'selected-option-${question.id}-$index'
         : 'answer-option-${question.id}-$index';
 
     return Padding(
@@ -481,7 +482,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
             color: eliminated
                 ? disabledBackground
                 : selected
-                ? const Color(0xFFDCE6FF)
+                ? _dark
+                      ? const Color(0xFF1D3260)
+                      : const Color(0xFFDCE6FF)
                 : null,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(12),
