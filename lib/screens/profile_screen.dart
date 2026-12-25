@@ -1,7 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../design_system/vision_feedback.dart';
-
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
