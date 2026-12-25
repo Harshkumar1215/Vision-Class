@@ -22,16 +22,14 @@ void main() {
     expect(result.hintsUsed, 2);
     expect(result.questionsAnsweredWithHints, 1);
     expect(result.questionsAnsweredWithoutHints, 2);
-    expect(
-      result.mistakeQuestions.map((question) => question.questionId),
-      ['wrong-one', 'wrong-two'],
-    );
+    expect(result.mistakeQuestions.map((question) => question.questionId), [
+      'wrong-one',
+      'wrong-two',
+    ]);
   });
 
   test('zero attempts are safe and hint-only questions are not mistakes', () {
-    final result = _attempt([
-      _question('hint-only', null, 0, hintUsed: true),
-    ]);
+    final result = _attempt([_question('hint-only', null, 0, hintUsed: true)]);
 
     expect(result.accuracyPercentage, 0);
     expect(result.scorePercentage, 0);
