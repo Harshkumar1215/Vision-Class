@@ -12,11 +12,13 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
+  static const _splashDuration = Duration(milliseconds: 500);
+
   @override
   void initState() {
     super.initState();
     _initializeOfflineSession();
-    Future<void>.delayed(const Duration(milliseconds: 1400), () {
+    Future<void>.delayed(_splashDuration, () {
       if (!mounted) return;
       Navigator.pushNamedAndRemoveUntil(context, '/home', (_) => false);
     });
