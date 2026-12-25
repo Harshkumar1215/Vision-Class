@@ -215,7 +215,7 @@ class _ProfileNavigationPage extends StatelessWidget {
     appBar: AppBar(title: const Text('Settings')),
     body: VisionScreenBody(
       children: [
-        const _NavigationCardTile(
+        _NavigationCardTile(
           title: 'Application Settings',
           subtitle: 'Theme, practice feedback & local data',
           icon: Icons.tune_rounded,
