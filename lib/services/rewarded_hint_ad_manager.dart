@@ -61,7 +61,7 @@ class AdMobConsentManager {
       _log('Consent initialization failed: $error');
     }
 
-    return await _canRequestAdsAndInitializeSdk();
+    return _canRequestAdsAndInitializeSdk();
   }
 
   Future<FormError?> _requestConsentUpdate() {
@@ -120,7 +120,7 @@ class AdMobConsentManager {
           'Privacy form error ${formError!.errorCode}: ${formError!.message}',
         );
       }
-      return _canRequestAdsAndInitializeSdk();
+      return await _canRequestAdsAndInitializeSdk();
     } catch (error) {
       _log('Could not show privacy options: $error');
       rethrow;
