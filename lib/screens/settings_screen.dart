@@ -385,6 +385,131 @@ class _SettingsBannerAdState extends State<_SettingsBannerAd> {
     }
   }
 
+  class _SettingsNativeAd extends StatefulWidget {
+    const _SettingsNativeAd({super.key});
+
+    @override
+    State<_SettingsNativeAd> createState() => _SettingsNativeAdState();
+  }
+
+  class _SettingsNativeAdState extends State<_SettingsNativeAd> {
+    NativeAd? _nativeAd;
+    bool _loaded = false;
+    int _loadGeneration = 0;
+
+    @override
+    void initState() {
+      super.initState();
+      unawaited(_loadNativeAd());
+    }
+
+    Future<void> _loadNativeAd() async {
+      final generation = ++_loadGeneration;
+      final canRequestAds = await AdMobConsentManager.instance.canRequestAds();
+      if (!mounted || generation != _loadGeneration || !canRequestAds) return;
+
+      final colors = Theme.of(context).colorScheme;
+      late final NativeAd ad;
+      ad = NativeAd(
+        adUnitId: AdMobConfiguration.activeSettingsNativeAdUnitId,
+        request: const AdRequest(),
+        nativeTemplateStyle: NativeTemplateStyle(
+          templateType: TemplateType.small,
+          mainBackgroundColor: colors.surfaceContainerLow,
+          cornerRadius: 16,
+          primaryTextStyle: NativeTemplateTextStyle(
+            textColor: colors.onSurface,
+            style: NativeTemplateFontStyle.bold,
+            size: 15,
+          ),
+          secondaryTextStyle: NativeTemplateTextStyle(
+            textColor: colors.onSurfaceVariant,
+            style: NativeTemplateFontStyle.normal,
+            size: 12,
+          ),
+          callToActionTextStyle: NativeTemplateTextStyle(
+            textColor: colors.onPrimary,
+            backgroundColor: colors.primary,
+            style: NativeTemplateFontStyle.bold,
+            size: 13,
+          ),
+        ),
+        listener: NativeAdListener(
+          onAdLoaded: (loadedAd) {
+            if (!mounted || generation != _loadGeneration) {
+              unawaited(loadedAd.dispose());
+              return;
+            }
+            setState(() {
+              _nativeAd = ad;
+              _loaded = true;
+            });
+          },
+          onAdFailedToLoad: (failedAd, error) {
+            debugPrint('Settings native ad failed to load: $error');
+            unawaited(failedAd.dispose());
+            if (mounted && generation == _loadGeneration) {
+              setState(() {
+                _nativeAd = null;
+                _loaded = false;
+              });
+            }
+          },
+        ),
+      );
+      _nativeAd = ad;
+      try {
+        await ad.load();
+      } catch (error) {
+        debugPrint('Settings native ad request failed: $error');
+        await ad.dispose();
+        if (mounted && generation == _loadGeneration) {
+          setState(() {
+            _nativeAd = null;
+            _loaded = false;
+          });
+        }
+      }
+    }
+
+    @override
+    void dispose() {
+      _loadGeneration++;
+      final ad = _nativeAd;
+      if (ad != null) unawaited(ad.dispose());
+      super.dispose();
+    }
+
+    @override
+    Widget build(BuildContext context) {
+      final ad = _nativeAd;
+      if (!_loaded || ad == null) return const SizedBox.shrink();
+
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Align(
+            alignment: Alignment.centerLeft,
+            child: Padding(
+              padding: const EdgeInsets.only(bottom: VisionSpacing.tiny),
+              child: Text(
+                'Advertisement',
+                style: Theme.of(context).textTheme.labelSmall?.copyWith(
+                  color: Theme.of(context).colorScheme.onSurfaceVariant,
+                ),
+              ),
+            ),
+          ),
+          SizedBox(
+            width: double.infinity,
+            height: 120,
+            child: AdWidget(ad: ad),
+          ),
+        ],
+      );
+    }
+  }
+
   Future<void> _loadBanner(int width) async {
     final generation = ++_loadGeneration;
     final oldAd = _bannerAd;
