@@ -141,6 +141,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
   bool get _answered => _selectedIndex != null;
 
+  bool get _isCorrect =>
+      _question != null && _selectedIndex == _question!.correctIndex;
+
   bool get _isBookmarked =>
       _question != null && _bookmarks.contains(_question!.id);
 
@@ -162,11 +165,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         question.correctIndex >= 0 &&
         question.correctIndex < question.options.length;
   }
-
-  int get _answeredWithHints =>
-      _answers.keys.where(_hintedQuestionIds.contains).length;
-
-  int get _answeredWithoutHints => _answers.length - _answeredWithHints;
 
   Color get _textColor => _dark ? MCQColors.darkText : MCQColors.navy;
 
