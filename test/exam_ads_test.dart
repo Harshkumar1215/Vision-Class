@@ -1,8 +1,47 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:vision_class/screens/exam/exam_ad_section.dart';
 import 'package:vision_class/screens/exam/exam_information_screens.dart';
 
 void main() {
+  testWidgets('Exam sections choose banner count from item count', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ExamAdSection(
+            sectionId: 'five-items',
+            children: List.generate(5, (index) => Text('Five $index')),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    expect(find.byKey(const ValueKey('exam-five-items-banner-1')), findsOneWidget);
+    expect(find.byKey(const ValueKey('exam-five-items-banner-2')), findsOneWidget);
+    expect(find.byKey(const ValueKey('exam-five-items-banner-3')), findsNothing);
+    expect(find.byKey(const ValueKey('exam-five-items-native')), findsOneWidget);
+
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: ExamAdSection(
+            sectionId: 'six-items',
+            children: List.generate(6, (index) => Text('Six $index')),
+          ),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    for (var index = 1; index <= 3; index++) {
+      expect(find.byKey(ValueKey('exam-six-items-banner-$index')), findsOneWidget);
+    }
+    expect(find.byKey(const ValueKey('exam-six-items-native')), findsOneWidget);
+  });
+
   testWidgets('inactive Exam screen does not mount banner ads', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(home: ExamDashboardScreen(isSelected: false)),
