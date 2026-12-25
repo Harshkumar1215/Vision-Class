@@ -16,6 +16,7 @@ abstract final class VisionColors {
   static const softMint = Color(0xFFE5F0EA);
   static const softLavender = Color(0xFFECEAF3);
   static const softCream = Color(0xFFFFF3D9);
+  static const softError = Color(0xFFF6E7E4);
   static const success = Color(0xFF56896B);
   static const error = Color(0xFFB95F59);
   static const selectedOption = Color(0xFFDCEBF2);
@@ -35,6 +36,7 @@ abstract final class VisionColors {
   static const darkHintText = Color(0xFFE2C779);
   static const darkSuccess = Color(0xFF8FC4A0);
   static const darkError = Color(0xFFE08A80);
+  static const darkErrorSurface = Color(0xFF48302D);
 
   static const white = cardBackground;
   static const deepNavy = primaryText;

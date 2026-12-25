@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_feedback.dart';
 
 import '../../services/local_learning_store.dart';
@@ -36,30 +37,30 @@ class MCQQuestion {
 // ============================================================
 
 class MCQColors {
-  static const navy = Color(0xFF00264D);
-  static const blue = Color(0xFF0074C8);
-  static const gold = Color(0xFFFFCA08);
+  static const navy = VisionColors.primaryText;
+  static const blue = VisionColors.oceanBlue;
+  static const gold = VisionColors.warmGold;
 
-  static const lightBackground = Color(0xFFE8EFF8);
-  static const lightGlass = Color(0xFFF8FBFF);
+  static const lightBackground = VisionColors.appBackground;
+  static const lightGlass = VisionColors.cardBackground;
 
-  static const darkBackground = Color(0xFF071B30);
-  static const darkGlass = Color(0xFF142F48);
+  static const darkBackground = VisionColors.darkBackground;
+  static const darkGlass = VisionColors.darkCard;
 
-  static const green = Color(0xFF16A34A);
-  static const red = Color(0xFFDC2626);
+  static const green = VisionColors.success;
+  static const red = VisionColors.error;
 
-  static const lightCorrect = Color(0xFFE1F7EC);
-  static const darkCorrect = Color(0xFF123C35);
+  static const lightCorrect = VisionColors.softMint;
+  static const darkCorrect = VisionColors.darkSelectedOption;
 
-  static const lightWrong = Color(0xFFFFE8EB);
-  static const darkWrong = Color(0xFF472B3B);
+  static const lightWrong = VisionColors.softError;
+  static const darkWrong = VisionColors.darkErrorSurface;
 
-  static const lightText = Color(0xFF173653);
-  static const darkText = Color(0xFFF1F7FF);
+  static const lightText = VisionColors.primaryText;
+  static const darkText = VisionColors.darkPrimaryText;
 
-  static const lightSecondary = Color(0xFF55718F);
-  static const darkSecondary = Color(0xFFA7C3DF);
+  static const lightSecondary = VisionColors.secondaryText;
+  static const darkSecondary = VisionColors.darkSecondaryText;
 }
 
 // ============================================================
@@ -608,14 +609,14 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     final eliminated = _eliminatedOptions.contains(index);
     final selected = _selectedIndex == index;
     final disabledBackground = _dark
-        ? const Color(0xFF344054)
-        : const Color(0xFFE0E4ED);
+        ? VisionColors.darkSecondarySurface
+        : VisionColors.secondarySurface;
     final disabledText = _dark
-        ? const Color(0xFF98A2B3)
-        : const Color(0xFFA1A8B7);
+        ? VisionColors.darkSecondaryText
+        : VisionColors.secondaryText;
     final disabledLetter = _dark
-        ? const Color(0xFF475467)
-        : const Color(0xFFC7CDDA);
+        ? VisionColors.darkBorder
+        : VisionColors.cardBorder;
     final optionKey = eliminated
         ? 'eliminated-option-${question.id}-$index'
         : selected
@@ -637,8 +638,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 ? disabledBackground
                 : selected
                 ? _dark
-                      ? const Color(0xFF1D3260)
-                      : const Color(0xFFDCE6FF)
+                      ? VisionColors.darkSelectedOption
+                      : VisionColors.selectedOption
                 : null,
             shape: RoundedRectangleBorder(
               borderRadius: BorderRadius.circular(12),
@@ -646,7 +647,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 color: eliminated
                     ? disabledLetter
                     : selected
-                    ? const Color(0xFF3459CE)
+                    ? VisionColors.oceanBlue
                     : Colors.transparent,
               ),
             ),
@@ -670,7 +671,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   : selected
                   ? const Icon(
                       Icons.radio_button_checked,
-                      color: Color(0xFF3459CE),
+                      color: VisionColors.oceanBlue,
                     )
                   : const Icon(Icons.radio_button_unchecked),
             ),
@@ -986,8 +987,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               value: progress,
               minHeight: 5,
               backgroundColor: _dark
-                  ? const Color(0xFF29455E)
-                  : const Color(0xFFDDE8F4),
+                  ? VisionColors.darkSecondarySurface
+                  : VisionColors.secondarySurface,
               valueColor: const AlwaysStoppedAnimation<Color>(MCQColors.blue),
             ),
           ),
@@ -1073,13 +1074,16 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     List<Color> colors;
 
     if (correct) {
-      colors = const [Color(0xFF8CE6BA), Color(0xFF27AA70)];
+      colors = const [VisionColors.sageGreen, VisionColors.success];
     } else if (wrong) {
-      colors = const [Color(0xFFFFB0B9), Color(0xFFD95368)];
+      colors = const [VisionColors.error, Color(0xFFA94F4A)];
     } else {
       colors = _dark
-          ? const [Color(0xFF345D82), Color(0xFF1B3853)]
-          : const [Color(0xFFFFFFFF), Color(0xFFB9D3F0)];
+          ? const [
+              VisionColors.darkSecondarySurface,
+              VisionColors.darkCard,
+            ]
+          : const [VisionColors.softBlue, Color(0xFFC7DDE8)];
     }
 
     return Container(
@@ -1187,7 +1191,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               fontSize: 15,
               height: 1.5,
               fontWeight: FontWeight.w600,
-              color: _dark ? const Color(0xFF86EFAC) : const Color(0xFF15803D),
+              color: _dark
+                  ? VisionColors.darkSuccess
+                  : VisionColors.success,
             ),
           ),
 
@@ -1274,7 +1280,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   style: ElevatedButton.styleFrom(
                     elevation: 0,
                     backgroundColor: _dark
-                        ? const Color(0xFF245A89)
+                        ? VisionColors.darkPrimary
                         : MCQColors.navy,
                     foregroundColor: Colors.white,
                     padding: const EdgeInsets.symmetric(horizontal: 10),
@@ -1444,19 +1450,19 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                       final current = index == _currentIndex;
 
                       Color background = _dark
-                          ? const Color(0xFF1E293B)
-                          : const Color(0xFFF1F5F9);
+                          ? VisionColors.darkSecondarySurface
+                          : VisionColors.secondarySurface;
                       Color foreground = _textColor;
                       Color border = _secondaryColor.withValues(alpha: 0.15);
 
                       if (selected != null) {
                         background = _dark
-                            ? const Color(0xFF1D3260)
-                            : const Color(0xFFDCE6FF);
+                            ? VisionColors.darkSelectedOption
+                            : VisionColors.selectedOption;
                         foreground = _dark
-                            ? const Color(0xFFB9C9FF)
-                            : const Color(0xFF2547D9);
-                        border = const Color(0xFF3459CE);
+                            ? VisionColors.darkPrimary
+                            : VisionColors.oceanBlue;
+                        border = VisionColors.oceanBlue;
                       }
 
                       if (current) {
@@ -1504,7 +1510,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                                     child: Icon(
                                       Icons.bookmark_rounded,
                                       size: 12,
-                                      color: Color(0xFF7C3AED),
+                                      color: VisionColors.purple,
                                     ),
                                   ),
                               ],
@@ -1523,12 +1529,14 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                   runSpacing: 10,
                   children: [
                     _legend(
-                      _dark ? const Color(0xFF1D3260) : const Color(0xFFDCE6FF),
+                      _dark
+                          ? VisionColors.darkSelectedOption
+                          : VisionColors.selectedOption,
                       'Attempted',
                     ),
                     _legend(MCQColors.blue, 'Current'),
                     _legend(Colors.grey, 'Not attempted'),
-                    _legend(const Color(0xFF7C3AED), 'Bookmarked'),
+                    _legend(VisionColors.purple, 'Bookmarked'),
                   ],
                 ),
               ],
@@ -1858,25 +1866,25 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
     final tappable = widget.enabled && !widget.used && !widget.loading;
     final background = usedOrDisabled
         ? isDark
-              ? const Color(0xFF344054)
-              : const Color(0xFFE0E4ED)
+              ? VisionColors.darkSecondarySurface
+              : VisionColors.secondarySurface
         : isDark
-        ? const Color(0xFF3A311A)
-        : const Color(0xFFFFF3D1);
+        ? VisionColors.darkHintBackground
+        : VisionColors.hintBackground;
     final border = usedOrDisabled
         ? isDark
-              ? const Color(0xFF475467)
-              : const Color(0xFFC7CDDA)
+              ? VisionColors.darkBorder
+              : VisionColors.cardBorder
         : isDark
-        ? const Color(0xFF8A6A22)
-        : const Color(0xFFE9BF55);
+        ? VisionColors.darkHintText
+        : VisionColors.warmGold;
     final foreground = usedOrDisabled
         ? isDark
-              ? const Color(0xFF98A2B3)
-              : const Color(0xFF64748B)
+              ? VisionColors.darkSecondaryText
+              : VisionColors.secondaryText
         : isDark
-        ? const Color(0xFFF6D878)
-        : const Color(0xFF92630C);
+        ? VisionColors.darkHintText
+        : VisionColors.hintText;
     final title = widget.used
         ? widget.isHindi
               ? 'संकेत इस्तेमाल किया गया।'
@@ -1998,7 +2006,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                             overflow: TextOverflow.ellipsis,
                             style: TextStyle(
                               color: foreground,
-                              fontSize: 16,
+                              fontSize: 17,
                               fontWeight: FontWeight.w700,
                             ),
                           ),
@@ -2009,7 +2017,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                               overflow: TextOverflow.ellipsis,
                               style: TextStyle(
                                 color: foreground.withValues(alpha: 0.88),
-                                fontSize: 11,
+                                fontSize: 12,
                                 fontWeight: FontWeight.w500,
                               ),
                             ),
@@ -2072,9 +2080,9 @@ class LiquidGlassContainer extends StatelessWidget {
           BoxShadow(
             color: dark
                 ? Colors.black.withValues(alpha: 0.10)
-                : const Color(0xFF7899BE).withValues(alpha: 0.09),
-            blurRadius: 16,
-            offset: const Offset(0, 5),
+                : VisionColors.primaryText.withValues(alpha: 0.04),
+            blurRadius: 8,
+            offset: const Offset(0, 2),
           ),
         ],
       ),
@@ -2090,19 +2098,19 @@ class LiquidGlassContainer extends StatelessWidget {
               end: Alignment.bottomRight,
               colors: dark
                   ? [
-                      const Color(0xFF1C3953).withValues(alpha: 0.96),
-                      const Color(0xFF142F48).withValues(alpha: 0.92),
+                      VisionColors.darkCard,
+                      VisionColors.darkSecondarySurface,
                     ]
                   : [
-                      Colors.white.withValues(alpha: 0.98),
-                      const Color(0xFFF0F6FF).withValues(alpha: 0.94),
+                      VisionColors.cardBackground,
+                      VisionColors.secondarySurface,
                     ],
             ),
             border: Border.all(
               width: 1,
               color: dark
-                  ? const Color(0xFF34536F)
-                  : Colors.white.withValues(alpha: 0.95),
+                  ? VisionColors.darkBorder
+                  : VisionColors.cardBorder,
             ),
           ),
           child: child,
