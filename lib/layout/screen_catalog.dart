@@ -655,4 +655,12 @@ final adminScreens = <ScreenSpec>[
   ]),
 ];
 
-final allScreens = [...studentScreens, ...adminScreens];
+final allScreens = <ScreenSpec>[
+  ...studentScreens,
+  ...adminScreens,
+].where((screen) {
+  final route = screen.route;
+  return !route.contains('/exam') &&
+      !route.contains('/test') &&
+      !route.contains('/leaderboard');
+}).toList();
