@@ -284,13 +284,8 @@ class _StudentHomePageState extends State<StudentHomePage> {
 
                             const SizedBox(height: 22),
 
-                            // SUBJECT HEADING
-                            _buildSubjectHeading(),
-
-                            const SizedBox(height: 12),
-
-                            // SUBJECT CARDS
-                            _buildSubjectGrid(),
+                            // SINGLE SUBJECTS ENTRY
+                            _buildSubjectsCard(context),
 
                             const SizedBox(height: 24),
 
@@ -445,113 +440,48 @@ class _StudentHomePageState extends State<StudentHomePage> {
     );
   }
 
-  Widget _buildSubjectHeading() {
-    return Row(
-      children: [
-        Container(
-          width: 4,
-          height: 23,
-          decoration: BoxDecoration(
-            color: GlassColors.gold,
-            borderRadius: BorderRadius.circular(5),
-          ),
-        ),
-
-        const SizedBox(width: 9),
-
-        Expanded(
-          child: Text(
-            'My Subjects',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w800,
-              color: isDark ? Colors.white : GlassColors.navy,
+  Widget _buildSubjectsCard(BuildContext context) {
+    return InkWell(
+      onTap: () => Navigator.pushNamed(context, '/student/subjects'),
+      borderRadius: BorderRadius.circular(18),
+      child: _GlassContainer(
+        isDark: isDark,
+        radius: 18,
+        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+        child: Row(
+          children: [
+            Container(
+              width: 48,
+              height: 48,
+              decoration: BoxDecoration(
+                color: isDark
+                    ? GlassColors.gold.withOpacity(0.16)
+                    : GlassColors.lightGlass,
+                borderRadius: BorderRadius.circular(14),
+              ),
+              child: Icon(
+                Icons.grid_view_rounded,
+                color: isDark ? GlassColors.gold : GlassColors.navy,
+              ),
             ),
-          ),
+            const Sized(width: 12),
+            Expanded(
+              child: Text(
+                'Subjects',
+                style: TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w800,
+                  color: isDark ? Colors.white : GlassColors.navy,
+                ),
+              ),
+            ),
+            Icon(
+              Icons.chevron_right_rounded,
+              color: isDark ? GlassColors.darkText : GlassColors.lightText,
+            ),
+          ],
         ),
-
-        Text(
-          'Class $selectedClass',
-          style: TextStyle(
-            fontSize: 12,
-            fontWeight: FontWeight.w500,
-            color: isDark ? GlassColors.darkText : GlassColors.lightText,
-          ),
-        ),
-      ],
-    );
-  }
-
-  // ===================================================
-  // RESPONSIVE SUBJECT GRID
-  // ===================================================
-
-  Widget _buildSubjectGrid() {
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final textScale = MediaQuery.textScalerOf(context).scale(1);
-
-        final columns = textScale > 1.4 || constraints.maxWidth < 290
-            ? 1
-            : constraints.maxWidth >= 700
-            ? 3
-            : 2;
-
-        final cardHeight = 116.0 + (textScale > 1 ? (textScale - 1) * 68 : 0);
-
-        return GridView.builder(
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
-          itemCount: subjects.length,
-          gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: columns,
-            crossAxisSpacing: 10,
-            mainAxisSpacing: 10,
-            mainAxisExtent: cardHeight,
-          ),
-          itemBuilder: (context, index) {
-            final subject = subjects[index];
-
-            return _LiquidSubjectCard(
-              subject: subject,
-              isDark: isDark,
-              onTap: () {
-                if (widget.onSubjectTap != null) {
-                  widget.onSubjectTap!(selectedClass, subject);
-                } else {
-                  if (subject.id == 'science') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) => ScienceChapterListScreen(
-                          selectedClass: selectedClass,
-                        ),
-                      ),
-                    );
-                  } else if (subject.id == 'mathematics') {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (_) =>
-                            MathChapterListScreen(selectedClass: selectedClass),
-                      ),
-                    );
-                  } else {
-                    showVisionMessage(
-                      context,
-                      SnackBar(
-                        content: Text(
-                          '${subject.name} for Class $selectedClass is currently under development.',
-                        ),
-                      ),
-                    );
-                  }
-                }
-              },
-            );
-          },
-        );
-      },
+      ),
     );
   }
 }
