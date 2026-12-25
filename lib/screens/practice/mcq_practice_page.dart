@@ -1732,6 +1732,140 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
   }
 }
 
+class _FiftyFiftyHintButton extends StatefulWidget {
+  const _FiftyFiftyHintButton({
+    required this.isHindi,
+    required this.used,
+    required this.enabled,
+    required this.onPressed,
+  });
+
+  final bool isHindi;
+  final bool used;
+  final bool enabled;
+  final VoidCallback onPressed;
+
+  @override
+  State<_FiftyFiftyHintButton> createState() => _FiftyFiftyHintButtonState();
+}
+
+class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
+  bool _pressed = false;
+
+  @override
+  Widget build(BuildContext context) {
+    final isDark = Theme.of(context).brightness == Brightness.dark;
+    final usedOrDisabled = widget.used || !widget.enabled;
+    final background = usedOrDisabled
+        ? isDark
+              ? const Color(0xFF344054)
+              : const Color(0xFFE0E4ED)
+        : isDark
+        ? const Color(0xFF3A311A)
+        : const Color(0xFFFFF3D1);
+    final border = usedOrDisabled
+        ? isDark
+              ? const Color(0xFF475467)
+              : const Color(0xFFC7CDDA)
+        : isDark
+        ? const Color(0xFF8A6A22)
+        : const Color(0xFFE9BF55);
+    final foreground = usedOrDisabled
+        ? isDark
+              ? const Color(0xFF98A2B3)
+              : const Color(0xFF64748B)
+        : isDark
+        ? const Color(0xFFF6D878)
+        : const Color(0xFF92630C);
+    final label = widget.used
+        ? widget.isHindi
+              ? 'संकेत इस्तेमाल किया गया।'
+              : 'Hint Used'
+        : widget.isHindi
+        ? 'संकेत (50:50)'
+        : '50:50 Hint';
+    final icon = widget.used
+        ? Icons.check_circle_rounded
+        : Icons.lightbulb_outline_rounded;
+
+    return Semantics(
+      button: true,
+      enabled: widget.enabled,
+      label: label,
+      child: AnimatedScale(
+        scale: _pressed ? 0.985 : 1,
+        duration: const Duration(milliseconds: 160),
+        child: AnimatedContainer(
+          duration: const Duration(milliseconds: 300),
+          height: 48,
+          decoration: BoxDecoration(
+            color: background,
+            borderRadius: BorderRadius.circular(14),
+            border: Border.all(color: border),
+            boxShadow: widget.enabled
+                ? [
+                    BoxShadow(
+                      color: MCQColors.gold.withValues(alpha: 0.18),
+                      blurRadius: 9,
+                      spreadRadius: 1,
+                    ),
+                  ]
+                : const [],
+          ),
+          child: Material(
+            color: Colors.transparent,
+            borderRadius: BorderRadius.circular(14),
+            child: InkWell(
+              key: const ValueKey('fifty-fifty-hint'),
+              onTap: widget.enabled ? widget.onPressed : null,
+              onHighlightChanged: (pressed) {
+                if (widget.enabled) setState(() => _pressed = pressed);
+              },
+              borderRadius: BorderRadius.circular(14),
+              splashColor: foreground.withValues(alpha: 0.12),
+              highlightColor: foreground.withValues(alpha: 0.06),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  AnimatedSwitcher(
+                    duration: const Duration(milliseconds: 300),
+                    transitionBuilder: (child, animation) =>
+                        RotationTransition(
+                          turns: Tween<double>(
+                            begin: -0.06,
+                            end: 0,
+                          ).animate(animation),
+                          child: ScaleTransition(
+                            scale: animation,
+                            child: child,
+                          ),
+                        ),
+                    child: Icon(
+                      icon,
+                      key: ValueKey(widget.used),
+                      size: 20,
+                      color: foreground,
+                    ),
+                  ),
+                  const SizedBox(width: 8),
+                  Text(
+                    label,
+                    style: TextStyle(
+                      color: foreground,
+                      fontSize: 14,
+                      fontWeight: FontWeight.w700,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
 // ============================================================
 // REUSABLE LIQUID GLASS CONTAINER
 // ============================================================
