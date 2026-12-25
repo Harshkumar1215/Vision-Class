@@ -559,9 +559,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
                             style: TextStyle(
                               fontSize: 14,
                               fontWeight: FontWeight.w800,
-                              color: isDark
-                                  ? Colors.white
-                                  : GlassColors.navy,
+                              color: isDark ? Colors.white : GlassColors.navy,
                             ),
                           ),
                           const SizedBox(height: 4),
