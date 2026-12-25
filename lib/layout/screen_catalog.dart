@@ -109,7 +109,6 @@ final studentScreens = <ScreenSpec>[
     gridBlock('Subjects', [
       'Mathematics',
       'Science',
-      'Social Science',
       'Hindi',
       'English',
       'Sanskrit',
@@ -460,7 +459,6 @@ final adminScreens = <ScreenSpec>[
     gridBlock('Subjects', [
       'Mathematics',
       'Science',
-      'Social Science',
       'Hindi',
       'English',
       'Sanskrit',
