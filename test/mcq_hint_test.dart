@@ -28,13 +28,13 @@ void main() {
         },
       ),
     );
-    final files = await tester.runAsync(
-      () => directory.list(recursive: true).toList(),
-    );
+    final files =
+        await tester.runAsync(() => directory.list(recursive: true).toList()) ??
+        const [];
     expect(files, isNotEmpty);
-    final progress = await tester.runAsync(
-      () => store.loadPractice(10, 'subject|chapter|1'),
-    );
+    final progress =
+        await tester.runAsync(() => store.loadPractice(10, 'subject|chapter|1')) ??
+        const <String, dynamic>{};
     expect(progress['resumeIndex'], 1);
     expect(progress['hintedQuestionIds'], ['q1']);
     expect(progress['eliminatedOptionIndices'], {'q1': [1, 3]});
