@@ -224,13 +224,6 @@ class _ProgressNavigationPage extends StatelessWidget {
           route: '/student/practice-history',
           accentColor: VisionColors.purple,
         ),
-        _NavigationCardTile(
-          title: 'Examination History',
-          subtitle: 'Verified test performance records',
-          icon: Icons.assignment_late_outlined,
-          route: '/student/exam-history',
-          accentColor: VisionColors.orange,
-        ),
       ],
     ),
   );
