@@ -242,7 +242,7 @@ class ExamSubjectsScreen extends StatelessWidget {
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('मातृभाषा'),
         const SizedBox(height: VisionSpacing.item),
-        const VisionCard(child: Text('हिन्दी • बांग्ला • उर्दू • मैथिली')),
+        const VisionCard(child: Text('हिन्दी • बांग्ला • मैथिली')),
         const SizedBox(height: VisionSpacing.section),
         const VisionSectionTitle('द्वितीय भारतीय भाषा'),
         const SizedBox(height: VisionSpacing.item),
@@ -983,7 +983,6 @@ class OtherExamSubjectsScreen extends StatelessWidget {
         const VisionSectionTitle('अन्य भाषा'),
         const SizedBox(height: VisionSpacing.item),
         for (final subject in const [
-          'उर्दू',
           'बांग्ला',
           'मैथिली',
           'भोजपुरी',

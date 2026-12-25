@@ -116,17 +116,7 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     gradientColor: Color(0xFFF8C58C),
   );
 
-  final urdu = const VisionSubject(
-    id: 'urdu',
-    name: 'Urdu',
-    hindiName: 'उर्दू',
-    icon: Icons.language_rounded,
-    color: Color(0xFF6D4C41),
-    lightColor: Color(0xFFEFEBE9),
-    gradientColor: Color(0xFFBCAAA4),
-  );
-
-  return [math, science, socialScience, hindi, english, sanskrit, urdu];
+  return [math, science, socialScience, hindi, english, sanskrit];
 }
 
 // =====================================================
