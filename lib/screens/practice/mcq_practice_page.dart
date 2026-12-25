@@ -226,6 +226,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     final savedEliminated = saved['eliminatedOptionIndices'] is Map
         ? Map<String, dynamic>.from(saved['eliminatedOptionIndices'] as Map)
         : <String, dynamic>{};
+    final savedHintedIds = (saved['hintedQuestionIds'] as List? ?? const [])
+        .whereType<String>()
+        .toSet();
     final restoredEliminated = <String, Set<int>>{};
     for (final question in widget.questions) {
       if (question.options.length != 4 ||
@@ -233,6 +236,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           question.correctIndex >= question.options.length) {
         continue;
       }
+      if (!savedHintedIds.contains(question.id)) continue;
       final values = savedEliminated[question.id];
       if (values is! List || values.length != 2) continue;
       final indices = values.whereType<int>().toSet();
@@ -464,6 +468,72 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
           isHindi
               ? '2 गलत विकल्प हटा दिए गए हैं।'
               : '2 incorrect options eliminated.',
+        ),
+      ),
+    );
+  }
+
+  Widget _buildAnswerOption(int index) {
+    final question = _question;
+    if (question == null) return const SizedBox.shrink();
+
+    final eliminated = _eliminatedOptions.contains(index);
+    final correct = _answered && index == question.correctIndex;
+    final wrong = _answered && _selectedIndex == index && !correct;
+    final disabledBackground = _dark
+        ? const Color(0xFF344054)
+        : const Color(0xFFE0E4ED);
+    final disabledText = _dark
+        ? const Color(0xFF98A2B3)
+        : const Color(0xFFA1A8B7);
+    final disabledLetter = _dark
+        ? const Color(0xFF475467)
+        : const Color(0xFFC7CDDA);
+    final optionKey = eliminated
+        ? 'eliminated-option-${question.id}-$index'
+        : 'answer-option-${question.id}-$index';
+
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 10),
+      child: Semantics(
+        key: ValueKey(optionKey),
+        button: true,
+        enabled: !_answered && !eliminated,
+        selected: _selectedIndex == index,
+        child: AnimatedOpacity(
+          opacity: eliminated ? 0.62 : 1,
+          duration: const Duration(milliseconds: 300),
+          child: Card(
+            color: eliminated
+                ? disabledBackground
+                : correct
+                ? (_dark ? MCQColors.darkCorrect : MCQColors.lightCorrect)
+                : wrong
+                ? (_dark ? MCQColors.darkWrong : MCQColors.lightWrong)
+                : null,
+            child: ListTile(
+              minTileHeight: 64,
+              onTap: _answered || eliminated
+                  ? null
+                  : () => _selectAnswer(index),
+              leading: CircleAvatar(
+                backgroundColor: eliminated ? disabledLetter : null,
+                foregroundColor: eliminated ? disabledText : null,
+                child: Text(String.fromCharCode(65 + index)),
+              ),
+              title: Text(
+                question.options[index],
+                style: eliminated ? TextStyle(color: disabledText) : null,
+              ),
+              trailing: eliminated
+                  ? Icon(Icons.cancel_outlined, color: disabledText)
+                  : correct
+                  ? const Icon(Icons.check_circle, color: MCQColors.green)
+                  : wrong
+                  ? const Icon(Icons.cancel, color: MCQColors.red)
+                  : const Icon(Icons.radio_button_unchecked),
+            ),
+          ),
         ),
       ),
     );
