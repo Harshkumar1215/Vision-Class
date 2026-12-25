@@ -106,7 +106,8 @@ class AllSubjectsScreen extends StatelessWidget {
           ])
             _SubjectRow(
               title: curriculum.title,
-              subtitle: 'Grammar topics & practice sets for Class $selectedClass',
+              subtitle:
+                  'Grammar topics & practice sets for Class $selectedClass',
               icon: Icons.translate_outlined,
               color: VisionColors.royalBlue,
               onTap: () => Navigator.push(
