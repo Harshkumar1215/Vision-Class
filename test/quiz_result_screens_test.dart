@@ -76,6 +76,8 @@ void main() {
     );
     await tester.pumpAndSettle();
 
+    await tester.drag(find.byType(ListView).first, const Offset(0, -900));
+    await tester.pumpAndSettle();
     await tester.ensureVisible(find.text('Review Your Mistakes (2)'));
     await tester.pumpAndSettle();
     expect(find.text('Review Your Mistakes (2)'), findsOneWidget);
