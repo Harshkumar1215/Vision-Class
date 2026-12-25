@@ -154,10 +154,8 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
             weekdayName: _weekdayNames[_today.weekday - 1],
             questionCount: _dailyQuestionTarget,
             isDark: isDark,
-            onPressed: () => Navigator.pushNamed(
-              context,
-              '/student/subject-sets',
-            ),
+            onPressed: () =>
+                Navigator.pushNamed(context, '/student/subject-sets'),
           ),
           const SizedBox(height: VisionSpacing.section),
           _SectionHeading(
@@ -174,10 +172,8 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
                 todayWeekday: _today.weekday,
                 questionCount: _dailyQuestionTarget,
                 isDark: isDark,
-                onTap: () => Navigator.pushNamed(
-                  context,
-                  '/student/subject-sets',
-                ),
+                onTap: () =>
+                    Navigator.pushNamed(context, '/student/subject-sets'),
               ),
             ),
             if (index < days.length - 1) const SizedBox(height: 10),
@@ -187,10 +183,7 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
     );
   }
 
-  Widget _staggerChallengeCard({
-    required int index,
-    required Widget child,
-  }) {
+  Widget _staggerChallengeCard({required int index, required Widget child}) {
     if (_reducedMotion == true) return child;
     final start = (index * 0.075).clamp(0.0, 0.6).toDouble();
     final end = (start + 0.36).clamp(0.0, 1.0).toDouble();
@@ -260,11 +253,7 @@ class _HeroBanner extends StatelessWidget {
           right: -24,
           child: _DecorationCircle(diameter: 150),
         ),
-        Positioned(
-          top: 72,
-          right: 86,
-          child: _DecorationCircle(diameter: 36),
-        ),
+        Positioned(top: 72, right: 86, child: _DecorationCircle(diameter: 36)),
         Padding(
           padding: const EdgeInsets.all(20),
           child: Column(
@@ -276,10 +265,7 @@ class _HeroBanner extends StatelessWidget {
                   AnimatedBuilder(
                     animation: floatController,
                     builder: (context, child) => Transform.translate(
-                      offset: Offset(
-                        0,
-                        floatController.value * 5 - 2.5,
-                      ),
+                      offset: Offset(0, floatController.value * 5 - 2.5),
                       child: child,
                     ),
                     child: Container(
@@ -638,10 +624,7 @@ class _TodayChallengeCard extends StatelessWidget {
                     const SizedBox(height: 3),
                     Text(
                       '$weekdayName · $questionCount मिश्रित प्रश्न',
-                      style: TextStyle(
-                        color: secondaryColor,
-                        fontSize: 13,
-                      ),
+                      style: TextStyle(color: secondaryColor, fontSize: 13),
                     ),
                   ],
                 ),
@@ -650,10 +633,7 @@ class _TodayChallengeCard extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 16),
-          _PressScaleButton(
-            label: 'चुनौती शुरू करें',
-            onPressed: onPressed,
-          ),
+          _PressScaleButton(label: 'चुनौती शुरू करें', onPressed: onPressed),
         ],
       ),
     );
@@ -661,10 +641,7 @@ class _TodayChallengeCard extends StatelessWidget {
 }
 
 class _PressScaleButton extends StatefulWidget {
-  const _PressScaleButton({
-    required this.label,
-    required this.onPressed,
-  });
+  const _PressScaleButton({required this.label, required this.onPressed});
 
   final String label;
   final VoidCallback onPressed;
@@ -812,10 +789,7 @@ class _WeeklyChallengeCard extends StatelessWidget {
                     const SizedBox(height: 3),
                     Text(
                       '$questionCount मिश्रित प्रश्न · $status',
-                      style: TextStyle(
-                        color: secondaryColor,
-                        fontSize: 12,
-                      ),
+                      style: TextStyle(color: secondaryColor, fontSize: 12),
                     ),
                   ],
                 ),
