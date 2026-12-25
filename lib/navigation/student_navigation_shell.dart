@@ -7,6 +7,7 @@ import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
 import '../screens/practice/grammar_curriculum_screen.dart';
+import '../screens/exam/exam_information_screens.dart';
 
 class StudentNavigationShell extends StatefulWidget {
   const StudentNavigationShell({
@@ -87,6 +88,7 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         bottomNavigationBar: GlassBottomNavigation(
           isDark: isDark,
           isSubjectsVisible: true,
+          isTestVisible: true,
           currentTabId: currentTabId,
           onNavigationTap: _selectTab,
         ),

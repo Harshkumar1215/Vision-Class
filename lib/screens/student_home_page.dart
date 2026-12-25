@@ -1396,6 +1396,7 @@ class _VisionNavItem {
 class GlassBottomNavigation extends StatelessWidget {
   final bool isDark;
   final bool isSubjectsVisible;
+  final bool isTestVisible;
   final ValueChanged<String>? onNavigationTap;
   final String currentTabId;
 
@@ -1403,6 +1404,7 @@ class GlassBottomNavigation extends StatelessWidget {
     super.key,
     required this.isDark,
     this.isSubjectsVisible = false,
+    this.isTestVisible = false,
     this.onNavigationTap,
     this.currentTabId = 'home',
   });
@@ -1423,6 +1425,14 @@ class GlassBottomNavigation extends StatelessWidget {
           label: 'विषय',
           icon: Icons.grid_view_outlined,
           activeIcon: Icons.grid_view_rounded,
+        ),
+
+      if (isTestVisible)
+        const _VisionNavItem(
+          id: 'exam',
+          label: 'परीक्षा',
+          icon: Icons.assignment_outlined,
+          activeIcon: Icons.assignment_rounded,
         ),
 
       const _VisionNavItem(
