@@ -161,7 +161,6 @@ class HindiPracticeSetListScreen extends StatelessWidget {
             classNumber: classNumber,
             subject: 'Hindi (हिन्दी)',
             chapter: chapterName,
-            showClassLabel: section != 'व्याकरण',
             onSetTap: (setNumber) async {
               final index = setNumber - 1;
               if (index < 0 || index >= sets.length) return;
