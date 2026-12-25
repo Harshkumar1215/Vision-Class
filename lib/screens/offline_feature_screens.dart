@@ -45,6 +45,111 @@ class DailyChallengeScreen extends StatelessWidget {
   );
 }
 
+class MockTestScreen extends StatelessWidget {
+  const MockTestScreen({super.key});
+
+  static const _subjects = [
+    ('गणित', '100 प्रश्न', Icons.calculate_rounded),
+    ('विज्ञान', '80 प्रश्न', Icons.science_rounded),
+    ('सामाजिक विज्ञान', '80 प्रश्न', Icons.public_rounded),
+    ('हिंदी', '100 प्रश्न', Icons.translate_rounded),
+  ];
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: const Text('संपूर्ण मॉक टेस्ट')),
+    body: VisionScreenBody(
+      children: [
+        const VisionPremiumBanner(
+          title: 'बोर्ड परीक्षा पैटर्न',
+          description:
+              'पूर्ण पाठ्यक्रम से विषयवार मॉक टेस्ट • इंटरनेट की आवश्यकता नहीं',
+          icon: Icons.assignment_turned_in_rounded,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('विषय चुनें'),
+        const SizedBox(height: VisionSpacing.item),
+        for (final subject in _subjects)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: VisionCard(
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => _MockSetScreen(
+                    subject: subject.$1,
+                    questionCount: subject.$2,
+                  ),
+                ),
+              ),
+              child: ListTile(
+                leading: Icon(subject.$3, color: VisionColors.royalBlue),
+                title: Text('${subject.$1} — संपूर्ण मॉक टेस्ट'),
+                subtitle: Text(subject.$2),
+                trailing: const Icon(Icons.chevron_right),
+              ),
+            ),
+          ),
+      ],
+    ),
+  );
+}
+
+class _MockSetScreen extends StatelessWidget {
+  const _MockSetScreen({
+    required this.subject,
+    required this.questionCount,
+  });
+
+  final String subject;
+  final String questionCount;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    appBar: AppBar(title: Text('$subject मॉक टेस्ट')),
+    body: VisionScreenBody(
+      children: [
+        VisionPremiumBanner(
+          title: '$subject — संपूर्ण पाठ्यक्रम',
+          description: '$questionCount • 90 मिनट • बोर्ड परीक्षा पैटर्न',
+          icon: Icons.assignment_rounded,
+        ),
+        const SizedBox(height: VisionSpacing.section),
+        const VisionSectionTitle('उपलब्ध मॉक टेस्ट'),
+        const SizedBox(height: VisionSpacing.item),
+        for (var set = 1; set <= 8; set++)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 10),
+            child: VisionCard(
+              onTap: () => Navigator.pushNamed(
+                context,
+                '/student/practice-instructions',
+              ),
+              child: ListTile(
+                leading: CircleAvatar(
+                  backgroundColor: VisionColors.lightBlue,
+                  foregroundColor: VisionColors.royalBlue,
+                  child: Text(set.toString().padLeft(2, '0')),
+                ),
+                title: Text('मॉक टेस्ट ${set.toString().padLeft(2, '0')}'),
+                subtitle: const Text(
+                  'संपूर्ण पाठ्यक्रम • बोर्ड परीक्षा पैट Pattern',
+                ),
+                trailing: const Text(
+                  'परीक्षा शुरू करें →',
+                  style: TextStyle(
+                    color: VisionColors.royalBlue,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ],
+    ),
+  );
+}
+
 class ExamPatternScreen extends StatelessWidget {
   const ExamPatternScreen({super.key});
 
