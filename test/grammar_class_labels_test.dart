@@ -32,7 +32,8 @@ void main() {
 
     await tester.tap(find.text('समास'));
     await tester.pumpAndSettle();
-    final lastSet = find.text('Set 6').hitTestable();
+    expect(find.text('Set 6', skipOffstage: false), findsNothing);
+    final lastSet = find.text('Set 5').hitTestable();
     await tester.scrollUntilVisible(lastSet, 200);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
@@ -40,11 +41,11 @@ void main() {
     final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
     expect(quiz.classNumber, 10);
     expect(quiz.chapter, 'समास');
-    expect(quiz.setNumber, 6);
+    expect(quiz.setNumber, 5);
     expect(quiz.showClassLabel, isFalse);
     expect(
       quiz.questions.map((question) => question.id),
-      [for (var number = 501; number <= 506; number++) 'BSEB-10-SKG-02-$number'],
+      [for (var number = 401; number <= 500; number++) 'BSEB-10-SKG-02-$number'],
     );
     expect(find.textContaining('Class'), findsNothing);
   });
