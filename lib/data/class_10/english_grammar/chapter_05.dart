@@ -2408,3 +2408,804 @@ Answer: C) Several of the students are absent.
 Explanation: The indefinite pronoun "several" takes a plural verb.
 
 
+Q301. Somebody ___ waiting for you outside.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Somebody" is a singular indefinite pronoun.
+
+Q302. Several of these machines ___ repairing.
+A) Need
+B) Needs
+C) Needing
+D) Has needed
+Answer: A) Need
+Explanation: "Several" refers to more than one thing and takes a plural verb.
+
+Q303. Nobody in the office ___ the password.
+A) Know
+B) Knowing
+C) Have known
+D) Knows
+Answer: D) Knows
+Explanation: "Nobody" requires a singular verb.
+
+Q304. Both of my friends ___ interested in photography.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Both" refers to two people and takes a plural verb.
+
+Q305. Anything ___ possible with proper preparation.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Anything" is grammatically singular.
+
+Q306. Many of the books ___ missing from the library.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: "Many" refers to multiple books and takes a plural verb.
+
+Q307. Someone ___ broken the classroom window.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Someone" takes a singular auxiliary verb.
+
+Q308. Few of the passengers ___ carrying luggage.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Few" is a plural indefinite pronoun.
+
+Q309. Everything in this shop ___ expensive.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Everything" requires a singular verb.
+
+Q310. Most of the houses ___ damaged during the storm yesterday.
+A) Was
+B) Is
+C) Were
+D) Am
+Answer: C) Were
+Explanation: "Most" refers to the plural noun "houses" and takes "were".
+
+Q311. Nobody ___ been able to solve this puzzle.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Nobody" is grammatically singular.
+
+Q312. All of the furniture ___ been delivered.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "All" refers to the uncountable noun "furniture" and takes a singular verb.
+
+Q313. Some of the children ___ playing outside.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: "Some" refers to the plural noun "children".
+
+Q314. Something ___ happened to my computer.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Something" takes the singular auxiliary "has".
+
+Q315. Much of the work ___ already been completed.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Much" refers to an uncountable quantity and takes a singular verb.
+
+Q316. Which sentence contains incorrect subject-verb agreement?
+A) Somebody is calling you.
+B) Both are correct.
+C) Several have arrived.
+D) Nobody are interested.
+Answer: D) Nobody are interested.
+Explanation: "Nobody" requires the singular verb "is".
+
+Q317. Neither of the two answers ___ correct according to the traditional agreement rule.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: In formal school grammar, "neither of" generally takes a singular verb.
+
+Q318. All of the money ___ been spent.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Money" is uncountable, so "all of the money" takes a singular verb.
+
+Q319. Others ___ waiting for their turn.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Others" is a plural indefinite pronoun.
+
+Q320. Anybody who ___ a valid ticket may enter.
+A) Have
+B) Having
+C) Are having
+D) Has
+Answer: D) Has
+Explanation: "Anybody" is singular, so the relative clause requires "has".
+
+Q321. Some of the information ___ incorrect.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Information" is uncountable and requires singular agreement.
+
+Q322. Several of my relatives ___ in Bihar.
+A) Lives
+B) Living
+C) Live
+D) Has lived
+Answer: C) Live
+Explanation: "Several" takes a plural verb.
+
+Q323. No one ___ allowed to enter without permission.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "No one" is a singular indefinite pronoun.
+
+Q324. Most of the rice ___ been cooked.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Rice" is uncountable, so the verb is singular.
+
+Q325. Which sentence correctly uses "few"?
+A) Few of the students understand the lesson.
+B) Few of the students understands the lesson.
+C) Few of the students is understanding the lesson.
+D) Few of the students has understood the lesson.
+Answer: A) Few of the students understand the lesson.
+Explanation: "Few" refers to multiple individuals and takes a plural verb.
+
+Q326. Either of these two roads ___ to the railway station.
+A) Lead
+B) Leading
+C) Leads
+D) Have led
+Answer: C) Leads
+Explanation: In formal grammar, "either of" generally takes a singular verb.
+
+Q327. Nothing in these documents ___ changed.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The singular pronoun "nothing" determines the verb.
+
+Q328. Which indefinite pronoun always refers to more than one person or thing?
+A) Someone
+B) Nobody
+C) Anything
+D) Several
+Answer: D) Several
+Explanation: "Several" refers to multiple people or things.
+
+Q329. Which sentence correctly uses "all" with an uncountable noun?
+A) All of the milk is fresh.
+B) All of the milk are fresh.
+C) All of the milk were fresh.
+D) All of the milk have fresh.
+Answer: A) All of the milk is fresh.
+Explanation: "All" takes singular agreement when referring to an uncountable noun.
+
+Q330. Which statement about indefinite pronouns is correct?
+A) All indefinite pronouns take singular verbs.
+B) All indefinite pronouns take plural verbs.
+C) Some take singular verbs, some take plural verbs, and others depend on context.
+D) Indefinite pronouns never function as subjects.
+Answer: C) Some take singular verbs, some take plural verbs, and others depend on context.
+Explanation: Agreement varies according to the indefinite pronoun and its reference.
+
+Q331. Water ___ essential for life.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Water" is an uncountable noun and takes a singular verb.
+
+Q332. The furniture in this room ___ expensive.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Furniture" is uncountable and grammatically singular.
+
+Q333. The information you provided ___ useful.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Information" takes a singular verb.
+
+Q334. Milk ___ calcium.
+A) Contain
+B) Containing
+C) Contains
+D) Have contained
+Answer: C) Contains
+Explanation: The uncountable noun "milk" requires a singular present-tense verb.
+
+Q335. The luggage ___ arrived at the airport.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "Luggage" is uncountable and takes "has".
+
+Q336. His advice ___ very helpful.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Advice" is an uncountable noun and takes a singular verb.
+
+Q337. The equipment ___ working properly.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Equipment" is grammatically singular.
+
+Q338. Knowledge ___ a person to make better decisions.
+A) Help
+B) Helping
+C) Helps
+D) Have helped
+Answer: C) Helps
+Explanation: The uncountable noun "knowledge" takes "helps".
+
+Q339. The rice ___ ready to serve.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Rice" is an uncountable noun.
+
+Q340. The bread ___ become stale.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Bread" takes a singular verb when referring to food generally.
+
+Q341. The traffic ___ moving slowly.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Traffic" is uncountable and takes "is".
+
+Q342. The homework ___ been completed.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Homework" is uncountable and requires singular agreement.
+
+Q343. Honesty ___ an important virtue.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The abstract uncountable noun "honesty" takes a singular verb.
+
+Q344. The machinery ___ installed yesterday.
+A) Were
+B) Are
+C) Am
+D) Was
+Answer: D) Was
+Explanation: "Machinery" is an uncountable noun and takes "was".
+
+Q345. The money in my wallet ___ missing.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Money" is grammatically singular.
+
+Q346. The sugar ___ completely dissolved.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Sugar" is an uncountable noun.
+
+Q347. The scenery of this place ___ beautiful.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Scenery" is uncountable and takes a singular verb.
+
+Q348. The stationery ___ been purchased.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Stationery" is an uncountable noun.
+
+Q349. The evidence ___ sufficient to support the conclusion.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Evidence" is uncountable and requires singular agreement.
+
+Q350. The news ___ surprising.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: Although "news" ends in "s", it is grammatically singular.
+
+Q351. The weather ___ pleasant today.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Weather" is an uncountable noun.
+
+Q352. The electricity supply ___ been restored.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The singular subject "electricity supply" requires "has".
+
+Q353. The research ___ produced useful results.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Research" is generally uncountable when referring to investigative work.
+
+Q354. The progress of the students ___ satisfactory.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The head noun "progress" is uncountable.
+
+Q355. The rubbish ___ collected every morning.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Rubbish" is an uncountable noun.
+
+Q356. The jewellery ___ kept in a safe place.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Jewellery" is uncountable and takes a singular verb.
+
+Q357. The air in this room ___ fresh.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Air" is an uncountable noun.
+
+Q358. The software ___ been updated.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Software" is uncountable and requires singular agreement.
+
+Q359. The clothing displayed in this shop ___ fashionable.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Clothing" is an uncountable noun.
+
+Q360. The poetry in this collection ___ inspired many readers.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Poetry" is uncountable and takes a singular verb.
+
+Q361. Which sentence correctly uses an uncountable noun?
+A) The furniture are new.
+B) The furniture is new.
+C) The furniture have new.
+D) The furniture were new today.
+Answer: B) The furniture is new.
+Explanation: "Furniture" requires a singular verb.
+
+Q362. Two pieces of advice ___ given to me yesterday.
+A) Was
+B) Is
+C) Were
+D) Am
+Answer: C) Were
+Explanation: The countable head noun "pieces" is plural.
+
+Q363. A piece of information ___ missing from the report.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular head noun "piece" takes "is".
+
+Q364. Three bottles of water ___ on the table.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The plural head noun "bottles" determines the verb.
+
+Q365. A glass of milk ___ sufficient for this recipe.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The singular head noun "glass" takes a singular verb.
+
+Q366. The dust on these shelves ___ been removed.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Dust" is uncountable and takes "has".
+
+Q367. Which of the following nouns normally takes a singular verb?
+A) Information
+B) Students
+C) Books
+D) Chairs
+Answer: A) Information
+Explanation: "Information" is an uncountable noun.
+
+Q368. Which sentence contains incorrect subject-verb agreement?
+A) The equipment is ready.
+B) The luggage has arrived.
+C) The advice is useful.
+D) The machinery are working.
+Answer: D) The machinery are working.
+Explanation: "Machinery" requires the singular verb "is".
+
+Q369. Several items of furniture ___ been sold.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: The head noun "items" is plural, so "have" is correct.
+
+Q370. Which statement about uncountable nouns is correct?
+A) They always take plural verbs.
+B) They never function as subjects.
+C) They generally take singular verbs when used as subjects.
+D) They always require the auxiliary "are".
+Answer: C) They generally take singular verbs when used as subjects.
+Explanation: Uncountable nouns are generally treated as grammatically singular.
+
+Q371. Mathematics ___ my favourite subject.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Mathematics" is the name of an academic subject and takes a singular verb.
+
+Q372. Ten kilometres ___ a long distance to walk.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: A measurement of distance treated as one unit takes a singular verb.
+
+Q373. A number of students ___ absent today.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "A number of" followed by a plural noun takes a plural verb.
+
+Q374. The number of students in this school ___ increased.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "The number of" refers to a single total and takes a singular verb.
+
+Q375. Physics ___ an important branch of science.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The name of the academic subject "Physics" takes a singular verb.
+
+Q376. Five hundred rupees ___ enough to purchase this book.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: A sum of money considered one amount takes a singular verb.
+
+Q377. The scissors ___ lying on the table.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Scissors" is a plural-only noun and takes a plural verb.
+
+Q378. A pair of scissors ___ lying on the table.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The head noun "pair" is singular.
+
+Q379. The teacher, along with his students, ___ attending the function.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The phrase "along with his students" does not change the number of the subject "teacher".
+
+Q380. The boys, together with their coach, ___ preparing for the competition.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The verb agrees with the main plural subject "boys".
+
+Q381. More than one student ___ received a scholarship.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "More than one" followed by a singular noun generally takes a singular verb.
+
+Q382. Many a student ___ made this mistake.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Many a" is followed by a singular noun and a singular verb.
+
+Q383. Two hours ___ sufficient to complete this examination.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: A period of time considered one duration takes a singular verb.
+
+Q384. The trousers ___ too long for me.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Trousers" is a plural-only noun.
+
+Q385. A pair of trousers ___ hanging in the cupboard.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The singular head noun "pair" determines the verb.
+
+Q386. The principal, as well as the teachers, ___ invited to the ceremony.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The verb agrees with the main subject "principal", not the noun following "as well as".
+
+Q387. The rich ___ not always happy.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: "The rich" refers collectively to rich people and takes a plural verb.
+
+Q388. The poor ___ access to basic facilities.
+A) Needs
+B) Needing
+C) Has needed
+D) Need
+Answer: D) Need
+Explanation: "The poor" refers to poor people collectively and requires a plural verb.
+
+Q389. One of my friends ___ a doctor.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The subject "one" is singular.
+
+Q390. One of the books ___ missing from the shelf.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The verb agrees with "one", not the plural noun "books".
+
+Q391. There ___ a book on the desk.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: In a "there" construction, the verb agrees with the following subject "a book".
+
+Q392. There ___ several books on the desk.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The following subject "several books" is plural.
+
+Q393. Fifty percent of the students ___ passed the examination.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: Percentage expressions agree with the noun they refer to, which is plural here.
+
+Q394. Fifty percent of the work ___ been completed.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The percentage refers to the uncountable noun "work", so the verb is singular.
+
+Q395. Half of the cake ___ been eaten.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "Half" refers to a singular cake and takes a singular verb.
+
+Q396. Half of the students ___ attending the seminar.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Half" refers to the plural noun "students".
+
+Q397. The quality of these products ___ improved.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The singular head noun "quality" determines the verb.
+
+Q398. The prices of these products ___ increased.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: The head noun "prices" is plural.
+
+Q399. Reading books ___ a good habit.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: A gerund phrase functioning as a single subject generally takes a singular verb.
+
+Q400. To help others ___ a noble act.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: An infinitive phrase functioning as the subject generally takes a singular verb.
+
+
