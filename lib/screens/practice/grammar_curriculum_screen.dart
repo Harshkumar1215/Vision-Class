@@ -150,15 +150,19 @@ class GrammarCurriculumScreen extends StatelessWidget {
     return [
       const VisionSectionTitle('Chapter Practice'),
       const SizedBox(height: VisionSpacing.item),
-      for (final (index, (title, questions)) in
-          class10SanskritGrammarChapters.indexed)
+      for (final (index, (title, questions))
+          in class10SanskritGrammarChapters.indexed)
         if (questions.isNotEmpty)
           Padding(
             padding: const EdgeInsets.only(bottom: VisionSpacing.item),
             child: VisionCard(
               onTap: () {
                 final sets = [
-                  for (var start = 0; start < questions.length; start += setSize)
+                  for (
+                    var start = 0;
+                    start < questions.length;
+                    start += setSize
+                  )
                     questions.skip(start).take(setSize).toList(),
                 ];
                 Navigator.of(context).push<void>(
@@ -176,31 +180,35 @@ class GrammarCurriculumScreen extends StatelessWidget {
                           const VisionSectionTitle('Practice Sets'),
                           const SizedBox(height: VisionSpacing.item),
                           PracticeSetsGUI(
-                            questionCounts: [for (final set in sets) set.length],
+                            questionCounts: [
+                              for (final set in sets) set.length,
+                            ],
                             classNumber: selectedClass,
                             subject: curriculum.title,
                             chapter: title,
-                            onSetTap: (setNumber) => Navigator.of(context).push<void>(
-                              MaterialPageRoute(
-                                builder: (_) => MCQPracticePage(
-                                  subject: curriculum.title,
-                                  chapter: title,
-                                  classNumber: selectedClass,
-                                  setNumber: setNumber,
-                                  showClassLabel: false,
-                                  questions: [
-                                    for (final question in sets[setNumber - 1])
-                                      MCQQuestion(
-                                        id: question.id,
-                                        question: question.question,
-                                        options: question.options,
-                                        correctIndex: question.correctIndex,
-                                        explanation: question.explanation,
-                                      ),
-                                  ],
+                            onSetTap: (setNumber) => Navigator.of(context)
+                                .push<void>(
+                                  MaterialPageRoute(
+                                    builder: (_) => MCQPracticePage(
+                                      subject: curriculum.title,
+                                      chapter: title,
+                                      classNumber: selectedClass,
+                                      setNumber: setNumber,
+                                      showClassLabel: false,
+                                      questions: [
+                                        for (final question
+                                            in sets[setNumber - 1])
+                                          MCQQuestion(
+                                            id: question.id,
+                                            question: question.question,
+                                            options: question.options,
+                                            correctIndex: question.correctIndex,
+                                            explanation: question.explanation,
+                                          ),
+                                      ],
+                                    ),
+                                  ),
                                 ),
-                              ),
-                            ),
                           ),
                         ],
                       ),
