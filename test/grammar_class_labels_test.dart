@@ -31,12 +31,14 @@ void main() {
     expect(find.text('3499 MCQs across 7 chapters'), findsOneWidget);
     expect(find.textContaining('Class'), findsNothing);
 
-    final samasChapter = find.widgetWithText(ExpansionTile, 'समास');
+    expect(find.text('Study Topics'), findsNothing);
+    expect(find.text('Set 1'), findsNothing);
+    final samasChapter = find.widgetWithText(OutlinedButton, 'समास');
     await tester.tap(samasChapter);
     await tester.pumpAndSettle();
     expect(find.text('Set 6', skipOffstage: false), findsNothing);
     final lastSet = find.text('Set 5').hitTestable();
-    await tester.scrollUntilVisible(lastSet, 200);
+    expect(lastSet, findsOneWidget);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
 

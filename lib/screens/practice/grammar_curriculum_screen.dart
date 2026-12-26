@@ -120,9 +120,10 @@ class GrammarCurriculumScreen extends StatelessWidget {
           const SizedBox(height: 16),
           if (curriculum == GrammarCurriculum.sanskrit && selectedClass == 10)
             ..._sanskritChapterTiles(context),
-          const VisionSectionTitle('Study Topics'),
-          const SizedBox(height: 8),
-          for (final topic in curriculum.topics)
+          if (curriculum == GrammarCurriculum.english) ...[
+            const VisionSectionTitle('Study Topics'),
+            const SizedBox(height: 8),
+            for (final topic in curriculum.topics)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
               child: VisionCard(
@@ -135,6 +136,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
                 ),
               ),
             ),
+          ],
         ],
       ),
     );
@@ -146,10 +148,14 @@ class GrammarCurriculumScreen extends StatelessWidget {
       const VisionSectionTitle('Chapter Practice'),
       for (final (title, questions) in class10SanskritGrammarChapters)
         if (questions.isNotEmpty)
-          ExpansionTile(
-            title: Text(title),
-            subtitle: Text('${questions.length} MCQs'),
-            children: [
+          Padding(
+            padding: const EdgeInsets.only(bottom: 8),
+            child: OutlinedButton(
+              onPressed: () => Navigator.of(context).push<void>(
+                MaterialPageRoute(
+                  builder: (context) => Scaffold(
+                    appBar: AppBar(title: Text(title)),
+                    body: VisionScreenBody(children: [
               for (var start = 0; start < questions.length; start += setSize)
                 ListTile(
                   title: Text('Set ${start ~/ setSize + 1}'),
@@ -180,7 +186,16 @@ class GrammarCurriculumScreen extends StatelessWidget {
                     );
                   },
                 ),
-            ],
+                    ]),
+                  ),
+                ),
+              ),
+              child: ListTile(
+                title: Text(title),
+                subtitle: Text('${questions.length} MCQs'),
+                trailing: const Icon(Icons.chevron_right),
+              ),
+            ),
           ),
       const SizedBox(height: 16),
     ];
