@@ -321,6 +321,16 @@ generated chart palettes. Status and bottom bar colours on route transitions
 may depend on platform rendering; retain the source token values when
 editing rather than sampling blended pixels.
 
+Notification and timing coverage: the Home notification bell is an IconButton
+in _VisionHeader (student_home_page.dart:857–863); its icon override is indexed
+below. The Notifications tooltip uses the framework default (T32), and the
+“No new notifications” message uses the shared snackbar theme (T20/T21;
+home_screen.dart:94–98). The Home quote timer changes the selected quote and
+its indicators; it introduces no timer-specific paint. The quiz hint timer
+controls the glowing state, whose glow colour and alpha are indexed under
+_FiftyFiftyHintButtonState. Quiz result durations use the result screen's
+text and metric colours, without a separate countdown palette.
+
 4. DETAILED COLOUR INDEX
 Rows include the active theme scopes, exact code variables and Light/Dark
 values. IF/ELSE conditions use the original predicate spelling. References
