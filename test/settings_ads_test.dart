@@ -9,6 +9,8 @@ import 'package:vision_class/services/local_learning_store.dart';
 void main() {
   testWidgets('settings apply and save without a cached account', (tester) async {
     SharedPreferences.setMockInitialValues({'selected_class': 10});
+    await tester.binding.setSurfaceSize(const Size(900, 1500));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
     final controller = VisionThemeController.instance;
     addTearDown(() => controller.applyPreferences(LocalLearningStore.defaultSettings));
     await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
@@ -33,7 +35,7 @@ void main() {
     expect(settings['vibration'], isFalse);
     expect(settings['reducedMotion'], isTrue);
 
-    await tester.scrollUntilVisible(find.text('Clear Bookmarks'), 250);
+    await tester.ensureVisible(find.text('Clear Bookmarks'));
     await tester.tap(find.text('Clear Bookmarks'));
     await tester.pumpAndSettle();
     expect(find.text('Clear bookmarks?'), findsOneWidget);
