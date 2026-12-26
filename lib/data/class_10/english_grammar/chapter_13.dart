@@ -3251,7 +3251,828 @@ Answer: D) The machine switches itself off automatically.
 Explanation: "Itself" is the reflexive pronoun used for a singular non-living thing.
 
 
-END OF SET 3
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 13: Sentence Correction
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+SET 4 TOPIC DISTRIBUTION:
+Adjective and Adverb Errors: 50 MCQs
+Conjunction Errors: 40 MCQs
+Word Order Errors: 10 MCQs
+
+
+TOPIC 6: ADJECTIVE AND ADVERB ERRORS (50 MCQs)
+
+Q301. Correct the sentence: She sings beautiful.
+A) She sings beauty.
+B) She sings beautifully.
+C) She sings beautify.
+D) She sings beautifulness.
+Answer: B) She sings beautifully.
+Explanation: An adverb is required to modify the verb "sings". "Beautifully" is the correct adverb.
+
+Q302. Choose the correct sentence.
+A) He is a carefully driver.
+B) He is a care driver.
+C) He is a careful driver.
+D) He is a carefulness driver.
+Answer: C) He is a careful driver.
+Explanation: An adjective modifies a noun. "Careful" describes the noun "driver".
+
+Q303. Correct the sentence: The boy runs very quick.
+A) The boy runs very quickly.
+B) The boy runs very quickest.
+C) The boy runs very quickness.
+D) The boy runs very quicker.
+Answer: A) The boy runs very quickly.
+Explanation: "Quickly" is an adverb that describes how the boy runs.
+
+Q304. Choose the correct sentence.
+A) She is more taller than her sister.
+B) She is tallest than her sister.
+C) She is most tall than her sister.
+D) She is taller than her sister.
+Answer: D) She is taller than her sister.
+Explanation: We should not use "more" with an adjective that already has the comparative ending "er".
+
+Q305. Correct the sentence: He is the most smartest boy in the class.
+A) He is the more smartest boy in the class.
+B) He is the smartest boy in the class.
+C) He is the smarter boy in the class.
+D) He is the most smarter boy in the class.
+Answer: B) He is the smartest boy in the class.
+Explanation: Double superlatives are incorrect. "Smartest" is already a superlative adjective.
+
+Q306. Choose the correct sentence.
+A) He speaks English fluent.
+B) He speaks English fluency.
+C) He speaks English fluently.
+D) He speaks English fluentness.
+Answer: C) He speaks English fluently.
+Explanation: The adverb "fluently" modifies the verb "speaks".
+
+Q307. Correct the sentence: This flower smells sweetly.
+A) This flower smells sweet.
+B) This flower smells sweetness.
+C) This flower smells sweeten.
+D) This flower smells sweetful.
+Answer: A) This flower smells sweet.
+Explanation: Linking verbs such as "smell" take adjectives when describing the subject.
+
+Q308. Choose the correct sentence.
+A) She looks beautifully today.
+B) She looks beauty today.
+C) She looks beautify today.
+D) She looks beautiful today.
+Answer: D) She looks beautiful today.
+Explanation: The linking verb "looks" is followed by an adjective describing the subject.
+
+Q309. Correct the sentence: He works hardly to support his family.
+A) He works hardestly to support his family.
+B) He works hard to support his family.
+C) He works hardness to support his family.
+D) He works hardful to support his family.
+Answer: B) He works hard to support his family.
+Explanation: "Hard" means with great effort, whereas "hardly" means almost not.
+
+Q310. Choose the correct sentence.
+A) He is a well student.
+B) He is a goodness student.
+C) He is a good student.
+D) He is a goodly student.
+Answer: C) He is a good student.
+Explanation: "Good" is an adjective that describes the noun "student".
+
+Q311. Correct the sentence: She performed good in the examination.
+A) She performed well in the examination.
+B) She performed goodness in the examination.
+C) She performed goodly in the examination.
+D) She performed bestly in the examination.
+Answer: A) She performed well in the examination.
+Explanation: "Well" is the appropriate adverb for describing performance.
+
+Q312. Choose the correct sentence.
+A) This book is more better than that one.
+B) This book is best than that one.
+C) This book is gooder than that one.
+D) This book is better than that one.
+Answer: D) This book is better than that one.
+Explanation: "Better" is the comparative form of "good" and does not require "more".
+
+Q313. Correct the sentence: Rohan is the better player of all.
+A) Rohan is the more better player of all.
+B) Rohan is the best player of all.
+C) Rohan is the gooder player of all.
+D) Rohan is the most best player of all.
+Answer: B) Rohan is the best player of all.
+Explanation: The superlative form "best" is used when comparing someone with an entire group.
+
+Q314. Choose the correct sentence.
+A) This question is difficulter than that one.
+B) This question is most difficult than that one.
+C) This question is more difficult than that one.
+D) This question is difficultest than that one.
+Answer: C) This question is more difficult than that one.
+Explanation: Longer adjectives generally form their comparative degree using "more".
+
+Q315. Correct the sentence: She is the beautifulest girl in the group.
+A) She is the most beautiful girl in the group.
+B) She is the more beautiful girl in the group.
+C) She is the most beautifully girl in the group.
+D) She is the beautifuller girl in the group.
+Answer: A) She is the most beautiful girl in the group.
+Explanation: The superlative degree of "beautiful" is "most beautiful".
+
+Q316. Choose the correct sentence.
+A) The child slept peaceful.
+B) The child slept peace.
+C) The child slept peacefulness.
+D) The child slept peacefully.
+Answer: D) The child slept peacefully.
+Explanation: The adverb "peacefully" describes how the child slept.
+
+Q317. Correct the sentence: He answered the question correct.
+A) He answered the question correctness.
+B) He answered the question correctly.
+C) He answered the question correction.
+D) He answered the question correctful.
+Answer: B) He answered the question correctly.
+Explanation: An adverb is needed to modify the verb "answered".
+
+Q318. Choose the correct sentence.
+A) She is enough strong to lift the box.
+B) She is strongly enough to lift the box.
+C) She is strong enough to lift the box.
+D) She is enough strongly to lift the box.
+Answer: C) She is strong enough to lift the box.
+Explanation: "Enough" is placed after the adjective it modifies.
+
+Q319. Correct the sentence: He is too much tired to walk.
+A) He is too tired to walk.
+B) He is much too much tired to walk.
+C) He is tired too muchly to walk.
+D) He is too tiredly to walk.
+Answer: A) He is too tired to walk.
+Explanation: "Too" directly modifies an adjective to indicate an excessive degree.
+
+Q320. Choose the correct sentence.
+A) The tea is very much hot.
+B) The tea is very hotly.
+C) The tea is much hotness.
+D) The tea is very hot.
+Answer: D) The tea is very hot.
+Explanation: "Very" is used directly before an adjective such as "hot".
+
+Q321. Correct the sentence: He drives very dangerous.
+A) He drives very danger.
+B) He drives very dangerously.
+C) He drives very dangerousness.
+D) He drives very endangered.
+Answer: B) He drives very dangerously.
+Explanation: "Dangerously" is the adverb that modifies the verb "drives".
+
+Q322. Choose the correct sentence.
+A) She spoke polite to the teacher.
+B) She spoke politeness to the teacher.
+C) She spoke politely to the teacher.
+D) She spoke politest to the teacher.
+Answer: C) She spoke politely to the teacher.
+Explanation: The adverb "politely" describes the manner of speaking.
+
+Q323. Correct the sentence: The weather became coldly.
+A) The weather became cold.
+B) The weather became coldness.
+C) The weather became coldful.
+D) The weather became colding.
+Answer: A) The weather became cold.
+Explanation: The linking verb "became" takes an adjective describing the subject.
+
+Q324. Choose the correct sentence.
+A) He is an honestly person.
+B) He is an honesty person.
+C) He is an honestness person.
+D) He is an honest person.
+Answer: D) He is an honest person.
+Explanation: "Honest" is an adjective describing the noun "person".
+
+Q325. Correct the sentence: She looked at me angry.
+A) She looked at me anger.
+B) She looked at me angrily.
+C) She looked at me angriness.
+D) She looked at me angryful.
+Answer: B) She looked at me angrily.
+Explanation: "Angrily" describes the manner in which she looked at the speaker.
+
+Q326. Choose the correct sentence.
+A) The soup tastes deliciously.
+B) The soup tastes deliciousness.
+C) The soup tastes delicious.
+D) The soup tastes deliciousful.
+Answer: C) The soup tastes delicious.
+Explanation: The linking verb "tastes" takes an adjective describing the soup.
+
+Q327. Correct the sentence: He is more wiser than his brother.
+A) He is wiser than his brother.
+B) He is most wiser than his brother.
+C) He is wisest than his brother.
+D) He is more wisest than his brother.
+Answer: A) He is wiser than his brother.
+Explanation: "Wiser" is already the comparative form of "wise".
+
+Q328. Choose the correct sentence.
+A) This is the most easiest question.
+B) This is the more easiest question.
+C) This is the easyest question.
+D) This is the easiest question.
+Answer: D) This is the easiest question.
+Explanation: "Easiest" is the correct superlative form of "easy".
+
+Q329. Correct the sentence: He came lately to school yesterday.
+A) He came latest to school yesterday.
+B) He came late to school yesterday.
+C) He came lateness to school yesterday.
+D) He came lateful to school yesterday.
+Answer: B) He came late to school yesterday.
+Explanation: "Late" means after the expected time, while "lately" means recently.
+
+Q330. Choose the correct sentence.
+A) The horse runs fastly.
+B) The horse runs fastness.
+C) The horse runs fast.
+D) The horse runs fastful.
+Answer: C) The horse runs fast.
+Explanation: "Fast" can function as both an adjective and an adverb.
+
+Q331. Correct the sentence: There are much students in the classroom.
+A) There are many students in the classroom.
+B) There are muchly students in the classroom.
+C) There are a little students in the classroom.
+D) There are less much students in the classroom.
+Answer: A) There are many students in the classroom.
+Explanation: "Many" is used with plural countable nouns such as "students".
+
+Q332. Choose the correct sentence.
+A) There is many water in the tank.
+B) There is a few water in the tank.
+C) There is several water in the tank.
+D) There is much water in the tank.
+Answer: D) There is much water in the tank.
+Explanation: "Much" is used with uncountable nouns such as "water".
+
+Q333. Correct the sentence: I have a little friends in Patna.
+A) I have much friends in Patna.
+B) I have a few friends in Patna.
+C) I have little friends in Patna.
+D) I have a much friends in Patna.
+Answer: B) I have a few friends in Patna.
+Explanation: "A few" indicates a small number of countable things or people.
+
+Q334. Choose the correct sentence.
+A) There is a few milk in the glass.
+B) There is many milk in the glass.
+C) There is a little milk in the glass.
+D) There is several milk in the glass.
+Answer: C) There is a little milk in the glass.
+Explanation: "A little" is used with uncountable nouns to indicate a small quantity.
+
+Q335. Correct the sentence: There are less books on this shelf than on that one.
+A) There are fewer books on this shelf than on that one.
+B) There are little books on this shelf than on that one.
+C) There are fewest books on this shelf than on that one.
+D) There are least books on this shelf than on that one.
+Answer: A) There are fewer books on this shelf than on that one.
+Explanation: In formal grammar, "fewer" is used with plural countable nouns.
+
+Q336. Choose the correct sentence.
+A) Add fewer sugar to my tea.
+B) Add few sugar to my tea.
+C) Add many sugar to my tea.
+D) Add less sugar to my tea.
+Answer: D) Add less sugar to my tea.
+Explanation: "Less" is used with uncountable nouns such as "sugar".
+
+Q337. Correct the sentence: She is as taller as her mother.
+A) She is as tallest as her mother.
+B) She is as tall as her mother.
+C) She is as more tall as her mother.
+D) She is as most tall as her mother.
+Answer: B) She is as tall as her mother.
+Explanation: The structure "as...as" requires the positive degree of an adjective.
+
+Q338. Choose the correct sentence.
+A) He is not as stronger as Ravi.
+B) He is not as strongest as Ravi.
+C) He is not as strong as Ravi.
+D) He is not as more strong as Ravi.
+Answer: C) He is not as strong as Ravi.
+Explanation: The positive degree is used between "as" and "as".
+
+Q339. Correct the sentence: This is the baddest mistake I have ever made.
+A) This is the worst mistake I have ever made.
+B) This is the worse mistake I have ever made.
+C) This is the most worst mistake I have ever made.
+D) This is the more bad mistake I have ever made.
+Answer: A) This is the worst mistake I have ever made.
+Explanation: The superlative degree of "bad" is "worst".
+
+Q340. Choose the correct sentence.
+A) His condition is badder than before.
+B) His condition is worst than before.
+C) His condition is more worse than before.
+D) His condition is worse than before.
+Answer: D) His condition is worse than before.
+Explanation: "Worse" is the comparative degree of "bad".
+
+Q341. Correct the sentence: The examination was surprisingly easily.
+A) The examination was surprising easily.
+B) The examination was surprisingly easy.
+C) The examination was surprisingly easiness.
+D) The examination was surprising easiest.
+Answer: B) The examination was surprisingly easy.
+Explanation: "Easy" describes the examination, while "surprisingly" modifies the adjective.
+
+Q342. Choose the correct sentence.
+A) The students listened attentive.
+B) The students listened attention.
+C) The students listened attentively.
+D) The students listened attentiveness.
+Answer: C) The students listened attentively.
+Explanation: The adverb "attentively" describes how the students listened.
+
+Q343. Correct the sentence: The old man walked slow.
+A) The old man walked slowly.
+B) The old man walked slowness.
+C) The old man walked slowful.
+D) The old man walked slowestly.
+Answer: A) The old man walked slowly.
+Explanation: "Slowly" is the standard adverb used to describe the manner of walking.
+
+Q344. Choose the correct sentence.
+A) She is extreme happy today.
+B) She is extremity happy today.
+C) She is extreme happiness today.
+D) She is extremely happy today.
+Answer: D) She is extremely happy today.
+Explanation: The adverb "extremely" modifies the adjective "happy".
+
+Q345. Correct the sentence: The news made him sadly.
+A) The news made him sadness.
+B) The news made him sad.
+C) The news made him sadlyness.
+D) The news made him sadful.
+Answer: B) The news made him sad.
+Explanation: The adjective "sad" describes the condition of the object "him".
+
+Q346. Choose the correct sentence.
+A) She completed the work successful.
+B) She completed the work success.
+C) She completed the work successfully.
+D) She completed the work successfulness.
+Answer: C) She completed the work successfully.
+Explanation: "Successfully" is an adverb that describes how the work was completed.
+
+Q347. Correct the sentence: He is comparatively more younger than his colleague.
+A) He is younger than his colleague.
+B) He is more youngest than his colleague.
+C) He is comparatively youngest than his colleague.
+D) He is most younger than his colleague.
+Answer: A) He is younger than his colleague.
+Explanation: "Younger" is already a comparative adjective and does not require "more".
+
+Q348. Choose the correct sentence.
+A) The children were happily and excited.
+B) The children were happiness and excited.
+C) The children were happy and excitedly.
+D) The children were happy and excited.
+Answer: D) The children were happy and excited.
+Explanation: Both "happy" and "excited" are adjectives describing the children.
+
+Q349. Correct the sentence: This road is narrowest than that road.
+A) This road is most narrow than that road.
+B) This road is narrower than that road.
+C) This road is more narrower than that road.
+D) This road is the narrowest than that road.
+Answer: B) This road is narrower than that road.
+Explanation: The comparative degree "narrower" is used when comparing two roads.
+
+Q350. Choose the correct sentence.
+A) He solved the problem intelligent.
+B) He solved the problem intelligence.
+C) He solved the problem intelligently.
+D) He solved the problem intelligentness.
+Answer: C) He solved the problem intelligently.
+Explanation: "Intelligently" is the adverb that modifies the verb "solved".
+
+
+TOPIC 7: CONJUNCTION ERRORS (40 MCQs)
+
+Q351. Correct the sentence: Although he is poor, but he is honest.
+A) Although he is poor, he is honest.
+B) Although he is poor, because he is honest.
+C) Although he is poor, so he is honest.
+D) Although he is poor, and he is honest.
+Answer: A) Although he is poor, he is honest.
+Explanation: "Although" already expresses contrast, so "but" is unnecessary.
+
+Q352. Choose the correct sentence.
+A) Because he was ill, so he stayed at home.
+B) Because he was ill, but he stayed at home.
+C) Because he was ill, and he stayed at home.
+D) Because he was ill, he stayed at home.
+Answer: D) Because he was ill, he stayed at home.
+Explanation: "Because" introduces a reason and does not require "so" before the main clause.
+
+Q353. Correct the sentence: Work hard and you will fail.
+A) Work hard because you will fail.
+B) Work hard or you will fail.
+C) Work hard but you will fail.
+D) Work hard although you will fail.
+Answer: B) Work hard or you will fail.
+Explanation: "Or" introduces an undesirable result if the instruction is not followed.
+
+Q354. Choose the correct sentence.
+A) Either Ravi nor Mohan will attend the meeting.
+B) Either Ravi and Mohan will attend the meeting.
+C) Either Ravi or Mohan will attend the meeting.
+D) Either Ravi but Mohan will attend the meeting.
+Answer: C) Either Ravi or Mohan will attend the meeting.
+Explanation: The correct correlative conjunction pair is "either...or".
+
+Q355. Correct the sentence: Neither Ram or Shyam was present.
+A) Neither Ram nor Shyam was present.
+B) Neither Ram and Shyam was present.
+C) Neither Ram but Shyam was present.
+D) Neither Ram so Shyam was present.
+Answer: A) Neither Ram nor Shyam was present.
+Explanation: "Neither" must be paired with "nor" to express two negative alternatives.
+
+Q356. Choose the correct sentence.
+A) Both Riya or Priya are intelligent.
+B) Both Riya nor Priya are intelligent.
+C) Both Riya but Priya are intelligent.
+D) Both Riya and Priya are intelligent.
+Answer: D) Both Riya and Priya are intelligent.
+Explanation: The correct conjunction pair is "both...and".
+
+Q357. Correct the sentence: He is not only intelligent and also hardworking.
+A) He is not only intelligent or also hardworking.
+B) He is not only intelligent but also hardworking.
+C) He is not only intelligent nor also hardworking.
+D) He is not only intelligent so also hardworking.
+Answer: B) He is not only intelligent but also hardworking.
+Explanation: The correct correlative conjunction pair is "not only...but also".
+
+Q358. Choose the correct sentence.
+A) No sooner had he arrived when it began to rain.
+B) No sooner had he arrived then it began to rain.
+C) No sooner had he arrived than it began to rain.
+D) No sooner had he arrived while it began to rain.
+Answer: C) No sooner had he arrived than it began to rain.
+Explanation: "No sooner" is correctly followed by "than".
+
+Q359. Correct the sentence: Hardly had I reached home than the phone rang.
+A) Hardly had I reached home when the phone rang.
+B) Hardly had I reached home but the phone rang.
+C) Hardly had I reached home so the phone rang.
+D) Hardly had I reached home because the phone rang.
+Answer: A) Hardly had I reached home when the phone rang.
+Explanation: The standard construction is "hardly...when".
+
+Q360. Choose the correct sentence.
+A) Scarcely had the match begun than it started raining.
+B) Scarcely had the match begun but it started raining.
+C) Scarcely had the match begun so it started raining.
+D) Scarcely had the match begun when it started raining.
+Answer: D) Scarcely had the match begun when it started raining.
+Explanation: "Scarcely" is followed by "when" to express two events occurring in quick succession.
+
+Q361. Correct the sentence: Unless you do not study, you will fail.
+A) Unless you did not study, you will fail.
+B) Unless you study, you will fail.
+C) Unless you will not study, you will fail.
+D) Unless you not study, you will fail.
+Answer: B) Unless you study, you will fail.
+Explanation: "Unless" means "if not", so another negative is unnecessary here.
+
+Q362. Choose the correct sentence.
+A) Wait here until I will not return.
+B) Wait here until I returning.
+C) Wait here until I return.
+D) Wait here until I returns.
+Answer: C) Wait here until I return.
+Explanation: "Until" introduces the time up to which an action continues.
+
+Q363. Correct the sentence: He is so weak as he cannot walk.
+A) He is so weak that he cannot walk.
+B) He is so weak than he cannot walk.
+C) He is so weak but he cannot walk.
+D) He is so weak nor he cannot walk.
+Answer: A) He is so weak that he cannot walk.
+Explanation: The structure "so...that" expresses a degree and its result.
+
+Q364. Choose the correct sentence.
+A) It was such a difficult question as nobody could answer it.
+B) It was such a difficult question than nobody could answer it.
+C) It was such a difficult question nor nobody could answer it.
+D) It was such a difficult question that nobody could answer it.
+Answer: D) It was such a difficult question that nobody could answer it.
+Explanation: The correct result construction is "such...that".
+
+Q365. Correct the sentence: He studied hard so as he could pass the examination.
+A) He studied hard than he could pass the examination.
+B) He studied hard so that he could pass the examination.
+C) He studied hard nor he could pass the examination.
+D) He studied hard unless he could pass the examination.
+Answer: B) He studied hard so that he could pass the examination.
+Explanation: "So that" introduces a clause expressing purpose.
+
+Q366. Choose the correct sentence.
+A) I do not know whether he will come nor not.
+B) I do not know whether he will come and not.
+C) I do not know whether he will come or not.
+D) I do not know whether he will come but not.
+Answer: C) I do not know whether he will come or not.
+Explanation: The correct conjunction pair is "whether...or".
+
+Q367. Correct the sentence: He was hungry, because he ate some food.
+A) He was hungry, so he ate some food.
+B) He was hungry, nor he ate some food.
+C) He was hungry, unless he ate some food.
+D) He was hungry, although he ate some food.
+Answer: A) He was hungry, so he ate some food.
+Explanation: "So" introduces the result of being hungry.
+
+Q368. Choose the correct sentence.
+A) She is poor or honest, although both qualities are true.
+B) She is poor nor honest, although both qualities are true.
+C) She is poor unless honest, although both qualities are true.
+D) She is poor but honest.
+Answer: D) She is poor but honest.
+Explanation: "But" connects two contrasting qualities.
+
+Q369. Correct the sentence: I stayed at home but it was raining heavily.
+A) I stayed at home nor it was raining heavily.
+B) I stayed at home because it was raining heavily.
+C) I stayed at home or it was raining heavily.
+D) I stayed at home unless it was raining heavily.
+Answer: B) I stayed at home because it was raining heavily.
+Explanation: "Because" introduces the reason for staying at home.
+
+Q370. Choose the correct sentence.
+A) You cannot enter unless you do not have permission.
+B) You cannot enter unless you having permission.
+C) You cannot enter unless you have permission.
+D) You cannot enter unless you has permission.
+Answer: C) You cannot enter unless you have permission.
+Explanation: "Unless" introduces a negative condition and means "if not".
+
+Q371. Correct the sentence: As soon than the bell rang, the students left.
+A) As soon as the bell rang, the students left.
+B) As soon but the bell rang, the students left.
+C) As soon nor the bell rang, the students left.
+D) As soon so the bell rang, the students left.
+Answer: A) As soon as the bell rang, the students left.
+Explanation: "As soon as" is a conjunction expressing immediate succession.
+
+Q372. Choose the correct sentence.
+A) I will call you as soon than I reach Patna.
+B) I will call you as soon but I reach Patna.
+C) I will call you as soon nor I reach Patna.
+D) I will call you as soon as I reach Patna.
+Answer: D) I will call you as soon as I reach Patna.
+Explanation: "As soon as" introduces an action that immediately follows another action.
+
+Q373. Correct the sentence: He behaves as though he is knowing everything.
+A) He behaves as though he know everything.
+B) He behaves as though he knew everything.
+C) He behaves as though he knowing everything.
+D) He behaves as though he has knowing everything.
+Answer: B) He behaves as though he knew everything.
+Explanation: "As though" can be followed by the past tense to describe an unreal or imagined situation.
+
+Q374. Choose the correct sentence.
+A) The more you practise, more better you become.
+B) The more you practise, the best you become.
+C) The more you practise, the better you become.
+D) The most you practise, the better you become.
+Answer: C) The more you practise, the better you become.
+Explanation: The structure "the more...the better" expresses a proportional relationship.
+
+Q375. Correct the sentence: He ran fast lest he should not miss the train.
+A) He ran fast lest he should miss the train.
+B) He ran fast lest he will miss the train.
+C) He ran fast lest he does not miss the train.
+D) He ran fast lest he would not miss the train.
+Answer: A) He ran fast lest he should miss the train.
+Explanation: "Lest" means "for fear that", so an additional negative is unnecessary here.
+
+Q376. Choose the correct sentence.
+A) Take an umbrella lest you should not get wet.
+B) Take an umbrella lest you will get wet.
+C) Take an umbrella lest you getting wet.
+D) Take an umbrella lest you should get wet.
+Answer: D) Take an umbrella lest you should get wet.
+Explanation: In traditional school grammar, "lest" is commonly followed by "should" and the base verb.
+
+Q377. Correct the sentence: I cannot decide if to go or stay.
+A) I cannot decide because to go or stay.
+B) I cannot decide whether to go or stay.
+C) I cannot decide unless to go or stay.
+D) I cannot decide although to go or stay.
+Answer: B) I cannot decide whether to go or stay.
+Explanation: "Whether" is used before an infinitive when expressing a choice.
+
+Q378. Choose the correct sentence.
+A) She likes neither tea or coffee.
+B) She likes neither tea and coffee.
+C) She likes neither tea nor coffee.
+D) She likes neither tea but coffee.
+Answer: C) She likes neither tea nor coffee.
+Explanation: "Neither...nor" connects two negative alternatives.
+
+Q379. Correct the sentence: You may choose either the red pen nor the blue pen.
+A) You may choose either the red pen or the blue pen.
+B) You may choose either the red pen and the blue pen.
+C) You may choose either the red pen but the blue pen.
+D) You may choose either the red pen so the blue pen.
+Answer: A) You may choose either the red pen or the blue pen.
+Explanation: "Either...or" expresses a choice between two alternatives.
+
+Q380. Choose the correct sentence.
+A) He is both a singer or a dancer.
+B) He is both a singer nor a dancer.
+C) He is both a singer but a dancer.
+D) He is both a singer and a dancer.
+Answer: D) He is both a singer and a dancer.
+Explanation: "Both...and" connects two qualities or identities.
+
+Q381. Correct the sentence: She not only writes poems but also stories.
+A) She writes not only poems or also stories.
+B) She writes not only poems but also stories.
+C) She writes not only poems nor also stories.
+D) She writes not only poems so also stories.
+Answer: B) She writes not only poems but also stories.
+Explanation: Correlative conjunctions should connect grammatically parallel elements, such as "poems" and "stories".
+
+Q382. Choose the correct sentence.
+A) Even though he was tired, but he continued working.
+B) Even though he was tired, so he continued working.
+C) Even though he was tired, he continued working.
+D) Even though he was tired, because he continued working.
+Answer: C) Even though he was tired, he continued working.
+Explanation: "Even though" already introduces contrast, so another contrasting conjunction is unnecessary.
+
+Q383. Correct the sentence: Since you are busy, so I will come later.
+A) Since you are busy, I will come later.
+B) Since you are busy, but I will come later.
+C) Since you are busy, nor I will come later.
+D) Since you are busy, or I will come later.
+Answer: A) Since you are busy, I will come later.
+Explanation: When "since" introduces a reason, "so" is unnecessary before the main clause.
+
+Q384. Choose the correct sentence.
+A) If you work hard, because you will succeed.
+B) If you work hard, nor you will succeed.
+C) If you work hard, although you will succeed.
+D) If you work hard, you will succeed.
+Answer: D) If you work hard, you will succeed.
+Explanation: "If" introduces a condition followed by its possible result.
+
+Q385. Correct the sentence: I will help you provided than you tell me the truth.
+A) I will help you provided but you tell me the truth.
+B) I will help you provided that you tell me the truth.
+C) I will help you provided nor you tell me the truth.
+D) I will help you provided because you tell me the truth.
+Answer: B) I will help you provided that you tell me the truth.
+Explanation: "Provided that" introduces a condition that must be fulfilled.
+
+Q386. Choose the correct sentence.
+A) He waited as long than he could.
+B) He waited as long but he could.
+C) He waited as long as he could.
+D) He waited as long nor he could.
+Answer: C) He waited as long as he could.
+Explanation: "As long as" is the correct expression for indicating duration in this sentence.
+
+Q387. Correct the sentence: I was reading during my brother was watching television.
+A) I was reading while my brother was watching television.
+B) I was reading despite my brother was watching television.
+C) I was reading because of my brother was watching television.
+D) I was reading in spite of my brother was watching television.
+Answer: A) I was reading while my brother was watching television.
+Explanation: "While" connects two actions occurring at the same time.
+
+Q388. Choose the correct sentence.
+A) Despite he was ill, he attended school.
+B) In spite of he was ill, he attended school.
+C) Because of he was ill, he attended school.
+D) Although he was ill, he attended school.
+Answer: D) Although he was ill, he attended school.
+Explanation: "Although" can introduce a complete clause containing a subject and verb.
+
+Q389. Correct the sentence: He could not attend school because of he was sick.
+A) He could not attend school despite he was sick.
+B) He could not attend school because he was sick.
+C) He could not attend school during he was sick.
+D) He could not attend school in spite of he was sick.
+Answer: B) He could not attend school because he was sick.
+Explanation: "Because" is followed by a clause, whereas "because of" is followed by a noun or noun phrase.
+
+Q390. Choose the correct sentence.
+A) Hurry up, because you will otherwise miss the bus, but.
+B) Hurry up, nor you will miss the bus.
+C) Hurry up, or you will miss the bus.
+D) Hurry up, unless you will miss the bus.
+Answer: C) Hurry up, or you will miss the bus.
+Explanation: "Or" introduces the negative consequence of not following an instruction.
+
+
+TOPIC 8: WORD ORDER ERRORS
+(First 10 MCQs)
+
+Q391. Choose the correct sentence.
+A) He always comes to school on time.
+B) He comes always to on time school.
+C) Always he to school comes on time.
+D) He to school always on time comes.
+Answer: A) He always comes to school on time.
+Explanation: Adverbs of frequency such as "always" generally come before the main verb.
+
+Q392. Correct the sentence: She a beautiful song sings.
+A) She beautiful sings a song.
+B) She a song beautiful sings.
+C) She song a beautiful sings.
+D) She sings a beautiful song.
+Answer: D) She sings a beautiful song.
+Explanation: The normal English sentence structure is subject + verb + object.
+
+Q393. Choose the correct sentence.
+A) Where you are going?
+B) Where are you going?
+C) Where going are you?
+D) Where you going are?
+Answer: B) Where are you going?
+Explanation: In direct questions, the helping verb generally comes before the subject.
+
+Q394. Correct the sentence: I do not know where does he live.
+A) I do not know where lives he.
+B) I do not know where he does live?
+C) I do not know where he lives.
+D) I do not know where do he live.
+Answer: C) I do not know where he lives.
+Explanation: Indirect questions follow normal statement word order: subject + verb.
+
+Q395. Choose the correct sentence.
+A) She has already completed her homework.
+B) She already her homework has completed.
+C) She has her completed already homework.
+D) She completed has already her homework.
+Answer: A) She has already completed her homework.
+Explanation: "Already" is commonly placed between the helping verb and the main verb.
+
+Q396. Correct the sentence: He enough is intelligent to solve the problem.
+A) He enough intelligent is to solve the problem.
+B) He is enough intelligent to solve the problem.
+C) He intelligent is enough to solve the problem.
+D) He is intelligent enough to solve the problem.
+Answer: D) He is intelligent enough to solve the problem.
+Explanation: "Enough" is placed after the adjective it modifies.
+
+Q397. Choose the correct sentence.
+A) Never I have seen such a beautiful place.
+B) Never have I seen such a beautiful place.
+C) Never seen I have such a beautiful place.
+D) Never I seen have such a beautiful place.
+Answer: B) Never have I seen such a beautiful place.
+Explanation: When a negative adverb such as "never" begins a sentence, the helping verb comes before the subject.
+
+Q398. Correct the sentence: What you are doing now?
+A) What doing you are now?
+B) What you doing are now?
+C) What are you doing now?
+D) What are doing you now?
+Answer: C) What are you doing now?
+Explanation: The correct question structure is question word + helping verb + subject + main verb.
+
+Q399. Choose the correct sentence.
+A) My father bought a new car yesterday.
+B) My father a new bought car yesterday.
+C) My father bought new a car yesterday.
+D) My father car a new bought yesterday.
+Answer: A) My father bought a new car yesterday.
+Explanation: The standard word order is subject + verb + object + time expression.
+
+Q400. Correct the sentence: No sooner he had reached the station than the train left.
+A) No sooner he reached had the station than the train left.
+B) No sooner reached he had the station than the train left.
+C) No sooner he the station had reached than the train left.
+D) No sooner had he reached the station than the train left.
+Answer: D) No sooner had he reached the station than the train left.
+Explanation: When a sentence begins with "no sooner", the helping verb comes before the subject.
+
+
+END OF SET 4
 
 QUESTION BANK PROGRESS
 
@@ -3260,20 +4081,20 @@ Subject-Verb Agreement Errors: 60/60
 Article Errors: 60/60
 Preposition Errors: 60/60
 Pronoun Errors: 50/50
-Adjective and Adverb Errors: 0/50
-Conjunction Errors: 0/40
-Word Order Errors: 0/40
+Adjective and Adverb Errors: 50/50
+Conjunction Errors: 40/40
+Word Order Errors: 10/40
 Incorrect Word Usage: 0/40
 Mixed Error Detection: 0/30
 
-Total MCQs Completed: 300/500
-Remaining MCQs: 200
-Progress: 60%
+Total MCQs Completed: 400/500
+Remaining MCQs: 100
+Progress: 80%
 
-NEXT SET: QUESTIONS 301–400
+NEXT SET: QUESTIONS 401–500
 
-Adjective and Adverb Errors: 50 MCQs
-Conjunction Errors: 40 MCQs
-Word Order Errors: 10 MCQs
+Word Order Errors: 30 MCQs
+Incorrect Word Usage: 40 MCQs
+Mixed Error Detection: 30 MCQs
 
 These are original practice MCQs prepared at Bihar Board Class 10 English Grammar level, not official previous-year board questions.
