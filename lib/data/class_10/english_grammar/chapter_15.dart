@@ -806,4 +806,817 @@ Answer: B) Stingy
 Explanation: Generous means willing to give freely, whereas stingy means unwilling to give or spend.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 15: Antonyms
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 2: NOUN ANTONYMS (70 MCQs)
+
+Q101. Choose the antonym of "Freedom".
+A) Liberty
+B) Independence
+C) Captivity
+D) Autonomy
+Answer: C) Captivity
+Explanation: Freedom means being free, whereas captivity means being held against one's will.
+
+Q102. Choose the antonym of "Courage".
+A) Cowardice
+B) Bravery
+C) Boldness
+D) Fearlessness
+Answer: A) Cowardice
+Explanation: Courage means bravery, whereas cowardice means a lack of courage.
+
+Q103. Choose the antonym of "Knowledge".
+A) Wisdom
+B) Awareness
+C) Understanding
+D) Ignorance
+Answer: D) Ignorance
+Explanation: Knowledge means having information, whereas ignorance means lacking knowledge.
+
+Q104. Choose the antonym of "Poverty".
+A) Hardship
+B) Wealth
+C) Misery
+D) Deprivation
+Answer: B) Wealth
+Explanation: Poverty means a lack of money, whereas wealth means an abundance of money.
+
+Q105. Choose the antonym of "Honesty".
+A) Sincerity
+B) Truthfulness
+C) Dishonesty
+D) Integrity
+Answer: C) Dishonesty
+Explanation: Honesty means being truthful, whereas dishonesty means being deceitful.
+
+Q106. Choose the antonym of "Strength".
+A) Weakness
+B) Power
+C) Force
+D) Energy
+Answer: A) Weakness
+Explanation: Strength means having power, whereas weakness means lacking power.
+
+Q107. Choose the antonym of "Arrival".
+A) Entrance
+B) Approach
+C) Appearance
+D) Departure
+Answer: D) Departure
+Explanation: Arrival means reaching a place, whereas departure means leaving it.
+
+Q108. Choose the antonym of "Presence".
+A) Attendance
+B) Absence
+C) Availability
+D) Existence
+Answer: B) Absence
+Explanation: Presence means being somewhere, whereas absence means not being there.
+
+Q109. Choose the antonym of "Pleasure".
+A) Enjoyment
+B) Delight
+C) Displeasure
+D) Satisfaction
+Answer: C) Displeasure
+Explanation: Pleasure means enjoyment, whereas displeasure means dissatisfaction.
+
+Q110. Choose the antonym of "Beauty".
+A) Ugliness
+B) Charm
+C) Elegance
+D) Attractiveness
+Answer: A) Ugliness
+Explanation: Beauty means attractive appearance, whereas ugliness means unattractive appearance.
+
+Q111. Choose the antonym of "Justice".
+A) Fairness
+B) Equality
+C) Impartiality
+D) Injustice
+Answer: D) Injustice
+Explanation: Justice means fair treatment, whereas injustice means unfair treatment.
+
+Q112. Choose the antonym of "Patience".
+A) Tolerance
+B) Impatience
+C) Calmness
+D) Endurance
+Answer: B) Impatience
+Explanation: Patience means the ability to wait calmly, whereas impatience means difficulty in waiting calmly.
+
+Q113. Choose the antonym of "Unity".
+A) Division
+B) Harmony
+C) Union
+D) Togetherness
+Answer: A) Division
+Explanation: Unity means being united, whereas division means being separated.
+
+Q114. Choose the antonym of "Order".
+A) Arrangement
+B) Organisation
+C) System
+D) Disorder
+Answer: D) Disorder
+Explanation: Order means proper arrangement, whereas disorder means a lack of arrangement.
+
+Q115. Choose the antonym of "Wisdom".
+A) Intelligence
+B) Judgement
+C) Folly
+D) Understanding
+Answer: C) Folly
+Explanation: Wisdom means good judgement, whereas folly means foolishness.
+
+Q116. Choose the antonym of "Agreement".
+A) Consent
+B) Disagreement
+C) Approval
+D) Acceptance
+Answer: B) Disagreement
+Explanation: Agreement means having the same opinion, whereas disagreement means having different opinions.
+
+Q117. Choose the antonym of "Kindness".
+A) Compassion
+B) Sympathy
+C) Generosity
+D) Cruelty
+Answer: D) Cruelty
+Explanation: Kindness means caring for others, whereas cruelty means causing suffering without sympathy.
+
+Q118. Choose the antonym of "Respect".
+A) Disrespect
+B) Honour
+C) Esteem
+D) Admiration
+Answer: A) Disrespect
+Explanation: Respect means showing regard for someone, whereas disrespect means showing a lack of regard.
+
+Q119. Choose the antonym of "Innocence".
+A) Purity
+B) Harmlessness
+C) Guilt
+D) Blamelessness
+Answer: C) Guilt
+Explanation: Innocence means being free from wrongdoing, whereas guilt means responsibility for wrongdoing.
+
+Q120. Choose the antonym of "Equality".
+A) Fairness
+B) Inequality
+C) Balance
+D) Equivalence
+Answer: B) Inequality
+Explanation: Equality means having equal status or value, whereas inequality means having unequal status or value.
+
+Q121. Choose the antonym of "Advantage".
+A) Benefit
+B) Gain
+C) Opportunity
+D) Disadvantage
+Answer: D) Disadvantage
+Explanation: An advantage is a favourable condition, whereas a disadvantage is an unfavourable condition.
+
+Q122. Choose the antonym of "Entrance".
+A) Exit
+B) Entry
+C) Admission
+D) Access
+Answer: A) Exit
+Explanation: An entrance is a way into a place, whereas an exit is a way out.
+
+Q123. Choose the antonym of "Beginning".
+A) Opening
+B) Start
+C) Ending
+D) Commencement
+Answer: C) Ending
+Explanation: Beginning means the starting point, whereas ending means the finishing point.
+
+Q124. Choose the antonym of "Growth".
+A) Development
+B) Decline
+C) Expansion
+D) Progress
+Answer: B) Decline
+Explanation: Growth means an increase or development, whereas decline means a reduction.
+
+Q125. Choose the antonym of "Progress".
+A) Advancement
+B) Improvement
+C) Development
+D) Regression
+Answer: D) Regression
+Explanation: Progress means moving forward, whereas regression means returning to an earlier or worse state.
+
+Q126. Choose the antonym of "Creation".
+A) Destruction
+B) Formation
+C) Production
+D) Construction
+Answer: A) Destruction
+Explanation: Creation means bringing something into existence, whereas destruction means ruining it.
+
+Q127. Choose the antonym of "Acceptance".
+A) Approval
+B) Consent
+C) Rejection
+D) Admission
+Answer: C) Rejection
+Explanation: Acceptance means agreeing to receive something, whereas rejection means refusing it.
+
+Q128. Choose the antonym of "Approval".
+A) Permission
+B) Disapproval
+C) Consent
+D) Support
+Answer: B) Disapproval
+Explanation: Approval means expressing acceptance, whereas disapproval means expressing opposition.
+
+Q129. Choose the antonym of "Employment".
+A) Occupation
+B) Work
+C) Service
+D) Unemployment
+Answer: D) Unemployment
+Explanation: Employment means having a job, whereas unemployment means being without a job.
+
+Q130. Choose the antonym of "Health".
+A) Illness
+B) Fitness
+C) Wellness
+D) Well-being
+Answer: A) Illness
+Explanation: Health refers to being well, whereas illness refers to being unwell.
+
+Q131. Choose the antonym of "Abundance".
+A) Plenty
+B) Prosperity
+C) Scarcity
+D) Excess
+Answer: C) Scarcity
+Explanation: Abundance means having plenty, whereas scarcity means having an insufficient supply.
+
+Q132. Choose the antonym of "Reward".
+A) Prize
+B) Punishment
+C) Award
+D) Recognition
+Answer: B) Punishment
+Explanation: A reward is given for good performance, whereas punishment is imposed for wrongdoing.
+
+Q133. Choose the antonym of "Comfort".
+A) Ease
+B) Relief
+C) Relaxation
+D) Discomfort
+Answer: D) Discomfort
+Explanation: Comfort means a state of ease, whereas discomfort means a lack of ease.
+
+Q134. Choose the antonym of "Security".
+A) Insecurity
+B) Protection
+C) Safety
+D) Stability
+Answer: A) Insecurity
+Explanation: Security means being protected, whereas insecurity means lacking protection or confidence.
+
+Q135. Choose the antonym of "Confidence".
+A) Assurance
+B) Certainty
+C) Doubt
+D) Self-belief
+Answer: C) Doubt
+Explanation: Confidence means having belief or trust, whereas doubt means uncertainty.
+
+Q136. Choose the antonym of "Optimism".
+A) Hopefulness
+B) Pessimism
+C) Positivity
+D) Confidence
+Answer: B) Pessimism
+Explanation: Optimism means expecting favourable outcomes, whereas pessimism means expecting unfavourable outcomes.
+
+Q137. Choose the antonym of "Generosity".
+A) Charity
+B) Kindness
+C) Giving
+D) Stinginess
+Answer: D) Stinginess
+Explanation: Generosity means willingness to give, whereas stinginess means unwillingness to give.
+
+Q138. Choose the antonym of "Humility".
+A) Arrogance
+B) Modesty
+C) Simplicity
+D) Meekness
+Answer: A) Arrogance
+Explanation: Humility means being modest, whereas arrogance means having excessive self-importance.
+
+Q139. Choose the antonym of "Harmony".
+A) Agreement
+B) Unity
+C) Discord
+D) Cooperation
+Answer: C) Discord
+Explanation: Harmony means peaceful agreement, whereas discord means disagreement or conflict.
+
+Q140. Choose the antonym of "Friendship".
+A) Companionship
+B) Enmity
+C) Affection
+D) Fellowship
+Answer: B) Enmity
+Explanation: Friendship means a friendly relationship, whereas enmity means hostility.
+
+Q141. Choose the antonym of "Permission".
+A) Consent
+B) Approval
+C) Authorisation
+D) Prohibition
+Answer: D) Prohibition
+Explanation: Permission means allowing something, whereas prohibition means forbidding it.
+
+Q142. Choose the antonym of "Import".
+A) Export
+B) Purchase
+C) Acquisition
+D) Receipt
+Answer: A) Export
+Explanation: Import means bringing goods into a country, whereas export means sending goods out.
+
+Q143. Choose the antonym of "Supply" in economics.
+A) Stock
+B) Provision
+C) Demand
+D) Availability
+Answer: C) Demand
+Explanation: Supply refers to goods available for sale, whereas demand refers to buyers' willingness to purchase them.
+
+Q144. Choose the antonym of "Income" in financial usage.
+A) Revenue
+B) Expenditure
+C) Earnings
+D) Receipts
+Answer: B) Expenditure
+Explanation: Income means money received, whereas expenditure means money spent.
+
+Q145. Choose the antonym of "Credit" in accounting.
+A) Deposit
+B) Balance
+C) Receipt
+D) Debit
+Answer: D) Debit
+Explanation: Credit and debit represent opposite sides of an accounting entry.
+
+Q146. Choose the antonym of "Employer".
+A) Employee
+B) Owner
+C) Recruiter
+D) Proprietor
+Answer: A) Employee
+Explanation: An employer provides employment, whereas an employee works for an employer.
+
+Q147. Choose the antonym of "Buyer".
+A) Customer
+B) Purchaser
+C) Seller
+D) Consumer
+Answer: C) Seller
+Explanation: A buyer purchases goods, whereas a seller sells goods.
+
+Q148. Choose the antonym of "Donor".
+A) Contributor
+B) Recipient
+C) Benefactor
+D) Giver
+Answer: B) Recipient
+Explanation: A donor gives something, whereas a recipient receives it.
+
+Q149. Choose the antonym of "Leader".
+A) Chief
+B) Head
+C) Commander
+D) Follower
+Answer: D) Follower
+Explanation: A leader guides others, whereas a follower follows someone else's guidance.
+
+Q150. Choose the antonym of "Master" in the historical context of slavery.
+A) Slave
+B) Owner
+C) Ruler
+D) Lord
+Answer: A) Slave
+Explanation: Historically, a master exercised control, whereas a slave was subjected to that control.
+
+Q151. Choose the antonym of "Ancestor".
+A) Forefather
+B) Predecessor
+C) Descendant
+D) Forebear
+Answer: C) Descendant
+Explanation: An ancestor belongs to an earlier generation, whereas a descendant belongs to a later generation.
+
+Q152. Choose the antonym of "Predecessor".
+A) Ancestor
+B) Successor
+C) Forerunner
+D) Precursor
+Answer: B) Successor
+Explanation: A predecessor comes before someone, whereas a successor comes after them.
+
+Q153. Choose the antonym of "Majority".
+A) Most
+B) Greater number
+C) Bulk
+D) Minority
+Answer: D) Minority
+Explanation: Majority means the greater part of a group, whereas minority means the smaller part.
+
+Q154. Choose the antonym of "Urbanisation".
+A) Ruralisation
+B) Industrialisation
+C) Modernisation
+D) City development
+Answer: A) Ruralisation
+Explanation: Urbanisation involves growth towards urban living, whereas ruralisation involves a shift towards rural living.
+
+Q155. Choose the antonym of "Expansion".
+A) Enlargement
+B) Extension
+C) Contraction
+D) Growth
+Answer: C) Contraction
+Explanation: Expansion means becoming larger, whereas contraction means becoming smaller.
+
+Q156. Choose the antonym of "Addition".
+A) Increase
+B) Subtraction
+C) Supplement
+D) Inclusion
+Answer: B) Subtraction
+Explanation: Addition means adding something, whereas subtraction means taking something away.
+
+Q157. Choose the antonym of "Multiplication".
+A) Increase
+B) Repetition
+C) Product formation
+D) Division
+Answer: D) Division
+Explanation: Multiplication and division are inverse mathematical operations.
+
+Q158. Choose the antonym of "Elevation".
+A) Depression
+B) Height
+C) Rise
+D) Ascent
+Answer: A) Depression
+Explanation: In geography, elevation refers to raised land, whereas depression refers to a lowered area.
+
+Q159. Choose the antonym of "Ascent".
+A) Climb
+B) Rise
+C) Descent
+D) Elevation
+Answer: C) Descent
+Explanation: Ascent means upward movement, whereas descent means downward movement.
+
+Q160. Choose the antonym of "Motion".
+A) Movement
+B) Rest
+C) Activity
+D) Mobility
+Answer: B) Rest
+Explanation: Motion means movement, whereas rest means a state without movement.
+
+Q161. Choose the antonym of "Noise".
+A) Sound
+B) Disturbance
+C) Clamour
+D) Silence
+Answer: D) Silence
+Explanation: Noise means audible disturbance, whereas silence means the absence of sound.
+
+Q162. Choose the antonym of "Light" as a noun referring to illumination.
+A) Darkness
+B) Brightness
+C) Radiance
+D) Glow
+Answer: A) Darkness
+Explanation: Light means illumination, whereas darkness means the absence of light.
+
+Q163. Choose the antonym of "Dawn".
+A) Sunrise
+B) Daybreak
+C) Dusk
+D) Morning
+Answer: C) Dusk
+Explanation: Dawn is the beginning of daylight, whereas dusk is the period when daylight fades.
+
+Q164. Choose the antonym of "Sunrise".
+A) Dawn
+B) Sunset
+C) Daybreak
+D) Morning
+Answer: B) Sunset
+Explanation: Sunrise is when the sun appears above the horizon, whereas sunset is when it disappears below it.
+
+Q165. Choose the antonym of "Interior".
+A) Inside
+B) Centre
+C) Inner part
+D) Exterior
+Answer: D) Exterior
+Explanation: Interior means the inner part, whereas exterior means the outer part.
+
+Q166. Choose the antonym of "Origin" in the context of a journey.
+A) Destination
+B) Source
+C) Beginning
+D) Starting point
+Answer: A) Destination
+Explanation: Origin is the starting point, whereas destination is the intended endpoint.
+
+Q167. Choose the antonym of "Question".
+A) Query
+B) Enquiry
+C) Answer
+D) Interrogation
+Answer: C) Answer
+Explanation: A question asks for information, whereas an answer provides it.
+
+Q168. Choose the antonym of "Problem" in the context of finding a remedy.
+A) Difficulty
+B) Solution
+C) Trouble
+D) Obstacle
+Answer: B) Solution
+Explanation: A problem is a difficulty, whereas a solution resolves that difficulty.
+
+Q169. Choose the antonym of "Reality".
+A) Fact
+B) Actuality
+C) Truth
+D) Fantasy
+Answer: D) Fantasy
+Explanation: Reality refers to what actually exists, whereas fantasy refers to imagined situations.
+
+Q170. Choose the antonym of "Blessing".
+A) Curse
+B) Favour
+C) Benefit
+D) Good fortune
+Answer: A) Curse
+Explanation: A blessing represents good fortune or favour, whereas a curse represents harm or misfortune.
+
+
+TOPIC 3: VERB ANTONYMS
+(First 30 MCQs)
+
+Q171. Choose the antonym of "Advance".
+A) Proceed
+B) Retreat
+C) Progress
+D) Approach
+Answer: B) Retreat
+Explanation: Advance means to move forward, whereas retreat means to move backward.
+
+Q172. Choose the antonym of "Ascend".
+A) Rise
+B) Climb
+C) Mount
+D) Descend
+Answer: D) Descend
+Explanation: Ascend means to move upwards, whereas descend means to move downwards.
+
+Q173. Choose the antonym of "Expand".
+A) Contract
+B) Enlarge
+C) Extend
+D) Spread
+Answer: A) Contract
+Explanation: Expand means to become larger, whereas contract means to become smaller.
+
+Q174. Choose the antonym of "Encourage".
+A) Motivate
+B) Inspire
+C) Discourage
+D) Support
+Answer: C) Discourage
+Explanation: Encourage means to give confidence, whereas discourage means to reduce confidence or enthusiasm.
+
+Q175. Choose the antonym of "Connect".
+A) Link
+B) Disconnect
+C) Attach
+D) Unite
+Answer: B) Disconnect
+Explanation: Connect means to join things together, whereas disconnect means to separate them.
+
+Q176. Choose the antonym of "Attach".
+A) Fasten
+B) Fix
+C) Join
+D) Detach
+Answer: D) Detach
+Explanation: Attach means to fasten something, whereas detach means to remove it.
+
+Q177. Choose the antonym of "Obey".
+A) Disobey
+B) Follow
+C) Comply
+D) Observe
+Answer: A) Disobey
+Explanation: Obey means to follow instructions, whereas disobey means to refuse to follow them.
+
+Q178. Choose the antonym of "Approve".
+A) Accept
+B) Endorse
+C) Disapprove
+D) Support
+Answer: C) Disapprove
+Explanation: Approve means to express acceptance, whereas disapprove means to express opposition.
+
+Q179. Choose the antonym of "Praise".
+A) Appreciate
+B) Criticise
+C) Admire
+D) Compliment
+Answer: B) Criticise
+Explanation: Praise means to express approval, whereas criticise means to express disapproval.
+
+Q180. Choose the antonym of "Reward".
+A) Honour
+B) Recognise
+C) Appreciate
+D) Punish
+Answer: D) Punish
+Explanation: Reward means to recognise good conduct, whereas punish means to impose a penalty for wrongdoing.
+
+Q181. Choose the antonym of "Protect".
+A) Endanger
+B) Guard
+C) Defend
+D) Preserve
+Answer: A) Endanger
+Explanation: Protect means to keep safe, whereas endanger means to put at risk.
+
+Q182. Choose the antonym of "Conceal".
+A) Hide
+B) Cover
+C) Reveal
+D) Disguise
+Answer: C) Reveal
+Explanation: Conceal means to hide something, whereas reveal means to make it known or visible.
+
+Q183. Choose the antonym of "Admit" in the sense of acknowledging a fact.
+A) Confess
+B) Deny
+C) Acknowledge
+D) Accept
+Answer: B) Deny
+Explanation: Admit means to acknowledge something as true, whereas deny means to say it is not true.
+
+Q184. Choose the antonym of "Permit".
+A) Allow
+B) Authorise
+C) Approve
+D) Prohibit
+Answer: D) Prohibit
+Explanation: Permit means to allow something, whereas prohibit means to forbid it.
+
+Q185. Choose the antonym of "Defend" in the context of a conflict.
+A) Attack
+B) Protect
+C) Guard
+D) Shield
+Answer: A) Attack
+Explanation: Defend means to protect against harm, whereas attack means to act against someone or something.
+
+Q186. Choose the antonym of "Preserve".
+A) Maintain
+B) Conserve
+C) Destroy
+D) Protect
+Answer: C) Destroy
+Explanation: Preserve means to keep something safe or intact, whereas destroy means to ruin it.
+
+Q187. Choose the antonym of "Improve".
+A) Develop
+B) Worsen
+C) Enhance
+D) Upgrade
+Answer: B) Worsen
+Explanation: Improve means to make something better, whereas worsen means to make it worse.
+
+Q188. Choose the antonym of "Strengthen".
+A) Reinforce
+B) Fortify
+C) Support
+D) Weaken
+Answer: D) Weaken
+Explanation: Strengthen means to make stronger, whereas weaken means to make weaker.
+
+Q189. Choose the antonym of "Accelerate".
+A) Decelerate
+B) Hasten
+C) Speed up
+D) Quicken
+Answer: A) Decelerate
+Explanation: Accelerate means to increase speed, whereas decelerate means to reduce speed.
+
+Q190. Choose the antonym of "Multiply" in mathematics.
+A) Increase
+B) Repeat
+C) Divide
+D) Double
+Answer: C) Divide
+Explanation: Multiply means to calculate a product, whereas divide means to calculate a quotient.
+
+Q191. Choose the antonym of "Add".
+A) Include
+B) Subtract
+C) Combine
+D) Supplement
+Answer: B) Subtract
+Explanation: Add means to increase an amount, whereas subtract means to take an amount away.
+
+Q192. Choose the antonym of "Collect" in the sense of gathering objects together.
+A) Gather
+B) Assemble
+C) Accumulate
+D) Scatter
+Answer: D) Scatter
+Explanation: Collect means to gather things together, whereas scatter means to spread them apart.
+
+Q193. Choose the antonym of "Combine".
+A) Separate
+B) Unite
+C) Merge
+D) Integrate
+Answer: A) Separate
+Explanation: Combine means to bring things together, whereas separate means to keep them apart.
+
+Q194. Choose the antonym of "Tighten".
+A) Fasten
+B) Secure
+C) Loosen
+D) Bind
+Answer: C) Loosen
+Explanation: Tighten means to make something tighter, whereas loosen means to make it less tight.
+
+Q195. Choose the antonym of "Lock".
+A) Secure
+B) Unlock
+C) Fasten
+D) Bolt
+Answer: B) Unlock
+Explanation: Lock means to secure something with a lock, whereas unlock means to release the lock.
+
+Q196. Choose the antonym of "Tie".
+A) Bind
+B) Fasten
+C) Knot
+D) Untie
+Answer: D) Untie
+Explanation: Tie means to fasten with a knot, whereas untie means to undo the knot.
+
+Q197. Choose the antonym of "Fold".
+A) Unfold
+B) Bend
+C) Crease
+D) Double
+Answer: A) Unfold
+Explanation: Fold means to bend something over itself, whereas unfold means to open it out.
+
+Q198. Choose the antonym of "Pack".
+A) Bundle
+B) Wrap
+C) Unpack
+D) Load
+Answer: C) Unpack
+Explanation: Pack means to put things into a container, whereas unpack means to take them out.
+
+Q199. Choose the antonym of "Load".
+A) Fill
+B) Unload
+C) Charge
+D) Stock
+Answer: B) Unload
+Explanation: Load means to put goods onto a vehicle or into a container, whereas unload means to remove them.
+
+Q200. Choose the antonym of "Cover".
+A) Conceal
+B) Hide
+C) Wrap
+D) Uncover
+Answer: D) Uncover
+Explanation: Cover means to place something over an object, whereas uncover means to remove the covering.
+
+
+ 
  
