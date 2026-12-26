@@ -2143,6 +2143,878 @@ C) Reading improves knowledge.
 D) They are playing.
 Answer: C) Reading improves knowledge.
 Explanation: "Reading" functions as the subject of the sentence, making it a gerund.
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 11: Parts of Speech
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
 
-Q
+TOPIC 5: ADVERBS (REMAINING 30 MCQs)
+
+ADVERBS OF DEGREE
+
+Q301. Which of the following is an adverb of degree?
+A) Yesterday
+B) Very
+C) Outside
+D) Often
+Answer: B) Very
+Explanation: An adverb of degree indicates the intensity or extent of an action, quality or condition.
+
+Q302. Identify the adverb of degree: "She is very intelligent."
+A) She
+B) Is
+C) Intelligent
+D) Very
+Answer: D) Very
+Explanation: "Very" modifies the adjective "intelligent" and indicates its degree.
+
+Q303. The tea is _____ hot to drink.
+A) Too
+B) Many
+C) Much
+D) Enough
+Answer: A) Too
+Explanation: "Too" indicates an excessive degree of heat that makes the tea unsuitable for drinking.
+
+Q304. Identify the adverb of degree: "He is quite tired."
+A) He
+B) Is
+C) Quite
+D) Tired
+Answer: C) Quite
+Explanation: "Quite" modifies the adjective "tired" and indicates its extent.
+
+Q305. She is old _____ to travel alone.
+A) Very
+B) Enough
+C) Much
+D) Many
+Answer: B) Enough
+Explanation: "Enough" indicates a sufficient degree and is placed after the adjective it modifies.
+
+Q306. Identify the adverb of degree: "The bottle is almost empty."
+A) Bottle
+B) Is
+C) Empty
+D) Almost
+Answer: D) Almost
+Explanation: "Almost" indicates that the bottle is nearly empty.
+
+Q307. Which sentence contains an adverb of degree?
+A) He is extremely happy.
+B) She arrived yesterday.
+C) They play outside.
+D) He often visits us.
+Answer: A) He is extremely happy.
+Explanation: "Extremely" modifies the adjective "happy" and indicates a high degree of happiness.
+
+Q308. Identify the adverb of degree: "I completely agree with you."
+A) Agree
+B) You
+C) Completely
+D) With
+Answer: C) Completely
+Explanation: "Completely" indicates the extent to which the speaker agrees.
+
+Q309. The examination was _____ difficult.
+A) Many
+B) Rather
+C) Several
+D) Few
+Answer: B) Rather
+Explanation: "Rather" is an adverb of degree that modifies the adjective "difficult".
+
+Q310. Identify the adverb modifying another adverb: "She speaks very softly."
+A) She
+B) Speaks
+C) Softly
+D) Very
+Answer: D) Very
+Explanation: "Very" modifies the adverb "softly" and increases its intensity.
+
+
+INTERROGATIVE AND RELATIVE ADVERBS
+
+Q311. Which of the following is an interrogative adverb?
+A) Where
+B) Beautiful
+C) Someone
+D) Himself
+Answer: A) Where
+Explanation: Interrogative adverbs are used to ask questions about place, time, manner or reason.
+
+Q312. _____ do you live?
+A) Who
+B) Whose
+C) Where
+D) Whom
+Answer: C) Where
+Explanation: "Where" is an interrogative adverb used to ask about a place.
+
+Q313. _____ did you arrive at school?
+A) Whose
+B) When
+C) Whom
+D) Which
+Answer: B) When
+Explanation: "When" is an interrogative adverb used to ask about time.
+
+Q314. _____ are you crying?
+A) Whose
+B) Whom
+C) Which
+D) Why
+Answer: D) Why
+Explanation: "Why" is an interrogative adverb used to ask about a reason.
+
+Q315. _____ did you solve this difficult problem?
+A) How
+B) Whose
+C) Whom
+D) Which
+Answer: A) How
+Explanation: "How" is an interrogative adverb used to ask about the manner or method of an action.
+
+Q316. Identify the relative adverb: "This is the place where I was born."
+A) Place
+B) Born
+C) Where
+D) This
+Answer: C) Where
+Explanation: "Where" introduces a relative clause describing the place.
+
+Q317. Identify the relative adverb: "I remember the day when we first met."
+A) Day
+B) When
+C) Remember
+D) Met
+Answer: B) When
+Explanation: "When" introduces a relative clause referring to the noun "day".
+
+Q318. Identify the relative adverb: "Tell me the reason why you were absent."
+A) Tell
+B) Reason
+C) Absent
+D) Why
+Answer: D) Why
+Explanation: "Why" introduces a relative clause explaining the reason.
+
+
+ADVERBS OF AFFIRMATION AND NEGATION
+
+Q319. Identify the adverb of affirmation: "He will certainly attend the meeting."
+A) Certainly
+B) Attend
+C) Meeting
+D) He
+Answer: A) Certainly
+Explanation: "Certainly" expresses confidence or affirmation about an action.
+
+Q320. Which sentence contains an adverb of negation?
+A) He speaks politely.
+B) She arrived early.
+C) He does not smoke.
+D) They live nearby.
+Answer: C) He does not smoke.
+Explanation: "Not" is an adverb of negation in traditional school grammar.
+
+Q321. Identify the adverb of affirmation: "She will definitely pass the examination."
+A) Examination
+B) Definitely
+C) Pass
+D) She
+Answer: B) Definitely
+Explanation: "Definitely" expresses certainty about an action or event.
+
+Q322. Identify the adverb of negation: "I have not completed my work."
+A) Completed
+B) Work
+C) Have
+D) Not
+Answer: D) Not
+Explanation: "Not" makes the sentence negative.
+
+
+ADVERB FORMATION AND USAGE
+
+Q323. What is the adverb form of "quick"?
+A) Quickly
+B) Quickness
+C) Quicker
+D) Quickest
+Answer: A) Quickly
+Explanation: Adding the suffix ly to "quick" forms the adverb "quickly".
+
+Q324. What is the adverb form of "happy"?
+A) Happiness
+B) Happier
+C) Happily
+D) Happiest
+Answer: C) Happily
+Explanation: The final y changes to i before adding ly.
+
+Q325. What is the adverb form of "good"?
+A) Goodly
+B) Well
+C) Goodness
+D) Bestly
+Answer: B) Well
+Explanation: "Well" is the irregular adverb corresponding to the adjective "good".
+
+Q326. Choose the correct sentence.
+A) He speaks English fluent.
+B) He speaks English fluency.
+C) He speaks English fluentness.
+D) He speaks English fluently.
+Answer: D) He speaks English fluently.
+Explanation: "Fluently" is an adverb describing how he speaks English.
+
+Q327. She works _____ to support her family.
+A) Hard
+B) Hardness
+C) Harderly
+D) Hardful
+Answer: A) Hard
+Explanation: "Hard" functions as an adverb meaning with great effort.
+
+Q328. What does "hardly" mean in the sentence "He hardly speaks"?
+A) With great effort
+B) Very loudly
+C) Almost not at all
+D) Very clearly
+Answer: C) Almost not at all
+Explanation: "Hardly" means scarcely or almost not at all. It differs in meaning from "hard".
+
+Q329. Choose the correct position of the adverb of frequency.
+A) He goes always to school.
+B) He always goes to school.
+C) He goes to always school.
+D) He goes to school always every.
+Answer: B) He always goes to school.
+Explanation: Adverbs of frequency generally come before the main verb.
+
+Q330. Which sentence contains an adverb modifying an adjective?
+A) He runs quickly.
+B) She arrived yesterday.
+C) They play outside.
+D) The question is extremely difficult.
+Answer: D) The question is extremely difficult.
+Explanation: "Extremely" modifies the adjective "difficult" and indicates its degree.
+
+
+TOPIC 6: PREPOSITIONS (50 MCQs)
+
+Q331. What is a preposition?
+A) A word showing the relationship of a noun or pronoun to another part of a sentence
+B) A word naming a person or thing
+C) A word expressing sudden emotion
+D) A word describing an action
+Answer: A) A word showing the relationship of a noun or pronoun to another part of a sentence
+Explanation: A preposition expresses relationships involving time, place, direction, manner and other meanings.
+
+Q332. Identify the preposition: "The book is on the table."
+A) Book
+B) Table
+C) On
+D) Is
+Answer: C) On
+Explanation: "On" shows the relationship between the book and the table.
+
+Q333. Which of the following is a preposition?
+A) Quickly
+B) Under
+C) Beautiful
+D) Happiness
+Answer: B) Under
+Explanation: "Under" is a preposition commonly used to indicate position below something.
+
+Q334. The cat is hiding _____ the bed.
+A) During
+B) Since
+C) Until
+D) Under
+Answer: D) Under
+Explanation: "Under" indicates a position below the bed.
+
+
+PREPOSITIONS OF TIME
+
+Q335. The school starts _____ eight o'clock.
+A) At
+B) On
+C) In
+D) By the
+Answer: A) At
+Explanation: "At" is used with a specific time of day.
+
+Q336. My birthday is _____ 15th August.
+A) At
+B) In
+C) On
+D) Since
+Answer: C) On
+Explanation: "On" is used with specific dates and days.
+
+Q337. India became independent _____ 1947.
+A) On
+B) In
+C) At
+D) Since
+Answer: B) In
+Explanation: "In" is used with years, months and longer periods of time.
+
+Q338. We will meet _____ Monday.
+A) In
+B) At
+C) Since
+D) On
+Answer: D) On
+Explanation: "On" is used before the names of days.
+
+Q339. She was born _____ January.
+A) In
+B) On
+C) At
+D) For
+Answer: A) In
+Explanation: "In" is used before the names of months.
+
+Q340. The train arrives _____ midnight.
+A) On
+B) In
+C) At
+D) Since
+Answer: C) At
+Explanation: "At" is used with specific points of time such as midnight and noon.
+
+Q341. I have lived here _____ 2020.
+A) For
+B) Since
+C) At
+D) On
+Answer: B) Since
+Explanation: "Since" indicates the starting point of an action or situation continuing up to a later time.
+
+Q342. He has been studying _____ three hours.
+A) Since
+B) At
+C) On
+D) For
+Answer: D) For
+Explanation: "For" is used to express a duration of time.
+
+Q343. You must submit your assignment _____ Friday at the latest.
+A) By
+B) Since
+C) For
+D) During
+Answer: A) By
+Explanation: "By" indicates the latest time by which an action must be completed.
+
+Q344. The shop will remain closed _____ Monday and reopen on Tuesday.
+A) Since
+B) For
+C) Until
+D) At
+Answer: C) Until
+Explanation: "Until" indicates that a situation continues up to a specified time.
+
+Q345. Nobody spoke _____ the examination.
+A) Since
+B) During
+C) At the
+D) By
+Answer: B) During
+Explanation: "During" indicates that something happens within a particular period or event.
+
+Q346. We usually go for a walk _____ the morning.
+A) On
+B) At
+C) Since
+D) In
+Answer: D) In
+Explanation: "In" is used in expressions such as "in the morning", "in the afternoon" and "in the evening".
+
+
+PREPOSITIONS OF PLACE AND POSITION
+
+Q347. The keys are _____ the drawer, which is closed.
+A) In
+B) On
+C) Above
+D) Across
+Answer: A) In
+Explanation: "In" indicates that the keys are inside the drawer.
+
+Q348. The picture is hanging _____ the wall.
+A) In
+B) Under
+C) On
+D) Between
+Answer: C) On
+Explanation: "On" indicates that the picture is attached to the surface of the wall.
+
+Q349. The students are waiting _____ the bus stop.
+A) During
+B) At
+C) Since
+D) Into
+Answer: B) At
+Explanation: "At" is used to indicate a particular point or location.
+
+Q350. The ball rolled _____ the two chairs and stopped in the gap.
+A) Among
+B) During
+C) Since
+D) Between
+Answer: D) Between
+Explanation: "Between" indicates a position separating two objects.
+
+Q351. The teacher distributed the sweets _____ all the students.
+A) Among
+B) At
+C) Into
+D) Above
+Answer: A) Among
+Explanation: "Among" is commonly used when something is shared within a group.
+
+Q352. The fan is fixed directly _____ our heads.
+A) Below
+B) Inside
+C) Above
+D) Along
+Answer: C) Above
+Explanation: "Above" indicates a position higher than another object or person.
+
+Q353. The temperature fell _____ zero degrees Celsius.
+A) Above
+B) Below
+C) Beside
+D) Across
+Answer: B) Below
+Explanation: "Below" indicates a lower level or measurement.
+
+Q354. She sat _____ her mother, right next to her.
+A) During
+B) Since
+C) Across
+D) Beside
+Answer: D) Beside
+Explanation: "Beside" means next to or at the side of someone or something.
+
+Q355. The boy was hiding _____ the door, out of sight.
+A) Behind
+B) During
+C) Into
+D) Since
+Answer: A) Behind
+Explanation: "Behind" indicates a position at the back of something.
+
+Q356. The school is _____ my house, so I can walk there in two minutes.
+A) During
+B) Since
+C) Near
+D) Through
+Answer: C) Near
+Explanation: "Near" indicates a short distance from a particular place.
+
+Q357. The teacher stood _____ the students while addressing them from the front of the classroom.
+A) Behind
+B) In front of
+C) Under
+D) Into
+Answer: B) In front of
+Explanation: "In front of" indicates a position before or facing someone or something.
+
+Q358. The aeroplane flew _____ the mountains, high in the sky.
+A) Into
+B) Under
+C) Inside
+D) Over
+Answer: D) Over
+Explanation: "Over" indicates movement above something.
+
+
+PREPOSITIONS OF DIRECTION AND MOVEMENT
+
+Q359. He goes _____ school every day.
+A) To
+B) At
+C) On
+D) By
+Answer: A) To
+Explanation: "To" indicates movement towards a destination.
+
+Q360. She walked _____ the room from the corridor.
+A) On
+B) At
+C) Into
+D) Since
+Answer: C) Into
+Explanation: "Into" indicates movement from outside to the inside of a place.
+
+Q361. The boy jumped _____ the swimming pool.
+A) At
+B) Into
+C) Since
+D) During
+Answer: B) Into
+Explanation: "Into" shows movement from outside the pool to inside it.
+
+Q362. We walked _____ the road from one side to the other.
+A) During
+B) Since
+C) At
+D) Across
+Answer: D) Across
+Explanation: "Across" indicates movement from one side of something to the other.
+
+Q363. The train passed _____ the tunnel.
+A) Through
+B) On
+C) At
+D) Since
+Answer: A) Through
+Explanation: "Through" indicates movement within and from one end of an enclosed space to another.
+
+Q364. They walked _____ the riverbank, following its course.
+A) Into
+B) During
+C) Along
+D) Since
+Answer: C) Along
+Explanation: "Along" indicates movement following the length or course of something.
+
+Q365. The child ran _____ his mother to reach her.
+A) During
+B) Towards
+C) Since
+D) At the
+Answer: B) Towards
+Explanation: "Towards" indicates movement in the direction of someone or something.
+
+Q366. The monkey climbed _____ the tree to reach its highest branch.
+A) Down
+B) During
+C) Since
+D) Up
+Answer: D) Up
+Explanation: "Up" indicates movement towards a higher position.
+
+Q367. She took the books _____ the bag.
+A) Out of
+B) During
+C) Since
+D) Above
+Answer: A) Out of
+Explanation: "Out of" indicates movement from inside something to the outside.
+
+Q368. The cat jumped _____ the table and landed on its surface.
+A) Since
+B) During
+C) Onto
+D) Through
+Answer: C) Onto
+Explanation: "Onto" indicates movement towards and onto the surface of something.
+
+
+PREPOSITIONS OF AGENT, INSTRUMENT AND MEANS
+
+Q369. This poem was written _____ William Wordsworth.
+A) With
+B) By
+C) From
+D) Into
+Answer: B) By
+Explanation: "By" introduces the agent who performs the action in a passive sentence.
+
+Q370. He cut the paper _____ a pair of scissors.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" introduces the instrument used to perform an action.
+
+Q371. We travelled to Patna _____ train.
+A) By
+B) With
+C) On the
+D) At
+Answer: A) By
+Explanation: "By" is used with means of transport when no article is used before the vehicle.
+
+Q372. She wrote the letter _____ a blue pen.
+A) From
+B) Into
+C) With
+D) At
+Answer: C) With
+Explanation: "With" indicates the instrument used for writing.
+
+Q373. The chair is made _____ wood.
+A) At
+B) Of
+C) Into
+D) By
+Answer: B) Of
+Explanation: "Made of" is used when the original material remains recognisable in the finished product.
+
+Q374. Paper is made _____ wood pulp.
+A) At
+B) By
+C) Into
+D) From
+Answer: D) From
+Explanation: "Made from" is commonly used when the original material undergoes a transformation.
+
+
+FIXED PREPOSITIONAL EXPRESSIONS
+
+Q375. She is good _____ mathematics.
+A) At
+B) On
+C) Of
+D) With
+Answer: A) At
+Explanation: The adjective "good" is followed by "at" when referring to a skill or subject.
+
+Q376. He is interested _____ music.
+A) At
+B) On
+C) In
+D) For
+Answer: C) In
+Explanation: The correct expression is "interested in".
+
+Q377. The little boy is afraid _____ dogs.
+A) At
+B) Of
+C) With
+D) By
+Answer: B) Of
+Explanation: The adjective "afraid" is generally followed by the preposition "of".
+
+Q378. We are proud _____ our country.
+A) At
+B) In
+C) With
+D) Of
+Answer: D) Of
+Explanation: The correct expression is "proud of".
+
+Q379. Success depends _____ hard work.
+A) On
+B) At
+C) With
+D) From
+Answer: A) On
+Explanation: The verb "depend" is commonly followed by "on".
+
+Q380. Please listen _____ your teacher.
+A) At
+B) Of
+C) To
+D) From
+Answer: C) To
+Explanation: The verb "listen" is followed by "to" before the person or thing being listened to.
+
+
+TOPIC 7: CONJUNCTIONS (FIRST 20 MCQs)
+
+Q381. What is a conjunction?
+A) A word that names a person
+B) A word that joins words, phrases or clauses
+C) A word that describes a noun
+D) A word that expresses sudden emotion
+Answer: B) A word that joins words, phrases or clauses
+Explanation: Conjunctions connect words, phrases and clauses to express relationships between them.
+
+Q382. Which of the following is a conjunction?
+A) Beautiful
+B) Slowly
+C) Teacher
+D) And
+Answer: D) And
+Explanation: "And" is a coordinating conjunction used to connect words or groups of words.
+
+Q383. Identify the conjunction: "Ravi and Mohan are friends."
+A) And
+B) Ravi
+C) Friends
+D) Are
+Answer: A) And
+Explanation: "And" joins the two nouns "Ravi" and "Mohan".
+
+Q384. Identify the conjunction: "He is poor but honest."
+A) Poor
+B) Honest
+C) But
+D) He
+Answer: C) But
+Explanation: "But" connects two contrasting qualities.
+
+Q385. Which of the following is a coordinating conjunction?
+A) Because
+B) Or
+C) Although
+D) Unless
+Answer: B) Or
+Explanation: "Or" is a coordinating conjunction used to present alternatives.
+
+
+COORDINATING CONJUNCTIONS
+
+Q386. Riya _____ Priya are sisters.
+A) But
+B) Or
+C) Because
+D) And
+Answer: D) And
+Explanation: "And" joins two nouns of equal grammatical importance.
+
+Q387. He is rich _____ unhappy.
+A) But
+B) Because
+C) If
+D) Until
+Answer: A) But
+Explanation: "But" expresses a contrast between being rich and being unhappy.
+
+Q388. Would you like tea _____ coffee?
+A) Because
+B) Although
+C) Or
+D) Since
+Answer: C) Or
+Explanation: "Or" presents a choice between two alternatives.
+
+Q389. It was raining heavily, _____ we stayed indoors.
+A) But
+B) So
+C) Or
+D) Yet
+Answer: B) So
+Explanation: "So" introduces the result or consequence of an action or situation.
+
+Q390. She was tired, _____ she continued working.
+A) Because
+B) So
+C) For
+D) Yet
+Answer: D) Yet
+Explanation: "Yet" expresses an unexpected contrast between being tired and continuing to work.
+
+Q391. He did not call, _____ did he send a message.
+A) Nor
+B) And
+C) So
+D) For
+Answer: A) Nor
+Explanation: "Nor" introduces a second negative idea following a negative statement.
+
+Q392. We decided to stay indoors, _____ it was raining heavily.
+A) Or
+B) Yet
+C) For
+D) Nor
+Answer: C) For
+Explanation: "For" is a coordinating conjunction that introduces a reason or explanation.
+
+Q393. Which group contains only coordinating conjunctions?
+A) Because, although, if
+B) And, but, or
+C) When, while, unless
+D) Since, before, after
+Answer: B) And, but, or
+Explanation: "And", "but" and "or" are coordinating conjunctions that connect grammatically equal elements.
+
+Q394. Hurry up, _____ you will miss the bus.
+A) Because
+B) Although
+C) Since
+D) Or
+Answer: D) Or
+Explanation: "Or" introduces an undesirable consequence if the instruction is not followed.
+
+Q395. He worked hard, _____ he passed the examination.
+A) So
+B) Yet
+C) Nor
+D) Or
+Answer: A) So
+Explanation: "So" connects the action of working hard with its result.
+
+
+SUBORDINATING CONJUNCTIONS
+
+Q396. Which of the following is a subordinating conjunction?
+A) And
+B) But
+C) Because
+D) Or
+Answer: C) Because
+Explanation: "Because" introduces a dependent clause that explains the reason for the main clause.
+
+Q397. He was absent from school _____ he was ill.
+A) Or
+B) Because
+C) Yet
+D) Nor
+Answer: B) Because
+Explanation: "Because" introduces the reason for his absence.
+
+Q398. _____ he is poor, he is honest.
+A) And
+B) Or
+C) So
+D) Although
+Answer: D) Although
+Explanation: "Although" introduces a subordinate clause expressing contrast.
+
+Q399. You will pass the examination _____ you study regularly.
+A) If
+B) But
+C) Nor
+D) Yet
+Answer: A) If
+Explanation: "If" introduces a condition that must be fulfilled for the expected result.
+
+Q400. You cannot enter the examination hall _____ you have your admit card.
+A) Because
+B) Although
+C) Unless
+D) And
+Answer: C) Unless
+Explanation: "Unless" means "if not" and introduces a negative condition.
+
+
+END OF SET 4
+
+QUESTION BANK PROGRESS
+
+Nouns: 70/70
+Pronouns: 60/60
+Adjectives: 70/70
+Verbs: 70/70
+Adverbs: 60/60
+Prepositions: 50/50
+Conjunctions: 20/50
+Interjections: 0/30
+Mixed Identification: 0/40
+
+Total MCQs Completed: 400/500
+Remaining MCQs: 100
+Progress: 80%
+
+NEXT SET: QUESTIONS 401–500
+
+Topic 7: Conjunctions – Remaining 30 MCQs
+Topic 8: Interjections – 30 MCQs
+Topic 9: Mixed Identification – 40 MCQs
+
+Note: These are original practice MCQs prepared
+according to Bihar Board Class 10 English Grammar
+level, not official previous-year board questions.
+Traditional school grammar classifications are used.
 
