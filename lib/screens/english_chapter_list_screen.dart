@@ -1,11 +1,16 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../data/class_10/english/english_chapters.dart';
+import '../data/class_10/english/english_literature_question_bank.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import 'history_chapter_list_screen.dart';
+import 'practice/mcq_practice_page.dart';
 
 class EnglishChapterListScreen extends StatelessWidget {
   const EnglishChapterListScreen({super.key});
+
+  static const _setSize = 20;
 
   @override
   Widget build(BuildContext context) => Scaffold(
@@ -22,6 +27,12 @@ class EnglishChapterListScreen extends StatelessWidget {
                 child: ListTile(
                   leading: CircleAvatar(child: Text('${index + 1}')),
                   title: Text(title),
+                  subtitle: Text(
+                    '${class10EnglishLiteratureQuestions[title]!.length} MCQs · '
+                    '${(class10EnglishLiteratureQuestions[title]!.length + _setSize - 1) ~/ _setSize} Sets',
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => _openPractice(context, title),
                 ),
               ),
             ),
@@ -30,4 +41,28 @@ class EnglishChapterListScreen extends StatelessWidget {
       ],
     ),
   );
+
+  void _openPractice(BuildContext context, String title) {
+    final questions = class10EnglishLiteratureQuestions[title]!;
+    Navigator.of(context).push<void>(
+      MaterialPageRoute(
+        builder: (_) => SocialStudiesPracticeSetListScreen(
+          classNumber: 10,
+          chapterName: title,
+          subject: 'English (अंग्रेज़ी)',
+          setSize: _setSize,
+          questions: [
+            for (final question in questions)
+              MCQQuestion(
+                id: question.id,
+                question: question.question,
+                options: question.options,
+                correctIndex: question.correctIndex,
+                explanation: '',
+              ),
+          ],
+        ),
+      ),
+    );
+  }
 }
