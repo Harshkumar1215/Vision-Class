@@ -232,8 +232,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     Map<String, dynamic> saved = const {};
     Set<String> bookmarks = const {};
     try {
-      saved = await _localStore.loadPractice(widget.classNumber, _practiceKey);
-      bookmarks = await _localStore.loadBookmarks(widget.classNumber);
+      (saved, bookmarks) = await (
+        _localStore.loadPractice(widget.classNumber, _practiceKey),
+        _localStore.loadBookmarks(widget.classNumber),
+      ).wait;
     } catch (error) {
       debugPrint('Failed to restore practice progress: $error');
       if (mounted) {

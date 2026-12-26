@@ -188,8 +188,10 @@ class GrammarCurriculumScreen extends StatelessWidget {
                             chapter: title,
                             onSetTap: (setNumber) => Navigator.of(context)
                                 .push<void>(
-                                  MaterialPageRoute(
-                                    builder: (_) => MCQPracticePage(
+                                  PageRouteBuilder<void>(
+                                    transitionDuration: Duration.zero,
+                                    reverseTransitionDuration: Duration.zero,
+                                    pageBuilder: (_, _, _) => MCQPracticePage(
                                       subject: curriculum.title,
                                       chapter: title,
                                       classNumber: selectedClass,
