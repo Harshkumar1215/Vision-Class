@@ -26,13 +26,12 @@ class EnglishChapterListScreen extends StatelessWidget {
             VisionSectionTitle(section.key),
             const SizedBox(height: VisionSpacing.item),
             for (final title in section.value) ...[
-              final chapterPosition = titles.indexOf(title) + 1,
               Padding(
                 padding: const EdgeInsets.only(bottom: VisionSpacing.item),
                 child: VisionCard(
                   child: ListTile(
                     leading: CircleAvatar(
-                      child: Text('${chapterPosition}'),
+                      child: Text('${titles.indexOf(title) + 1}'),
                     ),
                     title: Text(
                       title,
@@ -47,10 +46,10 @@ class EnglishChapterListScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              if (chapterPosition % 5 == 0)
+              if ((titles.indexOf(title) + 1) % 5 == 0)
                 InlineNativeAd(
                   key: ValueKey(
-                    'english-chapter-native-ad-$chapterPosition',
+                    'english-chapter-native-ad-${titles.indexOf(title) + 1}',
                   ),
                   adUnitId:
                       AdMobConfiguration.activeSubjectChapterNativeAdUnitId,

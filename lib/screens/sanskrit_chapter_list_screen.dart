@@ -29,7 +29,6 @@ class SanskritChapterListScreen extends StatelessWidget {
             for (final chapter in class10SanskritChapters.where(
               (c) => c.book == book,
             )) ...[
-              final chapterPosition = chapterList.indexOf(chapter) + 1,
               Padding(
                 padding: const EdgeInsets.only(bottom: VisionSpacing.item),
                 child: VisionCard(
@@ -67,10 +66,10 @@ class SanskritChapterListScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              if (chapterPosition % 5 == 0)
+              if ((chapterList.indexOf(chapter) + 1) % 5 == 0)
                 InlineNativeAd(
                   key: ValueKey(
-                    'sanskrit-chapter-native-ad-$chapterPosition',
+                    'sanskrit-chapter-native-ad-${chapterList.indexOf(chapter) + 1}',
                   ),
                   adUnitId:
                       AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
