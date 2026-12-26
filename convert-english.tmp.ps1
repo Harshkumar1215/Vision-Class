@@ -5,9 +5,9 @@ $titles = @{}
 $total = 0
 $duplicateCount = 0
 $issues = @()
-$pattern = '(?m)^Q(\d+)\.[ \t]+([^\n]+)\nA\)[ \t]*([^\n]+)\nB\)[ \t]*([^\n]+)\nC\)[ \t]*([^\n]+)\nD\)[ \t]*([^\n]+)\nAnswer:[ \t]*([A-D])\)[ \t]*([^\n]*)\nExplanation:[ \t]*([^\n]+)'
+$pattern = '(?m)^Q(\d+)\.[ \t]+([\s\S]+?)\nA\)[ \t]*([^\n]+)\nB\)[ \t]*([^\n]+)\nC\)[ \t]*([^\n]+)\nD\)[ \t]*([^\n]+)\nAnswer:[ \t]*([A-D])\)[ \t]*([^\n]*)\nExplanation:[ \t]*([^\n]+)'
 function Quote-Dart([string]$value) {
-  '"' + $value.Replace('\','\\').Replace('"','\"').Replace('$','\$') + '"'
+  '"' + $value.Replace('\','\\').Replace('"','\"').Replace('$','\$').Replace("`n",'\n') + '"'
 }
 foreach ($fileNumber in 1..18) {
   $suffix = '{0:00}' -f $fileNumber
@@ -16,7 +16,11 @@ foreach ($fileNumber in 1..18) {
   $headers = [regex]::Matches($source, '(?m)^Chapter (\d+):[ \t]*([^\n]+)')
   $records = [regex]::Matches($source, $pattern)
   $expected = [regex]::Matches($source, '(?m)^Q\d+\.').Count
-  if ($records.Count -ne $expected -or $headers.Count -eq 0) { throw "File ${suffix}: found $($records.Count) of $expected records" }
+  if ($records.Count -ne $expected -or $headers.Count -eq 0) {
+    [regex]::Split($source, '(?m)(?=^Q\d+\.)') | Select-Object -Skip 1 |
+      Where-Object { $_ -notmatch $pattern } | Select-Object -First 2 | Write-Output
+    throw "File ${suffix}: found $($records.Count) of $expected records"
+  }
   $headerIndex = 0
   foreach ($record in $records) {
     while ($headerIndex + 1 -lt $headers.Count -and $headers[$headerIndex + 1].Index -lt $record.Index) { $headerIndex++ }
