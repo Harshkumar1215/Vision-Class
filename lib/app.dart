@@ -39,7 +39,12 @@ class VisionClassApp extends StatelessWidget {
             );
           },
         ),
-        home: const SplashScreen(),
+        home: const SplashScreen(
+          nextScreen: StudentNavigationShell(
+            selectedClass: 10,
+            displayName: 'Student',
+          ),
+        ),
         routes: {
           '/home': (_) => const StudentNavigationShell(
             selectedClass: 10,
