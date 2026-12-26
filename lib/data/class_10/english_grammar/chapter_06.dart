@@ -1606,3 +1606,804 @@ D) "This" and "that" indicate singular nouns, while "these" and "those" indicate
 Answer: D) "This" and "that" indicate singular nouns, while "these" and "those" indicate plural nouns.
 Explanation: Demonstrative determiners indicate number and relative distance from the speaker.
 
+Q201. ___ suitcase beside my feet belongs to my sister.
+A) Those
+B) This
+C) These
+D) Many
+Answer: B) This
+Explanation: "This" refers to a nearby singular object.
+
+Q202. ___ boats far out at sea belong to fishermen.
+A) Those
+B) This
+C) That
+D) Much
+Answer: A) Those
+Explanation: "Those" identifies distant plural objects.
+
+Q203. ___ vegetables here in my basket are organic.
+A) That
+B) This
+C) Much
+D) These
+Answer: D) These
+Explanation: "These" refers to nearby plural objects.
+
+Q204. ___ tower visible in the distance is very ancient.
+A) These
+B) Those
+C) That
+D) Many
+Answer: C) That
+Explanation: "That" identifies a distant singular object.
+
+Q205. Which demonstrative determiner is appropriate for a singular object far from the speaker?
+A) That
+B) These
+C) This
+D) Those
+Answer: A) That
+Explanation: "That" indicates a singular object at a distance.
+
+Q206. Which sentence correctly uses a demonstrative determiner?
+A) Those building is tall.
+B) This buildings are tall.
+C) These building is tall.
+D) Those buildings are tall.
+Answer: D) Those buildings are tall.
+Explanation: "Those" agrees with the plural noun "buildings".
+
+Q207. ___ keys I am holding belong to my father.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" identifies nearby plural objects.
+
+Q208. Identify the demonstrative determiner: "This journey will be memorable."
+A) Journey
+B) Will
+C) This
+D) Memorable
+Answer: C) This
+Explanation: "This" modifies the singular noun "journey".
+
+Q209. Which sentence contains an incorrect demonstrative determiner?
+A) That mountains are beautiful.
+B) This flower is fresh.
+C) These oranges are sweet.
+D) Those houses are expensive.
+Answer: A) That mountains are beautiful.
+Explanation: The plural noun "mountains" requires "those" or "these".
+
+Q210. Which group contains only demonstrative determiners?
+A) My, your, his, her
+B) Some, any, much, many
+C) Each, every, either, neither
+D) This, that, these, those
+Answer: D) This, that, these, those
+Explanation: These four words identify nouns according to number and relative distance.
+
+Q211. I have completed ___ homework.
+A) His
+B) My
+C) Her
+D) Their
+Answer: B) My
+Explanation: "My" is the possessive determiner corresponding to "I".
+
+Q212. She loves ___ parents.
+A) Her
+B) His
+C) Our
+D) My
+Answer: A) Her
+Explanation: "Her" indicates possession associated with "she".
+
+Q213. They are preparing for ___ examination.
+A) His
+B) Her
+C) Its
+D) Their
+Answer: D) Their
+Explanation: "Their" is the possessive determiner corresponding to "they".
+
+Q214. He forgot to bring ___ notebook.
+A) Her
+B) Our
+C) His
+D) Their
+Answer: C) His
+Explanation: "His" indicates possession associated with "he".
+
+Q215. We should respect ___ teachers.
+A) Our
+B) His
+C) Its
+D) Her
+Answer: A) Our
+Explanation: "Our" is the possessive determiner corresponding to "we".
+
+Q216. The dog is wagging ___ tail.
+A) Their
+B) Our
+C) My
+D) Its
+Answer: D) Its
+Explanation: "Its" indicates possession associated with an animal or thing referred to as "it".
+
+Q217. You should complete ___ assignment.
+A) My
+B) Your
+C) His
+D) Our
+Answer: B) Your
+Explanation: "Your" is the possessive determiner corresponding to "you".
+
+Q218. Rani has lost ___ school identity card.
+A) His
+B) Their
+C) Her
+D) Our
+Answer: C) Her
+Explanation: "Her" indicates that the identity card belongs to Rani.
+
+Q219. I always keep ___ room clean.
+A) My
+B) Their
+C) His
+D) Her
+Answer: A) My
+Explanation: "My" indicates possession by the speaker.
+
+Q220. The students submitted ___ projects yesterday.
+A) Its
+B) His
+C) Her
+D) Their
+Answer: D) Their
+Explanation: "Their" refers to the projects belonging to the students.
+
+Q221. Ravi is reading ___ favourite book.
+A) Her
+B) His
+C) Our
+D) Its
+Answer: B) His
+Explanation: "His" indicates that the book belongs to Ravi.
+
+Q222. We celebrated ___ victory together.
+A) Their
+B) His
+C) Our
+D) Her
+Answer: C) Our
+Explanation: "Our" indicates possession shared by the speaker and others.
+
+Q223. The bird is feeding ___ young ones.
+A) Its
+B) My
+C) Our
+D) Your
+Answer: A) Its
+Explanation: "Its" indicates possession associated with the bird.
+
+Q224. Please write ___ name on the answer sheet.
+A) His
+B) Her
+C) Their
+D) Your
+Answer: D) Your
+Explanation: "Your" refers to the person being addressed.
+
+Q225. Sita is helping ___ mother in the kitchen.
+A) His
+B) Her
+C) Its
+D) Our
+Answer: B) Her
+Explanation: "Her" indicates Sita's relationship with her mother.
+
+Q226. My brother and I love ___ grandparents.
+A) Their
+B) His
+C) Our
+D) Its
+Answer: C) Our
+Explanation: "My brother and I" corresponds to "we", whose possessive determiner is "our".
+
+Q227. The company has changed ___ logo.
+A) Its
+B) My
+C) Your
+D) His
+Answer: A) Its
+Explanation: "Its" indicates possession by the company considered as one entity.
+
+Q228. The children are playing with ___ toys.
+A) His
+B) Her
+C) Its
+D) Their
+Answer: D) Their
+Explanation: "Their" indicates possession by the children.
+
+Q229. He is proud of ___ achievements.
+A) Her
+B) His
+C) Our
+D) Its
+Answer: B) His
+Explanation: "His" indicates possession associated with the subject "he".
+
+Q230. I forgot ___ password.
+A) Your
+B) Their
+C) My
+D) Her
+Answer: C) My
+Explanation: "My" indicates that the password belongs to the speaker.
+
+Q231. Which possessive determiner corresponds to the personal pronoun "we"?
+A) Our
+B) Their
+C) Your
+D) His
+Answer: A) Our
+Explanation: "Our" is the possessive determiner of "we".
+
+Q232. Which possessive determiner corresponds to "they"?
+A) Our
+B) Its
+C) Your
+D) Their
+Answer: D) Their
+Explanation: "Their" expresses possession associated with "they".
+
+Q233. Which possessive determiner corresponds to "she"?
+A) His
+B) Her
+C) Its
+D) Their
+Answer: B) Her
+Explanation: "Her" is the possessive determiner corresponding to "she".
+
+Q234. Which possessive determiner corresponds to "it"?
+A) His
+B) Their
+C) Its
+D) Our
+Answer: C) Its
+Explanation: "Its" expresses possession associated with "it".
+
+Q235. Which sentence correctly uses a possessive determiner?
+A) This is my book.
+B) This is mine book.
+C) This is me book.
+D) This is I book.
+Answer: A) This is my book.
+Explanation: "My" is used before a noun to express possession.
+
+Q236. Which sentence contains an incorrect possessive determiner?
+A) He loves his family.
+B) She respects her teachers.
+C) We love our country.
+D) They completed theirs homework.
+Answer: D) They completed theirs homework.
+Explanation: The possessive determiner "their" must be used before "homework", not "theirs".
+
+Q237. Identify the possessive determiner: "Our school has a large playground."
+A) School
+B) Our
+C) Large
+D) Playground
+Answer: B) Our
+Explanation: "Our" indicates possession associated with "we".
+
+Q238. Identify the possessive determiner: "His bicycle is very expensive."
+A) Bicycle
+B) Very
+C) His
+D) Expensive
+Answer: C) His
+Explanation: "His" modifies the noun "bicycle" and indicates possession.
+
+Q239. The cat is licking ___ paws.
+A) Its
+B) It's
+C) It
+D) Itself
+Answer: A) Its
+Explanation: "Its" is possessive, whereas "it's" means "it is" or "it has".
+
+Q240. You and your brother should respect ___ parents.
+A) His
+B) Her
+C) Its
+D) Your
+Answer: D) Your
+Explanation: "Your" is used for both singular and plural second-person subjects.
+
+Q241. The players are wearing ___ new uniforms.
+A) Its
+B) Their
+C) His
+D) Her
+Answer: B) Their
+Explanation: "Their" indicates that the uniforms belong to the players.
+
+Q242. She has decorated ___ classroom beautifully.
+A) His
+B) Its
+C) Her
+D) My
+Answer: C) Her
+Explanation: "Her" expresses possession associated with the subject "she".
+
+Q243. We have finished ___ work for today.
+A) Our
+B) Their
+C) His
+D) Her
+Answer: A) Our
+Explanation: "Our" refers to work belonging to the speaker and others.
+
+Q244. The elephant raised ___ trunk.
+A) Their
+B) Our
+C) Your
+D) Its
+Answer: D) Its
+Explanation: "Its" indicates possession associated with the elephant.
+
+Q245. He is looking for ___ spectacles.
+A) Her
+B) His
+C) Our
+D) Their
+Answer: B) His
+Explanation: "His" indicates that the spectacles belong to him.
+
+Q246. I have invited ___ friends to the birthday party.
+A) Your
+B) Their
+C) My
+D) Her
+Answer: C) My
+Explanation: "My" indicates the speaker's relationship with the friends.
+
+Q247. Which sentence correctly distinguishes a possessive determiner from a possessive pronoun?
+A) This is my pen, and that one is yours.
+B) This is mine pen, and that one is your.
+C) This is me pen, and that one is yours.
+D) This is my pen, and that one is you.
+Answer: A) This is my pen, and that one is yours.
+Explanation: "My" modifies a noun, while "yours" stands independently.
+
+Q248. Which word cannot function as a possessive determiner?
+A) My
+B) Their
+C) Her
+D) Mine
+Answer: D) Mine
+Explanation: "Mine" is a possessive pronoun rather than a possessive determiner.
+
+Q249. The girls have completed ___ science experiment.
+A) His
+B) Their
+C) Its
+D) Her
+Answer: B) Their
+Explanation: "Their" expresses possession associated with the plural subject "girls".
+
+Q250. Identify the possessive determiner: "Your handwriting is beautiful."
+A) Handwriting
+B) Beautiful
+C) Your
+D) Is
+Answer: C) Your
+Explanation: "Your" modifies "handwriting" and indicates possession.
+
+Q251. The tree has lost ___ leaves.
+A) Its
+B) It's
+C) It
+D) Itself
+Answer: A) Its
+Explanation: "Its" is the correct possessive determiner for a thing.
+
+Q252. Which sentence uses "its" correctly?
+A) The bird spread it's wings.
+B) The bird spread it wings.
+C) The bird spread itself wings.
+D) The bird spread its wings.
+Answer: D) The bird spread its wings.
+Explanation: "Its" expresses possession without an apostrophe.
+
+Q253. My sister and I have packed ___ bags.
+A) Their
+B) Our
+C) His
+D) Its
+Answer: B) Our
+Explanation: "Our" indicates possession associated with "my sister and I".
+
+Q254. You must take care of ___ health.
+A) Yours
+B) You
+C) Your
+D) Yourself
+Answer: C) Your
+Explanation: The possessive determiner "your" is required before the noun "health".
+
+Q255. Which group contains only possessive determiners?
+A) My, your, our, their
+B) Mine, yours, ours, theirs
+C) This, that, these, those
+D) I, you, we, they
+Answer: A) My, your, our, their
+Explanation: All four words are possessive determiners used before nouns.
+
+Q256. Which sentence contains an incorrect possessive form?
+A) Our team won the match.
+B) His father is a doctor.
+C) Their house is large.
+D) She forgot hers notebook.
+Answer: D) She forgot hers notebook.
+Explanation: "Her" must be used before the noun "notebook".
+
+Q257. Which possessive determiner can be used with both singular and plural second-person subjects?
+A) Our
+B) Your
+C) His
+D) Its
+Answer: B) Your
+Explanation: "Your" is used when addressing either one person or several people.
+
+Q258. Which word correctly completes the sentence: "This is ___ responsibility, not theirs," when the speaker refers to a group including themselves?
+A) Ours
+B) We
+C) Our
+D) Us
+Answer: C) Our
+Explanation: "Our" is the possessive determiner corresponding to "we".
+
+Q259. What is the main function of a possessive determiner?
+A) To indicate possession or association
+B) To express an action
+C) To connect two clauses
+D) To describe the tense of a verb
+Answer: A) To indicate possession or association
+Explanation: Possessive determiners indicate ownership, relationships or association.
+
+Q260. Which statement about possessive determiners is correct?
+A) They are always used independently.
+B) They are used only with plural nouns.
+C) They always require an apostrophe.
+D) They occur before nouns or noun phrases to indicate possession or association.
+Answer: D) They occur before nouns or noun phrases to indicate possession or association.
+Explanation: Possessive determiners introduce noun phrases and identify their possessor.
+
+Q261. I bought ___ apples from the market.
+A) Any
+B) Some
+C) Much
+D) Little
+Answer: B) Some
+Explanation: "Some" is commonly used with plural countable nouns in affirmative sentences.
+
+Q262. There isn't ___ milk in the refrigerator.
+A) Any
+B) Some
+C) Many
+D) Few
+Answer: A) Any
+Explanation: "Any" is generally used in negative sentences.
+
+Q263. Would you like ___ tea?
+A) Many
+B) Few
+C) Every
+D) Some
+Answer: D) Some
+Explanation: "Some" is commonly used in polite offers.
+
+Q264. Do you have ___ questions about the lesson?
+A) Much
+B) Little
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is commonly used in neutral questions.
+
+Q265. She needs ___ water to drink.
+A) Some
+B) Many
+C) Few
+D) Every
+Answer: A) Some
+Explanation: "Some" indicates an unspecified quantity of an uncountable noun.
+
+Q266. We don't have ___ sugar left.
+A) Some
+B) Many
+C) Few
+D) Any
+Answer: D) Any
+Explanation: "Any" is appropriate in a negative sentence indicating absence.
+
+Q267. Could you lend me ___ money, please?
+A) Many
+B) Some
+C) Few
+D) Every
+Answer: B) Some
+Explanation: "Some" is commonly used in polite requests.
+
+Q268. Are there ___ students in the classroom?
+A) Much
+B) Little
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is used in neutral questions about an unspecified quantity.
+
+Q269. He purchased ___ books for his children.
+A) Some
+B) Much
+C) Little
+D) Every
+Answer: A) Some
+Explanation: "Some" can indicate an unspecified number of countable objects.
+
+Q270. She did not make ___ mistakes in the test.
+A) Some
+B) Much
+C) Little
+D) Any
+Answer: D) Any
+Explanation: "Any" is used in negative sentences to indicate absence.
+
+Q271. Would you like ___ biscuits with your tea?
+A) Much
+B) Some
+C) Little
+D) Every
+Answer: B) Some
+Explanation: "Some" is preferred in offers of food or drink.
+
+Q272. Is there ___ information about the examination?
+A) Many
+B) Few
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" can be used with uncountable nouns in questions.
+
+Q273. They have planted ___ trees in the garden.
+A) Some
+B) Much
+C) Little
+D) Every
+Answer: A) Some
+Explanation: "Some" indicates an unspecified number of trees.
+
+Q274. There are not ___ chairs in this empty room.
+A) Some
+B) Much
+C) Little
+D) Any
+Answer: D) Any
+Explanation: "Any" indicates the absence of chairs in this negative sentence.
+
+Q275. Can I have ___ juice, please?
+A) Many
+B) Some
+C) Few
+D) Every
+Answer: B) Some
+Explanation: "Some" is commonly used when making a polite request.
+
+Q276. Have you received ___ messages today?
+A) Much
+B) Little
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is commonly used in questions about an unspecified number.
+
+Q277. There is ___ rice in the kitchen.
+A) Some
+B) Many
+C) Few
+D) Every
+Answer: A) Some
+Explanation: "Some" is used with uncountable nouns in affirmative sentences.
+
+Q278. He hasn't received ___ letters this week.
+A) Some
+B) Much
+C) Little
+D) Any
+Answer: D) Any
+Explanation: "Any" is appropriate in this negative sentence.
+
+Q279. Would you like ___ coffee?
+A) Many
+B) Some
+C) Few
+D) Every
+Answer: B) Some
+Explanation: "Some" is commonly used in polite offers.
+
+Q280. Is there ___ bread left in the kitchen?
+A) Many
+B) Few
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is used in a neutral question with an uncountable noun.
+
+Q281. She collected ___ flowers for the decoration.
+A) Some
+B) Much
+C) Little
+D) Every
+Answer: A) Some
+Explanation: "Some" expresses an unspecified number of flowers.
+
+Q282. I cannot find ___ information about this topic.
+A) Some
+B) Many
+C) Few
+D) Any
+Answer: D) Any
+Explanation: "Any" is used in negative statements involving an unspecified quantity.
+
+Q283. May I have ___ more time to complete the work?
+A) Many
+B) Some
+C) Few
+D) Every
+Answer: B) Some
+Explanation: "Some" is appropriate in polite requests for an additional quantity.
+
+Q284. Did you buy ___ vegetables yesterday?
+A) Much
+B) Little
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is commonly used in neutral interrogative sentences.
+
+Q285. You may choose ___ book you like from this shelf.
+A) Any
+B) Many
+C) Few
+D) Much
+Answer: A) Any
+Explanation: "Any" in an affirmative sentence can express unrestricted choice.
+
+Q286. There isn't ___ furniture in the new house.
+A) Some
+B) Many
+C) Few
+D) Any
+Answer: D) Any
+Explanation: "Any" can modify uncountable nouns in negative sentences.
+
+Q287. Would you like ___ help with your homework?
+A) Many
+B) Some
+C) Few
+D) Every
+Answer: B) Some
+Explanation: "Some" is used in offers where a positive response is possible.
+
+Q288. If you have ___ doubts, please ask your teacher.
+A) Much
+B) Little
+C) Any
+D) Every
+Answer: C) Any
+Explanation: "Any" is commonly used in conditional clauses.
+
+Q289. There are ___ interesting pictures in this magazine.
+A) Some
+B) Much
+C) Little
+D) Every
+Answer: A) Some
+Explanation: "Some" indicates an unspecified number of pictures.
+
+Q290. She left without taking ___ money.
+A) Many
+B) Few
+C) Every
+D) Any
+Answer: D) Any
+Explanation: "Any" is commonly used after "without" to express absence.
+
+Q291. Which sentence correctly uses "some" in an affirmative statement?
+A) She bought some apple.
+B) She bought some apples.
+C) She bought some an apple.
+D) She bought some every apple.
+Answer: B) She bought some apples.
+Explanation: "Some" can be used before plural countable nouns.
+
+Q292. Which sentence correctly uses "any" in a negative statement?
+A) There isn't any chairs.
+B) There aren't any water.
+C) There isn't any water.
+D) There isn't any a bottle.
+Answer: C) There isn't any water.
+Explanation: "Any" modifies the uncountable noun "water" in a negative sentence.
+
+Q293. Which sentence correctly uses "some" in a polite offer?
+A) Would you like some tea?
+B) Would you like some a tea?
+C) Would you like some every tea?
+D) Would you like some many tea?
+Answer: A) Would you like some tea?
+Explanation: "Some" is commonly used when offering something.
+
+Q294. Which sentence contains an incorrect use of determiners?
+A) I have some friends.
+B) Do you have any questions?
+C) There isn't any milk.
+D) She bought some a books.
+Answer: D) She bought some a books.
+Explanation: "Some" and "a" cannot be combined in this way before a noun.
+
+Q295. Which determiner commonly expresses unrestricted choice?
+A) Every
+B) Any
+C) Much
+D) Little
+Answer: B) Any
+Explanation: "Any" can mean whichever person or thing is chosen.
+
+Q296. Which sentence correctly uses "any" to express unrestricted choice?
+A) You can choose any books is here.
+B) You can choose any a book.
+C) You can choose any book you like.
+D) You can choose any every book.
+Answer: C) You can choose any book you like.
+Explanation: "Any" indicates freedom to choose whichever book is preferred.
+
+Q297. Which determiner is generally preferred in polite requests for an unspecified quantity?
+A) Some
+B) Every
+C) Many
+D) Few
+Answer: A) Some
+Explanation: "Some" is commonly used in polite requests such as asking for water or help.
+
+Q298. Which sentence correctly uses "any" after "without"?
+A) He left without any a money.
+B) He left without any many money.
+C) He left without any every money.
+D) He left without any money.
+Answer: D) He left without any money.
+Explanation: "Any" is commonly used in expressions indicating absence.
+
+Q299. Which nouns can be used with "some" and "any" to express an unspecified quantity?
+A) Only proper nouns
+B) Plural countable nouns and uncountable nouns
+C) Only singular proper nouns
+D) Only abstract singular countable nouns
+Answer: B) Plural countable nouns and uncountable nouns
+Explanation: Both determiners can express unspecified quantities of countable and uncountable nouns.
+
+Q300. Which statement about "some" and "any" is correct?
+A) "Some" is used only with countable nouns.
+B) "Any" can never be used in affirmative sentences.
+C) "Some" is common in affirmative sentences and offers, while "any" is common in negative sentences and neutral questions.
+D) Both are used exclusively before proper nouns.
+Answer: C) "Some" is common in affirmative sentences and offers, while "any" is common in negative sentences and neutral questions.
+Explanation: Their usage depends on sentence structure, meaning and communicative purpose.
+
+
