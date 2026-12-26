@@ -318,6 +318,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
 
   void _showSubject(int grade, String subject, List<MCQQuestion> questions) {
     final setSize = widget.questionsPerSet;
+    final practiceName = setSize == 100 ? 'Subject practice' : widget.title;
     final sets = [
       for (var start = 0; start < questions.length; start += setSize)
         questions.skip(start).take(setSize).toList(),
@@ -339,12 +340,12 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
               PracticeSetsGUI(
                 classNumber: grade,
                 subject: subject,
-                chapter: 'Subject practice',
+                chapter: practiceName,
                 questionCounts: sets.map((set) => set.length).toList(),
                 onSetTap: (set) => _open(
                   grade,
                   subject,
-                  'Subject practice',
+                  practiceName,
                   set,
                   sets[set - 1],
                 ),
