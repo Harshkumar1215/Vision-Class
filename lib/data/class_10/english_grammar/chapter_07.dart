@@ -7214,3 +7214,803 @@ Answer: D) Written
 Explanation: "Written" is a past participle introducing a phrase that modifies the noun "book".
 
 
+Q401. Identify the non-finite verb in "She came here to collect her certificate."
+A) Came
+B) To collect
+C) Certificate
+D) Here
+Answer: B) To collect
+Explanation: "To collect" is a to-infinitive expressing purpose.
+
+Q402. Identify the gerund in "Collecting coins requires patience."
+A) Requires
+B) Coins
+C) Patience
+D) Collecting
+Answer: D) Collecting
+Explanation: "Collecting coins" is a gerund phrase functioning as the subject.
+
+Q403. Identify the present participle in "The approaching storm frightened the villagers."
+A) Approaching
+B) Frightened
+C) Storm
+D) Villagers
+Answer: A) Approaching
+Explanation: "Approaching" modifies the noun "storm".
+
+Q404. Identify the past participle modifying a noun in "The frozen lake looked beautiful."
+A) Looked
+B) Lake
+C) Frozen
+D) Beautiful
+Answer: C) Frozen
+Explanation: "Frozen" is the past participle of "freeze" and describes the lake.
+
+Q405. Identify the bare infinitive in "The coach made the team practise."
+A) Made
+B) Practise
+C) Coach
+D) Team
+Answer: B) Practise
+Explanation: The active construction "make + object" takes a bare infinitive.
+
+Q406. Identify the perfect participle in "Having crossed the river, they continued their journey."
+A) Having crossed
+B) Continued
+C) River
+D) Journey
+Answer: A) Having crossed
+Explanation: The perfect participle indicates that crossing the river occurred first.
+
+Q407. Which sentence contains a gerund after a preposition?
+A) She wants to paint.
+B) She is painting a picture.
+C) The painted wall looks attractive.
+D) She is skilled at painting.
+Answer: D) She is skilled at painting.
+Explanation: "Painting" functions as the object of the preposition "at".
+
+Q408. Identify the finite verb in "To speak the truth requires courage."
+A) To speak
+B) Truth
+C) Requires
+D) Courage
+Answer: C) Requires
+Explanation: "Requires" expresses present tense and agrees with the subject.
+
+Q409. Which sentence contains both a gerund and a to-infinitive?
+A) She is singing beautifully.
+B) He enjoys reading and wants to write.
+C) The broken chair needs repair.
+D) They can swim.
+Answer: B) He enjoys reading and wants to write.
+Explanation: "Reading" is a gerund, while "to write" is a to-infinitive.
+
+Q410. Identify the passive perfect participle in "Having been informed of the changes, she revised her plan."
+A) Having been informed
+B) Revised
+C) Changes
+D) Plan
+Answer: A) Having been informed
+Explanation: The construction "having been + past participle" forms a passive perfect participle.
+
+Q411. Which sentence contains two to-infinitives?
+A) She likes reading and writing.
+B) He can read and write.
+C) She is reading and writing.
+D) He wants to read and to write.
+Answer: D) He wants to read and to write.
+Explanation: Both "to read" and "to write" are to-infinitives.
+
+Q412. Identify the function of "to drink" in "I need some water to drink."
+A) Finite verb
+B) Subject
+C) Modifier of the noun "water"
+D) Gerund
+Answer: C) Modifier of the noun "water"
+Explanation: The infinitive describes the intended use of the water.
+
+Q413. Identify the gerund phrase in "Learning English regularly improves communication."
+A) Improves communication
+B) Learning English regularly
+C) English regularly
+D) Communication
+Answer: B) Learning English regularly
+Explanation: The entire gerund phrase functions as the subject.
+
+Q414. Which sentence contains a present participial phrase?
+A) Carrying a heavy bag, she walked slowly.
+B) She wanted to carry the bag.
+C) Carrying bags is tiring work.
+D) She enjoys carrying her own luggage.
+Answer: A) Carrying a heavy bag, she walked slowly.
+Explanation: The phrase describes an action occurring alongside the main action.
+
+Q415. Identify the past participial phrase in "Designed by an architect, the house looks elegant."
+A) The house
+B) Looks elegant
+C) An architect
+D) Designed by an architect
+Answer: D) Designed by an architect
+Explanation: The phrase begins with the past participle "designed" and modifies the house.
+
+Q416. Which sentence contains a negative to-infinitive?
+A) He did not attend school.
+B) He dislikes attending school.
+C) He decided not to attend the meeting.
+D) He was not attending the meeting.
+Answer: C) He decided not to attend the meeting.
+Explanation: "Not to attend" is a negative to-infinitive.
+
+Q417. Identify the non-finite verb in "You need not wait."
+A) Need
+B) Wait
+C) Not
+D) You
+Answer: B) Wait
+Explanation: The modal expression "need not" is followed by a bare infinitive.
+
+Q418. Which sentence contains a perfect gerund?
+A) He admitted having forgotten the appointment.
+B) Having forgotten the appointment, he apologised.
+C) He had forgotten the appointment.
+D) He forgot to attend the appointment.
+Answer: A) He admitted having forgotten the appointment.
+Explanation: "Having forgotten" functions as the perfect gerund complement of "admitted".
+
+Q419. Which sentence contains no non-finite verb?
+A) She wants to study.
+B) He enjoys dancing.
+C) They are playing cricket.
+D) Ravi plays cricket every Sunday.
+Answer: D) Ravi plays cricket every Sunday.
+Explanation: "Plays" is the only verb in the sentence, and it is finite.
+
+Q420. Which statement correctly describes non-finite verbs?
+A) They always function as the main finite verb.
+B) They always express past tense.
+C) They do not independently express grammatical tense or subject agreement.
+D) They must always end in -ing.
+Answer: C) They do not independently express grammatical tense or subject agreement.
+Explanation: Infinitives, gerunds and participles are non-finite verb forms.
+
+Q421. Correct the sentence: "She wants becoming a teacher."
+A) She wants to become a teacher.
+B) She wants became a teacher.
+C) She wants becomes a teacher.
+D) She wants become a teacher.
+Answer: A) She wants to become a teacher.
+Explanation: "Want" is followed by a to-infinitive in this construction.
+
+Q422. Correct the sentence: "He enjoys to play football."
+A) He enjoys played football.
+B) He enjoys plays football.
+C) He enjoys play football.
+D) He enjoys playing football.
+Answer: D) He enjoys playing football.
+Explanation: The verb "enjoy" takes a gerund as its complement.
+
+Q423. Correct the sentence: "You must to obey your parents."
+A) You must obeying your parents.
+B) You must obey your parents.
+C) You must obeyed your parents.
+D) You must obeys your parents.
+Answer: B) You must obey your parents.
+Explanation: The modal verb "must" requires a bare infinitive.
+
+Q424. Correct the sentence: "She has wrote a letter."
+A) She has writing a letter.
+B) She has writes a letter.
+C) She has written a letter.
+D) She has write a letter.
+Answer: C) She has written a letter.
+Explanation: The present perfect tense requires the past participle "written".
+
+Q425. Correct the sentence: "Having ate his lunch, he went outside."
+A) Having eaten his lunch, he went outside.
+B) Having eat his lunch, he went outside.
+C) Having eats his lunch, he went outside.
+D) Having eating his lunch, he went outside.
+Answer: A) Having eaten his lunch, he went outside.
+Explanation: A perfect participle requires "having + past participle".
+
+Q426. Identify the correct sentence.
+A) Let me to explain the problem.
+B) Let me explaining the problem.
+C) Let me explained the problem.
+D) Let me explain the problem.
+Answer: D) Let me explain the problem.
+Explanation: "Let + object" is followed by a bare infinitive.
+
+Q427. Correct the sentence: "She avoided to answer the question."
+A) She avoided answered the question.
+B) She avoided answering the question.
+C) She avoided answers the question.
+D) She avoided answer the question.
+Answer: B) She avoided answering the question.
+Explanation: "Avoid" takes a gerund when referring to an action.
+
+Q428. Correct the sentence: "He decided going home."
+A) He decided went home.
+B) He decided goes home.
+C) He decided to go home.
+D) He decided go home.
+Answer: C) He decided to go home.
+Explanation: "Decide" is followed by a to-infinitive in this construction.
+
+Q429. Choose the correct sentence.
+A) The teacher made him apologise.
+B) The teacher made him to apologise.
+C) The teacher made him apologised.
+D) The teacher made him apologises.
+Answer: A) The teacher made him apologise.
+Explanation: The active causative construction with "make" takes a bare infinitive.
+
+Q430. Correct the sentence: "She is interested in learn English."
+A) She is interested in to learn English.
+B) She is interested in learned English.
+C) She is interested in learns English.
+D) She is interested in learning English.
+Answer: D) She is interested in learning English.
+Explanation: The preposition "in" is followed by a gerund when expressing an activity.
+
+Q431. Correct the sentence: "The window was broke yesterday."
+A) The window was breaking yesterday.
+B) The window was broken yesterday.
+C) The window was breaks yesterday.
+D) The window was break yesterday.
+Answer: B) The window was broken yesterday.
+Explanation: The passive voice requires the past participle "broken".
+
+Q432. Choose the correct sentence.
+A) He promised helping me tomorrow.
+B) He promised helped me tomorrow.
+C) He promised to help me tomorrow.
+D) He promised helps me tomorrow.
+Answer: C) He promised to help me tomorrow.
+Explanation: "Promise" can be followed by a to-infinitive expressing a commitment.
+
+Q433. Correct the sentence: "He is fond of to swim."
+A) He is fond of swimming.
+B) He is fond of swam.
+C) He is fond of swims.
+D) He is fond of swim.
+Answer: A) He is fond of swimming.
+Explanation: A gerund follows the preposition "of".
+
+Q434. Correct the sentence: "Having complete the work, she rested."
+A) Having completing the work, she rested.
+B) Having completes the work, she rested.
+C) Having to completed the work, she rested.
+D) Having completed the work, she rested.
+Answer: D) Having completed the work, she rested.
+Explanation: "Having completed" is the correct perfect participle.
+
+Q435. Identify the incorrect sentence.
+A) She hopes to succeed.
+B) He suggested to visit the museum.
+C) They enjoy travelling.
+D) We can solve the problem.
+Answer: B) He suggested to visit the museum.
+Explanation: The correct construction is "He suggested visiting the museum".
+
+Q436. Correct the sentence: "I am looking forward to meet you."
+A) I am looking forward to met you.
+B) I am looking forward to meets you.
+C) I am looking forward to meeting you.
+D) I am looking forward to have meet you.
+Answer: C) I am looking forward to meeting you.
+Explanation: "To" is a preposition in "look forward to" and takes a gerund.
+
+Q437. Choose the correct sentence.
+A) You had better leave now.
+B) You had better to leave now.
+C) You had better leaving now.
+D) You had better left now.
+Answer: A) You had better leave now.
+Explanation: "Had better" is followed by a bare infinitive.
+
+Q438. Correct the sentence: "She finished to write her assignment."
+A) She finished wrote her assignment.
+B) She finished writes her assignment.
+C) She finished write her assignment.
+D) She finished writing her assignment.
+Answer: D) She finished writing her assignment.
+Explanation: "Finish" takes a gerund when followed by another verb.
+
+Q439. Correct the sentence: "The students were made complete the work."
+A) The students were made completing the work.
+B) The students were made to complete the work.
+C) The students were made completed the work.
+D) The students were made completes the work.
+Answer: B) The students were made to complete the work.
+Explanation: The passive causative construction with "make" requires a to-infinitive.
+
+Q440. Choose the correct sentence.
+A) He is too tired working.
+B) He is too tired worked.
+C) He is too tired to work.
+D) He is too tired works.
+Answer: C) He is too tired to work.
+Explanation: The construction "too + adjective" can be followed by a to-infinitive.
+
+Q441. Correct the sentence: "She practises to dance every day."
+A) She practises dancing every day.
+B) She practises danced every day.
+C) She practises dances every day.
+D) She practises dance every day.
+Answer: A) She practises dancing every day.
+Explanation: "Practise" takes a gerund when referring to an activity.
+
+Q442. Correct the sentence: "He has took my notebook."
+A) He has taking my notebook.
+B) He has takes my notebook.
+C) He has take my notebook.
+D) He has taken my notebook.
+Answer: D) He has taken my notebook.
+Explanation: "Taken" is the past participle of "take".
+
+Q443. Choose the correct sentence.
+A) She refused accepting the offer.
+B) She refused to accept the offer.
+C) She refused accepted the offer.
+D) She refused accepts the offer.
+Answer: B) She refused to accept the offer.
+Explanation: "Refuse" is followed by a to-infinitive.
+
+Q444. Correct the sentence: "He left without to inform anyone."
+A) He left without informed anyone.
+B) He left without informs anyone.
+C) He left without informing anyone.
+D) He left without inform anyone.
+Answer: C) He left without informing anyone.
+Explanation: The preposition "without" is followed by a gerund.
+
+Q445. Correct the sentence: "The teacher advised me study harder."
+A) The teacher advised me to study harder.
+B) The teacher advised me studied harder.
+C) The teacher advised me studies harder.
+D) The teacher advised me to studied harder.
+Answer: A) The teacher advised me to study harder.
+Explanation: "Advise + object" takes a to-infinitive.
+
+Q446. Identify the correct sentence.
+A) She cannot help to laughing.
+B) She cannot help laughed.
+C) She cannot help laughs.
+D) She cannot help laughing.
+Answer: D) She cannot help laughing.
+Explanation: "Cannot help + gerund" means being unable to avoid an action.
+
+Q447. Correct the sentence: "Having went to the market, he returned home."
+A) Having go to the market, he returned home.
+B) Having gone to the market, he returned home.
+C) Having goes to the market, he returned home.
+D) Having going to the market, he returned home.
+Answer: B) Having gone to the market, he returned home.
+Explanation: "Gone" is the past participle required after "having".
+
+Q448. Choose the correct sentence.
+A) She can sings beautifully.
+B) She can to sing beautifully.
+C) She can sing beautifully.
+D) She can sang beautifully.
+Answer: C) She can sing beautifully.
+Explanation: Modal auxiliaries are followed by bare infinitives.
+
+Q449. Correct the sentence: "The letter writing by him was excellent."
+A) The letter written by him was excellent.
+B) The letter wrote by him was excellent.
+C) The letter writes by him was excellent.
+D) The letter write by him was excellent.
+Answer: A) The letter written by him was excellent.
+Explanation: The past participle "written" expresses a passive relationship with the letter.
+
+Q450. Correct the sentence: "She postponed to meet the manager."
+A) She postponed met the manager.
+B) She postponed meets the manager.
+C) She postponed meet the manager.
+D) She postponed meeting the manager.
+Answer: D) She postponed meeting the manager.
+Explanation: "Postpone" is followed by a gerund when referring to an action.
+
+Q451. Choose the correct sentence.
+A) He is accustomed to wake up early.
+B) He is accustomed to waking up early.
+C) He is accustomed to woke up early.
+D) He is accustomed to wakes up early.
+Answer: B) He is accustomed to waking up early.
+Explanation: "Accustomed to" is followed by a gerund when describing a habit.
+
+Q452. Correct the sentence: "She appears being unhappy."
+A) She appears been unhappy.
+B) She appears is unhappy.
+C) She appears to be unhappy.
+D) She appears be unhappy.
+Answer: C) She appears to be unhappy.
+Explanation: "Appear" can be followed by the to-infinitive "to be".
+
+Q453. Choose the correct sentence.
+A) I would rather stay here.
+B) I would rather to stay here.
+C) I would rather staying here.
+D) I would rather stayed here.
+Answer: A) I would rather stay here.
+Explanation: "Would rather" is followed by a bare infinitive.
+
+Q454. Correct the sentence: "She denied to steal the money."
+A) She denied stole the money.
+B) She denied steals the money.
+C) She denied steal the money.
+D) She denied stealing the money.
+Answer: D) She denied stealing the money.
+Explanation: "Deny" can be followed by a gerund referring to an alleged action.
+
+Q455. Correct the sentence: "Having been invite, he attended the ceremony."
+A) Having been inviting, he attended the ceremony.
+B) Having been invited, he attended the ceremony.
+C) Having been invites, he attended the ceremony.
+D) Having been to invite, he attended the ceremony.
+Answer: B) Having been invited, he attended the ceremony.
+Explanation: A passive perfect participle requires "having been + past participle".
+
+Q456. Identify the correctly placed participial phrase.
+A) Walking through the forest, the trees looked beautiful.
+B) Walking through the forest, the path became narrow.
+C) Walking through the forest, the tourists admired the scenery.
+D) Walking through the forest, the sky became dark.
+Answer: C) Walking through the forest, the tourists admired the scenery.
+Explanation: The tourists are the people performing the action of walking.
+
+Q457. Correct the sentence: "He succeeded in to solve the problem."
+A) He succeeded in solving the problem.
+B) He succeeded in solved the problem.
+C) He succeeded in solves the problem.
+D) He succeeded in solve the problem.
+Answer: A) He succeeded in solving the problem.
+Explanation: "Succeed in" takes a gerund when followed by a verb.
+
+Q458. Correct the sentence: "She was delighted receive the award."
+A) She was delighted received the award.
+B) She was delighted receives the award.
+C) She was delighted to received the award.
+D) She was delighted to receive the award.
+Answer: D) She was delighted to receive the award.
+Explanation: The adjective "delighted" can be followed by a to-infinitive.
+
+Q459. Choose the correct sentence.
+A) The boy is runing towards the gate.
+B) The boy is running towards the gate.
+C) The boy is ran towards the gate.
+D) The boy is runs towards the gate.
+Answer: B) The boy is running towards the gate.
+Explanation: The final consonant in "run" is doubled before adding -ing.
+
+Q460. Identify the sentence containing no non-finite verb error.
+A) He wants to goes home.
+B) She enjoys to cook.
+C) Having completed the task, they went home.
+D) You should to study regularly.
+Answer: C) Having completed the task, they went home.
+Explanation: "Having completed" correctly expresses an action completed before the main action.
+
+Q461. She went to the library ___ for her examination.
+A) To prepare
+B) Prepared
+C) Prepares
+D) Prepare
+Answer: A) To prepare
+Explanation: The to-infinitive expresses the purpose of visiting the library.
+
+Q462. He dislikes ___ unnecessary arguments.
+A) To have
+B) Had
+C) Has
+D) Having
+Answer: D) Having
+Explanation: "Dislike" can be followed by a gerund describing an activity.
+
+Q463. The teacher made the students ___ the poem.
+A) To recite
+B) Recite
+C) Recited
+D) Recites
+Answer: B) Recite
+Explanation: The active causative construction "make + object" requires a bare infinitive.
+
+Q464. The ___ flowers filled the garden with fragrance.
+A) Bloomed
+B) Blooms
+C) Blooming
+D) To bloom
+Answer: C) Blooming
+Explanation: The present participle "blooming" modifies the noun "flowers".
+
+Q465. The ___ food was served to the guests.
+A) Prepared
+B) Preparing
+C) Prepares
+D) Prepare
+Answer: A) Prepared
+Explanation: The past participle "prepared" describes food that has been made ready.
+
+Q466. ___ the competition, she received a certificate.
+A) Has won
+B) Had won
+C) Wins
+D) Having won
+Answer: D) Having won
+Explanation: The perfect participle indicates that winning preceded receiving the certificate.
+
+Q467. He is afraid of ___ alone at night.
+A) To travel
+B) Travelling
+C) Travelled
+D) Travels
+Answer: B) Travelling
+Explanation: A gerund follows the preposition "of".
+
+Q468. You should ___ carefully before answering.
+A) To think
+B) Thought
+C) Think
+D) Thinking
+Answer: C) Think
+Explanation: The modal auxiliary "should" takes a bare infinitive.
+
+Q469. She was the first person ___ the correct answer.
+A) To give
+B) Gave
+C) Gives
+D) Give
+Answer: A) To give
+Explanation: A to-infinitive commonly follows nouns modified by ordinal expressions.
+
+Q470. The ___ boy was taken to a safe place.
+A) Frightening
+B) Frightens
+C) Frighten
+D) Frightened
+Answer: D) Frightened
+Explanation: "Frightened" describes the boy's emotional condition.
+
+Q471. ___ the road, she noticed an old friend.
+A) Crossed
+B) Crossing
+C) Crosses
+D) Cross
+Answer: B) Crossing
+Explanation: The present participle describes an action occurring alongside the main action.
+
+Q472. The students are busy ___ their projects.
+A) To complete
+B) Completed
+C) Completing
+D) Completes
+Answer: C) Completing
+Explanation: The adjective "busy" can be followed by an -ing form describing an activity.
+
+Q473. He was unable ___ the difficult question.
+A) To answer
+B) Answering
+C) Answered
+D) Answers
+Answer: A) To answer
+Explanation: "Unable" is followed by a to-infinitive.
+
+Q474. The children were ___ by the magician's performance.
+A) Amazes
+B) Amaze
+C) To amaze
+D) Amazed
+Answer: D) Amazed
+Explanation: The past participle "amazed" describes the children's reaction.
+
+Q475. ___ all the arrangements, they welcomed the guests.
+A) Have made
+B) Having made
+C) Had made
+D) Make
+Answer: B) Having made
+Explanation: The perfect participle shows that the arrangements were completed earlier.
+
+Q476. She is accustomed to ___ under pressure.
+A) Work
+B) Worked
+C) Working
+D) Works
+Answer: C) Working
+Explanation: The preposition "to" in "accustomed to" is followed by a gerund.
+
+Q477. He promised ___ the rules.
+A) To follow
+B) Following
+C) Followed
+D) Follows
+Answer: A) To follow
+Explanation: The to-infinitive expresses the action he promised to perform.
+
+Q478. We heard the bell ___ three times.
+A) To ring
+B) Rang
+C) Rings
+D) Ring
+Answer: D) Ring
+Explanation: A bare infinitive can follow "hear + object" to describe a complete perceived action.
+
+Q479. The movie was so ___ that everyone enjoyed it.
+A) Interested
+B) Interesting
+C) Interests
+D) Interest
+Answer: B) Interesting
+Explanation: "Interesting" describes something that causes interest.
+
+Q480. The students were ___ in the science exhibition.
+A) Interesting
+B) Interests
+C) Interested
+D) Interest
+Answer: C) Interested
+Explanation: "Interested" describes the students' feelings towards the exhibition.
+
+Q481. She stopped ___ some water because she was thirsty.
+A) To drink
+B) Drank
+C) Drinks
+D) Drunk
+Answer: A) To drink
+Explanation: "Stop to drink" means pausing another activity in order to drink.
+
+Q482. He stopped ___ video games because they distracted him.
+A) To play
+B) Played
+C) Plays
+D) Playing
+Answer: D) Playing
+Explanation: "Stop playing" means discontinuing the activity of playing.
+
+Q483. Remember ___ your identity card tomorrow.
+A) Bringing
+B) To bring
+C) Brought
+D) Brings
+Answer: B) To bring
+Explanation: "Remember to bring" refers to remembering a future obligation.
+
+Q484. I remember ___ this place during my childhood.
+A) To visit
+B) Visited
+C) Visiting
+D) Visits
+Answer: C) Visiting
+Explanation: "Remember + gerund" refers to recalling a past experience.
+
+Q485. She regretted ___ the opportunity last year.
+A) Missing
+B) To miss
+C) Missed
+D) Misses
+Answer: A) Missing
+Explanation: "Regret + gerund" expresses regret about a past action or experience.
+
+Q486. We regret ___ you that your application has been rejected.
+A) Informing
+B) Informed
+C) Informs
+D) To inform
+Answer: D) To inform
+Explanation: "Regret to inform" is a formal expression used when communicating unfortunate news.
+
+Q487. The teacher allowed us ___ the classroom early.
+A) Leaving
+B) To leave
+C) Left
+D) Leaves
+Answer: B) To leave
+Explanation: "Allow + object" is followed by a to-infinitive.
+
+Q488. The school does not allow ___ inside the library.
+A) To eat
+B) Ate
+C) Eating
+D) Eats
+Answer: C) Eating
+Explanation: "Allow" can take a gerund directly when referring to an activity.
+
+Q489. ___ by the authorities, the new policy was introduced.
+A) Having been approved
+B) Having approved
+C) Has been approved
+D) Had been approved
+Answer: A) Having been approved
+Explanation: The passive perfect participle indicates that approval preceded introduction.
+
+Q490. ___ the correct address, he could not deliver the parcel.
+A) Has not found
+B) Had not found
+C) Does not find
+D) Not having found
+Answer: D) Not having found
+Explanation: The negative perfect participle explains the reason for his inability to deliver the parcel.
+
+Q491. Which sentence contains both a present participle and a bare infinitive?
+A) She enjoys reading novels.
+B) The crying child could not sleep.
+C) He wants to visit Delhi.
+D) Having completed the task, she rested.
+Answer: B) The crying child could not sleep.
+Explanation: "Crying" is a present participle, while "sleep" is a bare infinitive.
+
+Q492. Which sentence contains both a past participle and a to-infinitive?
+A) He enjoys swimming.
+B) She can speak English.
+C) The injured player hopes to recover soon.
+D) They are watching television.
+Answer: C) The injured player hopes to recover soon.
+Explanation: "Injured" is a past participle, and "to recover" is a to-infinitive.
+
+Q493. Which sentence contains a passive gerund?
+A) She dislikes being criticised.
+B) She wants to be praised.
+C) She was praised yesterday.
+D) Having been praised, she smiled.
+Answer: A) She dislikes being criticised.
+Explanation: "Being criticised" is a passive gerund functioning as the complement of "dislikes".
+
+Q494. Which sentence contains a passive infinitive?
+A) He enjoys being appreciated.
+B) He was appreciated by everyone.
+C) Having been appreciated, he smiled.
+D) He wants to be appreciated.
+Answer: D) He wants to be appreciated.
+Explanation: The passive infinitive is formed using "to be + past participle".
+
+Q495. Which sentence contains a perfect infinitive?
+A) She seems to know the answer.
+B) She seems to have forgotten the answer.
+C) She remembers forgetting the answer.
+D) She has forgotten the answer.
+Answer: B) She seems to have forgotten the answer.
+Explanation: A perfect infinitive is formed using "to have + past participle".
+
+Q496. Which sentence contains a continuous infinitive?
+A) He seems to work hard.
+B) He enjoys working hard.
+C) He seems to be working hard.
+D) He has worked hard.
+Answer: C) He seems to be working hard.
+Explanation: A continuous infinitive is formed using "to be + present participle".
+
+Q497. How many non-finite verbs are present in "She wants to learn and enjoys reading"?
+A) Two
+B) One
+C) Three
+D) Four
+Answer: A) Two
+Explanation: "To learn" is a to-infinitive, and "reading" is a gerund.
+
+Q498. Which group contains only non-finite verb forms?
+A) Writes, wrote, speaks
+B) Goes, went, comes
+C) Plays, played in the simple past, runs
+D) To write, speaking, broken
+Answer: D) To write, speaking, broken
+Explanation: The group contains a to-infinitive, an -ing form and a past participle.
+
+Q499. Which option correctly matches the non-finite verb with its type?
+A) To sing — Gerund
+B) Having finished — Perfect participle in "Having finished, he left."
+C) Written — Present participle
+D) Swimming in "Swimming is useful" — Bare infinitive
+Answer: B) Having finished — Perfect participle in "Having finished, he left."
+Explanation: "Having finished" functions as a perfect participle indicating an earlier completed action.
+
+Q500. Which statement correctly explains the difference between finite and non-finite verbs?
+A) Finite verbs always end in -ing, while non-finite verbs always end in -ed.
+B) Non-finite verbs always function as the main verb of an independent clause.
+C) Finite verbs carry grammatical finiteness, while non-finite verbs do not independently express tense or subject agreement.
+D) Finite and non-finite verbs have identical grammatical functions.
+Answer: C) Finite verbs carry grammatical finiteness, while non-finite verbs do not independently express tense or subject agreement.
+Explanation: Non-finite forms include infinitives, gerunds and participles, which perform various grammatical functions without independently carrying finite tense or agreement.
+
