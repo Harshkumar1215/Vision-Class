@@ -3885,3 +3885,803 @@ D) Had got
 Answer: C) Get
 Explanation: The zero conditional expresses a generally predictable result.
 
+Q401. Which conditional sentence expresses a possible future situation?
+A) Third conditional
+B) Second conditional
+C) First conditional
+D) Zero conditional
+Answer: C) First conditional
+Explanation: The first conditional expresses a real or possible future condition and its result.
+
+Q402. If you study hard, you ___ the examination.
+A) Will pass
+B) Would have passed
+C) Had passed
+D) Would passed
+Answer: A) Will pass
+Explanation: The first conditional normally uses the simple present in the if-clause and "will" in the main clause.
+
+Q403. If it rains tomorrow, we ___ the picnic.
+A) Cancelled
+B) Had cancelled
+C) Would have cancelled
+D) Will cancel
+Answer: D) Will cancel
+Explanation: The sentence expresses a possible future condition and its consequence.
+
+Q404. What is the usual structure of the first conditional?
+A) If + past perfect, would have + past participle
+B) If + simple present, will + base verb
+C) If + simple past, would + base verb
+D) If + past perfect, simple present
+Answer: B) If + simple present, will + base verb
+Explanation: This structure expresses a possible future situation.
+
+Q405. If she ___ early, she will catch the bus.
+A) Leaves
+B) Left
+C) Had left
+D) Leaving
+Answer: A) Leaves
+Explanation: The first conditional uses the simple present tense in the conditional clause.
+
+Q406. Which sentence is an example of the first conditional?
+A) If I were rich, I would travel.
+B) If she had studied, she would have passed.
+C) If you invite me, I will attend the party.
+D) If water freezes, it becomes solid.
+Answer: C) If you invite me, I will attend the party.
+Explanation: The sentence expresses a possible future condition.
+
+Q407. If you do not hurry, you ___ the train.
+A) Had missed
+B) Would have missed
+C) Missing
+D) Will miss
+Answer: D) Will miss
+Explanation: The main clause expresses the possible future consequence of not hurrying.
+
+Q408. If he ___ enough money, he will buy a laptop.
+A) Have
+B) Has
+C) Had
+D) Having
+Answer: B) Has
+Explanation: The simple present form "has" agrees with the singular subject "he".
+
+Q409. Choose the correct first conditional sentence.
+A) If you practise regularly, you will improve.
+B) If you practises regularly, you will improve.
+C) If you practising regularly, you will improve.
+D) If you had practised regularly, you will improves.
+Answer: A) If you practise regularly, you will improve.
+Explanation: The conditional clause uses the simple present, and the main clause uses "will".
+
+Q410. If the weather improves, we ___ for a walk.
+A) Had gone
+B) Would have gone
+C) Will go
+D) Went
+Answer: C) Will go
+Explanation: The first conditional describes a possible future action.
+
+Q411. Which conditional type expresses an imaginary or unlikely present situation?
+A) Zero conditional
+B) Third conditional
+C) First conditional
+D) Second conditional
+Answer: D) Second conditional
+Explanation: The second conditional describes hypothetical present or future situations.
+
+Q412. If I were rich, I ___ a large house.
+A) Will buy
+B) Would buy
+C) Had bought
+D) Would have bought
+Answer: B) Would buy
+Explanation: The second conditional uses "would" followed by the base form of the verb.
+
+Q413. If she knew the answer, she ___ us.
+A) Would tell
+B) Will tell
+C) Had told
+D) Would have told
+Answer: A) Would tell
+Explanation: The sentence expresses a hypothetical present situation.
+
+Q414. What is the usual structure of the second conditional?
+A) If + simple present, will + base verb
+B) If + past perfect, would have + past participle
+C) If + simple past, would + base verb
+D) If + simple present, simple present
+Answer: C) If + simple past, would + base verb
+Explanation: This structure expresses imaginary or unlikely situations.
+
+Q415. If I ___ you, I would accept the offer.
+A) Am
+B) Have been
+C) Will be
+D) Were
+Answer: D) Were
+Explanation: "Were" is the standard hypothetical form used in this conditional expression.
+
+Q416. Which sentence is an example of the second conditional?
+A) If you heat ice, it melts.
+B) If I had wings, I would fly.
+C) If you call me, I will answer.
+D) If he had arrived earlier, he would have met us.
+Answer: B) If I had wings, I would fly.
+Explanation: The sentence expresses an imaginary situation.
+
+Q417. If he lived closer to school, he ___ there every day.
+A) Would walk
+B) Will walk
+C) Had walked
+D) Would have walked
+Answer: A) Would walk
+Explanation: The second conditional describes the hypothetical result of a present condition.
+
+Q418. If she ___ more confident, she would participate in the competition.
+A) Is
+B) Will be
+C) Were
+D) Has been
+Answer: C) Were
+Explanation: "Were" expresses a hypothetical present condition.
+
+Q419. If we had a car, we ___ more often.
+A) Will travel
+B) Had travelled
+C) Would have travelled
+D) Would travel
+Answer: D) Would travel
+Explanation: The second conditional uses "would" with the base verb.
+
+Q420. Choose the correct second conditional sentence.
+A) If I knew his address, I will visit him.
+B) If I knew his address, I would visit him.
+C) If I know his address, I would visited him.
+D) If I had known his address, I would visits him.
+Answer: B) If I knew his address, I would visit him.
+Explanation: The sentence correctly uses the simple past and "would + base verb".
+
+Q421. Which conditional type describes an unreal past situation?
+A) First conditional
+B) Zero conditional
+C) Third conditional
+D) Second conditional
+Answer: C) Third conditional
+Explanation: The third conditional imagines a different past condition and its possible result.
+
+Q422. If he had studied harder, he ___ the examination.
+A) Would have passed
+B) Will pass
+C) Would pass
+D) Passes
+Answer: A) Would have passed
+Explanation: The third conditional uses "would have + past participle" in the main clause.
+
+Q423. If she had left earlier, she ___ the train.
+A) Will catch
+B) Would catch
+C) Catches
+D) Would have caught
+Answer: D) Would have caught
+Explanation: The sentence describes an unreal past condition and its imagined consequence.
+
+Q424. What is the usual structure of the third conditional?
+A) If + simple present, simple present
+B) If + past perfect, would have + past participle
+C) If + simple past, would + base verb
+D) If + simple present, will + base verb
+Answer: B) If + past perfect, would have + past participle
+Explanation: This structure expresses hypothetical past situations.
+
+Q425. If they ___ the map, they would not have lost their way.
+A) Check
+B) Will check
+C) Had checked
+D) Have check
+Answer: C) Had checked
+Explanation: The third conditional uses the past perfect tense in the if-clause.
+
+Q426. Which sentence is an example of the third conditional?
+A) If I had known about the meeting, I would have attended it.
+B) If I know the answer, I will tell you.
+C) If I were taller, I would play basketball.
+D) If you heat water, its temperature rises.
+Answer: A) If I had known about the meeting, I would have attended it.
+Explanation: The sentence imagines a different outcome in the past.
+
+Q427. If you had called me, I ___ you.
+A) Will help
+B) Help
+C) Would help
+D) Would have helped
+Answer: D) Would have helped
+Explanation: The main clause expresses the imagined consequence of an unreal past condition.
+
+Q428. If the driver ___ the warning sign, the accident might have been avoided.
+A) Notices
+B) Had noticed
+C) Will notice
+D) Notice
+Answer: B) Had noticed
+Explanation: The past perfect expresses a condition that was not fulfilled in the past.
+
+Q429. If we had booked our tickets earlier, we ___ better seats.
+A) Would have got
+B) Will get
+C) Get
+D) Would getting
+Answer: A) Would have got
+Explanation: The third conditional expresses an imagined past result.
+
+Q430. Choose the correct third conditional sentence.
+A) If she had worked harder, she will succeed.
+B) If she works harder, she would have succeeded.
+C) If she had worked harder, she would have succeeded.
+D) If she had worked harder, she would has succeeded.
+Answer: C) If she had worked harder, she would have succeeded.
+Explanation: The sentence correctly follows the third conditional structure.
+
+Q431. What does "unless" generally mean in a conditional clause?
+A) Even though
+B) Because
+C) As soon as
+D) If not
+Answer: D) If not
+Explanation: "Unless" introduces a negative condition.
+
+Q432. Unless you study regularly, you will not improve. Which sentence has the same meaning?
+A) If you study regularly, you will not improve.
+B) If you do not study regularly, you will not improve.
+C) Although you study regularly, you will improve.
+D) Because you study regularly, you will improve.
+Answer: B) If you do not study regularly, you will not improve.
+Explanation: "Unless" can be replaced by "if ... not" in this sentence.
+
+Q433. You cannot enter the examination hall ___ you have an admit card.
+A) Unless
+B) Because
+C) Whereas
+D) Although
+Answer: A) Unless
+Explanation: Having an admit card is a necessary condition for entering.
+
+Q434. You may use my computer ___ you handle it carefully.
+A) Whereas
+B) Even though
+C) Provided that
+D) Because of
+Answer: C) Provided that
+Explanation: "Provided that" introduces a condition that must be satisfied.
+
+Q435. Identify the conditional clause: "You can stay here as long as you follow the rules."
+A) You can stay here
+B) Follow the rules
+C) You can stay
+D) As long as you follow the rules
+Answer: D) As long as you follow the rules
+Explanation: The clause establishes the condition for staying.
+
+Q436. Which conjunction introduces a conditional clause?
+A) Whereas
+B) On condition that
+C) Although
+D) As soon as
+Answer: B) On condition that
+Explanation: "On condition that" introduces a requirement that must be fulfilled.
+
+Q437. Choose the sentence equivalent to "Unless you apologise, she will not forgive you."
+A) If you do not apologise, she will not forgive you.
+B) If you apologise, she will not forgive you.
+C) Because you apologise, she will forgive you.
+D) Although you apologise, she will forgive you.
+Answer: A) If you do not apologise, she will not forgive you.
+Explanation: "Unless" expresses a negative condition.
+
+Q438. Which sentence contains an inverted conditional clause?
+A) Because I knew the answer, I replied.
+B) Although I knew the answer, I remained silent.
+C) Had I known the answer, I would have replied.
+D) When I knew the answer, I replied.
+Answer: C) Had I known the answer, I would have replied.
+Explanation: "Had I known" is an inverted form of "If I had known".
+
+Q439. What is the equivalent of "Were I you, I would reconsider"?
+A) Because I am you, I would reconsider.
+B) If I had been you, I will reconsider.
+C) Although I am you, I would reconsider.
+D) If I were you, I would reconsider.
+Answer: D) If I were you, I would reconsider.
+Explanation: Conditional inversion allows "if" to be omitted and "were" to precede the subject.
+
+Q440. Which sentence contains a mixed conditional?
+A) If you heat ice, it melts.
+B) If I had studied medicine, I would be a doctor now.
+C) If you call me, I will answer.
+D) If she were rich, she would travel.
+Answer: B) If I had studied medicine, I would be a doctor now.
+Explanation: The sentence connects an unreal past condition with an imagined present result.
+
+Q441. Identify the type of clause in "The children are playing in the garden."
+A) Noun clause
+B) Adjective clause
+C) Main clause
+D) Conditional clause
+Answer: C) Main clause
+Explanation: The clause expresses a complete thought independently.
+
+Q442. Identify the type of "because he was hungry" in "He ate some bread because he was hungry."
+A) Adverb clause
+B) Noun clause
+C) Adjective clause
+D) Main clause
+Answer: A) Adverb clause
+Explanation: The clause explains the reason for eating.
+
+Q443. Identify the type of "that she is honest" in "I believe that she is honest."
+A) Adverb clause
+B) Main clause
+C) Adjective clause
+D) Noun clause
+Answer: D) Noun clause
+Explanation: The clause functions as the object of "believe".
+
+Q444. Identify the type of "who won the competition" in "The boy who won the competition is my friend."
+A) Noun clause
+B) Adjective clause
+C) Adverb clause
+D) Main clause
+Answer: B) Adjective clause
+Explanation: The clause modifies the noun "boy".
+
+Q445. Identify the type of "when the sun rises" in "The birds begin to sing when the sun rises."
+A) Adverb clause of time
+B) Noun clause
+C) Adjective clause
+D) Main clause
+Answer: A) Adverb clause of time
+Explanation: The clause indicates when the birds begin to sing.
+
+Q446. Identify the type of "what he said" in "What he said was surprising."
+A) Adjective clause
+B) Main clause
+C) Noun clause
+D) Adverb clause
+Answer: C) Noun clause
+Explanation: The clause functions as the subject of the sentence.
+
+Q447. Identify the type of "although she was tired" in "Although she was tired, she continued studying."
+A) Adverb clause of place
+B) Noun clause
+C) Adjective clause
+D) Adverb clause of concession
+Answer: D) Adverb clause of concession
+Explanation: The clause expresses a circumstance that contrasts with the main action.
+
+Q448. Identify the type of "where he lives" in "I know where he lives."
+A) Adjective clause
+B) Noun clause
+C) Adverb clause of place
+D) Main clause
+Answer: B) Noun clause
+Explanation: The clause functions as the object of "know".
+
+Q449. Identify the type of "where he lives" in "The village where he lives is beautiful."
+A) Adjective clause
+B) Noun clause
+C) Main clause
+D) Adverb clause of reason
+Answer: A) Adjective clause
+Explanation: The clause modifies the noun "village".
+
+Q450. Identify the type of "wherever you wish" in "You may go wherever you wish."
+A) Noun clause
+B) Main clause
+C) Adverb clause of place
+D) Adjective clause
+Answer: C) Adverb clause of place
+Explanation: The clause indicates where the person may go.
+
+Q451. Identify the type of "so that she could succeed" in "She worked hard so that she could succeed."
+A) Adverb clause of comparison
+B) Adjective clause
+C) Noun clause
+D) Adverb clause of purpose
+Answer: D) Adverb clause of purpose
+Explanation: The clause expresses the intended objective of working hard.
+
+Q452. Identify the type of "that nobody could lift it" in "The box was so heavy that nobody could lift it."
+A) Noun clause
+B) Adverb clause of result
+C) Adjective clause
+D) Main clause
+Answer: B) Adverb clause of result
+Explanation: The clause expresses the consequence of the box's weight.
+
+Q453. Identify the type of "whether she will come" in "Nobody knows whether she will come."
+A) Noun clause
+B) Adjective clause
+C) Adverb clause of place
+D) Main clause
+Answer: A) Noun clause
+Explanation: The clause expresses an indirect question and functions as the object of "knows".
+
+Q454. Identify the type of "whose father is a doctor" in "The boy whose father is a doctor studies here."
+A) Noun clause
+B) Adverb clause
+C) Adjective clause
+D) Main clause
+Answer: C) Adjective clause
+Explanation: The clause describes the boy and expresses a possessive relationship.
+
+Q455. Identify the type of "if you work hard" in "If you work hard, you will succeed."
+A) Noun clause
+B) Adjective clause
+C) Main clause
+D) Adverb clause of condition
+Answer: D) Adverb clause of condition
+Explanation: The clause states the condition for success.
+
+Q456. Identify the type of "as if he were angry" in "He spoke as if he were angry."
+A) Noun clause
+B) Adverb clause of manner
+C) Adjective clause
+D) Main clause
+Answer: B) Adverb clause of manner
+Explanation: The clause describes how he spoke.
+
+Q457. Identify the type of "than I expected" in "The journey was shorter than I expected."
+A) Adverb clause of comparison
+B) Adjective clause
+C) Noun clause
+D) Adverb clause of purpose
+Answer: A) Adverb clause of comparison
+Explanation: The clause compares the actual journey with the expected journey.
+
+Q458. Identify the type of "how the machine works" in "The teacher explained how the machine works."
+A) Main clause
+B) Adjective clause
+C) Noun clause
+D) Adverb clause of time
+Answer: C) Noun clause
+Explanation: The clause functions as the object of "explained".
+
+Q459. Identify the type of "which was built last year" in "The bridge which was built last year is strong."
+A) Adverb clause
+B) Noun clause
+C) Main clause
+D) Adjective clause
+Answer: D) Adjective clause
+Explanation: The clause modifies the noun "bridge".
+
+Q460. Identify the type of "until the doctor arrived" in "We waited until the doctor arrived."
+A) Adjective clause
+B) Adverb clause of time
+C) Noun clause
+D) Main clause
+Answer: B) Adverb clause of time
+Explanation: The clause indicates the ending point of the waiting period.
+
+Q461. How many main clauses are present in "He opened the window, and she closed the door"?
+A) Two
+B) One
+C) Three
+D) Four
+Answer: A) Two
+Explanation: Both clauses can stand independently.
+
+Q462. How many subordinate clauses are present in "I know that she will call when she reaches home"?
+A) Zero
+B) One
+C) Two
+D) Three
+Answer: C) Two
+Explanation: The noun clause beginning with "that" contains a subordinate time clause beginning with "when".
+
+Q463. Which sentence contains a noun clause functioning as a subject complement?
+A) I know that he is honest.
+B) She smiled when he arrived.
+C) The boy who came is my cousin.
+D) The truth is that he was absent.
+Answer: D) The truth is that he was absent.
+Explanation: The noun clause completes the meaning of the subject "the truth".
+
+Q464. Which sentence contains an adjective clause with an omitted relative pronoun?
+A) The boy who came is my brother.
+B) The book I borrowed was interesting.
+C) She knows what I want.
+D) He left because he was tired.
+Answer: B) The book I borrowed was interesting.
+Explanation: The relative pronoun "that" or "which" has been omitted from the adjective clause.
+
+Q465. Identify the main clause in "Although the examination was difficult, the students performed well."
+A) The students performed well
+B) Although the examination was difficult
+C) The examination
+D) Was difficult
+Answer: A) The students performed well
+Explanation: This clause expresses a complete thought independently.
+
+Q466. Identify the subordinate clause in "She asked whether I had finished my homework."
+A) She asked
+B) My homework
+C) Whether I had finished my homework
+D) I had
+Answer: C) Whether I had finished my homework
+Explanation: The dependent noun clause expresses the indirect question.
+
+Q467. Which sentence contains no subordinate clause?
+A) He left because he was tired.
+B) I know that he is honest.
+C) The girl who came is my sister.
+D) The children laughed and played.
+Answer: D) The children laughed and played.
+Explanation: The sentence contains one independent clause with coordinated verbs.
+
+Q468. Identify the type of "since you are unwell" in "Since you are unwell, you should rest."
+A) Adverb clause of time
+B) Adverb clause of reason
+C) Adjective clause
+D) Noun clause
+Answer: B) Adverb clause of reason
+Explanation: The clause explains the reason for the recommendation.
+
+Q469. Identify the type of "when the meeting starts" in "Tell me when the meeting starts."
+A) Noun clause
+B) Adverb clause of time
+C) Adjective clause
+D) Main clause
+Answer: A) Noun clause
+Explanation: The clause expresses an indirect question about the meeting's starting time.
+
+Q470. Identify the type of "which surprised everyone" in "He resigned suddenly, which surprised everyone."
+A) Noun clause
+B) Adverb clause of time
+C) Non-defining relative clause
+D) Conditional clause
+Answer: C) Non-defining relative clause
+Explanation: The clause provides additional information about the preceding event.
+
+Q471. Which sentence contains both a noun clause and an adverb clause?
+A) The boy who won the race is my friend.
+B) She sings beautifully.
+C) He opened the door, and she entered.
+D) I know that she will come if you invite her.
+Answer: D) I know that she will come if you invite her.
+Explanation: The sentence contains a noun clause and an embedded conditional adverb clause.
+
+Q472. Which sentence contains both an adjective clause and an adverb clause?
+A) I believe that she is honest.
+B) The boy who won the race smiled when he received the medal.
+C) She reads books every day.
+D) What he said was true.
+Answer: B) The boy who won the race smiled when he received the medal.
+Explanation: "Who won the race" is an adjective clause, and "when he received the medal" is an adverb clause.
+
+Q473. Choose the correct sentence containing a noun clause.
+A) I know what she wants.
+B) I know what does she want.
+C) I know what she want does.
+D) I know what wants she.
+Answer: A) I know what she wants.
+Explanation: The noun clause uses normal statement word order.
+
+Q474. Choose the correct sentence containing an adjective clause.
+A) The man which helped us is kind.
+B) The man whom helped us is kind.
+C) The man who helped us is kind.
+D) The man whose helped us is kind.
+Answer: C) The man who helped us is kind.
+Explanation: "Who" correctly refers to a person and functions as the subject.
+
+Q475. Choose the correct sentence containing an adverb clause.
+A) Because of she was ill, she stayed home.
+B) Although she was ill, but she attended school.
+C) When she will arrive, I will call you.
+D) Because she was ill, she stayed home.
+Answer: D) Because she was ill, she stayed home.
+Explanation: "Because" correctly introduces a finite clause expressing reason.
+
+Q476. Which sentence is a complex sentence?
+A) The sun shines brightly.
+B) She stayed indoors because it was raining.
+C) He came and sat down.
+D) The birds are singing.
+Answer: B) She stayed indoors because it was raining.
+Explanation: A complex sentence contains a main clause and at least one subordinate clause.
+
+Q477. Which sentence is a compound sentence?
+A) He worked hard, but he failed.
+B) Although he worked hard, he failed.
+C) He failed because he was careless.
+D) The boy who worked hard succeeded.
+Answer: A) He worked hard, but he failed.
+Explanation: The sentence contains two independent clauses joined by a coordinating conjunction.
+
+Q478. Which sentence is a simple sentence?
+A) She knows that he is honest.
+B) He arrived when the bell rang.
+C) The children played in the garden.
+D) He came, and she left.
+Answer: C) The children played in the garden.
+Explanation: The sentence contains only one independent clause.
+
+Q479. Which sentence is a compound-complex sentence?
+A) The sun shines brightly.
+B) She smiled because she was happy.
+C) He came, and she left.
+D) I stayed home because it was raining, but my brother went outside.
+Answer: D) I stayed home because it was raining, but my brother went outside.
+Explanation: The sentence contains two independent clauses and one subordinate clause.
+
+Q480. Which conjunction joins independent clauses?
+A) Although
+B) But
+C) Because
+D) Unless
+Answer: B) But
+Explanation: "But" is a coordinating conjunction that can join two independent clauses.
+
+Q481. Which conjunction introduces a subordinate clause?
+A) Although
+B) And
+C) Nor
+D) But
+Answer: A) Although
+Explanation: "Although" is a subordinating conjunction expressing concession.
+
+Q482. Which sentence uses "if" to introduce a noun clause?
+A) If it rains, we will stay indoors.
+B) If you work hard, you will succeed.
+C) She asked if I was ready.
+D) If he comes, tell me.
+Answer: C) She asked if I was ready.
+Explanation: "If I was ready" expresses an indirect yes-or-no question.
+
+Q483. Which sentence uses "that" to introduce an adjective clause?
+A) I believe that he is innocent.
+B) She said that she was tired.
+C) He knows that I am busy.
+D) The watch that I purchased is expensive.
+Answer: D) The watch that I purchased is expensive.
+Explanation: The clause modifies the noun "watch".
+
+Q484. Which sentence uses "that" to introduce an adverb clause of result?
+A) I know that he is honest.
+B) He was so tired that he fell asleep.
+C) The book that I bought is useful.
+D) She said that she was ready.
+Answer: B) He was so tired that he fell asleep.
+Explanation: The construction "so ... that" introduces a result clause.
+
+Q485. Which sentence uses "when" to introduce an adjective clause?
+A) I remember the day when we first met.
+B) I know when he arrived.
+C) She smiled when she saw me.
+D) When the rain stopped, we left.
+Answer: A) I remember the day when we first met.
+Explanation: The clause modifies the noun "day".
+
+Q486. Which sentence uses "where" to introduce an adverb clause of place?
+A) I know where she lives.
+B) The house where she lives is beautiful.
+C) Put the bag where you found it.
+D) Where she lives remains unknown.
+Answer: C) Put the bag where you found it.
+Explanation: The clause indicates the place where the bag should be put.
+
+Q487. Choose the correct combination: "He was tired. He continued working."
+A) He was tired because he continued working.
+B) He continued working unless he was tired.
+C) He continued working so that he was tired.
+D) Although he was tired, he continued working.
+Answer: D) Although he was tired, he continued working.
+Explanation: "Although" introduces a concessive clause expressing contrast.
+
+Q488. Combine the sentences using a noun clause: "She is honest. I believe it."
+A) I believe her because she is honest.
+B) I believe that she is honest.
+C) I believe her when she is honest.
+D) I believe her although she is honest.
+Answer: B) I believe that she is honest.
+Explanation: "That she is honest" functions as the object of "believe".
+
+Q489. Combine the sentences using an adjective clause: "The girl is my sister. She won the competition."
+A) The girl who won the competition is my sister.
+B) The girl is my sister because she won the competition.
+C) The girl is my sister when she wins the competition.
+D) The girl is my sister although she won the competition.
+Answer: A) The girl who won the competition is my sister.
+Explanation: The adjective clause identifies the girl.
+
+Q490. Combine the sentences using an adverb clause of reason: "He was ill. He did not attend school."
+A) He did not attend school although he was ill.
+B) He did not attend school unless he was ill.
+C) He did not attend school because he was ill.
+D) He did not attend school so that he was ill.
+Answer: C) He did not attend school because he was ill.
+Explanation: "Because he was ill" explains the reason for his absence.
+
+Q491. Combine the sentences using an adverb clause of purpose: "She studies hard. She wants to pass the examination."
+A) She studies hard although she wants to pass.
+B) She studies hard unless she passes.
+C) She studies hard whereas she wants to pass.
+D) She studies hard so that she can pass the examination.
+Answer: D) She studies hard so that she can pass the examination.
+Explanation: The purpose clause expresses the intended objective of studying hard.
+
+Q492. Combine the sentences using a conditional clause: "Work hard. You will succeed."
+A) Although you work hard, you will succeed.
+B) If you work hard, you will succeed.
+C) You will succeed whereas you work hard.
+D) You work hard so that you succeeded.
+Answer: B) If you work hard, you will succeed.
+Explanation: The if-clause establishes a condition for success.
+
+Q493. Which sentence correctly uses a non-defining relative clause?
+A) My mother, who is a teacher, works nearby.
+B) My mother, that is a teacher, works nearby.
+C) My mother, which is a teacher, works nearby.
+D) My mother, whom is a teacher, works nearby.
+Answer: A) My mother, who is a teacher, works nearby.
+Explanation: "Who" introduces a non-defining relative clause referring to a person.
+
+Q494. Which sentence contains an incorrect conditional structure?
+A) If you study, you will pass.
+B) If I were rich, I would travel.
+C) If he had studied, he would has passed.
+D) If you heat ice, it melts.
+Answer: C) If he had studied, he would has passed.
+Explanation: The correct third conditional form is "would have passed".
+
+Q495. Which sentence contains a noun clause functioning as the object of a preposition?
+A) She knows that I am busy.
+B) What he said was true.
+C) The truth is that he was absent.
+D) We talked about what happened yesterday.
+Answer: D) We talked about what happened yesterday.
+Explanation: "What happened yesterday" functions as the object of the preposition "about".
+
+Q496. Which sentence contains an adverb clause of comparison?
+A) She sings because she is happy.
+B) She sings better than I do.
+C) She sings when she is alone.
+D) She sings although she is tired.
+Answer: B) She sings better than I do.
+Explanation: The clause compares the singing abilities of two people.
+
+Q497. Which sentence contains two subordinate adjective clauses?
+A) The teacher who teaches English owns a car that runs on electricity.
+B) I know that he will arrive when the meeting ends.
+C) She left because she was tired.
+D) He asked whether I was ready.
+Answer: A) The teacher who teaches English owns a car that runs on electricity.
+Explanation: The adjective clauses modify the nouns "teacher" and "car".
+
+Q498. What is the main difference between a phrase and a finite clause?
+A) A phrase always contains a finite verb.
+B) A clause never contains a subject.
+C) A finite clause contains a finite verb and normally has an explicit or understood subject.
+D) A phrase always expresses a complete sentence.
+Answer: C) A finite clause contains a finite verb and normally has an explicit or understood subject.
+Explanation: A finite clause has a finite predicate, whereas a phrase does not have a complete finite subject-predicate structure.
+
+Q499. Which statement about clauses is incorrect?
+A) Main clauses can stand independently.
+B) Noun clauses perform noun-like functions.
+C) Adjective clauses modify nouns or pronouns.
+D) All subordinate clauses can stand independently as complete sentences.
+Answer: D) All subordinate clauses can stand independently as complete sentences.
+Explanation: Subordinate clauses are grammatically dependent on other clauses or sentence elements.
+
+Q500. Identify all the subordinate clauses in "The student who won the prize said that he was happy because his parents were proud."
+A) The student; said; was happy
+B) Who won the prize; that he was happy because his parents were proud; because his parents were proud
+C) The student who won the prize; his parents
+D) Said that; the prize; his parents were proud
+Answer: B) Who won the prize; that he was happy because his parents were proud; because his parents were proud
+Explanation: The sentence contains an adjective clause modifying "student", a noun clause expressing what he said, and an embedded adverb clause expressing the reason for his happiness.
+
