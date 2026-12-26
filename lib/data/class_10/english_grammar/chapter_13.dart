@@ -4072,29 +4072,874 @@ Answer: D) No sooner had he reached the station than the train left.
 Explanation: When a sentence begins with "no sooner", the helping verb comes before the subject.
 
 
-END OF SET 4
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 13: Sentence Correction
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
 
-QUESTION BANK PROGRESS
-
-Tense Errors: 70/70
-Subject-Verb Agreement Errors: 60/60
-Article Errors: 60/60
-Preposition Errors: 60/60
-Pronoun Errors: 50/50
-Adjective and Adverb Errors: 50/50
-Conjunction Errors: 40/40
-Word Order Errors: 10/40
-Incorrect Word Usage: 0/40
-Mixed Error Detection: 0/30
-
-Total MCQs Completed: 400/500
-Remaining MCQs: 100
-Progress: 80%
-
-NEXT SET: QUESTIONS 401–500
-
+SET 5 TOPIC DISTRIBUTION:
 Word Order Errors: 30 MCQs
 Incorrect Word Usage: 40 MCQs
 Mixed Error Detection: 30 MCQs
+
+
+TOPIC 8: WORD ORDER ERRORS
+(Remaining 30 MCQs)
+
+Q401. Choose the correct sentence.
+A) She usually is for school ready early.
+B) She is usually ready for school early.
+C) She ready usually is for school early.
+D) She for school usually ready is early.
+Answer: B) She is usually ready for school early.
+Explanation: Adverbs of frequency generally come after the verb "be".
+
+Q402. Correct the sentence: Why you did leave the classroom?
+A) Why leave did you the classroom?
+B) Why you leave did the classroom?
+C) Why did you leave the classroom?
+D) Why did leave you the classroom?
+Answer: C) Why did you leave the classroom?
+Explanation: The correct question structure is question word + did + subject + base verb.
+
+Q403. Choose the correct sentence.
+A) He gave me a beautiful gift.
+B) He me gave a beautiful gift.
+C) He gave a me beautiful gift.
+D) He beautiful gift gave me a.
+Answer: A) He gave me a beautiful gift.
+Explanation: The indirect object "me" comes before the direct object "a beautiful gift".
+
+Q404. Correct the sentence: She never has such a movie seen.
+A) She has such never a movie seen.
+B) She never seen has such a movie.
+C) She has seen never such movie a.
+D) She has never seen such a movie.
+Answer: D) She has never seen such a movie.
+Explanation: "Never" is generally placed between the helping verb and the main verb.
+
+Q405. Choose the correct sentence.
+A) Can you me help?
+B) Can you help me?
+C) Can help you me?
+D) You can me help?
+Answer: B) Can you help me?
+Explanation: Questions with modal verbs follow modal + subject + main verb + object.
+
+Q406. Correct the sentence: I wonder why is she crying.
+A) I wonder why crying she is.
+B) I wonder why does she crying.
+C) I wonder why she is crying.
+D) I wonder why is crying she.
+Answer: C) I wonder why she is crying.
+Explanation: Indirect questions follow statement word order.
+
+Q407. Choose the correct sentence.
+A) He bought three large wooden boxes.
+B) He bought wooden three large boxes.
+C) He bought large wooden three boxes.
+D) He bought boxes three large wooden.
+Answer: A) He bought three large wooden boxes.
+Explanation: Numbers generally come before adjectives of size and material.
+
+Q408. Correct the sentence: The students quietly are sitting in the classroom.
+A) The students sitting quietly are in the classroom.
+B) The students are sitting in quietly the classroom.
+C) The students quietly sitting are in the classroom.
+D) The students are sitting quietly in the classroom.
+Answer: D) The students are sitting quietly in the classroom.
+Explanation: An adverb of manner can be placed after the main verb.
+
+Q409. Choose the correct sentence.
+A) How you can solve this problem?
+B) How can you solve this problem?
+C) How solve can you this problem?
+D) How you solve can this problem?
+Answer: B) How can you solve this problem?
+Explanation: In a direct question, the modal verb comes before the subject.
+
+Q410. Correct the sentence: She has finished not her assignment yet.
+A) She not has finished her assignment yet.
+B) She has finished her not assignment yet.
+C) She has not finished her assignment yet.
+D) She finished has not her assignment yet.
+Answer: C) She has not finished her assignment yet.
+Explanation: "Not" is placed after the helping verb "has".
+
+Q411. Choose the correct sentence.
+A) My mother cooks delicious food every day.
+B) My mother delicious cooks food every day.
+C) My mother food cooks delicious every day.
+D) My mother every food cooks day delicious.
+Answer: A) My mother cooks delicious food every day.
+Explanation: The standard sentence order is subject + verb + object + time expression.
+
+Q412. Correct the sentence: Rarely he visits does his grandparents.
+A) Rarely he does visits his grandparents.
+B) Rarely visits he does his grandparents.
+C) Rarely he his grandparents does visit.
+D) Rarely does he visit his grandparents.
+Answer: D) Rarely does he visit his grandparents.
+Explanation: When "rarely" begins a sentence, subject-auxiliary inversion is required.
+
+Q413. Choose the correct sentence.
+A) Tell me what is your name.
+B) Tell me what your name is.
+C) Tell me what name is your.
+D) Tell me what your is name.
+Answer: B) Tell me what your name is.
+Explanation: An indirect question uses normal subject-verb order.
+
+Q414. Correct the sentence: He bought a leather black bag.
+A) He bought a bag black leather.
+B) He bought black a leather bag.
+C) He bought a black leather bag.
+D) He bought leather a black bag.
+Answer: C) He bought a black leather bag.
+Explanation: An adjective of colour generally comes before an adjective of material.
+
+Q415. Choose the correct sentence.
+A) She often visits the library.
+B) She visits the often library.
+C) She the library often visits the.
+D) She often the visits library.
+Answer: A) She often visits the library.
+Explanation: Adverbs of frequency generally come before the main verb.
+
+Q416. Correct the sentence: When the train will arrive?
+A) When arrive the train will?
+B) When the will train arrive?
+C) When arrive will the train?
+D) When will the train arrive?
+Answer: D) When will the train arrive?
+Explanation: The helping verb "will" comes before the subject in a direct question.
+
+Q417. Choose the correct sentence.
+A) He too is much young to drive.
+B) He is too young to drive.
+C) He is young too to drive.
+D) He too young is to drive.
+Answer: B) He is too young to drive.
+Explanation: "Too" is placed directly before the adjective it modifies.
+
+Q418. Correct the sentence: I cannot understand what does he mean.
+A) I cannot understand what means he.
+B) I cannot understand what he mean does.
+C) I cannot understand what he means.
+D) I cannot understand what does mean he.
+Answer: C) I cannot understand what he means.
+Explanation: Embedded questions do not normally use question inversion.
+
+Q419. Choose the correct sentence.
+A) Please open the window.
+B) Please the window open the.
+C) Open the please window.
+D) The open please window.
+Answer: A) Please open the window.
+Explanation: An imperative sentence generally begins with the base verb, optionally preceded by "please".
+
+Q420. Correct the sentence: She a new dress is wearing.
+A) She wearing is a new dress.
+B) She is a dress new wearing.
+C) She new is wearing a dress.
+D) She is wearing a new dress.
+Answer: D) She is wearing a new dress.
+Explanation: The helping verb comes before the main verb, followed by the object.
+
+Q421. Choose the correct sentence.
+A) He has just his lunch eaten.
+B) He has just eaten his lunch.
+C) He eaten has just his lunch.
+D) He his lunch has eaten just.
+Answer: B) He has just eaten his lunch.
+Explanation: "Just" is commonly placed between "has" and the past participle.
+
+Q422. Correct the sentence: How much this book does cost?
+A) How much cost does this book?
+B) How much this does book cost?
+C) How much does this book cost?
+D) How much does cost this book?
+Answer: C) How much does this book cost?
+Explanation: The correct question order is question phrase + does + subject + base verb.
+
+Q423. Choose the correct sentence.
+A) She bought a lovely little white puppy.
+B) She bought a puppy lovely little white.
+C) She bought a white puppy lovely little.
+D) She bought lovely a little white puppy.
+Answer: A) She bought a lovely little white puppy.
+Explanation: Adjectives generally follow the order of opinion, size and colour.
+
+Q424. Correct the sentence: He is always forgetting his keys at home, isn't he not?
+A) He is always forgetting his keys at home, he isn't?
+B) He is always forgetting his keys at home, isn't not he?
+C) He is always forgetting his keys at home, he not is?
+D) He is always forgetting his keys at home, isn't he?
+Answer: D) He is always forgetting his keys at home, isn't he?
+Explanation: A negative question tag places the contracted helping verb before the subject pronoun.
+
+Q425. Choose the correct sentence.
+A) Hardly I had entered the room when the bell rang.
+B) Hardly had I entered the room when the bell rang.
+C) Hardly entered I had the room when the bell rang.
+D) Hardly I entered had the room when the bell rang.
+Answer: B) Hardly had I entered the room when the bell rang.
+Explanation: When "hardly" begins this construction, the helping verb comes before the subject.
+
+Q426. Correct the sentence: She very much likes does chocolate.
+A) She does chocolate likes very much.
+B) She very chocolate does likes much.
+C) She likes chocolate very much.
+D) She chocolate likes much very.
+Answer: C) She likes chocolate very much.
+Explanation: The object follows the main verb, and "very much" can follow the object.
+
+Q427. Choose the correct sentence.
+A) I will certainly help you.
+B) I certainly you will help.
+C) I will you certainly help.
+D) I help certainly will you.
+Answer: A) I will certainly help you.
+Explanation: Adverbs such as "certainly" can be placed between a modal verb and the main verb.
+
+Q428. Correct the sentence: Do you know where is the post office?
+A) Do you know where the is post office?
+B) Do you know where does the post office is?
+C) Do you know where post office the is?
+D) Do you know where the post office is?
+Answer: D) Do you know where the post office is?
+Explanation: The embedded question follows subject + verb order.
+
+Q429. Choose the correct sentence.
+A) He enough has money to buy the book.
+B) He has enough money to buy the book.
+C) He has money to enough buy the book.
+D) He has to buy enough the book money.
+Answer: B) He has enough money to buy the book.
+Explanation: "Enough" comes before the noun it modifies.
+
+Q430. Correct the sentence: Only then I understood did the truth.
+A) Only then I did understood the truth.
+B) Only then understood did I the truth.
+C) Only then did I understand the truth.
+D) Only then did understand I the truth.
+Answer: C) Only then did I understand the truth.
+Explanation: When "only then" begins a sentence, subject-auxiliary inversion is required.
+
+
+TOPIC 9: INCORRECT WORD USAGE (40 MCQs)
+
+Q431. Correct the sentence: Please except my apology.
+A) Please accept my apology.
+B) Please expect my apology.
+C) Please aspect my apology.
+D) Please access my apology.
+Answer: A) Please accept my apology.
+Explanation: "Accept" means to receive willingly, whereas "except" means excluding.
+
+Q432. Choose the correct sentence.
+A) The weather may effect our travel plans.
+B) The weather may effects our travel plans.
+C) The weather may affection our travel plans.
+D) The weather may affect our travel plans.
+Answer: D) The weather may affect our travel plans.
+Explanation: "Affect" is a verb meaning to influence something.
+
+Q433. Correct the sentence: The teacher gave me a useful advise.
+A) The teacher gave me some useful advises.
+B) The teacher gave me some useful advice.
+C) The teacher gave me some useful advising.
+D) The teacher gave me some useful advised.
+Answer: B) The teacher gave me some useful advice.
+Explanation: "Advice" is a noun, whereas "advise" is a verb.
+
+Q434. Choose the correct sentence.
+A) I do not want to loose my notebook.
+B) I do not want to loss my notebook.
+C) I do not want to lose my notebook.
+D) I do not want to lost my notebook.
+Answer: C) I do not want to lose my notebook.
+Explanation: "Lose" means to misplace something, whereas "loose" means not tight.
+
+Q435. Correct the sentence: The school principle addressed the students.
+A) The school principal addressed the students.
+B) The school principled addressed the students.
+C) The school principally addressed the students.
+D) The school principality addressed the students.
+Answer: A) The school principal addressed the students.
+Explanation: A "principal" is the head of a school, while a "principle" is a rule or belief.
+
+Q436. Choose the correct sentence.
+A) I bought some stationary for school.
+B) I bought some station for school.
+C) I bought some stationing for school.
+D) I bought some stationery for school.
+Answer: D) I bought some stationery for school.
+Explanation: "Stationery" means writing materials, while "stationary" means not moving.
+
+Q437. Correct the sentence: I can here the birds singing.
+A) I can hair the birds singing.
+B) I can hear the birds singing.
+C) I can heard the birds singing.
+D) I can hearing the birds singing.
+Answer: B) I can hear the birds singing.
+Explanation: "Hear" means to perceive sound, whereas "here" refers to a place.
+
+Q438. Choose the correct sentence.
+A) The whether is pleasant today.
+B) The wether is pleasant today.
+C) The weather is pleasant today.
+D) The weathering is pleasant today.
+Answer: C) The weather is pleasant today.
+Explanation: "Weather" refers to atmospheric conditions, while "whether" introduces alternatives.
+
+Q439. Correct the sentence: She bought a pear of shoes.
+A) She bought a pair of shoes.
+B) She bought a peer of shoes.
+C) She bought a pare of shoes.
+D) She bought a prayer of shoes.
+Answer: A) She bought a pair of shoes.
+Explanation: "Pair" means two matching things, whereas a "pear" is a fruit.
+
+Q440. Choose the correct sentence.
+A) We need flower to make bread.
+B) We need flowering to make bread.
+C) We need floor to make bread.
+D) We need flour to make bread.
+Answer: D) We need flour to make bread.
+Explanation: "Flour" is a powder used in baking, while a "flower" is part of a plant.
+
+Q441. Correct the sentence: The soldier showed great patients while waiting.
+A) The soldier showed great patient while waiting.
+B) The soldier showed great patience while waiting.
+C) The soldier showed great patiently while waiting.
+D) The soldier showed great impatient while waiting.
+Answer: B) The soldier showed great patience while waiting.
+Explanation: "Patience" means the ability to wait calmly. "Patients" are people receiving medical treatment.
+
+Q442. Choose the correct sentence.
+A) The brake lasted ten minutes.
+B) The broke lasted ten minutes.
+C) The break lasted ten minutes.
+D) The broken lasted ten minutes.
+Answer: C) The break lasted ten minutes.
+Explanation: A "break" is a period of rest, while a "brake" is a device used to slow or stop movement.
+
+Q443. Correct the sentence: Please right your name on the paper.
+A) Please write your name on the paper.
+B) Please rite your name on the paper.
+C) Please wrote your name on the paper.
+D) Please written your name on the paper.
+Answer: A) Please write your name on the paper.
+Explanation: "Write" means to form letters or words, whereas "right" can mean correct or a direction.
+
+Q444. Choose the correct sentence.
+A) She has know money in her pocket.
+B) She has known money in her pocket.
+C) She has knew money in her pocket.
+D) She has no money in her pocket.
+Answer: D) She has no money in her pocket.
+Explanation: "No" indicates absence, whereas "know" means to possess knowledge.
+
+Q445. Correct the sentence: The sun gives us heat and lite.
+A) The sun gives us heat and lightly.
+B) The sun gives us heat and light.
+C) The sun gives us heat and lighten.
+D) The sun gives us heat and lightingly.
+Answer: B) The sun gives us heat and light.
+Explanation: "Light" is the standard noun referring to visible illumination.
+
+Q446. Choose the correct sentence.
+A) I bought some meet from the market for dinner.
+B) I bought some met from the market for dinner.
+C) I bought some meat from the market for dinner.
+D) I bought some meeting from the market for dinner.
+Answer: C) I bought some meat from the market for dinner.
+Explanation: "Meat" refers to animal flesh used as food, while "meet" means to encounter someone.
+
+Q447. Correct the sentence: The whole class remained quite during the examination.
+A) The whole class remained quiet during the examination.
+B) The whole class remained quietlyness during the examination.
+C) The whole class remained quitely during the examination.
+D) The whole class remained quitting during the examination.
+Answer: A) The whole class remained quiet during the examination.
+Explanation: "Quiet" means silent, whereas "quite" is an adverb indicating degree.
+
+Q448. Choose the correct sentence.
+A) She received a complement on her performance.
+B) She received a complete on her performance.
+C) She received a completion on her performance.
+D) She received a compliment on her performance.
+Answer: D) She received a compliment on her performance.
+Explanation: A "compliment" is an expression of praise, while a "complement" completes or enhances something.
+
+Q449. Correct the sentence: The medicine had a positive affect on his health.
+A) The medicine had a positive affecting on his health.
+B) The medicine had a positive effect on his health.
+C) The medicine had a positive affected on his health.
+D) The medicine had a positive affective on his health.
+Answer: B) The medicine had a positive effect on his health.
+Explanation: "Effect" is a noun meaning a result or consequence.
+
+Q450. Choose the correct sentence.
+A) The mountain's peek was covered with snow.
+B) The mountain's pick was covered with snow.
+C) The mountain's peak was covered with snow.
+D) The mountain's peeking was covered with snow.
+Answer: C) The mountain's peak was covered with snow.
+Explanation: "Peak" means the highest point, whereas "peek" means a quick look.
+
+Q451. Correct the sentence: Please bare with me for a moment.
+A) Please bear with me for a moment.
+B) Please beer with me for a moment.
+C) Please beard with me for a moment.
+D) Please bearing with me for a moment.
+Answer: A) Please bear with me for a moment.
+Explanation: "Bear with" means to remain patient with someone.
+
+Q452. Choose the correct sentence.
+A) The knight was dark and cold.
+B) The knit was dark and cold.
+C) The ninth was dark and cold.
+D) The night was dark and cold.
+Answer: D) The night was dark and cold.
+Explanation: "Night" refers to the period of darkness, whereas a "knight" is a person holding a historical or honorary title.
+
+Q453. Correct the sentence: I want to by a new bicycle.
+A) I want to bye a new bicycle.
+B) I want to buy a new bicycle.
+C) I want to bought a new bicycle.
+D) I want to buying a new bicycle.
+Answer: B) I want to buy a new bicycle.
+Explanation: "Buy" means to purchase something, whereas "by" is a preposition.
+
+Q454. Choose the correct sentence.
+A) The sea is very clam today.
+B) The sea is very claim today.
+C) The sea is very calm today.
+D) The sea is very calmlyness today.
+Answer: C) The sea is very calm today.
+Explanation: "Calm" means peaceful or without disturbance.
+
+Q455. Correct the sentence: She is the soul owner of the shop.
+A) She is the sole owner of the shop.
+B) She is the soil owner of the shop.
+C) She is the solar owner of the shop.
+D) She is the sold owner of the shop.
+Answer: A) She is the sole owner of the shop.
+Explanation: "Sole" means only or single, whereas "soul" refers to the spiritual or emotional part of a person.
+
+Q456. Choose the correct sentence.
+A) He paid the bus fair.
+B) He paid the bus fear.
+C) He paid the bus fire.
+D) He paid the bus fare.
+Answer: D) He paid the bus fare.
+Explanation: "Fare" means the money paid for travelling on public transport.
+
+Q457. Correct the sentence: I received a male from my teacher containing the assignment.
+A) I received a meal from my teacher containing the assignment.
+B) I received an email from my teacher containing the assignment.
+C) I received a mailingly from my teacher containing the assignment.
+D) I received an emailed from my teacher containing the assignment.
+Answer: B) I received an email from my teacher containing the assignment.
+Explanation: An "email" is an electronic message, whereas "male" refers to sex or gender.
+
+Q458. Choose the correct sentence.
+A) The earth moves around the son.
+B) The earth moves around the soon.
+C) The earth moves around the sun.
+D) The earth moves around the sung.
+Answer: C) The earth moves around the sun.
+Explanation: "Sun" refers to the star at the centre of our solar system, whereas "son" means a male child.
+
+Q459. Correct the sentence: The students learned a valuable lessen.
+A) The students learned a valuable lesson.
+B) The students learned a valuable lessening.
+C) The students learned a valuable lesser.
+D) The students learned a valuable least.
+Answer: A) The students learned a valuable lesson.
+Explanation: A "lesson" is something learned, whereas "lessen" means to reduce.
+
+Q460. Choose the correct sentence.
+A) The doctor checked the patient's wait.
+B) The doctor checked the patient's waiting.
+C) The doctor checked the patient's weighed.
+D) The doctor checked the patient's weight.
+Answer: D) The doctor checked the patient's weight.
+Explanation: "Weight" refers to how heavy someone or something is, whereas "wait" means to remain until something happens.
+
+Q461. Correct the sentence: The king ruled the country during his rain.
+A) The king ruled the country during his rein.
+B) The king ruled the country during his reign.
+C) The king ruled the country during his rainy.
+D) The king ruled the country during his raining.
+Answer: B) The king ruled the country during his reign.
+Explanation: "Reign" means the period during which a monarch rules.
+
+Q462. Choose the correct sentence.
+A) The carpenter used a sore to cut the wood.
+B) The carpenter used a sew to cut the wood.
+C) The carpenter used a saw to cut the wood.
+D) The carpenter used a sow to cut the wood.
+Answer: C) The carpenter used a saw to cut the wood.
+Explanation: A "saw" is a tool used for cutting materials such as wood.
+
+Q463. Correct the sentence: The police tried to find the missing person's wereabouts.
+A) The police tried to find the missing person's whereabouts.
+B) The police tried to find the missing person's whereabouting.
+C) The police tried to find the missing person's wearabouts.
+D) The police tried to find the missing person's whereaboves.
+Answer: A) The police tried to find the missing person's whereabouts.
+Explanation: "Whereabouts" refers to the location of a person or thing.
+
+Q464. Choose the correct sentence.
+A) The dessert receives very little rainfall.
+B) The deserted receives very little rainfall.
+C) The deserving receives very little rainfall.
+D) The desert receives very little rainfall.
+Answer: D) The desert receives very little rainfall.
+Explanation: A "desert" is a dry geographical region, whereas a "dessert" is a sweet dish.
+
+Q465. Correct the sentence: He borrowed me his pen for the examination.
+A) He owned me his pen for the examination.
+B) He lent me his pen for the examination.
+C) He borrowed to me his pen for the examination.
+D) He lending me his pen for the examination.
+Answer: B) He lent me his pen for the examination.
+Explanation: "Lend" means to give something temporarily, whereas "borrow" means to receive something temporarily.
+
+Q466. Choose the correct sentence.
+A) Please learn me how to solve this question.
+B) Please learning me how to solve this question.
+C) Please teach me how to solve this question.
+D) Please taught me how to solve this question.
+Answer: C) Please teach me how to solve this question.
+Explanation: "Teach" means to give knowledge, whereas "learn" means to acquire knowledge.
+
+Q467. Correct the sentence: The teacher said me to sit down.
+A) The teacher told me to sit down.
+B) The teacher spoke me to sit down.
+C) The teacher talked me to sit down.
+D) The teacher saying me to sit down.
+Answer: A) The teacher told me to sit down.
+Explanation: "Tell" can be followed by a person and an infinitive expressing an instruction.
+
+Q468. Choose the correct sentence.
+A) I am looking a movie on television.
+B) I am seeing at a movie on television.
+C) I am observing at a movie on television.
+D) I am watching a movie on television.
+Answer: D) I am watching a movie on television.
+Explanation: "Watch" is used when looking at something for a period of time, especially a film or programme.
+
+Q469. Correct the sentence: Please rise your hand if you know the answer.
+A) Please rose your hand if you know the answer.
+B) Please raise your hand if you know the answer.
+C) Please risen your hand if you know the answer.
+D) Please rising your hand if you know the answer.
+Answer: B) Please raise your hand if you know the answer.
+Explanation: "Raise" means to lift something, whereas "rise" generally means to move upwards without a direct object.
+
+Q470. Choose the correct sentence.
+A) Please lay down on the bed and rest.
+B) Please laid down on the bed and rest.
+C) Please lie down on the bed and rest.
+D) Please lain down on the bed and rest.
+Answer: C) Please lie down on the bed and rest.
+Explanation: "Lie" means to rest in a horizontal position, whereas "lay" means to put something down.
+
+
+TOPIC 10: MIXED ERROR DETECTION (30 MCQs)
+
+Q471. Identify the incorrect part of the sentence:
+"He / go to school / every morning / on foot."
+A) He
+B) go to school
+C) every morning
+D) on foot
+Answer: B) go to school
+Explanation: The singular subject "he" requires "goes". The correct phrase is "goes to school".
+
+Q472. Identify the incorrect part of the sentence:
+"She / bought / an new dress / yesterday."
+A) She
+B) bought
+C) an new dress
+D) yesterday
+Answer: C) an new dress
+Explanation: "New" begins with a consonant sound, so the correct phrase is "a new dress".
+
+Q473. Identify the incorrect part of the sentence:
+"The children is / playing / in the garden / happily."
+A) The children is
+B) playing
+C) in the garden
+D) happily
+Answer: A) The children is
+Explanation: "Children" is plural and requires "are".
+
+Q474. Identify the incorrect part of the sentence:
+"My brother / is interested / in learning / an French."
+A) My brother
+B) is interested
+C) in learning
+D) an French
+Answer: D) an French
+Explanation: Names of languages generally do not take articles. The correct word is "French".
+
+Q475. Identify the incorrect part of the sentence:
+"She / has went / to the market / with her mother."
+A) She
+B) has went
+C) to the market
+D) with her mother
+Answer: B) has went
+Explanation: The Present Perfect Tense requires the past participle "gone".
+
+Q476. Identify the incorrect part of the sentence:
+"He is / very good / in mathematics / and science."
+A) He is
+B) very good
+C) in mathematics
+D) and science
+Answer: C) in mathematics
+Explanation: The standard expression for ability in a subject is "good at mathematics".
+
+Q477. Identify the incorrect part of the sentence:
+"Me and Ravi / visited / the museum / last Sunday."
+A) Me and Ravi
+B) visited
+C) the museum
+D) last Sunday
+Answer: A) Me and Ravi
+Explanation: The subject pronoun "I" is required. The correct phrase is "Ravi and I".
+
+Q478. Identify the incorrect part of the sentence:
+"The girl / answered / all the questions / correct."
+A) The girl
+B) answered
+C) all the questions
+D) correct
+Answer: D) correct
+Explanation: The adverb "correctly" is required to modify the verb "answered".
+
+Q479. Identify the incorrect part of the sentence:
+"Although he was tired, / but he continued / working / until evening."
+A) Although he was tired
+B) but he continued
+C) working
+D) until evening
+Answer: B) but he continued
+Explanation: "Although" already expresses contrast, so "but" should be removed.
+
+Q480. Identify the incorrect part of the sentence:
+"The teacher / gave us / many useful advices / before the examination."
+A) The teacher
+B) gave us
+C) many useful advices
+D) before the examination
+Answer: C) many useful advices
+Explanation: "Advice" is an uncountable noun. The correct phrase is "some useful advice".
+
+Q481. Identify the incorrect part of the sentence:
+"Each of the boys have / completed / his homework / on time."
+A) Each of the boys have
+B) completed
+C) his homework
+D) on time
+Answer: A) Each of the boys have
+Explanation: "Each of" requires a singular verb in formal grammar. Use "has" instead of "have".
+
+Q482. Identify the incorrect part of the sentence:
+"She has been / working / in this office / since five years."
+A) She has been
+B) working
+C) in this office
+D) since five years
+Answer: D) since five years
+Explanation: "For" is used before a duration of time. The correct phrase is "for five years".
+
+Q483. Identify the incorrect part of the sentence:
+"My sister / is more taller / than / her friend."
+A) My sister
+B) is more taller
+C) than
+D) her friend
+Answer: B) is more taller
+Explanation: "Taller" is already a comparative adjective. The word "more" should be removed.
+
+Q484. Identify the incorrect part of the sentence:
+"He / did not / went to the market / yesterday."
+A) He
+B) did not
+C) went to the market
+D) yesterday
+Answer: C) went to the market
+Explanation: The base form "go" must follow "did not".
+
+Q485. Identify the incorrect part of the sentence:
+"The furnitures / in this room / are made of wood / and look beautiful."
+A) The furnitures
+B) in this room
+C) are made of wood
+D) and look beautiful
+Answer: A) The furnitures
+Explanation: "Furniture" is uncountable and has no regular plural form. After correcting the noun, the verbs must also become singular. The correct sentence is "The furniture in this room is made of wood and looks beautiful".
+
+Q486. Identify the incorrect part of the sentence:
+"Rohan / is waiting / patiently / the bus."
+A) Rohan
+B) is waiting
+C) patiently
+D) the bus
+Answer: D) the bus
+Explanation: The verb "wait" requires "for" before its object. The correct phrase is "for the bus".
+
+Q487. Identify the incorrect part of the sentence:
+"She / is an university student / and studies / mathematics."
+A) She
+B) is an university student
+C) and studies
+D) mathematics
+Answer: B) is an university student
+Explanation: "University" begins with a consonant sound, so "a university student" is correct.
+
+Q488. Identify the incorrect part of the sentence:
+"The dog / was playing / with it's ball / in the garden."
+A) The dog
+B) was playing
+C) with it's ball
+D) in the garden
+Answer: C) with it's ball
+Explanation: The possessive form "its" does not take an apostrophe.
+
+Q489. Identify the incorrect part of the sentence:
+"Neither Ravi or Mohan / attended / the meeting / yesterday."
+A) Neither Ravi or Mohan
+B) attended
+C) the meeting
+D) yesterday
+Answer: A) Neither Ravi or Mohan
+Explanation: The correct conjunction pair is "neither...nor".
+
+Q490. Identify the incorrect part of the sentence:
+"I cannot / understand / the question / because it is too much difficult."
+A) I cannot
+B) understand
+C) the question
+D) because it is too much difficult
+Answer: D) because it is too much difficult
+Explanation: "Too" directly modifies the adjective "difficult". The word "much" is unnecessary.
+
+Q491. Choose the correct sentence.
+A) He have completed his homework yesterday.
+B) He completed his homework yesterday.
+C) He has complete his homework yesterday.
+D) He completing his homework yesterday.
+Answer: B) He completed his homework yesterday.
+Explanation: "Yesterday" indicates a definite past time and requires the Simple Past Tense.
+
+Q492. Choose the correct sentence.
+A) She is a honest girl and speaks politely.
+B) She is an honest girl and speaks polite.
+C) She is an honest girl and speaks politely.
+D) She is a honest girl and speak politely.
+Answer: C) She is an honest girl and speaks politely.
+Explanation: "Honest" begins with a vowel sound, and "politely" is the correct adverb.
+
+Q493. Choose the correct sentence.
+A) The students are preparing for their examination.
+B) The students is preparing for their examination.
+C) The students are preparing for there examination.
+D) The students are prepare for their examination.
+Answer: A) The students are preparing for their examination.
+Explanation: The plural subject requires "are", followed by verb-ing. "Their" indicates possession.
+
+Q494. Choose the correct sentence.
+A) He is senior than me and works hardly.
+B) He is senior from me and works hard.
+C) He is senior to me and work hard.
+D) He is senior to me and works hard.
+Answer: D) He is senior to me and works hard.
+Explanation: "Senior" takes the preposition "to", and "hard" means with great effort.
+
+Q495. Choose the correct sentence.
+A) She did not knew where was he going.
+B) She did not know where he was going.
+C) She did not knows where he was going.
+D) She did not know where he going was.
+Answer: B) She did not know where he was going.
+Explanation: "Did not" takes the base verb, and indirect questions follow statement word order.
+
+Q496. Choose the correct sentence.
+A) Although it was raining, but we went to school.
+B) Although it were raining, we went to school.
+C) Although it was raining, we went to school.
+D) Although it was raining, we gone to school.
+Answer: C) Although it was raining, we went to school.
+Explanation: "Although" does not require "but", and "went" is the correct past form of "go".
+
+Q497. Choose the correct sentence.
+A) My father gave me some useful advice.
+B) My father give me some useful advices.
+C) My father gave I a useful advice.
+D) My father given me an useful advice.
+Answer: A) My father gave me some useful advice.
+Explanation: "Gave" is the past form of "give", "me" is an object pronoun, and "advice" is uncountable.
+
+Q498. Choose the correct sentence.
+A) She has been study since two hours.
+B) She have been studying for two hours.
+C) She has been studying since two hours.
+D) She has been studying for two hours.
+Answer: D) She has been studying for two hours.
+Explanation: The correct structure is has been + verb-ing, and "for" indicates duration.
+
+Q499. Choose the correct sentence.
+A) One of my friend are an engineer.
+B) One of my friends is an engineer.
+C) One of my friends are a engineer.
+D) One of my friend is a engineer.
+Answer: B) One of my friends is an engineer.
+Explanation: "One of" is followed by a plural noun and takes a singular verb. "Engineer" requires "an".
+
+Q500. Choose the correct sentence.
+A) He do not know how to speaks English fluent.
+B) He does not knows how to speak English fluently.
+C) He does not know how to speak English fluently.
+D) He does not know how to speaking English fluent.
+Answer: C) He does not know how to speak English fluently.
+Explanation: "Does not" requires the base verb "know". The infinitive is "to speak", and "fluently" is the correct adverb.
+
+
+END OF SET 5
+
+CHAPTER 13: SENTENCE CORRECTION
+FINAL QUESTION BANK DISTRIBUTION
+
+1. Tense Errors: 70/70
+2. Subject-Verb Agreement Errors: 60/60
+3. Article Errors: 60/60
+4. Preposition Errors: 60/60
+5. Pronoun Errors: 50/50
+6. Adjective and Adverb Errors: 50/50
+7. Conjunction Errors: 40/40
+8. Word Order Errors: 40/40
+9. Incorrect Word Usage: 40/40
+10. Mixed Error Detection: 30/30
+
+TOTAL MCQs COMPLETED: 500/500
+REMAINING MCQs: 0
+PROGRESS: 100%
+
+CHAPTER 13: SUCCESSFULLY COMPLETED
+
+All questions include:
+- Four multiple-choice options
+- Correct answer
+- Simple English explanation
+- Topic-wise classification
+- Continuous question numbering
 
 These are original practice MCQs prepared at Bihar Board Class 10 English Grammar level, not official previous-year board questions.
