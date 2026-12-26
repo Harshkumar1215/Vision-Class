@@ -1,6 +1,5 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/class_10/english_grammar/english_grammar_question_bank.dart';
 import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
 import '../../design_system/practice_sets_gui.dart';
 import '../../design_system/vision_colors.dart';
