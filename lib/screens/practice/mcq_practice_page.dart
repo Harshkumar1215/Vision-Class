@@ -636,7 +636,9 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
         selected: selected,
         child: AnimatedOpacity(
           opacity: eliminated ? 0.62 : 1,
-          duration: const Duration(milliseconds: 300),
+          duration: MediaQuery.disableAnimationsOf(context)
+              ? Duration.zero
+              : const Duration(milliseconds: 300),
           child: Card(
             color: eliminated
                 ? disabledBackground
@@ -1467,15 +1469,16 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
         ? Icons.check_circle_rounded
         : Icons.lightbulb_outline_rounded;
 
+    final reduceMotion = MediaQuery.disableAnimationsOf(context);
     return Semantics(
       button: true,
       enabled: tappable,
       label: subtitle == null ? title : '$title. $subtitle',
       child: AnimatedScale(
-        scale: _pressed && tappable ? 0.985 : 1,
-        duration: const Duration(milliseconds: 160),
+        scale: _pressed && tappable && !reduceMotion ? 0.985 : 1,
+        duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 160),
         child: AnimatedContainer(
-          duration: const Duration(milliseconds: 300),
+          duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 300),
           height: 58,
           decoration: BoxDecoration(
             color: background,
@@ -1513,7 +1516,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                       width: 28,
                       child: Center(
                         child: AnimatedSwitcher(
-                          duration: const Duration(milliseconds: 250),
+                          duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 250),
                           transitionBuilder: (child, animation) =>
                               RotationTransition(
                                 turns: Tween<double>(

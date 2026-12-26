@@ -196,6 +196,7 @@ class _StudentHomePageState extends State<StudentHomePage> {
   late int selectedClass;
   late final PageController _quoteController;
   Timer? _quoteTimer;
+  bool _autoRotateQuotes = true;
   int _quoteIndex = 0;
 
   static const _quotes = [
@@ -238,7 +239,9 @@ class _StudentHomePageState extends State<StudentHomePage> {
     selectedClass = widget.initialClass;
     _quoteController = PageController();
     _quoteTimer = Timer.periodic(const Duration(seconds: 10), (_) {
-      if (!mounted || !_quoteController.hasClients) return;
+      if (!mounted || !_autoRotateQuotes || !_quoteController.hasClients) {
+        return;
+      }
 
       final nextIndex = (_quoteIndex + 1) % _quotes.length;
       _quoteController.animateToPage(
@@ -247,6 +250,13 @@ class _StudentHomePageState extends State<StudentHomePage> {
         curve: Curves.easeInOut,
       );
     });
+  }
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    _autoRotateQuotes =
+        TickerMode.of(context) && !MediaQuery.disableAnimationsOf(context);
   }
 
   @override

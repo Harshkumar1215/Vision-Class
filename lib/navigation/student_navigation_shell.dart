@@ -70,7 +70,6 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
   @override
   Widget build(BuildContext context) {
     final pages = _pages;
-    _visitedTabs.add(_index);
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     String currentTabId = 'home';
@@ -85,7 +84,12 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
     return PopScope(
       canPop: _index == 0,
       onPopInvokedWithResult: (didPop, result) {
-        if (!didPop && _index != 0) setState(() => _index = 0);
+        if (!didPop && _index != 0) {
+          setState(() {
+            _index = 0;
+            _visitedTabs.add(0);
+          });
+        }
       },
       child: Scaffold(
         body: IndexedStack(
