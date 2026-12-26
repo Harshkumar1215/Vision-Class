@@ -180,7 +180,16 @@ class GrammarCurriculumScreen extends StatelessWidget {
                 title: Text('Set ${start ~/ setSize + 1}'),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () {
-                  final set = questions.skip(start).take(setSize).toList();
+                  final set = [
+                    for (final question in questions.skip(start).take(setSize))
+                      MCQQuestion(
+                        id: question.id,
+                        question: question.question,
+                        options: question.options,
+                        correctIndex: question.correctIndex,
+                        explanation: question.explanation,
+                      ),
+                  ];
                   Navigator.of(context).push<void>(
                     MaterialPageRoute(
                       builder: (_) => MCQPracticePage(

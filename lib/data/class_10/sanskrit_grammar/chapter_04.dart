@@ -1,4 +1,4 @@
-import '../../../screens/practice/mcq_practice_page.dart';
+import 'sanskrit_grammar_mcq.dart';
 
 class Class10SanskritGrammarCh04 {
   static const String title = 'शब्दरूप और शब्द-विचार';
@@ -12,8 +12,8 @@ class Class10SanskritGrammarCh04 {
     'संख्यावाचक शब्द',
   ];
 
-  static const questions = <MCQQuestion>[
-    MCQQuestion(
+  static const questions = <SanskritGrammarMcq>[
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-001",
       question: "अजन्त शब्द किसे कहते हैं?",
       options: [
@@ -25,196 +25,196 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "जिन शब्दों के मूल रूप के अंत में स्वर होता है, उन्हें अजन्त शब्द कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-002",
       question: "'राम' शब्द किस प्रकार का शब्द है?",
       options: ["आकारान्त", "इकारान्त", "अकारान्त", "उकारान्त"],
       correctIndex: 2,
       explanation: "राम शब्द अकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-003",
       question: "'लता' शब्द किस प्रकार का शब्द है?",
       options: ["अकारान्त", "आकारान्त", "ईकारान्त", "उकारान्त"],
       correctIndex: 1,
       explanation: "लता शब्द के अंत में आ स्वर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-004",
       question: "'हरि' शब्द किस प्रकार का शब्द है?",
       options: ["अकारान्त", "आकारान्त", "उकारान्त", "इकारान्त"],
       correctIndex: 3,
       explanation: "हरि इकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-005",
       question: "'नदी' शब्द किस प्रकार का शब्द है?",
       options: ["ईकारान्त", "इकारान्त", "आकारान्त", "ऊकारान्त"],
       correctIndex: 0,
       explanation: "नदी ईकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-006",
       question: "'गुरु' शब्द किस प्रकार का शब्द है?",
       options: ["इकारान्त", "अकारान्त", "उकारान्त", "ऋकारान्त"],
       correctIndex: 2,
       explanation: "गुरु उकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-007",
       question: "'वधू' शब्द किस प्रकार का शब्द है?",
       options: ["उकारान्त", "ऊकारान्त", "ईकारान्त", "आकारान्त"],
       correctIndex: 1,
       explanation: "वधू ऊकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-008",
       question: "'पितृ' शब्द किस प्रकार का शब्द है?",
       options: ["अकारान्त", "इकारान्त", "उकारान्त", "ऋकारान्त"],
       correctIndex: 3,
       explanation: "पितृ शब्द के अंत में ऋ स्वर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-009",
       question: "'फल' शब्द का लिंग क्या है?",
       options: ["नपुंसकलिंग", "पुल्लिंग", "स्त्रीलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "फल अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-010",
       question: "संस्कृत में शब्दरूप की मुख्य विभक्तियाँ कितनी होती हैं?",
       options: ["पाँच", "छह", "सात", "नौ"],
       correctIndex: 2,
       explanation: "संस्कृत में सात मुख्य विभक्तियाँ होती हैं तथा संबोधन का रूप अलग दिया जाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-011",
       question: "'राम' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["रामम्", "रामः", "रामेण", "रामाय"],
       correctIndex: 1,
       explanation: "रामः प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-012",
       question: "'राम' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["रामाः", "रामान्", "रामयोः", "रामौ"],
       correctIndex: 3,
       explanation: "रामौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-013",
       question: "'राम' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["रामाः", "रामान्", "रामैः", "रामेषु"],
       correctIndex: 0,
       explanation: "रामाः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-014",
       question: "'राम' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["रामः", "रामस्य", "रामम्", "रामात्"],
       correctIndex: 2,
       explanation: "रामम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-015",
       question: "'राम' शब्द का द्वितीया विभक्ति द्विवचन रूप क्या है?",
       options: ["रामाः", "रामौ", "रामान्", "रामाभ्याम्"],
       correctIndex: 1,
       explanation: "राम शब्द के प्रथमा और द्वितीया द्विवचन रूप समान होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-016",
       question: "'राम' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["रामाः", "रामैः", "रामाणाम्", "रामान्"],
       correctIndex: 3,
       explanation: "रामान् द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-017",
       question: "'राम' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["रामेण", "रामाय", "रामात्", "रामस्य"],
       correctIndex: 0,
       explanation: "रामेण तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-018",
       question: "'राम' शब्द का तृतीया विभक्ति द्विवचन रूप क्या है?",
       options: ["रामयोः", "रामौ", "रामाभ्याम्", "रामेभ्यः"],
       correctIndex: 2,
       explanation: "रामाभ्याम् तृतीया विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-019",
       question: "'राम' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["रामान्", "रामैः", "रामाः", "रामेषु"],
       correctIndex: 1,
       explanation: "रामैः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-020",
       question: "'राम' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["रामे", "रामस्य", "रामात्", "रामाय"],
       correctIndex: 3,
       explanation: "रामाय चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-021",
       question: "'राम' शब्द का चतुर्थी विभक्ति बहुवचन रूप क्या है?",
       options: ["रामेभ्यः", "रामैः", "रामाणाम्", "रामेषु"],
       correctIndex: 0,
       explanation: "रामेभ्यः चतुर्थी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-022",
       question: "'राम' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["रामाय", "रामे", "रामात्", "रामम्"],
       correctIndex: 2,
       explanation: "रामात् पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-023",
       question: "'राम' शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
       options: ["रामेण", "रामस्य", "रामाय", "रामात्"],
       correctIndex: 1,
       explanation: "रामस्य षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-024",
       question: "'राम' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["रामान्", "रामैः", "रामेषु", "रामाणाम्"],
       correctIndex: 3,
       explanation: "रामाणाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-025",
       question: "'राम' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["रामे", "रामः", "रामम्", "रामाय"],
       correctIndex: 0,
       explanation: "रामे सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-026",
       question: "'राम' शब्द का सप्तमी विभक्ति द्विवचन रूप क्या है?",
       options: ["रामाभ्याम्", "रामौ", "रामयोः", "रामैः"],
       correctIndex: 2,
       explanation: "रामयोः सप्तमी विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-027",
       question: "'राम' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["रामाणाम्", "रामेषु", "रामेभ्यः", "रामान्"],
       correctIndex: 1,
       explanation: "रामेषु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-028",
       question: "'राम' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे रामः!", "हे रामम्!", "हे रामाय!", "हे राम!"],
       correctIndex: 3,
       explanation: "किसी एक राम को पुकारने के लिए हे राम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-029",
       question: "'बालक' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["बालकाः", "बालकान्", "बालकैः", "बालकेषु"],
@@ -222,133 +222,133 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "बालक अकारान्त पुल्लिंग शब्द है और इसके रूप राम के समान चलते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-030",
       question: "'बालक' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["बालकाः", "बालकैः", "बालकान्", "बालकस्य"],
       correctIndex: 2,
       explanation: "बालकान् द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-031",
       question: "'लता' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["लताम्", "लता", "लतया", "लतायाः"],
       correctIndex: 1,
       explanation: "लता आकारान्त स्त्रीलिंग शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-032",
       question: "'लता' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["लताः", "लताम्", "लताभ्याम्", "लते"],
       correctIndex: 3,
       explanation: "लते प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-033",
       question: "'लता' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["लताः", "लते", "लताभिः", "लतानाम्"],
       correctIndex: 0,
       explanation: "लताः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-034",
       question: "'लता' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["लता", "लतया", "लताम्", "लतायै"],
       correctIndex: 2,
       explanation: "लताम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-035",
       question: "'लता' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["लताभिः", "लताः", "लतासु", "लतानाम्"],
       correctIndex: 1,
       explanation: "लता शब्द के प्रथमा और द्वितीया बहुवचन रूप समान होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-036",
       question: "'लता' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["लतायै", "लतायाः", "लतायाम्", "लतया"],
       correctIndex: 3,
       explanation: "लतया तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-037",
       question: "'लता' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["लताभिः", "लताभ्यः", "लतानाम्", "लतासु"],
       correctIndex: 0,
       explanation: "लताभिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-038",
       question: "'लता' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["लतया", "लताम्", "लतायै", "लतायाम्"],
       correctIndex: 2,
       explanation: "लतायै चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-039",
       question: "'लता' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["लतया", "लतायाः", "लतायै", "लतायाम्"],
       correctIndex: 1,
       explanation: "लतायाः पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-040",
       question: "'लता' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["लताभिः", "लतासु", "लताभ्यः", "लतानाम्"],
       correctIndex: 3,
       explanation: "लतानाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-041",
       question: "'लता' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["लतायाम्", "लतायाः", "लतायै", "लतया"],
       correctIndex: 0,
       explanation: "लतायाम् सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-042",
       question: "'लता' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["लताभ्यः", "लतानाम्", "लतासु", "लताभिः"],
       correctIndex: 2,
       explanation: "लतासु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-043",
       question: "'लता' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे लता!", "हे लते!", "हे लताम्!", "हे लतया!"],
       correctIndex: 1,
       explanation: "आकारान्त स्त्रीलिंग लता शब्द का संबोधन एकवचन लते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-044",
       question: "'बालिका' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["बालिकायै", "बालिकायाः", "बालिकायाम्", "बालिकया"],
       correctIndex: 3,
       explanation: "बालिका शब्द के रूप लता के समान चलते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-045",
       question: "'फल' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["फलम्", "फलः", "फले", "फलानि"],
       correctIndex: 0,
       explanation: "फल अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-046",
       question: "'फल' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["फलौ", "फलानि", "फले", "फलाभ्याम्"],
       correctIndex: 2,
       explanation: "फले प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-047",
       question: "'फल' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["फलाः", "फलानि", "फलान्", "फलैः"],
       correctIndex: 1,
       explanation: "फलानि प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-048",
       question: "'फल' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["फलः", "फलेन", "फलाय", "फलम्"],
@@ -356,49 +356,49 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "नपुंसकलिंग फल शब्द के प्रथमा और द्वितीया एकवचन रूप समान हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-049",
       question: "'फल' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["फलानि", "फलान्", "फलाः", "फलेषु"],
       correctIndex: 0,
       explanation: "फलानि द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-050",
       question: "'फल' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["फलाय", "फलात्", "फलेन", "फलस्य"],
       correctIndex: 2,
       explanation: "फलेन तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-051",
       question: "'फल' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["फलेन", "फलाय", "फलात्", "फले"],
       correctIndex: 1,
       explanation: "फलाय चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-052",
       question: "'फल' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["फलस्य", "फलाय", "फलम्", "फलात्"],
       correctIndex: 3,
       explanation: "फलात् पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-053",
       question: "'फल' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["फलानाम्", "फलानि", "फलैः", "फलेषु"],
       correctIndex: 0,
       explanation: "फलानाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-054",
       question: "'फल' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["फलैः", "फलेभ्यः", "फलेषु", "फलानि"],
       correctIndex: 2,
       explanation: "फलेषु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-055",
       question: "'पुस्तक' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["पुस्तकाः", "पुस्तकानि", "पुस्तकान्", "पुस्तकैः"],
@@ -406,84 +406,84 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "पुस्तक अकारान्त नपुंसकलिंग शब्द है और इसके रूप फल के समान चलते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-056",
       question: "'हरि' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["हरिम्", "हरिणा", "हरये", "हरिः"],
       correctIndex: 3,
       explanation: "हरिः इकारान्त पुल्लिंग शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-057",
       question: "'हरि' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["हरी", "हरयः", "हरीन्", "हरिभिः"],
       correctIndex: 0,
       explanation: "हरी प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-058",
       question: "'हरि' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["हरीन्", "हरिभिः", "हरयः", "हरिषु"],
       correctIndex: 2,
       explanation: "हरयः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-059",
       question: "'हरि' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["हरिः", "हरिम्", "हरिणा", "हरये"],
       correctIndex: 1,
       explanation: "हरिम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-060",
       question: "'हरि' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["हरयः", "हरिभिः", "हरीणाम्", "हरीन्"],
       correctIndex: 3,
       explanation: "हरीन् द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-061",
       question: "'हरि' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["हरिणा", "हरये", "हरेः", "हरौ"],
       correctIndex: 0,
       explanation: "हरिणा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-062",
       question: "'हरि' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["हरिणा", "हरेः", "हरये", "हरौ"],
       correctIndex: 2,
       explanation: "हरये चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-063",
       question: "'हरि' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["हरये", "हरेः", "हरिणा", "हरौ"],
       correctIndex: 1,
       explanation: "हरेः पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-064",
       question: "'हरि' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["हरिभिः", "हरिभ्यः", "हरिषु", "हरीणाम्"],
       correctIndex: 3,
       explanation: "हरीणाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-065",
       question: "'हरि' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["हरौ", "हरये", "हरेः", "हरिणा"],
       correctIndex: 0,
       explanation: "हरौ सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-066",
       question: "'हरि' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे हरिः!", "हे हरिम्!", "हे हरे!", "हे हरी!"],
       correctIndex: 2,
       explanation: "हरि शब्द का संबोधन एकवचन हरे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-067",
       question: "'मुनि' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["मुनीन्", "मुनयः", "मुनिभिः", "मुनिषु"],
@@ -491,161 +491,161 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "मुनि इकारान्त पुल्लिंग शब्द है और इसके रूप हरि के समान चलते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-068",
       question: "'नदी' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["नदीम्", "नद्या", "नद्यै", "नदी"],
       correctIndex: 3,
       explanation: "नदी ईकारान्त स्त्रीलिंग शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-069",
       question: "'नदी' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["नद्यौ", "नद्यः", "नदीम्", "नदीभ्याम्"],
       correctIndex: 0,
       explanation: "नद्यौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-070",
       question: "'नदी' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["नदीः", "नदीभिः", "नद्यः", "नदीषु"],
       correctIndex: 2,
       explanation: "नद्यः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-071",
       question: "'नदी' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["नदी", "नदीम्", "नद्या", "नद्यै"],
       correctIndex: 1,
       explanation: "नदीम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-072",
       question: "'नदी' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["नद्यः", "नदीभिः", "नदीनाम्", "नदीः"],
       correctIndex: 3,
       explanation: "नदीः द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-073",
       question: "'नदी' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["नद्या", "नद्यै", "नद्याः", "नद्याम्"],
       correctIndex: 0,
       explanation: "नद्या तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-074",
       question: "'नदी' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["नद्या", "नद्याः", "नद्यै", "नद्याम्"],
       correctIndex: 2,
       explanation: "नद्यै चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-075",
       question: "'नदी' शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
       options: ["नद्या", "नद्याः", "नद्यै", "नदीम्"],
       correctIndex: 1,
       explanation: "नद्याः षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-076",
       question: "'नदी' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["नदीभिः", "नदीभ्यः", "नदीषु", "नदीनाम्"],
       correctIndex: 3,
       explanation: "नदीनाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-077",
       question: "'नदी' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["नद्याम्", "नद्याः", "नद्यै", "नद्या"],
       correctIndex: 0,
       explanation: "नद्याम् सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-078",
       question: "'नदी' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे नदी!", "हे नद्यः!", "हे नदि!", "हे नदीम्!"],
       correctIndex: 2,
       explanation: "नदी शब्द का संबोधन एकवचन नदि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-079",
       question: "'गुरु' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["गुरुम्", "गुरुः", "गुरुणा", "गुरवे"],
       correctIndex: 1,
       explanation: "गुरु उकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-080",
       question: "'गुरु' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["गुरवः", "गुरून्", "गुरुभ्याम्", "गुरू"],
       correctIndex: 3,
       explanation: "गुरू प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-081",
       question: "'गुरु' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["गुरवः", "गुरून्", "गुरुभिः", "गुरुषु"],
       correctIndex: 0,
       explanation: "गुरवः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-082",
       question: "'गुरु' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["गुरुः", "गुरुणा", "गुरुम्", "गुरवे"],
       correctIndex: 2,
       explanation: "गुरुम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-083",
       question: "'गुरु' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["गुरवः", "गुरून्", "गुरूणाम्", "गुरुभिः"],
       correctIndex: 1,
       explanation: "गुरून् द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-084",
       question: "'गुरु' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["गुरवे", "गुरोः", "गुरौ", "गुरुणा"],
       correctIndex: 3,
       explanation: "गुरुणा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-085",
       question: "'गुरु' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["गुरवे", "गुरुणा", "गुरोः", "गुरौ"],
       correctIndex: 0,
       explanation: "गुरवे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-086",
       question: "'गुरु' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["गुरवे", "गुरुणा", "गुरोः", "गुरुम्"],
       correctIndex: 2,
       explanation: "गुरोः पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-087",
       question: "'गुरु' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["गुरुभिः", "गुरूणाम्", "गुरुभ्यः", "गुरुषु"],
       correctIndex: 1,
       explanation: "गुरूणाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-088",
       question: "'गुरु' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["गुरोः", "गुरवे", "गुरुणा", "गुरौ"],
       correctIndex: 3,
       explanation: "गुरौ सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-089",
       question: "'गुरु' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे गुरो!", "हे गुरुः!", "हे गुरुम्!", "हे गुरू!"],
       correctIndex: 0,
       explanation: "गुरु शब्द का संबोधन एकवचन गुरो होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-090",
       question: "'वधू' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["वधूः", "वधूभिः", "वध्वः", "वधूनाम्"],
@@ -653,63 +653,63 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "वध्वः ऊकारान्त स्त्रीलिंग वधू शब्द का प्रथमा बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-091",
       question: "'वधू' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["वध्वै", "वध्वा", "वध्वाः", "वध्वाम्"],
       correctIndex: 1,
       explanation: "वध्वा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-092",
       question: "'पितृ' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["पितरम्", "पित्रा", "पित्रे", "पिता"],
       correctIndex: 3,
       explanation: "पिता ऋकारान्त पुल्लिंग पितृ शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-093",
       question: "'पितृ' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["पितरौ", "पितरः", "पितॄन्", "पितृभिः"],
       correctIndex: 0,
       explanation: "पितरौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-094",
       question: "'पितृ' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["पिता", "पित्रा", "पितरम्", "पितुः"],
       correctIndex: 2,
       explanation: "पितरम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-095",
       question: "'पितृ' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["पित्रे", "पित्रा", "पितुः", "पितरि"],
       correctIndex: 1,
       explanation: "पित्रा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-096",
       question: "'मातृ' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["मातरम्", "मात्रा", "मात्रे", "माता"],
       correctIndex: 3,
       explanation: "माता ऋकारान्त स्त्रीलिंग मातृ शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-097",
       question: "'मातृ' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["मातरम्", "माता", "मात्रा", "मातुः"],
       correctIndex: 0,
       explanation: "मातरम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-098",
       question: "'मातृ' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["मात्रा", "मातुः", "मात्रे", "मातरि"],
       correctIndex: 2,
       explanation: "मात्रे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-099",
       question: "'मधु' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["मधवः", "मधूनि", "मधून्", "मधुभिः"],
@@ -717,7 +717,7 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "मधु उकारान्त नपुंसकलिंग शब्द है, जिसका प्रथमा बहुवचन मधूनि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-100",
       question: "निम्नलिखित में से कौन-सा समूह केवल अजन्त शब्दों का है?",
       options: [
@@ -729,7 +729,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "राम, लता, हरि और गुरु सभी स्वरान्त अर्थात् अजन्त शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-101",
       question: "हलन्त शब्द किसे कहते हैं?",
       options: [
@@ -741,588 +741,588 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "जिन शब्दों के मूल रूप के अंत में व्यंजन होता है, उन्हें हलन्त शब्द कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-102",
       question: "निम्नलिखित में से कौन-सा हलन्त शब्द है?",
       options: ["राम", "लता", "गुरु", "राजन्"],
       correctIndex: 3,
       explanation: "राजन् शब्द के अंत में न् व्यंजन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-103",
       question: "'राजन्' शब्द किस प्रकार का शब्द है?",
       options: ["नकारान्त", "मकारान्त", "तकारान्त", "सकारान्त"],
       correctIndex: 0,
       explanation: "राजन् शब्द नकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-104",
       question: "'मनस्' शब्द किस प्रकार का शब्द है?",
       options: ["नकारान्त", "तकारान्त", "सकारान्त", "चकारान्त"],
       correctIndex: 2,
       explanation: "मनस् शब्द के अंत में स् व्यंजन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-105",
       question: "'जगत्' शब्द किस प्रकार का शब्द है?",
       options: ["सकारान्त", "तकारान्त", "नकारान्त", "दकारान्त"],
       correctIndex: 1,
       explanation: "जगत् तकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-106",
       question: "'वाच्' शब्द किस प्रकार का शब्द है?",
       options: ["तकारान्त", "सकारान्त", "नकारान्त", "चकारान्त"],
       correctIndex: 3,
       explanation: "वाच् चकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-107",
       question: "'आत्मन्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "आत्मन् नकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-108",
       question: "'नामन्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "नामन् नकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-109",
       question: "'राजन्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["राजानम्", "राजा", "राज्ञा", "राज्ञे"],
       correctIndex: 1,
       explanation: "राजा प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-110",
       question: "'राजन्' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["राजानः", "राज्ञौ", "राजभ्याम्", "राजानौ"],
       correctIndex: 3,
       explanation: "राजानौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-111",
       question: "'राजन्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["राजानः", "राज्ञः", "राजभिः", "राजसु"],
       correctIndex: 0,
       explanation: "राजानः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-112",
       question: "'राजन्' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["राजा", "राज्ञा", "राजानम्", "राज्ञे"],
       correctIndex: 2,
       explanation: "राजानम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-113",
       question: "'राजन्' शब्द का द्वितीया विभक्ति द्विवचन रूप क्या है?",
       options: ["राजानः", "राजानौ", "राज्ञः", "राजभ्याम्"],
       correctIndex: 1,
       explanation: "राजानौ प्रथमा और द्वितीया द्विवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-114",
       question: "'राजन्' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["राजानः", "राजभिः", "राज्ञाम्", "राज्ञः"],
       correctIndex: 3,
       explanation: "राज्ञः द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-115",
       question: "'राजन्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञे", "राज्ञः", "राजनि"],
       correctIndex: 0,
       explanation: "राज्ञा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-116",
       question: "'राजन्' शब्द का तृतीया विभक्ति द्विवचन रूप क्या है?",
       options: ["राज्ञोः", "राजानौ", "राजभ्याम्", "राजभिः"],
       correctIndex: 2,
       explanation: "राजभ्याम् तृतीया विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-117",
       question: "'राजन्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["राज्ञाम्", "राजभिः", "राजभ्यः", "राजसु"],
       correctIndex: 1,
       explanation: "राजभिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-118",
       question: "'राजन्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञः", "राजनि", "राज्ञे"],
       correctIndex: 3,
       explanation: "राज्ञे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-119",
       question: "'राजन्' शब्द का चतुर्थी विभक्ति बहुवचन रूप क्या है?",
       options: ["राजभ्यः", "राजभिः", "राज्ञाम्", "राजसु"],
       correctIndex: 0,
       explanation: "राजभ्यः चतुर्थी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-120",
       question: "'राजन्' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञे", "राज्ञः", "राजनि"],
       correctIndex: 2,
       explanation: "राज्ञः पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-121",
       question: "'राजन्' शब्द का षष्ठी विभक्ति द्विवचन रूप क्या है?",
       options: ["राजानौ", "राज्ञोः", "राजभ्याम्", "राज्ञाम्"],
       correctIndex: 1,
       explanation: "राज्ञोः षष्ठी विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-122",
       question: "'राजन्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["राजभिः", "राजभ्यः", "राजसु", "राज्ञाम्"],
       correctIndex: 3,
       explanation: "राज्ञाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-123",
       question: "'राजन्' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["राजसु", "राजभिः", "राज्ञाम्", "राजभ्यः"],
       correctIndex: 0,
       explanation: "राजसु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-124",
       question: "'राजन्' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे राजा!", "हे राज्ञा!", "हे राजन्!", "हे राजानम्!"],
       correctIndex: 2,
       explanation: "राजन् शब्द का संबोधन एकवचन राजन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-125",
       question: "'आत्मन्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मानम्", "आत्मा", "आत्मना", "आत्मने"],
       correctIndex: 1,
       explanation: "आत्मा प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-126",
       question: "'आत्मन्' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["आत्मानः", "आत्मभ्याम्", "आत्मनोः", "आत्मानौ"],
       correctIndex: 3,
       explanation: "आत्मानौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-127",
       question: "'आत्मन्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["आत्मानः", "आत्मनः", "आत्मभिः", "आत्मसु"],
       correctIndex: 0,
       explanation: "आत्मानः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-128",
       question: "'आत्मन्' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मा", "आत्मना", "आत्मानम्", "आत्मने"],
       correctIndex: 2,
       explanation: "आत्मानम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-129",
       question: "'आत्मन्' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["आत्मानः", "आत्मनः", "आत्मनाम्", "आत्मभिः"],
       correctIndex: 1,
       explanation: "आत्मनः द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-130",
       question: "'आत्मन्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मने", "आत्मनः", "आत्मनि", "आत्मना"],
       correctIndex: 3,
       explanation: "आत्मना तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-131",
       question: "'आत्मन्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["आत्मभिः", "आत्मभ्यः", "आत्मनाम्", "आत्मसु"],
       correctIndex: 0,
       explanation: "आत्मभिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-132",
       question: "'आत्मन्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मना", "आत्मनः", "आत्मने", "आत्मनि"],
       correctIndex: 2,
       explanation: "आत्मने चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-133",
       question: "'आत्मन्' शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मना", "आत्मनः", "आत्मने", "आत्मनि"],
       correctIndex: 1,
       explanation: "आत्मनः षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-134",
       question: "'आत्मन्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["आत्मभिः", "आत्मभ्यः", "आत्मसु", "आत्मनाम्"],
       correctIndex: 3,
       explanation: "आत्मनाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-135",
       question: "'आत्मन्' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["आत्मनि", "आत्मने", "आत्मना", "आत्मनः"],
       correctIndex: 0,
       explanation: "आत्मनि सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-136",
       question: "'आत्मन्' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["आत्मनाम्", "आत्मभिः", "आत्मसु", "आत्मभ्यः"],
       correctIndex: 2,
       explanation: "आत्मसु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-137",
       question: "'आत्मन्' शब्द का संबोधन एकवचन रूप क्या है?",
       options: ["हे आत्मा!", "हे आत्मन्!", "हे आत्मानम्!", "हे आत्मना!"],
       correctIndex: 1,
       explanation: "आत्मन् शब्द का संबोधन एकवचन आत्मन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-138",
       question: "'मनस्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "उभयलिंग", "नपुंसकलिंग"],
       correctIndex: 3,
       explanation: "मनस् सकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-139",
       question: "'मनस्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["मनः", "मनसा", "मनसे", "मनसि"],
       correctIndex: 0,
       explanation: "मनः प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-140",
       question: "'मनस्' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["मनांसि", "मनोभ्याम्", "मनसी", "मनसोः"],
       correctIndex: 2,
       explanation: "मनसी प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-141",
       question: "'मनस्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["मनोभिः", "मनांसि", "मनसाम्", "मनःसु"],
       correctIndex: 1,
       explanation: "मनांसि प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-142",
       question: "'मनस्' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["मनसा", "मनसे", "मनसः", "मनः"],
       correctIndex: 3,
       explanation: "नपुंसकलिंग में प्रथमा और द्वितीया के रूप समान होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-143",
       question: "'मनस्' शब्द का द्वितीया विभक्ति बहुवचन रूप क्या है?",
       options: ["मनांसि", "मनोभिः", "मनसाम्", "मनोभ्यः"],
       correctIndex: 0,
       explanation: "मनांसि द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-144",
       question: "'मनस्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["मनसे", "मनसः", "मनसा", "मनसि"],
       correctIndex: 2,
       explanation: "मनसा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-145",
       question: "'मनस्' शब्द का तृतीया विभक्ति द्विवचन रूप क्या है?",
       options: ["मनसोः", "मनोभ्याम्", "मनसी", "मनोभिः"],
       correctIndex: 1,
       explanation: "मनोभ्याम् तृतीया विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-146",
       question: "'मनस्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["मनसाम्", "मनोभ्यः", "मनांसि", "मनोभिः"],
       correctIndex: 3,
       explanation: "मनोभिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-147",
       question: "'मनस्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["मनसे", "मनसा", "मनसः", "मनसि"],
       correctIndex: 0,
       explanation: "मनसे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-148",
       question: "'मनस्' शब्द का पंचमी विभक्ति बहुवचन रूप क्या है?",
       options: ["मनोभिः", "मनसाम्", "मनोभ्यः", "मनांसि"],
       correctIndex: 2,
       explanation: "मनोभ्यः पंचमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-149",
       question: "'मनस्' शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
       options: ["मनसा", "मनसः", "मनसे", "मनसि"],
       correctIndex: 1,
       explanation: "मनसः षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-150",
       question: "'मनस्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["मनोभिः", "मनोभ्यः", "मनांसि", "मनसाम्"],
       correctIndex: 3,
       explanation: "मनसाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-151",
       question: "'मनस्' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["मनसि", "मनसे", "मनसा", "मनसः"],
       correctIndex: 0,
       explanation: "मनसि सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-152",
       question: "'मनस्' शब्द का सप्तमी विभक्ति द्विवचन रूप क्या है?",
       options: ["मनसी", "मनोभ्याम्", "मनसोः", "मनसाम्"],
       correctIndex: 2,
       explanation: "मनसोः सप्तमी विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-153",
       question: "'जगत्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["जगता", "जगत्", "जगते", "जगतः"],
       correctIndex: 1,
       explanation: "जगत् तकारान्त नपुंसकलिंग शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-154",
       question: "'जगत्' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["जगन्ति", "जगद्भ्याम्", "जगतोः", "जगती"],
       correctIndex: 3,
       explanation: "जगती प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-155",
       question: "'जगत्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["जगन्ति", "जगतः", "जगद्भिः", "जगत्सु"],
       correctIndex: 0,
       explanation: "जगन्ति प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-156",
       question: "'जगत्' शब्द का द्वितीया विभक्ति द्विवचन रूप क्या है?",
       options: ["जगन्ति", "जगतः", "जगती", "जगद्भ्याम्"],
       correctIndex: 2,
       explanation: "जगती द्वितीया विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-157",
       question: "'जगत्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["जगते", "जगता", "जगतः", "जगति"],
       correctIndex: 1,
       explanation: "जगता तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-158",
       question: "'जगत्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["जगन्ति", "जगताम्", "जगद्भ्यः", "जगद्भिः"],
       correctIndex: 3,
       explanation: "जगद्भिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-159",
       question: "'जगत्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["जगते", "जगता", "जगतः", "जगति"],
       correctIndex: 0,
       explanation: "जगते चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-160",
       question: "'जगत्' शब्द का पंचमी विभक्ति एकवचन रूप क्या है?",
       options: ["जगता", "जगते", "जगतः", "जगति"],
       correctIndex: 2,
       explanation: "जगतः पंचमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-161",
       question: "'जगत्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["जगद्भिः", "जगताम्", "जगद्भ्यः", "जगत्सु"],
       correctIndex: 1,
       explanation: "जगताम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-162",
       question: "'जगत्' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["जगते", "जगतः", "जगता", "जगति"],
       correctIndex: 3,
       explanation: "जगति सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-163",
       question: "'जगत्' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["जगत्सु", "जगताम्", "जगद्भिः", "जगद्भ्यः"],
       correctIndex: 0,
       explanation: "जगत्सु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-164",
       question: "'वाच्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "स्त्रीलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "वाच् चकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-165",
       question: "'वाच्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["वाचम्", "वाक्", "वाचा", "वाचे"],
       correctIndex: 1,
       explanation: "वाक् प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-166",
       question: "'वाच्' शब्द का प्रथमा विभक्ति द्विवचन रूप क्या है?",
       options: ["वाचः", "वाचम्", "वाग्भ्याम्", "वाचौ"],
       correctIndex: 3,
       explanation: "वाचौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-167",
       question: "'वाच्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["वाचः", "वाग्भिः", "वाचाम्", "वाक्षु"],
       correctIndex: 0,
       explanation: "वाचः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-168",
       question: "'वाच्' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["वाक्", "वाचा", "वाचम्", "वाचे"],
       correctIndex: 2,
       explanation: "वाचम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-169",
       question: "'वाच्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["वाचे", "वाचा", "वाचः", "वाचि"],
       correctIndex: 1,
       explanation: "वाचा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-170",
       question: "'वाच्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["वाचाम्", "वाग्भ्यः", "वाक्षु", "वाग्भिः"],
       correctIndex: 3,
       explanation: "वाग्भिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-171",
       question: "'वाच्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["वाचे", "वाचा", "वाचः", "वाचि"],
       correctIndex: 0,
       explanation: "वाचे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-172",
       question: "'वाच्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["वाग्भिः", "वाग्भ्यः", "वाचाम्", "वाक्षु"],
       correctIndex: 2,
       explanation: "वाचाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-173",
       question: "'वाच्' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["वाचे", "वाचि", "वाचा", "वाचः"],
       correctIndex: 1,
       explanation: "वाचि सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-174",
       question: "'वाच्' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["वाचाम्", "वाग्भिः", "वाग्भ्यः", "वाक्षु"],
       correctIndex: 3,
       explanation: "वाक्षु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-175",
       question: "'नामन्' शब्द का प्रथमा विभक्ति एकवचन रूप क्या है?",
       options: ["नाम", "नाम्ना", "नाम्ने", "नाम्नः"],
       correctIndex: 0,
       explanation: "नाम नकारान्त नपुंसकलिंग शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-176",
       question: "'नामन्' शब्द का प्रथमा विभक्ति बहुवचन रूप क्या है?",
       options: ["नामानः", "नामभिः", "नामानि", "नामसु"],
       correctIndex: 2,
       explanation: "नामानि प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-177",
       question: "'नामन्' शब्द का द्वितीया विभक्ति एकवचन रूप क्या है?",
       options: ["नाम्ना", "नाम", "नाम्ने", "नाम्नः"],
       correctIndex: 1,
       explanation: "नाम प्रथमा और द्वितीया एकवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-178",
       question: "'नामन्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["नाम्ने", "नाम्नः", "नाम्नि", "नाम्ना"],
       correctIndex: 3,
       explanation: "नाम्ना तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-179",
       question: "'नामन्' शब्द का तृतीया विभक्ति बहुवचन रूप क्या है?",
       options: ["नामभिः", "नामभ्यः", "नाम्नाम्", "नामसु"],
       correctIndex: 0,
       explanation: "नामभिः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-180",
       question: "'नामन्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["नाम्ना", "नाम्नः", "नाम्ने", "नाम"],
       correctIndex: 2,
       explanation: "नाम्ने चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-181",
       question: "'नामन्' शब्द का षष्ठी विभक्ति एकवचन रूप क्या है?",
       options: ["नाम्ना", "नाम्नः", "नाम्ने", "नामानि"],
       correctIndex: 1,
       explanation: "नाम्नः षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-182",
       question: "'नामन्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["नामभिः", "नामभ्यः", "नामसु", "नाम्नाम्"],
       correctIndex: 3,
       explanation: "नाम्नाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-183",
       question: "'नामन्' शब्द का सप्तमी विभक्ति बहुवचन रूप क्या है?",
       options: ["नामसु", "नामभिः", "नामभ्यः", "नामानि"],
       correctIndex: 0,
       explanation: "नामसु सप्तमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-184",
       question: "'विद्वस्' शब्द का प्रथमा विभक्ति एकवचन पुल्लिंग रूप क्या है?",
       options: ["विदुषा", "विदुषे", "विद्वान्", "विदुषः"],
       correctIndex: 2,
       explanation: "विद्वान् विद्वस् शब्द का प्रथमा एकवचन पुल्लिंग रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-185",
       question:
           "'विद्वस्' शब्द का प्रथमा विभक्ति द्विवचन पुल्लिंग रूप क्या है?",
@@ -1330,14 +1330,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "विद्वांसौ प्रथमा विभक्ति द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-186",
       question: "'विद्वस्' शब्द का प्रथमा विभक्ति बहुवचन पुल्लिंग रूप क्या है?",
       options: ["विदुषः", "विद्वद्भिः", "विदुषाम्", "विद्वांसः"],
       correctIndex: 3,
       explanation: "विद्वांसः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-187",
       question:
           "'विद्वस्' शब्द का द्वितीया विभक्ति एकवचन पुल्लिंग रूप क्या है?",
@@ -1345,42 +1345,42 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "विद्वांसम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-188",
       question: "'विद्वस्' शब्द का तृतीया विभक्ति एकवचन रूप क्या है?",
       options: ["विदुषे", "विदुषः", "विदुषा", "विदुषि"],
       correctIndex: 2,
       explanation: "विदुषा तृतीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-189",
       question: "'विद्वस्' शब्द का चतुर्थी विभक्ति एकवचन रूप क्या है?",
       options: ["विदुषा", "विदुषे", "विदुषः", "विदुषि"],
       correctIndex: 1,
       explanation: "विदुषे चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-190",
       question: "'विद्वस्' शब्द का षष्ठी विभक्ति बहुवचन रूप क्या है?",
       options: ["विद्वद्भिः", "विद्वद्भ्यः", "विद्वांसः", "विदुषाम्"],
       correctIndex: 3,
       explanation: "विदुषाम् षष्ठी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-191",
       question: "'विद्वस्' शब्द का सप्तमी विभक्ति एकवचन रूप क्या है?",
       options: ["विदुषि", "विदुषे", "विदुषा", "विदुषः"],
       correctIndex: 0,
       explanation: "विदुषि सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-192",
       question: "'राजा प्रजां पालयति।' वाक्य में 'राजा' किस विभक्ति का रूप है?",
       options: ["द्वितीया", "तृतीया", "प्रथमा", "चतुर्थी"],
       correctIndex: 2,
       explanation: "राजा वाक्य का कर्ता है और प्रथमा विभक्ति एकवचन में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-193",
       question:
           "'बालकः राजानं पश्यति।' वाक्य में 'राजानम्' किस विभक्ति का रूप है?",
@@ -1389,14 +1389,14 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "राजानम् वाक्य में कर्म है, इसलिए द्वितीया विभक्ति का प्रयोग हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-194",
       question: "'मनसा चिन्तयति।' वाक्य में 'मनसा' किस विभक्ति का रूप है?",
       options: ["प्रथमा", "द्वितीया", "चतुर्थी", "तृतीया"],
       correctIndex: 3,
       explanation: "मनसा मनस् शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-195",
       question:
           "'जगति अनेकाः जनाः सन्ति।' वाक्य में 'जगति' किस विभक्ति का रूप है?",
@@ -1404,28 +1404,28 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "जगति जगत् शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-196",
       question: "'राज्ञाम्' किस शब्द का रूप है?",
       options: ["राम", "आत्मन्", "राजन्", "मनस्"],
       correctIndex: 2,
       explanation: "राज्ञाम् राजन् शब्द का षष्ठी बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-197",
       question: "'मनांसि' किस शब्द का रूप है?",
       options: ["नामन्", "मनस्", "जगत्", "वाच्"],
       correctIndex: 1,
       explanation: "मनांसि मनस् शब्द का प्रथमा और द्वितीया बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-198",
       question: "निम्नलिखित में से कौन-सा हलन्त शब्द नहीं है?",
       options: ["राजन्", "आत्मन्", "मनस्", "गुरु"],
       correctIndex: 3,
       explanation: "गुरु उकारान्त अजन्त शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-199",
       question: "निम्नलिखित में से कौन-सा समूह केवल नकारान्त शब्दों का है?",
       options: [
@@ -1437,7 +1437,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "इन तीनों शब्दों के मूल रूप के अंत में न् व्यंजन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-200",
       question: "निम्नलिखित में से कौन-सा समूह केवल हलन्त शब्दों का है?",
       options: [
@@ -1449,7 +1449,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "इन सभी शब्दों के मूल रूप के अंत में व्यंजन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-201",
       question: "संज्ञा के स्थान पर प्रयुक्त होने वाले शब्द को क्या कहते हैं?",
       options: ["विशेषण", "क्रिया", "सर्वनाम", "अव्यय"],
@@ -1457,28 +1457,28 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "संज्ञा के स्थान पर प्रयोग किए जाने वाले शब्द सर्वनाम कहलाते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-202",
       question: "निम्नलिखित में से कौन-सा सर्वनाम है?",
       options: ["राम", "अस्मद्", "फल", "बालक"],
       correctIndex: 1,
       explanation: "अस्मद् उत्तम पुरुष का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-203",
       question: "'अहम्' किस सर्वनाम का रूप है?",
       options: ["युष्मद्", "तद्", "किम्", "अस्मद्"],
       correctIndex: 3,
       explanation: "अहम् अस्मद् शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-204",
       question: "'त्वम्' किस सर्वनाम का रूप है?",
       options: ["युष्मद्", "अस्मद्", "तद्", "इदम्"],
       correctIndex: 0,
       explanation: "त्वम् युष्मद् शब्द का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-205",
       question: "संस्कृत में पुरुष कितने प्रकार के होते हैं?",
       options: ["दो", "चार", "तीन", "पाँच"],
@@ -1486,7 +1486,7 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "संस्कृत में प्रथम पुरुष, मध्यम पुरुष और उत्तम पुरुष होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-206",
       question: "'अस्मद्' किस पुरुष का सर्वनाम है?",
       options: [
@@ -1498,14 +1498,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "अस्मद् बोलने वाले व्यक्ति के लिए प्रयुक्त होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-207",
       question: "'युष्मद्' किस पुरुष का सर्वनाम है?",
       options: ["उत्तम पुरुष", "प्रथम पुरुष", "दोनों", "मध्यम पुरुष"],
       correctIndex: 3,
       explanation: "युष्मद् सुनने वाले व्यक्ति के लिए प्रयुक्त होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-208",
       question: "'सः' किस पुरुष का सर्वनाम है?",
       options: [
@@ -1517,350 +1517,350 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "सः का प्रयोग अन्य व्यक्ति के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-209",
       question: "'अस्मद्' शब्द का प्रथमा एकवचन रूप क्या है?",
       options: ["माम्", "मया", "अहम्", "मह्यम्"],
       correctIndex: 2,
       explanation: "अहम् का अर्थ मैं होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-210",
       question: "'अस्मद्' शब्द का प्रथमा द्विवचन रूप क्या है?",
       options: ["वयम्", "आवाम्", "अस्मान्", "आवाभ्याम्"],
       correctIndex: 1,
       explanation: "आवाम् का अर्थ हम दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-211",
       question: "'अस्मद्' शब्द का प्रथमा बहुवचन रूप क्या है?",
       options: ["आवाम्", "अस्माभिः", "अस्मान्", "वयम्"],
       correctIndex: 3,
       explanation: "वयम् का अर्थ हम सब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-212",
       question: "'अस्मद्' शब्द का द्वितीया एकवचन रूप क्या है?",
       options: ["माम्", "अहम्", "मया", "मम"],
       correctIndex: 0,
       explanation: "माम् का अर्थ मुझे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-213",
       question: "'अस्मद्' शब्द का द्वितीया द्विवचन रूप क्या है?",
       options: ["आवयोः", "आवाभ्याम्", "आवाम्", "वयम्"],
       correctIndex: 2,
       explanation: "आवाम् प्रथमा और द्वितीया द्विवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-214",
       question: "'अस्मद्' शब्द का द्वितीया बहुवचन रूप क्या है?",
       options: ["वयम्", "अस्मान्", "अस्माभिः", "अस्मासु"],
       correctIndex: 1,
       explanation: "अस्मान् का अर्थ हम सबको होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-215",
       question: "'अस्मद्' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["मम", "मयि", "मह्यम्", "मया"],
       correctIndex: 3,
       explanation: "मया का अर्थ मेरे द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-216",
       question: "'अस्मद्' शब्द का तृतीया द्विवचन रूप क्या है?",
       options: ["आवाभ्याम्", "आवाम्", "आवयोः", "अस्माभिः"],
       correctIndex: 0,
       explanation: "आवाभ्याम् तृतीया द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-217",
       question: "'अस्मद्' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["अस्मभ्यम्", "अस्माकम्", "अस्माभिः", "अस्मासु"],
       correctIndex: 2,
       explanation: "अस्माभिः का अर्थ हम सबके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-218",
       question: "'अस्मद्' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["मया", "मह्यम्", "मम", "मयि"],
       correctIndex: 1,
       explanation: "मह्यम् का अर्थ मेरे लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-219",
       question: "'अस्मद्' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["अस्माभिः", "अस्माकम्", "अस्मासु", "अस्मभ्यम्"],
       correctIndex: 3,
       explanation: "अस्मभ्यम् का अर्थ हम सबके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-220",
       question: "'अस्मद्' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["मत्", "मम", "मया", "मयि"],
       correctIndex: 0,
       explanation: "मत् का अर्थ मुझसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-221",
       question: "'अस्मद्' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["अस्मान्", "अस्माभिः", "अस्मत्", "अस्माकम्"],
       correctIndex: 2,
       explanation: "अस्मत् पंचमी विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-222",
       question: "'अस्मद्' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["मया", "मम", "मयि", "मह्यम्"],
       correctIndex: 1,
       explanation: "मम का अर्थ मेरा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-223",
       question: "'अस्मद्' शब्द का षष्ठी द्विवचन रूप क्या है?",
       options: ["आवाम्", "आवाभ्याम्", "अस्माकम्", "आवयोः"],
       correctIndex: 3,
       explanation: "आवयोः का अर्थ हम दोनों का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-224",
       question: "'अस्मद्' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["अस्माकम्", "अस्माभिः", "अस्मभ्यम्", "अस्मासु"],
       correctIndex: 0,
       explanation: "अस्माकम् का अर्थ हम सबका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-225",
       question: "'अस्मद्' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["मया", "मम", "मयि", "माम्"],
       correctIndex: 2,
       explanation: "मयि का अर्थ मुझमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-226",
       question: "'अस्मद्' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["अस्माकम्", "अस्मासु", "अस्माभिः", "अस्मान्"],
       correctIndex: 1,
       explanation: "अस्मासु का अर्थ हम सबमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-227",
       question: "'युष्मद्' शब्द का प्रथमा एकवचन रूप क्या है?",
       options: ["त्वाम्", "त्वया", "तव", "त्वम्"],
       correctIndex: 3,
       explanation: "त्वम् का अर्थ तुम होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-228",
       question: "'युष्मद्' शब्द का प्रथमा द्विवचन रूप क्या है?",
       options: ["युवाम्", "यूयम्", "युवयोः", "युवाभ्याम्"],
       correctIndex: 0,
       explanation: "युवाम् का अर्थ तुम दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-229",
       question: "'युष्मद्' शब्द का प्रथमा बहुवचन रूप क्या है?",
       options: ["युष्मान्", "युवाम्", "यूयम्", "युष्माभिः"],
       correctIndex: 2,
       explanation: "यूयम् का अर्थ तुम सब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-230",
       question: "'युष्मद्' शब्द का द्वितीया एकवचन रूप क्या है?",
       options: ["त्वम्", "त्वाम्", "त्वया", "तव"],
       correctIndex: 1,
       explanation: "त्वाम् का अर्थ तुमको होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-231",
       question: "'युष्मद्' शब्द का द्वितीया द्विवचन रूप क्या है?",
       options: ["युवयोः", "युवाभ्याम्", "यूयम्", "युवाम्"],
       correctIndex: 3,
       explanation: "युवाम् प्रथमा और द्वितीया द्विवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-232",
       question: "'युष्मद्' शब्द का द्वितीया बहुवचन रूप क्या है?",
       options: ["युष्मान्", "यूयम्", "युष्माकम्", "युष्मासु"],
       correctIndex: 0,
       explanation: "युष्मान् का अर्थ तुम सबको होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-233",
       question: "'युष्मद्' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["तव", "त्वयि", "त्वया", "तुभ्यम्"],
       correctIndex: 2,
       explanation: "त्वया का अर्थ तुम्हारे द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-234",
       question: "'युष्मद्' शब्द का तृतीया द्विवचन रूप क्या है?",
       options: ["युवाम्", "युवाभ्याम्", "युवयोः", "युष्माभिः"],
       correctIndex: 1,
       explanation: "युवाभ्याम् तृतीया द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-235",
       question: "'युष्मद्' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["युष्मभ्यम्", "युष्माकम्", "युष्मासु", "युष्माभिः"],
       correctIndex: 3,
       explanation: "युष्माभिः का अर्थ तुम सबके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-236",
       question: "'युष्मद्' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["तुभ्यम्", "त्वया", "तव", "त्वयि"],
       correctIndex: 0,
       explanation: "तुभ्यम् का अर्थ तुम्हारे लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-237",
       question: "'युष्मद्' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["युष्माभिः", "युष्माकम्", "युष्मभ्यम्", "युष्मासु"],
       correctIndex: 2,
       explanation: "युष्मभ्यम् का अर्थ तुम सबके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-238",
       question: "'युष्मद्' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["तव", "त्वत्", "त्वया", "त्वयि"],
       correctIndex: 1,
       explanation: "त्वत् का अर्थ तुमसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-239",
       question: "'युष्मद्' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["युष्मान्", "युष्माभिः", "युष्माकम्", "युष्मत्"],
       correctIndex: 3,
       explanation: "युष्मत् पंचमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-240",
       question: "'युष्मद्' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["तव", "त्वया", "त्वयि", "त्वाम्"],
       correctIndex: 0,
       explanation: "तव का अर्थ तुम्हारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-241",
       question: "'युष्मद्' शब्द का षष्ठी द्विवचन रूप क्या है?",
       options: ["युवाम्", "युवाभ्याम्", "युवयोः", "युष्माकम्"],
       correctIndex: 2,
       explanation: "युवयोः का अर्थ तुम दोनों का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-242",
       question: "'युष्मद्' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["युष्माभिः", "युष्माकम्", "युष्मभ्यम्", "युष्मासु"],
       correctIndex: 1,
       explanation: "युष्माकम् का अर्थ तुम सबका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-243",
       question: "'युष्मद्' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["त्वया", "तव", "तुभ्यम्", "त्वयि"],
       correctIndex: 3,
       explanation: "त्वयि का अर्थ तुममें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-244",
       question: "'युष्मद्' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["युष्मासु", "युष्माकम्", "युष्माभिः", "युष्मान्"],
       correctIndex: 0,
       explanation: "युष्मासु का अर्थ तुम सबमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-245",
       question: "'तद्' शब्द का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
       options: ["तम्", "तेन", "सः", "तस्य"],
       correctIndex: 2,
       explanation: "सः का अर्थ वह होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-246",
       question: "'तद्' शब्द का पुल्लिंग प्रथमा द्विवचन रूप क्या है?",
       options: ["ते", "तौ", "तान्", "तयोः"],
       correctIndex: 1,
       explanation: "तौ का अर्थ वे दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-247",
       question: "'तद्' शब्द का पुल्लिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["तान्", "तैः", "तेषाम्", "ते"],
       correctIndex: 3,
       explanation: "ते का अर्थ वे सब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-248",
       question: "'तद्' शब्द का पुल्लिंग द्वितीया एकवचन रूप क्या है?",
       options: ["तम्", "सः", "तेन", "तस्मै"],
       correctIndex: 0,
       explanation: "तम् द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-249",
       question: "'तद्' शब्द का पुल्लिंग द्वितीया बहुवचन रूप क्या है?",
       options: ["ते", "तैः", "तान्", "तेषु"],
       correctIndex: 2,
       explanation: "तान् का अर्थ उन सबको होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-250",
       question: "'तद्' शब्द का पुल्लिंग तृतीया एकवचन रूप क्या है?",
       options: ["तस्य", "तेन", "तस्मै", "तस्मिन्"],
       correctIndex: 1,
       explanation: "तेन का अर्थ उसके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-251",
       question: "'तद्' शब्द का पुल्लिंग तृतीया बहुवचन रूप क्या है?",
       options: ["तेभ्यः", "तेषाम्", "तेषु", "तैः"],
       correctIndex: 3,
       explanation: "तैः का अर्थ उन सबके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-252",
       question: "'तद्' शब्द का पुल्लिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["तस्मै", "तेन", "तस्मात्", "तस्य"],
       correctIndex: 0,
       explanation: "तस्मै का अर्थ उसके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-253",
       question: "'तद्' शब्द का पुल्लिंग पंचमी एकवचन रूप क्या है?",
       options: ["तस्मै", "तस्य", "तस्मात्", "तस्मिन्"],
       correctIndex: 2,
       explanation: "तस्मात् का अर्थ उससे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-254",
       question: "'तद्' शब्द का पुल्लिंग षष्ठी एकवचन रूप क्या है?",
       options: ["तेन", "तस्य", "तस्मै", "तम्"],
       correctIndex: 1,
       explanation: "तस्य का अर्थ उसका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-255",
       question: "'तद्' शब्द का पुल्लिंग षष्ठी बहुवचन रूप क्या है?",
       options: ["तैः", "तेभ्यः", "तेषु", "तेषाम्"],
       correctIndex: 3,
       explanation: "तेषाम् का अर्थ उन सबका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-256",
       question: "'तद्' शब्द का पुल्लिंग सप्तमी एकवचन रूप क्या है?",
       options: ["तस्मिन्", "तस्मात्", "तस्य", "तेन"],
       correctIndex: 0,
       explanation: "तस्मिन् का अर्थ उसमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-257",
       question: "'तद्' शब्द का पुल्लिंग सप्तमी बहुवचन रूप क्या है?",
       options: ["तेषाम्", "तेभ्यः", "तेषु", "तान्"],
       correctIndex: 2,
       explanation: "तेषु का अर्थ उन सबमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-258",
       question: "'तद्' शब्द का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["ताम्", "सा", "तया", "तस्याः"],
@@ -1868,273 +1868,273 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "सा का प्रयोग एक स्त्रीलिंग व्यक्ति या वस्तु के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-259",
       question: "'तद्' शब्द का स्त्रीलिंग प्रथमा द्विवचन रूप क्या है?",
       options: ["ताः", "ताम्", "तयोः", "ते"],
       correctIndex: 3,
       explanation: "ते स्त्रीलिंग प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-260",
       question: "'तद्' शब्द का स्त्रीलिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["ताः", "तान्", "ताभिः", "तासाम्"],
       correctIndex: 0,
       explanation: "ताः स्त्रीलिंग प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-261",
       question: "'तद्' शब्द का स्त्रीलिंग द्वितीया एकवचन रूप क्या है?",
       options: ["सा", "तया", "ताम्", "तस्यै"],
       correctIndex: 2,
       explanation: "ताम् स्त्रीलिंग द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-262",
       question: "'तद्' शब्द का स्त्रीलिंग तृतीया एकवचन रूप क्या है?",
       options: ["तस्याः", "तया", "तस्यै", "तस्याम्"],
       correctIndex: 1,
       explanation: "तया स्त्रीलिंग तृतीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-263",
       question: "'तद्' शब्द का स्त्रीलिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["तया", "तस्याः", "तस्याम्", "तस्यै"],
       correctIndex: 3,
       explanation: "तस्यै का अर्थ उसके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-264",
       question: "'तद्' शब्द का स्त्रीलिंग षष्ठी एकवचन रूप क्या है?",
       options: ["तस्याः", "तया", "तस्यै", "तस्याम्"],
       correctIndex: 0,
       explanation: "तस्याः स्त्रीलिंग षष्ठी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-265",
       question: "'तद्' शब्द का स्त्रीलिंग षष्ठी बहुवचन रूप क्या है?",
       options: ["ताभिः", "ताभ्यः", "तासाम्", "तासु"],
       correctIndex: 2,
       explanation: "तासाम् स्त्रीलिंग षष्ठी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-266",
       question: "'तद्' शब्द का स्त्रीलिंग सप्तमी एकवचन रूप क्या है?",
       options: ["तस्याः", "तस्याम्", "तस्यै", "तया"],
       correctIndex: 1,
       explanation: "तस्याम् स्त्रीलिंग सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-267",
       question: "'तद्' शब्द का स्त्रीलिंग सप्तमी बहुवचन रूप क्या है?",
       options: ["तासाम्", "ताभिः", "ताभ्यः", "तासु"],
       correctIndex: 3,
       explanation: "तासु स्त्रीलिंग सप्तमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-268",
       question: "'तद्' शब्द का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["तत्", "सः", "सा", "तम्"],
       correctIndex: 0,
       explanation: "तत् नपुंसकलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-269",
       question: "'तद्' शब्द का नपुंसकलिंग प्रथमा द्विवचन रूप क्या है?",
       options: ["तौ", "तानि", "ते", "ताः"],
       correctIndex: 2,
       explanation: "ते नपुंसकलिंग प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-270",
       question: "'तद्' शब्द का नपुंसकलिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["तान्", "तानि", "ताः", "ते"],
       correctIndex: 1,
       explanation: "तानि नपुंसकलिंग प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-271",
       question: "'किम्' किस प्रकार का सर्वनाम है?",
       options: ["पुरुषवाचक", "संबंधवाचक", "निजवाचक", "प्रश्नवाचक"],
       correctIndex: 3,
       explanation: "किम् शब्द का प्रयोग प्रश्न पूछने के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-272",
       question: "'किम्' शब्द का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
       options: ["कः", "का", "किम्", "कम्"],
       correctIndex: 0,
       explanation: "कः का अर्थ कौन होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-273",
       question: "'किम्' शब्द का पुल्लिंग प्रथमा द्विवचन रूप क्या है?",
       options: ["के", "कान्", "कौ", "कयोः"],
       correctIndex: 2,
       explanation: "कौ का अर्थ कौन दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-274",
       question: "'किम्' शब्द का पुल्लिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["कान्", "के", "कैः", "केषाम्"],
       correctIndex: 1,
       explanation: "के का प्रयोग अनेक पुल्लिंग व्यक्तियों के विषय में प्रश्न पूछने के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-275",
       question: "'किम्' शब्द का पुल्लिंग द्वितीया एकवचन रूप क्या है?",
       options: ["कः", "केन", "कस्मै", "कम्"],
       correctIndex: 3,
       explanation: "कम् का अर्थ किसको होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-276",
       question: "'किम्' शब्द का पुल्लिंग तृतीया एकवचन रूप क्या है?",
       options: ["केन", "कस्य", "कस्मै", "कस्मिन्"],
       correctIndex: 0,
       explanation: "केन का अर्थ किसके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-277",
       question: "'किम्' शब्द का पुल्लिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["कस्य", "केन", "कस्मै", "कस्मात्"],
       correctIndex: 2,
       explanation: "कस्मै का अर्थ किसके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-278",
       question: "'किम्' शब्द का पुल्लिंग पंचमी एकवचन रूप क्या है?",
       options: ["कस्मै", "कस्मात्", "कस्य", "कस्मिन्"],
       correctIndex: 1,
       explanation: "कस्मात् का अर्थ किससे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-279",
       question: "'किम्' शब्द का पुल्लिंग षष्ठी एकवचन रूप क्या है?",
       options: ["केन", "कस्मै", "कस्मिन्", "कस्य"],
       correctIndex: 3,
       explanation: "कस्य का अर्थ किसका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-280",
       question: "'किम्' शब्द का पुल्लिंग सप्तमी एकवचन रूप क्या है?",
       options: ["कस्मिन्", "कस्य", "कस्मात्", "केन"],
       correctIndex: 0,
       explanation: "कस्मिन् का अर्थ किसमें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-281",
       question: "'किम्' शब्द का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["कः", "काम्", "का", "कया"],
       correctIndex: 2,
       explanation: "का स्त्रीलिंग प्रश्नवाचक सर्वनाम का प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-282",
       question: "'किम्' शब्द का स्त्रीलिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["कानि", "काः", "कान्", "के"],
       correctIndex: 1,
       explanation: "काः स्त्रीलिंग प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-283",
       question: "'किम्' शब्द का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["कः", "का", "कम्", "किम्"],
       correctIndex: 3,
       explanation: "किम् का अर्थ क्या होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-284",
       question: "'किम्' शब्द का नपुंसकलिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["कानि", "कान्", "काः", "के"],
       correctIndex: 0,
       explanation: "कानि नपुंसकलिंग प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-285",
       question: "'यद्' किस प्रकार का सर्वनाम है?",
       options: ["प्रश्नवाचक", "निजवाचक", "संबंधवाचक", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "यद् का प्रयोग संबंध प्रकट करने के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-286",
       question: "'यद्' शब्द का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
       options: ["यम्", "यः", "येन", "यस्य"],
       correctIndex: 1,
       explanation: "यः का अर्थ जो होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-287",
       question: "'यद्' शब्द का पुल्लिंग प्रथमा द्विवचन रूप क्या है?",
       options: ["ये", "यान्", "ययोः", "यौ"],
       correctIndex: 3,
       explanation: "यौ पुल्लिंग प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-288",
       question: "'यद्' शब्द का पुल्लिंग प्रथमा बहुवचन रूप क्या है?",
       options: ["ये", "यान्", "यैः", "येषाम्"],
       correctIndex: 0,
       explanation: "ये पुल्लिंग प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-289",
       question: "'यद्' शब्द का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["यः", "यत्", "या", "याम्"],
       correctIndex: 2,
       explanation: "या स्त्रीलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-290",
       question: "'यद्' शब्द का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["यः", "यत्", "या", "यम्"],
       correctIndex: 1,
       explanation: "यत् नपुंसकलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-291",
       question: "'इदम्' शब्द का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
       options: ["एषः", "सः", "अमौ", "अयम्"],
       correctIndex: 3,
       explanation: "अयम् का अर्थ यह होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-292",
       question: "'इदम्' शब्द का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["इयम्", "अयम्", "एषा", "सा"],
       correctIndex: 0,
       explanation: "इयम् का प्रयोग निकट की स्त्रीलिंग संज्ञा के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-293",
       question: "'इदम्' शब्द का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["अयम्", "इयम्", "इदम्", "तत्"],
       correctIndex: 2,
       explanation: "इदम् नपुंसकलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-294",
       question: "'एतद्' शब्द का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
       options: ["अयम्", "एषः", "सः", "यः"],
       correctIndex: 1,
       explanation: "एषः निकटवर्ती पुल्लिंग व्यक्ति या वस्तु का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-295",
       question: "'एतद्' शब्द का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["इयम्", "सा", "या", "एषा"],
       correctIndex: 3,
       explanation: "एषा एतद् शब्द का स्त्रीलिंग प्रथमा एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-296",
       question: "'अहम् विद्यालयं गच्छामि।' वाक्य में सर्वनाम कौन-सा है?",
       options: ["अहम्", "विद्यालयम्", "गच्छामि", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "अहम् उत्तम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-297",
       question: "'त्वम् पुस्तकं पठसि।' वाक्य में 'त्वम्' किस पुरुष का रूप है?",
       options: [
@@ -2146,7 +2146,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "त्वम् मध्यम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-298",
       question: "'_____ क्रीडामः।' रिक्त स्थान में उचित सर्वनाम चुनिए।",
       options: ["अहम्", "वयम्", "त्वम्", "सः"],
@@ -2154,7 +2154,7 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "क्रीडामः उत्तम पुरुष बहुवचन की क्रिया है, इसलिए वयम् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-299",
       question: "'_____ पठथः।' रिक्त स्थान में उचित सर्वनाम चुनिए।",
       options: ["यूयम्", "त्वम्", "आवाम्", "युवाम्"],
@@ -2162,7 +2162,7 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "पठथः मध्यम पुरुष द्विवचन की क्रिया है, इसलिए युवाम् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-300",
       question: "'_____ बालिका नृत्यति।' रिक्त स्थान में उचित सर्वनाम चुनिए।",
       options: ["सा", "सः", "तत्", "तानि"],
@@ -2170,35 +2170,35 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "बालिका स्त्रीलिंग एकवचन है, इसलिए सा सर्वनाम का प्रयोग उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-301",
       question: "संस्कृत भाषा में लिंग कितने प्रकार के होते हैं?",
       options: ["दो", "तीन", "चार", "पाँच"],
       correctIndex: 1,
       explanation: "संस्कृत में पुल्लिंग, स्त्रीलिंग और नपुंसकलिंग होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-302",
       question: "संस्कृत भाषा में वचन कितने प्रकार के होते हैं?",
       options: ["एक", "दो", "चार", "तीन"],
       correctIndex: 3,
       explanation: "संस्कृत में एकवचन, द्विवचन और बहुवचन होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-303",
       question: "एक व्यक्ति या वस्तु का बोध कराने वाला वचन कौन-सा है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "एकवचन से एक व्यक्ति या वस्तु का बोध होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-304",
       question: "दो व्यक्तियों या वस्तुओं का बोध कराने वाला वचन कौन-सा है?",
       options: ["एकवचन", "बहुवचन", "द्विवचन", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "द्विवचन का प्रयोग दो व्यक्तियों या वस्तुओं के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-305",
       question:
           "दो से अधिक व्यक्तियों या वस्तुओं के लिए किस वचन का प्रयोग होता है?",
@@ -2206,210 +2206,210 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "संस्कृत में तीन या उससे अधिक व्यक्तियों या वस्तुओं के लिए बहुवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-306",
       question: "'बालकः' शब्द किस लिंग का है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग", "पुल्लिंग"],
       correctIndex: 3,
       explanation: "बालकः पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-307",
       question: "'बालिका' शब्द किस लिंग का है?",
       options: ["स्त्रीलिंग", "पुल्लिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "बालिका स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-308",
       question: "'पुस्तकम्' शब्द किस लिंग का है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "पुस्तकम् नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-309",
       question: "'सूर्यः' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "पुल्लिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "संस्कृत में सूर्य शब्द पुल्लिंग है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-310",
       question: "'पृथ्वी' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "उभयलिंग", "स्त्रीलिंग"],
       correctIndex: 3,
       explanation: "पृथ्वी ईकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-311",
       question: "'जलम्' शब्द का लिंग क्या है?",
       options: ["नपुंसकलिंग", "पुल्लिंग", "स्त्रीलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "जलम् अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-312",
       question: "'चन्द्रः' शब्द किस लिंग का है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "पुल्लिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "चन्द्र शब्द संस्कृत में पुल्लिंग है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-313",
       question: "'रात्रिः' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "रात्रि इकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-314",
       question: "'वनम्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "उभयलिंग", "नपुंसकलिंग"],
       correctIndex: 3,
       explanation: "वनम् नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-315",
       question: "'वृक्षः' शब्द किस लिंग का है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "वृक्ष अकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-316",
       question: "'भूमिः' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "स्त्रीलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "भूमि इकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-317",
       question: "'पुष्पम्' शब्द किस लिंग का है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "स्त्रीलिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "पुष्पम् अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-318",
       question: "'अग्निः' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग", "पुल्लिंग"],
       correctIndex: 3,
       explanation: "अग्नि इकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-319",
       question: "'विद्या' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "पुल्लिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "विद्या आकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-320",
       question: "'ज्ञानम्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "ज्ञानम् अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-321",
       question: "'समुद्रः' शब्द किस लिंग का है?",
       options: ["स्त्रीलिंग", "पुल्लिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "समुद्र संस्कृत में पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-322",
       question: "'शान्तिः' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "उभयलिंग", "स्त्रीलिंग"],
       correctIndex: 3,
       explanation: "शान्ति इकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-323",
       question: "'गृहम्' शब्द किस लिंग का है?",
       options: ["नपुंसकलिंग", "पुल्लिंग", "स्त्रीलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "गृहम् अकारान्त नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-324",
       question: "'पर्वतः' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "पुल्लिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "पर्वत अकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-325",
       question: "'कथा' शब्द किस लिंग का है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "कथा आकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-326",
       question: "'धनम्' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "उभयलिंग", "नपुंसकलिंग"],
       correctIndex: 3,
       explanation: "धनम् नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-327",
       question: "'वायुः' शब्द किस लिंग का है?",
       options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "वायु उकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-328",
       question: "'शक्तिः' शब्द का लिंग क्या है?",
       options: ["पुल्लिंग", "नपुंसकलिंग", "स्त्रीलिंग", "उभयलिंग"],
       correctIndex: 2,
       explanation: "शक्ति इकारान्त स्त्रीलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-329",
       question: "'आकाशम्' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "पुल्लिंग", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "आकाशम् नपुंसकलिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-330",
       question: "'विद्यालयः' शब्द का लिंग क्या है?",
       options: ["स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग", "पुल्लिंग"],
       correctIndex: 3,
       explanation: "विद्यालय अकारान्त पुल्लिंग शब्द है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-331",
       question: "'शिक्षकः' का स्त्रीलिंग रूप क्या है?",
       options: ["शिक्षिका", "शिक्षकम्", "शिक्षकौ", "शिक्षकाः"],
       correctIndex: 0,
       explanation: "शिक्षकः का स्त्रीलिंग रूप शिक्षिका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-332",
       question: "'छात्रः' का स्त्रीलिंग रूप क्या है?",
       options: ["छात्रम्", "छात्रौ", "छात्रा", "छात्राणि"],
       correctIndex: 2,
       explanation: "छात्रः का स्त्रीलिंग रूप छात्रा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-333",
       question: "'पुत्रः' का स्त्रीलिंग रूप क्या है?",
       options: ["पुत्रम्", "पुत्री", "पुत्रौ", "पुत्राः"],
       correctIndex: 1,
       explanation: "पुत्रः का स्त्रीलिंग रूप पुत्री होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-334",
       question: "'देवः' का स्त्रीलिंग रूप क्या है?",
       options: ["देवम्", "देवौ", "देवाः", "देवी"],
       correctIndex: 3,
       explanation: "देवः का स्त्रीलिंग रूप देवी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-335",
       question: "'नर्तकः' का स्त्रीलिंग रूप क्या है?",
       options: ["नर्तकी", "नर्तकम्", "नर्तकौ", "नर्तकाः"],
@@ -2417,329 +2417,329 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "नृत्य करने वाली स्त्री के लिए नर्तकी शब्द प्रयुक्त होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-336",
       question: "'गायकः' का स्त्रीलिंग रूप क्या है?",
       options: ["गायका", "गायकम्", "गायिका", "गायकौ"],
       correctIndex: 2,
       explanation: "गायकः का स्त्रीलिंग रूप गायिका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-337",
       question: "'सेवकः' का स्त्रीलिंग रूप क्या है?",
       options: ["सेवकम्", "सेविका", "सेवकौ", "सेवकाः"],
       correctIndex: 1,
       explanation: "सेवकः का स्त्रीलिंग रूप सेविका है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-338",
       question: "'लेखकः' का स्त्रीलिंग रूप क्या है?",
       options: ["लेखकम्", "लेखकौ", "लेखकाः", "लेखिका"],
       correctIndex: 3,
       explanation: "लेखकः का स्त्रीलिंग रूप लेखिका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-339",
       question: "'अध्यापकः' का स्त्रीलिंग रूप क्या है?",
       options: ["अध्यापिका", "अध्यापकम्", "अध्यापकौ", "अध्यापकाः"],
       correctIndex: 0,
       explanation: "अध्यापकः का स्त्रीलिंग रूप अध्यापिका है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-340",
       question: "'नायकः' का स्त्रीलिंग रूप क्या है?",
       options: ["नायकम्", "नायकौ", "नायिका", "नायकाः"],
       correctIndex: 2,
       explanation: "नायकः का स्त्रीलिंग रूप नायिका होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-341",
       question: "'अभिनेता' का स्त्रीलिंग रूप क्या है?",
       options: ["अभिनेतारम्", "अभिनेत्री", "अभिनेतारौ", "अभिनेतारः"],
       correctIndex: 1,
       explanation: "अभिनय करने वाली स्त्री को अभिनेत्री कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-342",
       question: "'सिंहः' का स्त्रीलिंग रूप क्या है?",
       options: ["सिंहम्", "सिंहौ", "सिंहाः", "सिंही"],
       correctIndex: 3,
       explanation: "सिंहः का स्त्रीलिंग रूप सिंही होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-343",
       question: "'अश्वः' का स्त्रीलिंग रूप क्या है?",
       options: ["अश्वा", "अश्वम्", "अश्वौ", "अश्वाः"],
       correctIndex: 0,
       explanation: "अश्वा का अर्थ घोड़ी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-344",
       question: "'कुमारः' का स्त्रीलिंग रूप क्या है?",
       options: ["कुमारम्", "कुमारौ", "कुमारी", "कुमाराः"],
       correctIndex: 2,
       explanation: "कुमारः का स्त्रीलिंग रूप कुमारी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-345",
       question: "'ब्राह्मणः' का स्त्रीलिंग रूप क्या है?",
       options: ["ब्राह्मणम्", "ब्राह्मणी", "ब्राह्मणौ", "ब्राह्मणाः"],
       correctIndex: 1,
       explanation: "ब्राह्मणः का स्त्रीलिंग रूप ब्राह्मणी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-346",
       question: "'मयूरः' का स्त्रीलिंग रूप क्या है?",
       options: ["मयूरम्", "मयूरौ", "मयूराः", "मयूरी"],
       correctIndex: 3,
       explanation: "मयूरी का अर्थ मोरनी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-347",
       question: "'राजा' का स्त्रीलिंग रूप क्या है?",
       options: ["राज्ञी", "राजानम्", "राजानौ", "राजानः"],
       correctIndex: 0,
       explanation: "राज्ञी का अर्थ रानी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-348",
       question: "'दाता' का स्त्रीलिंग रूप क्या है?",
       options: ["दातारम्", "दातारौ", "दात्री", "दातारः"],
       correctIndex: 2,
       explanation: "दाता का स्त्रीलिंग रूप दात्री होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-349",
       question: "'विद्वान्' का स्त्रीलिंग रूप क्या है?",
       options: ["विद्वांसम्", "विदुषी", "विद्वांसौ", "विद्वांसः"],
       correctIndex: 1,
       explanation: "विद्वान् का स्त्रीलिंग रूप विदुषी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-350",
       question: "'सुन्दरः' विशेषण का स्त्रीलिंग रूप क्या है?",
       options: ["सुन्दरम्", "सुन्दरौ", "सुन्दराः", "सुन्दरी"],
       correctIndex: 3,
       explanation: "सुन्दरः का स्त्रीलिंग रूप सुन्दरी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-351",
       question: "'बालकौ' शब्द किस वचन में है?",
       options: ["द्विवचन", "एकवचन", "बहुवचन", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "बालकौ से दो बालकों का बोध होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-352",
       question: "'छात्राः पठन्ति।' वाक्य में 'छात्राः' किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "छात्राः अनेक छात्रों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-353",
       question: "'पुस्तके स्तः।' वाक्य में 'पुस्तके' किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "इस वाक्य में पुस्तके का अर्थ दो पुस्तकें है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-354",
       question: "'पुष्पाणि' शब्द किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "इनमें से कोई नहीं", "बहुवचन"],
       correctIndex: 3,
       explanation: "पुष्पाणि अनेक फूलों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-355",
       question: "'गजः' शब्द किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "गजः का अर्थ एक हाथी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-356",
       question: "'अश्वौ' शब्द किस वचन में है?",
       options: ["एकवचन", "बहुवचन", "द्विवचन", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "अश्वौ का अर्थ दो घोड़े होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-357",
       question: "'वृक्षाः' शब्द किस वचन में है?",
       options: ["एकवचन", "बहुवचन", "द्विवचन", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "वृक्षाः अनेक वृक्षों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-358",
       question: "'नद्यौ' शब्द किस वचन में है?",
       options: ["एकवचन", "बहुवचन", "इनमें से कोई नहीं", "द्विवचन"],
       correctIndex: 3,
       explanation: "नद्यौ का अर्थ दो नदियाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-359",
       question: "'गृहाणि' शब्द किस वचन में है?",
       options: ["बहुवचन", "एकवचन", "द्विवचन", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "गृहाणि का अर्थ अनेक घर होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-360",
       question: "'माता' शब्द किस वचन में है?",
       options: ["द्विवचन", "बहुवचन", "एकवचन", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "माता एक माता का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-361",
       question: "'गजः' का प्रथमा द्विवचन रूप क्या है?",
       options: ["गजाः", "गजौ", "गजान्", "गजैः"],
       correctIndex: 1,
       explanation: "गजौ दो हाथियों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-362",
       question: "'गजः' का प्रथमा बहुवचन रूप क्या है?",
       options: ["गजौ", "गजान्", "गजम्", "गजाः"],
       correctIndex: 3,
       explanation: "गजाः प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-363",
       question: "'बालिका' का प्रथमा द्विवचन रूप क्या है?",
       options: ["बालिके", "बालिकाः", "बालिकाम्", "बालिकया"],
       correctIndex: 0,
       explanation: "बालिके का अर्थ दो बालिकाएँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-364",
       question: "'बालिका' का प्रथमा बहुवचन रूप क्या है?",
       options: ["बालिके", "बालिकाम्", "बालिकाः", "बालिकाभिः"],
       correctIndex: 2,
       explanation: "बालिकाः अनेक बालिकाओं का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-365",
       question: "'पुस्तकम्' का प्रथमा द्विवचन रूप क्या है?",
       options: ["पुस्तकानि", "पुस्तके", "पुस्तकौ", "पुस्तकाः"],
       correctIndex: 1,
       explanation: "पुस्तके प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-366",
       question: "'पुष्पम्' का प्रथमा बहुवचन रूप क्या है?",
       options: ["पुष्पौ", "पुष्पाः", "पुष्पान्", "पुष्पाणि"],
       correctIndex: 3,
       explanation: "पुष्पाणि अनेक फूलों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-367",
       question: "'अश्वः' का प्रथमा बहुवचन रूप क्या है?",
       options: ["अश्वाः", "अश्वौ", "अश्वान्", "अश्वैः"],
       correctIndex: 0,
       explanation: "अश्वाः प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-368",
       question: "'वृक्षः' का प्रथमा द्विवचन रूप क्या है?",
       options: ["वृक्षाः", "वृक्षान्", "वृक्षौ", "वृक्षैः"],
       correctIndex: 2,
       explanation: "वृक्षौ का अर्थ दो वृक्ष होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-369",
       question: "'कथा' का प्रथमा बहुवचन रूप क्या है?",
       options: ["कथे", "कथाः", "कथाम्", "कथया"],
       correctIndex: 1,
       explanation: "कथाः अनेक कथाओं का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-370",
       question: "'विद्या' का प्रथमा द्विवचन रूप क्या है?",
       options: ["विद्याः", "विद्याम्", "विद्यया", "विद्ये"],
       correctIndex: 3,
       explanation: "विद्ये प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-371",
       question: "'वनम्' का प्रथमा बहुवचन रूप क्या है?",
       options: ["वनानि", "वनाः", "वनौ", "वनान्"],
       correctIndex: 0,
       explanation: "वनानि अनेक वनों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-372",
       question: "'गृहम्' का प्रथमा द्विवचन रूप क्या है?",
       options: ["गृहाणि", "गृहौ", "गृहे", "गृहाः"],
       correctIndex: 2,
       explanation: "गृहे प्रथमा द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-373",
       question: "'मुनिः' का प्रथमा द्विवचन रूप क्या है?",
       options: ["मुनयः", "मुनी", "मुनीन्", "मुनिभिः"],
       correctIndex: 1,
       explanation: "मुनी दो मुनियों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-374",
       question: "'कविः' का प्रथमा बहुवचन रूप क्या है?",
       options: ["कवी", "कवीन्", "कविभिः", "कवयः"],
       correctIndex: 3,
       explanation: "कवयः अनेक कवियों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-375",
       question: "'साधुः' का प्रथमा द्विवचन रूप क्या है?",
       options: ["साधू", "साधवः", "साधून्", "साधुभिः"],
       correctIndex: 0,
       explanation: "साधू का अर्थ दो साधु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-376",
       question: "'साधुः' का प्रथमा बहुवचन रूप क्या है?",
       options: ["साधू", "साधून्", "साधवः", "साधुभिः"],
       correctIndex: 2,
       explanation: "साधवः प्रथमा बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-377",
       question: "'देवी' का प्रथमा द्विवचन रूप क्या है?",
       options: ["देव्यः", "देव्यौ", "देवीम्", "देवीभिः"],
       correctIndex: 1,
       explanation: "देव्यौ का अर्थ दो देवियाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-378",
       question: "'देवी' का प्रथमा बहुवचन रूप क्या है?",
       options: ["देव्यौ", "देवीः", "देवीम्", "देव्यः"],
       correctIndex: 3,
       explanation: "देव्यः अनेक देवियों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-379",
       question: "'पिता' का प्रथमा बहुवचन रूप क्या है?",
       options: ["पितरः", "पितरौ", "पितरम्", "पितृभिः"],
       correctIndex: 0,
       explanation: "पितरः पितृ शब्द का प्रथमा बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-380",
       question: "'माता' का प्रथमा द्विवचन रूप क्या है?",
       options: ["मातरः", "मातरम्", "मातरौ", "मातृभिः"],
       correctIndex: 2,
       explanation: "मातरौ का अर्थ दो माताएँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-381",
       question: "'बालकः पठति।' का द्विवचन रूप क्या होगा?",
       options: ["बालकाः पठन्ति।", "बालकौ पठतः।", "बालकौ पठति।", "बालकः पठतः।"],
       correctIndex: 1,
       explanation: "द्विवचन कर्ता बालकौ के साथ पठतः क्रिया का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-382",
       question: "'बालिका नृत्यति।' का बहुवचन रूप क्या होगा?",
       options: [
@@ -2751,14 +2751,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "बहुवचन कर्ता बालिकाः के साथ नृत्यन्ति क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-383",
       question: "'गजौ चलतः।' का एकवचन रूप क्या होगा?",
       options: ["गजः चलति।", "गजाः चलन्ति।", "गजः चलतः।", "गजौ चलति।"],
       correctIndex: 0,
       explanation: "एकवचन में कर्ता गजः और क्रिया चलति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-384",
       question: "'छात्राः लिखन्ति।' का द्विवचन रूप क्या होगा?",
       options: [
@@ -2770,7 +2770,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "दो छात्रों के लिए छात्रौ लिखतः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-385",
       question: "'अश्वः धावति।' का बहुवचन रूप क्या होगा?",
       options: [
@@ -2782,7 +2782,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "बहुवचन कर्ता अश्वाः के साथ धावन्ति क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-386",
       question: "'पुष्पम् विकसति।' का द्विवचन रूप क्या होगा?",
       options: [
@@ -2794,14 +2794,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "दो फूलों के खिलने का बोध पुष्पे विकसतः से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-387",
       question: "'नदी वहति।' का बहुवचन रूप क्या होगा?",
       options: ["नद्यः वहन्ति।", "नद्यौ वहतः।", "नद्यः वहति।", "नदी वहन्ति।"],
       correctIndex: 0,
       explanation: "बहुवचन में नद्यः के साथ वहन्ति क्रिया का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-388",
       question: "'पक्षिणः उड्डयन्ते।' का एकवचन रूप क्या होगा?",
       options: [
@@ -2813,7 +2813,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "एक पक्षी के लिए पक्षी उड्डयते का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-389",
       question: "'शिक्षकः पाठयति।' का द्विवचन रूप क्या होगा?",
       options: [
@@ -2825,14 +2825,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "दो शिक्षकों के लिए शिक्षकौ पाठयतः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-390",
       question: "'फलम् पतति।' का बहुवचन रूप क्या होगा?",
       options: ["फले पततः।", "फलानि पतति।", "फलम् पतन्ति।", "फलानि पतन्ति।"],
       correctIndex: 3,
       explanation: "बहुवचन कर्ता फलानि के साथ पतन्ति क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-391",
       question: "'सुन्दरः बालकः' का स्त्रीलिंग रूप क्या होगा?",
       options: [
@@ -2844,7 +2844,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "विशेषण और विशेष्य का लिंग समान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-392",
       question: "'नूतनः छात्रः' का स्त्रीलिंग रूप क्या होगा?",
       options: [
@@ -2856,7 +2856,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "स्त्रीलिंग छात्रा के साथ नूतना विशेषण का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-393",
       question: "'विशालम् गृहम्' का प्रथमा बहुवचन रूप क्या होगा?",
       options: [
@@ -2868,7 +2868,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "नपुंसकलिंग बहुवचन गृहाणि के साथ विशालानि विशेषण उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-394",
       question: "'श्वेतः अश्वः' का प्रथमा द्विवचन रूप क्या होगा?",
       options: [
@@ -2880,14 +2880,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "विशेषण और विशेष्य दोनों द्विवचन में होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-395",
       question: "'मधुरम् फलम्' का प्रथमा बहुवचन रूप क्या होगा?",
       options: ["मधुराणि फलानि", "मधुराः फलानि", "मधुरम् फलानि", "मधुरौ फलानि"],
       correctIndex: 0,
       explanation: "नपुंसकलिंग बहुवचन में मधुराणि फलानि उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-396",
       question: "निम्नलिखित में से कौन-सा समूह केवल पुल्लिंग शब्दों का है?",
       options: [
@@ -2899,7 +2899,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "सूर्य, वृक्ष और गज तीनों पुल्लिंग शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-397",
       question: "निम्नलिखित में से कौन-सा समूह केवल स्त्रीलिंग शब्दों का है?",
       options: [
@@ -2911,7 +2911,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 1,
       explanation: "विद्या, कथा और पृथ्वी तीनों स्त्रीलिंग शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-398",
       question: "निम्नलिखित में से कौन-सा समूह केवल नपुंसकलिंग शब्दों का है?",
       options: [
@@ -2923,7 +2923,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "जल, वन और पुष्प तीनों नपुंसकलिंग शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-399",
       question: "निम्नलिखित में से कौन-सा समूह केवल द्विवचन रूपों का है?",
       options: [
@@ -2935,7 +2935,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "बालकौ, गजौ और अश्वौ तीनों द्विवचन रूप हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-400",
       question:
           "संस्कृत में विशेषण और विशेष्य के बीच किनका समान होना आवश्यक है?",
@@ -2948,7 +2948,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "संस्कृत में सामान्यतः विकारी विशेषण अपने विशेष्य के लिंग, वचन और विभक्ति के अनुसार प्रयुक्त होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-401",
       question: "संख्या का बोध कराने वाले शब्द क्या कहलाते हैं?",
       options: [
@@ -2960,42 +2960,42 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "जिन शब्दों से संख्या का बोध होता है, उन्हें संख्यावाचक शब्द कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-402",
       question: "संस्कृत में 'एक' संख्या का नपुंसकलिंग रूप क्या है?",
       options: ["एका", "एकम्", "एकः", "एकौ"],
       correctIndex: 1,
       explanation: "एकम् नपुंसकलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-403",
       question: "'एक' का पुल्लिंग प्रथमा रूप क्या है?",
       options: ["एका", "एकम्", "एकानि", "एकः"],
       correctIndex: 3,
       explanation: "एकः का प्रयोग पुल्लिंग संज्ञा के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-404",
       question: "'एक' का स्त्रीलिंग प्रथमा रूप क्या है?",
       options: ["एका", "एकः", "एकम्", "एकौ"],
       correctIndex: 0,
       explanation: "एका का प्रयोग स्त्रीलिंग संज्ञा के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-405",
       question: "'दो' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["द्वे", "त्रयः", "द्वौ", "चत्वारः"],
       correctIndex: 2,
       explanation: "द्वौ संख्या दो का पुल्लिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-406",
       question: "'दो' का संस्कृत स्त्रीलिंग रूप क्या है?",
       options: ["द्वौ", "द्वे", "तिस्रः", "चतस्रः"],
       correctIndex: 1,
       explanation: "द्वे संख्या दो का स्त्रीलिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-407",
       question: "'दो' का संस्कृत नपुंसकलिंग रूप क्या है?",
       options: ["द्वौ", "त्रीणि", "चत्वारि", "द्वे"],
@@ -3003,238 +3003,238 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "द्वे स्त्रीलिंग और नपुंसकलिंग दोनों का प्रथमा द्विवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-408",
       question: "'तीन' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["त्रयः", "तिस्रः", "त्रीणि", "त्रिभिः"],
       correctIndex: 0,
       explanation: "त्रयः संख्या तीन का पुल्लिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-409",
       question: "'तीन' का संस्कृत स्त्रीलिंग रूप क्या है?",
       options: ["त्रयः", "त्रीणि", "तिस्रः", "त्रिभिः"],
       correctIndex: 2,
       explanation: "तिस्रः संख्या तीन का स्त्रीलिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-410",
       question: "'तीन' का संस्कृत नपुंसकलिंग रूप क्या है?",
       options: ["त्रयः", "त्रीणि", "तिस्रः", "त्रयाणाम्"],
       correctIndex: 1,
       explanation: "त्रीणि संख्या तीन का नपुंसकलिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-411",
       question: "'चार' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["चतस्रः", "चत्वारि", "चतुर्भिः", "चत्वारः"],
       correctIndex: 3,
       explanation: "चत्वारः संख्या चार का पुल्लिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-412",
       question: "'चार' का संस्कृत स्त्रीलिंग रूप क्या है?",
       options: ["चतस्रः", "चत्वारः", "चत्वारि", "चतुर्णाम्"],
       correctIndex: 0,
       explanation: "चतस्रः संख्या चार का स्त्रीलिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-413",
       question: "'चार' का संस्कृत नपुंसकलिंग रूप क्या है?",
       options: ["चत्वारः", "चतस्रः", "चत्वारि", "चतुर्षु"],
       correctIndex: 2,
       explanation: "चत्वारि संख्या चार का नपुंसकलिंग प्रथमा रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-414",
       question: "संस्कृत में पाँच को क्या कहते हैं?",
       options: ["षट्", "पञ्च", "सप्त", "अष्ट"],
       correctIndex: 1,
       explanation: "पञ्च का अर्थ पाँच होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-415",
       question: "संस्कृत में छह को क्या कहते हैं?",
       options: ["पञ्च", "सप्त", "नव", "षट्"],
       correctIndex: 3,
       explanation: "षट् का अर्थ छह होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-416",
       question: "संस्कृत में सात को क्या कहते हैं?",
       options: ["सप्त", "षट्", "अष्ट", "दश"],
       correctIndex: 0,
       explanation: "सप्त संख्या सात का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-417",
       question: "संस्कृत में आठ को क्या कहते हैं?",
       options: ["सप्त", "नव", "अष्ट", "दश"],
       correctIndex: 2,
       explanation: "अष्ट का अर्थ आठ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-418",
       question: "संस्कृत में नौ को क्या कहते हैं?",
       options: ["अष्ट", "नव", "दश", "सप्त"],
       correctIndex: 1,
       explanation: "नव संख्या नौ का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-419",
       question: "संस्कृत में दस को क्या कहते हैं?",
       options: ["नव", "अष्ट", "एकादश", "दश"],
       correctIndex: 3,
       explanation: "दश का अर्थ दस होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-420",
       question: "'एकादश' का अर्थ क्या है?",
       options: ["ग्यारह", "बारह", "तेरह", "चौदह"],
       correctIndex: 0,
       explanation: "एकादश संख्या 11 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-421",
       question: "'द्वादश' का अर्थ क्या है?",
       options: ["दस", "ग्यारह", "बारह", "तेरह"],
       correctIndex: 2,
       explanation: "द्वादश का अर्थ 12 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-422",
       question: "संस्कृत में तेरह को क्या कहते हैं?",
       options: ["द्वादश", "त्रयोदश", "चतुर्दश", "पञ्चदश"],
       correctIndex: 1,
       explanation: "त्रयोदश संख्या 13 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-423",
       question: "संस्कृत में चौदह को क्या कहते हैं?",
       options: ["त्रयोदश", "पञ्चदश", "षोडश", "चतुर्दश"],
       correctIndex: 3,
       explanation: "चतुर्दश का अर्थ 14 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-424",
       question: "'पञ्चदश' का अर्थ क्या है?",
       options: ["पन्द्रह", "सोलह", "सत्रह", "अठारह"],
       correctIndex: 0,
       explanation: "पञ्चदश संख्या 15 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-425",
       question: "संस्कृत में सोलह को क्या कहते हैं?",
       options: ["पञ्चदश", "सप्तदश", "षोडश", "अष्टादश"],
       correctIndex: 2,
       explanation: "षोडश का अर्थ 16 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-426",
       question: "'सप्तदश' का अर्थ क्या है?",
       options: ["सोलह", "सत्रह", "अठारह", "उन्नीस"],
       correctIndex: 1,
       explanation: "सप्तदश संख्या 17 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-427",
       question: "संस्कृत में अठारह को क्या कहते हैं?",
       options: ["सप्तदश", "षोडश", "विंशतिः", "अष्टादश"],
       correctIndex: 3,
       explanation: "अष्टादश का अर्थ 18 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-428",
       question: "'एकोनविंशतिः' का अर्थ क्या है?",
       options: ["उन्नीस", "बीस", "इक्कीस", "अठारह"],
       correctIndex: 0,
       explanation: "एकोनविंशतिः का अर्थ बीस से एक कम अर्थात् 19 है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-429",
       question: "संस्कृत में बीस को क्या कहते हैं?",
       options: ["त्रिंशत्", "दश", "विंशतिः", "शतम्"],
       correctIndex: 2,
       explanation: "विंशतिः संख्या 20 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-430",
       question: "'एकविंशतिः' का अर्थ क्या है?",
       options: ["बीस", "इक्कीस", "बाईस", "तेईस"],
       correctIndex: 1,
       explanation: "एकविंशतिः का अर्थ 21 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-431",
       question: "संस्कृत में बाईस को क्या कहते हैं?",
       options: ["एकविंशतिः", "त्रयोविंशतिः", "चतुर्विंशतिः", "द्वाविंशतिः"],
       correctIndex: 3,
       explanation: "द्वाविंशतिः संख्या 22 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-432",
       question: "'त्रयोविंशतिः' का अर्थ क्या है?",
       options: ["तेईस", "चौबीस", "पच्चीस", "छब्बीस"],
       correctIndex: 0,
       explanation: "त्रयोविंशतिः का अर्थ 23 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-433",
       question: "संस्कृत में चौबीस को क्या कहते हैं?",
       options: ["त्रयोविंशतिः", "पञ्चविंशतिः", "चतुर्विंशतिः", "षड्विंशतिः"],
       correctIndex: 2,
       explanation: "चतुर्विंशतिः संख्या 24 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-434",
       question: "'पञ्चविंशतिः' का अर्थ क्या है?",
       options: ["चौबीस", "पच्चीस", "छब्बीस", "सत्ताईस"],
       correctIndex: 1,
       explanation: "पञ्चविंशतिः का अर्थ 25 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-435",
       question: "संस्कृत में छब्बीस को क्या कहते हैं?",
       options: ["पञ्चविंशतिः", "सप्तविंशतिः", "अष्टाविंशतिः", "षड्विंशतिः"],
       correctIndex: 3,
       explanation: "षड्विंशतिः संख्या 26 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-436",
       question: "'सप्तविंशतिः' का अर्थ क्या है?",
       options: ["सत्ताईस", "अट्ठाईस", "उनतीस", "तीस"],
       correctIndex: 0,
       explanation: "सप्तविंशतिः का अर्थ 27 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-437",
       question: "संस्कृत में अट्ठाईस को क्या कहते हैं?",
       options: ["सप्तविंशतिः", "एकोनत्रिंशत्", "अष्टाविंशतिः", "त्रिंशत्"],
       correctIndex: 2,
       explanation: "अष्टाविंशतिः संख्या 28 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-438",
       question: "'एकोनत्रिंशत्' का अर्थ क्या है?",
       options: ["अट्ठाईस", "उनतीस", "तीस", "इकतीस"],
       correctIndex: 1,
       explanation: "एकोनत्रिंशत् का अर्थ तीस से एक कम अर्थात् 29 है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-439",
       question: "संस्कृत में तीस को क्या कहते हैं?",
       options: ["विंशतिः", "चत्वारिंशत्", "पञ्चाशत्", "त्रिंशत्"],
       correctIndex: 3,
       explanation: "त्रिंशत् संख्या 30 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-440",
       question: "'एकत्रिंशत्' का अर्थ क्या है?",
       options: ["इकतीस", "बत्तीस", "तैंतीस", "चौंतीस"],
       correctIndex: 0,
       explanation: "एकत्रिंशत् का अर्थ 31 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-441",
       question: "संस्कृत में बत्तीस को क्या कहते हैं?",
       options: [
@@ -3246,14 +3246,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "द्वात्रिंशत् संख्या 32 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-442",
       question: "'त्रयस्त्रिंशत्' का अर्थ क्या है?",
       options: ["बत्तीस", "तैंतीस", "चौंतीस", "पैंतीस"],
       correctIndex: 1,
       explanation: "त्रयस्त्रिंशत् का अर्थ 33 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-443",
       question: "संस्कृत में चौंतीस को क्या कहते हैं?",
       options: [
@@ -3265,28 +3265,28 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "चतुस्त्रिंशत् संख्या 34 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-444",
       question: "'पञ्चत्रिंशत्' का अर्थ क्या है?",
       options: ["पैंतीस", "छत्तीस", "सैंतीस", "अड़तीस"],
       correctIndex: 0,
       explanation: "पञ्चत्रिंशत् का अर्थ 35 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-445",
       question: "संस्कृत में छत्तीस को क्या कहते हैं?",
       options: ["पञ्चत्रिंशत्", "सप्तत्रिंशत्", "षट्त्रिंशत्", "अष्टात्रिंशत्"],
       correctIndex: 2,
       explanation: "षट्त्रिंशत् संख्या 36 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-446",
       question: "'सप्तत्रिंशत्' का अर्थ क्या है?",
       options: ["छत्तीस", "सैंतीस", "अड़तीस", "उनतालीस"],
       correctIndex: 1,
       explanation: "सप्तत्रिंशत् का अर्थ 37 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-447",
       question: "संस्कृत में अड़तीस को क्या कहते हैं?",
       options: [
@@ -3298,28 +3298,28 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "अष्टात्रिंशत् संख्या 38 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-448",
       question: "'एकोनचत्वारिंशत्' का अर्थ क्या है?",
       options: ["उनतालीस", "चालीस", "इकतालीस", "बयालीस"],
       correctIndex: 0,
       explanation: "एकोनचत्वारिंशत् का अर्थ चालीस से एक कम अर्थात् 39 है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-449",
       question: "संस्कृत में चालीस को क्या कहते हैं?",
       options: ["त्रिंशत्", "पञ्चाशत्", "चत्वारिंशत्", "षष्टिः"],
       correctIndex: 2,
       explanation: "चत्वारिंशत् संख्या 40 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-450",
       question: "'एकचत्वारिंशत्' का अर्थ क्या है?",
       options: ["चालीस", "इकतालीस", "बयालीस", "तैंतालीस"],
       correctIndex: 1,
       explanation: "एकचत्वारिंशत् का अर्थ 41 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-451",
       question: "संस्कृत में बयालीस को क्या कहते हैं?",
       options: [
@@ -3331,14 +3331,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "द्विचत्वारिंशत् संख्या 42 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-452",
       question: "'त्रिचत्वारिंशत्' का अर्थ क्या है?",
       options: ["तैंतालीस", "चवालीस", "पैंतालीस", "छियालीस"],
       correctIndex: 0,
       explanation: "त्रिचत्वारिंशत् का अर्थ 43 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-453",
       question: "संस्कृत में चवालीस को क्या कहते हैं?",
       options: [
@@ -3350,14 +3350,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "चतुश्चत्वारिंशत् संख्या 44 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-454",
       question: "'पञ्चचत्वारिंशत्' का अर्थ क्या है?",
       options: ["चवालीस", "पैंतालीस", "छियालीस", "सैंतालीस"],
       correctIndex: 1,
       explanation: "पञ्चचत्वारिंशत् का अर्थ 45 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-455",
       question: "संस्कृत में छियालीस को क्या कहते हैं?",
       options: [
@@ -3369,14 +3369,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "षट्चत्वारिंशत् संख्या 46 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-456",
       question: "'सप्तचत्वारिंशत्' का अर्थ क्या है?",
       options: ["सैंतालीस", "अड़तालीस", "उनचास", "पचास"],
       correctIndex: 0,
       explanation: "सप्तचत्वारिंशत् का अर्थ 47 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-457",
       question: "संस्कृत में अड़तालीस को क्या कहते हैं?",
       options: [
@@ -3388,238 +3388,238 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "अष्टाचत्वारिंशत् संख्या 48 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-458",
       question: "'एकोनपञ्चाशत्' का अर्थ क्या है?",
       options: ["अड़तालीस", "उनचास", "पचास", "इक्यावन"],
       correctIndex: 1,
       explanation: "एकोनपञ्चाशत् का अर्थ पचास से एक कम अर्थात् 49 है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-459",
       question: "संस्कृत में पचास को क्या कहते हैं?",
       options: ["चत्वारिंशत्", "षष्टिः", "सप्ततिः", "पञ्चाशत्"],
       correctIndex: 3,
       explanation: "पञ्चाशत् संख्या 50 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-460",
       question: "'एकपञ्चाशत्' का अर्थ क्या है?",
       options: ["इक्यावन", "बावन", "तिरपन", "चौवन"],
       correctIndex: 0,
       explanation: "एकपञ्चाशत् का अर्थ 51 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-461",
       question: "संस्कृत में बावन को क्या कहते हैं?",
       options: ["एकपञ्चाशत्", "त्रिपञ्चाशत्", "द्विपञ्चाशत्", "चतुःपञ्चाशत्"],
       correctIndex: 2,
       explanation: "द्विपञ्चाशत् संख्या 52 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-462",
       question: "'त्रिपञ्चाशत्' का अर्थ क्या है?",
       options: ["बावन", "तिरपन", "चौवन", "पचपन"],
       correctIndex: 1,
       explanation: "त्रिपञ्चाशत् का अर्थ 53 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-463",
       question: "संस्कृत में चौवन को क्या कहते हैं?",
       options: ["त्रिपञ्चाशत्", "पञ्चपञ्चाशत्", "षट्पञ्चाशत्", "चतुःपञ्चाशत्"],
       correctIndex: 3,
       explanation: "चतुःपञ्चाशत् संख्या 54 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-464",
       question: "'पञ्चपञ्चाशत्' का अर्थ क्या है?",
       options: ["पचपन", "छप्पन", "सत्तावन", "अट्ठावन"],
       correctIndex: 0,
       explanation: "पञ्चपञ्चाशत् का अर्थ 55 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-465",
       question: "संस्कृत में छप्पन को क्या कहते हैं?",
       options: ["पञ्चपञ्चाशत्", "सप्तपञ्चाशत्", "षट्पञ्चाशत्", "अष्टापञ्चाशत्"],
       correctIndex: 2,
       explanation: "षट्पञ्चाशत् संख्या 56 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-466",
       question: "'सप्तपञ्चाशत्' का अर्थ क्या है?",
       options: ["छप्पन", "सत्तावन", "अट्ठावन", "उनसठ"],
       correctIndex: 1,
       explanation: "सप्तपञ्चाशत् का अर्थ 57 होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-467",
       question: "संस्कृत में अट्ठावन को क्या कहते हैं?",
       options: ["सप्तपञ्चाशत्", "एकोनषष्टिः", "षष्टिः", "अष्टापञ्चाशत्"],
       correctIndex: 3,
       explanation: "अष्टापञ्चाशत् संख्या 58 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-468",
       question: "'एकोनषष्टिः' का अर्थ क्या है?",
       options: ["उनसठ", "साठ", "इकसठ", "बासठ"],
       correctIndex: 0,
       explanation: "एकोनषष्टिः का अर्थ साठ से एक कम अर्थात् 59 है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-469",
       question: "संस्कृत में साठ को क्या कहते हैं?",
       options: ["पञ्चाशत्", "सप्ततिः", "षष्टिः", "अशीतिः"],
       correctIndex: 2,
       explanation: "षष्टिः संख्या 60 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-470",
       question: "संस्कृत में सत्तर को क्या कहते हैं?",
       options: ["षष्टिः", "सप्ततिः", "अशीतिः", "नवतिः"],
       correctIndex: 1,
       explanation: "सप्ततिः संख्या 70 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-471",
       question: "संस्कृत में अस्सी को क्या कहते हैं?",
       options: ["सप्ततिः", "नवतिः", "शतम्", "अशीतिः"],
       correctIndex: 3,
       explanation: "अशीतिः संख्या 80 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-472",
       question: "संस्कृत में नब्बे को क्या कहते हैं?",
       options: ["नवतिः", "अशीतिः", "सप्ततिः", "शतम्"],
       correctIndex: 0,
       explanation: "नवतिः संख्या 90 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-473",
       question: "संस्कृत में सौ को क्या कहते हैं?",
       options: ["दश", "सहस्रम्", "शतम्", "नवतिः"],
       correctIndex: 2,
       explanation: "शतम् संख्या 100 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-474",
       question: "'सहस्रम्' का अर्थ क्या है?",
       options: ["सौ", "एक हजार", "दस हजार", "एक लाख"],
       correctIndex: 1,
       explanation: "सहस्रम् संख्या 1000 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-475",
       question: "संस्कृत में दस हजार को क्या कहते हैं?",
       options: ["शतम्", "सहस्रम्", "लक्षम्", "अयुतम्"],
       correctIndex: 3,
       explanation: "अयुतम् का अर्थ दस हजार होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-476",
       question: "'लक्षम्' का अर्थ क्या है?",
       options: ["एक लाख", "एक हजार", "दस हजार", "एक करोड़"],
       correctIndex: 0,
       explanation: "लक्षम् संख्या 100000 का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-477",
       question: "संस्कृत में एक करोड़ को क्या कहते हैं?",
       options: ["लक्षम्", "अयुतम्", "कोटिः", "सहस्रम्"],
       correctIndex: 2,
       explanation: "कोटिः का अर्थ एक करोड़ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-478",
       question: "'पहला' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["द्वितीयः", "प्रथमः", "तृतीयः", "चतुर्थः"],
       correctIndex: 1,
       explanation: "प्रथमः क्रमवाचक संख्या का पुल्लिंग रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-479",
       question: "'दूसरा' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["प्रथमः", "तृतीयः", "चतुर्थः", "द्वितीयः"],
       correctIndex: 3,
       explanation: "द्वितीयः का अर्थ दूसरा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-480",
       question: "'तीसरा' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["तृतीयः", "द्वितीयः", "चतुर्थः", "पञ्चमः"],
       correctIndex: 0,
       explanation: "तृतीयः का अर्थ तीसरा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-481",
       question: "'चौथा' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["तृतीयः", "पञ्चमः", "चतुर्थः", "षष्ठः"],
       correctIndex: 2,
       explanation: "चतुर्थः का अर्थ चौथा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-482",
       question: "'पाँचवाँ' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["चतुर्थः", "पञ्चमः", "षष्ठः", "सप्तमः"],
       correctIndex: 1,
       explanation: "पञ्चमः का अर्थ पाँचवाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-483",
       question: "'छठा' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["पञ्चमः", "सप्तमः", "अष्टमः", "षष्ठः"],
       correctIndex: 3,
       explanation: "षष्ठः का अर्थ छठा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-484",
       question: "'सातवाँ' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["सप्तमः", "षष्ठः", "अष्टमः", "नवमः"],
       correctIndex: 0,
       explanation: "सप्तमः का अर्थ सातवाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-485",
       question: "'आठवाँ' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["सप्तमः", "नवमः", "अष्टमः", "दशमः"],
       correctIndex: 2,
       explanation: "अष्टमः का अर्थ आठवाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-486",
       question: "'नौवाँ' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["अष्टमः", "नवमः", "दशमः", "सप्तमः"],
       correctIndex: 1,
       explanation: "नवमः का अर्थ नौवाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-487",
       question: "'दसवाँ' का संस्कृत पुल्लिंग रूप क्या है?",
       options: ["नवमः", "अष्टमः", "एकादशः", "दशमः"],
       correctIndex: 3,
       explanation: "दशमः का अर्थ दसवाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-488",
       question: "'प्रथमः' का स्त्रीलिंग रूप क्या है?",
       options: ["प्रथमा", "प्रथमम्", "प्रथमौ", "प्रथमाः"],
       correctIndex: 0,
       explanation: "प्रथमा का अर्थ पहली होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-489",
       question: "'द्वितीयः' का स्त्रीलिंग रूप क्या है?",
       options: ["द्वितीयम्", "द्वितीयौ", "द्वितीया", "द्वितीयाः"],
       correctIndex: 2,
       explanation: "द्वितीया का अर्थ दूसरी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-490",
       question: "'तृतीयः' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
       options: ["तृतीया", "तृतीयम्", "तृतीयौ", "तृतीयाः"],
       correctIndex: 1,
       explanation: "तृतीयम् नपुंसकलिंग एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-491",
       question:
           "'_____ बालकः पठति।' रिक्त स्थान में संख्या एक का उचित रूप चुनिए।",
@@ -3627,7 +3627,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "बालकः पुल्लिंग एकवचन है, इसलिए एकः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-492",
       question:
           "'_____ बालिके नृत्यतः।' रिक्त स्थान में उचित संख्यावाचक शब्द चुनिए।",
@@ -3635,7 +3635,7 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 0,
       explanation: "बालिके स्त्रीलिंग द्विवचन है, इसलिए द्वे का प्रयोग होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-493",
       question:
           "'_____ फलानि सन्ति।' रिक्त स्थान में संख्या तीन का उचित रूप चुनिए।",
@@ -3643,14 +3643,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 2,
       explanation: "फलानि नपुंसकलिंग बहुवचन है, इसलिए त्रीणि उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-494",
       question: "'_____ छात्राः पठन्ति।' रिक्त स्थान में संख्या चार का उचित रूप चुनिए।",
       options: ["चतस्रः", "चत्वारः", "चत्वारि", "द्वौ"],
       correctIndex: 1,
       explanation: "छात्राः पुल्लिंग बहुवचन है, इसलिए चत्वारः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-495",
       question:
           "'_____ नद्यः वहन्ति।' रिक्त स्थान में संख्या तीन का उचित रूप चुनिए।",
@@ -3658,14 +3658,14 @@ class Class10SanskritGrammarCh04 {
       correctIndex: 3,
       explanation: "नद्यः स्त्रीलिंग बहुवचन है, इसलिए तिस्रः का प्रयोग होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-496",
       question: "'_____ पुस्तकानि सन्ति।' रिक्त स्थान में संख्या चार का उचित रूप चुनिए।",
       options: ["चत्वारि", "चत्वारः", "चतस्रः", "चतुर्भिः"],
       correctIndex: 0,
       explanation: "पुस्तकानि नपुंसकलिंग बहुवचन है, इसलिए चत्वारि उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-497",
       question: "निम्नलिखित में से कौन-सा क्रमवाचक संख्यावाचक शब्द है?",
       options: ["पञ्च", "सप्त", "पञ्चमः", "दश"],
@@ -3673,14 +3673,14 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "पञ्चमः संख्या के क्रम अर्थात् पाँचवें स्थान का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-498",
       question: "निम्नलिखित में से कौन-सा निश्चित संख्या का बोध कराता है?",
       options: ["बहवः", "सप्त", "अनेकाः", "कतिपयाः"],
       correctIndex: 1,
       explanation: "सप्त निश्चित संख्या सात का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-499",
       question:
           "किन मूल संख्यावाचक शब्दों के प्रथमा रूप लिंग के अनुसार बदलते हैं?",
@@ -3694,7 +3694,7 @@ class Class10SanskritGrammarCh04 {
       explanation:
           "एक, द्वि, त्रि और चतुर् के प्रथमा रूप लिंग के अनुसार बदलते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-04-500",
       question:
           "'पञ्च' संख्यावाचक शब्द का प्रथमा रूप तीनों लिंगों में कैसा होता है?",

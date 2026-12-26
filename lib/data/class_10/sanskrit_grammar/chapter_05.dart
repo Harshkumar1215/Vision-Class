@@ -1,4 +1,4 @@
-import '../../../screens/practice/mcq_practice_page.dart';
+import 'sanskrit_grammar_mcq.dart';
 
 class Class10SanskritGrammarCh05 {
   static const String title = 'धातुरूप, लकार और वाच्य';
@@ -14,358 +14,358 @@ class Class10SanskritGrammarCh05 {
     'वाच्य',
   ];
 
-  static const questions = <MCQQuestion>[
-    MCQQuestion(
+  static const questions = <SanskritGrammarMcq>[
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-001",
       question: "संस्कृत व्याकरण में क्रिया के मूल रूप को क्या कहते हैं?",
       options: ["प्रत्यय", "धातु", "उपसर्ग", "संज्ञा"],
       correctIndex: 1,
       explanation: "क्रिया के मूल रूप को धातु कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-002",
       question: "'पठ्' धातु का अर्थ क्या है?",
       options: ["लिखना", "खेलना", "पढ़ना", "जाना"],
       correctIndex: 2,
       explanation: "पठ् धातु का प्रयोग पढ़ने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-003",
       question: "'गम्' धातु का अर्थ क्या है?",
       options: ["जाना", "खाना", "पीना", "सोना"],
       correctIndex: 0,
       explanation: "गम् धातु का अर्थ जाना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-004",
       question: "'लिख्' धातु का अर्थ क्या है?",
       options: ["बोलना", "सुनना", "देखना", "लिखना"],
       correctIndex: 3,
       explanation: "लिख् धातु का प्रयोग लिखने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-005",
       question: "'भू' धातु का अर्थ क्या है?",
       options: ["करना", "होना", "देना", "लेना"],
       correctIndex: 1,
       explanation: "भू धातु का अर्थ होना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-006",
       question: "'कृ' धातु का अर्थ क्या है?",
       options: ["करना", "चलना", "हँसना", "रोना"],
       correctIndex: 0,
       explanation: "कृ धातु का प्रयोग कार्य करने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-007",
       question: "'दा' धातु का अर्थ क्या है?",
       options: ["लेना", "जाना", "देना", "पढ़ना"],
       correctIndex: 2,
       explanation: "दा धातु का अर्थ देना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-008",
       question: "'पा' धातु का अर्थ पीने के संदर्भ में क्या है?",
       options: ["खाना", "खेलना", "दौड़ना", "पीना"],
       correctIndex: 3,
       explanation: "पा धातु का पिबति रूप पीने का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-009",
       question: "'हस्' धातु का अर्थ क्या है?",
       options: ["हँसना", "रोना", "सोना", "उठना"],
       correctIndex: 0,
       explanation: "हस् धातु का अर्थ हँसना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-010",
       question: "'वद्' धातु का अर्थ क्या है?",
       options: ["सुनना", "बोलना", "पढ़ना", "लिखना"],
       correctIndex: 1,
       explanation: "वद् धातु का प्रयोग बोलने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-011",
       question: "'खाद्' धातु का अर्थ क्या है?",
       options: ["पीना", "सोना", "खाना", "चलना"],
       correctIndex: 2,
       explanation: "खाद् धातु का अर्थ खाना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-012",
       question: "'क्रीड्' धातु का अर्थ क्या है?",
       options: ["पढ़ना", "लिखना", "देखना", "खेलना"],
       correctIndex: 3,
       explanation: "क्रीड् धातु का प्रयोग खेलने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-013",
       question: "'दृश्' धातु का अर्थ क्या है?",
       options: ["देखना", "सुनना", "बोलना", "चलना"],
       correctIndex: 0,
       explanation: "दृश् धातु का अर्थ देखना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-014",
       question: "'श्रु' धातु का अर्थ क्या है?",
       options: ["लिखना", "सुनना", "पढ़ना", "देना"],
       correctIndex: 1,
       explanation: "श्रु धातु का प्रयोग सुनने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-015",
       question: "'स्था' धातु का अर्थ क्या है?",
       options: ["दौड़ना", "सोना", "ठहरना", "खाना"],
       correctIndex: 2,
       explanation: "स्था धातु का अर्थ ठहरना या खड़ा होना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-016",
       question: "'नी' धातु का अर्थ क्या है?",
       options: ["देना", "खाना", "पढ़ना", "ले जाना"],
       correctIndex: 3,
       explanation: "नी धातु का अर्थ ले जाना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-017",
       question: "'पत्' धातु का अर्थ क्या है?",
       options: ["गिरना", "उठना", "हँसना", "बोलना"],
       correctIndex: 0,
       explanation: "पत् धातु का प्रयोग गिरने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-018",
       question: "'चल्' धातु का अर्थ क्या है?",
       options: ["ठहरना", "चलना", "सोना", "पढ़ना"],
       correctIndex: 1,
       explanation: "चल् धातु का अर्थ चलना होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-019",
       question: "'नम्' धातु का अर्थ क्या है?",
       options: ["खाना", "पीना", "झुकना", "दौड़ना"],
       correctIndex: 2,
       explanation: "नम् धातु का अर्थ झुकना या प्रणाम करना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-020",
       question: "'रक्ष्' धातु का अर्थ क्या है?",
       options: ["लिखना", "पढ़ना", "बोलना", "रक्षा करना"],
       correctIndex: 3,
       explanation: "रक्ष् धातु का प्रयोग रक्षा करने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-021",
       question: "'पठति' में कौन-सी धातु है?",
       options: ["पठ्", "लिख्", "गम्", "भू"],
       correctIndex: 0,
       explanation: "पठति रूप पठ् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-022",
       question: "'गच्छति' में कौन-सी धातु है?",
       options: ["चल्", "गम्", "कृ", "दा"],
       correctIndex: 1,
       explanation: "गच्छति गम् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-023",
       question: "'भवति' किस धातु का रूप है?",
       options: ["अस्", "कृ", "भू", "पठ्"],
       correctIndex: 2,
       explanation: "भवति भू धातु का लट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-024",
       question: "'करोति' किस धातु का रूप है?",
       options: ["भू", "गम्", "दा", "कृ"],
       correctIndex: 3,
       explanation: "करोति कृ धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-025",
       question: "'पश्यति' में कौन-सी धातु है?",
       options: ["दृश्", "श्रु", "पठ्", "वद्"],
       correctIndex: 0,
       explanation: "पश्यति दृश् धातु का वर्तमानकालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-026",
       question: "'शृणोति' किस धातु का रूप है?",
       options: ["दृश्", "श्रु", "वद्", "हस्"],
       correctIndex: 1,
       explanation: "शृणोति श्रु धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-027",
       question: "'पिबति' किस धातु का रूप है?",
       options: ["खाद्", "दा", "पा", "नी"],
       correctIndex: 2,
       explanation: "पीने के अर्थ वाली पा धातु का रूप पिबति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-028",
       question: "'ददाति' किस धातु का रूप है?",
       options: ["भू", "नी", "कृ", "दा"],
       correctIndex: 3,
       explanation: "ददाति दा धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-029",
       question: "'तिष्ठति' में कौन-सी धातु है?",
       options: ["स्था", "पत्", "चल्", "गम्"],
       correctIndex: 0,
       explanation: "तिष्ठति स्था धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-030",
       question: "'नयति' किस धातु का रूप है?",
       options: ["दा", "नी", "कृ", "पा"],
       correctIndex: 1,
       explanation: "नयति नी धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-031",
       question: "'अस्ति' किस धातु का रूप है?",
       options: ["भू", "कृ", "अस्", "गम्"],
       correctIndex: 2,
       explanation: "अस्ति अस् धातु का लट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-032",
       question: "'लिखति' का मूल धातु क्या है?",
       options: ["पठ्", "वद्", "श्रु", "लिख्"],
       correctIndex: 3,
       explanation: "लिखति रूप लिख् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-033",
       question: "'हसति' में कौन-सी धातु है?",
       options: ["हस्", "नम्", "पत्", "चल्"],
       correctIndex: 0,
       explanation: "हसति हस् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-034",
       question: "'क्रीडति' किस धातु से बना है?",
       options: ["कृ", "क्रीड्", "गम्", "भू"],
       correctIndex: 1,
       explanation: "क्रीडति क्रीड् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-035",
       question: "'खादति' में कौन-सी धातु है?",
       options: ["पा", "पठ्", "खाद्", "दा"],
       correctIndex: 2,
       explanation: "खादति खाद् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-036",
       question: "'वदति' का मूल धातु क्या है?",
       options: ["श्रु", "दृश्", "लिख्", "वद्"],
       correctIndex: 3,
       explanation: "वदति वद् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-037",
       question: "'नमति' किस धातु का रूप है?",
       options: ["नम्", "हस्", "चल्", "पत्"],
       correctIndex: 0,
       explanation: "नमति नम् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-038",
       question: "'रक्षति' में कौन-सी धातु है?",
       options: ["पठ्", "रक्ष्", "गम्", "कृ"],
       correctIndex: 1,
       explanation: "रक्षति रक्ष् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-039",
       question: "'पतति' का मूल धातु क्या है?",
       options: ["पठ्", "चल्", "पत्", "स्था"],
       correctIndex: 2,
       explanation: "पतति पत् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-040",
       question: "'चलति' किस धातु का रूप है?",
       options: ["गम्", "नी", "स्था", "चल्"],
       correctIndex: 3,
       explanation: "चलति चल् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-041",
       question: "'स्मृ' धातु का अर्थ क्या है?",
       options: ["स्मरण करना", "भूलना", "दौड़ना", "खेलना"],
       correctIndex: 0,
       explanation: "स्मृ धातु का अर्थ याद करना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-042",
       question: "'स्मरति' किस धातु का रूप है?",
       options: ["श्रु", "स्मृ", "दृश्", "वद्"],
       correctIndex: 1,
       explanation: "स्मरति स्मृ धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-043",
       question: "'धाव्' धातु का अर्थ क्या है?",
       options: ["पढ़ना", "सोना", "दौड़ना", "बैठना"],
       correctIndex: 2,
       explanation: "धाव् धातु का प्रयोग दौड़ने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-044",
       question: "'धावति' में कौन-सी धातु है?",
       options: ["चल्", "गम्", "पत्", "धाव्"],
       correctIndex: 3,
       explanation: "धावति धाव् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-045",
       question: "'वस्' धातु का अर्थ क्या है?",
       options: ["निवास करना", "लिखना", "पढ़ना", "सुनना"],
       correctIndex: 0,
       explanation: "वस् धातु का प्रयोग रहने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-046",
       question: "'वसति' किस धातु का रूप है?",
       options: ["वद्", "वस्", "भू", "कृ"],
       correctIndex: 1,
       explanation: "वसति वस् धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-047",
       question: "'त्यज्' धातु का अर्थ क्या है?",
       options: ["ग्रहण करना", "रक्षा करना", "छोड़ना", "देखना"],
       correctIndex: 2,
       explanation: "त्यज् धातु का अर्थ त्याग करना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-048",
       question: "'त्यजति' में कौन-सी धातु है?",
       options: ["दा", "नी", "कृ", "त्यज्"],
       correctIndex: 3,
       explanation: "त्यजति त्यज् धातु का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-049",
       question: "'जि' धातु का अर्थ क्या है?",
       options: ["जीतना", "हारना", "पढ़ना", "चलना"],
       correctIndex: 0,
       explanation: "जि धातु का प्रयोग विजय प्राप्त करने के अर्थ में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-050",
       question: "'जयति' किस धातु का रूप है?",
       options: ["कृ", "जि", "भू", "गम्"],
       correctIndex: 1,
       explanation: "जयति जि धातु से बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-051",
       question: "वर्तमान काल के लिए किस लकार का प्रयोग होता है?",
       options: ["लङ् लकार", "लोट् लकार", "लट् लकार", "लृट् लकार"],
@@ -373,14 +373,14 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "वर्तमान समय में होने वाली क्रिया के लिए लट् लकार का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-052",
       question: "'पठति' में कौन-सा लकार है?",
       options: ["लट्", "लङ्", "लोट्", "लृट्"],
       correctIndex: 0,
       explanation: "पठति वर्तमानकालिक क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-053",
       question: "'पठति' किस पुरुष और वचन का रूप है?",
       options: [
@@ -392,406 +392,406 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "पठति लट् लकार के प्रथम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-054",
       question: "पठ् धातु के लट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठति", "पठतः", "पठन्ति", "पठथः"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में पठतः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-055",
       question: "पठ् धातु के लट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठामः", "पठथ", "पठन्ति", "पठावः"],
       correctIndex: 2,
       explanation: "अनेक कर्ताओं के लिए प्रथम पुरुष बहुवचन में पठन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-056",
       question: "पठ् धातु के लट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["पठसि", "पठति", "पठामि", "पठतः"],
       correctIndex: 0,
       explanation: "त्वम् के साथ पठसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-057",
       question: "पठ् धातु के लट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठावः", "पठतः", "पठथ", "पठथः"],
       correctIndex: 3,
       explanation: "युवाम् के साथ पठथः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-058",
       question: "पठ् धातु के लट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठन्ति", "पठथ", "पठामः", "पठसि"],
       correctIndex: 1,
       explanation: "यूयम् के साथ पठथ रूप का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-059",
       question: "पठ् धातु के लट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["पठति", "पठसि", "पठामि", "पठथ"],
       correctIndex: 2,
       explanation: "अहम् के साथ पठामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-060",
       question: "पठ् धातु के लट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठावः", "पठतः", "पठथः", "पठामः"],
       correctIndex: 0,
       explanation: "आवाम् के साथ पठावः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-061",
       question: "पठ् धातु के लट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठन्ति", "पठथ", "पठावः", "पठामः"],
       correctIndex: 3,
       explanation: "वयम् के साथ पठामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-062",
       question: "गम् धातु के लट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छसि", "गच्छति", "गच्छामि", "गच्छन्ति"],
       correctIndex: 1,
       explanation: "गम् धातु का प्रथम पुरुष एकवचन रूप गच्छति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-063",
       question: "गम् धातु के लट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छथः", "गच्छावः", "गच्छतः", "गच्छथ"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में गच्छतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-064",
       question: "गम् धातु के लट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्ति", "गच्छामः", "गच्छथ", "गच्छतः"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में गच्छन्ति रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-065",
       question: "गम् धातु के लट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छति", "गच्छामि", "गच्छथः", "गच्छसि"],
       correctIndex: 3,
       explanation: "त्वम् के साथ गच्छसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-066",
       question: "गम् धातु के लट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छतः", "गच्छथः", "गच्छावः", "गच्छन्ति"],
       correctIndex: 1,
       explanation: "युवाम् के साथ गच्छथः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-067",
       question: "गम् धातु के लट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्ति", "गच्छामः", "गच्छथ", "गच्छसि"],
       correctIndex: 2,
       explanation: "यूयम् के साथ गच्छथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-068",
       question: "गम् धातु के लट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छामि", "गच्छति", "गच्छसि", "गच्छथ"],
       correctIndex: 0,
       explanation: "अहम् के साथ गच्छामि रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-069",
       question: "गम् धातु के लट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छतः", "गच्छथः", "गच्छामः", "गच्छावः"],
       correctIndex: 3,
       explanation: "आवाम् के साथ गच्छावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-070",
       question: "गम् धातु के लट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्ति", "गच्छामः", "गच्छथ", "गच्छावः"],
       correctIndex: 1,
       explanation: "वयम् के साथ गच्छामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-071",
       question: "भू धातु के लट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["भवसि", "भवामि", "भवति", "भवन्ति"],
       correctIndex: 2,
       explanation: "भू धातु का प्रथम पुरुष एकवचन रूप भवति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-072",
       question: "भू धातु के लट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवतः", "भवथः", "भवावः", "भवामः"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में भवतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-073",
       question: "भू धातु के लट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवथ", "भवामः", "भवतः", "भवन्ति"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में भवन्ति रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-074",
       question: "भू धातु के लट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["भवति", "भवसि", "भवामि", "भवथः"],
       correctIndex: 1,
       explanation: "त्वम् के साथ भवसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-075",
       question: "भू धातु के लट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवतः", "भवावः", "भवथः", "भवथ"],
       correctIndex: 2,
       explanation: "युवाम् के साथ भवथः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-076",
       question: "भू धातु के लट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवथ", "भवन्ति", "भवामः", "भवसि"],
       correctIndex: 0,
       explanation: "यूयम् के साथ भवथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-077",
       question: "भू धातु के लट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["भवति", "भवसि", "भवथ", "भवामि"],
       correctIndex: 3,
       explanation: "अहम् के साथ भवामि रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-078",
       question: "भू धातु के लट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवतः", "भवावः", "भवथः", "भवामः"],
       correctIndex: 1,
       explanation: "आवाम् के साथ भवावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-079",
       question: "भू धातु के लट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवन्ति", "भवथ", "भवामः", "भवावः"],
       correctIndex: 2,
       explanation: "वयम् के साथ भवामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-080",
       question: "अस् धातु के लट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अस्ति", "असि", "अस्मि", "सन्ति"],
       correctIndex: 0,
       explanation: "अस् धातु का प्रथम पुरुष एकवचन रूप अस्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-081",
       question: "अस् धातु के लट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["स्थः", "स्वः", "स्थ", "स्तः"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन में स्तः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-082",
       question: "अस् धातु के लट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["स्मः", "सन्ति", "स्थ", "असि"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन में सन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-083",
       question: "अस् धातु के लट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अस्ति", "अस्मि", "असि", "स्थः"],
       correctIndex: 2,
       explanation: "त्वम् के साथ असि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-084",
       question: "अस् धातु के लट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["स्थः", "स्तः", "स्वः", "स्मः"],
       correctIndex: 0,
       explanation: "युवाम् के साथ स्थः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-085",
       question: "अस् धातु के लट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["सन्ति", "स्मः", "स्तः", "स्थ"],
       correctIndex: 3,
       explanation: "यूयम् के साथ स्थ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-086",
       question: "अस् धातु के लट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["असि", "अस्मि", "अस्ति", "स्थ"],
       correctIndex: 1,
       explanation: "अहम् के साथ अस्मि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-087",
       question: "अस् धातु के लट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["स्तः", "स्थः", "स्वः", "स्मः"],
       correctIndex: 2,
       explanation: "आवाम् के साथ स्वः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-088",
       question: "अस् धातु के लट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["स्मः", "सन्ति", "स्थ", "स्वः"],
       correctIndex: 0,
       explanation: "वयम् के साथ स्मः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-089",
       question: "कृ धातु के लट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["करोषि", "करोमि", "कुर्वन्ति", "करोति"],
       correctIndex: 3,
       explanation: "कृ धातु का प्रथम पुरुष एकवचन रूप करोति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-090",
       question: "कृ धातु के लट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुरुथः", "कुरुतः", "कुर्वः", "कुर्मः"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में कुरुतः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-091",
       question: "कृ धातु के लट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["कुरुथ", "कुर्मः", "कुर्वन्ति", "कुरुतः"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में कुर्वन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-092",
       question: "कृ धातु के लट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["करोषि", "करोति", "करोमि", "कुरुथ"],
       correctIndex: 0,
       explanation: "त्वम् के साथ करोषि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-093",
       question: "कृ धातु के लट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुरुतः", "कुर्वः", "कुर्मः", "कुरुथः"],
       correctIndex: 3,
       explanation: "युवाम् के साथ कुरुथः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-094",
       question: "कृ धातु के लट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["कुर्वन्ति", "कुरुथ", "कुर्मः", "करोषि"],
       correctIndex: 1,
       explanation: "यूयम् के साथ कुरुथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-095",
       question: "कृ धातु के लट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["करोति", "करोषि", "करोमि", "कुर्वः"],
       correctIndex: 2,
       explanation: "अहम् के साथ करोमि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-096",
       question: "कृ धातु के लट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुर्वः", "कुरुतः", "कुरुथः", "कुर्मः"],
       correctIndex: 0,
       explanation: "आवाम् के साथ कुर्वः रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-097",
       question: "कृ धातु के लट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["कुर्वन्ति", "कुरुथ", "कुर्वः", "कुर्मः"],
       correctIndex: 3,
       explanation: "वयम् के साथ कुर्मः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-098",
       question: "रिक्तस्थानं पूरयत — रामः पुस्तकं ______।",
       options: ["पठसि", "पठति", "पठामि", "पठथ"],
       correctIndex: 1,
       explanation: "रामः प्रथम पुरुष एकवचन है, इसलिए पठति उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-099",
       question: "रिक्तस्थानं पूरयत — अहं विद्यालयं ______।",
       options: ["गच्छति", "गच्छसि", "गच्छामि", "गच्छन्ति"],
       correctIndex: 2,
       explanation: "अहम् उत्तम पुरुष एकवचन है, इसलिए गच्छामि उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-100",
       question: "रिक्तस्थानं पूरयत — वयं कार्यं ______।",
       options: ["कुर्मः", "करोति", "करोषि", "कुर्वन्ति"],
       correctIndex: 0,
       explanation: "वयम् उत्तम पुरुष बहुवचन है, इसलिए कुर्मः उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-101",
       question: "'बालकाः उद्याने ______।' रिक्तस्थानं पूरयत।",
       options: ["क्रीडति", "क्रीडतः", "क्रीडन्ति", "क्रीडसि"],
       correctIndex: 2,
       explanation: "बालकाः प्रथम पुरुष बहुवचन है, इसलिए क्रीडन्ति होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-102",
       question: "'त्वं पत्रं ______।' रिक्तस्थानं पूरयत।",
       options: ["लिखसि", "लिखति", "लिखामि", "लिखन्ति"],
       correctIndex: 0,
       explanation: "त्वम् के साथ मध्यम पुरुष एकवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-103",
       question: "'आवां जलं ______।' रिक्तस्थानं पूरयत।",
       options: ["पिबति", "पिबथः", "पिबतः", "पिबावः"],
       correctIndex: 3,
       explanation: "आवाम् के साथ उत्तम पुरुष द्विवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-104",
       question: "'युवां भोजनं ______।' रिक्तस्थानं पूरयत।",
       options: ["खादतः", "खादथः", "खादावः", "खादन्ति"],
       correctIndex: 1,
       explanation: "युवाम् मध्यम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-105",
       question: "'यूयं सत्यं ______।' रिक्तस्थानं पूरयत।",
       options: ["वदन्ति", "वदामः", "वदथ", "वदति"],
       correctIndex: 2,
       explanation: "यूयम् के साथ मध्यम पुरुष बहुवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-106",
       question: "'बालिके गीतं ______।' रिक्तस्थानं पूरयत।",
       options: ["गायतः", "गायति", "गायन्ति", "गायसि"],
       correctIndex: 0,
       explanation: "बालिके प्रथम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-107",
       question: "'अहं फलं ______।' रिक्तस्थानं पूरयत।",
       options: ["खादति", "खादसि", "खादन्ति", "खादामि"],
       correctIndex: 3,
       explanation: "अहम् के साथ उत्तम पुरुष एकवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-108",
       question: "'वयं देवं ______।' रिक्तस्थानं पूरयत।",
       options: ["नमति", "नमामः", "नमथ", "नमन्ति"],
       correctIndex: 1,
       explanation: "वयम् उत्तम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-109",
       question: "'सः ग्रामे ______।' रिक्तस्थानं पूरयत।",
       options: ["वससि", "वसामि", "वसति", "वसन्ति"],
       correctIndex: 2,
       explanation: "सः के साथ प्रथम पुरुष एकवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-110",
       question: "'ते मार्गे ______।' रिक्तस्थानं पूरयत।",
       options: ["चलन्ति", "चलति", "चलसि", "चलामि"],
       correctIndex: 0,
       explanation: "ते यहाँ प्रथम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-111",
       question: "'पश्यामि' किस पुरुष और वचन का रूप है?",
       options: [
@@ -803,7 +803,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "पश्यामि का प्रयोग अहम् के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-112",
       question: "'शृणुथ' किस पुरुष का रूप है?",
       options: [
@@ -815,616 +815,616 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "शृणुथ मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-113",
       question: "'ददाति' किस लकार का रूप है?",
       options: ["लङ्", "लोट्", "लट्", "लृट्"],
       correctIndex: 2,
       explanation: "ददाति दा धातु का वर्तमानकालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-114",
       question: "'तिष्ठन्ति' का एकवचन रूप क्या है?",
       options: ["तिष्ठति", "तिष्ठसि", "तिष्ठामि", "तिष्ठथ"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन तिष्ठन्ति का एकवचन तिष्ठति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-115",
       question: "'नयति' का प्रथम पुरुष द्विवचन रूप क्या है?",
       options: ["नयथः", "नयावः", "नयन्ति", "नयतः"],
       correctIndex: 3,
       explanation: "नी धातु के लट् लकार में प्रथम पुरुष द्विवचन नयतः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-116",
       question: "'स्मरसि' का मध्यम पुरुष बहुवचन रूप क्या है?",
       options: ["स्मरन्ति", "स्मरथ", "स्मरामः", "स्मरति"],
       correctIndex: 1,
       explanation: "स्मरथ मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-117",
       question: "'धावामि' का उत्तम पुरुष द्विवचन रूप क्या है?",
       options: ["धावतः", "धावथः", "धावावः", "धावामः"],
       correctIndex: 2,
       explanation: "उत्तम पुरुष द्विवचन में धावावः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-118",
       question: "'जयति' का प्रथम पुरुष बहुवचन रूप क्या है?",
       options: ["जयन्ति", "जयथ", "जयामः", "जयसि"],
       correctIndex: 0,
       explanation: "जि धातु का प्रथम पुरुष बहुवचन रूप जयन्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-119",
       question: "निम्नलिखित में से कौन-सा लट् लकार का रूप नहीं है?",
       options: ["पठति", "लिखति", "गच्छति", "अपठत्"],
       correctIndex: 3,
       explanation: "अपठत् लङ् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-120",
       question: "'अहं छात्रः ______।' रिक्तस्थानं पूरयत।",
       options: ["अस्ति", "अस्मि", "असि", "सन्ति"],
       correctIndex: 1,
       explanation: "अहम् के साथ अस् धातु का अस्मि रूप आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-121",
       question: "'त्वं शिक्षकः ______।' रिक्तस्थानं पूरयत।",
       options: ["अस्ति", "अस्मि", "असि", "स्मः"],
       correctIndex: 2,
       explanation: "त्वम् के साथ असि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-122",
       question: "'वयं छात्राः ______।' रिक्तस्थानं पूरयत।",
       options: ["स्मः", "सन्ति", "स्थ", "स्तः"],
       correctIndex: 0,
       explanation: "अस् धातु का उत्तम पुरुष बहुवचन स्मः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-123",
       question: "'युवां मित्रे ______।' रिक्तस्थानं पूरयत।",
       options: ["स्तः", "स्वः", "स्थ", "स्थः"],
       correctIndex: 3,
       explanation: "युवाम् के साथ मध्यम पुरुष द्विवचन स्थः आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-124",
       question: "'बालकौ विद्यालये ______।' रिक्तस्थानं पूरयत।",
       options: ["अस्ति", "स्तः", "सन्ति", "असि"],
       correctIndex: 1,
       explanation: "बालकौ प्रथम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-125",
       question: "'आवां मित्रे ______।' रिक्तस्थानं पूरयत।",
       options: ["स्थः", "स्तः", "स्वः", "स्मः"],
       correctIndex: 2,
       explanation: "आवाम् के साथ अस् धातु का स्वः रूप आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-126",
       question: "सामान्यतः अनद्यतन भूतकाल के लिए किस लकार का प्रयोग होता है?",
       options: ["लङ् लकार", "लट् लकार", "लृट् लकार", "लोट् लकार"],
       correctIndex: 0,
       explanation: "लङ् लकार बीते हुए समय की क्रिया का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-127",
       question: "'अपठत्' किस लकार का रूप है?",
       options: ["लट्", "लोट्", "लृट्", "लङ्"],
       correctIndex: 3,
       explanation: "अपठत् पठ् धातु का भूतकालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-128",
       question: "पठ् धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पठति", "अपठत्", "अपठः", "अपठम्"],
       correctIndex: 1,
       explanation: "लङ् लकार में प्रथम पुरुष एकवचन अपठत् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-129",
       question: "पठ् धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["अपठतम्", "अपठाव", "अपठताम्", "अपठन्"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन का रूप अपठताम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-130",
       question: "पठ् धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["अपठन्", "अपठाम", "अपठत", "अपठत्"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में अपठन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-131",
       question: "पठ् धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अपठत्", "अपठम्", "अपठन्", "अपठः"],
       correctIndex: 3,
       explanation: "त्वम् के साथ अपठः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-132",
       question: "पठ् धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["अपठताम्", "अपठतम्", "अपठाव", "अपठाम"],
       correctIndex: 1,
       explanation: "युवाम् के साथ अपठतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-133",
       question: "पठ् धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["अपठन्", "अपठाम", "अपठत", "अपठतः"],
       correctIndex: 2,
       explanation: "यूयम् के साथ अपठत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-134",
       question: "पठ् धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अपठम्", "अपठत्", "अपठः", "अपठन्"],
       correctIndex: 0,
       explanation: "अहम् के साथ अपठम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-135",
       question: "पठ् धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["अपठतम्", "अपठताम्", "अपठाम", "अपठाव"],
       correctIndex: 3,
       explanation: "आवाम् के साथ अपठाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-136",
       question: "पठ् धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["अपठन्", "अपठाम", "अपठत", "अपठाव"],
       correctIndex: 1,
       explanation: "वयम् के साथ अपठाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-137",
       question: "गम् धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अगच्छः", "अगच्छम्", "अगच्छत्", "अगच्छन्"],
       correctIndex: 2,
       explanation: "गम् धातु का लङ् लकार में प्रथम पुरुष एकवचन अगच्छत् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-138",
       question: "गम् धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["अगच्छताम्", "अगच्छतम्", "अगच्छाव", "अगच्छाम"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में अगच्छताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-139",
       question: "गम् धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["अगच्छत", "अगच्छाम", "अगच्छत्", "अगच्छन्"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में अगच्छन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-140",
       question: "गम् धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अगच्छत्", "अगच्छः", "अगच्छम्", "अगच्छत"],
       correctIndex: 1,
       explanation: "त्वम् के साथ अगच्छः आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-141",
       question: "गम् धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["अगच्छताम्", "अगच्छाव", "अगच्छतम्", "अगच्छन्"],
       correctIndex: 2,
       explanation: "युवाम् के साथ अगच्छतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-142",
       question: "गम् धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["अगच्छत", "अगच्छन्", "अगच्छाम", "अगच्छाव"],
       correctIndex: 0,
       explanation: "यूयम् के साथ अगच्छत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-143",
       question: "गम् धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अगच्छत्", "अगच्छः", "अगच्छन्", "अगच्छम्"],
       correctIndex: 3,
       explanation: "अहम् के साथ अगच्छम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-144",
       question: "गम् धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["अगच्छतम्", "अगच्छाव", "अगच्छताम्", "अगच्छाम"],
       correctIndex: 1,
       explanation: "आवाम् के साथ अगच्छाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-145",
       question: "गम् धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["अगच्छन्", "अगच्छत", "अगच्छाम", "अगच्छाव"],
       correctIndex: 2,
       explanation: "वयम् के साथ अगच्छाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-146",
       question: "भू धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अभवत्", "अभवः", "अभवम्", "अभवन्"],
       correctIndex: 0,
       explanation: "भू धातु का लङ् लकार में प्रथम पुरुष एकवचन अभवत् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-147",
       question: "भू धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["अभवतम्", "अभवाव", "अभवाम", "अभवताम्"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन में अभवताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-148",
       question: "भू धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["अभवत", "अभवन्", "अभवाम", "अभवत्"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन में अभवन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-149",
       question: "भू धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अभवत्", "अभवम्", "अभवः", "अभवन्"],
       correctIndex: 2,
       explanation: "त्वम् के साथ अभवः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-150",
       question: "भू धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["अभवतम्", "अभवताम्", "अभवाव", "अभवाम"],
       correctIndex: 0,
       explanation: "युवाम् के साथ अभवतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-151",
       question: "भू धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["अभवन्", "अभवाम", "अभवः", "अभवत"],
       correctIndex: 3,
       explanation: "यूयम् के साथ अभवत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-152",
       question: "भू धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अभवत्", "अभवम्", "अभवः", "अभवन्"],
       correctIndex: 1,
       explanation: "अहम् के साथ अभवम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-153",
       question: "भू धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["अभवताम्", "अभवतम्", "अभवाव", "अभवाम"],
       correctIndex: 2,
       explanation: "आवाम् के साथ अभवाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-154",
       question: "भू धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["अभवाम", "अभवन्", "अभवत", "अभवाव"],
       correctIndex: 0,
       explanation: "वयम् के साथ अभवाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-155",
       question: "लिख् धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अलिखः", "अलिखम्", "अलिखन्", "अलिखत्"],
       correctIndex: 3,
       explanation: "अलिखत् लिख् धातु का प्रथम पुरुष एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-156",
       question: "लिख् धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["अलिखतम्", "अलिखताम्", "अलिखाव", "अलिखाम"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में अलिखताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-157",
       question: "लिख् धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["अलिखत", "अलिखाम", "अलिखन्", "अलिखत्"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में अलिखन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-158",
       question: "लिख् धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अलिखः", "अलिखत्", "अलिखम्", "अलिखन्"],
       correctIndex: 0,
       explanation: "त्वम् के साथ अलिखः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-159",
       question: "लिख् धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["अलिखताम्", "अलिखाव", "अलिखाम", "अलिखतम्"],
       correctIndex: 3,
       explanation: "युवाम् के साथ अलिखतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-160",
       question: "लिख् धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["अलिखन्", "अलिखत", "अलिखाम", "अलिखाव"],
       correctIndex: 1,
       explanation: "यूयम् के साथ अलिखत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-161",
       question: "लिख् धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अलिखत्", "अलिखः", "अलिखम्", "अलिखन्"],
       correctIndex: 2,
       explanation: "अहम् के साथ अलिखम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-162",
       question: "लिख् धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["अलिखाव", "अलिखतम्", "अलिखताम्", "अलिखाम"],
       correctIndex: 0,
       explanation: "आवाम् के साथ अलिखाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-163",
       question: "लिख् धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["अलिखन्", "अलिखत", "अलिखाव", "अलिखाम"],
       correctIndex: 3,
       explanation: "वयम् के साथ अलिखाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-164",
       question: "अस् धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["आसीः", "आसीत्", "आसम्", "आसन्"],
       correctIndex: 1,
       explanation: "अस् धातु का लङ् लकार में प्रथम पुरुष एकवचन आसीत् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-165",
       question: "अस् धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["आस्तम्", "आस्व", "आस्ताम्", "आसन्"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में आस्ताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-166",
       question: "अस् धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["आसन्", "आस्म", "आस्त", "आसीत्"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में आसन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-167",
       question: "अस् धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["आसीत्", "आसम्", "आसन्", "आसीः"],
       correctIndex: 3,
       explanation: "त्वम् के साथ आसीः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-168",
       question: "अस् धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["आस्ताम्", "आस्तम्", "आस्व", "आस्म"],
       correctIndex: 1,
       explanation: "युवाम् के साथ आस्तम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-169",
       question: "अस् धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["आसन्", "आस्म", "आस्त", "आस्व"],
       correctIndex: 2,
       explanation: "यूयम् के साथ आस्त का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-170",
       question: "अस् धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["आसम्", "आसीत्", "आसीः", "आसन्"],
       correctIndex: 0,
       explanation: "अहम् के साथ आसम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-171",
       question: "अस् धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["आस्ताम्", "आस्तम्", "आस्म", "आस्व"],
       correctIndex: 3,
       explanation: "आवाम् के साथ आस्व का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-172",
       question: "अस् धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["आसन्", "आस्म", "आस्त", "आस्व"],
       correctIndex: 1,
       explanation: "वयम् के साथ आस्म का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-173",
       question: "कृ धातु के लङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अकरोः", "अकरवम्", "अकरोत्", "अकुर्वन्"],
       correctIndex: 2,
       explanation: "कृ धातु का लङ् लकार में प्रथम पुरुष एकवचन अकरोत् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-174",
       question: "कृ धातु के लङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["अकुरुताम्", "अकुरुतम्", "अकुर्व", "अकुर्म"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में अकुरुताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-175",
       question: "कृ धातु के लङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["अकुरुत", "अकुर्म", "अकरोत्", "अकुर्वन्"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में अकुर्वन् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-176",
       question: "कृ धातु के लङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["अकरोत्", "अकरोः", "अकरवम्", "अकुर्वन्"],
       correctIndex: 1,
       explanation: "त्वम् के साथ अकरोः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-177",
       question: "कृ धातु के लङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["अकुरुताम्", "अकुर्व", "अकुरुतम्", "अकुर्म"],
       correctIndex: 2,
       explanation: "युवाम् के साथ अकुरुतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-178",
       question: "कृ धातु के लङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["अकुरुत", "अकुर्वन्", "अकुर्म", "अकुर्व"],
       correctIndex: 0,
       explanation: "यूयम् के साथ अकुरुत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-179",
       question: "कृ धातु के लङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अकरोत्", "अकरोः", "अकुर्वन्", "अकरवम्"],
       correctIndex: 3,
       explanation: "अहम् के साथ अकरवम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-180",
       question: "कृ धातु के लङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["अकुरुताम्", "अकुर्व", "अकुरुतम्", "अकुर्म"],
       correctIndex: 1,
       explanation: "आवाम् के साथ अकुर्व का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-181",
       question: "कृ धातु के लङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["अकुर्वन्", "अकुरुत", "अकुर्म", "अकुर्व"],
       correctIndex: 2,
       explanation: "वयम् के साथ अकुर्म का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-182",
       question: "'रामः ह्यः विद्यालयम् ______।' रिक्तस्थानं पूरयत।",
       options: ["अगच्छत्", "गच्छति", "गच्छतु", "गमिष्यति"],
       correctIndex: 0,
       explanation: "ह्यः बीते हुए कल का बोध कराता है, इसलिए अगच्छत् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-183",
       question: "'अहं ह्यः पुस्तकं ______।' रिक्तस्थानं पूरयत।",
       options: ["पठामि", "अपठत्", "अपठः", "अपठम्"],
       correctIndex: 3,
       explanation: "अहम् के साथ लङ् लकार का अपठम् रूप आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-184",
       question: "'बालकाः ह्यः उद्याने ______।' रिक्तस्थानं पूरयत।",
       options: ["क्रीडन्ति", "अक्रीडन्", "अक्रीडत्", "अक्रीडम्"],
       correctIndex: 1,
       explanation: "बालकाः प्रथम पुरुष बहुवचन है और ह्यः भूतकाल का सूचक है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-185",
       question: "'त्वं ह्यः पत्रम् ______।' रिक्तस्थानं पूरयत।",
       options: ["लिखसि", "अलिखत्", "अलिखः", "अलिखम्"],
       correctIndex: 2,
       explanation: "त्वम् के साथ लङ् लकार का मध्यम पुरुष एकवचन आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-186",
       question: "'वयं ह्यः कार्यम् ______।' रिक्तस्थानं पूरयत।",
       options: ["अकुर्म", "कुर्मः", "अकरोत्", "अकुर्वन्"],
       correctIndex: 0,
       explanation: "वयम् के साथ कृ धातु का लङ् लकार रूप अकुर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-187",
       question: "'आवां ह्यः ग्रामम् ______।' रिक्तस्थानं पूरयत।",
       options: ["अगच्छतम्", "अगच्छताम्", "गच्छावः", "अगच्छाव"],
       correctIndex: 3,
       explanation: "आवाम् उत्तम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-188",
       question: "'युवां ह्यः पाठम् ______।' रिक्तस्थानं पूरयत।",
       options: ["अपठताम्", "अपठतम्", "अपठाव", "अपठाम"],
       correctIndex: 1,
       explanation: "युवाम् के साथ लङ् लकार में अपठतम् आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-189",
       question: "'यूयं ह्यः सत्यम् ______।' रिक्तस्थानं पूरयत।",
       options: ["वदथ", "अवदन्", "अवदत", "अवदम्"],
       correctIndex: 2,
       explanation: "यूयम् मध्यम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-190",
       question: "'बालकौ ह्यः फलम् ______।' रिक्तस्थानं पूरयत।",
       options: ["अखादताम्", "अखादतम्", "अखादन्", "अखादम्"],
       correctIndex: 0,
       explanation: "बालकौ प्रथम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-191",
       question: "'पिबति' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अपिबः", "अपिबम्", "अपिबन्", "अपिबत्"],
       correctIndex: 3,
       explanation: "पिबति का भूतकालिक रूप अपिबत् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-192",
       question: "'पश्यन्ति' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अपश्यत्", "अपश्यन्", "अपश्यम्", "अपश्यत"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन पश्यन्ति का लङ् रूप अपश्यन् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-193",
       question: "'हससि' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अहसत्", "अहसम्", "अहसः", "अहसन्"],
       correctIndex: 2,
       explanation: "मध्यम पुरुष एकवचन हससि का लङ् रूप अहसः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-194",
       question: "'धावामि' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अधावम्", "अधावत्", "अधावः", "अधावन्"],
       correctIndex: 0,
       explanation: "उत्तम पुरुष एकवचन धावामि का लङ् रूप अधावम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-195",
       question: "'तिष्ठतः' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अतिष्ठतम्", "अतिष्ठाव", "अतिष्ठन्", "अतिष्ठताम्"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन तिष्ठतः का लङ् रूप अतिष्ठताम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-196",
       question: "'नयथः' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अनयताम्", "अनयतम्", "अनयाव", "अनयाम"],
       correctIndex: 1,
       explanation: "मध्यम पुरुष द्विवचन नयथः का लङ् रूप अनयतम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-197",
       question: "'स्मरामः' का लङ् लकार में समान पुरुष और वचन का रूप क्या है?",
       options: ["अस्मरन्", "अस्मरत", "अस्मराम", "अस्मराव"],
       correctIndex: 2,
       explanation: "उत्तम पुरुष बहुवचन स्मरामः का लङ् रूप अस्मराम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-198",
       question: "निम्नलिखित में से कौन-सा लङ् लकार का शुद्ध रूप है?",
       options: ["अगच्छत्", "गच्छति", "गच्छतु", "गमिष्यति"],
       correctIndex: 0,
       explanation: "अगच्छत् गम् धातु का लङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-199",
       question: "'सः ह्यः ग्रामे आसीत्।' वाक्य में क्रिया का लकार क्या है?",
       options: ["लट्", "लोट्", "लृट्", "लङ्"],
       correctIndex: 3,
       explanation: "आसीत् अस् धातु का लङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-200",
       question: "निम्नलिखित में से कौन-सा लट् और लङ् लकार का सही युग्म है?",
       options: [
@@ -1436,7 +1436,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "गच्छति लट् लकार और अगच्छत् लङ् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-201",
       question: "आज्ञा देने के लिए किस लकार का प्रयोग होता है?",
       options: ["लट् लकार", "लङ् लकार", "लोट् लकार", "लृट् लकार"],
@@ -1444,350 +1444,350 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "आज्ञा, प्रार्थना और अनुमति के लिए लोट् लकार का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-202",
       question: "'पठतु' किस लकार का रूप है?",
       options: ["लोट्", "लट्", "लङ्", "लृट्"],
       correctIndex: 0,
       explanation: "पठतु पठ् धातु का लोट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-203",
       question: "पठ् धातु के लोट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पठति", "पठेत्", "पठसि", "पठतु"],
       correctIndex: 3,
       explanation: "लोट् लकार में प्रथम पुरुष एकवचन का रूप पठतु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-204",
       question: "पठ् धातु के लोट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठतम्", "पठताम्", "पठाव", "पठन्तु"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में पठताम् रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-205",
       question: "पठ् धातु के लोट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठन्ति", "पठाम", "पठन्तु", "पठत"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में पठन्तु का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-206",
       question: "पठ् धातु के लोट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["पठ", "पठतु", "पठानि", "पठसि"],
       correctIndex: 0,
       explanation: "त्वम् के साथ लोट् लकार में पठ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-207",
       question: "पठ् धातु के लोट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठताम्", "पठाव", "पठाम", "पठतम्"],
       correctIndex: 3,
       explanation: "युवाम् के साथ पठतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-208",
       question: "पठ् धातु के लोट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठन्तु", "पठत", "पठाम", "पठथ"],
       correctIndex: 1,
       explanation: "यूयम् के साथ लोट् लकार में पठत आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-209",
       question: "पठ् धातु के लोट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["पठामि", "पठतु", "पठानि", "पठ"],
       correctIndex: 2,
       explanation: "उत्तम पुरुष एकवचन में पठानि रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-210",
       question: "पठ् धातु के लोट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठाव", "पठतम्", "पठताम्", "पठाम"],
       correctIndex: 0,
       explanation: "आवाम् के साथ पठाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-211",
       question: "पठ् धातु के लोट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठन्तु", "पठत", "पठाव", "पठाम"],
       correctIndex: 3,
       explanation: "वयम् के साथ लोट् लकार में पठाम आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-212",
       question: "गम् धातु के लोट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छति", "गच्छतु", "गच्छ", "गच्छानि"],
       correctIndex: 1,
       explanation: "गम् धातु का प्रथम पुरुष एकवचन रूप गच्छतु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-213",
       question: "गम् धातु के लोट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छतम्", "गच्छाव", "गच्छताम्", "गच्छाम"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में गच्छताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-214",
       question: "गम् धातु के लोट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्तु", "गच्छन्ति", "गच्छत", "गच्छाम"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में गच्छन्तु का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-215",
       question: "गम् धातु के लोट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छति", "गच्छतु", "गच्छसि", "गच्छ"],
       correctIndex: 3,
       explanation: "त्वम् के साथ लोट् लकार में गच्छ आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-216",
       question: "गम् धातु के लोट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छताम्", "गच्छतम्", "गच्छाव", "गच्छाम"],
       correctIndex: 1,
       explanation: "युवाम् के साथ गच्छतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-217",
       question: "गम् धातु के लोट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्तु", "गच्छथ", "गच्छत", "गच्छाम"],
       correctIndex: 2,
       explanation: "यूयम् के साथ गच्छत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-218",
       question: "गम् धातु के लोट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["गच्छानि", "गच्छामि", "गच्छतु", "गच्छ"],
       correctIndex: 0,
       explanation: "उत्तम पुरुष एकवचन में गच्छानि रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-219",
       question: "गम् धातु के लोट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["गच्छतम्", "गच्छताम्", "गच्छाम", "गच्छाव"],
       correctIndex: 3,
       explanation: "आवाम् के साथ गच्छाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-220",
       question: "गम् धातु के लोट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["गच्छन्तु", "गच्छाम", "गच्छत", "गच्छाव"],
       correctIndex: 1,
       explanation: "वयम् के साथ गच्छाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-221",
       question: "भू धातु के लोट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["भवति", "भवेत्", "भवतु", "भव"],
       correctIndex: 2,
       explanation: "भू धातु का लोट् लकार में प्रथम पुरुष एकवचन भवतु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-222",
       question: "भू धातु के लोट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवताम्", "भवतम्", "भवाव", "भवाम"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में भवताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-223",
       question: "भू धातु के लोट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवन्ति", "भवत", "भवाम", "भवन्तु"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में भवन्तु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-224",
       question: "भू धातु के लोट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["भवतु", "भव", "भवसि", "भवानि"],
       correctIndex: 1,
       explanation: "त्वम् के साथ लोट् लकार में भव आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-225",
       question: "भू धातु के लोट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवताम्", "भवाव", "भवतम्", "भवाम"],
       correctIndex: 2,
       explanation: "युवाम् के साथ भवतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-226",
       question: "भू धातु के लोट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवत", "भवन्तु", "भवाम", "भवथ"],
       correctIndex: 0,
       explanation: "यूयम् के साथ भवत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-227",
       question: "भू धातु के लोट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["भवामि", "भवतु", "भव", "भवानि"],
       correctIndex: 3,
       explanation: "उत्तम पुरुष एकवचन में भवानि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-228",
       question: "भू धातु के लोट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["भवतम्", "भवाव", "भवताम्", "भवाम"],
       correctIndex: 1,
       explanation: "आवाम् के साथ भवाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-229",
       question: "भू धातु के लोट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["भवन्तु", "भवत", "भवाम", "भवाव"],
       correctIndex: 2,
       explanation: "वयम् के साथ भवाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-230",
       question: "कृ धातु के लोट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["करोतु", "करोति", "कुरु", "कुर्यात्"],
       correctIndex: 0,
       explanation: "कृ धातु का लोट् लकार में प्रथम पुरुष एकवचन करोतु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-231",
       question: "कृ धातु के लोट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुरुतम्", "करवाव", "करवाम", "कुरुताम्"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन में कुरुताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-232",
       question: "कृ धातु के लोट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["कुर्वन्ति", "कुर्वन्तु", "कुरुत", "करवाम"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन में कुर्वन्तु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-233",
       question: "कृ धातु के लोट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["करोतु", "करोषि", "कुरु", "करवाणि"],
       correctIndex: 2,
       explanation: "त्वम् के साथ लोट् लकार में कुरु का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-234",
       question: "कृ धातु के लोट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुरुतम्", "कुरुताम्", "करवाव", "करवाम"],
       correctIndex: 0,
       explanation: "युवाम् के साथ कुरुतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-235",
       question: "कृ धातु के लोट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["कुर्वन्तु", "कुरुथ", "करवाम", "कुरुत"],
       correctIndex: 3,
       explanation: "यूयम् के साथ कुरुत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-236",
       question: "कृ धातु के लोट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["करोमि", "करवाणि", "करोतु", "कुरु"],
       correctIndex: 1,
       explanation: "उत्तम पुरुष एकवचन में करवाणि रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-237",
       question: "कृ धातु के लोट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["कुरुतम्", "कुरुताम्", "करवाव", "करवाम"],
       correctIndex: 2,
       explanation: "आवाम् के साथ करवाव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-238",
       question: "कृ धातु के लोट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["करवाम", "कुर्वन्तु", "कुरुत", "करवाव"],
       correctIndex: 0,
       explanation: "वयम् के साथ करवाम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-239",
       question: "अस् धातु के लोट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["अस्ति", "असि", "अस्मि", "अस्तु"],
       correctIndex: 3,
       explanation: "अस् धातु का लोट् लकार में प्रथम पुरुष एकवचन अस्तु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-240",
       question: "अस् धातु के लोट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["स्तम्", "स्ताम्", "असाव", "सन्तु"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में स्ताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-241",
       question: "अस् धातु के लोट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["सन्ति", "स्त", "सन्तु", "असाम"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में सन्तु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-242",
       question: "अस् धातु के लोट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["एधि", "असि", "अस्तु", "असानि"],
       correctIndex: 0,
       explanation: "अस् धातु का लोट् लकार में मध्यम पुरुष एकवचन एधि है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-243",
       question: "अस् धातु के लोट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["स्ताम्", "असाव", "असाम", "स्तम्"],
       correctIndex: 3,
       explanation: "मध्यम पुरुष द्विवचन में स्तम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-244",
       question: "अस् धातु के लोट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["सन्तु", "स्त", "स्थ", "असाम"],
       correctIndex: 1,
       explanation: "मध्यम पुरुष बहुवचन में स्त रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-245",
       question: "अस् धातु के लोट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["अस्मि", "अस्तु", "असानि", "एधि"],
       correctIndex: 2,
       explanation: "उत्तम पुरुष एकवचन में असानि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-246",
       question: "अस् धातु के लोट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["असाव", "स्तम्", "स्ताम्", "असाम"],
       correctIndex: 0,
       explanation: "उत्तम पुरुष द्विवचन में असाव होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-247",
       question: "अस् धातु के लोट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["सन्तु", "स्त", "असाव", "असाम"],
       correctIndex: 3,
       explanation: "उत्तम पुरुष बहुवचन में असाम होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-248",
       question: "'त्वं सत्यं ______।' लोट् लकारे रिक्तस्थानं पूरयत।",
       options: ["वदति", "वद", "वदामि", "वदन्ति"],
       correctIndex: 1,
       explanation: "आज्ञा देने के लिए त्वम् के साथ वद का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-249",
       question: "'सर्वे सुखिनः ______।' लोट् लकारे रिक्तस्थानं पूरयत।",
       options: ["भवति", "भवतु", "भवन्तु", "भवामि"],
       correctIndex: 2,
       explanation: "सर्वे प्रथम पुरुष बहुवचन है, इसलिए भवन्तु उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-250",
       question: "'त्वं स्वकार्यं ______।' लोट् लकारे रिक्तस्थानं पूरयत।",
       options: ["कुरु", "करोति", "करोमि", "कुर्वन्ति"],
       correctIndex: 0,
       explanation: "त्वम् के साथ कृ धातु का लोट् लकार रूप कुरु होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-251",
       question: "सामान्य भविष्यत् काल के लिए किस लकार का प्रयोग होता है?",
       options: ["लट्", "लङ्", "लोट्", "लृट्"],
@@ -1795,322 +1795,322 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "भविष्य में होने वाली क्रिया के लिए लृट् लकार का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-252",
       question: "'पठिष्यति' किस लकार का रूप है?",
       options: ["लट्", "लृट्", "लङ्", "लोट्"],
       correctIndex: 1,
       explanation: "पठिष्यति पठ् धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-253",
       question: "पठ् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पठति", "पठतु", "पठिष्यति", "अपठत्"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष एकवचन में पठिष्यति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-254",
       question: "पठ् धातु के लृट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठिष्यतः", "पठिष्यथः", "पठिष्यावः", "पठिष्यन्ति"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में पठिष्यतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-255",
       question: "पठ् धातु के लृट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठिष्यथ", "पठिष्यामः", "पठिष्यतः", "पठिष्यन्ति"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में पठिष्यन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-256",
       question: "पठ् धातु के लृट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["पठिष्यति", "पठिष्यसि", "पठिष्यामि", "पठिष्यथ"],
       correctIndex: 1,
       explanation: "त्वम् के साथ पठिष्यसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-257",
       question: "पठ् धातु के लृट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठिष्यतः", "पठिष्यावः", "पठिष्यथः", "पठिष्यथ"],
       correctIndex: 2,
       explanation: "युवाम् के साथ पठिष्यथः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-258",
       question: "पठ् धातु के लृट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठिष्यथ", "पठिष्यन्ति", "पठिष्यामः", "पठिष्यसि"],
       correctIndex: 0,
       explanation: "यूयम् के साथ पठिष्यथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-259",
       question: "पठ् धातु के लृट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["पठिष्यति", "पठिष्यसि", "पठिष्यथ", "पठिष्यामि"],
       correctIndex: 3,
       explanation: "अहम् के साथ पठिष्यामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-260",
       question: "पठ् धातु के लृट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["पठिष्यतः", "पठिष्यावः", "पठिष्यथः", "पठिष्यामः"],
       correctIndex: 1,
       explanation: "आवाम् के साथ पठिष्यावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-261",
       question: "पठ् धातु के लृट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["पठिष्यन्ति", "पठिष्यथ", "पठिष्यामः", "पठिष्यावः"],
       correctIndex: 2,
       explanation: "वयम् के साथ पठिष्यामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-262",
       question: "गम् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["गमिष्यति", "गच्छति", "अगच्छत्", "गच्छतु"],
       correctIndex: 0,
       explanation: "गम् धातु का भविष्यत्कालिक प्रथम पुरुष एकवचन गमिष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-263",
       question: "गम् धातु के लृट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["गमिष्यथः", "गमिष्यावः", "गमिष्यन्ति", "गमिष्यतः"],
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन में गमिष्यतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-264",
       question: "गम् धातु के लृट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["गमिष्यथ", "गमिष्यन्ति", "गमिष्यामः", "गमिष्यतः"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन में गमिष्यन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-265",
       question: "गम् धातु के लृट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["गमिष्यति", "गमिष्यामि", "गमिष्यसि", "गमिष्यथ"],
       correctIndex: 2,
       explanation: "त्वम् के साथ गमिष्यसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-266",
       question: "गम् धातु के लृट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["गमिष्यथः", "गमिष्यतः", "गमिष्यावः", "गमिष्यामः"],
       correctIndex: 0,
       explanation: "युवाम् के साथ गमिष्यथः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-267",
       question: "गम् धातु के लृट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["गमिष्यन्ति", "गमिष्यामः", "गमिष्यसि", "गमिष्यथ"],
       correctIndex: 3,
       explanation: "यूयम् के साथ गमिष्यथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-268",
       question: "गम् धातु के लृट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["गमिष्यति", "गमिष्यामि", "गमिष्यसि", "गमिष्यथ"],
       correctIndex: 1,
       explanation: "अहम् के साथ गमिष्यामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-269",
       question: "गम् धातु के लृट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["गमिष्यतः", "गमिष्यथः", "गमिष्यावः", "गमिष्यामः"],
       correctIndex: 2,
       explanation: "आवाम् के साथ गमिष्यावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-270",
       question: "गम् धातु के लृट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["गमिष्यामः", "गमिष्यन्ति", "गमिष्यथ", "गमिष्यावः"],
       correctIndex: 0,
       explanation: "वयम् के साथ गमिष्यामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-271",
       question: "भू धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["भवति", "भवतु", "अभवत्", "भविष्यति"],
       correctIndex: 3,
       explanation: "भू धातु का भविष्यत्कालिक रूप भविष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-272",
       question: "भू धातु के लृट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["भविष्यथः", "भविष्यतः", "भविष्यावः", "भविष्यन्ति"],
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में भविष्यतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-273",
       question: "भू धातु के लृट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["भविष्यथ", "भविष्यामः", "भविष्यन्ति", "भविष्यतः"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में भविष्यन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-274",
       question: "भू धातु के लृट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["भविष्यसि", "भविष्यति", "भविष्यामि", "भविष्यथ"],
       correctIndex: 0,
       explanation: "त्वम् के साथ भविष्यसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-275",
       question: "भू धातु के लृट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["भविष्यतः", "भविष्यावः", "भविष्यामः", "भविष्यथः"],
       correctIndex: 3,
       explanation: "युवाम् के साथ भविष्यथः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-276",
       question: "भू धातु के लृट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["भविष्यन्ति", "भविष्यथ", "भविष्यामः", "भविष्यसि"],
       correctIndex: 1,
       explanation: "यूयम् के साथ भविष्यथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-277",
       question: "भू धातु के लृट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["भविष्यति", "भविष्यसि", "भविष्यामि", "भविष्यथ"],
       correctIndex: 2,
       explanation: "अहम् के साथ भविष्यामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-278",
       question: "भू धातु के लृट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["भविष्यावः", "भविष्यतः", "भविष्यथः", "भविष्यामः"],
       correctIndex: 0,
       explanation: "आवाम् के साथ भविष्यावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-279",
       question: "भू धातु के लृट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["भविष्यन्ति", "भविष्यथ", "भविष्यावः", "भविष्यामः"],
       correctIndex: 3,
       explanation: "वयम् के साथ भविष्यामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-280",
       question: "कृ धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["करोति", "करिष्यति", "करोतु", "अकरोत्"],
       correctIndex: 1,
       explanation: "कृ धातु का लृट् लकार में प्रथम पुरुष एकवचन करिष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-281",
       question: "कृ धातु के लृट् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
       options: ["करिष्यथः", "करिष्यावः", "करिष्यतः", "करिष्यन्ति"],
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में करिष्यतः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-282",
       question: "कृ धातु के लृट् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
       options: ["करिष्यन्ति", "करिष्यथ", "करिष्यामः", "करिष्यतः"],
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में करिष्यन्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-283",
       question: "कृ धातु के लृट् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
       options: ["करिष्यति", "करिष्यामि", "करिष्यथ", "करिष्यसि"],
       correctIndex: 3,
       explanation: "त्वम् के साथ करिष्यसि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-284",
       question: "कृ धातु के लृट् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
       options: ["करिष्यतः", "करिष्यथः", "करिष्यावः", "करिष्यामः"],
       correctIndex: 1,
       explanation: "युवाम् के साथ करिष्यथः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-285",
       question: "कृ धातु के लृट् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
       options: ["करिष्यन्ति", "करिष्यामः", "करिष्यथ", "करिष्यसि"],
       correctIndex: 2,
       explanation: "यूयम् के साथ करिष्यथ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-286",
       question: "कृ धातु के लृट् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
       options: ["करिष्यामि", "करिष्यति", "करिष्यसि", "करिष्यथ"],
       correctIndex: 0,
       explanation: "अहम् के साथ करिष्यामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-287",
       question: "कृ धातु के लृट् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
       options: ["करिष्यतः", "करिष्यथः", "करिष्यामः", "करिष्यावः"],
       correctIndex: 3,
       explanation: "आवाम् के साथ करिष्यावः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-288",
       question: "कृ धातु के लृट् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
       options: ["करिष्यन्ति", "करिष्यामः", "करिष्यथ", "करिष्यावः"],
       correctIndex: 1,
       explanation: "वयम् के साथ करिष्यामः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-289",
       question: "लिख् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["लिखति", "लिखतु", "लेखिष्यति", "अलिखत्"],
       correctIndex: 2,
       explanation: "लिख् धातु का लृट् लकार में प्रथम पुरुष एकवचन लेखिष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-290",
       question: "दृश् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["द्रक्ष्यति", "पश्यति", "पश्यतु", "अपश्यत्"],
       correctIndex: 0,
       explanation: "दृश् धातु का भविष्यत्कालिक रूप द्रक्ष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-291",
       question: "श्रु धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["शृणोति", "शृणोतु", "अशृणोत्", "श्रोष्यति"],
       correctIndex: 3,
       explanation: "श्रु धातु का भविष्यत्कालिक रूप श्रोष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-292",
       question: "दा धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["ददाति", "दास्यति", "ददातु", "अददात्"],
       correctIndex: 1,
       explanation: "दा धातु का भविष्यत्कालिक रूप दास्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-293",
       question: "पीने के अर्थ वाली पा धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पिबति", "पिबतु", "पास्यति", "अपिबत्"],
       correctIndex: 2,
       explanation: "पा धातु का भविष्यत्कालिक रूप पास्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-294",
       question: "स्था धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["स्थास्यति", "तिष्ठति", "तिष्ठतु", "अतिष्ठत्"],
       correctIndex: 0,
       explanation: "स्था धातु का भविष्यत्कालिक रूप स्थास्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-295",
       question: "नी धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["नयति", "नयतु", "अनयत्", "नेष्यति"],
       correctIndex: 3,
       explanation: "नी धातु का भविष्यत्कालिक रूप नेष्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-296",
       question: "'अहं श्वः विद्यालयं ______।' रिक्तस्थानं पूरयत।",
       options: ["गच्छति", "गमिष्यामि", "अगच्छम्", "गमिष्यसि"],
       correctIndex: 1,
       explanation: "श्वः आने वाले कल का सूचक है और अहम् उत्तम पुरुष एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-297",
       question: "'बालकाः श्वः उद्याने ______।' रिक्तस्थानं पूरयत।",
       options: ["क्रीडति", "क्रीडिष्यति", "क्रीडिष्यन्ति", "अक्रीडन्"],
@@ -2118,21 +2118,21 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "बालकाः प्रथम पुरुष बहुवचन है, इसलिए क्रीडिष्यन्ति उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-298",
       question: "'त्वं श्वः पत्रं ______।' रिक्तस्थानं पूरयत।",
       options: ["लेखिष्यसि", "लेखिष्यति", "लेखिष्यामि", "अलिखः"],
       correctIndex: 0,
       explanation: "त्वम् के साथ लिख् धातु का लृट् लकार रूप लेखिष्यसि आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-299",
       question: "'वयं श्वः कार्यं ______।' रिक्तस्थानं पूरयत।",
       options: ["करिष्यति", "करिष्यथ", "करिष्यन्ति", "करिष्यामः"],
       correctIndex: 3,
       explanation: "वयम् उत्तम पुरुष बहुवचन है, इसलिए करिष्यामः उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-300",
       question: "निम्नलिखित में से कौन-सा लोट् और लृट् लकार का सही युग्म है?",
       options: [
@@ -2144,196 +2144,196 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "गच्छतु लोट् लकार और गमिष्यति लृट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-301",
       question: "हस् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["हसति", "हसतु", "हसिष्यति", "अहसत्"],
       correctIndex: 2,
       explanation: "हसिष्यति हस् धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-302",
       question: "वद् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["वदिष्यति", "वदति", "वदतु", "अवदत्"],
       correctIndex: 0,
       explanation: "वदिष्यति का अर्थ बोलेगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-303",
       question: "खाद् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["खादति", "खादतु", "अखादत्", "खादिष्यति"],
       correctIndex: 3,
       explanation: "खादिष्यति खाद् धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-304",
       question: "चल् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["चलति", "चलिष्यति", "चलतु", "अचलत्"],
       correctIndex: 1,
       explanation: "चलिष्यति का अर्थ चलेगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-305",
       question: "पत् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पतति", "पततु", "पतिष्यति", "अपतत्"],
       correctIndex: 2,
       explanation: "पतिष्यति पत् धातु का लृट् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-306",
       question: "नम् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["नमिष्यति", "नमति", "नमतु", "अनमत्"],
       correctIndex: 0,
       explanation: "नमिष्यति भविष्यत् काल का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-307",
       question: "रक्ष् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["रक्षति", "रक्षतु", "अरक्षत्", "रक्षिष्यति"],
       correctIndex: 3,
       explanation: "रक्षिष्यति का अर्थ रक्षा करेगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-308",
       question: "स्मृ धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["स्मरति", "स्मरिष्यति", "स्मरतु", "अस्मरत्"],
       correctIndex: 1,
       explanation: "स्मरिष्यति स्मृ धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-309",
       question: "धाव् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["धावति", "धावतु", "धाविष्यति", "अधावत्"],
       correctIndex: 2,
       explanation: "धाविष्यति का अर्थ दौड़ेगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-310",
       question: "वस् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["वत्स्यति", "वसति", "वसतु", "अवसत्"],
       correctIndex: 0,
       explanation: "निवास करने के अर्थ वाली वस् धातु का लृट् रूप वत्स्यति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-311",
       question: "त्यज् धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["त्यजति", "त्यजतु", "अत्यजत्", "त्यक्ष्यति"],
       correctIndex: 3,
       explanation: "त्यक्ष्यति त्यज् धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-312",
       question: "जि धातु के लृट् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["जयति", "जेष्यति", "जयतु", "अजयत्"],
       correctIndex: 1,
       explanation: "जेष्यति का अर्थ जीतेगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-313",
       question: "'द्रक्ष्यति' किस धातु का रूप है?",
       options: ["श्रु", "गम्", "दृश्", "कृ"],
       correctIndex: 2,
       explanation: "द्रक्ष्यति दृश् धातु का लृट् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-314",
       question: "'श्रोष्यति' किस धातु का रूप है?",
       options: ["श्रु", "स्मृ", "दृश्", "वद्"],
       correctIndex: 0,
       explanation: "श्रोष्यति श्रु धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-315",
       question: "'नेष्यति' किस धातु का रूप है?",
       options: ["नम्", "दा", "गम्", "नी"],
       correctIndex: 3,
       explanation: "नेष्यति नी धातु का लृट् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-316",
       question: "'लेखिष्यति' किस धातु का रूप है?",
       options: ["पठ्", "लिख्", "वद्", "कृ"],
       correctIndex: 1,
       explanation: "लेखिष्यति लिख् धातु का भविष्यत्कालिक रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-317",
       question: "'दास्यति' किस धातु का रूप है?",
       options: ["नी", "पा", "दा", "भू"],
       correctIndex: 2,
       explanation: "दास्यति का अर्थ देगा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-318",
       question: "'पास्यति' किस धातु का भविष्यत्कालिक रूप है?",
       options: ["पा", "पत्", "पठ्", "खाद्"],
       correctIndex: 0,
       explanation: "पीने के अर्थ वाली पा धातु से पास्यति बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-319",
       question: "'स्थास्यति' किस धातु का रूप है?",
       options: ["चल्", "गम्", "अस्", "स्था"],
       correctIndex: 3,
       explanation: "स्थास्यति स्था धातु का लृट् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-320",
       question: "'युवां श्वः पुस्तकं ______।' रिक्तस्थानं पूरयत।",
       options: ["पठिष्यतः", "पठिष्यथः", "पठिष्यावः", "पठिष्यन्ति"],
       correctIndex: 1,
       explanation: "युवाम् मध्यम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-321",
       question: "'आवां श्वः नगरं ______।' रिक्तस्थानं पूरयत।",
       options: ["गमिष्यतः", "गमिष्यथः", "गमिष्यावः", "गमिष्यन्ति"],
       correctIndex: 2,
       explanation: "आवाम् के साथ उत्तम पुरुष द्विवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-322",
       question: "'यूयं श्वः गीतं ______।' रिक्तस्थानं पूरयत।",
       options: ["गास्यथ", "गास्यति", "गास्यामि", "गास्यन्ति"],
       correctIndex: 0,
       explanation: "यूयम् मध्यम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-323",
       question: "'बालकौ श्वः फलं ______।' रिक्तस्थानं पूरयत।",
       options: ["खादिष्यति", "खादिष्यथः", "खादिष्यावः", "खादिष्यतः"],
       correctIndex: 3,
       explanation: "बालकौ प्रथम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-324",
       question: "'अहं श्वः जलं ______।' रिक्तस्थानं पूरयत।",
       options: ["पास्यति", "पास्यामि", "पास्यसि", "पास्यन्ति"],
       correctIndex: 1,
       explanation: "अहम् के साथ उत्तम पुरुष एकवचन पास्यामि आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-325",
       question: "'वयं श्वः चलचित्रं ______।' रिक्तस्थानं पूरयत।",
       options: ["द्रक्ष्यति", "द्रक्ष्यथ", "द्रक्ष्यामः", "द्रक्ष्यन्ति"],
       correctIndex: 2,
       explanation: "वयम् के साथ लृट् लकार का उत्तम पुरुष बहुवचन आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-326",
       question: "कर्तव्य का बोध कराने के लिए किस लकार का प्रयोग होता है?",
       options: ["विधिलिङ् लकार", "लट् लकार", "लङ् लकार", "लृट् लकार"],
       correctIndex: 0,
       explanation: "विधिलिङ् लकार कर्तव्य, सलाह और सम्भावना का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-327",
       question: "'पठेत्' किस लकार का रूप है?",
       options: ["लट्", "लङ्", "लोट्", "विधिलिङ्"],
       correctIndex: 3,
       explanation: "पठेत् का अर्थ पढ़ना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-328",
       question:
           "पठ् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2341,7 +2341,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "प्रथम पुरुष एकवचन में पठेत् रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-329",
       question:
           "पठ् धातु के विधिलिङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
@@ -2349,7 +2349,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में पठेताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-330",
       question:
           "पठ् धातु के विधिलिङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
@@ -2357,7 +2357,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में पठेयुः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-331",
       question:
           "पठ् धातु के विधिलिङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
@@ -2365,7 +2365,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "त्वम् के साथ विधिलिङ् लकार में पठेः आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-332",
       question:
           "पठ् धातु के विधिलिङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
@@ -2373,7 +2373,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "युवाम् के साथ पठेतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-333",
       question:
           "पठ् धातु के विधिलिङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
@@ -2381,7 +2381,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "यूयम् के साथ पठेत रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-334",
       question:
           "पठ् धातु के विधिलिङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
@@ -2389,7 +2389,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "अहम् के साथ पठेयम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-335",
       question:
           "पठ् धातु के विधिलिङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
@@ -2397,7 +2397,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "आवाम् के साथ पठेव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-336",
       question:
           "पठ् धातु के विधिलिङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
@@ -2405,7 +2405,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "वयम् के साथ पठेम रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-337",
       question:
           "गम् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2413,7 +2413,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "गच्छेत् का अर्थ जाना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-338",
       question:
           "गम् धातु के विधिलिङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
@@ -2421,7 +2421,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "प्रथम पुरुष द्विवचन में गच्छेताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-339",
       question:
           "गम् धातु के विधिलिङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
@@ -2429,7 +2429,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में गच्छेयुः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-340",
       question:
           "गम् धातु के विधिलिङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
@@ -2437,7 +2437,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "त्वम् के साथ गच्छेः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-341",
       question:
           "गम् धातु के विधिलिङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
@@ -2445,7 +2445,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "युवाम् के साथ गच्छेतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-342",
       question:
           "गम् धातु के विधिलिङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
@@ -2453,7 +2453,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "यूयम् के साथ गच्छेत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-343",
       question:
           "गम् धातु के विधिलिङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
@@ -2461,7 +2461,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "अहम् के साथ गच्छेयम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-344",
       question:
           "गम् धातु के विधिलिङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
@@ -2469,7 +2469,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "आवाम् के साथ गच्छेव रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-345",
       question:
           "गम् धातु के विधिलिङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
@@ -2477,7 +2477,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "वयम् के साथ गच्छेम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-346",
       question:
           "भू धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2485,7 +2485,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "भवेत् का अर्थ होना चाहिए या हो सकता है होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-347",
       question:
           "भू धातु के विधिलिङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
@@ -2493,7 +2493,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "प्रथम पुरुष द्विवचन में भवेताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-348",
       question:
           "भू धातु के विधिलिङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
@@ -2501,7 +2501,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "प्रथम पुरुष बहुवचन में भवेयुः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-349",
       question:
           "भू धातु के विधिलिङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
@@ -2509,7 +2509,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "त्वम् के साथ भवेः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-350",
       question:
           "भू धातु के विधिलिङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
@@ -2517,7 +2517,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "युवाम् के साथ भवेतम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-351",
       question:
           "भू धातु के विधिलिङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
@@ -2525,7 +2525,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "यूयम् के साथ भवेत का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-352",
       question:
           "भू धातु के विधिलिङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
@@ -2533,7 +2533,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "अहम् के साथ भवेयम् रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-353",
       question:
           "भू धातु के विधिलिङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
@@ -2541,7 +2541,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "आवाम् के साथ भवेव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-354",
       question:
           "भू धातु के विधिलिङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
@@ -2549,7 +2549,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "वयम् के साथ भवेम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-355",
       question:
           "कृ धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2557,7 +2557,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "कुर्यात् का अर्थ करना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-356",
       question:
           "कृ धातु के विधिलिङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
@@ -2565,7 +2565,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "प्रथम पुरुष द्विवचन में कुर्याताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-357",
       question:
           "कृ धातु के विधिलिङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
@@ -2573,7 +2573,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "प्रथम पुरुष बहुवचन में कुर्युः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-358",
       question:
           "कृ धातु के विधिलिङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
@@ -2581,7 +2581,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "त्वम् के साथ कुर्याः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-359",
       question:
           "कृ धातु के विधिलिङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
@@ -2589,7 +2589,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "युवाम् के साथ कुर्यातम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-360",
       question:
           "कृ धातु के विधिलिङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
@@ -2597,7 +2597,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "यूयम् के साथ कुर्यात रूप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-361",
       question:
           "कृ धातु के विधिलिङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
@@ -2605,7 +2605,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "अहम् के साथ कुर्याम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-362",
       question:
           "कृ धातु के विधिलिङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
@@ -2613,7 +2613,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "आवाम् के साथ कुर्याव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-363",
       question:
           "कृ धातु के विधिलिङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
@@ -2621,7 +2621,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "वयम् के साथ कुर्याम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-364",
       question:
           "अस् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2629,7 +2629,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "स्यात् अस् धातु का विधिलिङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-365",
       question:
           "अस् धातु के विधिलिङ् लकार में प्रथम पुरुष द्विवचन का रूप क्या है?",
@@ -2637,7 +2637,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "प्रथम पुरुष द्विवचन में स्याताम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-366",
       question:
           "अस् धातु के विधिलिङ् लकार में प्रथम पुरुष बहुवचन का रूप क्या है?",
@@ -2645,7 +2645,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "प्रथम पुरुष बहुवचन में स्युः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-367",
       question:
           "अस् धातु के विधिलिङ् लकार में मध्यम पुरुष एकवचन का रूप क्या है?",
@@ -2653,7 +2653,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "त्वम् के साथ स्याः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-368",
       question:
           "अस् धातु के विधिलिङ् लकार में मध्यम पुरुष द्विवचन का रूप क्या है?",
@@ -2661,7 +2661,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "युवाम् के साथ स्यातम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-369",
       question:
           "अस् धातु के विधिलिङ् लकार में मध्यम पुरुष बहुवचन का रूप क्या है?",
@@ -2669,7 +2669,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "यूयम् के साथ स्यात का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-370",
       question:
           "अस् धातु के विधिलिङ् लकार में उत्तम पुरुष एकवचन का रूप क्या है?",
@@ -2677,7 +2677,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "अहम् के साथ स्याम् का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-371",
       question:
           "अस् धातु के विधिलिङ् लकार में उत्तम पुरुष द्विवचन का रूप क्या है?",
@@ -2685,7 +2685,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "आवाम् के साथ स्याव का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-372",
       question:
           "अस् धातु के विधिलिङ् लकार में उत्तम पुरुष बहुवचन का रूप क्या है?",
@@ -2693,7 +2693,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "वयम् के साथ स्याम का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-373",
       question:
           "लिख् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2701,7 +2701,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "लिखेत् का अर्थ लिखना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-374",
       question:
           "वद् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2709,7 +2709,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "वदेत् का अर्थ बोलना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-375",
       question:
           "खाद् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2717,7 +2717,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "खादेत् खाद् धातु का विधिलिङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-376",
       question:
           "दृश् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2725,7 +2725,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "पश्येत् का अर्थ देखना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-377",
       question:
           "श्रु धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2733,7 +2733,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "शृणुयात् का अर्थ सुनना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-378",
       question:
           "दा धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2741,14 +2741,14 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "दद्यात् का अर्थ देना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-379",
       question: "पीने के अर्थ वाली पा धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
       options: ["पिबति", "पिबतु", "पास्यति", "पिबेत्"],
       correctIndex: 3,
       explanation: "पिबेत् का अर्थ पीना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-380",
       question:
           "स्था धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2756,7 +2756,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "तिष्ठेत् स्था धातु का विधिलिङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-381",
       question:
           "नी धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2764,7 +2764,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "नयेत् का अर्थ ले जाना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-382",
       question:
           "रक्ष् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2772,7 +2772,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "रक्षेत् का अर्थ रक्षा करनी चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-383",
       question:
           "स्मृ धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2780,7 +2780,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "स्मरेत् का अर्थ स्मरण करना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-384",
       question:
           "त्यज् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2788,7 +2788,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "त्यजेत् का अर्थ त्याग करना चाहिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-385",
       question:
           "नम् धातु के विधिलिङ् लकार में प्रथम पुरुष एकवचन का रूप क्या है?",
@@ -2796,98 +2796,98 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "नमेत् नम् धातु का विधिलिङ् लकार रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-386",
       question: "'छात्रः प्रतिदिनं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["पठेत्", "पठति", "पठतु", "अपठत्"],
       correctIndex: 0,
       explanation: "छात्र को प्रतिदिन पढ़ना चाहिए, इसलिए पठेत् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-387",
       question: "'मनुष्यः सत्यं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["वदति", "वदतु", "वदिष्यति", "वदेत्"],
       correctIndex: 3,
       explanation: "मनुष्य को सत्य बोलना चाहिए।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-388",
       question: "'त्वं परिश्रमं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["कुर्यात्", "कुर्याः", "कुर्याम्", "कुर्युः"],
       correctIndex: 1,
       explanation: "त्वम् मध्यम पुरुष एकवचन है, इसलिए कुर्याः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-389",
       question: "'वयं पर्यावरणं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["रक्षेत्", "रक्षेयुः", "रक्षेम", "रक्षेत"],
       correctIndex: 2,
       explanation: "वयम् के साथ उत्तम पुरुष बहुवचन रक्षेम आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-390",
       question: "'बालकाः गुरून् ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["नमेयुः", "नमेत्", "नमेम", "नमेत"],
       correctIndex: 0,
       explanation: "बालकाः प्रथम पुरुष बहुवचन है, इसलिए नमेयुः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-391",
       question: "'अहं सत्यं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["वदेत्", "वदेः", "वदेयुः", "वदेयम्"],
       correctIndex: 3,
       explanation: "अहम् के साथ उत्तम पुरुष एकवचन वदेयम् आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-392",
       question: "'युवां पुस्तकं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["पठेताम्", "पठेतम्", "पठेव", "पठेम"],
       correctIndex: 1,
       explanation: "युवाम् मध्यम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-393",
       question: "'आवां विद्यालयं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["गच्छेताम्", "गच्छेतम्", "गच्छेव", "गच्छेम"],
       correctIndex: 2,
       explanation: "आवाम् उत्तम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-394",
       question: "'यूयं जलं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["पिबेत", "पिबेत्", "पिबेयुः", "पिबेम"],
       correctIndex: 0,
       explanation: "यूयम् मध्यम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-395",
       question: "'बालकौ पाठं ______।' विधिलिङ् लकारे रिक्तस्थानं पूरयत।",
       options: ["पठेतम्", "पठेव", "पठेयुः", "पठेताम्"],
       correctIndex: 3,
       explanation: "बालकौ प्रथम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-396",
       question: "निम्नलिखित में से कौन-सा विधिलिङ् लकार का रूप नहीं है?",
       options: ["पठेत्", "पठिष्यति", "गच्छेत्", "कुर्यात्"],
       correctIndex: 1,
       explanation: "पठिष्यति लृट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-397",
       question: "'पठति' का समान पुरुष और वचन में विधिलिङ् लकार रूप क्या है?",
       options: ["पठतु", "अपठत्", "पठेत्", "पठिष्यति"],
       correctIndex: 2,
       explanation: "पठति का विधिलिङ् लकार रूप पठेत् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-398",
       question: "'करोति' का समान पुरुष और वचन में विधिलिङ् लकार रूप क्या है?",
       options: ["कुर्यात्", "करोतु", "अकरोत्", "करिष्यति"],
       correctIndex: 0,
       explanation: "करोति लट् लकार तथा कुर्यात् विधिलिङ् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-399",
       question:
           "'गच्छन्ति' का समान पुरुष और वचन में विधिलिङ् लकार रूप क्या है?",
@@ -2895,7 +2895,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "प्रथम पुरुष बहुवचन में गच्छेयुः विधिलिङ् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-400",
       question:
           "निम्नलिखित में से कौन-सा लृट् और विधिलिङ् लकार का सही युग्म है?",
@@ -2908,7 +2908,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "करिष्यति लृट् लकार और कुर्यात् विधिलिङ् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-401",
       question: "संस्कृत व्याकरण में पुरुष कितने प्रकार के होते हैं?",
       options: ["दो", "तीन", "चार", "पाँच"],
@@ -2916,7 +2916,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "संस्कृत में प्रथम पुरुष, मध्यम पुरुष और उत्तम पुरुष होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-402",
       question: "संस्कृत व्याकरण में पुरुष के प्रकार कौन-कौन से हैं?",
       options: [
@@ -2928,7 +2928,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "संस्कृत व्याकरण में पुरुष के तीन प्रकार होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-403",
       question: "बोलने वाले के लिए किस पुरुष का प्रयोग होता है?",
       options: [
@@ -2940,7 +2940,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "स्वयं बोलने वाले के लिए उत्तम पुरुष का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-404",
       question: "सुनने वाले के लिए किस पुरुष का प्रयोग होता है?",
       options: [
@@ -2953,7 +2953,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "जिससे बात की जाती है, उसके लिए मध्यम पुरुष का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-405",
       question: "जिसके विषय में बात की जाती है, उसके लिए सामान्यतः किस पुरुष का प्रयोग होता है?",
       options: [
@@ -2966,7 +2966,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "अन्य व्यक्ति या वस्तु के लिए प्रथम पुरुष का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-406",
       question: "'अहम्' किस पुरुष का सर्वनाम है?",
       options: [
@@ -2978,7 +2978,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "अहम् उत्तम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-407",
       question: "'त्वम्' किस पुरुष का सर्वनाम है?",
       options: [
@@ -2990,7 +2990,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "त्वम् मध्यम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-408",
       question: "'सः' किस पुरुष का सर्वनाम है?",
       options: [
@@ -3002,7 +3002,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "सः प्रथम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-409",
       question: "'आवाम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3014,7 +3014,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "आवाम् का अर्थ हम दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-410",
       question: "'युवाम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3026,7 +3026,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "युवाम् का अर्थ तुम दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-411",
       question: "'वयम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3038,7 +3038,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "वयम् का अर्थ हम सब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-412",
       question: "'यूयम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3050,7 +3050,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "यूयम् का अर्थ तुम सब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-413",
       question: "'तौ' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3062,7 +3062,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "तौ का अर्थ वे दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-414",
       question: "'ते पठन्ति।' वाक्य में कर्ता किस पुरुष और वचन का है?",
       options: [
@@ -3074,7 +3074,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "यहाँ ते प्रथम पुरुष बहुवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-415",
       question: "'सा' किस पुरुष का सर्वनाम है?",
       options: [
@@ -3086,7 +3086,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "सा प्रथम पुरुष एकवचन स्त्रीलिंग का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-416",
       question: "'ताः' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3098,7 +3098,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "ताः प्रथम पुरुष बहुवचन स्त्रीलिंग का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-417",
       question: "'रामः पठति।' वाक्य में कर्ता किस पुरुष का है?",
       options: [
@@ -3110,7 +3110,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "रामः प्रथम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-418",
       question: "'अहं लिखामि।' वाक्य में कर्ता किस पुरुष का है?",
       options: [
@@ -3122,7 +3122,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "अहम् उत्तम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-419",
       question: "'त्वं गच्छसि।' वाक्य में कर्ता किस पुरुष का है?",
       options: [
@@ -3134,7 +3134,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "त्वम् मध्यम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-420",
       question: "'बालकौ क्रीडतः।' वाक्य में क्रिया किस पुरुष और वचन की है?",
       options: [
@@ -3146,7 +3146,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "क्रीडतः प्रथम पुरुष द्विवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-421",
       question: "'छात्राः पठन्ति।' वाक्य में क्रिया किस पुरुष की है?",
       options: [
@@ -3158,7 +3158,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "पठन्ति प्रथम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-422",
       question: "'आवां क्रीडावः।' वाक्य में क्रिया किस पुरुष की है?",
       options: [
@@ -3170,7 +3170,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "क्रीडावः उत्तम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-423",
       question: "'युवां लिखथः।' वाक्य में क्रिया किस पुरुष की है?",
       options: [
@@ -3182,7 +3182,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "लिखथः मध्यम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-424",
       question: "'वयं खादामः।' वाक्य में क्रिया किस पुरुष और वचन की है?",
       options: [
@@ -3194,7 +3194,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "खादामः उत्तम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-425",
       question: "'यूयं पिबथ।' वाक्य में क्रिया किस पुरुष और वचन की है?",
       options: [
@@ -3206,84 +3206,84 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "पिबथ मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-426",
       question: "'______ हसामि।' उचित कर्ता चुनिए।",
       options: ["अहम्", "त्वम्", "सः", "वयम्"],
       correctIndex: 0,
       explanation: "हसामि उत्तम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-427",
       question: "'______ धावसि।' उचित कर्ता चुनिए।",
       options: ["सः", "अहम्", "त्वम्", "ते"],
       correctIndex: 2,
       explanation: "धावसि मध्यम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-428",
       question: "'______ वदन्ति।' उचित कर्ता चुनिए।",
       options: ["अहम्", "त्वम्", "आवाम्", "ते"],
       correctIndex: 3,
       explanation: "वदन्ति प्रथम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-429",
       question: "'______ नमावः।' उचित कर्ता चुनिए।",
       options: ["युवाम्", "आवाम्", "तौ", "वयम्"],
       correctIndex: 1,
       explanation: "नमावः उत्तम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-430",
       question: "'______ पश्यथः।' उचित कर्ता चुनिए।",
       options: ["युवाम्", "आवाम्", "तौ", "यूयम्"],
       correctIndex: 0,
       explanation: "पश्यथः मध्यम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-431",
       question: "'______ रक्षामः।' उचित कर्ता चुनिए।",
       options: ["ते", "यूयम्", "वयम्", "अहम्"],
       correctIndex: 2,
       explanation: "रक्षामः उत्तम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-432",
       question: "'______ चलथ।' उचित कर्ता चुनिए।",
       options: ["वयम्", "ते", "त्वम्", "यूयम्"],
       correctIndex: 3,
       explanation: "चलथ मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-433",
       question: "'______ तिष्ठतः।' उचित कर्ता चुनिए।",
       options: ["युवाम्", "तौ", "आवाम्", "वयम्"],
       correctIndex: 1,
       explanation: "तिष्ठतः प्रथम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-434",
       question: "'______ स्मरति।' उचित कर्ता चुनिए।",
       options: ["सः", "त्वम्", "अहम्", "वयम्"],
       correctIndex: 0,
       explanation: "स्मरति प्रथम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-435",
       question: "'______ जयन्ति।' उचित कर्ता चुनिए।",
       options: ["अहम्", "त्वम्", "बालकाः", "बालकः"],
       correctIndex: 2,
       explanation: "जयन्ति प्रथम पुरुष बहुवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-436",
       question: "'भवान्' के साथ किस पुरुष की क्रिया का प्रयोग होता है?",
       options: ["मध्यम पुरुष", "उत्तम पुरुष", "सभी पुरुष", "प्रथम पुरुष"],
       correctIndex: 3,
       explanation: "भवान् के साथ प्रथम पुरुष एकवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-437",
       question: "'भवती' के साथ किस पुरुष की क्रिया आती है?",
       options: [
@@ -3295,28 +3295,28 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "भवती आदरसूचक स्त्रीलिंग रूप है और इसके साथ प्रथम पुरुष की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-438",
       question: "'भवान् कुत्र ______?' रिक्तस्थानं पूरयत।",
       options: ["गच्छति", "गच्छसि", "गच्छामि", "गच्छन्ति"],
       correctIndex: 0,
       explanation: "भवान् के साथ प्रथम पुरुष एकवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-439",
       question: "'भवन्तः किं ______?' रिक्तस्थानं पूरयत।",
       options: ["करोति", "करोषि", "कुर्वन्ति", "कुर्मः"],
       correctIndex: 2,
       explanation: "भवन्तः के साथ प्रथम पुरुष बहुवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-440",
       question: "'भवती पुस्तकं ______।' रिक्तस्थानं पूरयत।",
       options: ["पठसि", "पठामि", "पठन्ति", "पठति"],
       correctIndex: 3,
       explanation: "भवती के साथ प्रथम पुरुष एकवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-441",
       question: "'अगच्छाम' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3328,7 +3328,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "अगच्छाम लङ् लकार के उत्तम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-442",
       question: "'करिष्यसि' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3340,7 +3340,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "करिष्यसि लृट् लकार के मध्यम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-443",
       question: "'भवन्तु' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3352,7 +3352,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "भवन्तु लोट् लकार के प्रथम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-444",
       question: "'पठेव' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3364,7 +3364,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "पठेव विधिलिङ् लकार के उत्तम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-445",
       question: "'कुर्यातम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3377,7 +3377,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "कुर्यातम् कृ धातु के विधिलिङ् लकार का मध्यम पुरुष द्विवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-446",
       question: "'आसीत्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3389,7 +3389,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "आसीत् अस् धातु के लङ् लकार का प्रथम पुरुष एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-447",
       question: "'गच्छानि' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3401,7 +3401,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "गच्छानि लोट् लकार के उत्तम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-448",
       question: "'द्रक्ष्यथ' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3414,7 +3414,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "द्रक्ष्यथ दृश् धातु के लृट् लकार का मध्यम पुरुष बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-449",
       question: "'स्युः' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3427,7 +3427,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "स्युः अस् धातु के विधिलिङ् लकार का प्रथम पुरुष बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-450",
       question: "'अकरवम्' किस पुरुष और वचन का रूप है?",
       options: [
@@ -3439,14 +3439,14 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "अकरवम् कृ धातु के लङ् लकार का उत्तम पुरुष एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-451",
       question: "संस्कृत व्याकरण में वाच्य कितने प्रकार के होते हैं?",
       options: ["दो", "चार", "तीन", "पाँच"],
       correctIndex: 2,
       explanation: "संस्कृत में कर्तृवाच्य, कर्मवाच्य और भाववाच्य होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-452",
       question: "संस्कृत में वाच्य के प्रकार कौन-कौन से हैं?",
       options: [
@@ -3459,21 +3459,21 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "क्रिया की प्रधानता के आधार पर वाच्य के तीन प्रकार होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-453",
       question: "जिस वाक्य में कर्ता प्रधान होता है, उसे क्या कहते हैं?",
       options: ["कर्मवाच्य", "कर्तृवाच्य", "भाववाच्य", "इनमें से कोई नहीं"],
       correctIndex: 1,
       explanation: "कर्तृवाच्य में कर्ता की प्रधानता होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-454",
       question: "जिस वाक्य में कर्म प्रधान होता है, उसे क्या कहते हैं?",
       options: ["कर्मवाच्य", "कर्तृवाच्य", "भाववाच्य", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "कर्मवाच्य में कर्म की प्रधानता होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-455",
       question:
           "जिस वाक्य में क्रिया का भाव प्रधान होता है, उसे क्या कहते हैं?",
@@ -3481,14 +3481,14 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "भाववाच्य में क्रिया के भाव की प्रधानता होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-456",
       question: "कर्तृवाच्य में कर्ता किस विभक्ति में होता है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "प्रथमा"],
       correctIndex: 3,
       explanation: "कर्तृवाच्य में कर्ता प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-457",
       question: "कर्तृवाच्य में सामान्यतः कर्म किस विभक्ति में होता है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "सप्तमी"],
@@ -3496,28 +3496,28 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "कर्तृवाच्य में सामान्यतः कर्म द्वितीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-458",
       question: "कर्मवाच्य में कर्ता किस विभक्ति में होता है?",
       options: ["तृतीया", "प्रथमा", "द्वितीया", "षष्ठी"],
       correctIndex: 0,
       explanation: "कर्मवाच्य में कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-459",
       question: "कर्मवाच्य में कर्म किस विभक्ति में होता है?",
       options: ["द्वितीया", "तृतीया", "प्रथमा", "चतुर्थी"],
       correctIndex: 2,
       explanation: "कर्मवाच्य में कर्म प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-460",
       question: "भाववाच्य में कर्ता किस विभक्ति में होता है?",
       options: ["प्रथमा", "द्वितीया", "पंचमी", "तृतीया"],
       correctIndex: 3,
       explanation: "भाववाच्य में कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-461",
       question: "कर्तृवाच्य में क्रिया किसके अनुसार होती है?",
       options: [
@@ -3530,7 +3530,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "कर्तृवाच्य में क्रिया कर्ता के पुरुष और वचन के अनुसार होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-462",
       question: "कर्मवाच्य में क्रिया किसके अनुसार होती है?",
       options: [
@@ -3543,7 +3543,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "कर्मवाच्य में क्रिया कर्म के पुरुष और वचन के अनुसार होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-463",
       question: "भाववाच्य में क्रिया किस पुरुष और वचन में होती है?",
       options: [
@@ -3555,7 +3555,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "भाववाच्य में क्रिया सदैव प्रथम पुरुष एकवचन में होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-464",
       question:
           "भाववाच्य का प्रयोग मुख्यतः किस प्रकार की धातुओं के साथ होता है?",
@@ -3563,7 +3563,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "भाववाच्य में अकर्मक क्रिया का भाव प्रधान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-465",
       question:
           "कर्मवाच्य का प्रयोग सामान्यतः किस प्रकार की धातुओं के साथ होता है?",
@@ -3571,28 +3571,28 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "कर्मवाच्य में कर्म की प्रधानता होती है, इसलिए सकर्मक धातु का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-466",
       question: "'रामः पुस्तकं पठति।' कौन-सा वाच्य है?",
       options: ["कर्तृवाच्य", "कर्मवाच्य", "भाववाच्य", "इनमें से कोई नहीं"],
       correctIndex: 0,
       explanation: "इस वाक्य में रामः कर्ता प्रधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-467",
       question: "'रामेण पुस्तकं पठ्यते।' कौन-सा वाच्य है?",
       options: ["भाववाच्य", "कर्तृवाच्य", "कर्मवाच्य", "इनमें से कोई नहीं"],
       correctIndex: 2,
       explanation: "इस वाक्य में पुस्तकम् कर्म प्रधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-468",
       question: "'बालकेन हस्यते।' कौन-सा वाच्य है?",
       options: ["कर्तृवाच्य", "कर्मवाच्य", "इनमें से कोई नहीं", "भाववाच्य"],
       correctIndex: 3,
       explanation: "हँसने की अकर्मक क्रिया का भाव प्रधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-469",
       question: "'सीता पत्रं लिखति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3604,7 +3604,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "कर्मवाच्य में सीता का तृतीया विभक्ति रूप सीतया होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-470",
       question: "'बालकः फलं खादति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3616,7 +3616,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "कर्मवाच्य में बालकेन और खाद्यते का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-471",
       question: "'अहं पुस्तकं पठामि।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3628,7 +3628,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "अहम् का तृतीया विभक्ति रूप मया होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-472",
       question: "'त्वं पत्रं लिखसि।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3640,7 +3640,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "त्वम् का तृतीया विभक्ति रूप त्वया होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-473",
       question: "'वयं कार्यं कुर्मः।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3652,7 +3652,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "वयम् का तृतीया विभक्ति रूप अस्माभिः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-474",
       question: "'यूयं जलं पिबथ।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3664,7 +3664,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "यूयम् का तृतीया विभक्ति रूप युष्माभिः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-475",
       question: "'छात्राः पाठं पठन्ति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3677,7 +3677,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "छात्राः का तृतीया बहुवचन छात्रैः तथा पाठम् का प्रथमा एकवचन पाठः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-476",
       question: "'बालिका गीतं गायति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3689,7 +3689,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "कर्मवाच्य में बालिकया और गीयते का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-477",
       question: "'शिक्षकः छात्रं पश्यति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3701,7 +3701,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "दृश् धातु का कर्मवाच्य रूप दृश्यते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-478",
       question: "'माता भोजनं पचति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3713,7 +3713,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "माता का तृतीया विभक्ति रूप मात्रा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-479",
       question: "'पिता धनं ददाति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3726,7 +3726,7 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "पिता का तृतीया रूप पित्रा तथा दा धातु का कर्मवाच्य रूप दीयते है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-480",
       question: "'रामः सत्यं वदति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3738,7 +3738,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "वद् धातु का कर्मवाच्य रूप उच्यते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-481",
       question: "'बालकः पुस्तकानि पठति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3750,7 +3750,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "पुस्तकानि बहुवचन है, इसलिए पठ्यन्ते का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-482",
       question: "'सीता पत्रे लिखति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3762,7 +3762,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "यहाँ पत्रे द्विवचन है, इसलिए लिख्येते का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-483",
       question: "'बालकः फलानि खादति।' का कर्मवाच्य रूप क्या होगा?",
       options: [
@@ -3774,7 +3774,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "फलानि बहुवचन है, इसलिए खाद्यन्ते उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-484",
       question: "'रामेण पुस्तकं पठ्यते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3786,7 +3786,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "कर्तृवाच्य में रामः प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-485",
       question: "'मया पत्रं लिख्यते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3798,7 +3798,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "मया का प्रथमा विभक्ति रूप अहम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-486",
       question: "'त्वया कार्यं क्रियते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3810,7 +3810,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "त्वया का प्रथमा रूप त्वम् है और उसकी क्रिया करोषि है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-487",
       question: "'अस्माभिः गीतं गीयते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3822,7 +3822,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 2,
       explanation: "अस्माभिः का प्रथमा बहुवचन रूप वयम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-488",
       question: "'युष्माभिः पुस्तकं पठ्यते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3834,7 +3834,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "युष्माभिः का प्रथमा बहुवचन रूप यूयम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-489",
       question: "'बालकः हसति।' का भाववाच्य रूप क्या होगा?",
       options: [
@@ -3846,7 +3846,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "हस् अकर्मक धातु है, इसलिए भाववाच्य में हस्यते आता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-490",
       question: "'रामः धावति।' का भाववाच्य रूप क्या होगा?",
       options: [
@@ -3858,14 +3858,14 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "भाववाच्य में कर्ता रामेण और क्रिया धाव्यते होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-491",
       question: "'अहं हसामि।' का भाववाच्य रूप क्या होगा?",
       options: ["अहं हस्यते।", "मया हसामि।", "मया हस्यते।", "अहं हसति।"],
       correctIndex: 2,
       explanation: "भाववाच्य में अहम् का मया रूप और हस्यते क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-492",
       question: "'त्वं तिष्ठसि।' का भाववाच्य रूप क्या होगा?",
       options: [
@@ -3877,7 +3877,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 3,
       explanation: "स्था धातु का भाववाच्य रूप स्थीयते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-493",
       question: "'बालकाः क्रीडन्ति।' का भाववाच्य रूप क्या होगा?",
       options: [
@@ -3889,7 +3889,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 1,
       explanation: "भाववाच्य में कर्ता बहुवचन होने पर भी क्रिया प्रथम पुरुष एकवचन में होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-494",
       question: "'वयं हसामः।' का भाववाच्य रूप क्या होगा?",
       options: [
@@ -3901,7 +3901,7 @@ class Class10SanskritGrammarCh05 {
       correctIndex: 0,
       explanation: "भाववाच्य में क्रिया सदैव प्रथम पुरुष एकवचन में होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-495",
       question: "'बालकेन सुप्यते।' का कर्तृवाच्य रूप क्या होगा?",
       options: [
@@ -3914,35 +3914,35 @@ class Class10SanskritGrammarCh05 {
       explanation:
           "स्वप् धातु का कर्तृवाच्य में प्रथम पुरुष एकवचन रूप स्वपिति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-496",
       question: "'पठ्यते' किस धातु का कर्मवाच्य रूप है?",
       options: ["लिख्", "कृ", "दृश्", "पठ्"],
       correctIndex: 3,
       explanation: "पठ् धातु का लट् लकार में कर्मवाच्य रूप पठ्यते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-497",
       question: "'क्रियते' किस धातु का कर्मवाच्य रूप है?",
       options: ["गम्", "कृ", "भू", "दा"],
       correctIndex: 1,
       explanation: "कृ धातु का कर्मवाच्य रूप क्रियते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-498",
       question: "'श्रूयते' किस धातु का कर्मवाच्य रूप है?",
       options: ["श्रु", "दृश्", "स्मृ", "वद्"],
       correctIndex: 0,
       explanation: "श्रु धातु का कर्मवाच्य रूप श्रूयते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-499",
       question: "'नीयते' किस धातु का कर्मवाच्य रूप है?",
       options: ["दा", "गम्", "नी", "पा"],
       correctIndex: 2,
       explanation: "नी धातु का कर्मवाच्य रूप नीयते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-05-500",
       question: "निम्नलिखित में से कर्तृवाच्य, कर्मवाच्य और भाववाच्य का सही क्रम कौन-सा है?",
       options: [

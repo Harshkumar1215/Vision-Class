@@ -1,4 +1,4 @@
-import '../../../screens/practice/mcq_practice_page.dart';
+import 'sanskrit_grammar_mcq.dart';
 
 class Class10SanskritGrammarCh06 {
   static const String title = 'कारक और विभक्ति';
@@ -14,15 +14,15 @@ class Class10SanskritGrammarCh06 {
     'सम्बोधन एवं विभक्ति प्रयोग',
   ];
 
-  static const questions = <MCQQuestion>[
-    MCQQuestion(
+  static const questions = <SanskritGrammarMcq>[
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-001",
       question: "संज्ञा या सर्वनाम का क्रिया के साथ सम्बन्ध क्या कहलाता है?",
       options: ["संधि", "कारक", "समास", "प्रत्यय"],
       correctIndex: 1,
       explanation: "संज्ञा या सर्वनाम का क्रिया के साथ व्याकरणिक सम्बन्ध कारक कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-002",
       question: "पाणिनीय संस्कृत व्याकरण में मुख्य कारक कितने होते हैं?",
       options: ["चार", "पाँच", "आठ", "छह"],
@@ -30,7 +30,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "कर्ता, कर्म, करण, सम्प्रदान, अपादान और अधिकरण छह मुख्य कारक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-003",
       question: "संस्कृत में मुख्य विभक्तियाँ कितनी होती हैं?",
       options: ["सात", "पाँच", "छह", "नौ"],
@@ -38,21 +38,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "संस्कृत में प्रथमा से सप्तमी तक सात मुख्य विभक्तियाँ होती हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-004",
       question: "क्रिया करने वाले को क्या कहते हैं?",
       options: ["कर्म", "करण", "कर्ता", "अधिकरण"],
       correctIndex: 2,
       explanation: "क्रिया के सम्पादन में स्वतंत्र रूप से कार्य करने वाला कर्ता कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-005",
       question: "कर्तृवाच्य में कर्ता के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "प्रथमा", "तृतीया", "चतुर्थी"],
       correctIndex: 1,
       explanation: "कर्तृवाच्य में कर्ता सामान्यतः प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-006",
       question: "कर्तृवाच्य में कर्म के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "तृतीया", "पंचमी", "द्वितीया"],
@@ -60,21 +60,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "कर्तृवाच्य में कर्म सामान्यतः द्वितीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-007",
       question: "कर्ता कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["ने", "को", "से", "में"],
       correctIndex: 0,
       explanation: "हिन्दी में कर्ता कारक का चिह्न ने माना जाता है, यद्यपि अनेक वाक्यों में यह नहीं लगता।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-008",
       question: "कर्म कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["ने", "का", "को", "पर"],
       correctIndex: 2,
       explanation: "हिन्दी में कर्म कारक का सामान्य चिह्न को होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-009",
       question: "कर्ता कारक का पाणिनीय सूत्र क्या है?",
       options: [
@@ -87,7 +87,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "क्रिया के सम्पादन में स्वतंत्र व्यक्ति या वस्तु को कर्ता कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-010",
       question: "कर्म कारक का प्रमुख पाणिनीय सूत्र क्या है?",
       options: [
@@ -99,112 +99,112 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "कर्ता क्रिया द्वारा जिसे सबसे अधिक प्राप्त करना चाहता है, वह कर्म कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-011",
       question: "'रामः पठति।' वाक्य में कर्ता कौन है?",
       options: ["रामः", "पठति", "दोनों", "कोई नहीं"],
       correctIndex: 0,
       explanation: "राम पढ़ने का कार्य करता है, इसलिए रामः कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-012",
       question: "'बालकः क्रीडति।' वाक्य में 'बालकः' किस विभक्ति में है?",
       options: ["द्वितीया", "तृतीया", "प्रथमा", "चतुर्थी"],
       correctIndex: 2,
       explanation: "बालकः कर्ता है और प्रथमा विभक्ति एकवचन में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-013",
       question: "'सीता गायति।' वाक्य में कर्ता कौन है?",
       options: ["गायति", "सीता", "दोनों", "कोई नहीं"],
       correctIndex: 1,
       explanation: "सीता गाने का कार्य करती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-014",
       question: "'गजः चलति।' वाक्य में कर्ता कौन है?",
       options: ["चलति", "गजम्", "गजेन", "गजः"],
       correctIndex: 3,
       explanation: "गजः चलने की क्रिया का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-015",
       question: "'बालकौ पठतः।' वाक्य में कर्ता किस वचन में है?",
       options: ["द्विवचन", "एकवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 0,
       explanation: "बालकौ दो बालकों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-016",
       question: "'छात्राः लिखन्ति।' वाक्य में कर्ता किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 2,
       explanation: "छात्राः प्रथमा विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-017",
       question: "'नदी वहति।' वाक्य में कर्ता कौन है?",
       options: ["वहति", "नदी", "नद्या", "नद्याम्"],
       correctIndex: 1,
       explanation: "नदी बहने की क्रिया का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-018",
       question: "'सूर्यः उदेति।' वाक्य में 'सूर्यः' किस कारक में है?",
       options: ["कर्म", "करण", "अपादान", "कर्ता"],
       correctIndex: 3,
       explanation: "सूर्य उदित होने की क्रिया का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-019",
       question: "'पक्षिणः उड्डयन्ते।' वाक्य में कर्ता कौन है?",
       options: ["पक्षिणः", "उड्डयन्ते", "पक्षिणा", "पक्षिणम्"],
       correctIndex: 0,
       explanation: "पक्षिणः उड़ने की क्रिया का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-020",
       question: "'पुष्पं विकसति।' वाक्य में 'पुष्पम्' किस विभक्ति में है?",
       options: ["द्वितीया", "तृतीया", "प्रथमा", "पंचमी"],
       correctIndex: 2,
       explanation: "पुष्पम् नपुंसकलिंग कर्ता है और यहाँ प्रथमा विभक्ति में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-021",
       question: "'अहम् पठामि।' वाक्य में कर्ता कौन है?",
       options: ["पठामि", "अहम्", "माम्", "मया"],
       correctIndex: 1,
       explanation: "अहम् उत्तम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-022",
       question: "'त्वं लिखसि।' वाक्य में कर्ता कौन है?",
       options: ["त्वाम्", "लिखसि", "त्वया", "त्वम्"],
       correctIndex: 3,
       explanation: "त्वम् मध्यम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-023",
       question: "'वयं क्रीडामः।' वाक्य में कर्ता कौन है?",
       options: ["वयम्", "क्रीडामः", "अस्मान्", "अस्माभिः"],
       correctIndex: 0,
       explanation: "वयम् उत्तम पुरुष बहुवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-024",
       question: "'युवां पठथः।' वाक्य में कर्ता किस वचन में है?",
       options: ["एकवचन", "बहुवचन", "द्विवचन", "कोई नहीं"],
       correctIndex: 2,
       explanation: "युवाम् मध्यम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-025",
       question: "'सा नृत्यति।' वाक्य में कर्ता कौन है?",
       options: ["नृत्यति", "सा", "ताम्", "तया"],
       correctIndex: 1,
       explanation: "सा स्त्रीलिंग प्रथमा एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-026",
       question: "'ते गच्छन्ति।' वाक्य में कर्ता किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "कोई नहीं", "बहुवचन"],
@@ -212,224 +212,224 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "गच्छन्ति बहुवचन की क्रिया है, इसलिए यहाँ ते बहुवचन कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-027",
       question: "'_____ विद्यालयं गच्छति।' उचित कर्ता चुनिए।",
       options: ["बालकः", "बालकम्", "बालकेन", "बालकाय"],
       correctIndex: 0,
       explanation: "गच्छति क्रिया के लिए प्रथमा एकवचन कर्ता बालकः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-028",
       question: "'_____ पुस्तकं पठति।' उचित कर्ता चुनिए।",
       options: ["छात्रम्", "छात्रेण", "छात्रः", "छात्राय"],
       correctIndex: 2,
       explanation: "छात्रः प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-029",
       question: "'_____ गीतं गायति।' उचित कर्ता चुनिए।",
       options: ["बालिकाम्", "बालिका", "बालिकया", "बालिकायै"],
       correctIndex: 1,
       explanation: "बालिका स्त्रीलिंग प्रथमा एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-030",
       question: "'_____ उद्याने क्रीडतः।' उचित कर्ता चुनिए।",
       options: ["बालकः", "बालकाः", "बालकान्", "बालकौ"],
       correctIndex: 3,
       explanation: "क्रीडतः द्विवचन की क्रिया है, इसलिए बालकौ उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-031",
       question: "'_____ जले तरन्ति।' उचित कर्ता चुनिए।",
       options: ["मत्स्याः", "मत्स्यः", "मत्स्यौ", "मत्स्यान्"],
       correctIndex: 0,
       explanation: "तरन्ति बहुवचन की क्रिया है, इसलिए मत्स्याः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-032",
       question: "'_____ वनं गच्छामि।' उचित कर्ता चुनिए।",
       options: ["त्वम्", "सः", "अहम्", "वयम्"],
       correctIndex: 2,
       explanation: "गच्छामि उत्तम पुरुष एकवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-033",
       question: "'_____ भोजनं खादसि।' उचित कर्ता चुनिए।",
       options: ["अहम्", "त्वम्", "सः", "यूयम्"],
       correctIndex: 1,
       explanation: "खादसि मध्यम पुरुष एकवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-034",
       question: "'_____ संस्कृतं पठामः।' उचित कर्ता चुनिए।",
       options: ["अहम्", "युवाम्", "यूयम्", "वयम्"],
       correctIndex: 3,
       explanation: "पठामः उत्तम पुरुष बहुवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-035",
       question: "'_____ कार्यं कुरुथ।' उचित कर्ता चुनिए।",
       options: ["यूयम्", "वयम्", "अहम्", "त्वम्"],
       correctIndex: 0,
       explanation: "कुरुथ मध्यम पुरुष बहुवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-036",
       question: "'_____ भोजनं खादावः।' उचित कर्ता चुनिए।",
       options: ["अहम्", "वयम्", "आवाम्", "युवाम्"],
       correctIndex: 2,
       explanation: "खादावः उत्तम पुरुष द्विवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-037",
       question: "'_____ जलं पिबतः।' उचित कर्ता चुनिए।",
       options: ["बालकः", "बालकौ", "बालकाः", "बालकम्"],
       correctIndex: 1,
       explanation: "पिबतः द्विवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-038",
       question: "'_____ आकाशे प्रकाशते।' उचित कर्ता चुनिए।",
       options: ["चन्द्रम्", "चन्द्रेण", "चन्द्राय", "चन्द्रः"],
       correctIndex: 3,
       explanation: "चन्द्रः प्रथमा एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-039",
       question: "'_____ मधुरं गायति।' उचित कर्ता चुनिए।",
       options: ["कोकिला", "कोकिलाम्", "कोकिलया", "कोकिलायाः"],
       correctIndex: 0,
       explanation: "कोकिला प्रथमा विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-040",
       question: "'_____ पतन्ति।' उचित कर्ता चुनिए।",
       options: ["फलम्", "फले", "फलानि", "फलेन"],
       correctIndex: 2,
       explanation: "पतन्ति बहुवचन की क्रिया है, इसलिए फलानि उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-041",
       question: "'रामः पुस्तकं पठति।' वाक्य में कर्म कौन है?",
       options: ["रामः", "पुस्तकम्", "पठति", "कोई नहीं"],
       correctIndex: 1,
       explanation: "पढ़ने की क्रिया का विषय पुस्तकम् है, इसलिए यह कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-042",
       question: "'बालकः फलं खादति।' वाक्य में कर्म कौन है?",
       options: ["बालकः", "खादति", "दोनों", "फलम्"],
       correctIndex: 3,
       explanation: "बालक फल खाता है, इसलिए फलम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-043",
       question: "'सीता जलं पिबति।' वाक्य में कर्म कौन है?",
       options: ["जलम्", "सीता", "पिबति", "कोई नहीं"],
       correctIndex: 0,
       explanation: "जल पीने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-044",
       question: "'छात्रः पाठं पठति।' वाक्य में 'पाठम्' किस विभक्ति में है?",
       options: ["प्रथमा", "तृतीया", "द्वितीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "पाठम् पढ़ने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-045",
       question: "'बालिका गीतं गायति।' वाक्य में कर्म कौन है?",
       options: ["बालिका", "गीतम्", "गायति", "कोई नहीं"],
       correctIndex: 1,
       explanation: "गाने की क्रिया का कर्म गीतम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-046",
       question: "'कृषकः क्षेत्रं कर्षति।' वाक्य में कर्म कौन है?",
       options: ["कृषकः", "कर्षति", "कृषकेण", "क्षेत्रम्"],
       correctIndex: 3,
       explanation: "किसान खेत जोतता है, इसलिए क्षेत्रम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-047",
       question: "'शिक्षकः छात्रं पाठयति।' वाक्य में 'छात्रम्' किस कारक में है?",
       options: ["कर्म", "कर्ता", "करण", "अधिकरण"],
       correctIndex: 0,
       explanation: "छात्रम् यहाँ द्वितीया विभक्ति में प्रयुक्त कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-048",
       question: "'माता पुत्रं पश्यति।' वाक्य में कर्म कौन है?",
       options: ["माता", "पश्यति", "पुत्रम्", "पुत्रेण"],
       correctIndex: 2,
       explanation: "माता पुत्र को देखती है, इसलिए पुत्रम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-049",
       question: "'राजा प्रजां रक्षति।' वाक्य में कर्म कौन है?",
       options: ["राजा", "प्रजाम्", "रक्षति", "राज्ञा"],
       correctIndex: 1,
       explanation: "रक्षा करने की क्रिया का कर्म प्रजाम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-050",
       question: "'बालकः दुग्धं पिबति।' वाक्य में कर्म कौन है?",
       options: ["बालकः", "पिबति", "बालकेन", "दुग्धम्"],
       correctIndex: 3,
       explanation: "दूध पीने की क्रिया का कर्म दुग्धम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-051",
       question: "'अहं रामं पश्यामि।' वाक्य में कर्म कौन है?",
       options: ["रामम्", "अहम्", "पश्यामि", "मया"],
       correctIndex: 0,
       explanation: "रामम् देखने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-052",
       question: "'सः मां पश्यति।' वाक्य में कर्म कौन है?",
       options: ["सः", "पश्यति", "माम्", "मया"],
       correctIndex: 2,
       explanation: "माम् अस्मद् शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-053",
       question: "'अहं त्वां जानामि।' वाक्य में कर्म कौन है?",
       options: ["अहम्", "त्वाम्", "जानामि", "त्वया"],
       correctIndex: 1,
       explanation: "त्वाम् युष्मद् शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-054",
       question: "'सः तं पश्यति।' वाक्य में कर्म कौन है?",
       options: ["सः", "पश्यति", "तेन", "तम्"],
       correctIndex: 3,
       explanation: "तम् तद् शब्द का पुल्लिंग द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-055",
       question: "'बालकः पुष्पाणि चिनोति।' वाक्य में कर्म कौन है?",
       options: ["पुष्पाणि", "बालकः", "चिनोति", "कोई नहीं"],
       correctIndex: 0,
       explanation: "फूल चुनने की क्रिया का कर्म पुष्पाणि है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-056",
       question: "'छात्रः पुस्तकानि पठति।' वाक्य में कर्म किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 2,
       explanation: "पुस्तकानि द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-057",
       question: "'बालकः फले खादति।' वाक्य में कर्म किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 1,
       explanation: "फले यहाँ दो फलों का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-058",
       question:
           "'शिक्षकः छात्रान् पाठयति।' वाक्य में 'छात्रान्' किस विभक्ति में है?",
@@ -437,14 +437,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "छात्रान् द्वितीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-059",
       question: "'सः कथां शृणोति।' वाक्य में कर्म कौन है?",
       options: ["कथाम्", "सः", "शृणोति", "कोई नहीं"],
       correctIndex: 0,
       explanation: "सुनने की क्रिया का कर्म कथाम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-060",
       question:
           "'जनाः मन्दिरं गच्छन्ति।' वाक्य में 'मन्दिरम्' किस विभक्ति में है?",
@@ -453,42 +453,42 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "गमन की क्रिया में गन्तव्य स्थान मन्दिरम् द्वितीया विभक्ति में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-061",
       question: "'रामः _____ पठति।' उचित कर्म चुनिए।",
       options: ["पुस्तकः", "पुस्तकम्", "पुस्तकेन", "पुस्तकाय"],
       correctIndex: 1,
       explanation: "पुस्तकम् द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-062",
       question: "'बालकः _____ खादति।' उचित कर्म चुनिए।",
       options: ["फलेन", "फलाय", "फलस्य", "फलम्"],
       correctIndex: 3,
       explanation: "फलम् खाने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-063",
       question: "'सीता _____ पिबति।' उचित कर्म चुनिए।",
       options: ["जलम्", "जलेन", "जलाय", "जलस्य"],
       correctIndex: 0,
       explanation: "जलम् द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-064",
       question: "'बालिका _____ गायति।' उचित कर्म चुनिए।",
       options: ["गीतेन", "गीताय", "गीतम्", "गीतस्य"],
       correctIndex: 2,
       explanation: "गीतम् गाने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-065",
       question: "'माता _____ पश्यति।' उचित कर्म चुनिए।",
       options: ["पुत्रः", "पुत्रम्", "पुत्रेण", "पुत्राय"],
       correctIndex: 1,
       explanation: "पुत्रम् द्वितीया विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-066",
       question: "'अहं _____ नमामि।' उचित कर्म चुनिए।",
       options: ["गुरुः", "गुरुणा", "गुरवे", "गुरुम्"],
@@ -496,35 +496,35 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "नमामि क्रिया के साथ गुरुम् द्वितीया विभक्ति में प्रयुक्त है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-067",
       question: "'सः _____ शृणोति।' उचित कर्म चुनिए।",
       options: ["कथाम्", "कथा", "कथया", "कथायै"],
       correctIndex: 0,
       explanation: "कथाम् आकारान्त स्त्रीलिंग शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-068",
       question: "'बालकः _____ चिनोति।' उचित कर्म चुनिए।",
       options: ["पुष्पैः", "पुष्पेभ्यः", "पुष्पाणि", "पुष्पेषु"],
       correctIndex: 2,
       explanation: "पुष्पाणि द्वितीया बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-069",
       question: "'शिक्षकः _____ पाठयति।' उचित कर्म चुनिए।",
       options: ["छात्राः", "छात्रान्", "छात्रैः", "छात्रेभ्यः"],
       correctIndex: 1,
       explanation: "छात्रान् द्वितीया विभक्ति बहुवचन में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-070",
       question: "'राजा _____ रक्षति।' उचित कर्म चुनिए।",
       options: ["प्रजा", "प्रजया", "प्रजायै", "प्रजाम्"],
       correctIndex: 3,
       explanation: "प्रजाम् रक्षा करने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-071",
       question: "'रामः _____ गच्छति।' उचित द्वितीया रूप चुनिए।",
       options: ["वनम्", "वनेन", "वनाय", "वनस्य"],
@@ -532,7 +532,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "गन्तव्य स्थान के लिए यहाँ द्वितीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-072",
       question: "'बालकः _____ प्रविशति।' उचित कर्म चुनिए।",
       options: ["गृहेण", "गृहस्य", "गृहम्", "गृहात्"],
@@ -540,70 +540,70 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "प्रवेश करने के स्थान गृहम् का प्रयोग द्वितीया विभक्ति में हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-073",
       question: "'अहं _____ पश्यामि।' उचित सर्वनाम चुनिए।",
       options: ["सः", "तम्", "तेन", "तस्य"],
       correctIndex: 1,
       explanation: "तम् तद् शब्द का द्वितीया एकवचन पुल्लिंग रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-074",
       question: "'सः _____ जानाति।' उचित कर्म चुनिए।",
       options: ["अहम्", "मया", "मम", "माम्"],
       correctIndex: 3,
       explanation: "माम् अस्मद् शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-075",
       question: "'अहं _____ पश्यामि।' उचित कर्म चुनिए।",
       options: ["त्वाम्", "त्वम्", "त्वया", "तव"],
       correctIndex: 0,
       explanation: "त्वाम् युष्मद् शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-076",
       question: "'बालकः _____ आनयति।' उचित कर्म चुनिए।",
       options: ["लेखनी", "लेखन्या", "लेखनीम्", "लेखन्यै"],
       correctIndex: 2,
       explanation: "लेखनीम् ईकारान्त स्त्रीलिंग शब्द का द्वितीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-077",
       question: "'सः _____ तरति।' उचित कर्म चुनिए।",
       options: ["नदी", "नदीम्", "नद्या", "नद्याम्"],
       correctIndex: 1,
       explanation: "नदी पार करने के अर्थ में नदीम् द्वितीया विभक्ति में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-078",
       question: "'छात्रः _____ लिखति।' उचित कर्म चुनिए।",
       options: ["पत्रेण", "पत्राय", "पत्रस्य", "पत्रम्"],
       correctIndex: 3,
       explanation: "लिखने की क्रिया का कर्म पत्रम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-079",
       question: "'बालकः _____ खादति।' उचित कर्म चुनिए।",
       options: ["मोदकम्", "मोदकः", "मोदकेन", "मोदकाय"],
       correctIndex: 0,
       explanation: "मोदकम् द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-080",
       question: "'कृषकः _____ रक्षति।' उचित कर्म चुनिए।",
       options: ["क्षेत्रेण", "क्षेत्रस्य", "क्षेत्रम्", "क्षेत्राय"],
       correctIndex: 2,
       explanation: "क्षेत्रम् रक्षा करने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-081",
       question: "'रामः रावणं जयति।' वाक्य में कर्ता और कर्म क्रमशः कौन हैं?",
       options: ["रावणम्, रामः", "रामः, रावणम्", "रामः, जयति", "जयति, रावणम्"],
       correctIndex: 1,
       explanation: "रामः कर्ता है और रावणम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-082",
       question: "'बालकः पुस्तकं पठति।' वाक्य में कर्ता और कर्म की विभक्तियाँ क्रमशः क्या हैं?",
       options: [
@@ -615,28 +615,28 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "बालकः प्रथमा और पुस्तकम् द्वितीया विभक्ति में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-083",
       question: "'माता भोजनं पचति।' वाक्य में कर्ता और कर्म कौन हैं?",
       options: ["माता, भोजनम्", "भोजनम्, माता", "माता, पचति", "पचति, भोजनम्"],
       correctIndex: 0,
       explanation: "माता भोजन पकाती है, इसलिए माता कर्ता और भोजनम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-084",
       question: "'सिंहः मृगं पश्यति।' वाक्य में कर्म कौन है?",
       options: ["सिंहः", "पश्यति", "मृगम्", "सिंहस्य"],
       correctIndex: 2,
       explanation: "देखने की क्रिया का कर्म मृगम् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-085",
       question: "'बालकः हसति।' वाक्य में कर्म कौन है?",
       options: ["बालकः", "कोई कर्म नहीं है", "हसति", "बालकम्"],
       correctIndex: 1,
       explanation: "हसति अकर्मक क्रिया है और यहाँ कर्म की आवश्यकता नहीं है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-086",
       question: "निम्नलिखित में से कौन-सा वाक्य सकर्मक क्रिया वाला है?",
       options: [
@@ -648,7 +648,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "पठति क्रिया के साथ पुस्तकम् कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-087",
       question: "निम्नलिखित में से कौन-सा वाक्य अकर्मक क्रिया वाला है?",
       options: [
@@ -660,28 +660,28 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "रोदिति क्रिया के लिए कर्म आवश्यक नहीं है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-088",
       question: "'रामः _____।' उचित एकवचन क्रिया चुनिए।",
       options: ["पठतः", "पठन्ति", "पठति", "पठामि"],
       correctIndex: 2,
       explanation: "रामः प्रथम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-089",
       question: "'बालकौ _____।' उचित द्विवचन क्रिया चुनिए।",
       options: ["क्रीडति", "क्रीडतः", "क्रीडन्ति", "क्रीडामः"],
       correctIndex: 1,
       explanation: "बालकौ द्विवचन कर्ता है, इसलिए क्रीडतः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-090",
       question: "'छात्राः _____।' उचित बहुवचन क्रिया चुनिए।",
       options: ["लिखति", "लिखतः", "लिखामि", "लिखन्ति"],
       correctIndex: 3,
       explanation: "छात्राः बहुवचन कर्ता है, इसलिए लिखन्ति उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-091",
       question: "'अहं पुस्तकं पठामि।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -693,7 +693,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "अहम् का अर्थ मैं और पठामि का अर्थ पढ़ता हूँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-092",
       question: "'रामः फलं खादति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -705,7 +705,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "रामः कर्ता, फलम् कर्म और खादति क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-093",
       question: "'सीता गीतं गायति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -717,7 +717,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "गीतम् कर्म है और गायति का अर्थ गाती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-094",
       question: "'बालकः जलं पिबति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -729,14 +729,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "जलम् पीने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-095",
       question: "'उभयतः' के योग में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "प्रथमा", "तृतीया", "सप्तमी"],
       correctIndex: 0,
       explanation: "उभयतः अर्थात् दोनों ओर के योग में द्वितीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-096",
       question: "'परितः' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "चतुर्थी", "द्वितीया", "षष्ठी"],
@@ -744,21 +744,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "परितः अर्थात् चारों ओर के योग में द्वितीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-097",
       question: "'अभितः' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "पंचमी"],
       correctIndex: 1,
       explanation: "अभितः अर्थात् दोनों ओर या चारों ओर के योग में द्वितीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-098",
       question: "'_____ परितः वृक्षाः सन्ति।' उचित रूप चुनिए।",
       options: ["विद्यालयः", "विद्यालयेन", "विद्यालयस्य", "विद्यालयम्"],
       correctIndex: 3,
       explanation: "परितः के योग में विद्यालयम् द्वितीया विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-099",
       question: "'_____ उभयतः वृक्षाः सन्ति।' उचित रूप चुनिए।",
       options: ["मार्गम्", "मार्गः", "मार्गेण", "मार्गस्य"],
@@ -766,14 +766,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "उभयतः के योग में मार्गम् द्वितीया विभक्ति में प्रयुक्त होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-100",
       question: "कर्मवाच्य में कर्ता सामान्यतः किस विभक्ति में होता है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "कर्मवाच्य में अनभिहित कर्ता तृतीया विभक्ति में होता है, जैसे रामेण पुस्तकं पठ्यते।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-101",
       question: "क्रिया के सम्पादन में सबसे अधिक सहायक साधन को क्या कहते हैं?",
       options: ["कर्ता", "कर्म", "करण", "अपादान"],
@@ -781,14 +781,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "क्रिया की सिद्धि में सबसे अधिक सहायक साधन करण कारक कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-102",
       question: "करण कारक में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "पंचमी"],
       correctIndex: 1,
       explanation: "करण कारक में सामान्यतः तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-103",
       question: "करण कारक का पाणिनीय सूत्र क्या है?",
       options: [
@@ -800,315 +800,315 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "क्रिया की सिद्धि में सबसे अधिक सहायक साधन करण कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-104",
       question: "करण कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["से, के द्वारा", "को, के लिए", "का, के, की", "में, पर"],
       correctIndex: 0,
       explanation: "करण कारक क्रिया के साधन का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-105",
       question: "'रामः लेखन्या लिखति।' वाक्य में करण कारक कौन-सा है?",
       options: ["रामः", "लिखति", "लेखन्या", "कोई नहीं"],
       correctIndex: 2,
       explanation: "लेखनी लिखने की क्रिया का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-106",
       question: "'बालकः हस्तेन खादति।' वाक्य में करण कारक कौन-सा है?",
       options: ["बालकः", "हस्तेन", "खादति", "हस्तः"],
       correctIndex: 1,
       explanation: "हाथ खाने की क्रिया का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-107",
       question: "'कृषकः हलेन क्षेत्रं कर्षति।' वाक्य में करण कौन है?",
       options: ["कृषकः", "क्षेत्रम्", "कर्षति", "हलेन"],
       correctIndex: 3,
       explanation: "हल खेत जोतने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-108",
       question: "'बालकः नेत्राभ्यां पश्यति।' वाक्य में करण कारक कौन-सा है?",
       options: ["नेत्राभ्याम्", "बालकः", "पश्यति", "नेत्रे"],
       correctIndex: 0,
       explanation: "दोनों नेत्र देखने की क्रिया के साधन हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-109",
       question: "'सः कर्णाभ्यां शृणोति।' वाक्य में करण कौन है?",
       options: ["सः", "शृणोति", "कर्णाभ्याम्", "कर्णौ"],
       correctIndex: 2,
       explanation: "दोनों कान सुनने की क्रिया के साधन हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-110",
       question: "'बालकः पादाभ्यां चलति।' में करण कारक कौन-सा है?",
       options: ["बालकः", "पादाभ्याम्", "चलति", "पादौ"],
       correctIndex: 1,
       explanation: "दोनों पैर चलने के साधन हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-111",
       question: "'माता छुरिकया फलं छिनत्ति।' में करण कौन है?",
       options: ["माता", "फलम्", "छिनत्ति", "छुरिकया"],
       correctIndex: 3,
       explanation: "छुरिका फल काटने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-112",
       question: "'बालकः दन्तैः खादति।' वाक्य में करण कौन है?",
       options: ["दन्तैः", "बालकः", "खादति", "दन्ताः"],
       correctIndex: 0,
       explanation: "दाँत खाने की क्रिया में सहायक साधन हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-113",
       question: "'सः मुखेन वदति।' में मुखेन किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "मुखेन शब्द बोलने के साधन का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-114",
       question: "'बालिका जलेन हस्तौ प्रक्षालयति।' में करण कौन है?",
       options: ["बालिका", "जलेन", "हस्तौ", "प्रक्षालयति"],
       correctIndex: 1,
       explanation: "जल हाथ धोने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-115",
       question: "'सः यानेन विद्यालयं गच्छति।' में करण कारक कौन-सा है?",
       options: ["सः", "विद्यालयम्", "गच्छति", "यानेन"],
       correctIndex: 3,
       explanation: "यान विद्यालय जाने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-116",
       question: "'छात्रः कलमेन लिखति।' में कलमेन किस कारक में है?",
       options: ["करण", "कर्म", "कर्ता", "सम्बन्ध"],
       correctIndex: 0,
       explanation: "कलम लिखने की क्रिया का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-117",
       question: "'सः दूरदर्शकेन पश्यति।' में करण कौन है?",
       options: ["सः", "पश्यति", "दूरदर्शकेन", "दूरदर्शकः"],
       correctIndex: 2,
       explanation: "दूरदर्शक दूर की वस्तुओं को देखने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-118",
       question: "'बालकः कन्दुकेन क्रीडति।' में करण कौन है?",
       options: ["बालकः", "कन्दुकेन", "क्रीडति", "कन्दुकः"],
       correctIndex: 1,
       explanation: "कन्दुक अर्थात् गेंद खेलने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-119",
       question: "'सः चमसेन भोजनं खादति।' में करण कौन है?",
       options: ["सः", "भोजनम्", "खादति", "चमसेन"],
       correctIndex: 3,
       explanation: "चमस अर्थात् चम्मच भोजन करने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-120",
       question: "'कुम्भकारः चक्रेण घटं निर्माति।' में करण कौन है?",
       options: ["चक्रेण", "कुम्भकारः", "घटम्", "निर्माति"],
       correctIndex: 0,
       explanation: "चक्र घड़ा बनाने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-121",
       question: "'राम' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["रामाय", "रामस्य", "रामेण", "रामात्"],
       correctIndex: 2,
       explanation: "रामेण राम शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-122",
       question: "'राम' शब्द का तृतीया द्विवचन रूप क्या है?",
       options: ["रामयोः", "रामाभ्याम्", "रामौ", "रामेभ्यः"],
       correctIndex: 1,
       explanation: "रामाभ्याम् तृतीया द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-123",
       question: "'राम' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["रामान्", "रामाणाम्", "रामेषु", "रामैः"],
       correctIndex: 3,
       explanation: "रामैः तृतीया बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-124",
       question: "'लता' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["लतया", "लतायै", "लतायाः", "लतायाम्"],
       correctIndex: 0,
       explanation: "लतया आकारान्त स्त्रीलिंग शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-125",
       question: "'लता' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["लताः", "लतानाम्", "लताभिः", "लतासु"],
       correctIndex: 2,
       explanation: "लताभिः तृतीया बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-126",
       question: "'फल' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["फलाय", "फलेन", "फलस्य", "फलात्"],
       correctIndex: 1,
       explanation: "फलेन अकारान्त नपुंसकलिंग शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-127",
       question: "'फल' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["फलानि", "फलानाम्", "फलेषु", "फलैः"],
       correctIndex: 3,
       explanation: "फलैः तृतीया बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-128",
       question: "'मुनि' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["मुनिना", "मुनये", "मुनेः", "मुनौ"],
       correctIndex: 0,
       explanation: "मुनिना इकारान्त पुल्लिंग शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-129",
       question: "'गुरु' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["गुरवे", "गुरोः", "गुरुणा", "गुरौ"],
       correctIndex: 2,
       explanation: "गुरुणा उकारान्त पुल्लिंग शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-130",
       question: "'नदी' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["नद्यै", "नद्या", "नद्याः", "नद्याम्"],
       correctIndex: 1,
       explanation: "नद्या ईकारान्त स्त्रीलिंग शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-131",
       question: "'मातृ' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["मात्रे", "मातुः", "मातरि", "मात्रा"],
       correctIndex: 3,
       explanation: "मात्रा मातृ शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-132",
       question: "'पितृ' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["पित्रा", "पित्रे", "पितुः", "पितरि"],
       correctIndex: 0,
       explanation: "पित्रा पितृ शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-133",
       question: "'राजन्' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["राज्ञे", "राज्ञः", "राज्ञा", "राजनि"],
       correctIndex: 2,
       explanation: "राज्ञा राजन् शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-134",
       question: "'अस्मद्' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["माम्", "मया", "मह्यम्", "मम"],
       correctIndex: 1,
       explanation: "मया का अर्थ मेरे द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-135",
       question: "'युष्मद्' शब्द का तृतीया एकवचन रूप क्या है?",
       options: ["त्वाम्", "तुभ्यम्", "तव", "त्वया"],
       correctIndex: 3,
       explanation: "त्वया का अर्थ तुम्हारे द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-136",
       question: "'तद्' शब्द का पुल्लिंग तृतीया एकवचन रूप क्या है?",
       options: ["तेन", "तस्मै", "तस्य", "तस्मात्"],
       correctIndex: 0,
       explanation: "तेन का अर्थ उसके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-137",
       question: "'तद्' शब्द का स्त्रीलिंग तृतीया एकवचन रूप क्या है?",
       options: ["तस्यै", "तस्याः", "तया", "तस्याम्"],
       correctIndex: 2,
       explanation: "तया स्त्रीलिंग तृतीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-138",
       question: "'अस्मद्' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["अस्मान्", "अस्माभिः", "अस्मभ्यम्", "अस्माकम्"],
       correctIndex: 1,
       explanation: "अस्माभिः का अर्थ हमारे द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-139",
       question: "'युष्मद्' शब्द का तृतीया बहुवचन रूप क्या है?",
       options: ["युष्मान्", "युष्मभ्यम्", "युष्माकम्", "युष्माभिः"],
       correctIndex: 3,
       explanation: "युष्माभिः का अर्थ तुम लोगों के द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-140",
       question: "'किम्' शब्द का पुल्लिंग तृतीया एकवचन रूप क्या है?",
       options: ["केन", "कस्मै", "कस्य", "कस्मात्"],
       correctIndex: 0,
       explanation: "केन का अर्थ किसके द्वारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-141",
       question: "'बालकः _____ लिखति।' उचित करण रूप चुनिए।",
       options: ["लेखनी", "लेखनीम्", "लेखन्या", "लेखन्यै"],
       correctIndex: 2,
       explanation: "लिखने के साधन के लिए तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-142",
       question: "'कृषकः _____ क्षेत्रं कर्षति।' उचित रूप चुनिए।",
       options: ["हलम्", "हलेन", "हलाय", "हलस्य"],
       correctIndex: 1,
       explanation: "हलेन हल शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-143",
       question: "'बालकः _____ पश्यति।' उचित करण रूप चुनिए।",
       options: ["नेत्रे", "नेत्रयोः", "नेत्राणाम्", "नेत्राभ्याम्"],
       correctIndex: 3,
       explanation: "दोनों नेत्रों के लिए तृतीया द्विवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-144",
       question: "'सः _____ भोजनं खादति।' उचित करण रूप चुनिए।",
       options: ["हस्तेन", "हस्तः", "हस्तम्", "हस्ताय"],
       correctIndex: 0,
       explanation: "हस्तेन हाथ के द्वारा का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-145",
       question: "'सह' अव्यय के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "षष्ठी"],
       correctIndex: 2,
       explanation: "सह अर्थात् साथ के योग में तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-146",
       question: "'रामः _____ सह गच्छति।' उचित रूप चुनिए।",
       options: ["लक्ष्मणः", "लक्ष्मणेन", "लक्ष्मणम्", "लक्ष्मणाय"],
       correctIndex: 1,
       explanation: "सह के योग में लक्ष्मणेन तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-147",
       question: "'सीता _____ सह वनं गच्छति।' उचित रूप चुनिए।",
       options: ["रामः", "रामम्", "रामाय", "रामेण"],
       correctIndex: 3,
       explanation: "रामेण सह का अर्थ राम के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-148",
       question: "'साकम्' के योग में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["तृतीया", "द्वितीया", "पंचमी", "सप्तमी"],
@@ -1116,14 +1116,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "साकम् का अर्थ साथ होता है और इसके योग में तृतीया विभक्ति आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-149",
       question: "'सार्धम्' के योग में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "चतुर्थी", "तृतीया", "षष्ठी"],
       correctIndex: 2,
       explanation: "सार्धम् अर्थात् साथ के योग में तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-150",
       question:
           "'समम्' का साथ के अर्थ में प्रयोग होने पर कौन-सी विभक्ति होती है?",
@@ -1132,7 +1132,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "समम् के साथ वाले अर्थ में तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-151",
       question: "'अलं विवादेन।' वाक्य में विवादेन किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "चतुर्थी", "तृतीया"],
@@ -1140,7 +1140,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "निषेध के अर्थ में अलम् के साथ तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-152",
       question: "'बालकः मित्रेण सह क्रीडति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -1152,28 +1152,28 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "मित्रेण सह का अर्थ मित्र के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-153",
       question: "'सः परिश्रमेण सफलः भवति।' में परिश्रमेण किस विभक्ति में है?",
       options: ["द्वितीया", "पंचमी", "तृतीया", "सप्तमी"],
       correctIndex: 2,
       explanation: "परिश्रम के माध्यम से सफलता प्राप्त होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-154",
       question: "'सः बुद्ध्या कार्यं करोति।' में बुद्ध्या किस विभक्ति में है?",
       options: ["प्रथमा", "तृतीया", "चतुर्थी", "षष्ठी"],
       correctIndex: 1,
       explanation: "बुद्ध्या बुद्धि शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-155",
       question: "'रामेण पुस्तकं पठ्यते।' में रामेण किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "चतुर्थी", "तृतीया"],
       correctIndex: 3,
       explanation: "कर्मवाच्य में अनभिहित कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-156",
       question: "जिसे कोई वस्तु दी जाती है, उसे कौन-सा कारक कहते हैं?",
       options: ["सम्प्रदान", "करण", "अपादान", "अधिकरण"],
@@ -1181,21 +1181,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "दान की क्रिया में वस्तु प्राप्त करने वाला सम्प्रदान कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-157",
       question: "सम्प्रदान कारक में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "पंचमी"],
       correctIndex: 2,
       explanation: "सम्प्रदान कारक के लिए सामान्यतः चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-158",
       question: "सम्प्रदान कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["ने", "को, के लिए", "से", "में, पर"],
       correctIndex: 1,
       explanation: "सम्प्रदान कारक प्राप्तकर्ता या उद्देश्य का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-159",
       question: "सम्प्रदान कारक का पाणिनीय सूत्र क्या है?",
       options: [
@@ -1207,21 +1207,21 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "कर्म के द्वारा जिससे सम्बन्ध स्थापित करना अभिप्रेत हो, वह सम्प्रदान कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-160",
       question: "'रामः बालकाय फलं ददाति।' में सम्प्रदान कारक कौन-सा है?",
       options: ["बालकाय", "रामः", "फलम्", "ददाति"],
       correctIndex: 0,
       explanation: "बालक फल प्राप्त करने वाला है, इसलिए बालकाय सम्प्रदान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-161",
       question: "'माता पुत्राय दुग्धं ददाति।' में सम्प्रदान कौन है?",
       options: ["माता", "दुग्धम्", "पुत्राय", "ददाति"],
       correctIndex: 2,
       explanation: "पुत्र दूध प्राप्त करने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-162",
       question:
           "'शिक्षकः छात्राय पुस्तकं ददाति।' में छात्राय किस विभक्ति में है?",
@@ -1229,224 +1229,224 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "छात्राय चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-163",
       question: "'राजा निर्धनाय धनं ददाति।' में सम्प्रदान कौन है?",
       options: ["राजा", "धनम्", "ददाति", "निर्धनाय"],
       correctIndex: 3,
       explanation: "निर्धन व्यक्ति धन प्राप्त करने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-164",
       question: "'बालिका देव्यै पुष्पं ददाति।' में सम्प्रदान कौन है?",
       options: ["देव्यै", "बालिका", "पुष्पम्", "ददाति"],
       correctIndex: 0,
       explanation: "देव्यै चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-165",
       question: "'पिता पुत्र्यै वस्त्रं ददाति।' में सम्प्रदान कौन है?",
       options: ["पिता", "वस्त्रम्", "पुत्र्यै", "ददाति"],
       correctIndex: 2,
       explanation: "पुत्री वस्त्र प्राप्त करने वाली है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-166",
       question: "'सः गुरवे दक्षिणां ददाति।' में गुरवे किस विभक्ति में है?",
       options: ["द्वितीया", "चतुर्थी", "पंचमी", "षष्ठी"],
       correctIndex: 1,
       explanation: "गुरवे गुरु शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-167",
       question: "'अहं तुभ्यं पुस्तकं ददामि।' में सम्प्रदान कौन है?",
       options: ["अहम्", "पुस्तकम्", "ददामि", "तुभ्यम्"],
       correctIndex: 3,
       explanation: "तुभ्यम् का अर्थ तुम्हें होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-168",
       question: "'सः मह्यं फलं ददाति।' में सम्प्रदान कौन है?",
       options: ["मह्यम्", "सः", "फलम्", "ददाति"],
       correctIndex: 0,
       explanation: "मह्यम् का अर्थ मुझे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-169",
       question: "'माता बालिकायै भोजनं ददाति।' में सम्प्रदान कौन है?",
       options: ["माता", "भोजनम्", "बालिकायै", "ददाति"],
       correctIndex: 2,
       explanation: "बालिकायै चतुर्थी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-170",
       question: "'शिक्षकः छात्रेभ्यः पुरस्कारान् ददाति।' में सम्प्रदान कौन है?",
       options: ["शिक्षकः", "छात्रेभ्यः", "पुरस्कारान्", "ददाति"],
       correctIndex: 1,
       explanation: "छात्रेभ्यः यहाँ चतुर्थी बहुवचन में प्रयुक्त है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-171",
       question: "'राम' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["रामेण", "रामात्", "रामस्य", "रामाय"],
       correctIndex: 3,
       explanation: "रामाय चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-172",
       question: "'राम' शब्द का चतुर्थी द्विवचन रूप क्या है?",
       options: ["रामाभ्याम्", "रामयोः", "रामौ", "रामेभ्यः"],
       correctIndex: 0,
       explanation: "रामाभ्याम् चतुर्थी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-173",
       question: "'राम' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["रामैः", "रामाणाम्", "रामेभ्यः", "रामेषु"],
       correctIndex: 2,
       explanation: "रामेभ्यः चतुर्थी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-174",
       question: "'लता' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["लतया", "लतायै", "लतायाः", "लतायाम्"],
       correctIndex: 1,
       explanation: "लतायै आकारान्त स्त्रीलिंग शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-175",
       question: "'लता' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["लताभिः", "लतानाम्", "लतासु", "लताभ्यः"],
       correctIndex: 3,
       explanation: "लताभ्यः चतुर्थी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-176",
       question: "'फल' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["फलाय", "फलेन", "फलात्", "फलस्य"],
       correctIndex: 0,
       explanation: "फलाय चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-177",
       question: "'मुनि' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["मुनिना", "मुनेः", "मुनये", "मुनौ"],
       correctIndex: 2,
       explanation: "मुनये इकारान्त पुल्लिंग शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-178",
       question: "'गुरु' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["गुरुणा", "गुरवे", "गुरोः", "गुरौ"],
       correctIndex: 1,
       explanation: "गुरवे उकारान्त पुल्लिंग शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-179",
       question: "'नदी' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["नद्या", "नद्याः", "नद्याम्", "नद्यै"],
       correctIndex: 3,
       explanation: "नद्यै ईकारान्त स्त्रीलिंग शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-180",
       question: "'मातृ' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["मात्रे", "मात्रा", "मातुः", "मातरि"],
       correctIndex: 0,
       explanation: "मात्रे मातृ शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-181",
       question: "'पितृ' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["पित्रा", "पितुः", "पित्रे", "पितरि"],
       correctIndex: 2,
       explanation: "पित्रे पितृ शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-182",
       question: "'राजन्' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञे", "राज्ञः", "राजनि"],
       correctIndex: 1,
       explanation: "राज्ञे राजन् शब्द का चतुर्थी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-183",
       question: "'अस्मद्' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["माम्", "मया", "मम", "मह्यम्"],
       correctIndex: 3,
       explanation: "मह्यम् का अर्थ मुझे या मेरे लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-184",
       question: "'युष्मद्' शब्द का चतुर्थी एकवचन रूप क्या है?",
       options: ["तुभ्यम्", "त्वाम्", "त्वया", "तव"],
       correctIndex: 0,
       explanation: "तुभ्यम् का अर्थ तुम्हें या तुम्हारे लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-185",
       question: "'तद्' शब्द का पुल्लिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["तेन", "तस्य", "तस्मै", "तस्मात्"],
       correctIndex: 2,
       explanation: "तस्मै का अर्थ उसको या उसके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-186",
       question: "'तद्' शब्द का स्त्रीलिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["तया", "तस्यै", "तस्याः", "तस्याम्"],
       correctIndex: 1,
       explanation: "तस्यै स्त्रीलिंग चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-187",
       question: "'अस्मद्' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["अस्मान्", "अस्माभिः", "अस्माकम्", "अस्मभ्यम्"],
       correctIndex: 3,
       explanation: "अस्मभ्यम् का अर्थ हमें या हमारे लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-188",
       question: "'युष्मद्' शब्द का चतुर्थी बहुवचन रूप क्या है?",
       options: ["युष्मभ्यम्", "युष्माभिः", "युष्माकम्", "युष्मान्"],
       correctIndex: 0,
       explanation: "युष्मभ्यम् का अर्थ तुम लोगों को होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-189",
       question: "'किम्' शब्द का पुल्लिंग चतुर्थी एकवचन रूप क्या है?",
       options: ["केन", "कस्य", "कस्मै", "कस्मात्"],
       correctIndex: 2,
       explanation: "कस्मै का अर्थ किसको या किसके लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-190",
       question: "'नमः' के योग में कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "चतुर्थी", "पंचमी", "सप्तमी"],
       correctIndex: 1,
       explanation: "नमः के योग में चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-191",
       question: "'_____ नमः।' रिक्त स्थान में उचित रूप चुनिए।",
       options: ["शिवः", "शिवम्", "शिवेन", "शिवाय"],
       correctIndex: 3,
       explanation: "नमः के योग में शिवाय चतुर्थी विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-192",
       question: "'_____ नमः।' गुरु शब्द का उचित रूप चुनिए।",
       options: ["गुरवे", "गुरुणा", "गुरोः", "गुरौ"],
       correctIndex: 0,
       explanation: "गुरवे नमः का अर्थ गुरु को नमस्कार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-193",
       question: "'स्वाहा' के योग में कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "षष्ठी"],
       correctIndex: 2,
       explanation: "स्वाहा के योग में चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-194",
       question: "'स्वस्ति' के योग में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["तृतीया", "चतुर्थी", "पंचमी", "सप्तमी"],
@@ -1454,21 +1454,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "स्वस्ति अर्थात् कल्याण के अर्थ में चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-195",
       question: "'स्वधा' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "चतुर्थी"],
       correctIndex: 3,
       explanation: "स्वधा के योग में चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-196",
       question: "'बालकाय मोदकः रोचते।' में बालकाय किस विभक्ति में है?",
       options: ["चतुर्थी", "द्वितीया", "तृतीया", "षष्ठी"],
       correctIndex: 0,
       explanation: "रुच् धातु के योग में जिसे कोई वस्तु अच्छी लगती है, वह चतुर्थी में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-197",
       question: "'मह्यं संस्कृतं रोचते।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -1481,7 +1481,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "मह्यम् चतुर्थी विभक्ति का रूप है और रोचते का अर्थ अच्छा लगना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-198",
       question: "'बालकः पठनाय विद्यालयं गच्छति।' में पठनाय किस विभक्ति में है?",
       options: ["तृतीया", "चतुर्थी", "पंचमी", "षष्ठी"],
@@ -1489,7 +1489,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "उद्देश्य का बोध कराने के लिए यहाँ चतुर्थी विभक्ति प्रयुक्त हुई है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-199",
       question: "'सः निर्धनाय हस्तेन फलं ददाति।' में करण और सम्प्रदान क्रमशः कौन हैं?",
       options: [
@@ -1501,7 +1501,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "हस्तेन क्रिया का साधन है और निर्धनाय प्राप्तकर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-200",
       question:
           "करण और सम्प्रदान कारक की सामान्य विभक्तियाँ क्रमशः कौन-सी हैं?",
@@ -1514,21 +1514,21 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "करण कारक में तृतीया तथा सम्प्रदान कारक में चतुर्थी विभक्ति का सामान्यतः प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-201",
       question: "अलग होने के निश्चित आधार को कौन-सा कारक कहते हैं?",
       options: ["करण", "सम्प्रदान", "अपादान", "अधिकरण"],
       correctIndex: 2,
       explanation: "जिससे किसी वस्तु या व्यक्ति के अलग होने का बोध होता है, उसे अपादान कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-202",
       question: "अपादान कारक में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["तृतीया", "पंचमी", "चतुर्थी", "षष्ठी"],
       correctIndex: 1,
       explanation: "अपादान कारक में पंचमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-203",
       question: "अपादान कारक का पाणिनीय सूत्र क्या है?",
       options: [
@@ -1540,49 +1540,49 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "अलग होने की क्रिया में जो निश्चित आधार होता है, उसे अपादान कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-204",
       question: "अपादान कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["से (अलग होने के अर्थ में)", "को", "के लिए", "में"],
       correctIndex: 0,
       explanation: "अपादान कारक में अलगाव, उत्पत्ति या दूरी का बोध होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-205",
       question: "'वृक्षात् पत्रं पतति।' वाक्य में अपादान कौन है?",
       options: ["पत्रम्", "पतति", "वृक्षात्", "वृक्षः"],
       correctIndex: 2,
       explanation: "पत्ता वृक्ष से गिरता है, इसलिए वृक्षात् अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-206",
       question: "'बालकः विद्यालयात् आगच्छति।' में अपादान कौन है?",
       options: ["बालकः", "विद्यालयात्", "आगच्छति", "विद्यालयम्"],
       correctIndex: 1,
       explanation: "बालक विद्यालय से आता है, इसलिए विद्यालयात् अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-207",
       question: "'गङ्गा हिमालयात् प्रभवति।' में अपादान कौन है?",
       options: ["गङ्गा", "प्रभवति", "हिमालयः", "हिमालयात्"],
       correctIndex: 3,
       explanation: "उत्पत्ति के स्रोत का बोध कराने वाला हिमालयात् अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-208",
       question: "'बालकः गृहात् निर्गच्छति।' में गृहात् किस विभक्ति में है?",
       options: ["पंचमी", "तृतीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "गृहात् का अर्थ घर से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-209",
       question: "'पर्वतात् नदी प्रवहति।' में अपादान कौन है?",
       options: ["नदी", "प्रवहति", "पर्वतात्", "पर्वतः"],
       correctIndex: 2,
       explanation: "पर्वत नदी के प्रवाह का स्रोत है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-210",
       question: "'बालकः सिंहात् बिभेति।' में सिंहात् किस विभक्ति में है?",
       options: ["द्वितीया", "पंचमी", "तृतीया", "षष्ठी"],
@@ -1590,14 +1590,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "जिससे भय होता है, उसके लिए पंचमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-211",
       question: "'चोरः आरक्षकात् बिभेति।' में अपादान कौन है?",
       options: ["चोरः", "बिभेति", "आरक्षकः", "आरक्षकात्"],
       correctIndex: 3,
       explanation: "चोर पुलिसकर्मी से डरता है, इसलिए आरक्षकात् अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-212",
       question:
           "'छात्रः गुरोः ज्ञानं प्राप्नोति।' में गुरोः किस विभक्ति में है?",
@@ -1605,21 +1605,21 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "यहाँ गुरु ज्ञान प्राप्त करने का स्रोत है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-213",
       question: "'मेघात् जलं पतति।' में अपादान कौन है?",
       options: ["जलम्", "पतति", "मेघात्", "मेघः"],
       correctIndex: 2,
       explanation: "जल बादल से गिरता है, इसलिए मेघात् अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-214",
       question: "'सः ग्रामात् नगरं गच्छति।' में ग्रामात् किस कारक में है?",
       options: ["कर्म", "अपादान", "करण", "अधिकरण"],
       correctIndex: 1,
       explanation: "ग्राम गमन की क्रिया का प्रस्थान स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-215",
       question: "'वृक्षात् फलं पतति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -1631,196 +1631,196 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "वृक्षात् का अर्थ वृक्ष से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-216",
       question: "'राम' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["रामात्", "रामेण", "रामाय", "रामस्य"],
       correctIndex: 0,
       explanation: "रामात् राम शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-217",
       question: "'राम' शब्द का पंचमी द्विवचन रूप क्या है?",
       options: ["रामयोः", "रामौ", "रामाभ्याम्", "रामैः"],
       correctIndex: 2,
       explanation: "रामाभ्याम् पंचमी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-218",
       question: "'राम' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["रामाणाम्", "रामेभ्यः", "रामेषु", "रामैः"],
       correctIndex: 1,
       explanation: "रामेभ्यः पंचमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-219",
       question: "'लता' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["लतया", "लतायै", "लतायाम्", "लतायाः"],
       correctIndex: 3,
       explanation: "लतायाः पंचमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-220",
       question: "'लता' शब्द का पंचमी द्विवचन रूप क्या है?",
       options: ["लताभ्याम्", "लतयोः", "लते", "लताभिः"],
       correctIndex: 0,
       explanation: "लताभ्याम् पंचमी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-221",
       question: "'लता' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["लतानाम्", "लतासु", "लताभ्यः", "लताभिः"],
       correctIndex: 2,
       explanation: "लताभ्यः पंचमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-222",
       question: "'फल' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["फलेन", "फलात्", "फलाय", "फलस्य"],
       correctIndex: 1,
       explanation: "फलात् अकारान्त नपुंसकलिंग शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-223",
       question: "'फल' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["फलानि", "फलैः", "फलानाम्", "फलेभ्यः"],
       correctIndex: 3,
       explanation: "फलेभ्यः पंचमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-224",
       question: "'मुनि' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["मुनेः", "मुनिना", "मुनये", "मुनौ"],
       correctIndex: 0,
       explanation: "मुनेः मुनि शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-225",
       question: "'गुरु' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["गुरुणा", "गुरवे", "गुरोः", "गुरौ"],
       correctIndex: 2,
       explanation: "गुरोः गुरु शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-226",
       question: "'नदी' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["नद्या", "नद्याः", "नद्यै", "नद्याम्"],
       correctIndex: 1,
       explanation: "नद्याः नदी शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-227",
       question: "'मातृ' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["मात्रा", "मात्रे", "मातरि", "मातुः"],
       correctIndex: 3,
       explanation: "मातुः मातृ शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-228",
       question: "'पितृ' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["पितुः", "पित्रा", "पित्रे", "पितरि"],
       correctIndex: 0,
       explanation: "पितुः पितृ शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-229",
       question: "'राजन्' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञे", "राज्ञः", "राजनि"],
       correctIndex: 2,
       explanation: "राज्ञः राजन् शब्द का पंचमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-230",
       question: "'अस्मद्' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["मया", "मत्", "मम", "मह्यम्"],
       correctIndex: 1,
       explanation: "मत् का अर्थ मुझसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-231",
       question: "'युष्मद्' शब्द का पंचमी एकवचन रूप क्या है?",
       options: ["त्वया", "तव", "तुभ्यम्", "त्वत्"],
       correctIndex: 3,
       explanation: "त्वत् का अर्थ तुमसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-232",
       question: "'तद्' शब्द का पुल्लिंग पंचमी एकवचन रूप क्या है?",
       options: ["तस्मात्", "तेन", "तस्मै", "तस्य"],
       correctIndex: 0,
       explanation: "तस्मात् का अर्थ उससे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-233",
       question: "'तद्' शब्द का स्त्रीलिंग पंचमी एकवचन रूप क्या है?",
       options: ["तया", "तस्यै", "तस्याः", "तस्याम्"],
       correctIndex: 2,
       explanation: "तस्याः स्त्रीलिंग पंचमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-234",
       question: "'अस्मद्' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["अस्माभिः", "अस्मत्", "अस्माकम्", "अस्मभ्यम्"],
       correctIndex: 1,
       explanation: "अस्मत् का अर्थ हमसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-235",
       question: "'युष्मद्' शब्द का पंचमी बहुवचन रूप क्या है?",
       options: ["युष्माभिः", "युष्मभ्यम्", "युष्माकम्", "युष्मत्"],
       correctIndex: 3,
       explanation: "युष्मत् का अर्थ तुम लोगों से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-236",
       question: "'किम्' शब्द का पुल्लिंग पंचमी एकवचन रूप क्या है?",
       options: ["कस्मात्", "केन", "कस्मै", "कस्य"],
       correctIndex: 0,
       explanation: "कस्मात् का अर्थ किससे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-237",
       question: "'बालकः _____ आगच्छति।' उचित अपादान रूप चुनिए।",
       options: ["विद्यालयम्", "विद्यालयेन", "विद्यालयात्", "विद्यालयाय"],
       correctIndex: 2,
       explanation: "विद्यालय से आने के अर्थ में पंचमी विभक्ति का प्रयोग होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-238",
       question: "'_____ पत्राणि पतन्ति।' उचित अपादान रूप चुनिए।",
       options: ["वृक्षेण", "वृक्षात्", "वृक्षाय", "वृक्षम्"],
       correctIndex: 1,
       explanation: "वृक्ष से पत्ते गिरते हैं, इसलिए वृक्षात् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-239",
       question: "'बालकः _____ बिभेति।' उचित रूप चुनिए।",
       options: ["सिंहः", "सिंहम्", "सिंहेण", "सिंहात्"],
       correctIndex: 3,
       explanation: "भय के कारण का बोध कराने के लिए पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-240",
       question: "'सः _____ निर्गच्छति।' उचित अपादान रूप चुनिए।",
       options: ["गृहात्", "गृहम्", "गृहेण", "गृहाय"],
       correctIndex: 0,
       explanation: "गृहात् का अर्थ घर से है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-241",
       question: "'_____ जलं पतति।' उचित अपादान रूप चुनिए।",
       options: ["मेघः", "मेघेण", "मेघात्", "मेघाय"],
       correctIndex: 2,
       explanation: "जल बादल से गिरता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-242",
       question: "'बालकः _____ ज्ञानं प्राप्नोति।' उचित अपादान रूप चुनिए।",
       options: ["गुरुणा", "गुरोः", "गुरवे", "गुरुम्"],
       correctIndex: 1,
       explanation: "ज्ञान प्राप्ति के स्रोत के लिए यहाँ पंचमी विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-243",
       question:
           "'रामः श्यामात् श्रेष्ठः अस्ति।' में श्यामात् किस विभक्ति में है?",
@@ -1828,7 +1828,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "तुलना के आधार के लिए पंचमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-244",
       question: "'पूर्वम्' के योग में पंचमी का उदाहरण कौन-सा है?",
       options: [
@@ -1840,7 +1840,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "भोजनात् पूर्वम् का अर्थ भोजन से पहले है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-245",
       question: "'ऋते' के योग में निम्नलिखित में से कौन-सी विभक्ति प्रयुक्त हो सकती है?",
       options: ["प्रथमा", "सम्बोधन", "पंचमी", "चतुर्थी"],
@@ -1848,14 +1848,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "ऋते अर्थात् बिना के योग में पंचमी विभक्ति का प्रयोग हो सकता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-246",
       question: "'बहिः' के योग में पंचमी का सही उदाहरण कौन-सा है?",
       options: ["ग्रामेण बहिः", "ग्रामात् बहिः", "ग्रामाय बहिः", "ग्रामः बहिः"],
       correctIndex: 1,
       explanation: "ग्रामात् बहिः का अर्थ गाँव से बाहर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-247",
       question: "'अनन्तरम्' के योग में पंचमी का सही उदाहरण कौन-सा है?",
       options: [
@@ -1867,21 +1867,21 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "भोजनात् अनन्तरम् का अर्थ भोजन के बाद है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-248",
       question: "'सः रोगात् मुक्तः अभवत्।' में रोगात् किस विभक्ति में है?",
       options: ["पंचमी", "तृतीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "रोग से मुक्त होने के अर्थ में पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-249",
       question: "'बालकः अग्नेः बिभेति।' में अग्नेः किस कारक में है?",
       options: ["करण", "कर्म", "अपादान", "अधिकरण"],
       correctIndex: 2,
       explanation: "अग्नि भय का कारण है, इसलिए अग्नेः अपादान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-250",
       question: "करण और अपादान की सामान्य विभक्तियाँ क्रमशः क्या हैं?",
       options: [
@@ -1893,14 +1893,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "करण में तृतीया और अपादान में पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-251",
       question: "दो संज्ञाओं के बीच स्वामित्व या सम्बन्ध का बोध कराने वाला प्रयोग क्या कहलाता है?",
       options: ["करण", "सम्प्रदान", "अपादान", "सम्बन्ध"],
       correctIndex: 3,
       explanation: "दो संज्ञाओं के बीच स्वामित्व या अन्य सम्बन्ध का बोध सम्बन्ध प्रयोग कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-252",
       question: "सम्बन्ध के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["षष्ठी", "पंचमी", "चतुर्थी", "सप्तमी"],
@@ -1908,14 +1908,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "सम्बन्ध का बोध कराने के लिए षष्ठी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-253",
       question: "सम्बन्ध कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["ने", "को", "का, के, की", "में, पर"],
       correctIndex: 2,
       explanation: "का, के और की शब्द सम्बन्ध का बोध कराते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-254",
       question: "सम्बन्ध के लिए पाणिनीय सूत्र कौन-सा है?",
       options: [
@@ -1927,7 +1927,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "षष्ठी शेषे सूत्र से सम्बन्ध आदि शेष अर्थों में षष्ठी विभक्ति का विधान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-255",
       question:
           "पाणिनीय व्याकरण में सम्बन्ध को मुख्य कारक क्यों नहीं माना जाता?",
@@ -1940,28 +1940,28 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "सम्बन्ध सामान्यतः दो संज्ञाओं के बीच का सम्बन्ध बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-256",
       question: "'रामस्य पुस्तकम् अस्ति।' में सम्बन्धसूचक पद कौन-सा है?",
       options: ["रामस्य", "पुस्तकम्", "अस्ति", "रामः"],
       correctIndex: 0,
       explanation: "रामस्य का अर्थ राम की है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-257",
       question: "'बालकस्य पिता आगच्छति।' में सम्बन्धसूचक पद कौन-सा है?",
       options: ["पिता", "आगच्छति", "बालकस्य", "बालकः"],
       correctIndex: 2,
       explanation: "बालकस्य का अर्थ बालक का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-258",
       question: "'सीतायाः गृहम् अस्ति।' में सीतायाः किस विभक्ति में है?",
       options: ["तृतीया", "षष्ठी", "चतुर्थी", "सप्तमी"],
       correctIndex: 1,
       explanation: "यहाँ सीतायाः घर के स्वामित्व का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-259",
       question:
           "'वृक्षस्य पत्राणि हरितानि सन्ति।' में सम्बन्धसूचक पद कौन-सा है?",
@@ -1969,245 +1969,245 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "वृक्षस्य का अर्थ वृक्ष के है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-260",
       question: "'राज्ञः पुत्रः वीरः अस्ति।' में राज्ञः किस विभक्ति में है?",
       options: ["षष्ठी", "तृतीया", "द्वितीया", "सप्तमी"],
       correctIndex: 0,
       explanation: "राज्ञः का अर्थ राजा का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-261",
       question: "'गुरोः वचनं सत्यम् अस्ति।' में सम्बन्धसूचक पद कौन-सा है?",
       options: ["वचनम्", "सत्यम्", "गुरोः", "अस्ति"],
       correctIndex: 2,
       explanation: "गुरोः का अर्थ गुरु का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-262",
       question: "'मम नाम रामः अस्ति।' में मम किस विभक्ति में है?",
       options: ["पंचमी", "षष्ठी", "तृतीया", "चतुर्थी"],
       correctIndex: 1,
       explanation: "मम का अर्थ मेरा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-263",
       question: "'तव पुस्तकम् अत्र अस्ति।' में सम्बन्धसूचक पद कौन-सा है?",
       options: ["पुस्तकम्", "अत्र", "अस्ति", "तव"],
       correctIndex: 3,
       explanation: "तव का अर्थ तुम्हारा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-264",
       question: "'अस्माकं देशः भारतम् अस्ति।' में अस्माकम् किस विभक्ति में है?",
       options: ["षष्ठी", "पंचमी", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "अस्माकम् का अर्थ हमारा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-265",
       question: "'तस्य मित्रम् आगच्छति।' में तस्य का अर्थ क्या है?",
       options: ["उसको", "उससे", "उसका", "उसके द्वारा"],
       correctIndex: 2,
       explanation: "तस्य तद् शब्द का षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-266",
       question: "'राम' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["रामात्", "रामस्य", "रामेण", "रामाय"],
       correctIndex: 1,
       explanation: "रामस्य का अर्थ राम का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-267",
       question: "'राम' शब्द का षष्ठी द्विवचन रूप क्या है?",
       options: ["रामाभ्याम्", "रामौ", "रामेभ्यः", "रामयोः"],
       correctIndex: 3,
       explanation: "रामयोः षष्ठी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-268",
       question: "'राम' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["रामाणाम्", "रामैः", "रामेषु", "रामेभ्यः"],
       correctIndex: 0,
       explanation: "रामाणाम् षष्ठी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-269",
       question: "'लता' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["लतया", "लतायै", "लतायाः", "लतायाम्"],
       correctIndex: 2,
       explanation: "लतायाः षष्ठी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-270",
       question: "'लता' शब्द का षष्ठी द्विवचन रूप क्या है?",
       options: ["लताभ्याम्", "लतयोः", "लते", "लताभिः"],
       correctIndex: 1,
       explanation: "लतयोः षष्ठी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-271",
       question: "'लता' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["लताभिः", "लताभ्यः", "लतासु", "लतानाम्"],
       correctIndex: 3,
       explanation: "लतानाम् षष्ठी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-272",
       question: "'फल' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["फलस्य", "फलात्", "फलेन", "फलाय"],
       correctIndex: 0,
       explanation: "फलस्य का अर्थ फल का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-273",
       question: "'फल' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["फलानि", "फलैः", "फलानाम्", "फलेषु"],
       correctIndex: 2,
       explanation: "फलानाम् षष्ठी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-274",
       question: "'मुनि' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["मुनिना", "मुनेः", "मुनये", "मुनौ"],
       correctIndex: 1,
       explanation: "मुनेः मुनि शब्द का षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-275",
       question: "'गुरु' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["गुरुणा", "गुरवे", "गुरौ", "गुरोः"],
       correctIndex: 3,
       explanation: "गुरोः का अर्थ गुरु का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-276",
       question: "'नदी' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["नद्याः", "नद्या", "नद्यै", "नद्याम्"],
       correctIndex: 0,
       explanation: "नद्याः नदी शब्द का षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-277",
       question: "'मातृ' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["मात्रा", "मात्रे", "मातुः", "मातरि"],
       correctIndex: 2,
       explanation: "मातुः का अर्थ माता का या माता की है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-278",
       question: "'पितृ' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["पित्रा", "पितुः", "पित्रे", "पितरि"],
       correctIndex: 1,
       explanation: "पितुः का अर्थ पिता का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-279",
       question: "'राजन्' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["राज्ञा", "राज्ञे", "राजनि", "राज्ञः"],
       correctIndex: 3,
       explanation: "राज्ञः राजन् शब्द का षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-280",
       question: "'अस्मद्' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["मम", "मया", "माम्", "मह्यम्"],
       correctIndex: 0,
       explanation: "मम का अर्थ मेरा, मेरे या मेरी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-281",
       question: "'युष्मद्' शब्द का षष्ठी एकवचन रूप क्या है?",
       options: ["त्वया", "त्वाम्", "तव", "तुभ्यम्"],
       correctIndex: 2,
       explanation: "तव का अर्थ तुम्हारा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-282",
       question: "'अस्मद्' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["अस्माभिः", "अस्माकम्", "अस्मान्", "अस्मभ्यम्"],
       correctIndex: 1,
       explanation: "अस्माकम् का अर्थ हमारा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-283",
       question: "'युष्मद्' शब्द का षष्ठी बहुवचन रूप क्या है?",
       options: ["युष्माभिः", "युष्मान्", "युष्मभ्यम्", "युष्माकम्"],
       correctIndex: 3,
       explanation: "युष्माकम् का अर्थ तुम लोगों का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-284",
       question: "'तद्' शब्द का पुल्लिंग षष्ठी एकवचन रूप क्या है?",
       options: ["तस्य", "तेन", "तस्मै", "तस्मात्"],
       correctIndex: 0,
       explanation: "तस्य का अर्थ उसका है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-285",
       question: "'तद्' शब्द का स्त्रीलिंग षष्ठी एकवचन रूप क्या है?",
       options: ["तया", "तस्यै", "तस्याः", "तस्याम्"],
       correctIndex: 2,
       explanation: "तस्याः स्त्रीलिंग षष्ठी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-286",
       question: "'किम्' शब्द का पुल्लिंग षष्ठी एकवचन रूप क्या है?",
       options: ["केन", "कस्य", "कस्मै", "कस्मात्"],
       correctIndex: 1,
       explanation: "कस्य का अर्थ किसका है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-287",
       question: "'_____ पुस्तकम् अस्ति।' उचित सम्बन्धसूचक रूप चुनिए।",
       options: ["रामः", "रामेण", "रामाय", "रामस्य"],
       correctIndex: 3,
       explanation: "रामस्य पुस्तकम् का अर्थ राम की पुस्तक है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-288",
       question: "'_____ पुत्रः विद्यालयं गच्छति।' उचित सम्बन्धसूचक रूप चुनिए।",
       options: ["मातुः", "मात्रा", "मात्रे", "मातरि"],
       correctIndex: 0,
       explanation: "मातुः पुत्रः का अर्थ माता का पुत्र है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-289",
       question: "'_____ जलं निर्मलम् अस्ति।' उचित सम्बन्धसूचक रूप चुनिए।",
       options: ["नद्या", "नद्यै", "नद्याः", "नद्याम्"],
       correctIndex: 2,
       explanation: "नद्याः जलम् का अर्थ नदी का जल है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-290",
       question: "'_____ नाम किम् अस्ति?' उचित सर्वनाम चुनिए।",
       options: ["त्वया", "तव", "त्वाम्", "तुभ्यम्"],
       correctIndex: 1,
       explanation: "तव नाम का अर्थ तुम्हारा नाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-291",
       question: "'_____ विद्यालयः विशालः अस्ति।' हमारे विद्यालय के अर्थ में उचित रूप चुनिए।",
       options: ["अस्मान्", "अस्माभिः", "अस्मभ्यम्", "अस्माकम्"],
       correctIndex: 3,
       explanation: "अस्माकं विद्यालयः का अर्थ हमारा विद्यालय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-292",
       question: "'_____ समीपे उद्यानम् अस्ति।' उचित सम्बन्धसूचक रूप चुनिए।",
       options: ["गृहस्य", "गृहः", "गृहेण", "गृहाय"],
       correctIndex: 0,
       explanation: "गृहस्य समीपे का अर्थ घर के पास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-293",
       question: "'_____ उपरि आकाशः अस्ति।' उचित षष्ठी रूप चुनिए।",
       options: ["पृथिवी", "पृथिव्या", "पृथिव्याः", "पृथिव्यै"],
       correctIndex: 2,
       explanation: "पृथिव्याः उपरि का अर्थ पृथ्वी के ऊपर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-294",
       question:
           "'वृक्षस्य अधः बालकः उपविशति।' में वृक्षस्य किस विभक्ति में है?",
@@ -2215,7 +2215,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "वृक्षस्य अधः का अर्थ वृक्ष के नीचे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-295",
       question: "'गृहस्य पुरतः उद्यानम् अस्ति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -2227,7 +2227,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "गृहस्य पुरतः का अर्थ घर के सामने है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-296",
       question: "'विद्यालयस्य पृष्ठतः क्रीडाक्षेत्रम् अस्ति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -2239,21 +2239,21 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "विद्यालयस्य पृष्ठतः का अर्थ विद्यालय के पीछे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-297",
       question: "'रामस्य मित्रम्' में रामस्य कौन-सी विभक्ति और वचन है?",
       options: ["पंचमी एकवचन", "षष्ठी द्विवचन", "षष्ठी एकवचन", "सप्तमी बहुवचन"],
       correctIndex: 2,
       explanation: "रामस्य षष्ठी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-298",
       question: "निम्नलिखित में से कौन-सा पद षष्ठी बहुवचन में है?",
       options: ["बालकैः", "बालकानाम्", "बालकेभ्यः", "बालकेषु"],
       correctIndex: 1,
       explanation: "बालकानाम् का अर्थ बालकों का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-299",
       question: "'रामात्' और 'रामस्य' की विभक्तियाँ क्रमशः कौन-सी हैं?",
       options: [
@@ -2265,7 +2265,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "रामात् पंचमी तथा रामस्य षष्ठी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-300",
       question: "अपादान और सम्बन्ध की सामान्य विभक्तियाँ क्रमशः कौन-सी हैं?",
       options: [
@@ -2277,14 +2277,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "अपादान के लिए पंचमी तथा सम्बन्ध के लिए षष्ठी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-301",
       question: "क्रिया के आधार या स्थान का बोध कराने वाला कारक कौन-सा है?",
       options: ["करण", "कर्म", "अधिकरण", "सम्प्रदान"],
       correctIndex: 2,
       explanation: "क्रिया के आधार, स्थान या समय का बोध कराने वाला कारक अधिकरण कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-302",
       question: "अधिकरण कारक में सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["पंचमी", "सप्तमी", "षष्ठी", "चतुर्थी"],
@@ -2292,7 +2292,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "अधिकरण कारक में सामान्यतः सप्तमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-303",
       question: "अधिकरण कारक का पाणिनीय सूत्र क्या है?",
       options: [
@@ -2304,336 +2304,336 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "क्रिया के आधार को अधिकरण कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-304",
       question: "अधिकरण कारक का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["में, पर", "का, के, की", "को, के लिए", "ने"],
       correctIndex: 0,
       explanation: "में और पर अधिकरण कारक के सामान्य चिह्न हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-305",
       question: "'बालकः विद्यालये पठति।' में अधिकरण कौन है?",
       options: ["बालकः", "पठति", "विद्यालये", "विद्यालयः"],
       correctIndex: 2,
       explanation: "विद्यालय पढ़ने की क्रिया का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-306",
       question: "'मत्स्याः जले तरन्ति।' में अधिकरण कौन है?",
       options: ["मत्स्याः", "जले", "तरन्ति", "जलम्"],
       correctIndex: 1,
       explanation: "जल तैरने की क्रिया का आधार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-307",
       question: "'पक्षिणः वृक्षे वसन्ति।' में अधिकरण कौन है?",
       options: ["पक्षिणः", "वसन्ति", "वृक्षः", "वृक्षे"],
       correctIndex: 3,
       explanation: "वृक्ष पक्षियों के रहने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-308",
       question: "'सिंहः वने वसति।' में वने किस विभक्ति में है?",
       options: ["सप्तमी", "पंचमी", "तृतीया", "द्वितीया"],
       correctIndex: 0,
       explanation: "वने का अर्थ वन में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-309",
       question: "'बालकाः उद्याने क्रीडन्ति।' में अधिकरण कौन है?",
       options: ["बालकाः", "क्रीडन्ति", "उद्याने", "उद्यानम्"],
       correctIndex: 2,
       explanation: "उद्यान खेलने की क्रिया का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-310",
       question: "'सूर्यः आकाशे प्रकाशते।' में आकाशे किस कारक में है?",
       options: ["करण", "अधिकरण", "अपादान", "कर्म"],
       correctIndex: 1,
       explanation: "आकाश सूर्य के प्रकाशित होने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-311",
       question: "'माता गृहे अस्ति।' में अधिकरण कौन है?",
       options: ["माता", "अस्ति", "गृहम्", "गृहे"],
       correctIndex: 3,
       explanation: "गृहे का अर्थ घर में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-312",
       question: "'कृषकः क्षेत्रे कार्यं करोति।' में अधिकरण कौन है?",
       options: ["क्षेत्रे", "कृषकः", "कार्यम्", "करोति"],
       correctIndex: 0,
       explanation: "क्षेत्र कार्य करने की क्रिया का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-313",
       question: "'कमलं सरोवरे विकसति।' में अधिकरण कौन है?",
       options: ["कमलम्", "विकसति", "सरोवरे", "सरोवरम्"],
       correctIndex: 2,
       explanation: "सरोवर कमल के खिलने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-314",
       question: "'छात्राः कक्षायां पठन्ति।' में कक्षायाम् किस विभक्ति में है?",
       options: ["षष्ठी", "सप्तमी", "पंचमी", "चतुर्थी"],
       correctIndex: 1,
       explanation: "कक्षायाम् का अर्थ कक्षा में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-315",
       question: "'नद्यां जलं प्रवहति।' में अधिकरण कौन है?",
       options: ["जलम्", "प्रवहति", "नदी", "नद्याम्"],
       correctIndex: 3,
       explanation: "नदी जल के प्रवाह का आधार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-316",
       question: "'बालकः आसने उपविशति।' में अधिकरण कौन है?",
       options: ["आसने", "बालकः", "उपविशति", "आसनम्"],
       correctIndex: 0,
       explanation: "आसन बैठने की क्रिया का आधार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-317",
       question: "'ग्रामे कृषकाः वसन्ति।' में ग्रामे किस कारक में है?",
       options: ["कर्म", "करण", "अधिकरण", "सम्प्रदान"],
       correctIndex: 2,
       explanation: "ग्राम रहने की क्रिया का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-318",
       question: "'मन्दिरे भक्ताः प्रार्थयन्ते।' में अधिकरण कौन है?",
       options: ["भक्ताः", "मन्दिरे", "प्रार्थयन्ते", "मन्दिरम्"],
       correctIndex: 1,
       explanation: "मन्दिर प्रार्थना करने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-319",
       question: "'पुस्तकालये पुस्तकानि सन्ति।' में अधिकरण कौन है?",
       options: ["पुस्तकानि", "सन्ति", "पुस्तकम्", "पुस्तकालये"],
       correctIndex: 3,
       explanation: "पुस्तकालय पुस्तकों के होने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-320",
       question: "'शिशुः शय्यायां स्वपिति।' में अधिकरण कौन है?",
       options: ["शय्यायाम्", "शिशुः", "स्वपिति", "शय्या"],
       correctIndex: 0,
       explanation: "शय्या सोने की क्रिया का आधार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-321",
       question: "'राम' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["रामस्य", "रामात्", "रामे", "रामाय"],
       correctIndex: 2,
       explanation: "रामे सप्तमी विभक्ति एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-322",
       question: "'राम' शब्द का सप्तमी द्विवचन रूप क्या है?",
       options: ["रामाभ्याम्", "रामयोः", "रामौ", "रामेभ्यः"],
       correctIndex: 1,
       explanation: "रामयोः सप्तमी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-323",
       question: "'राम' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["रामैः", "रामाणाम्", "रामेभ्यः", "रामेषु"],
       correctIndex: 3,
       explanation: "रामेषु सप्तमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-324",
       question: "'लता' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["लतायाम्", "लतया", "लतायै", "लतायाः"],
       correctIndex: 0,
       explanation: "लतायाम् का अर्थ लता में या लता पर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-325",
       question: "'लता' शब्द का सप्तमी द्विवचन रूप क्या है?",
       options: ["लताभ्याम्", "लते", "लतयोः", "लताभिः"],
       correctIndex: 2,
       explanation: "लतयोः सप्तमी द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-326",
       question: "'लता' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["लतानाम्", "लतासु", "लताभिः", "लताभ्यः"],
       correctIndex: 1,
       explanation: "लतासु सप्तमी बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-327",
       question: "'फल' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["फलस्य", "फलात्", "फलाय", "फले"],
       correctIndex: 3,
       explanation: "फले सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-328",
       question: "'फल' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["फलेषु", "फलानि", "फलैः", "फलानाम्"],
       correctIndex: 0,
       explanation: "फलेषु का अर्थ फलों में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-329",
       question: "'मुनि' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["मुनिना", "मुनेः", "मुनौ", "मुनये"],
       correctIndex: 2,
       explanation: "मुनौ इकारान्त पुल्लिंग शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-330",
       question: "'गुरु' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["गुरुणा", "गुरौ", "गुरवे", "गुरोः"],
       correctIndex: 1,
       explanation: "गुरौ गुरु शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-331",
       question: "'नदी' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["नद्या", "नद्यै", "नद्याः", "नद्याम्"],
       correctIndex: 3,
       explanation: "नद्याम् का अर्थ नदी में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-332",
       question: "'नदी' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["नदीषु", "नदीनाम्", "नदीभिः", "नदीभ्यः"],
       correctIndex: 0,
       explanation: "नदीषु का अर्थ नदियों में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-333",
       question: "'मातृ' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["मात्रा", "मात्रे", "मातरि", "मातुः"],
       correctIndex: 2,
       explanation: "मातरि मातृ शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-334",
       question: "'पितृ' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["पित्रा", "पितरि", "पित्रे", "पितुः"],
       correctIndex: 1,
       explanation: "पितरि पितृ शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-335",
       question: "'राजन्' शब्द का सप्तमी एकवचन रूप कौन-सा है?",
       options: ["राज्ञा", "राज्ञे", "राज्ञः", "राजनि"],
       correctIndex: 3,
       explanation: "राजनि राजन् शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-336",
       question: "'अस्मद्' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["मयि", "मया", "मम", "मह्यम्"],
       correctIndex: 0,
       explanation: "मयि का अर्थ मुझमें या मुझ पर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-337",
       question: "'युष्मद्' शब्द का सप्तमी एकवचन रूप क्या है?",
       options: ["त्वया", "तव", "त्वयि", "तुभ्यम्"],
       correctIndex: 2,
       explanation: "त्वयि का अर्थ तुममें या तुम पर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-338",
       question: "'अस्मद्' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["अस्माभिः", "अस्मासु", "अस्माकम्", "अस्मभ्यम्"],
       correctIndex: 1,
       explanation: "अस्मासु का अर्थ हममें है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-339",
       question: "'युष्मद्' शब्द का सप्तमी बहुवचन रूप क्या है?",
       options: ["युष्माभिः", "युष्माकम्", "युष्मभ्यम्", "युष्मासु"],
       correctIndex: 3,
       explanation: "युष्मासु का अर्थ तुम लोगों में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-340",
       question: "'तद्' शब्द का पुल्लिंग सप्तमी एकवचन रूप क्या है?",
       options: ["तस्मिन्", "तेन", "तस्य", "तस्मै"],
       correctIndex: 0,
       explanation: "तस्मिन् का अर्थ उसमें है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-341",
       question: "'तद्' शब्द का स्त्रीलिंग सप्तमी एकवचन रूप क्या है?",
       options: ["तया", "तस्यै", "तस्याम्", "तस्याः"],
       correctIndex: 2,
       explanation: "तस्याम् स्त्रीलिंग सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-342",
       question: "'किम्' शब्द का पुल्लिंग सप्तमी एकवचन रूप क्या है?",
       options: ["केन", "कस्मिन्", "कस्य", "कस्मै"],
       correctIndex: 1,
       explanation: "कस्मिन् का अर्थ किसमें है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-343",
       question: "'बालकः _____ पठति।' उचित अधिकरण रूप चुनिए।",
       options: ["विद्यालयम्", "विद्यालयात्", "विद्यालयेन", "विद्यालये"],
       correctIndex: 3,
       explanation: "विद्यालय में पढ़ने के अर्थ में सप्तमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-344",
       question: "'मत्स्याः _____ तरन्ति।' उचित रूप चुनिए।",
       options: ["जले", "जलम्", "जलेन", "जलस्य"],
       correctIndex: 0,
       explanation: "जले का अर्थ जल में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-345",
       question: "'सिंहः _____ वसति।' उचित अधिकरण रूप चुनिए।",
       options: ["वनम्", "वनात्", "वने", "वनस्य"],
       correctIndex: 2,
       explanation: "वने सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-346",
       question: "'छात्राः _____ पठन्ति।' उचित रूप चुनिए।",
       options: ["कक्षया", "कक्षायाम्", "कक्षायै", "कक्षायाः"],
       correctIndex: 1,
       explanation: "कक्षा में पढ़ने के अर्थ में कक्षायाम् उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-347",
       question: "'पक्षिणः _____ वसन्ति।' उचित अधिकरण रूप चुनिए।",
       options: ["वृक्षान्", "वृक्षैः", "वृक्षाणाम्", "वृक्षेषु"],
       correctIndex: 3,
       explanation: "वृक्षेषु का अर्थ वृक्षों पर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-348",
       question: "'_____ कमलानि विकसन्ति।' उचित अधिकरण रूप चुनिए।",
       options: ["सरोवरे", "सरोवरम्", "सरोवरेण", "सरोवरात्"],
       correctIndex: 0,
       explanation: "सरोवरे का अर्थ सरोवर में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-349",
       question: "'बालकः _____ उपविशति।' उचित अधिकरण रूप चुनिए।",
       options: ["आसनम्", "आसनेन", "आसने", "आसनस्य"],
       correctIndex: 2,
       explanation: "आसने का अर्थ आसन पर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-350",
       question: "'_____ जलं प्रवहति।' उचित अधिकरण रूप चुनिए।",
       options: ["नद्या", "नद्याम्", "नद्यै", "नद्याः"],
       correctIndex: 1,
       explanation: "नद्याम् नदी शब्द का सप्तमी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-351",
       question:
           "'ग्रीष्मकाले उष्णता भवति।' में ग्रीष्मकाले किस विभक्ति में है?",
@@ -2641,14 +2641,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "ग्रीष्मकाले समय का बोध कराने वाला अधिकरण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-352",
       question: "'रात्रौ चन्द्रः प्रकाशते।' में रात्रौ किस विभक्ति में है?",
       options: ["सप्तमी", "तृतीया", "चतुर्थी", "षष्ठी"],
       correctIndex: 0,
       explanation: "रात्रौ का अर्थ रात में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-353",
       question:
           "'प्रातःकाले बालकः उत्तिष्ठति।' में प्रातःकाले किसका बोध कराता है?",
@@ -2656,28 +2656,28 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "प्रातःकाले समयसूचक अधिकरण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-354",
       question: "'वसन्ते पुष्पाणि विकसन्ति।' में वसन्ते किस विभक्ति में है?",
       options: ["पंचमी", "सप्तमी", "षष्ठी", "द्वितीया"],
       correctIndex: 1,
       explanation: "वसन्ते का अर्थ वसन्त ऋतु में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-355",
       question: "'बाल्यकाले सः क्रीडति स्म।' में बाल्यकाले किस कारक में है?",
       options: ["करण", "कर्म", "अपादान", "अधिकरण"],
       correctIndex: 3,
       explanation: "बाल्यकाले क्रिया के समय का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-356",
       question: "'सः गणिते निपुणः अस्ति।' में गणिते किस विभक्ति में है?",
       options: ["सप्तमी", "द्वितीया", "चतुर्थी", "पंचमी"],
       correctIndex: 0,
       explanation: "गणिते गणित विषय में निपुणता का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-357",
       question: "'निपुणः' के योग में विषय बताने के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "तृतीया", "सप्तमी", "पंचमी"],
@@ -2685,21 +2685,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "किसी विषय में निपुणता बताने के लिए सप्तमी का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-358",
       question: "'सः संस्कृते कुशलः अस्ति।' में संस्कृते किस विभक्ति में है?",
       options: ["चतुर्थी", "सप्तमी", "पंचमी", "षष्ठी"],
       correctIndex: 1,
       explanation: "संस्कृते का अर्थ संस्कृत विषय में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-359",
       question: "'बालकस्य पठने रुचिः अस्ति।' में पठने किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "सप्तमी"],
       correctIndex: 3,
       explanation: "पठने का अर्थ पढ़ने में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-360",
       question: "'मम सङ्गीते रुचिः अस्ति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -2711,7 +2711,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "सङ्गीते सप्तमी विभक्ति में प्रयुक्त है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-361",
       question:
           "किसी व्यक्ति को पुकारने या बुलाने के लिए कौन-सा प्रयोग होता है?",
@@ -2720,14 +2720,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "किसी व्यक्ति या वस्तु को पुकारने के लिए सम्बोधन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-362",
       question: "सम्बोधन का हिन्दी में सामान्य चिह्न क्या है?",
       options: ["ने", "हे, अरे, ओ", "से", "का, के, की"],
       correctIndex: 1,
       explanation: "हे, अरे और ओ पुकारने का बोध कराते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-363",
       question: "पाणिनीय व्याकरण में सम्बोधन के लिए किस विभक्ति का विधान है?",
       options: ["द्वितीया", "तृतीया", "सप्तमी", "प्रथमा"],
@@ -2735,7 +2735,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "सम्बोधने च सूत्र के अनुसार सम्बोधन में प्रथमा विभक्ति का विधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-364",
       question:
           "विद्यालयी शब्दरूप तालिका में सम्बोधन को सामान्यतः कहाँ रखा जाता है?",
@@ -2748,224 +2748,224 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "विद्यालयी शब्दरूप तालिका में सम्बोधन की अलग पंक्ति सप्तमी के बाद होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-365",
       question: "'हे राम! अत्र आगच्छ।' में सम्बोधन पद कौन-सा है?",
       options: ["अत्र", "आगच्छ", "हे राम", "कोई नहीं"],
       correctIndex: 2,
       explanation: "राम को पुकारने के लिए हे राम का प्रयोग हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-366",
       question: "'हे बालक! पठ।' में सम्बोधन कौन है?",
       options: ["पठ", "हे बालक", "दोनों", "कोई नहीं"],
       correctIndex: 1,
       explanation: "बालक को सम्बोधित किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-367",
       question: "'हे सीते! अत्र उपविश।' में सम्बोधन पद कौन-सा है?",
       options: ["अत्र", "उपविश", "सीता", "हे सीते"],
       correctIndex: 3,
       explanation: "सीते आकारान्त स्त्रीलिंग शब्द का सम्बोधन एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-368",
       question: "'हे मित्र! मम वचनं शृणु।' में सम्बोधन कौन है?",
       options: ["हे मित्र", "मम", "वचनम्", "शृणु"],
       correctIndex: 0,
       explanation: "मित्र को पुकारने के लिए हे मित्र का प्रयोग हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-369",
       question: "'हे छात्राः! ध्यानपूर्वकं पठत।' में सम्बोधन किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 2,
       explanation: "छात्राः अनेक छात्रों के लिए सम्बोधन बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-370",
       question: "'हे बालकौ! अत्र आगच्छतम्।' में सम्बोधन किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 1,
       explanation: "बालकौ दो बालकों का सम्बोधन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-371",
       question: "'राम' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे रामः", "हे रामम्", "हे रामेण", "हे राम"],
       correctIndex: 3,
       explanation: "अकारान्त पुल्लिंग राम शब्द का सम्बोधन एकवचन राम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-372",
       question: "'राम' शब्द का सम्बोधन द्विवचन रूप क्या है?",
       options: ["हे रामौ", "हे रामाः", "हे रामान्", "हे रामाभ्याम्"],
       correctIndex: 0,
       explanation: "रामौ सम्बोधन द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-373",
       question: "'राम' शब्द का सम्बोधन बहुवचन रूप क्या है?",
       options: ["हे रामान्", "हे रामैः", "हे रामाः", "हे रामेषु"],
       correctIndex: 2,
       explanation: "रामाः सम्बोधन बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-374",
       question: "'लता' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे लता", "हे लते", "हे लताम्", "हे लतया"],
       correctIndex: 1,
       explanation: "आकारान्त स्त्रीलिंग लता शब्द का सम्बोधन एकवचन लते है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-375",
       question: "'लता' शब्द का सम्बोधन द्विवचन रूप क्या है?",
       options: ["हे लताः", "हे लताम्", "हे लतयोः", "हे लते"],
       correctIndex: 3,
       explanation: "लते सम्बोधन द्विवचन का भी रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-376",
       question: "'लता' शब्द का सम्बोधन बहुवचन रूप क्या है?",
       options: ["हे लताः", "हे लताभिः", "हे लतासु", "हे लतानाम्"],
       correctIndex: 0,
       explanation: "लताः सम्बोधन बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-377",
       question: "'फल' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे फलम्", "हे फलेन", "हे फल", "हे फलस्य"],
       correctIndex: 2,
       explanation: "अकारान्त नपुंसकलिंग फल शब्द का सम्बोधन एकवचन फल है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-378",
       question: "'फल' शब्द का सम्बोधन द्विवचन रूप क्या है?",
       options: ["हे फलानि", "हे फले", "हे फलैः", "हे फलयोः"],
       correctIndex: 1,
       explanation: "फले सम्बोधन द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-379",
       question: "'फल' शब्द का सम्बोधन बहुवचन रूप क्या है?",
       options: ["हे फलैः", "हे फलेषु", "हे फलानाम्", "हे फलानि"],
       correctIndex: 3,
       explanation: "फलानि सम्बोधन बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-380",
       question: "'मुनि' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे मुने", "हे मुनिः", "हे मुनिना", "हे मुनिम्"],
       correctIndex: 0,
       explanation: "इकारान्त पुल्लिंग मुनि शब्द का सम्बोधन एकवचन मुने है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-381",
       question: "'हरि' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे हरिः", "हे हरिम्", "हे हरे", "हे हरिणा"],
       correctIndex: 2,
       explanation: "हरि शब्द का सम्बोधन एकवचन हरे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-382",
       question: "'गुरु' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे गुरुः", "हे गुरो", "हे गुरुम्", "हे गुरुणा"],
       correctIndex: 1,
       explanation: "उकारान्त पुल्लिंग गुरु शब्द का सम्बोधन एकवचन गुरो है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-383",
       question: "'नदी' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे नदी", "हे नदीम्", "हे नद्या", "हे नदि"],
       correctIndex: 3,
       explanation: "नदी शब्द का सम्बोधन एकवचन नदि है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-384",
       question: "'देवी' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे देवि", "हे देवी", "हे देवीम्", "हे देव्यै"],
       correctIndex: 0,
       explanation: "ईकारान्त स्त्रीलिंग देवी शब्द का सम्बोधन एकवचन देवि है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-385",
       question: "'वधू' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे वधूः", "हे वधूम्", "हे वधु", "हे वध्वा"],
       correctIndex: 2,
       explanation: "वधू शब्द का सम्बोधन एकवचन वधु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-386",
       question: "'मातृ' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे माता", "हे मातः", "हे मातरम्", "हे मात्रा"],
       correctIndex: 1,
       explanation: "मातृ शब्द का सम्बोधन एकवचन मातः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-387",
       question: "'पितृ' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे पिता", "हे पितरम्", "हे पित्रा", "हे पितः"],
       correctIndex: 3,
       explanation: "पितृ शब्द का सम्बोधन एकवचन पितः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-388",
       question: "'भ्रातृ' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे भ्रातः", "हे भ्राता", "हे भ्रातरम्", "हे भ्रात्रा"],
       correctIndex: 0,
       explanation: "भ्रातृ शब्द का सम्बोधन एकवचन भ्रातः है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-389",
       question: "'राजन्' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे राजा", "हे राजानम्", "हे राजन्", "हे राज्ञा"],
       correctIndex: 2,
       explanation: "राजन् शब्द का सम्बोधन एकवचन राजन् है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-390",
       question: "'सखि' शब्द का सम्बोधन एकवचन रूप क्या है?",
       options: ["हे सखा", "हे सखे", "हे सखायम्", "हे सख्या"],
       correctIndex: 1,
       explanation: "सखि शब्द का सम्बोधन एकवचन सखे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-391",
       question: "'हे _____! मां रक्ष।' देव शब्द का उचित सम्बोधन रूप चुनिए।",
       options: ["देवः", "देवम्", "देवेन", "देव"],
       correctIndex: 3,
       explanation: "देव शब्द का सम्बोधन एकवचन देव है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-392",
       question: "'हे _____! अत्र आगच्छ।' बालिका शब्द का उचित रूप चुनिए।",
       options: ["बालिके", "बालिका", "बालिकाम्", "बालिकया"],
       correctIndex: 0,
       explanation: "बालिका शब्द का सम्बोधन एकवचन बालिके है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-393",
       question: "'हे _____! ज्ञानं देहि।' गुरु शब्द का उचित सम्बोधन रूप चुनिए।",
       options: ["गुरुः", "गुरुम्", "गुरो", "गुरवे"],
       correctIndex: 2,
       explanation: "गुरु को पुकारने के लिए हे गुरो का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-394",
       question: "'हे _____! मम वचनं शृणु।' पुत्र शब्द का उचित रूप चुनिए।",
       options: ["पुत्रः", "पुत्र", "पुत्रम्", "पुत्राय"],
       correctIndex: 1,
       explanation: "पुत्र शब्द का सम्बोधन एकवचन पुत्र है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-395",
       question: "'हे _____! सत्यं वदत।' छात्र शब्द का उचित बहुवचन रूप चुनिए।",
       options: ["छात्रः", "छात्रौ", "छात्रान्", "छात्राः"],
       correctIndex: 3,
       explanation: "वदत बहुवचन की आज्ञार्थक क्रिया है, इसलिए छात्राः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-396",
       question: "'हे _____! अत्र उपविशताम्' के स्थान पर दो बालकों को सीधे आज्ञा देने वाला सही वाक्य कौन-सा है?",
       options: [
@@ -2977,7 +2977,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "बालकौ सम्बोधन द्विवचन तथा उपविशतम् मध्यम पुरुष द्विवचन की आज्ञार्थक क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-397",
       question: "'हे मातः! भोजनं देहि।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -2989,7 +2989,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "मातः सम्बोधन एकवचन तथा देहि आज्ञार्थक क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-398",
       question: "'हे मित्र! अत्र आगच्छ।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -3001,7 +3001,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "हे मित्र सम्बोधन है और आगच्छ का अर्थ आओ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-399",
       question:
           "'हे बालक! उद्याने क्रीड।' में सम्बोधन और अधिकरण क्रमशः कौन हैं?",
@@ -3015,7 +3015,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "बालक को सम्बोधित किया गया है तथा उद्याने खेलने का स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-400",
       question: "अधिकरण और सम्बोधन के लिए क्रमशः कौन-सी विभक्तियाँ प्रयुक्त होती हैं?",
       options: [
@@ -3027,7 +3027,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "अधिकरण में सप्तमी होती है तथा पाणिनीय व्याकरण में सम्बोधन के लिए प्रथमा का विधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-401",
       question: "संस्कृत में मुख्य कारकों की संख्या कितनी है?",
       options: ["सात", "आठ", "छह", "पाँच"],
@@ -3035,14 +3035,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "कर्ता, कर्म, करण, सम्प्रदान, अपादान और अधिकरण छह मुख्य कारक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-402",
       question: "कर्तृवाच्य में कर्ता के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "चतुर्थी"],
       correctIndex: 0,
       explanation: "कर्तृवाच्य में कर्ता प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-403",
       question: "कर्तृवाच्य में कर्म के लिए सामान्यतः कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "पंचमी", "सप्तमी", "द्वितीया"],
@@ -3050,7 +3050,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "कर्तृवाच्य में कर्म के लिए द्वितीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-404",
       question: "क्रिया के साधन का बोध कराने के लिए कौन-सी विभक्ति होती है?",
       options: ["चतुर्थी", "तृतीया", "पंचमी", "षष्ठी"],
@@ -3058,7 +3058,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "करण कारक क्रिया का साधन बताता है और इसमें तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-405",
       question:
           "वस्तु प्राप्त करने वाले के लिए सामान्यतः कौन-सी विभक्ति होती है?",
@@ -3066,7 +3066,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "वस्तु प्राप्त करने वाला सम्प्रदान कारक होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-406",
       question: "अलगाव का बोध कराने के लिए कौन-सी विभक्ति होती है?",
       options: ["पंचमी", "प्रथमा", "षष्ठी", "द्वितीया"],
@@ -3074,7 +3074,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "अपादान कारक में अलगाव का बोध होता है और पंचमी विभक्ति आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-407",
       question: "स्वामित्व का बोध कराने के लिए कौन-सी विभक्ति होती है?",
       options: ["तृतीया", "सप्तमी", "चतुर्थी", "षष्ठी"],
@@ -3082,14 +3082,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "सम्बन्ध और स्वामित्व के लिए षष्ठी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-408",
       question: "क्रिया के स्थान का बोध कराने के लिए कौन-सी विभक्ति होती है?",
       options: ["पंचमी", "सप्तमी", "द्वितीया", "चतुर्थी"],
       correctIndex: 1,
       explanation: "अधिकरण कारक में सप्तमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-409",
       question: "'स्वतन्त्रः कर्ता' किस कारक का सूत्र है?",
       options: ["कर्म", "करण", "कर्ता", "अपादान"],
@@ -3097,112 +3097,112 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "क्रिया के सम्पादन में स्वतंत्र व्यक्ति या वस्तु कर्ता कहलाती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-410",
       question: "'साधकतमं करणम्' किस कारक का सूत्र है?",
       options: ["करण", "कर्म", "सम्प्रदान", "अधिकरण"],
       correctIndex: 0,
       explanation: "क्रिया की सिद्धि में सबसे अधिक सहायक साधन करण कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-411",
       question: "'कर्तुरीप्सिततमं कर्म' किस कारक का सूत्र है?",
       options: ["कर्ता", "अधिकरण", "करण", "कर्म"],
       correctIndex: 3,
       explanation: "कर्ता क्रिया द्वारा जिसे सबसे अधिक प्राप्त करना चाहता है, वह कर्म कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-412",
       question: "'ध्रुवमपायेऽपादानम्' किस कारक का सूत्र है?",
       options: ["सम्प्रदान", "अपादान", "करण", "कर्म"],
       correctIndex: 1,
       explanation: "अलग होने की क्रिया में निश्चित आधार अपादान कहलाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-413",
       question: "'आधारोऽधिकरणम्' किस कारक का सूत्र है?",
       options: ["कर्ता", "करण", "अधिकरण", "सम्प्रदान"],
       correctIndex: 2,
       explanation: "क्रिया के आधार को अधिकरण कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-414",
       question: "'षष्ठी शेषे' सूत्र किस विभक्ति से सम्बन्धित है?",
       options: ["षष्ठी", "पंचमी", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "इस सूत्र से सम्बन्ध आदि शेष अर्थों में षष्ठी विभक्ति का विधान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-415",
       question: "'कर्मणा यमभिप्रैति स सम्प्रदानम्' किस कारक का सूत्र है?",
       options: ["कर्म", "करण", "अपादान", "सम्प्रदान"],
       correctIndex: 3,
       explanation: "कर्म के माध्यम से जिससे सम्बन्ध स्थापित करना अभिप्रेत हो, वह सम्प्रदान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-416",
       question: "'रामः लेखन्या पत्रं लिखति।' में कर्ता कौन है?",
       options: ["लेखन्या", "रामः", "पत्रम्", "लिखति"],
       correctIndex: 1,
       explanation: "राम लिखने की क्रिया का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-417",
       question: "'रामः लेखन्या पत्रं लिखति।' में कर्म कौन है?",
       options: ["रामः", "लेखन्या", "पत्रम्", "लिखति"],
       correctIndex: 2,
       explanation: "पत्र लिखने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-418",
       question: "'रामः लेखन्या पत्रं लिखति।' में करण कौन है?",
       options: ["लेखन्या", "रामः", "पत्रम्", "लिखति"],
       correctIndex: 0,
       explanation: "लेखनी पत्र लिखने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-419",
       question: "'माता पुत्राय दुग्धं ददाति।' में सम्प्रदान कौन है?",
       options: ["माता", "दुग्धम्", "ददाति", "पुत्राय"],
       correctIndex: 3,
       explanation: "पुत्र दूध प्राप्त करने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-420",
       question: "'वृक्षात् फलं भूमौ पतति।' में अपादान कौन है?",
       options: ["फलम्", "वृक्षात्", "भूमौ", "पतति"],
       correctIndex: 1,
       explanation: "फल वृक्ष से अलग होकर गिरता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-421",
       question: "'वृक्षात् फलं भूमौ पतति।' में अधिकरण कौन है?",
       options: ["वृक्षात्", "फलम्", "भूमौ", "पतति"],
       correctIndex: 2,
       explanation: "भूमि फल के गिरने का आधार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-422",
       question: "'रामस्य भ्राता विद्यालये पठति।' में सम्बन्धसूचक पद कौन है?",
       options: ["रामस्य", "भ्राता", "विद्यालये", "पठति"],
       correctIndex: 0,
       explanation: "रामस्य का अर्थ राम का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-423",
       question: "'हे मित्र! मम गृहम् आगच्छ।' में सम्बोधन पद कौन है?",
       options: ["मम", "गृहम्", "आगच्छ", "हे मित्र"],
       correctIndex: 3,
       explanation: "मित्र को पुकारने के लिए सम्बोधन का प्रयोग हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-424",
       question: "'कृषकः हलेन क्षेत्रं कर्षति।' में क्षेत्रम् किस कारक में है?",
       options: ["करण", "कर्म", "अधिकरण", "अपादान"],
       correctIndex: 1,
       explanation: "क्षेत्र जोतने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-425",
       question:
           "'बालकः मित्रेण सह उद्याने क्रीडति।' में उद्याने किस विभक्ति में है?",
@@ -3210,7 +3210,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "उद्याने खेलने की क्रिया का स्थान बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-426",
       question:
           "'बालकः मित्रेण सह उद्याने क्रीडति।' में मित्रेण किस विभक्ति में है?",
@@ -3218,14 +3218,14 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "सह के योग में तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-427",
       question: "'राजा निर्धनाय धनं ददाति।' में धनम् किस विभक्ति में है?",
       options: ["प्रथमा", "चतुर्थी", "पंचमी", "द्वितीया"],
       correctIndex: 3,
       explanation: "धनम् देने की क्रिया का कर्म है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-428",
       question:
           "'गुरुः छात्रेभ्यः ज्ञानं ददाति।' में छात्रेभ्यः किस विभक्ति में है?",
@@ -3234,56 +3234,56 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "छात्र ज्ञान प्राप्त करने वाले हैं, इसलिए यहाँ चतुर्थी विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-429",
       question: "'बालकः सर्पात् बिभेति।' में सर्पात् किस कारक में है?",
       options: ["कर्म", "करण", "अपादान", "अधिकरण"],
       correctIndex: 2,
       explanation: "भय के कारण के लिए अपादान कारक का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-430",
       question: "'नद्याः जलं शीतलम् अस्ति।' में नद्याः किस विभक्ति में है?",
       options: ["षष्ठी", "तृतीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "नद्याः यहाँ नदी के जल का सम्बन्ध बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-431",
       question: "'_____ पुस्तकं पठति।' उचित कर्ता रूप चुनिए।",
       options: ["बालकम्", "बालकेन", "बालकाय", "बालकः"],
       correctIndex: 3,
       explanation: "कर्ता के लिए यहाँ प्रथमा विभक्ति आवश्यक है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-432",
       question: "'रामः _____ खादति।' उचित कर्म रूप चुनिए।",
       options: ["फलेन", "फलम्", "फलाय", "फलस्य"],
       correctIndex: 1,
       explanation: "फलम् द्वितीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-433",
       question: "'छात्रः _____ पत्रं लिखति।' उचित करण रूप चुनिए।",
       options: ["लेखनी", "लेखनीम्", "लेखन्या", "लेखन्यै"],
       correctIndex: 2,
       explanation: "लिखने के साधन के लिए तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-434",
       question: "'माता _____ भोजनं ददाति।' उचित सम्प्रदान रूप चुनिए।",
       options: ["पुत्राय", "पुत्रः", "पुत्रम्", "पुत्रेण"],
       correctIndex: 0,
       explanation: "पुत्र भोजन प्राप्त करने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-435",
       question: "'_____ पत्राणि पतन्ति।' उचित अपादान रूप चुनिए।",
       options: ["वृक्षेण", "वृक्षाय", "वृक्षस्य", "वृक्षात्"],
       correctIndex: 3,
       explanation: "वृक्ष से अलग होने के अर्थ में पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-436",
       question:
           "'_____ नाम मोहनः अस्ति।' मेरा नाम बताने के लिए उचित रूप चुनिए।",
@@ -3291,35 +3291,35 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "मम अस्मद् शब्द का षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-437",
       question: "'बालकाः _____ क्रीडन्ति।' उचित अधिकरण रूप चुनिए।",
       options: ["उद्यानम्", "उद्यानात्", "उद्याने", "उद्यानस्य"],
       correctIndex: 2,
       explanation: "उद्याने सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-438",
       question: "'हे _____! अत्र आगच्छ।' उचित सम्बोधन रूप चुनिए।",
       options: ["राम", "रामः", "रामम्", "रामेण"],
       correctIndex: 0,
       explanation: "राम शब्द का सम्बोधन एकवचन राम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-439",
       question: "'बालिका _____ सह गच्छति।' उचित रूप चुनिए।",
       options: ["माता", "मातरम्", "मात्रे", "मात्रा"],
       correctIndex: 3,
       explanation: "सह के योग में तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-440",
       question: "'_____ नमः।' उचित रूप चुनिए।",
       options: ["गणेशः", "गणेशाय", "गणेशम्", "गणेशेन"],
       correctIndex: 1,
       explanation: "नमः के योग में चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-441",
       question: "'परितः' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "तृतीया", "द्वितीया", "सप्तमी"],
@@ -3327,14 +3327,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "परितः अर्थात् चारों ओर के योग में द्वितीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-442",
       question: "'अभितः' के योग में कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "पंचमी", "षष्ठी", "सप्तमी"],
       correctIndex: 0,
       explanation: "अभितः के योग में द्वितीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-443",
       question: "'उभयतः' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "तृतीया", "चतुर्थी", "द्वितीया"],
@@ -3342,49 +3342,49 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "उभयतः का अर्थ दोनों ओर है और इसके योग में द्वितीया होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-444",
       question: "'सह' के योग में कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "पंचमी"],
       correctIndex: 1,
       explanation: "सह अर्थात् साथ के योग में तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-445",
       question: "'साकम्' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "षष्ठी"],
       correctIndex: 2,
       explanation: "साकम् के साथ तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-446",
       question: "'सार्धम्' के योग में कौन-सी विभक्ति होती है?",
       options: ["तृतीया", "पंचमी", "चतुर्थी", "सप्तमी"],
       correctIndex: 0,
       explanation: "सार्धम् का अर्थ साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-447",
       question: "'नमः' के योग में कौन-सी विभक्ति होती है?",
       options: ["द्वितीया", "तृतीया", "पंचमी", "चतुर्थी"],
       correctIndex: 3,
       explanation: "नमः के योग में चतुर्थी विभक्ति का विधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-448",
       question: "'स्वाहा' के योग में कौन-सी विभक्ति होती है?",
       options: ["पंचमी", "चतुर्थी", "षष्ठी", "सप्तमी"],
       correctIndex: 1,
       explanation: "स्वाहा के साथ चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-449",
       question: "'स्वस्ति' के योग में कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "तृतीया", "चतुर्थी", "पंचमी"],
       correctIndex: 2,
       explanation: "स्वस्ति के योग में चतुर्थी विभक्ति का विधान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-450",
       question:
           "'बिभेति' क्रिया के साथ भय के कारण के लिए कौन-सी विभक्ति होती है?",
@@ -3392,7 +3392,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "जिससे भय होता है, वह अपादान कारक में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-451",
       question: "'रुच्' धातु के साथ जिसे कोई वस्तु अच्छी लगती है, उसके लिए कौन-सी विभक्ति होती है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "चतुर्थी"],
@@ -3400,49 +3400,49 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "रुच् धातु के योग में रुचि अनुभव करने वाला सम्प्रदान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-452",
       question: "'अलं विवादेन।' में विवादेन किस विभक्ति में है?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 1,
       explanation: "निषेध के अर्थ में अलम् के साथ तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-453",
       question: "'गृहस्य समीपे' में गृहस्य किस विभक्ति में है?",
       options: ["पंचमी", "सप्तमी", "षष्ठी", "तृतीया"],
       correctIndex: 2,
       explanation: "गृहस्य समीपे का अर्थ घर के पास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-454",
       question: "'वृक्षस्य अधः' में वृक्षस्य किस विभक्ति में है?",
       options: ["षष्ठी", "चतुर्थी", "पंचमी", "द्वितीया"],
       correctIndex: 0,
       explanation: "वृक्षस्य अधः का अर्थ वृक्ष के नीचे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-455",
       question: "'भोजनात् पूर्वम्' में भोजनात् किस विभक्ति में है?",
       options: ["तृतीया", "चतुर्थी", "षष्ठी", "पंचमी"],
       correctIndex: 3,
       explanation: "भोजनात् पूर्वम् का अर्थ भोजन से पहले है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-456",
       question: "'सः संस्कृते निपुणः अस्ति।' में संस्कृते किस विभक्ति में है?",
       options: ["षष्ठी", "सप्तमी", "पंचमी", "चतुर्थी"],
       correctIndex: 1,
       explanation: "किसी विषय में निपुणता बताने के लिए सप्तमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-457",
       question: "'विद्यालयम् परितः वृक्षाः सन्ति।' में विद्यालयम् किस विभक्ति में है?",
       options: ["प्रथमा", "तृतीया", "द्वितीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "परितः के योग में द्वितीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-458",
       question: "'मार्गम् उभयतः वृक्षाः सन्ति।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -3454,42 +3454,42 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "उभयतः का अर्थ दोनों ओर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-459",
       question: "'_____ स्वाहा।' उचित रूप चुनिए।",
       options: ["अग्निः", "अग्निम्", "अग्निना", "अग्नये"],
       correctIndex: 3,
       explanation: "अग्नये चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-460",
       question: "'_____ नमः।' देवी शब्द का उचित रूप चुनिए।",
       options: ["देव्या", "देव्यै", "देव्याः", "देव्याम्"],
       correctIndex: 1,
       explanation: "नमः के योग में देव्यै चतुर्थी विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-461",
       question: "'रामेण पुस्तकं पठ्यते।' में रामेण किस कारक का बोध कराता है?",
       options: ["कर्म", "करण", "कर्ता", "अपादान"],
       correctIndex: 2,
       explanation: "कर्मवाच्य में अनभिहित कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-462",
       question: "'रामेण पुस्तकं पठ्यते।' में पुस्तकम् किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "तृतीया", "पंचमी"],
       correctIndex: 0,
       explanation: "कर्मवाच्य में अभिहित कर्म प्रथमा विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-463",
       question: "'सीतया गीतं गीयते।' में सीतया किस विभक्ति में है?",
       options: ["प्रथमा", "द्वितीया", "चतुर्थी", "तृतीया"],
       correctIndex: 3,
       explanation: "सीतया कर्मवाच्य के कर्ता का तृतीया रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-464",
       question: "'बालकेन पत्रं लिख्यते।' का सही हिन्दी अनुवाद क्या है?",
       options: [
@@ -3501,35 +3501,35 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "बालकेन तृतीया विभक्ति में कर्मवाच्य का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-465",
       question: "'छात्रैः पुस्तकानि पठ्यन्ते।' में छात्रैः किस वचन में है?",
       options: ["एकवचन", "द्विवचन", "बहुवचन", "कोई नहीं"],
       correctIndex: 2,
       explanation: "छात्रैः तृतीया विभक्ति बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-466",
       question: "'मया कार्यं क्रियते।' में मया किस विभक्ति में है?",
       options: ["तृतीया", "चतुर्थी", "पंचमी", "षष्ठी"],
       correctIndex: 0,
       explanation: "मया का अर्थ मेरे द्वारा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-467",
       question: "'त्वया गीतं गीयते।' में त्वया किस शब्द का रूप है?",
       options: ["अस्मद्", "तद्", "किम्", "युष्मद्"],
       correctIndex: 3,
       explanation: "त्वया युष्मद् शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-468",
       question: "'तेन कार्यं क्रियते।' में तेन किस विभक्ति में है?",
       options: ["द्वितीया", "तृतीया", "पंचमी", "षष्ठी"],
       correctIndex: 1,
       explanation: "तेन तद् शब्द का तृतीया एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-469",
       question: "'बालकः पत्रं लिखति।' का सही कर्मवाच्य रूप क्या है?",
       options: [
@@ -3542,7 +3542,7 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "कर्मवाच्य में कर्ता तृतीया विभक्ति में तथा कर्म प्रथमा में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-470",
       question: "'रामः फलं खादति।' का सही कर्मवाच्य रूप क्या है?",
       options: [
@@ -3554,7 +3554,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "रामेण तृतीया विभक्ति में कर्मवाच्य का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-471",
       question: "'रामेण' और 'रामाय' की विभक्तियाँ क्रमशः क्या हैं?",
       options: [
@@ -3566,7 +3566,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "रामेण तृतीया तथा रामाय चतुर्थी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-472",
       question: "'रामात्' और 'रामे' की विभक्तियाँ क्रमशः क्या हैं?",
       options: [
@@ -3578,7 +3578,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "रामात् पंचमी और रामे सप्तमी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-473",
       question: "'रामाभ्याम्' किन विभक्तियों का द्विवचन रूप है?",
       options: [
@@ -3590,7 +3590,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "रामाभ्याम् तीनों विभक्तियों का समान द्विवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-474",
       question: "'रामयोः' किन विभक्तियों का द्विवचन रूप है?",
       options: [
@@ -3602,7 +3602,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "रामयोः षष्ठी तथा सप्तमी द्विवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-475",
       question: "'रामेभ्यः' किन विभक्तियों का बहुवचन रूप है?",
       options: [
@@ -3614,7 +3614,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "रामेभ्यः चतुर्थी और पंचमी बहुवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-476",
       question: "'लतायाः' किन विभक्तियों का एकवचन रूप है?",
       options: [
@@ -3626,7 +3626,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "लतायाः पंचमी और षष्ठी एकवचन का समान रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-477",
       question: "'गुरोः' किन विभक्तियों का एकवचन रूप है?",
       options: [
@@ -3638,7 +3638,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "गुरोः गुरु शब्द का पंचमी तथा षष्ठी एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-478",
       question: "'फलानि' किन विभक्तियों का बहुवचन रूप है?",
       options: [
@@ -3650,7 +3650,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "नपुंसकलिंग शब्दों में प्रथमा, द्वितीया और सम्बोधन के रूप प्रायः समान होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-479",
       question: "'बालकानाम्' कौन-सी विभक्ति और वचन है?",
       options: [
@@ -3662,7 +3662,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "बालकानाम् का अर्थ बालकों का है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-480",
       question: "'बालकेषु' कौन-सी विभक्ति और वचन है?",
       options: [
@@ -3674,7 +3674,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "बालकेषु का अर्थ बालकों में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-481",
       question: "निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
       options: [
@@ -3686,7 +3686,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "कर्तृवाच्य में कर्ता रामः प्रथमा विभक्ति में होना चाहिए।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-482",
       question: "निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
       options: [
@@ -3698,7 +3698,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "लिखने के साधन के लिए तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-483",
       question: "निम्नलिखित में से कौन-सा वाक्य शुद्ध है?",
       options: [
@@ -3710,7 +3710,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "पुत्र को फल देने के अर्थ में चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-484",
       question: "'बालक वृक्ष से गिरता है' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3722,7 +3722,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "वृक्ष से अलग होने के लिए पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-485",
       question: "'राम की पुस्तक' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3734,7 +3734,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "स्वामित्व के लिए षष्ठी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-486",
       question: "'बालक विद्यालय में पढ़ता है' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3746,7 +3746,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "स्थान का बोध कराने के लिए सप्तमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-487",
       question: "'हे सीता! यहाँ आओ।' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3758,7 +3758,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "सीता का सम्बोधन एकवचन सीते है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-488",
       question: "'मैं मित्र के साथ जाता हूँ।' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3770,7 +3770,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "सह के योग में तृतीया विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-489",
       question: "'मुझे संस्कृत अच्छी लगती है।' का सही संस्कृत अनुवाद क्या है?",
       options: [
@@ -3783,21 +3783,21 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "रुच् धातु के साथ रुचि अनुभव करने वाला चतुर्थी विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-490",
       question: "'गुरु को नमस्कार।' का सही संस्कृत अनुवाद क्या है?",
       options: ["गुरवे नमः।", "गुरुणा नमः।", "गुरोः नमः।", "गुरौ नमः।"],
       correctIndex: 0,
       explanation: "नमः के योग में चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-491",
       question: "'रामः हस्तेन बालकाय फलं ददाति।' में करण और सम्प्रदान क्रमशः कौन हैं?",
       options: ["रामः, फलम्", "बालकाय, हस्तेन", "फलम्, रामः", "हस्तेन, बालकाय"],
       correctIndex: 3,
       explanation: "हस्तेन साधन है और बालकाय फल प्राप्त करने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-492",
       question:
           "'बालकः गृहात् विद्यालयं गच्छति।' में अपादान और कर्म क्रमशः कौन हैं?",
@@ -3810,7 +3810,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "गृहात् प्रस्थान स्थान तथा विद्यालयम् गन्तव्य स्थान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-493",
       question: "'रामस्य मित्रं उद्याने क्रीडति।' में सम्बन्ध और अधिकरण क्रमशः कौन हैं?",
       options: [
@@ -3822,7 +3822,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "रामस्य सम्बन्ध तथा उद्याने स्थान का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-494",
       question: "'हे बालक! गुरवे पुस्तकं देहि।' में सम्प्रदान कौन है?",
       options: ["गुरवे", "बालक", "पुस्तकम्", "देहि"],
@@ -3830,14 +3830,14 @@ class Class10SanskritGrammarCh06 {
       explanation:
           "गुरु पुस्तक प्राप्त करने वाला है, इसलिए गुरवे सम्प्रदान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-495",
       question: "'सः ग्रामात् यानेन नगरं गच्छति।' में यानेन किस कारक में है?",
       options: ["कर्म", "अपादान", "अधिकरण", "करण"],
       correctIndex: 3,
       explanation: "यान नगर जाने का साधन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-496",
       question: "'कृषकः क्षेत्रे हलेन कार्यं करोति।' में क्षेत्रे और हलेन की विभक्तियाँ क्रमशः क्या हैं?",
       options: [
@@ -3849,7 +3849,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 1,
       explanation: "क्षेत्रे स्थान तथा हलेन साधन का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-497",
       question: "निम्नलिखित में से कौन-सा कारक और विभक्ति का युग्म गलत है?",
       options: [
@@ -3861,7 +3861,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 2,
       explanation: "अपादान कारक की सामान्य विभक्ति पंचमी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-498",
       question: "निम्नलिखित में से कौन-सा उपपद और विभक्ति का युग्म सही है?",
       options: [
@@ -3873,7 +3873,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 0,
       explanation: "नमः के योग में चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-499",
       question:
           "निम्नलिखित में से कौन-सा कारक और हिन्दी चिह्न का युग्म गलत है?",
@@ -3886,7 +3886,7 @@ class Class10SanskritGrammarCh06 {
       correctIndex: 3,
       explanation: "अधिकरण का सामान्य हिन्दी चिह्न में या पर होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-06-500",
       question: "कारक एवं विभक्ति का सही क्रम कौन-सा है?",
       options: [

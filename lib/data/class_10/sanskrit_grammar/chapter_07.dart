@@ -1,4 +1,4 @@
-import '../../../screens/practice/mcq_practice_page.dart';
+import 'sanskrit_grammar_mcq.dart';
 
 class Class10SanskritGrammarCh07 {
   static const String title = 'शब्दावली और वाक्य प्रयोग';
@@ -12,204 +12,204 @@ class Class10SanskritGrammarCh07 {
     'अनुवाद',
   ];
 
-  static const questions = <MCQQuestion>[
-    MCQQuestion(
+  static const questions = <SanskritGrammarMcq>[
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-001",
       question: "'सूर्यः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["चन्द्रः", "रविः", "मेघः", "पवनः"],
       correctIndex: 1,
       explanation: "सूर्यः, रविः, भानुः और आदित्यः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-002",
       question: "'चन्द्रः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शशी", "रविः", "अनलः", "सागरः"],
       correctIndex: 0,
       explanation: "चन्द्रः, शशी और इन्दुः चन्द्रमा के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-003",
       question: "'पृथ्वी' का पर्यायवाची शब्द कौन-सा है?",
       options: ["गगनम्", "जलम्", "धरा", "अनिलः"],
       correctIndex: 2,
       explanation: "पृथ्वी, धरा और वसुन्धरा समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-004",
       question: "'आकाशम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["वनम्", "पर्वतः", "सागरः", "गगनम्"],
       correctIndex: 3,
       explanation: "आकाशम्, गगनम् और नभः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-005",
       question: "'जलम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["अग्निः", "नीरम्", "पवनः", "धूलिः"],
       correctIndex: 1,
       explanation: "जलम्, नीरम्, वारि और तोयम् जल के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-006",
       question: "'अग्निः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["अनलः", "अनिलः", "अम्बरम्", "अमृतम्"],
       correctIndex: 0,
       explanation: "अग्निः, अनलः, वह्निः और पावकः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-007",
       question: "'वायुः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["वह्निः", "वारि", "पवनः", "पावकः"],
       correctIndex: 2,
       explanation: "वायुः, पवनः, अनिलः और मारुतः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-008",
       question: "'समुद्रः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सरिता", "सरोवरम्", "गिरिः", "सागरः"],
       correctIndex: 3,
       explanation: "समुद्रः, सागरः, सिन्धुः और जलधिः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-009",
       question: "'पर्वतः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["तरुः", "गिरिः", "नदी", "वनम्"],
       correctIndex: 1,
       explanation: "पर्वतः, गिरिः, शैलः और नगः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-010",
       question: "'नदी' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सरिता", "धरा", "लता", "निशा"],
       correctIndex: 0,
       explanation: "नदी, सरिता और तटिनी नदी के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-011",
       question: "'वनम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["नगरम्", "गृहम्", "अरण्यम्", "आकाशम्"],
       correctIndex: 2,
       explanation: "वनम्, अरण्यम् और काननम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-012",
       question: "'वृक्षः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पुष्पम्", "फलम्", "पत्रम्", "तरुः"],
       correctIndex: 3,
       explanation: "वृक्षः, तरुः, पादपः और द्रुमः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-013",
       question: "'पुष्पम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पत्रम्", "कुसुमम्", "फलम्", "मूलम्"],
       correctIndex: 1,
       explanation: "पुष्पम्, कुसुमम् और सुमनः फूल के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-014",
       question: "'कमलम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पङ्कजम्", "कण्टकः", "तृणम्", "द्रुमः"],
       correctIndex: 0,
       explanation: "कमलम्, पङ्कजम्, पद्मम् और सरोजम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-015",
       question: "'मेघः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["भानुः", "शशी", "जलदः", "अनलः"],
       correctIndex: 2,
       explanation: "मेघः, जलदः, घनः और वारिदः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-016",
       question: "'विद्युत्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["निशा", "छाया", "धरा", "तडित्"],
       correctIndex: 3,
       explanation: "विद्युत् और तडित् बिजली के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-017",
       question: "'वर्षा' का पर्यायवाची शब्द कौन-सा है?",
       options: ["ग्रीष्मः", "वृष्टिः", "शिशिरः", "वसन्तः"],
       correctIndex: 1,
       explanation: "वर्षा और वृष्टिः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-018",
       question: "'रात्रिः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["निशा", "दिवसः", "प्रभातम्", "मध्याह्नः"],
       correctIndex: 0,
       explanation: "रात्रिः, निशा, रजनी और यामिनी समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-019",
       question: "'दिनम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["रजनी", "निशा", "दिवसम्", "तमः"],
       correctIndex: 2,
       explanation: "दिनम् और दिवसम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-020",
       question: "'प्रभातम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सायम्", "रात्रिः", "निशा", "प्रातःकालः"],
       correctIndex: 3,
       explanation: "प्रभातम् और प्रातःकालः सुबह के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-021",
       question: "'राजा' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सेवकः", "नृपः", "कृषकः", "छात्रः"],
       correctIndex: 1,
       explanation: "राजा, नृपः, भूपः और नरेशः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-022",
       question: "'मनुष्यः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मानवः", "पशुः", "पक्षी", "वृक्षः"],
       correctIndex: 0,
       explanation: "मनुष्यः, मानवः और नरः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-023",
       question: "'स्त्री' का पर्यायवाची शब्द कौन-सा है?",
       options: ["नरः", "बालकः", "नारी", "नृपः"],
       correctIndex: 2,
       explanation: "स्त्री, नारी और महिला समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-024",
       question: "'पुत्रः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पिता", "भ्राता", "मित्रम्", "सुतः"],
       correctIndex: 3,
       explanation: "पुत्रः, सुतः, तनयः और आत्मजः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-025",
       question: "'पुत्री' का पर्यायवाची शब्द कौन-सा है?",
       options: ["माता", "तनया", "भगिनी", "भार्या"],
       correctIndex: 1,
       explanation: "पुत्री, तनया, सुता और दुहिता समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-026",
       question: "'माता' का पर्यायवाची शब्द कौन-सा है?",
       options: ["जननी", "भगिनी", "तनया", "सखी"],
       correctIndex: 0,
       explanation: "माता, जननी और अम्बा समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-027",
       question: "'पिता' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सुतः", "भ्राता", "जनकः", "मित्रम्"],
       correctIndex: 2,
       explanation: "पिता और जनकः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-028",
       question: "'भ्राता' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पिता", "पुत्रः", "नृपः", "सहोदरः"],
       correctIndex: 3,
       explanation: "भ्राता और सहोदरः भाई के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-029",
       question: "'मित्रम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शत्रुः", "सुहृत्", "रिपुः", "अरिः"],
@@ -217,56 +217,56 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "मित्रम्, सुहृत् और सखा मित्र के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-030",
       question: "'शत्रुः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["रिपुः", "सखा", "सुहृत्", "बन्धुः"],
       correctIndex: 0,
       explanation: "शत्रुः, रिपुः और अरिः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-031",
       question: "'गुरुः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शिष्यः", "छात्रः", "आचार्यः", "सेवकः"],
       correctIndex: 2,
       explanation: "शिक्षक के अर्थ में गुरुः और आचार्यः समानार्थक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-032",
       question: "'छात्रः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शिक्षकः", "आचार्यः", "गुरुः", "विद्यार्थी"],
       correctIndex: 3,
       explanation: "छात्रः, विद्यार्थी और शिष्यः विद्यार्थी के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-033",
       question: "'गृहम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["वनम्", "सदनम्", "क्षेत्रम्", "नगरम्"],
       correctIndex: 1,
       explanation: "गृहम्, सदनम्, भवनम् और आलयः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-034",
       question: "'नगरम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पुरम्", "वनम्", "ग्रामः", "क्षेत्रम्"],
       correctIndex: 0,
       explanation: "नगरम्, पुरम् और नगरी शहर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-035",
       question: "'मार्गः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["गृहम्", "पर्वतः", "पन्थाः", "उद्यानम्"],
       correctIndex: 2,
       explanation: "मार्गः, पन्थाः और पथः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-036",
       question: "'उद्यानम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["विद्यालयः", "देवालयः", "आपणः", "उपवनम्"],
       correctIndex: 3,
       explanation: "उद्यानम् और उपवनम् बगीचे के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-037",
       question: "'मन्दिरम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["विद्यालयः", "देवालयः", "चिकित्सालयः", "पुस्तकालयः"],
@@ -274,35 +274,35 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "पूजा के स्थान के अर्थ में मन्दिरम् और देवालयः समानार्थक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-038",
       question: "'विद्यालयः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पाठशाला", "देवालयः", "भोजनालयः", "न्यायालयः"],
       correctIndex: 0,
       explanation: "विद्यालयः और पाठशाला शिक्षा प्राप्त करने के स्थान हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-039",
       question: "'धनम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["दुःखम्", "ज्ञानम्", "वित्तम्", "बलम्"],
       correctIndex: 2,
       explanation: "धनम्, वित्तम् और सम्पत्तिः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-040",
       question: "'ज्ञानम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["अज्ञानम्", "तमः", "मोहः", "बोधः"],
       correctIndex: 3,
       explanation: "ज्ञानम् और बोधः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-041",
       question: "'बुद्धिः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["निद्रा", "मतिः", "क्षुधा", "तृष्णा"],
       correctIndex: 1,
       explanation: "बुद्धिः, मतिः और प्रज्ञा समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-042",
       question: "'विद्या' का पर्यायवाची शब्द कौन-सा है?",
       options: ["ज्ञानम्", "अज्ञानम्", "क्रोधः", "भयम्"],
@@ -310,287 +310,287 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "विद्या और ज्ञानम् जानने तथा सीखने के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-043",
       question: "'सुखम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["दुःखम्", "शोकः", "आनन्दः", "भयम्"],
       correctIndex: 2,
       explanation: "सुखम् और आनन्दः प्रसन्नता के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-044",
       question: "'दुःखम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["हर्षः", "आनन्दः", "सुखम्", "क्लेशः"],
       correctIndex: 3,
       explanation: "दुःखम् और क्लेशः पीड़ा के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-045",
       question: "'क्रोधः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["प्रेम", "कोपः", "दया", "शान्तिः"],
       correctIndex: 1,
       explanation: "क्रोधः, कोपः और रोषः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-046",
       question: "'दया' का पर्यायवाची शब्द कौन-सा है?",
       options: ["करुणा", "हिंसा", "क्रोधः", "द्वेषः"],
       correctIndex: 0,
       explanation: "दया, करुणा और कृपा समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-047",
       question: "'प्रेम' का पर्यायवाची शब्द कौन-सा है?",
       options: ["द्वेषः", "क्रोधः", "स्नेहः", "भयम्"],
       correctIndex: 2,
       explanation: "प्रेम, स्नेहः और अनुरागः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-048",
       question: "'इच्छा' का पर्यायवाची शब्द कौन-सा है?",
       options: ["निराशा", "शोकः", "द्वेषः", "अभिलाषा"],
       correctIndex: 3,
       explanation: "इच्छा, अभिलाषा और आकाङ्क्षा समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-049",
       question: "'भयम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["साहसम्", "भीतिः", "धैर्यम्", "उत्साहः"],
       correctIndex: 1,
       explanation: "भयम् और भीतिः डर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-050",
       question: "'बलम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शक्तिः", "दुर्बलता", "निद्रा", "क्षुधा"],
       correctIndex: 0,
       explanation: "बलम्, शक्तिः और सामर्थ्यम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-051",
       question: "'अश्वः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["गजः", "सिंहः", "तुरगः", "वृषभः"],
       correctIndex: 2,
       explanation: "अश्वः, तुरगः, हयः और वाजी घोड़े के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-052",
       question: "'गजः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["अश्वः", "मृगः", "व्याघ्रः", "हस्ती"],
       correctIndex: 3,
       explanation: "गजः, हस्ती, करी और कुञ्जरः हाथी के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-053",
       question: "'सिंहः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मयूरः", "केसरी", "शुकः", "काकः"],
       correctIndex: 1,
       explanation: "सिंहः, केसरी और मृगराजः सिंह के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-054",
       question: "'सर्पः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["भुजङ्गः", "मण्डूकः", "मकरः", "मत्स्यः"],
       correctIndex: 0,
       explanation: "सर्पः, भुजङ्गः, अहिः और नागः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-055",
       question: "'वानरः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["गजः", "अश्वः", "कपिः", "सिंहः"],
       correctIndex: 2,
       explanation: "वानरः, कपिः और मर्कटः बन्दर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-056",
       question: "'मत्स्यः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["खगः", "तुरगः", "शशकः", "मीनः"],
       correctIndex: 3,
       explanation: "मत्स्यः और मीनः मछली के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-057",
       question: "'पक्षी' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पशुः", "खगः", "मृगः", "सर्पः"],
       correctIndex: 1,
       explanation: "पक्षी, खगः और विहगः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-058",
       question: "'मयूरः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["शिखी", "काकः", "शुकः", "पिकः"],
       correctIndex: 0,
       explanation: "मयूरः और शिखी मोर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-059",
       question: "'कोकिलः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["काकः", "शुकः", "पिकः", "हंसः"],
       correctIndex: 2,
       explanation: "कोकिलः और पिकः कोयल के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-060",
       question: "'भ्रमरः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मण्डूकः", "मत्स्यः", "शशकः", "मधुकरः"],
       correctIndex: 3,
       explanation: "भ्रमरः, मधुकरः और षट्पदः भौंरे के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-061",
       question: "'शशकः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सिंहः", "शशः", "गजः", "कपिः"],
       correctIndex: 1,
       explanation: "शशकः और शशः खरगोश के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-062",
       question: "'मूषकः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["आखुः", "मार्जारः", "श्वानः", "सर्पः"],
       correctIndex: 0,
       explanation: "मूषकः और आखुः चूहे के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-063",
       question: "'श्वानः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मार्जारः", "गजः", "कुक्कुरः", "अश्वः"],
       correctIndex: 2,
       explanation: "श्वानः और कुक्कुरः कुत्ते के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-064",
       question: "'मार्जारः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["कपिः", "मूषकः", "शशकः", "बिडालः"],
       correctIndex: 3,
       explanation: "मार्जारः और बिडालः बिल्ली के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-065",
       question: "'गौः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["अश्वः", "धेनुः", "गजः", "सिंहः"],
       correctIndex: 1,
       explanation: "गौः और धेनुः गाय के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-066",
       question: "'वृषभः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["बलीवर्दः", "मयूरः", "शुकः", "कपिः"],
       correctIndex: 0,
       explanation: "वृषभः और बलीवर्दः बैल के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-067",
       question: "'मण्डूकः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मत्स्यः", "सर्पः", "भेकः", "मकरः"],
       correctIndex: 2,
       explanation: "मण्डूकः और भेकः मेंढक के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-068",
       question: "'कच्छपः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सर्पः", "मीनः", "मकरः", "कूर्मः"],
       correctIndex: 3,
       explanation: "कच्छपः और कूर्मः कछुए के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-069",
       question: "'व्याघ्रः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["कपिः", "शार्दूलः", "गजः", "शशकः"],
       correctIndex: 1,
       explanation: "व्याघ्रः और शार्दूलः बाघ के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-070",
       question: "'मृगः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["हरिणः", "गजः", "सिंहः", "अश्वः"],
       correctIndex: 0,
       explanation: "हिरण के अर्थ में मृगः और हरिणः समानार्थक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-071",
       question: "'नेत्रम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["कर्णः", "नासिका", "नयनम्", "मुखम्"],
       correctIndex: 2,
       explanation: "नेत्रम्, नयनम्, लोचनम् और चक्षुः आँख के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-072",
       question: "'कर्णः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["नयनम्", "वदनम्", "हस्तः", "श्रोत्रम्"],
       correctIndex: 3,
       explanation: "कर्णः और श्रोत्रम् कान के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-073",
       question: "'मुखम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["चरणः", "वदनम्", "हस्तः", "शिरः"],
       correctIndex: 1,
       explanation: "मुखम्, वदनम् और आननम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-074",
       question: "'हस्तः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["करः", "पादः", "कर्णः", "नयनम्"],
       correctIndex: 0,
       explanation: "हस्तः और करः हाथ के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-075",
       question: "'पादः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["करः", "मुखम्", "चरणः", "शिरः"],
       correctIndex: 2,
       explanation: "पादः और चरणः पैर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-076",
       question: "'शिरः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["हृदयम्", "उदरम्", "चरणः", "मस्तकम्"],
       correctIndex: 3,
       explanation: "शिरः और मस्तकम् सिर के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-077",
       question: "'शरीरम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मनः", "देहः", "बुद्धिः", "वाणी"],
       correctIndex: 1,
       explanation: "शरीरम्, देहः, तनुः और कायः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-078",
       question: "'उदरम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["जठरम्", "मस्तकम्", "नेत्रम्", "चरणः"],
       correctIndex: 0,
       explanation: "उदरम् और जठरम् पेट के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-079",
       question: "'जिह्वा' का पर्यायवाची शब्द कौन-सा है?",
       options: ["नासिका", "कर्णः", "रसना", "नयनम्"],
       correctIndex: 2,
       explanation: "जिह्वा और रसना जीभ के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-080",
       question: "'दन्तः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["करः", "चरणः", "लोचनम्", "रदनः"],
       correctIndex: 3,
       explanation: "दन्तः और रदनः दाँत के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-081",
       question: "'दुग्धम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["जलम्", "क्षीरम्", "मधु", "लवणम्"],
       correctIndex: 1,
       explanation: "दुग्धम्, क्षीरम् और पयः दूध के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-082",
       question: "'घृतम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["सर्पिः", "तैलम्", "जलम्", "दुग्धम्"],
       correctIndex: 0,
       explanation: "घृतम् और सर्पिः घी के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-083",
       question: "'भोजनम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["निद्रा", "पानम्", "आहारः", "क्रीडा"],
@@ -598,14 +598,14 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "भोजनम् और आहारः खाने की सामग्री के अर्थ में प्रयुक्त होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-084",
       question: "'वस्त्रम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["पात्रम्", "पुस्तकम्", "फलम्", "वसनम्"],
       correctIndex: 3,
       explanation: "वस्त्रम्, वसनम् और अम्बरम् कपड़े के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-085",
       question: "'सुवर्णम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["रजतम्", "काञ्चनम्", "लौहम्", "ताम्रम्"],
@@ -613,105 +613,105 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "सुवर्णम्, काञ्चनम्, कनकम् और हिरण्यम् सोने के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-086",
       question: "'रजतम्' का पर्यायवाची शब्द कौन-सा है?",
       options: ["रूप्यम्", "कनकम्", "हिरण्यम्", "काञ्चनम्"],
       correctIndex: 0,
       explanation: "रजतम् और रूप्यम् चाँदी के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-087",
       question: "'पत्नी' का पर्यायवाची शब्द कौन-सा है?",
       options: ["भगिनी", "जननी", "भार्या", "पुत्री"],
       correctIndex: 2,
       explanation: "पत्नी, भार्या और जाया समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-088",
       question: "'पतिः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["जनकः", "सुतः", "भ्राता", "भर्ता"],
       correctIndex: 3,
       explanation: "पति के अर्थ में पतिः और भर्ता समानार्थक हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-089",
       question: "'ईश्वरः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["मानवः", "परमेश्वरः", "सेवकः", "शिष्यः"],
       correctIndex: 1,
       explanation: "ईश्वरः, परमेश्वरः और भगवान् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-090",
       question: "'सरस्वती' का पर्यायवाची नाम कौन-सा है?",
       options: ["शारदा", "पार्वती", "लक्ष्मी", "दुर्गा"],
       correctIndex: 0,
       explanation: "सरस्वती, शारदा और वाग्देवी विद्या की देवी के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-091",
       question: "'लक्ष्मी' का पर्यायवाची नाम कौन-सा है?",
       options: ["उमा", "शारदा", "कमला", "गौरी"],
       correctIndex: 2,
       explanation: "लक्ष्मी, कमला और श्रीः लक्ष्मी देवी के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-092",
       question: "'शिवः' का पर्यायवाची नाम कौन-सा है?",
       options: ["हरिः", "माधवः", "केशवः", "शङ्करः"],
       correctIndex: 3,
       explanation: "शिवः, शङ्करः, महेशः और महादेवः भगवान शिव के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-093",
       question: "'विष्णुः' का पर्यायवाची नाम कौन-सा है?",
       options: ["शम्भुः", "नारायणः", "शङ्करः", "महेशः"],
       correctIndex: 1,
       explanation: "विष्णुः, नारायणः और हरिः भगवान विष्णु के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-094",
       question: "'गणेशः' का पर्यायवाची नाम कौन-सा है?",
       options: ["विनायकः", "माधवः", "शङ्करः", "दिनकरः"],
       correctIndex: 0,
       explanation: "गणेशः, विनायकः, गजाननः और गणपतिः भगवान गणेश के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-095",
       question: "'गङ्गा' का पर्यायवाची नाम कौन-सा है?",
       options: ["यमुना", "नर्मदा", "भागीरथी", "गोदावरी"],
       correctIndex: 2,
       explanation: "गङ्गा, भागीरथी और जाह्नवी गंगा नदी के नाम हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-096",
       question: "'अन्धकारः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["प्रकाशः", "ज्योतिः", "प्रभा", "तमः"],
       correctIndex: 3,
       explanation: "अन्धकारः, तमः और तिमिरम् समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-097",
       question: "'प्रकाशः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["तमः", "आलोकः", "तिमिरम्", "अन्धकारः"],
       correctIndex: 1,
       explanation: "प्रकाशः और आलोकः समानार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-098",
       question: "'कीर्तिः' का पर्यायवाची शब्द कौन-सा है?",
       options: ["यशः", "अपयशः", "निन्दा", "दुःखम्"],
       correctIndex: 0,
       explanation: "कीर्तिः और यशः प्रसिद्धि के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-099",
       question: "'निद्रा' का पर्यायवाची शब्द कौन-सा है?",
       options: ["जागरणम्", "भोजनम्", "सुप्तिः", "अध्ययनम्"],
       correctIndex: 2,
       explanation: "निद्रा और सुप्तिः सोने की अवस्था के पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-100",
       question: "निम्नलिखित में से कौन-सा पर्यायवाची शब्दों का सही समूह है?",
       options: [
@@ -723,217 +723,217 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "रविः, भानुः और आदित्यः तीनों सूर्य के पर्यायवाची शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-101",
       question: "'सुखम्' का विलोम शब्द कौन-सा है?",
       options: ["आनन्दः", "दुःखम्", "हर्षः", "प्रसन्नता"],
       correctIndex: 1,
       explanation: "सुखम् का अर्थ सुख और दुःखम् का अर्थ दुख होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-102",
       question: "'सत्यम्' का विलोम शब्द कौन-सा है?",
       options: ["असत्यम्", "धर्मः", "न्यायः", "उचितम्"],
       correctIndex: 0,
       explanation: "सत्यम् का विपरीत अर्थ असत्यम् अर्थात् झूठ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-103",
       question: "'दिनम्' का विलोम शब्द कौन-सा है?",
       options: ["प्रभातम्", "प्रकाशः", "रात्रिः", "मध्याह्नः"],
       correctIndex: 2,
       explanation: "दिनम् का अर्थ दिन और रात्रिः का अर्थ रात होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-104",
       question: "'प्रकाशः' का विलोम शब्द कौन-सा है?",
       options: ["आलोकः", "ज्योतिः", "प्रभा", "अन्धकारः"],
       correctIndex: 3,
       explanation: "प्रकाशः का विपरीत अन्धकारः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-105",
       question: "'ज्ञानम्' का विलोम शब्द कौन-सा है?",
       options: ["विद्या", "अज्ञानम्", "बुद्धिः", "बोधः"],
       correctIndex: 1,
       explanation: "ज्ञानम् का विपरीत अज्ञानम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-106",
       question: "'विद्या' का विलोम शब्द कौन-सा है?",
       options: ["अविद्या", "शिक्षा", "प्रज्ञा", "ज्ञानम्"],
       correctIndex: 0,
       explanation: "विद्या का अर्थ ज्ञान और अविद्या का अर्थ अज्ञान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-107",
       question: "'धर्मः' का विलोम शब्द कौन-सा है?",
       options: ["सत्यम्", "न्यायः", "अधर्मः", "पुण्यम्"],
       correctIndex: 2,
       explanation: "धर्मः का विपरीत अधर्मः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-108",
       question: "'पुण्यम्' का विलोम शब्द कौन-सा है?",
       options: ["धर्मः", "सत्कर्म", "सेवाकार्यम्", "पापम्"],
       correctIndex: 3,
       explanation: "पुण्यम् और पापम् परस्पर विपरीतार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-109",
       question: "'लाभः' का विलोम शब्द कौन-सा है?",
       options: ["धनम्", "हानिः", "सम्पत्तिः", "वित्तम्"],
       correctIndex: 1,
       explanation: "लाभः का अर्थ फायदा और हानिः का अर्थ नुकसान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-110",
       question: "'जयः' का विलोम शब्द कौन-सा है?",
       options: ["पराजयः", "विजयः", "सफलता", "उत्साहः"],
       correctIndex: 0,
       explanation: "जयः का अर्थ जीत और पराजयः का अर्थ हार होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-111",
       question: "'मित्रम्' का विलोम शब्द कौन-सा है?",
       options: ["सखा", "सुहृत्", "शत्रुः", "बन्धुः"],
       correctIndex: 2,
       explanation: "मित्रम् का विपरीत शत्रुः अर्थात् दुश्मन होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-112",
       question: "'आशा' का विलोम शब्द कौन-सा है?",
       options: ["इच्छा", "अभिलाषा", "आकाङ्क्षा", "निराशा"],
       correctIndex: 3,
       explanation: "आशा का विपरीत निराशा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-113",
       question: "'जीवनम्' का विलोम शब्द कौन-सा है?",
       options: ["जन्म", "मरणम्", "स्वास्थ्य", "आयुः"],
       correctIndex: 1,
       explanation: "जीवनम् का अर्थ जीवन और मरणम् का अर्थ मृत्यु है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-114",
       question: "'जन्म' का विलोम शब्द कौन-सा है?",
       options: ["मृत्युः", "जीवनम्", "बाल्यम्", "यौवनम्"],
       correctIndex: 0,
       explanation: "जन्म और मृत्युः परस्पर विपरीतार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-115",
       question: "'आदिः' का विलोम शब्द कौन-सा है?",
       options: ["आरम्भः", "प्रारम्भः", "अन्तः", "उदयः"],
       correctIndex: 2,
       explanation: "आदिः का अर्थ शुरुआत और अन्तः का अर्थ समाप्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-116",
       question: "'आरम्भः' का विलोम शब्द कौन-सा है?",
       options: ["प्रारम्भः", "उदयः", "उत्पत्तिः", "समाप्तिः"],
       correctIndex: 3,
       explanation: "आरम्भः का विपरीत समाप्तिः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-117",
       question: "'उदयः' का विलोम शब्द कौन-सा है?",
       options: ["प्रभातम्", "अस्तः", "प्रकाशः", "विकासः"],
       correctIndex: 1,
       explanation: "उदयः का अर्थ उगना और अस्तः का अर्थ डूबना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-118",
       question: "'उन्नतिः' का विलोम शब्द कौन-सा है?",
       options: ["अवनतिः", "प्रगतिः", "विकासः", "वृद्धिः"],
       correctIndex: 0,
       explanation: "उन्नतिः का अर्थ प्रगति और अवनतिः का अर्थ गिरावट है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-119",
       question: "'वृद्धिः' का विलोम शब्द कौन-सा है?",
       options: ["विकासः", "लाभः", "क्षयः", "उन्नतिः"],
       correctIndex: 2,
       explanation: "वृद्धिः का अर्थ बढ़ना और क्षयः का अर्थ घटना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-120",
       question: "'उत्थानम्' का विलोम शब्द कौन-सा है?",
       options: ["विकासः", "उन्नतिः", "प्रगतिः", "पतनम्"],
       correctIndex: 3,
       explanation: "उत्थानम् का विपरीत पतनम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-121",
       question: "'नूतनः' का विलोम शब्द कौन-सा है?",
       options: ["नवीनः", "पुरातनः", "नवः", "सुन्दरः"],
       correctIndex: 1,
       explanation: "नूतनः का अर्थ नया और पुरातनः का अर्थ पुराना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-122",
       question: "'प्राचीनः' का विलोम शब्द कौन-सा है?",
       options: ["आधुनिकः", "पुरातनः", "जीर्णः", "पूर्वः"],
       correctIndex: 0,
       explanation: "प्राचीनः का विपरीत आधुनिकः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-123",
       question: "'उष्णः' का विलोम शब्द कौन-सा है?",
       options: ["तप्तः", "दग्धः", "शीतलः", "तीव्रः"],
       correctIndex: 2,
       explanation: "उष्णः का अर्थ गर्म और शीतलः का अर्थ ठंडा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-124",
       question: "'दीर्घः' का विलोम शब्द कौन-सा है?",
       options: ["विशालः", "महान्", "उच्चः", "ह्रस्वः"],
       correctIndex: 3,
       explanation: "दीर्घः का अर्थ लम्बा और ह्रस्वः का अर्थ छोटा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-125",
       question: "'उच्चः' का विलोम शब्द कौन-सा है?",
       options: ["महान्", "नीचः", "विशालः", "दीर्घः"],
       correctIndex: 1,
       explanation: "उच्चः का अर्थ ऊँचा और नीचः का अर्थ नीचे का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-126",
       question: "'विशालः' का विलोम शब्द कौन-सा है?",
       options: ["लघुः", "बृहत्", "महान्", "विस्तृतः"],
       correctIndex: 0,
       explanation: "विशालः का अर्थ बहुत बड़ा और लघुः का अर्थ छोटा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-127",
       question: "'स्थूलः' का विलोम शब्द कौन-सा है?",
       options: ["विशालः", "महान्", "सूक्ष्मः", "कठोरः"],
       correctIndex: 2,
       explanation: "स्थूलः का विपरीत सूक्ष्मः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-128",
       question: "'गुरुः' का विलोम शब्द कौन-सा है? (भार के अर्थ में)",
       options: ["आचार्यः", "शिक्षकः", "भारी", "लघुः"],
       correctIndex: 3,
       explanation: "भार के अर्थ में गुरुः भारी और लघुः हल्का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-129",
       question: "'कठोरः' का विलोम शब्द कौन-सा है?",
       options: ["दृढः", "कोमलः", "कठिनः", "तीक्ष्णः"],
       correctIndex: 1,
       explanation: "कठोरः का अर्थ सख्त और कोमलः का अर्थ मुलायम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-130",
       question: "'सरलः' का विलोम शब्द कौन-सा है?",
       options: ["कठिनः", "सुगमः", "सहजः", "सुलभः"],
       correctIndex: 0,
       explanation: "सरलः का अर्थ आसान और कठिनः का अर्थ मुश्किल है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-131",
       question: "'सुलभः' का विलोम शब्द कौन-सा है?",
       options: ["सरलः", "सुगमः", "दुर्लभः", "सहजः"],
@@ -941,126 +941,126 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "सुलभः आसानी से मिलने वाला और दुर्लभः कठिनाई से मिलने वाला होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-132",
       question: "'सुगमः' का विलोम शब्द कौन-सा है?",
       options: ["सरलः", "सहजः", "सुलभः", "दुर्गमः"],
       correctIndex: 3,
       explanation: "सुगमः का अर्थ आसानी से पहुँचने योग्य और दुर्गमः का अर्थ कठिनाई से पहुँचने योग्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-133",
       question: "'शुद्धः' का विलोम शब्द कौन-सा है?",
       options: ["निर्मलः", "अशुद्धः", "पवित्रः", "स्वच्छः"],
       correctIndex: 1,
       explanation: "शुद्धः का विपरीत अशुद्धः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-134",
       question: "'स्वच्छः' का विलोम शब्द कौन-सा है?",
       options: ["मलिनः", "निर्मलः", "शुद्धः", "पवित्रः"],
       correctIndex: 0,
       explanation: "स्वच्छः का अर्थ साफ और मलिनः का अर्थ गन्दा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-135",
       question: "'पवित्रः' का विलोम शब्द कौन-सा है?",
       options: ["निर्मलः", "शुद्धः", "अपवित्रः", "स्वच्छः"],
       correctIndex: 2,
       explanation: "पवित्रः का विपरीत अपवित्रः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-136",
       question: "'सुन्दरः' का विलोम शब्द कौन-सा है?",
       options: ["रमणीयः", "मनोहरः", "आकर्षकः", "कुरूपः"],
       correctIndex: 3,
       explanation: "सुन्दरः का अर्थ खूबसूरत और कुरूपः का अर्थ बदसूरत है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-137",
       question: "'शुभम्' का विलोम शब्द कौन-सा है?",
       options: ["मङ्गलम्", "अशुभम्", "कल्याणम्", "पुण्यम्"],
       correctIndex: 1,
       explanation: "शुभम् का विपरीत अशुभम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-138",
       question: "'मङ्गलम्' का विलोम शब्द कौन-सा है?",
       options: ["अमङ्गलम्", "शुभम्", "कल्याणम्", "हितम्"],
       correctIndex: 0,
       explanation: "मङ्गलम् का अर्थ शुभ और अमङ्गलम् का अर्थ अशुभ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-139",
       question: "'हितम्' का विलोम शब्द कौन-सा है?",
       options: ["कल्याणम्", "शुभम्", "अहितम्", "लाभः"],
       correctIndex: 2,
       explanation: "हितम् का अर्थ भलाई और अहितम् का अर्थ बुराई या नुकसान है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-140",
       question: "'उचितम्' का विलोम शब्द कौन-सा है?",
       options: ["योग्यम्", "सत्यम्", "न्याय्यम्", "अनुचितम्"],
       correctIndex: 3,
       explanation: "उचितम् का विपरीत अनुचितम् होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-141",
       question: "'योग्यः' का विलोम शब्द कौन-सा है?",
       options: ["समर्थः", "अयोग्यः", "कुशलः", "निपुणः"],
       correctIndex: 1,
       explanation: "योग्यः का अर्थ योग्य और अयोग्यः का अर्थ योग्यता रहित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-142",
       question: "'समर्थः' का विलोम शब्द कौन-सा है?",
       options: ["असमर्थः", "योग्यः", "कुशलः", "शक्तिशाली"],
       correctIndex: 0,
       explanation: "समर्थः का अर्थ सक्षम और असमर्थः का अर्थ अक्षम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-143",
       question: "'सबलः' का विलोम शब्द कौन-सा है?",
       options: ["बलवान्", "शक्तिमान्", "दुर्बलः", "समर्थः"],
       correctIndex: 2,
       explanation: "सबलः का अर्थ शक्तिशाली और दुर्बलः का अर्थ कमजोर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-144",
       question: "'बलवान्' का विलोम शब्द कौन-सा है?",
       options: ["वीरः", "शक्तिमान्", "समर्थः", "बलहीनः"],
       correctIndex: 3,
       explanation: "बलवान् का विपरीत बलहीनः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-145",
       question: "'वीरः' का विलोम शब्द कौन-सा है?",
       options: ["शूरः", "कातरः", "साहसी", "पराक्रमी"],
       correctIndex: 1,
       explanation: "वीरः का अर्थ बहादुर और कातरः का अर्थ डरपोक है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-146",
       question: "'निर्भयः' का विलोम शब्द कौन-सा है?",
       options: ["भयभीतः", "वीरः", "साहसी", "धीरः"],
       correctIndex: 0,
       explanation: "निर्भयः का अर्थ निडर और भयभीतः का अर्थ डरा हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-147",
       question: "'धैर्यम्' का विलोम शब्द कौन-सा है?",
       options: ["साहसम्", "उत्साहः", "अधैर्यम्", "पराक्रमः"],
       correctIndex: 2,
       explanation: "धैर्यम् का अर्थ धीरज और अधैर्यम् का अर्थ अधीरता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-148",
       question: "'धनवान्' का विलोम शब्द कौन-सा है?",
       options: ["सम्पन्नः", "समृद्धः", "श्रीमान्", "निर्धनः"],
       correctIndex: 3,
       explanation: "धनवान् का अर्थ अमीर और निर्धनः का अर्थ गरीब है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-149",
       question: "'समृद्धिः' का विलोम शब्द कौन-सा है?",
       options: ["सम्पत्तिः", "दारिद्र्यम्", "उन्नतिः", "सम्पन्नता"],
@@ -1068,21 +1068,21 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "समृद्धिः का अर्थ सम्पन्नता और दारिद्र्यम् का अर्थ गरीबी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-150",
       question: "'कृपणः' का विलोम शब्द कौन-सा है?",
       options: ["उदारः", "लोभी", "स्वार्थी", "निर्धनः"],
       correctIndex: 0,
       explanation: "कृपणः का अर्थ कंजूस और उदारः का अर्थ दानशील है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-151",
       question: "'सज्जनः' का विलोम शब्द कौन-सा है?",
       options: ["साधुः", "सत्पुरुषः", "दुर्जनः", "विद्वान्"],
       correctIndex: 2,
       explanation: "सज्जनः अच्छा व्यक्ति और दुर्जनः बुरा व्यक्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-152",
       question: "'सदाचारः' का विलोम शब्द कौन-सा है?",
       options: ["सद्गुणः", "धर्मः", "सत्कर्म", "दुराचारः"],
@@ -1090,21 +1090,21 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "सदाचारः का अर्थ अच्छा आचरण और दुराचारः का अर्थ बुरा आचरण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-153",
       question: "'सद्गुणः' का विलोम शब्द कौन-सा है?",
       options: ["सत्कर्म", "दुर्गुणः", "सदाचारः", "सद्भावः"],
       correctIndex: 1,
       explanation: "सद्गुणः का अर्थ अच्छा गुण और दुर्गुणः का अर्थ बुरा गुण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-154",
       question: "'सुबुद्धिः' का विलोम शब्द कौन-सा है?",
       options: ["दुर्बुद्धिः", "प्रज्ञा", "सद्बुद्धिः", "विवेकः"],
       correctIndex: 0,
       explanation: "सुबुद्धिः का विपरीत दुर्बुद्धिः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-155",
       question: "'सुशीलः' का विलोम शब्द कौन-सा है?",
       options: ["विनीतः", "सज्जनः", "दुःशीलः", "सभ्यः"],
@@ -1112,105 +1112,105 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "सुशीलः अच्छे स्वभाव वाला और दुःशीलः बुरे स्वभाव वाला होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-156",
       question: "'सभ्यः' का विलोम शब्द कौन-सा है?",
       options: ["शिष्टः", "विनीतः", "सुशीलः", "असभ्यः"],
       correctIndex: 3,
       explanation: "सभ्यः का विपरीत असभ्यः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-157",
       question: "'विनयः' का विलोम शब्द कौन-सा है?",
       options: ["नम्रता", "अविनयः", "शिष्टता", "सदाचारः"],
       correctIndex: 1,
       explanation: "विनयः का अर्थ नम्रता और अविनयः का अर्थ उद्दण्डता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-158",
       question: "'न्यायः' का विलोम शब्द कौन-सा है?",
       options: ["अन्यायः", "धर्मः", "सत्यम्", "नीतिः"],
       correctIndex: 0,
       explanation: "न्यायः का विपरीत अन्यायः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-159",
       question: "'नीतिः' का विलोम शब्द कौन-सा है?",
       options: ["न्यायः", "धर्मः", "अनीतिः", "सदाचारः"],
       correctIndex: 2,
       explanation: "नीतिः का अर्थ उचित आचरण और अनीतिः का अर्थ अनुचित आचरण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-160",
       question: "'हिंसा' का विलोम शब्द कौन-सा है?",
       options: ["क्रोधः", "द्वेषः", "वैरम्", "अहिंसा"],
       correctIndex: 3,
       explanation: "हिंसा का विपरीत अहिंसा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-161",
       question: "'प्रेम' का विलोम शब्द कौन-सा है?",
       options: ["स्नेहः", "द्वेषः", "अनुरागः", "मैत्री"],
       correctIndex: 1,
       explanation: "प्रेम का अर्थ प्यार और द्वेषः का अर्थ घृणा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-162",
       question: "'मैत्री' का विलोम शब्द कौन-सा है?",
       options: ["शत्रुता", "मित्रता", "स्नेहः", "अनुरागः"],
       correctIndex: 0,
       explanation: "मैत्री का अर्थ मित्रता और शत्रुता का अर्थ दुश्मनी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-163",
       question: "'अनुरागः' का विलोम शब्द कौन-सा है?",
       options: ["स्नेहः", "प्रेम", "विरागः", "आकर्षणम्"],
       correctIndex: 2,
       explanation: "अनुरागः का अर्थ लगाव और विरागः का अर्थ लगाव का अभाव है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-164",
       question: "'हर्षः' का विलोम शब्द कौन-सा है?",
       options: ["आनन्दः", "प्रसन्नता", "सुखम्", "शोकः"],
       correctIndex: 3,
       explanation: "हर्षः का अर्थ खुशी और शोकः का अर्थ दुख है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-165",
       question: "'प्रसन्नः' का विलोम शब्द कौन-सा है?",
       options: ["हृष्टः", "विषण्णः", "आनन्दितः", "सन्तुष्टः"],
       correctIndex: 1,
       explanation: "प्रसन्नः का अर्थ खुश और विषण्णः का अर्थ उदास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-166",
       question: "'सन्तोषः' का विलोम शब्द कौन-सा है?",
       options: ["असन्तोषः", "आनन्दः", "सुखम्", "हर्षः"],
       correctIndex: 0,
       explanation: "सन्तोषः का विपरीत असन्तोषः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-167",
       question: "'शान्तिः' का विलोम शब्द कौन-सा है?",
       options: ["सुखम्", "धैर्यम्", "अशान्तिः", "सन्तोषः"],
       correctIndex: 2,
       explanation: "शान्तिः का विपरीत अशान्तिः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-168",
       question: "'स्वतन्त्रः' का विलोम शब्द कौन-सा है?",
       options: ["स्वाधीनः", "मुक्तः", "निर्बन्धः", "परतन्त्रः"],
       correctIndex: 3,
       explanation: "स्वतन्त्रः का अर्थ आजाद और परतन्त्रः का अर्थ पराधीन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-169",
       question: "'स्वाधीनः' का विलोम शब्द कौन-सा है?",
       options: ["स्वतन्त्रः", "पराधीनः", "मुक्तः", "स्वावलम्बी"],
       correctIndex: 1,
       explanation: "स्वाधीनः का विपरीत पराधीनः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-170",
       question: "'मुक्तिः' का विलोम शब्द कौन-सा है?",
       options: ["बन्धनम्", "मोक्षः", "स्वातन्त्र्यम्", "विमुक्तिः"],
@@ -1218,119 +1218,119 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "मुक्तिः का अर्थ छुटकारा और बन्धनम् का अर्थ बँधे होने की अवस्था है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-171",
       question: "'आस्तिकः' का विलोम शब्द कौन-सा है?",
       options: ["धार्मिकः", "भक्तः", "नास्तिकः", "साधुः"],
       correctIndex: 2,
       explanation: "आस्तिकः और नास्तिकः परस्पर विपरीतार्थक शब्द हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-172",
       question: "'सजीवः' का विलोम शब्द कौन-सा है?",
       options: ["जीवितः", "चेतनः", "प्राणी", "निर्जीवः"],
       correctIndex: 3,
       explanation: "सजीवः का अर्थ जीवनयुक्त और निर्जीवः का अर्थ जीवनरहित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-173",
       question: "'चेतनः' का विलोम शब्द कौन-सा है?",
       options: ["सजीवः", "जडः", "जीवितः", "सचेतनः"],
       correctIndex: 1,
       explanation: "चेतनः का अर्थ चेतनायुक्त और जडः का अर्थ चेतनारहित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-174",
       question: "'स्वस्थः' का विलोम शब्द कौन-सा है?",
       options: ["अस्वस्थः", "निरोगः", "सबलः", "आरोग्यवान्"],
       correctIndex: 0,
       explanation: "स्वस्थः का अर्थ निरोग और अस्वस्थः का अर्थ बीमार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-175",
       question: "'निरोगः' का विलोम शब्द कौन-सा है?",
       options: ["स्वस्थः", "आरोग्यवान्", "रोगी", "बलवान्"],
       correctIndex: 2,
       explanation: "निरोगः रोगरहित और रोगी रोगयुक्त व्यक्ति होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-176",
       question: "'पूर्णः' का विलोम शब्द कौन-सा है?",
       options: ["सम्पूर्णः", "समग्रः", "परिपूर्णः", "अपूर्णः"],
       correctIndex: 3,
       explanation: "पूर्णः का अर्थ पूरा और अपूर्णः का अर्थ अधूरा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-177",
       question: "'रिक्तः' का विलोम शब्द कौन-सा है?",
       options: ["शून्यः", "पूर्णः", "अपूर्णः", "रहितः"],
       correctIndex: 1,
       explanation: "रिक्तः का अर्थ खाली और पूर्णः का अर्थ भरा हुआ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-178",
       question: "'अधिकः' का विलोम शब्द कौन-सा है?",
       options: ["न्यूनः", "बहुः", "प्रचुरः", "विपुलः"],
       correctIndex: 0,
       explanation: "अधिकः का अर्थ ज्यादा और न्यूनः का अर्थ कम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-179",
       question: "'बहुः' का विलोम शब्द कौन-सा है?",
       options: ["अधिकः", "प्रचुरः", "अल्पः", "विपुलः"],
       correctIndex: 2,
       explanation: "बहुः का अर्थ बहुत और अल्पः का अर्थ थोड़ा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-180",
       question: "'एकः' का विलोम शब्द कौन-सा है?",
       options: ["एकाकी", "एकमात्रः", "अद्वितीयः", "अनेकः"],
       correctIndex: 3,
       explanation: "एकः का अर्थ एक और अनेकः का अर्थ बहुत से है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-181",
       question: "'समानः' का विलोम शब्द कौन-सा है?",
       options: ["सदृशः", "असमानः", "तुल्यः", "समः"],
       correctIndex: 1,
       explanation: "समानः का अर्थ बराबर और असमानः का अर्थ गैर-बराबर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-182",
       question: "'समः' का विलोम शब्द कौन-सा है?",
       options: ["विषमः", "तुल्यः", "समानः", "सदृशः"],
       correctIndex: 0,
       explanation: "समः का विपरीत विषमः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-183",
       question: "'स्थिरः' का विलोम शब्द कौन-सा है?",
       options: ["अचलः", "दृढः", "अस्थिरः", "निश्चलः"],
       correctIndex: 2,
       explanation: "स्थिरः का अर्थ टिके रहने वाला और अस्थिरः का अर्थ स्थिर न रहने वाला है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-184",
       question: "'चलः' का विलोम शब्द कौन-सा है?",
       options: ["गतिशीलः", "चञ्चलः", "अस्थिरः", "अचलः"],
       correctIndex: 3,
       explanation: "चलः का अर्थ गतिशील और अचलः का अर्थ स्थिर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-185",
       question: "'चञ्चलः' का विलोम शब्द कौन-सा है?",
       options: ["चलः", "निश्चलः", "गतिशीलः", "अस्थिरः"],
       correctIndex: 1,
       explanation: "चञ्चलः का अर्थ अस्थिर और निश्चलः का अर्थ स्थिर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-186",
       question: "'शीघ्रम्' का विलोम शब्द कौन-सा है?",
       options: ["शनैः", "सत्वरम्", "झटिति", "द्रुतम्"],
       correctIndex: 0,
       explanation: "शीघ्रम् का अर्थ जल्दी और शनैः का अर्थ धीरे-धीरे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-187",
       question: "'मन्दम्' का विलोम शब्द कौन-सा है?",
       options: ["शनैः", "विलम्बेन", "शीघ्रम्", "मन्दगत्या"],
@@ -1338,28 +1338,28 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "गति के अर्थ में मन्दम् धीरे और शीघ्रम् जल्दी का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-188",
       question: "'दूरम्' का विलोम शब्द कौन-सा है?",
       options: ["सुदूरम्", "दूरे", "दूरस्थम्", "समीपम्"],
       correctIndex: 3,
       explanation: "दूरम् का अर्थ दूर और समीपम् का अर्थ पास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-189",
       question: "'अग्रे' का विलोम शब्द कौन-सा है?",
       options: ["पुरतः", "पृष्ठतः", "सम्मुखम्", "अभिमुखम्"],
       correctIndex: 1,
       explanation: "अग्रे का अर्थ आगे और पृष्ठतः का अर्थ पीछे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-190",
       question: "'उपरि' का विलोम शब्द कौन-सा है?",
       options: ["अधः", "ऊर्ध्वम्", "उच्चैः", "अग्रे"],
       correctIndex: 0,
       explanation: "उपरि का अर्थ ऊपर और अधः का अर्थ नीचे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-191",
       question: "'अन्तः' का विलोम शब्द कौन-सा है? (स्थान के अर्थ में)",
       options: ["मध्ये", "अभ्यन्तरे", "बहिः", "अन्तरे"],
@@ -1367,7 +1367,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "स्थान के अर्थ में अन्तः का अर्थ भीतर और बहिः का अर्थ बाहर है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-192",
       question: "'उच्चैः' का विलोम शब्द कौन-सा है?",
       options: ["उपरि", "तीव्रम्", "सत्वरम्", "नीचैः"],
@@ -1375,28 +1375,28 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "स्वर के अर्थ में उच्चैः जोर से और नीचैः धीमे स्वर में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-193",
       question: "'सर्वदा' का विलोम शब्द कौन-सा है?",
       options: ["सदा", "कदापि न", "नित्यम्", "सततम्"],
       correctIndex: 1,
       explanation: "सर्वदा का अर्थ हमेशा और कदापि न का अर्थ कभी नहीं है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-194",
       question: "'नित्यम्' का विलोम शब्द कौन-सा है?",
       options: ["अनित्यम्", "शाश्वतम्", "सनातनम्", "चिरन्तनम्"],
       correctIndex: 0,
       explanation: "नित्यम् का अर्थ स्थायी और अनित्यम् का अर्थ अस्थायी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-195",
       question: "'आगमनम्' का विलोम शब्द कौन-सा है?",
       options: ["प्रवेशः", "प्राप्तिः", "प्रस्थानम्", "आगतिः"],
       correctIndex: 2,
       explanation: "आगमनम् का अर्थ आना और प्रस्थानम् का अर्थ रवाना होना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-196",
       question: "'प्रवेशः' का विलोम शब्द कौन-सा है?",
       options: ["आगमनम्", "आगतिः", "प्राप्तिः", "निर्गमनम्"],
@@ -1404,14 +1404,14 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "प्रवेशः का अर्थ भीतर जाना और निर्गमनम् का अर्थ बाहर निकलना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-197",
       question: "'ग्रहणम्' का विलोम शब्द कौन-सा है?",
       options: ["स्वीकारः", "त्यागः", "प्राप्तिः", "आदानम्"],
       correctIndex: 1,
       explanation: "ग्रहणम् का अर्थ लेना और त्यागः का अर्थ छोड़ना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-198",
       question: "'स्वीकारः' का विलोम शब्द कौन-सा है?",
       options: ["अस्वीकारः", "अनुमोदनम्", "ग्रहणम्", "स्वीकृतिः"],
@@ -1419,14 +1419,14 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "स्वीकारः का अर्थ मान लेना और अस्वीकारः का अर्थ मना करना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-199",
       question: "'निर्माणम्' का विलोम शब्द कौन-सा है?",
       options: ["रचना", "सृष्टिः", "विनाशः", "सर्जनम्"],
       correctIndex: 2,
       explanation: "निर्माणम् का अर्थ बनाना और विनाशः का अर्थ नष्ट करना है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-200",
       question: "निम्नलिखित में से कौन-सा विलोम शब्दों का सही समूह है?",
       options: [
@@ -1438,7 +1438,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सत्यम् और असत्यम् विपरीतार्थक हैं, जबकि अन्य सभी युग्म पर्यायवाची हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-201",
       question: "निम्नलिखित में से शुद्ध वाक्य चुनिए।",
       options: [
@@ -1450,7 +1450,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "रामः प्रथम पुरुष एकवचन है, इसलिए गच्छति उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-202",
       question: "'अहं पुस्तकं पठति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1462,7 +1462,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अहम् के साथ उत्तम पुरुष एकवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-203",
       question: "'त्वं पत्रं लिखामि।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1474,7 +1474,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "त्वम् के साथ मध्यम पुरुष एकवचन की क्रिया लिखसि आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-204",
       question: "'बालकाः क्रीडति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1486,14 +1486,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "बालकाः बहुवचन है, इसलिए क्रीडन्ति उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-205",
       question: "'बालकौ पठन्ति।' का शुद्ध रूप चुनिए।",
       options: ["बालकौ पठति।", "बालकौ पठतः।", "बालकौ पठसि।", "बालकौ पठामः।"],
       correctIndex: 1,
       explanation: "बालकौ द्विवचन है, इसलिए पठतः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-206",
       question: "'वयं विद्यालयं गच्छामि।' का शुद्ध रूप क्या है?",
       options: [
@@ -1505,7 +1505,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "वयम् उत्तम पुरुष बहुवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-207",
       question: "'यूयं भोजनं खादति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1517,7 +1517,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "यूयम् के साथ मध्यम पुरुष बहुवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-208",
       question: "'आवां जलं पिबामः।' का शुद्ध रूप क्या है?",
       options: [
@@ -1529,7 +1529,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "आवाम् उत्तम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-209",
       question: "'युवां कार्यं कुरुथ।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1541,7 +1541,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "युवाम् के साथ मध्यम पुरुष द्विवचन की क्रिया कुरुथः आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-210",
       question: "'सा गीतं गायन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1553,7 +1553,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सा प्रथम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-211",
       question: "'तौ उद्याने क्रीडति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1565,7 +1565,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "तौ प्रथम पुरुष द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-212",
       question: "'ते संस्कृतं पठति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1577,7 +1577,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "यहाँ ते प्रथम पुरुष बहुवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-213",
       question: "'बालिका नृत्यन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1589,7 +1589,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "बालिका एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-214",
       question: "'छात्रे पुस्तकं पठन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1601,7 +1601,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "छात्रे स्त्रीलिंग द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-215",
       question: "'बालिकाः गीतं गायति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1613,7 +1613,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "बालिकाः बहुवचन है, इसलिए गायन्ति उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-216",
       question: "'गजः वने चरन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1625,7 +1625,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "गजः प्रथम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-217",
       question: "'पक्षिणः आकाशे उड्डयति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1637,7 +1637,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पक्षिणः प्रथमा बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-218",
       question: "'सूर्यः पूर्वदिशायाम् उदयन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1649,7 +1649,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सूर्यः एकवचन है, इसलिए उदेति उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-219",
       question: "'माता भोजनं पचन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1661,7 +1661,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "माता एकवचन है, इसलिए पचति उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-220",
       question: "'पिता कार्यालयं गच्छामि।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1673,7 +1673,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पिता प्रथम पुरुष एकवचन का कर्ता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-221",
       question: "'रामः पुस्तकः पठति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1685,7 +1685,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पुस्तकम् कर्म है, इसलिए द्वितीया विभक्ति का प्रयोग होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-222",
       question: "'बालकः फलस्य खादति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1697,7 +1697,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "फलम् क्रिया का कर्म है, इसलिए द्वितीया विभक्ति उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-223",
       question: "'सीता जलस्य पिबति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1709,7 +1709,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पीने की वस्तु जलम् द्वितीया विभक्ति में होगी।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-224",
       question: "'छात्रः विद्यालयस्य गच्छति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1722,7 +1722,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "गमन के लक्ष्य के लिए द्वितीया विभक्ति का प्रयोग किया जाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-225",
       question: "'बालकः लेखनी लिखति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1734,7 +1734,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "लेखनी लिखने का साधन है, इसलिए तृतीया विभक्ति होगी।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-226",
       question: "'कृषकः हले क्षेत्रं कर्षति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1746,7 +1746,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "हल करण कारक है, इसलिए हलेन उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-227",
       question: "'रामः मित्रस्य सह गच्छति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1758,7 +1758,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सह के साथ तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-228",
       question: "'बालकः मातुः सह आपणं गच्छति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1770,7 +1770,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "मातृ शब्द का तृतीया एकवचन रूप मात्रा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-229",
       question: "'शिक्षकः छात्रस्य पुस्तकं ददाति।' में छात्र को पुस्तक देने के लिए शुद्ध वाक्य चुनिए।",
       options: [
@@ -1782,7 +1782,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "जिसे वस्तु दी जाती है, उसके लिए सम्प्रदान कारक अर्थात् चतुर्थी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-230",
       question: "'पिता पुत्रेण धनं ददाति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1794,21 +1794,21 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पुत्र को धन देने के अर्थ में पुत्राय उचित रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-231",
       question: "'नमः शिवस्य।' का शुद्ध रूप चुनिए।",
       options: ["नमः शिवेन।", "नमः शिवात्।", "नमः शिवाय।", "नमः शिवे।"],
       correctIndex: 2,
       explanation: "नमः के साथ चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-232",
       question: "'नमः गुरोः।' का शुद्ध रूप क्या है?",
       options: ["नमः गुरुणा।", "नमः गुरौ।", "नमः गुरुम्।", "नमः गुरवे।"],
       correctIndex: 3,
       explanation: "गुरु शब्द का चतुर्थी एकवचन रूप गुरवे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-233",
       question: "'वृक्षेण पत्रं पतति।' में वृक्ष से पत्ता गिरने का शुद्ध वाक्य चुनिए।",
       options: [
@@ -1820,7 +1820,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "अलग होने के स्रोत के लिए पंचमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-234",
       question: "'बालकः गृहस्य आगच्छति।' में घर से आने का शुद्ध रूप क्या है?",
       options: [
@@ -1832,7 +1832,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "घर से आने के अर्थ में गृहात् पंचमी विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-235",
       question: "'सः सर्पेण बिभेति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1844,7 +1844,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "भय के कारण के लिए पंचमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-236",
       question: "'रामेण पुस्तकम् अस्ति।' में राम की पुस्तक का शुद्ध रूप चुनिए।",
       options: [
@@ -1856,7 +1856,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सम्बन्ध बताने के लिए षष्ठी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-237",
       question:
           "'सीतया गृहं सुन्दरम् अस्ति।' में सीता के घर का शुद्ध वाक्य क्या है?",
@@ -1869,7 +1869,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सीतायाः षष्ठी एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-238",
       question: "'बालकः उद्यानस्य क्रीडति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1881,7 +1881,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "क्रिया के स्थान के लिए सप्तमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-239",
       question: "'मत्स्याः जलस्य वसन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1893,7 +1893,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "जल में रहने के अर्थ में जले सप्तमी विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-240",
       question: "'पक्षिणः वृक्षस्य उपविशन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1905,7 +1905,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "वृक्ष पर बैठने के लिए सप्तमी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-241",
       question: "'हे रामः! अत्र आगच्छ।' का शुद्ध रूप क्या है?",
       options: [
@@ -1917,7 +1917,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सम्बोधन एकवचन में राम शब्द का रूप राम होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-242",
       question: "'हे बालकाः! पठत।' के सम्बन्ध में सही विकल्प चुनिए।",
       options: [
@@ -1930,7 +1930,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "बालकाः सम्बोधन बहुवचन और पठत लोट् लकार मध्यम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-243",
       question: "'हे गुरुः! मां रक्षतु।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1942,7 +1942,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "गुरु शब्द का सम्बोधन एकवचन रूप गुरो है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-244",
       question: "'हे लता! अत्र आगच्छ।' का शुद्ध रूप क्या है?",
       options: [
@@ -1954,7 +1954,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "लता शब्द का सम्बोधन एकवचन रूप लते है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-245",
       question: "'सुन्दरः बालिका पठति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1966,7 +1966,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "विशेषण का लिंग विशेष्य के अनुसार होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-246",
       question: "'सुन्दरी पुष्पम् अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -1978,7 +1978,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पुष्पम् नपुंसकलिंग है, इसलिए सुन्दरम् उचित विशेषण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-247",
       question: "'विशालम् पर्वतः अस्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -1990,7 +1990,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पर्वतः पुल्लिंग एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-248",
       question: "'मधुरः फलम् अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2002,7 +2002,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "फलम् नपुंसकलिंग एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-249",
       question: "'श्वेतः गौः चरति।' में गाय के लिए शुद्ध रूप चुनिए।",
       options: [
@@ -2014,7 +2014,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "गाय के अर्थ में गौः स्त्रीलिंग है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-250",
       question: "'नूतनः पुस्तकम् अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2026,7 +2026,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पुस्तकम् नपुंसकलिंग एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-251",
       question: "'कृष्णा अश्वः धावति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2038,7 +2038,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "अश्वः पुल्लिंग एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-252",
       question: "'उत्तमः छात्राः पठन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2050,7 +2050,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "छात्राः पुल्लिंग बहुवचन है, इसलिए उत्तमाः उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-253",
       question: "'सुन्दरः पुष्पाणि विकसन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2062,7 +2062,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पुष्पाणि नपुंसकलिंग बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-254",
       question: "'मधुरम् फलानि सन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2074,7 +2074,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "फलानि के साथ मधुराणि विशेषण उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-255",
       question: "'द्वौ बालिके पठतः।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2086,7 +2086,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "स्त्रीलिंग द्विवचन में संख्या का रूप द्वे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-256",
       question: "'द्वे बालकौ क्रीडतः।' का शुद्ध रूप क्या है?",
       options: [
@@ -2098,7 +2098,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पुल्लिंग द्विवचन में द्वौ का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-257",
       question: "'त्रयः फलानि सन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2110,7 +2110,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "नपुंसकलिंग में तीन का रूप त्रीणि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-258",
       question: "'त्रीणि बालकाः पठन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2122,7 +2122,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पुल्लिंग में तीन का रूप त्रयः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-259",
       question: "'त्रयः बालिकाः नृत्यन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2134,7 +2134,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "स्त्रीलिंग में तीन का रूप तिस्रः होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-260",
       question: "'चत्वारः पुस्तकानि सन्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2146,7 +2146,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "नपुंसकलिंग में चार का रूप चत्वारि होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-261",
       question: "'सः बालिका अस्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2158,7 +2158,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "बालिका स्त्रीलिंग है, इसलिए सा उचित सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-262",
       question: "'सा बालकः अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2170,7 +2170,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "बालकः पुल्लिंग एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-263",
       question: "'सः फलम् अस्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2182,7 +2182,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "फलम् नपुंसकलिंग है, इसलिए तत् उचित सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-264",
       question: "'तौ बालिके पठतः।' का शुद्ध रूप क्या है?",
       options: [
@@ -2194,7 +2194,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "स्त्रीलिंग द्विवचन में तद् शब्द का रूप ते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-265",
       question: "'ते फलानि सन्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2206,7 +2206,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "नपुंसकलिंग बहुवचन में तानि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-266",
       question: "'एषः बालिका अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2218,7 +2218,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "एषा स्त्रीलिंग एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-267",
       question: "'एषा पुस्तकम् अस्ति।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2230,7 +2230,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "एतत् नपुंसकलिंग एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-268",
       question: "'कः बालिका पठति?' का शुद्ध रूप क्या है?",
       options: [
@@ -2242,7 +2242,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "स्त्रीलिंग एकवचन के लिए प्रश्नवाचक सर्वनाम का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-269",
       question: "'का बालकः धावति?' का शुद्ध रूप चुनिए।",
       options: [
@@ -2254,7 +2254,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पुल्लिंग एकवचन के लिए कः का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-270",
       question: "'कः फलम् अस्ति?' का शुद्ध रूप क्या है?",
       options: [
@@ -2266,7 +2266,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "नपुंसकलिंग एकवचन के लिए किम् उचित सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-271",
       question: "'ह्यः रामः विद्यालयं गच्छति।' का सामान्य भूतकाल में शुद्ध रूप चुनिए।",
       options: [
@@ -2278,7 +2278,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "ह्यः बीते हुए कल का बोध कराता है, इसलिए लङ् लकार उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-272",
       question: "'श्वः अहं विद्यालयम् अगच्छम्।' का शुद्ध रूप क्या है?",
       options: [
@@ -2290,7 +2290,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "श्वः आने वाले कल का बोध कराता है, इसलिए लृट् लकार उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-273",
       question: "'ह्यः अहं पुस्तकम् अपठत्।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2302,7 +2302,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "अपठम् लङ् लकार उत्तम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-274",
       question: "'ह्यः त्वं पत्रम् अलिखम्।' का शुद्ध रूप क्या है?",
       options: [
@@ -2314,7 +2314,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अलिखः लङ् लकार मध्यम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-275",
       question: "'ह्यः बालकाः अक्रीडत्।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2326,7 +2326,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "अक्रीडन् लङ् लकार प्रथम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-276",
       question: "'श्वः वयं कार्यं करिष्यति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2338,7 +2338,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "वयम् के साथ उत्तम पुरुष बहुवचन का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-277",
       question: "'श्वः त्वं पुस्तकं पठिष्यामि।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2350,7 +2350,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पठिष्यसि लृट् लकार मध्यम पुरुष एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-278",
       question: "'श्वः छात्राः विद्यालयं गमिष्यति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2362,7 +2362,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "छात्राः बहुवचन है, इसलिए गमिष्यन्ति उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-279",
       question: "'हे बालक! पुस्तकं पठतु।' में सीधे आदेश देने के लिए मध्यम पुरुष का शुद्ध रूप चुनिए।",
       options: [
@@ -2374,7 +2374,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पठ लोट् लकार मध्यम पुरुष एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-280",
       question: "'हे छात्राः! सत्यं वदतु।' का मध्यम पुरुष बहुवचन में शुद्ध रूप क्या है?",
       options: [
@@ -2386,7 +2386,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "वदत लोट् लकार मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-281",
       question: "'त्वं सत्यं वदेत्।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2398,7 +2398,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "वदेः विधिलिङ् लकार मध्यम पुरुष एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-282",
       question: "'अहं परिश्रमं कुर्यात्।' का शुद्ध रूप क्या है?",
       options: [
@@ -2410,7 +2410,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "कुर्याम् विधिलिङ् लकार उत्तम पुरुष एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-283",
       question: "'छात्राः नित्यं पठेत्।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2422,7 +2422,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पठेयुः विधिलिङ् लकार प्रथम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-284",
       question: "'वयं सत्यं वदेयम्।' का शुद्ध रूप क्या है?",
       options: [
@@ -2434,7 +2434,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "वदेम विधिलिङ् लकार उत्तम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-285",
       question: "'रामः पुस्तकं पठ्यते।' का कर्मवाच्य में शुद्ध रूप चुनिए।",
       options: [
@@ -2446,7 +2446,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "कर्मवाच्य में कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-286",
       question: "'सीता पत्रं लिख्यते।' का कर्मवाच्य में शुद्ध रूप क्या है?",
       options: [
@@ -2458,7 +2458,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सीता का तृतीया एकवचन रूप सीतया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-287",
       question: "'मया पुस्तकं पठामि।' का कर्मवाच्य में शुद्ध रूप चुनिए।",
       options: [
@@ -2470,7 +2470,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पठ् धातु का कर्मवाच्य रूप पठ्यते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-288",
       question: "'त्वया कार्यं करोषि।' का कर्मवाच्य में शुद्ध रूप क्या है?",
       options: [
@@ -2482,7 +2482,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "कृ धातु का कर्मवाच्य रूप क्रियते है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-289",
       question: "'बालकेन फलानि खाद्यते।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2494,7 +2494,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "कर्म फलानि बहुवचन है, इसलिए खाद्यन्ते उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-290",
       question: "'छात्रेण पुस्तकानि पठ्यते।' का शुद्ध रूप क्या है?",
       options: [
@@ -2507,7 +2507,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "पुस्तकानि बहुवचन है, इसलिए कर्मवाच्य की क्रिया भी बहुवचन में होगी।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-291",
       question: "'बालकैः हस्यन्ते।' का भाववाच्य में शुद्ध रूप चुनिए।",
       options: [
@@ -2519,7 +2519,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "भाववाच्य में क्रिया प्रथम पुरुष एकवचन में होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-292",
       question: "'रामेण धावति।' का भाववाच्य में शुद्ध रूप क्या है?",
       options: [
@@ -2531,7 +2531,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "धाव् धातु का भाववाच्य रूप धाव्यते होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-293",
       question: "'अहं छात्रः असि।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2543,7 +2543,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "अस्मि अस् धातु का उत्तम पुरुष एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-294",
       question: "'त्वं शिक्षकः अस्ति।' का शुद्ध रूप क्या है?",
       options: [
@@ -2555,7 +2555,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "असि अस् धातु का मध्यम पुरुष एकवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-295",
       question: "'वयं छात्राः अस्मि।' का शुद्ध रूप चुनिए।",
       options: [
@@ -2567,7 +2567,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "स्मः अस् धातु का उत्तम पुरुष बहुवचन रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-296",
       question: "'तौ मित्रे अस्ति।' में दो मित्रों के लिए नपुंसकलिंग का शुद्ध वाक्य चुनिए।",
       options: [
@@ -2580,14 +2580,14 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "मित्रे नपुंसकलिंग द्विवचन है, इसलिए ते और स्तः उचित रूप हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-297",
       question: "'फलानि अस्ति।' का शुद्ध रूप क्या है?",
       options: ["फलानि अस्मि।", "फलानि सन्ति।", "फलानि असि।", "फलानि स्तः।"],
       correctIndex: 1,
       explanation: "फलानि बहुवचन है, इसलिए सन्ति उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-298",
       question: "'भवान् कुत्र गच्छसि?' का शुद्ध रूप चुनिए।",
       options: [
@@ -2599,7 +2599,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "भवान् के साथ प्रथम पुरुष एकवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-299",
       question: "'भवती किं पठसि?' का शुद्ध रूप क्या है?",
       options: [
@@ -2611,7 +2611,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "भवती के साथ प्रथम पुरुष एकवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-300",
       question: "निम्नलिखित में से पूर्णतः शुद्ध संस्कृत वाक्य कौन-सा है?",
       options: [
@@ -2623,7 +2623,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "इस वाक्य में कर्ता, कर्म, अधिकरण और क्रिया का प्रयोग व्याकरण के अनुसार शुद्ध है।\n प्रश्न 301. 'रामः + पुस्तकम् + पठ्' से सही वाक्य बनाइए।\nA. रामः पुस्तकं पठसि।\nB. रामः पुस्तकं पठति।\nC. रामः पुस्तकं पठामि।\nD. रामः पुस्तकं पठन्ति।\nसही उत्तर: B. रामः पुस्तकं पठति।\nव्याख्या: रामः प्रथम पुरुष एकवचन है, इसलिए पठति उचित क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-301",
       question: "'सीता + गीतम् + गै' से सही वाक्य बनाइए।",
       options: [
@@ -2635,7 +2635,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सीता एकवचन कर्ता है, इसलिए गायति का प्रयोग होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-302",
       question: "'बालकाः + उद्यानम् + क्रीड्' से सही वाक्य बनाइए।",
       options: [
@@ -2647,7 +2647,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "उद्याने सप्तमी एकवचन और क्रीडन्ति बहुवचन क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-303",
       question: "'अहम् + जलम् + पा' से सही वाक्य बनाइए।",
       options: [
@@ -2659,7 +2659,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "अहम् के साथ पिबामि क्रिया उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-304",
       question: "'त्वम् + फलम् + खाद्' से सही वाक्य बनाइए।",
       options: [
@@ -2671,7 +2671,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "त्वम् मध्यम पुरुष एकवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-305",
       question: "'वयम् + संस्कृतम् + पठ्' से सही वाक्य बनाइए।",
       options: [
@@ -2683,7 +2683,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "वयम् के साथ उत्तम पुरुष बहुवचन की क्रिया आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-306",
       question: "'यूयम् + सत्यम् + वद्' से सही वाक्य बनाइए।",
       options: [
@@ -2695,7 +2695,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "वदथ मध्यम पुरुष बहुवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-307",
       question: "'आवाम् + विद्यालयम् + गम्' से सही वाक्य बनाइए।",
       options: [
@@ -2707,7 +2707,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "आवाम् उत्तम पुरुष द्विवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-308",
       question: "'युवाम् + पत्रम् + लिख्' से सही वाक्य बनाइए।",
       options: [
@@ -2719,7 +2719,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "लिखथः मध्यम पुरुष द्विवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-309",
       question: "'तौ + भोजनम् + खाद्' से सही वाक्य बनाइए।",
       options: [
@@ -2731,7 +2731,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "तौ प्रथम पुरुष द्विवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-310",
       question: "'गजः + वनम् + चर्' से सही वाक्य बनाइए।",
       options: [
@@ -2743,7 +2743,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "वने का अर्थ वन में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-311",
       question: "'पक्षिणः + आकाशम् + उड्डय्' से सही वाक्य बनाइए।",
       options: [
@@ -2755,7 +2755,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पक्षिणः बहुवचन है, इसलिए उड्डयन्ति उचित है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-312",
       question: "'माता + भोजनम् + पच्' से सही वाक्य बनाइए।",
       options: [
@@ -2767,7 +2767,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पचति का अर्थ पकाती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-313",
       question: "'कृषकः + क्षेत्रम् + कर्ष्' से सही वाक्य बनाइए।",
       options: [
@@ -2779,7 +2779,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "इस वाक्य का अर्थ किसान खेत जोतता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-314",
       question: "'शिक्षकः + छात्रान् + पाठय्' से सही वाक्य बनाइए।",
       options: [
@@ -2791,7 +2791,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पाठयति का अर्थ पढ़ाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-315",
       question: "'बालिका + पुष्पम् + जिघ्र्' से सही वाक्य बनाइए।",
       options: [
@@ -2803,7 +2803,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "जिघ्रति का अर्थ सूँघती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-316",
       question: "'सिंहः + वनम् + वस्' से सही वाक्य बनाइए।",
       options: [
@@ -2815,7 +2815,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "वसति का अर्थ रहता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-317",
       question: "'मत्स्याः + जलम् + तर्' से सही वाक्य बनाइए।",
       options: [
@@ -2827,7 +2827,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "तरन्ति का अर्थ तैरते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-318",
       question: "'अश्वः + शीघ्रम् + धाव्' से सही वाक्य बनाइए।",
       options: [
@@ -2839,7 +2839,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "शीघ्रम् का अर्थ तेजी से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-319",
       question: "'मयूरः + उद्यानम् + नृत्' से सही वाक्य बनाइए।",
       options: [
@@ -2851,70 +2851,70 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "नृत्यति का अर्थ नाचता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-320",
       question: "'रामः मित्रेण ___ गच्छति।' रिक्त स्थान भरिए।",
       options: ["विना", "सह", "नमः", "प्रति"],
       correctIndex: 1,
       explanation: "मित्रेण सह का अर्थ मित्र के साथ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-321",
       question: "'___ शिवाय।' सही शब्द चुनिए।",
       options: ["नमः", "सह", "अलम्", "विना"],
       correctIndex: 0,
       explanation: "नमः शिवाय का अर्थ भगवान शिव को नमस्कार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-322",
       question: "'बालकः ___ पत्रं लिखति।' में उचित करण कारक चुनिए।",
       options: ["लेखनी", "लेखन्याः", "लेखन्या", "लेखन्याम्"],
       correctIndex: 2,
       explanation: "लेखन्या का अर्थ कलम से होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-323",
       question: "'कृषकः ___ क्षेत्रं कर्षति।' सही शब्द चुनिए।",
       options: ["हलस्य", "हलाय", "हलात्", "हलेन"],
       correctIndex: 3,
       explanation: "हलेन तृतीया एकवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-324",
       question: "'माता ___ दुग्धं ददाति।' में पुत्र को दूध देने के लिए सही शब्द चुनिए।",
       options: ["पुत्रेण", "पुत्राय", "पुत्रात्", "पुत्रे"],
       correctIndex: 1,
       explanation: "पुत्राय का अर्थ पुत्र को होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-325",
       question: "'___ पत्राणि पतन्ति।' में वृक्ष से पत्ते गिरने के लिए उचित शब्द चुनिए।",
       options: ["वृक्षात्", "वृक्षेण", "वृक्षाय", "वृक्षम्"],
       correctIndex: 0,
       explanation: "वृक्षात् पंचमी विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-326",
       question: "'रामः ___ बिभेति।' में साँप से डरने के लिए उचित शब्द चुनिए।",
       options: ["सर्पेण", "सर्पाय", "सर्पात्", "सर्पे"],
       correctIndex: 2,
       explanation: "भय के कारण के लिए पंचमी विभक्ति होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-327",
       question: "'एतत् ___ पुस्तकम् अस्ति।' में राम का सम्बन्ध बताने वाला शब्द चुनिए।",
       options: ["रामेण", "रामाय", "रामात्", "रामस्य"],
       correctIndex: 3,
       explanation: "रामस्य का अर्थ राम का होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-328",
       question: "'छात्राः ___ उपविशन्ति।' में कक्षा के भीतर बैठने के लिए उचित शब्द चुनिए।",
       options: ["कक्षायाः", "कक्षायाम्", "कक्षया", "कक्षायै"],
       correctIndex: 1,
       explanation: "कक्षायाम् सप्तमी एकवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-329",
       question:
           "'पुष्पाणि ___ विकसन्ति।' में बगीचे का स्थान बताने वाला शब्द चुनिए।",
@@ -2922,77 +2922,77 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "उद्याने का अर्थ बगीचे में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-330",
       question: "'सूर्यः पूर्वदिशायाम् ___।' उचित क्रिया चुनिए।",
       options: ["पतति", "स्वपिति", "उदेति", "खादति"],
       correctIndex: 2,
       explanation: "सूर्य पूर्व दिशा में उदय होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-331",
       question: "'चन्द्रः रात्रौ ___।' उचित क्रिया चुनिए।",
       options: ["खादति", "पठति", "धावति", "प्रकाशते"],
       correctIndex: 3,
       explanation: "प्रकाशते का अर्थ चमकता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-332",
       question: "'कोकिलः मधुरं ___।' उचित क्रिया चुनिए।",
       options: ["लिखति", "कूजति", "खादति", "पठति"],
       correctIndex: 1,
       explanation: "कूजति का अर्थ कूकता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-333",
       question: "'नदी समुद्रं प्रति ___।' उचित क्रिया चुनिए।",
       options: ["वहति", "पठति", "हसति", "स्वपिति"],
       correctIndex: 0,
       explanation: "वहति का अर्थ बहती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-334",
       question: "'वायुः ___।' हवा बहने के लिए सही क्रिया चुनिए।",
       options: ["लिखति", "पठति", "वाति", "खादति"],
       correctIndex: 2,
       explanation: "वाति का अर्थ हवा बहती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-335",
       question: "'मेघाः ___।' बादलों के गरजने के लिए सही क्रिया चुनिए।",
       options: ["पठन्ति", "खादन्ति", "लिखन्ति", "गर्जन्ति"],
       correctIndex: 3,
       explanation: "गर्जन्ति का अर्थ गरजते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-336",
       question: "'बालकः रात्रौ ___।' सोने के लिए उचित क्रिया चुनिए।",
       options: ["लिखति", "स्वपिति", "धावति", "तरति"],
       correctIndex: 1,
       explanation: "स्वपिति का अर्थ सोता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-337",
       question: "'जनाः कर्णाभ्यां ___।' उचित क्रिया चुनिए।",
       options: ["शृण्वन्ति", "पश्यन्ति", "लिखन्ति", "खादन्ति"],
       correctIndex: 0,
       explanation: "मनुष्य कानों से सुनते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-338",
       question: "'वयं नेत्राभ्यां ___।' उचित क्रिया चुनिए।",
       options: ["शृणुमः", "खादामः", "पश्यामः", "पिबामः"],
       correctIndex: 2,
       explanation: "हम आँखों से देखते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-339",
       question: "'मनुष्यः पादाभ्यां ___।' उचित क्रिया चुनिए।",
       options: ["पिबति", "शृणोति", "जिघ्रति", "चलति"],
       correctIndex: 3,
       explanation: "मनुष्य पैरों से चलता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-340",
       question: "'अद्य' शब्द का प्रयोग किस वाक्य में सही है?",
       options: [
@@ -3004,7 +3004,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "अद्य का अर्थ आज है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-341",
       question: "'ह्यः' शब्द से सामान्य भूतकाल का सही वाक्य बनाइए।",
       options: [
@@ -3016,7 +3016,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "ह्यः का अर्थ बीता हुआ कल है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-342",
       question: "'श्वः' शब्द से भविष्यत्काल का सही वाक्य चुनिए।",
       options: [
@@ -3028,7 +3028,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "श्वः का अर्थ आने वाला कल है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-343",
       question: "'अत्र' शब्द का सही वाक्य चुनिए।",
       options: [
@@ -3040,7 +3040,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "अत्र का अर्थ यहाँ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-344",
       question: "'तत्र' शब्द का सही वाक्य चुनिए।",
       options: [
@@ -3052,7 +3052,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "तत्र का अर्थ वहाँ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-345",
       question: "स्थान पूछने के लिए सही वाक्य कौन-सा है?",
       options: [
@@ -3064,7 +3064,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "कुत्र का अर्थ कहाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-346",
       question: "समय पूछने के लिए सही वाक्य कौन-सा है?",
       options: [
@@ -3076,7 +3076,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "कदा का अर्थ कब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-347",
       question: "किसी कार्य की विधि पूछने के लिए सही वाक्य चुनिए।",
       options: [
@@ -3088,7 +3088,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "कथम् का अर्थ कैसे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-348",
       question: "'किमर्थम्' शब्द का सही अर्थ बताने वाला वाक्य चुनिए।",
       options: [
@@ -3100,7 +3100,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "किमर्थम् का अर्थ किसलिए या क्यों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-349",
       question: "'कः' का प्रयोग करके व्यक्ति के विषय में प्रश्न बनाइए।",
       options: [
@@ -3112,7 +3112,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "कः का अर्थ कौन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-350",
       question: "'का' शब्द से स्त्रीलिंग प्रश्नवाचक वाक्य बनाइए।",
       options: [
@@ -3124,7 +3124,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "का स्त्रीलिंग एकवचन का प्रश्नवाचक सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-351",
       question: "'किम्' से वस्तु के विषय में सही प्रश्न बनाइए।",
       options: [
@@ -3136,7 +3136,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "किं खादसि का अर्थ क्या खाते हो है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-352",
       question: "'सर्वदा' का प्रयोग करके सही वाक्य बनाइए।",
       options: [
@@ -3148,7 +3148,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सर्वदा का अर्थ हमेशा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-353",
       question: "'प्रतिदिनम्' से सही वाक्य बनाइए।",
       options: [
@@ -3160,7 +3160,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "प्रतिदिनम् का अर्थ हर दिन होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-354",
       question: "'शनैः' से सही वाक्य बनाइए।",
       options: [
@@ -3172,7 +3172,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "शनैः का अर्थ धीरे-धीरे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-355",
       question: "'शीघ्रम्' से सही वाक्य बनाइए।",
       options: [
@@ -3184,7 +3184,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "शीघ्रम् क्रियाविशेषण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-356",
       question: "'उपरि' से सही वाक्य बनाइए।",
       options: [
@@ -3196,7 +3196,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "उपरि का अर्थ ऊपर होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-357",
       question: "'अधः' से सही वाक्य बनाइए।",
       options: [
@@ -3208,7 +3208,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अधः का अर्थ नीचे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-358",
       question: "'समीपे' से सही वाक्य बनाइए।",
       options: [
@@ -3220,7 +3220,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "समीपे का अर्थ पास में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-359",
       question: "'विना' से सही वाक्य बनाइए।",
       options: [
@@ -3232,7 +3232,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "जल के बिना जीवन सम्भव नहीं है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-360",
       question: "'च' अव्यय से सही वाक्य बनाइए।",
       options: [
@@ -3244,7 +3244,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "दो कर्ताओं के लिए द्विवचन क्रिया का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-361",
       question: "'अपि' का सही प्रयोग चुनिए।",
       options: [
@@ -3256,7 +3256,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अपि का अर्थ भी होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-362",
       question: "'एव' का सही प्रयोग चुनिए।",
       options: [
@@ -3268,7 +3268,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सत्यमेव जयते का भाव है कि सत्य की ही विजय होती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-363",
       question: "'न' अव्यय से सही निषेधात्मक वाक्य बनाइए।",
       options: [
@@ -3280,7 +3280,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "न का प्रयोग नकारात्मक अर्थ के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-364",
       question: "'मा' का प्रयोग करके निषेधात्मक आदेश बनाइए।",
       options: [
@@ -3292,7 +3292,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "मा गच्छ का अर्थ मत जाओ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-365",
       question: "'यदा' और 'तदा' से सही वाक्य बनाइए।",
       options: [
@@ -3304,7 +3304,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "यदा-तदा का अर्थ जब-तब होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-366",
       question: "'यत्र' और 'तत्र' से सही वाक्य बनाइए।",
       options: [
@@ -3316,7 +3316,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "यत्र-तत्र का अर्थ जहाँ-वहाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-367",
       question: "'यदि' और 'तर्हि' से सही वाक्य बनाइए।",
       options: [
@@ -3328,7 +3328,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "यदि-तर्हि का अर्थ अगर-तो होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-368",
       question: "'यथा' और 'तथा' से सही वाक्य बनाइए।",
       options: [
@@ -3340,7 +3340,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "यथा-तथा का अर्थ जैसा-वैसा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-369",
       question: "'सुन्दर' विशेषण से सही वाक्य बनाइए।",
       options: [
@@ -3352,7 +3352,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "विशेषण का लिंग और वचन विशेष्य के अनुसार होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-370",
       question: "'मधुर' विशेषण से सही वाक्य बनाइए।",
       options: [
@@ -3364,7 +3364,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "फलानि नपुंसकलिंग बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-371",
       question: "'द्वि' संख्या का सही प्रयोग चुनिए।",
       options: [
@@ -3376,7 +3376,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "द्वौ पुल्लिंग द्विवचन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-372",
       question: "'त्रि' संख्या का स्त्रीलिंग में सही प्रयोग चुनिए।",
       options: [
@@ -3388,7 +3388,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "तिस्रः स्त्रीलिंग में तीन का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-373",
       question: "'चतुर्' संख्या का नपुंसकलिंग में सही प्रयोग चुनिए।",
       options: [
@@ -3400,7 +3400,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "चत्वारि नपुंसकलिंग में चार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-374",
       question: "निम्नलिखित में से व्याकरण की दृष्टि से सही वाक्य कौन-सा है?",
       options: [
@@ -3412,91 +3412,91 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "इस वाक्य में कर्ता, क्रिया और विभक्तियों का प्रयोग सही है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-375",
       question: "संस्कृत में 1:00 बजे को क्या कहते हैं?",
       options: ["द्विवादनम्", "त्रिवादनम्", "चतुर्वादनम्", "एकवादनम्"],
       correctIndex: 3,
       explanation: "एकवादनम् का अर्थ एक बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-376",
       question: "संस्कृत में 2:00 बजे को क्या कहते हैं?",
       options: ["एकवादनम्", "द्विवादनम्", "त्रिवादनम्", "पञ्चवादनम्"],
       correctIndex: 1,
       explanation: "द्विवादनम् का अर्थ दो बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-377",
       question: "संस्कृत में 3:00 बजे का सही समय लेखन क्या है?",
       options: ["त्रिवादनम्", "द्विवादनम्", "चतुर्वादनम्", "षड्वादनम्"],
       correctIndex: 0,
       explanation: "त्रिवादनम् तीन बजे का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-378",
       question: "संस्कृत में 4:00 बजे को क्या कहते हैं?",
       options: ["त्रिवादनम्", "पञ्चवादनम्", "चतुर्वादनम्", "सप्तवादनम्"],
       correctIndex: 2,
       explanation: "चतुर्वादनम् का अर्थ चार बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-379",
       question: "संस्कृत में 5:00 बजे का सही रूप क्या है?",
       options: ["चतुर्वादनम्", "षड्वादनम्", "अष्टवादनम्", "पञ्चवादनम्"],
       correctIndex: 3,
       explanation: "पञ्चवादनम् का अर्थ पाँच बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-380",
       question: "संस्कृत में 6:00 बजे को क्या कहते हैं?",
       options: ["सप्तवादनम्", "षड्वादनम्", "नववादनम्", "पञ्चवादनम्"],
       correctIndex: 1,
       explanation: "षड्वादनम् का अर्थ छह बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-381",
       question: "संस्कृत में 7:00 बजे का सही रूप क्या है?",
       options: ["सप्तवादनम्", "षड्वादनम्", "अष्टवादनम्", "दशवादनम्"],
       correctIndex: 0,
       explanation: "सप्तवादनम् सात बजे का संस्कृत रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-382",
       question: "संस्कृत में 8:00 बजे को क्या कहते हैं?",
       options: ["सप्तवादनम्", "नववादनम्", "अष्टवादनम्", "दशवादनम्"],
       correctIndex: 2,
       explanation: "अष्टवादनम् का अर्थ आठ बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-383",
       question: "संस्कृत में 9:00 बजे का सही रूप क्या है?",
       options: ["अष्टवादनम्", "दशवादनम्", "एकादशवादनम्", "नववादनम्"],
       correctIndex: 3,
       explanation: "नववादनम् का अर्थ नौ बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-384",
       question: "संस्कृत में 10:00 बजे को क्या कहते हैं?",
       options: ["नववादनम्", "दशवादनम्", "द्वादशवादनम्", "एकादशवादनम्"],
       correctIndex: 1,
       explanation: "दशवादनम् का अर्थ दस बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-385",
       question: "संस्कृत में 11:00 बजे का सही रूप क्या है?",
       options: ["एकादशवादनम्", "द्वादशवादनम्", "दशवादनम्", "एकवादनम्"],
       correctIndex: 0,
       explanation: "एकादशवादनम् का अर्थ ग्यारह बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-386",
       question: "संस्कृत में 12:00 बजे को क्या कहते हैं?",
       options: ["दशवादनम्", "एकादशवादनम्", "द्वादशवादनम्", "द्विवादनम्"],
       correctIndex: 2,
       explanation: "द्वादशवादनम् का अर्थ बारह बजे होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-387",
       question: "संस्कृत समय लेखन में 'सपाद' का अर्थ क्या होता है?",
       options: [
@@ -3508,7 +3508,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सपाद का प्रयोग सवा बजे के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-388",
       question: "संस्कृत समय लेखन में 'सार्ध' का अर्थ क्या होता है?",
       options: [
@@ -3520,7 +3520,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सार्ध का प्रयोग साढ़े बजे के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-389",
       question: "संस्कृत समय लेखन में 'पादोन' का अर्थ क्या होता है?",
       options: [
@@ -3532,14 +3532,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पादोन का प्रयोग पौने बजे के लिए होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-390",
       question: "1:15 बजे का संस्कृत रूप क्या है?",
       options: ["सार्धैकवादनम्", "पादोनद्विवादनम्", "सपादैकवादनम्", "एकवादनम्"],
       correctIndex: 2,
       explanation: "सपादैकवादनम् का अर्थ सवा एक बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-391",
       question: "2:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3551,7 +3551,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सपादद्विवादनम् का अर्थ सवा दो बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-392",
       question: "3:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3563,7 +3563,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सपादत्रिवादनम् का अर्थ सवा तीन बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-393",
       question: "4:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3575,7 +3575,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सपादचतुर्वादनम् का अर्थ सवा चार बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-394",
       question: "5:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3587,7 +3587,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सपादपञ्चवादनम् का अर्थ सवा पाँच बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-395",
       question: "6:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3599,7 +3599,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सपादषड्वादनम् का अर्थ सवा छह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-396",
       question: "7:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3611,7 +3611,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सपादसप्तवादनम् का अर्थ सवा सात बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-397",
       question: "8:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3623,14 +3623,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सपादाष्टवादनम् का अर्थ सवा आठ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-398",
       question: "9:15 बजे का संस्कृत रूप क्या है?",
       options: ["सार्धनववादनम्", "पादोनदशवादनम्", "सपादनववादनम्", "नववादनम्"],
       correctIndex: 2,
       explanation: "सपादनववादनम् का अर्थ सवा नौ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-399",
       question: "10:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3642,7 +3642,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सपाददशवादनम् का अर्थ सवा दस बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-400",
       question: "11:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3654,7 +3654,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सपादैकादशवादनम् का अर्थ सवा ग्यारह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-401",
       question: "12:15 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3666,7 +3666,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सपाद का अर्थ पन्द्रह मिनट अधिक होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-402",
       question: "1:30 बजे को संस्कृत में क्या कहते हैं?",
       options: [
@@ -3678,7 +3678,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सार्धैकवादनम् का अर्थ डेढ़ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-403",
       question: "2:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3690,7 +3690,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सार्धद्विवादनम् का अर्थ ढाई बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-404",
       question: "3:30 बजे का संस्कृत रूप चुनिए।",
       options: [
@@ -3702,7 +3702,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सार्धत्रिवादनम् का अर्थ साढ़े तीन बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-405",
       question: "4:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3714,7 +3714,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सार्धचतुर्वादनम् का अर्थ साढ़े चार बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-406",
       question: "5:30 बजे को संस्कृत में क्या कहते हैं?",
       options: [
@@ -3726,7 +3726,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सार्धपञ्चवादनम् का अर्थ साढ़े पाँच बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-407",
       question: "6:30 बजे का सही संस्कृत रूप चुनिए।",
       options: [
@@ -3738,7 +3738,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सार्धषड्वादनम् का अर्थ साढ़े छह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-408",
       question: "7:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3750,7 +3750,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सार्धसप्तवादनम् का अर्थ साढ़े सात बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-409",
       question: "8:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3762,14 +3762,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सार्धाष्टवादनम् का अर्थ साढ़े आठ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-410",
       question: "9:30 बजे का सही संस्कृत रूप चुनिए।",
       options: ["सपादनववादनम्", "पादोनदशवादनम्", "सार्धनववादनम्", "दशवादनम्"],
       correctIndex: 2,
       explanation: "सार्धनववादनम् का अर्थ साढ़े नौ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-411",
       question: "10:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3781,7 +3781,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सार्धदशवादनम् का अर्थ साढ़े दस बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-412",
       question: "11:30 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3793,7 +3793,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सार्धैकादशवादनम् का अर्थ साढ़े ग्यारह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-413",
       question: "12:30 बजे को संस्कृत में क्या कहते हैं?",
       options: [
@@ -3805,7 +3805,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "सार्धद्वादशवादनम् का अर्थ साढ़े बारह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-414",
       question: "1:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3818,7 +3818,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "दो बजने में पन्द्रह मिनट शेष हैं, इसलिए पादोनद्विवादनम् होगा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-415",
       question: "2:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3830,7 +3830,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पादोनत्रिवादनम् का अर्थ पौने तीन बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-416",
       question: "3:45 बजे को संस्कृत में क्या कहते हैं?",
       options: [
@@ -3842,7 +3842,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पादोनचतुर्वादनम् का अर्थ पौने चार बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-417",
       question: "4:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3854,7 +3854,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पादोनपञ्चवादनम् का अर्थ पौने पाँच बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-418",
       question: "5:45 बजे का संस्कृत रूप चुनिए।",
       options: [
@@ -3866,7 +3866,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पादोनषड्वादनम् का अर्थ पौने छह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-419",
       question: "6:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3878,7 +3878,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पादोनसप्तवादनम् का अर्थ पौने सात बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-420",
       question: "7:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3890,7 +3890,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पादोनाष्टवादनम् का अर्थ पौने आठ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-421",
       question: "8:45 बजे को संस्कृत में क्या कहते हैं?",
       options: [
@@ -3902,7 +3902,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पादोननववादनम् का अर्थ पौने नौ बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-422",
       question: "9:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3914,7 +3914,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पादोनदशवादनम् का अर्थ पौने दस बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-423",
       question: "10:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3926,7 +3926,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पादोनैकादशवादनम् का अर्थ पौने ग्यारह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-424",
       question: "11:45 बजे का संस्कृत रूप क्या है?",
       options: [
@@ -3938,7 +3938,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पादोनद्वादशवादनम् का अर्थ पौने बारह बजे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-425",
       question: "'मैं विद्यालय जाता हूँ।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -3951,7 +3951,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "मैं के लिए अहम् और जाता हूँ के लिए गच्छामि का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-426",
       question: "'तुम पुस्तक पढ़ते हो।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -3963,7 +3963,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "त्वम् के साथ मध्यम पुरुष एकवचन की क्रिया पठसि आती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-427",
       question: "'वह पत्र लिखता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -3975,7 +3975,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सः का अर्थ वह और लिखति का अर्थ लिखता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-428",
       question: "'हम संस्कृत पढ़ते हैं।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -3987,7 +3987,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "वयम् का अर्थ हम और पठामः का अर्थ पढ़ते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-429",
       question: "'तुम दोनों खेलते हो।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -3999,7 +3999,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "युवाम् मध्यम पुरुष द्विवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-430",
       question: "'हम दोनों भोजन करते हैं।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4011,14 +4011,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "आवाम् का अर्थ हम दोनों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-431",
       question: "'वे दोनों दौड़ते हैं।' का संस्कृत अनुवाद क्या है?",
       options: ["ते धावन्ति।", "युवां धावथः।", "आवां धावावः।", "तौ धावतः।"],
       correctIndex: 3,
       explanation: "तौ पुल्लिंग द्विवचन का सर्वनाम है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-432",
       question: "'लड़कियाँ नाचती हैं।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4030,7 +4030,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "बालिकाः का अर्थ लड़कियाँ और नृत्यन्ति का अर्थ नाचती हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-433",
       question: "'माता भोजन पकाती है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4042,7 +4042,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "पचति का अर्थ पकाती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-434",
       question: "'पिता बाजार जाते हैं।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4054,7 +4054,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "आपणम् का अर्थ बाजार होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-435",
       question: "'किसान खेत जोतता है।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4066,7 +4066,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "कृषकः किसान और क्षेत्रं कर्षति खेत जोतने का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-436",
       question:
           "'शिक्षक विद्यार्थियों को पढ़ाता है।' का संस्कृत अनुवाद क्या है?",
@@ -4079,7 +4079,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "पाठयति का अर्थ पढ़ाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-437",
       question: "'सूर्य पूर्व दिशा में उगता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4092,7 +4092,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "पूर्वदिशायाम् का अर्थ पूर्व दिशा में और उदेति का अर्थ उगता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-438",
       question: "'पक्षी आकाश में उड़ते हैं।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4104,7 +4104,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "आकाशे का अर्थ आकाश में और उड्डयन्ति का अर्थ उड़ते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-439",
       question: "'मछलियाँ जल में तैरती हैं।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4116,7 +4116,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "मत्स्याः मछलियाँ और तरन्ति तैरती हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-440",
       question: "'सिंह जंगल में रहता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4128,7 +4128,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "वने का अर्थ जंगल में और वसति का अर्थ रहता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-441",
       question: "'घोड़ा तेजी से दौड़ता है।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4140,7 +4140,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अश्वः घोड़ा और शीघ्रम् तेजी से का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-442",
       question: "'मोर बगीचे में नाचता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4152,7 +4152,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "मयूरः मोर और उद्याने बगीचे में का अर्थ देता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-443",
       question: "'बादल गरजते हैं।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4164,14 +4164,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "मेघाः का अर्थ बादल और गर्जन्ति का अर्थ गरजते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-444",
       question: "'नदी बहती है।' का संस्कृत अनुवाद चुनिए।",
       options: ["नदी धावति।", "नदी वहति।", "नदी नृत्यति।", "नदी हसति।"],
       correctIndex: 1,
       explanation: "वहति का अर्थ बहती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-445",
       question: "'बच्चा दूध पीता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4183,7 +4183,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "दुग्धम् का अर्थ दूध और पिबति का अर्थ पीता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-446",
       question: "'राम मित्र के साथ जाता है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4195,7 +4195,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सह के साथ तृतीया विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-447",
       question: "'वृक्ष से फल गिरता है।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4207,7 +4207,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "वृक्षात् पंचमी विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-448",
       question: "'मैं कलम से लिखता हूँ।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4219,7 +4219,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "लेखन्या का अर्थ कलम से है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-449",
       question: "'यह राम की पुस्तक है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4231,7 +4231,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "रामस्य षष्ठी विभक्ति का रूप है, जो सम्बन्ध बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-450",
       question: "'बच्चे बगीचे में खेलते हैं।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4243,14 +4243,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "उद्याने सप्तमी विभक्ति का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-451",
       question: "'भगवान शिव को नमस्कार।' का संस्कृत अनुवाद क्या है?",
       options: ["नमः शिवस्य।", "नमः शिवेन।", "नमः शिवात्।", "नमः शिवाय।"],
       correctIndex: 3,
       explanation: "नमः के साथ चतुर्थी विभक्ति का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-452",
       question: "'तुम कहाँ जाते हो?' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4262,7 +4262,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "कुत्र का अर्थ कहाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-453",
       question: "'तुम कब आओगे?' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4274,7 +4274,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "कदा का अर्थ कब और आगमिष्यसि का अर्थ आओगे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-454",
       question: "'तुम क्यों हँसते हो?' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4286,7 +4286,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "किमर्थम् का अर्थ क्यों होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-455",
       question: "'मैं प्रतिदिन व्यायाम करता हूँ।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4298,7 +4298,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "करोमि उत्तम पुरुष एकवचन की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-456",
       question: "'सदैव सत्य बोलो।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4310,14 +4310,14 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "सर्वदा का अर्थ हमेशा और वद का अर्थ बोलो है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-457",
       question: "'वहाँ मत जाओ।' का संस्कृत अनुवाद क्या है?",
       options: ["तत्र मा गच्छ।", "अत्र आगच्छ।", "तत्र गच्छ।", "सर्वत्र गच्छ।"],
       correctIndex: 0,
       explanation: "मा का प्रयोग निषेधात्मक आदेश में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-458",
       question: "'कल राम विद्यालय गया था।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4329,7 +4329,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "ह्यः बीता हुआ कल और अगच्छत् भूतकाल की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-459",
       question: "'मैं कल पटना जाऊँगा।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4341,7 +4341,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "श्वः आने वाला कल है और गमिष्यामि भविष्यत्काल की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-460",
       question:
           "'विद्यार्थियों को परिश्रम करना चाहिए।' का संस्कृत अनुवाद क्या है?",
@@ -4354,7 +4354,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "चाहिए के अर्थ में विधिलिङ् लकार का प्रयोग होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-461",
       question: "'हमें सत्य बोलना चाहिए।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4366,7 +4366,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "वदेम विधिलिङ् लकार उत्तम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-462",
       question: "'राम के द्वारा पुस्तक पढ़ी जाती है।' का संस्कृत अनुवाद चुनिए।",
       options: [
@@ -4378,7 +4378,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "कर्मवाच्य में कर्ता तृतीया विभक्ति में होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-463",
       question:
           "'सीता के द्वारा पत्र लिखा जाता है।' का संस्कृत अनुवाद क्या है?",
@@ -4391,7 +4391,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "सीतया तृतीया विभक्ति और लिख्यते कर्मवाच्य का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-464",
       question: "'भारत हमारा देश है।' का संस्कृत अनुवाद क्या है?",
       options: [
@@ -4403,7 +4403,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "अस्माकम् का अर्थ हमारा होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-465",
       question: "'विद्या ददाति विनयम्।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4415,7 +4415,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "विद्या का अर्थ ज्ञान और विनयम् का अर्थ विनम्रता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-466",
       question: "'सत्यमेव जयते।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4427,7 +4427,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "सत्यम् और एव मिलकर सत्य की ही विजय का भाव देते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-467",
       question: "'अहिंसा परमो धर्मः।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4439,7 +4439,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "परमः का अर्थ सर्वोच्च होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-468",
       question: "'जननी जन्मभूमिश्च स्वर्गादपि गरीयसी।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4451,7 +4451,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "गरीयसी का अर्थ अधिक श्रेष्ठ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-469",
       question: "'वसुधैव कुटुम्बकम्।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4463,7 +4463,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "वसुधा का अर्थ पृथ्वी और कुटुम्बकम् का अर्थ परिवार है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-470",
       question: "'परोपकाराय फलन्ति वृक्षाः।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4475,7 +4475,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "परोपकाराय का अर्थ दूसरों की भलाई के लिए है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-471",
       question: "'परोपकाराय वहन्ति नद्यः।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4487,7 +4487,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "नद्यः नदियाँ और वहन्ति बहती हैं का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-472",
       question: "'उद्यमेन हि सिध्यन्ति कार्याणि।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4499,7 +4499,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "उद्यमेन का अर्थ प्रयास या परिश्रम से है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-473",
       question: "'न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4511,7 +4511,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "इस कथन का भाव है कि सफलता के लिए प्रयास आवश्यक है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-474",
       question: "'आरोग्यं परमं भाग्यम्।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4523,7 +4523,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "आरोग्यम् का अर्थ स्वास्थ्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-475",
       question: "'अयं मम भ्राता अस्ति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4535,7 +4535,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "भ्राता का अर्थ भाई होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-476",
       question: "'इयं मम भगिनी अस्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4547,7 +4547,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "भगिनी का अर्थ बहन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-477",
       question: "'अस्माकं विद्यालयः विशालः अस्ति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4559,7 +4559,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "अस्माकम् का अर्थ हमारा और विशालः का अर्थ बहुत बड़ा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-478",
       question: "'उद्याने अनेकानि पुष्पाणि सन्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4571,7 +4571,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पुष्पाणि का अर्थ फूल होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-479",
       question: "'वृक्षस्य अधः बालकः उपविशति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4583,7 +4583,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "अधः का अर्थ नीचे और उपविशति का अर्थ बैठता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-480",
       question: "'गृहस्य समीपे मन्दिरम् अस्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4595,7 +4595,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "समीपे का अर्थ पास में है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-481",
       question: "'बालकः प्रातःकाले उत्तिष्ठति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4607,7 +4607,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "प्रातःकाले सुबह और उत्तिष्ठति उठने का बोध कराता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-482",
       question: "'छात्राः ध्यानपूर्वकं शृण्वन्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4619,7 +4619,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "शृण्वन्ति का अर्थ सुनते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-483",
       question: "'वृद्धः शनैः शनैः चलति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4631,7 +4631,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "शनैः शनैः का अर्थ धीरे-धीरे है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-484",
       question: "'सैनिकाः देशं रक्षन्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4643,7 +4643,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "रक्षन्ति का अर्थ रक्षा करते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-485",
       question: "'वैद्यः रोगिणं चिकित्सति।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4656,7 +4656,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "वैद्यः चिकित्सक और चिकित्सति उपचार करता है का अर्थ देता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-486",
       question: "'माता शिशुं पालयति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4668,7 +4668,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "पालयति का अर्थ पालन करती है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-487",
       question: "'वयं गुरून् सम्मानयामः।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4681,7 +4681,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "गुरून् का अर्थ गुरुओं को और सम्मानयामः का अर्थ सम्मान करते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-488",
       question: "'त्वं किमर्थं रोदिषि?' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4693,7 +4693,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "किमर्थम् का अर्थ क्यों और रोदिषि का अर्थ रोते हो है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-489",
       question: "'भवान् कुत्र निवसति?' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4705,7 +4705,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "भवान् आदरसूचक सर्वनाम और निवसति रहने की क्रिया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-490",
       question: "'अद्य विद्यालये अवकाशः अस्ति।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4717,7 +4717,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "अद्य का अर्थ आज और अवकाशः का अर्थ छुट्टी है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-491",
       question: "'ह्यः अहं मन्दिरम् अगच्छम्।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4729,7 +4729,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "ह्यः और अगच्छम् भूतकाल का बोध कराते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-492",
       question: "'श्वः वयं परीक्षां दास्यामः।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4741,7 +4741,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "दास्यामः लृट् लकार उत्तम पुरुष बहुवचन है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-493",
       question: "'बालकः फलं खादतु।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4753,7 +4753,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "खादतु लोट् लकार का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-494",
       question: "'मनुष्यः सदैव सत्यं वदेत्।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4766,7 +4766,7 @@ class Class10SanskritGrammarCh07 {
       explanation:
           "वदेत् विधिलिङ् लकार का रूप है, जो उपदेश का भाव व्यक्त करता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-495",
       question: "'छात्रेण पाठः पठ्यते।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4778,7 +4778,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 3,
       explanation: "पठ्यते कर्मवाच्य का रूप है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-496",
       question: "'मया कार्यं क्रियते।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4790,7 +4790,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 1,
       explanation: "मया का अर्थ मेरे द्वारा और क्रियते का अर्थ किया जाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-497",
       question: "'यत्र धर्मः तत्र जयः।' का हिन्दी अनुवाद क्या है?",
       options: [
@@ -4802,7 +4802,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 0,
       explanation: "यत्र-तत्र का अर्थ जहाँ-वहाँ होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-498",
       question: "'यदि त्वं परिश्रमं करोषि तर्हि सफलः भविष्यसि।' का हिन्दी अर्थ क्या है?",
       options: [
@@ -4814,7 +4814,7 @@ class Class10SanskritGrammarCh07 {
       correctIndex: 2,
       explanation: "यदि-तर्हि शर्त और उसके परिणाम का बोध कराते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-07-499",
       question: "'सर्वे भवन्तु सुखिनः, सर्वे सन्तु निरामयाः।' का सही हिन्दी अनुवाद क्या है?",
       options: [

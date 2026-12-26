@@ -1,4 +1,4 @@
-import '../../../screens/practice/mcq_practice_page.dart';
+import 'sanskrit_grammar_mcq.dart';
 
 class Class10SanskritGrammarCh02 {
   static const String title = 'समास';
@@ -12,15 +12,15 @@ class Class10SanskritGrammarCh02 {
     'अव्ययीभाव',
   ];
 
-  static const questions = <MCQQuestion>[
-    MCQQuestion(
+  static const questions = <SanskritGrammarMcq>[
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-001",
       question: "'राजपुत्रः' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "तत्पुरुषः", "बहुव्रीहिः", "अव्ययीभावः"],
       correctIndex: 1,
       explanation: "राज्ञः पुत्रः = राजपुत्रः। यह षष्ठी तत्पुरुष समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-002",
       question: "'नीलकमलम्' इत्यत्र कः समासः अस्ति?",
       options: ["कर्मधारयः", "द्विगुः", "द्वन्द्वः", "बहुव्रीहिः"],
@@ -28,49 +28,49 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "नीलं कमलम् = नीलकमलम्। इसमें विशेषण और विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-003",
       question: "'त्रिभुवनम्' इत्यत्र कः समासः अस्ति?",
       options: ["अव्ययीभावः", "द्वन्द्वः", "द्विगुः", "कर्मधारयः"],
       correctIndex: 2,
       explanation: "त्रयाणां भुवनानां समाहारः = त्रिभुवनम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-004",
       question: "'मातापितरौ' इत्यत्र कः समासः अस्ति?",
       options: ["तत्पुरुषः", "कर्मधारयः", "बहुव्रीहिः", "द्वन्द्वः"],
       correctIndex: 3,
       explanation: "माता च पिता च = मातापितरौ।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-005",
       question: "'दशाननः' इत्यत्र कः समासः अस्ति?",
       options: ["बहुव्रीहिः", "द्विगुः", "द्वन्द्वः", "अव्ययीभावः"],
       correctIndex: 0,
       explanation: "दश आननानि यस्य सः = दशाननः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-006",
       question: "'यथाशक्ति' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "अव्ययीभावः", "तत्पुरुषः", "बहुव्रीहिः"],
       correctIndex: 1,
       explanation: "शक्तिम् अनतिक्रम्य = यथाशक्ति।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-007",
       question: "तत्पुरुषसमासे कस्य पदस्य प्राधान्यं भवति?",
       options: ["पूर्वपदस्य", "उत्तरपदस्य", "उभयपदस्य", "अन्यपदस्य"],
       correctIndex: 1,
       explanation: "तत्पुरुष समास में उत्तरपद प्रधान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-008",
       question: "'राजपुत्रः' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "द्विगुः", "तत्पुरुषः", "अव्ययीभावः"],
       correctIndex: 2,
       explanation: "राज्ञः पुत्रः = राजपुत्रः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-009",
       question: "'राजपुत्रः' इत्यस्य समासविग्रहः कः?",
       options: [
@@ -82,14 +82,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "राजा का पुत्र होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-010",
       question: "'ग्रामगतः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["तृतीया", "चतुर्थी", "षष्ठी", "द्वितीया"],
       correctIndex: 3,
       explanation: "ग्रामं गतः = ग्रामगतः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-011",
       question: "'हस्तलिखितम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -101,42 +101,42 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "हाथ से लिखा हुआ होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-012",
       question: "'गुरुदक्षिणा' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["द्वितीया", "सप्तमी", "चतुर्थी", "पञ्चमी"],
       correctIndex: 2,
       explanation: "गुरवे दक्षिणा = गुरुदक्षिणा।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-013",
       question: "'भयमुक्तः' इत्यस्य विग्रहः कः?",
       options: ["भयात् मुक्तः", "भयेन मुक्तः", "भयस्य मुक्तः", "भये मुक्तः"],
       correctIndex: 0,
       explanation: "भय से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-014",
       question: "'वनवासः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["द्वितीया", "तृतीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 3,
       explanation: "वने वासः = वनवासः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-015",
       question: "'देवालयः' इत्यस्य विग्रहः कः?",
       options: ["देवाय आलयः", "देवस्य आलयः", "देवेन आलयः", "देवे आलयः"],
       correctIndex: 1,
       explanation: "देवता का निवास होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-016",
       question: "'शोकाकुलः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["षष्ठी", "सप्तमी", "तृतीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "शोकेन आकुलः = शोकाकुलः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-017",
       question: "'स्वर्गप्राप्तः' इत्यस्य विग्रहः कः?",
       options: [
@@ -148,56 +148,56 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "द्वितीया विभक्ति के प्रयोग के कारण द्वितीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-018",
       question: "'ऋणमुक्तः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["तृतीया", "द्वितीया", "सप्तमी", "पञ्चमी"],
       correctIndex: 3,
       explanation: "ऋणात् मुक्तः = ऋणमुक्तः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-019",
       question: "'जलमग्नः' इत्यस्य विग्रहः कः?",
       options: ["जलस्य मग्नः", "जले मग्नः", "जलाय मग्नः", "जलात् मग्नः"],
       correctIndex: 1,
       explanation: "जल में डूबा हुआ होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-020",
       question: "'देशभक्तः' इत्यस्य विग्रहः कः?",
       options: ["देशेन भक्तः", "देशात् भक्तः", "देशस्य भक्तः", "देशाय भक्तः"],
       correctIndex: 2,
       explanation: "देश का भक्त होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-021",
       question: "'बाणहतः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["तृतीया", "चतुर्थी", "षष्ठी", "सप्तमी"],
       correctIndex: 0,
       explanation: "बाणेन हतः = बाणहतः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-022",
       question: "'यज्ञशाला' इत्यस्य विग्रहः कः?",
       options: ["यज्ञेन शाला", "यज्ञात् शाला", "यज्ञे शाला", "यज्ञाय शाला"],
       correctIndex: 3,
       explanation: "यज्ञ के लिए शाला होने के कारण चतुर्थी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-023",
       question: "'पदच्युतः' इत्यस्य विग्रहः कः?",
       options: ["पदेन च्युतः", "पदात् च्युतः", "पदस्य च्युतः", "पदाय च्युतः"],
       correctIndex: 1,
       explanation: "पद से हटाया गया होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-024",
       question: "'गृहप्रविष्टः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["तृतीया", "षष्ठी", "द्वितीया", "चतुर्थी"],
       correctIndex: 2,
       explanation: "गृहं प्रविष्टः = गृहप्रविष्टः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-025",
       question: "'गङ्गाजलम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -209,14 +209,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "गंगा का जल होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-026",
       question: "'कार्यकुशलः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["पञ्चमी", "द्वितीया", "चतुर्थी", "सप्तमी"],
       correctIndex: 3,
       explanation: "कार्ये कुशलः = कार्यकुशलः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-027",
       question: "'शास्त्रज्ञः' इत्यस्य विग्रहः कः?",
       options: [
@@ -228,7 +228,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "शास्त्र को जानने वाला होने के कारण द्वितीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-028",
       question: "'मातृभक्तिः' इत्यस्य विग्रहः कः?",
       options: [
@@ -240,28 +240,28 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "माता के प्रति भक्ति होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-029",
       question: "'रोगपीडितः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["तृतीया", "षष्ठी", "सप्तमी", "द्वितीया"],
       correctIndex: 0,
       explanation: "रोगेण पीडितः = रोगपीडितः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-030",
       question: "'धनहीनः' इत्यस्य विग्रहः कः?",
       options: ["धनस्य हीनः", "धनाय हीनः", "धने हीनः", "धनेन हीनः"],
       correctIndex: 3,
       explanation: "धन से रहित होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-031",
       question: "'सिंहभयम्' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["द्वितीया", "पञ्चमी", "चतुर्थी", "सप्तमी"],
       correctIndex: 1,
       explanation: "सिंहात् भयम् = सिंहभयम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-032",
       question: "'पुस्तकालयः' इत्यस्य विग्रहः कः?",
       options: [
@@ -273,7 +273,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "पुस्तकों का स्थान होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-033",
       question: "'रोगमुक्तः' इत्यस्य विग्रहः कः?",
       options: [
@@ -285,7 +285,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "रोग से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-034",
       question: "'क्रीडाक्षेत्रम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -297,14 +297,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "खेलने के लिए क्षेत्र होने के कारण चतुर्थी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-035",
       question: "'अश्वारूढः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["षष्ठी", "द्वितीया", "चतुर्थी", "पञ्चमी"],
       correctIndex: 1,
       explanation: "अश्वम् आरूढः = अश्वारूढः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-036",
       question: "'गृहस्थितः' इत्यस्य विग्रहः कः?",
       options: [
@@ -316,105 +316,105 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "घर में स्थित होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-037",
       question: "'द्वितीयातत्पुरुषस्य' उदाहरणं किम्?",
       options: ["नगरगतः", "राजपुत्रः", "हस्तलिखितम्", "वनवासः"],
       correctIndex: 0,
       explanation: "नगरं गतः = नगरगतः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-038",
       question: "तृतीयातत्पुरुषस्य उदाहरणं किम्?",
       options: ["देवालयः", "गृहगतः", "जलमग्नः", "श्रमसाध्यः"],
       correctIndex: 3,
       explanation: "श्रमेण साध्यः = श्रमसाध्यः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-039",
       question: "चतुर्थीतत्पुरुषस्य उदाहरणं किम्?",
       options: ["राजभवनम्", "गोशाला", "भयमुक्तः", "वनस्थितः"],
       correctIndex: 1,
       explanation: "गोभ्यः शाला = गोशाला।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-040",
       question: "पञ्चमीतत्पुरुषस्य उदाहरणं किम्?",
       options: ["हस्तनिर्मितम्", "ग्रामगतः", "बन्धनमुक्तः", "गृहवासः"],
       correctIndex: 2,
       explanation: "बन्धनात् मुक्तः = बन्धनमुक्तः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-041",
       question: "षष्ठीतत्पुरुषस्य उदाहरणं किम्?",
       options: ["सूर्यप्रकाशः", "जलमग्नः", "रोगमुक्तः", "हस्तलिखितम्"],
       correctIndex: 0,
       explanation: "सूर्यस्य प्रकाशः = सूर्यप्रकाशः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-042",
       question: "सप्तमीतत्पुरुषस्य उदाहरणं किम्?",
       options: ["राजसेवकः", "भयभीतः", "ग्रामगतः", "शरणागतः"],
       correctIndex: 3,
       explanation: "शरणे आगतः इस विग्रह में सप्तमी तत्पुरुष माना जाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-043",
       question: "'ग्रामं गतः' इत्यस्य समस्तपदं किम्?",
       options: ["ग्रामवासः", "ग्रामगतः", "ग्रामस्थितः", "ग्रामजनः"],
       correctIndex: 1,
       explanation: "द्वितीया विभक्ति का लोप होकर ग्रामगतः बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-044",
       question: "'शस्त्रेण हतः' इत्यस्य समस्तपदं किम्?",
       options: ["शस्त्रधारी", "शस्त्रगतः", "शस्त्रहतः", "शस्त्रहीनः"],
       correctIndex: 2,
       explanation: "यह तृतीया तत्पुरुष समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-045",
       question: "'बालकेभ्यः भोजनम्' इत्यस्य समस्तपदं किम्?",
       options: ["बालकभोजनम्", "बालकालयः", "बालकगतः", "बालकप्रियः"],
       correctIndex: 0,
       explanation: "बालकों के लिए भोजन होने के कारण चतुर्थी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-046",
       question: "'दुःखात् मुक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["दुःखयुक्तः", "दुःखपीडितः", "दुःखाकुलः", "दुःखमुक्तः"],
       correctIndex: 3,
       explanation: "दुःख से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-047",
       question: "'रामस्य अनुजः' इत्यस्य समस्तपदं किम्?",
       options: ["रामपुत्रः", "रामानुजः", "रामभक्तः", "रामसेवकः"],
       correctIndex: 1,
       explanation: "राम का छोटा भाई होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-048",
       question: "'वने स्थितः' इत्यस्य समस्तपदं किम्?",
       options: ["वनगतः", "वनरक्षकः", "वनस्थितः", "वनपालः"],
       correctIndex: 2,
       explanation: "वन में स्थित होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-049",
       question: "'राजभवनम्' इत्यस्य विग्रहः कः?",
       options: ["राज्ञः भवनम्", "राज्ञा भवनम्", "राज्ञे भवनम्", "राजनि भवनम्"],
       correctIndex: 0,
       explanation: "राजा का भवन होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-050",
       question: "'अग्निदग्धः' इत्यस्य विग्रहः कः?",
       options: ["अग्नेः दग्धः", "अग्नये दग्धः", "अग्नौ दग्धः", "अग्निना दग्धः"],
       correctIndex: 3,
       explanation: "अग्नि से जला हुआ होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-051",
       question: "'विद्यालयः' इत्यस्य विग्रहः कः?",
       options: [
@@ -426,14 +426,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "विद्या का आलय होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-052",
       question: "'देशसेवा' इत्यस्य विग्रहः कः?",
       options: ["देशेन सेवा", "देशात् सेवा", "देशस्य सेवा", "देशे सेवा"],
       correctIndex: 2,
       explanation: "देश की सेवा होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-053",
       question: "'शोकपीडितः' इत्यस्य विग्रहः कः?",
       options: [
@@ -445,21 +445,21 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "शोक से पीड़ित होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-054",
       question: "'विद्यानिपुणः' इत्यत्र कः तत्पुरुषः अस्ति?",
       options: ["द्वितीया", "पञ्चमी", "चतुर्थी", "सप्तमी"],
       correctIndex: 3,
       explanation: "विद्यायां निपुणः = विद्यानिपुणः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-055",
       question: "'पथभ्रष्टः' इत्यस्य विग्रहः कः?",
       options: ["पथा भ्रष्टः", "पथः भ्रष्टः", "पथि भ्रष्टः", "पन्थानं भ्रष्टः"],
       correctIndex: 1,
       explanation: "मार्ग से भटका हुआ होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-056",
       question: "'कृष्णभक्तः' इत्यस्य विग्रहः कः?",
       options: [
@@ -471,287 +471,287 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "कृष्ण का भक्त होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-057",
       question: "'शिलया निर्मितम्' इत्यस्य समस्तपदं किम्?",
       options: ["शिलानिर्मितम्", "शिलास्थितम्", "शिलागतम्", "शिलामुक्तम्"],
       correctIndex: 0,
       explanation: "पत्थर से निर्मित होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-058",
       question: "'समुद्रं गतः' इत्यस्य समस्तपदं किम्?",
       options: ["समुद्रजलम्", "समुद्रवासः", "समुद्रतटः", "समुद्रगतः"],
       correctIndex: 3,
       explanation: "समुद्र को गया होने के कारण द्वितीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-059",
       question: "'देवाय बलिः' इत्यस्य समस्तपदं किम्?",
       options: ["देवालयः", "देवबलिः", "देवदूतः", "देवपूजा"],
       correctIndex: 1,
       explanation: "देवता के लिए बलि होने के कारण चतुर्थी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-060",
       question: "'पापात् मुक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["पापयुक्तः", "पापपीडितः", "पापमुक्तः", "पापकर्ता"],
       correctIndex: 2,
       explanation: "पाप से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-061",
       question: "'वृक्षस्य शाखा' इत्यस्य समस्तपदं किम्?",
       options: ["वृक्षशाखा", "वृक्षमूलम्", "वृक्षफलम्", "वृक्षपत्रम्"],
       correctIndex: 0,
       explanation: "वृक्ष की शाखा होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-062",
       question: "'आकाशे स्थितः' इत्यस्य समस्तपदं किम्?",
       options: ["आकाशगतः", "आकाशमार्गः", "आकाशदीपः", "आकाशस्थितः"],
       correctIndex: 3,
       explanation: "आकाश में स्थित होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-063",
       question: "'दण्डेन ताडितः' इत्यस्य समस्तपदं किम्?",
       options: ["दण्डधारी", "दण्डताडितः", "दण्डमुक्तः", "दण्डदाता"],
       correctIndex: 1,
       explanation: "दण्ड से मारा गया होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-064",
       question: "'पर्वतस्य शिखरम्' इत्यस्य समस्तपदं किम्?",
       options: ["पर्वतमार्गः", "पर्वतवासः", "पर्वतशिखरम्", "पर्वतगतः"],
       correctIndex: 2,
       explanation: "पर्वत का शिखर होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-065",
       question: "'नगरे वासः' इत्यस्य समस्तपदं किम्?",
       options: ["नगरवासः", "नगरगतः", "नगरपालः", "नगरमार्गः"],
       correctIndex: 0,
       explanation: "नगर में निवास होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-066",
       question: "'मोहात् मुक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["मोहयुक्तः", "मोहपीडितः", "मोहग्रस्तः", "मोहमुक्तः"],
       correctIndex: 3,
       explanation: "मोह से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-067",
       question: "'अन्नेन तृप्तः' इत्यस्य समस्तपदं किम्?",
       options: ["अन्नदाता", "अन्नतृप्तः", "अन्नहीनः", "अन्नपूर्णः"],
       correctIndex: 1,
       explanation: "अन्न से तृप्त होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-068",
       question: "'पुष्पाणां माला' इत्यस्य समस्तपदं किम्?",
       options: ["पुष्पवाटिका", "पुष्पपत्रम्", "पुष्पमाला", "पुष्पगुच्छः"],
       correctIndex: 2,
       explanation: "फूलों की माला होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-069",
       question: "'सभायां उपस्थितः' इत्यस्य समस्तपदं किम्?",
       options: ["सभोपस्थितः", "सभाध्यक्षः", "सभासदः", "सभाभवनम्"],
       correctIndex: 0,
       explanation: "सभा में उपस्थित होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-070",
       question: "'दोषात् मुक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["दोषयुक्तः", "दोषपूर्णः", "दोषग्रस्तः", "दोषमुक्तः"],
       correctIndex: 3,
       explanation: "दोष से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-071",
       question: "'पित्रा रक्षितः' इत्यस्य समस्तपदं किम्?",
       options: ["पितृभक्तः", "पितृरक्षितः", "पितृसेवकः", "पितृहीनः"],
       correctIndex: 1,
       explanation: "पिता द्वारा रक्षित होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-072",
       question: "'नद्याः तटः' इत्यस्य समस्तपदं किम्?",
       options: ["नदीजलम्", "नदीप्रवाहः", "नदीतटः", "नदीमार्गः"],
       correctIndex: 2,
       explanation: "नदी का तट होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-073",
       question: "'धर्मे रतः' इत्यस्य समस्तपदं किम्?",
       options: ["धर्मरतः", "धर्मग्रन्थः", "धर्मपालः", "धर्महीनः"],
       correctIndex: 0,
       explanation: "धर्म में रत होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-074",
       question: "'स्वर्गं गतः' इत्यस्य समस्तपदं किम्?",
       options: ["स्वर्गवासः", "स्वर्गलोकः", "स्वर्गसुखम्", "स्वर्गगतः"],
       correctIndex: 3,
       explanation: "स्वर्ग को गया होने के कारण द्वितीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-075",
       question: "'सुखेन प्राप्तः' इत्यस्य समस्तपदं किम्?",
       options: ["सुखयुक्तः", "सुखप्राप्तः", "सुखमुक्तः", "सुखदाता"],
       correctIndex: 1,
       explanation: "आसानी से प्राप्त होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-076",
       question: "'चन्द्रस्य किरणः' इत्यस्य समस्तपदं किम्?",
       options: ["चन्द्रलोकः", "चन्द्रप्रकाशः", "चन्द्रकिरणः", "चन्द्रमुखम्"],
       correctIndex: 2,
       explanation: "चन्द्रमा की किरण होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-077",
       question: "'शयने स्थितः' इत्यस्य समस्तपदं किम्?",
       options: ["शयनस्थितः", "शयनगतः", "शयनकक्षः", "शयनमुक्तः"],
       correctIndex: 0,
       explanation: "शयन में स्थित होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-078",
       question: "'अपराधात् मुक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["अपराधकर्ता", "अपराधयुक्तः", "अपराधग्रस्तः", "अपराधमुक्तः"],
       correctIndex: 3,
       explanation: "अपराध से मुक्त होने के कारण पञ्चमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-079",
       question: "'जलेन सिक्तः' इत्यस्य समस्तपदं किम्?",
       options: ["जलमग्नः", "जलसिक्तः", "जलस्थितः", "जलगतः"],
       correctIndex: 1,
       explanation: "जल से सींचा गया होने के कारण तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-080",
       question: "'गुरोः उपदेशः' इत्यस्य समस्तपदं किम्?",
       options: ["गुरुपुत्रः", "गुरुभक्तिः", "गुरूपदेशः", "गुरुदक्षिणा"],
       correctIndex: 2,
       explanation: "गुरु का उपदेश होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-081",
       question: "'विद्यायां रतः' इत्यस्य समस्तपदं किम्?",
       options: ["विद्यारतः", "विद्याहीनः", "विद्यादाता", "विद्याधनम्"],
       correctIndex: 0,
       explanation: "विद्या में रत होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-082",
       question: "'शत्रोः भयम्' इत्यस्य पञ्चमीतत्पुरुषविग्रहः कः?",
       options: ["शत्रुणा भयम्", "शत्रवे भयम्", "शत्रौ भयम्", "शत्रोः भयम्"],
       correctIndex: 3,
       explanation: "शत्रोः का प्रयोग पञ्चमी एकवचन में भी होता है। शत्रु से भय इसका अर्थ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-083",
       question: "'मित्रस्य गृहम्' इत्यस्य समस्तपदं किम्?",
       options: ["मित्रजनः", "मित्रगृहम्", "मित्रसेवा", "मित्रभावः"],
       correctIndex: 1,
       explanation: "मित्र का घर होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-084",
       question: "'लेखन्याः साहाय्येन लिखितम्' इत्यर्थे समस्तपदं किम्?",
       options: ["हस्तगतः", "लेखनकार्यः", "लेखनीलिखितम्", "लेखनीमुक्तम्"],
       correctIndex: 2,
       explanation: "लेखन्या लिखितम् के अर्थ में तृतीया तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-085",
       question: "'सभायाः अध्यक्षः' इत्यस्य समस्तपदं किम्?",
       options: ["सभाध्यक्षः", "सभासदः", "सभागृहम्", "सभास्थितः"],
       correctIndex: 0,
       explanation: "सभा का अध्यक्ष होने के कारण षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-086",
       question: "'युद्धे कुशलः' इत्यस्य समस्तपदं किम्?",
       options: ["युद्धगतः", "युद्धक्षेत्रम्", "युद्धमुक्तः", "युद्धकुशलः"],
       correctIndex: 3,
       explanation: "युद्ध में कुशल होने के कारण सप्तमी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-087",
       question: "'नञ्तत्पुरुषस्य' उदाहरणं किम्?",
       options: ["राजपुत्रः", "अधर्मः", "वनवासः", "ग्रामगतः"],
       correctIndex: 1,
       explanation: "न धर्मः = अधर्मः। निषेध के अर्थ में नञ् तत्पुरुष होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-088",
       question: "'असत्यम्' इत्यस्य विग्रहः कः?",
       options: ["सत्येन सहितम्", "सत्यस्य अभावः", "न सत्यम्", "सत्याय"],
       correctIndex: 2,
       explanation: "सत्य नहीं होने के कारण नञ् तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-089",
       question: "'अज्ञानम्' इत्यस्य विग्रहः कः?",
       options: ["न ज्ञानम्", "ज्ञानस्य ज्ञानम्", "ज्ञानेन युक्तम्", "ज्ञानाय"],
       correctIndex: 0,
       explanation: "ज्ञान के निषेध से नञ् तत्पुरुष बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-090",
       question: "'न न्यायः' इत्यस्य समस्तपदं किम्?",
       options: ["सुन्यायः", "न्यायालयः", "न्यायाधीशः", "अन्यायः"],
       correctIndex: 3,
       explanation: "न्याय के निषेध से अन्यायः बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-091",
       question: "'अनर्थः' इत्यस्य विग्रहः कः?",
       options: ["अर्थस्य अर्थः", "न अर्थः", "अर्थेन युक्तः", "अर्थाय"],
       correctIndex: 1,
       explanation: "अर्थ का निषेध होने के कारण नञ् तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-092",
       question: "'अनुचितम्' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "द्विगुः", "नञ्तत्पुरुषः", "अव्ययीभावः"],
       correctIndex: 2,
       explanation: "न उचितम् = अनुचितम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-093",
       question: "'न शुद्धम्' इत्यस्य समस्तपदं किम्?",
       options: ["अशुद्धम्", "सुशुद्धम्", "शुद्धजलम्", "शुद्धवस्त्रम्"],
       correctIndex: 0,
       explanation: "शुद्ध के निषेध से अशुद्धम् बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-094",
       question: "'अशुभम्' इत्यस्य विग्रहः कः?",
       options: ["शुभेन युक्तम्", "शुभस्य शुभम्", "शुभाय", "न शुभम्"],
       correctIndex: 3,
       explanation: "शुभ नहीं होने के कारण नञ् तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-095",
       question: "'न आवश्यकम्' इत्यस्य समस्तपदं किम्?",
       options: ["अत्यावश्यकम्", "अनावश्यकम्", "आवश्यकता", "आवश्यककार्यम्"],
       correctIndex: 1,
       explanation: "आवश्यकता के निषेध से अनावश्यकम् बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-096",
       question: "'अशक्यम्' इत्यस्य विग्रहः कः?",
       options: ["शक्येन युक्तम्", "शक्यस्य शक्यम्", "न शक्यम्", "शक्याय"],
       correctIndex: 2,
       explanation: "शक्य नहीं होने के कारण नञ् तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-097",
       question: "विभक्तितत्पुरुषस्य मुख्याः भेदाः कति सन्ति?",
       options: ["षट्", "द्वौ", "त्रयः", "चत्वारः"],
@@ -759,35 +759,35 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "द्वितीया से सप्तमी तक विभक्ति के आधार पर छह प्रमुख भेद होते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-098",
       question: "द्वितीयातत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["प्रथमायाः", "तृतीयायाः", "षष्ठ्याः", "द्वितीयायाः"],
       correctIndex: 3,
       explanation: "सामान्य द्वितीया तत्पुरुष में पूर्वपद की द्वितीया विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-099",
       question: "तृतीयातत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["द्वितीयायाः", "तृतीयायाः", "चतुर्थ्याः", "सप्तम्याः"],
       correctIndex: 1,
       explanation: "सामान्य तृतीया तत्पुरुष में पूर्वपद की तृतीया विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-100",
       question: "चतुर्थीतत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["षष्ठ्याः", "पञ्चम्याः", "चतुर्थ्याः", "प्रथमायाः"],
       correctIndex: 2,
       explanation: "सामान्य चतुर्थी तत्पुरुष में पूर्वपद की चतुर्थी विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-101",
       question: "पञ्चमीतत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["पञ्चम्याः", "द्वितीयायाः", "तृतीयायाः", "षष्ठ्याः"],
       correctIndex: 0,
       explanation: "सामान्य पञ्चमी तत्पुरुष में पूर्वपद की पञ्चमी विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-102",
       question: "षष्ठीतत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["प्रथमायाः", "द्वितीयायाः", "सप्तम्याः", "षष्ठ्याः"],
@@ -795,14 +795,14 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "सामान्य षष्ठी तत्पुरुष में पूर्वपद की षष्ठी विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-103",
       question: "सप्तमीतत्पुरुषे कस्याः विभक्तेः लोपः भवति?",
       options: ["तृतीयायाः", "सप्तम्याः", "पञ्चम्याः", "चतुर्थ्याः"],
       correctIndex: 1,
       explanation: "सामान्य सप्तमी तत्पुरुष में पूर्वपद की सप्तमी विभक्ति का लोप होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-104",
       question: "'हस्तलिखितम्' तथा 'बाणहतः' इत्यनयोः समानः समासभेदः कः?",
       options: [
@@ -814,7 +814,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "हस्तेन लिखितम् तथा बाणेन हतः दोनों में तृतीया विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-105",
       question: "'राजपुत्रः' तथा 'गङ्गाजलम्' इत्यनयोः समानः समासभेदः कः?",
       options: [
@@ -827,7 +827,7 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "राज्ञः पुत्रः तथा गङ्गायाः जलम् दोनों में षष्ठी विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-106",
       question: "'वनवासः' तथा 'जलमग्नः' इत्यनयोः समानः समासभेदः कः?",
       options: [
@@ -839,7 +839,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "वने वासः तथा जले मग्नः दोनों में सप्तमी विभक्ति है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-107",
       question: "कर्मधारयसमासे कयोः सम्बन्धः भवति?",
       options: [
@@ -852,21 +852,21 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "कर्मधारय समास में सामान्यतः विशेषण और विशेष्य का संबंध होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-108",
       question: "कर्मधारयसमासे कस्य पदस्य प्राधान्यं भवति?",
       options: ["पूर्वपदस्य", "उत्तरपदस्य", "अन्यपदस्य", "उभयपदस्य"],
       correctIndex: 1,
       explanation: "कर्मधारय समास में उत्तरपद प्रधान होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-109",
       question: "'नीलकमलम्' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "द्विगुः", "कर्मधारयः", "अव्ययीभावः"],
       correctIndex: 2,
       explanation: "नीलं कमलम् = नीलकमलम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-110",
       question: "'महापुरुषः' इत्यस्य विग्रहः कः?",
       options: [
@@ -878,7 +878,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "महान् विशेषण और पुरुषः विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-111",
       question: "'श्वेतवस्त्रम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -890,14 +890,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "सफेद वस्त्र के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-112",
       question: "'कृष्णसर्पः' इत्यत्र कः समासः अस्ति?",
       options: ["द्विगुः", "कर्मधारयः", "द्वन्द्वः", "अव्ययीभावः"],
       correctIndex: 1,
       explanation: "कृष्णः सर्पः = कृष्णसर्पः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-113",
       question: "'रक्तपुष्पम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -909,14 +909,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "लाल फूल होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-114",
       question: "'महानदी' इत्यस्य विग्रहः कः?",
       options: ["महतः नदी", "नद्याः महत्त्वम्", "महत्या नदी", "महती नदी"],
       correctIndex: 3,
       explanation: "महती विशेषण और नदी विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-115",
       question: "'सुन्दरबालकः' इत्यस्य विग्रहः कः?",
       options: [
@@ -928,21 +928,21 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "सुन्दर बालक के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-116",
       question: "'मधुरवाणी' इत्यत्र कः समासः अस्ति?",
       options: ["बहुव्रीहिः", "कर्मधारयः", "द्वन्द्वः", "द्विगुः"],
       correctIndex: 1,
       explanation: "मधुरा वाणी = मधुरवाणी।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-117",
       question: "'शुद्धजलम्' इत्यस्य विग्रहः कः?",
       options: ["शुद्धस्य जलम्", "शुद्धेन जलम्", "शुद्धं जलम्", "शुद्धाय जलम्"],
       correctIndex: 2,
       explanation: "शुद्ध विशेषण और जलम् विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-118",
       question: "'विशालभवनम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -954,7 +954,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "विशाल भवन के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-119",
       question: "'दीर्घमार्गः' इत्यस्य विग्रहः कः?",
       options: [
@@ -966,21 +966,21 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "लम्बा मार्ग होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-120",
       question: "'लघुकथा' इत्यस्य विग्रहः कः?",
       options: ["लघोः कथा", "लघ्वी कथा", "लघुना कथा", "लघवे कथा"],
       correctIndex: 1,
       explanation: "छोटी कथा के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-121",
       question: "'पीतवस्त्रम्' इत्यत्र कः समासः अस्ति?",
       options: ["द्विगुः", "द्वन्द्वः", "कर्मधारयः", "अव्ययीभावः"],
       correctIndex: 2,
       explanation: "पीतं वस्त्रम् = पीतवस्त्रम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-122",
       question: "'उच्चपर्वतः' इत्यस्य विग्रहः कः?",
       options: [
@@ -992,7 +992,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "ऊँचा पर्वत होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-123",
       question: "'प्राचीनमन्दिरम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1004,7 +1004,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "प्राचीन विशेषण और मन्दिरम् विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-124",
       question: "'नवीनपुस्तकम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1016,14 +1016,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "नई पुस्तक के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-125",
       question: "'कठोरवचनम्' इत्यस्य विग्रहः कः?",
       options: ["कठोरस्य वचनम्", "कठोरेण वचनम्", "कठोरं वचनम्", "कठोराय वचनम्"],
       correctIndex: 2,
       explanation: "कठोर वचन में विशेषण-विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-126",
       question: "'कोमलहृदयम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1035,63 +1035,63 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "कोमल हृदय के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-127",
       question: "'महान् राजा' इत्यस्य समस्तपदं किम्?",
       options: ["महाराजः", "राजपुत्रः", "राजसेवकः", "राजभवनम्"],
       correctIndex: 0,
       explanation: "महान् राजा = महाराजः।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-128",
       question: "'नीलं गगनम्' इत्यस्य समस्तपदं किम्?",
       options: ["गगनमार्गः", "नीलगगनम्", "गगनस्थितम्", "गगनतलम्"],
       correctIndex: 1,
       explanation: "नीला आकाश होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-129",
       question: "'मधुरं फलम्' इत्यस्य समस्तपदं किम्?",
       options: ["फलरसः", "फलवृक्षः", "मधुरफलम्", "फलमाला"],
       correctIndex: 2,
       explanation: "मधुर विशेषण और फलम् विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-130",
       question: "'विशालः वृक्षः' इत्यस्य समस्तपदं किम्?",
       options: ["वृक्षशाखा", "वृक्षफलम्", "वृक्षमूलम्", "विशालवृक्षः"],
       correctIndex: 3,
       explanation: "विशाल वृक्ष के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-131",
       question: "'शीतलं जलम्' इत्यस्य समस्तपदं किम्?",
       options: ["शीतलजलम्", "जलपात्रम्", "जलाशयः", "जलधारा"],
       correctIndex: 0,
       explanation: "ठंडा जल होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-132",
       question: "'उष्णं दुग्धम्' इत्यस्य समस्तपदं किम्?",
       options: ["दुग्धपात्रम्", "उष्णदुग्धम्", "दुग्धपानम्", "दुग्धशाला"],
       correctIndex: 1,
       explanation: "गर्म दूध के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-133",
       question: "'सुन्दरी लता' इत्यस्य समस्तपदं किम्?",
       options: ["लतापत्रम्", "लतापुष्पम्", "सुन्दरलता", "लतागृहम्"],
       correctIndex: 2,
       explanation: "सुन्दर लता में विशेषण-विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-134",
       question: "'महत् कार्यम्' इत्यस्य समस्तपदं किम्?",
       options: ["कार्यक्षेत्रम्", "कार्यकर्ता", "कार्यफलम्", "महाकार्यम्"],
       correctIndex: 3,
       explanation: "महान कार्य के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-135",
       question: "'पवित्रं स्थानम्' इत्यस्य समस्तपदं किम्?",
       options: [
@@ -1103,112 +1103,112 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "पवित्र स्थान होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-136",
       question: "'शुभं कार्यम्' इत्यस्य समस्तपदं किम्?",
       options: ["कार्यसिद्धिः", "शुभकार्यम्", "कार्यकुशलः", "कार्यभारः"],
       correctIndex: 1,
       explanation: "शुभ विशेषण और कार्यम् विशेष्य है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-137",
       question: "'कृष्णः मेघः' इत्यस्य समस्तपदं किम्?",
       options: ["मेघजलम्", "मेघगर्जनम्", "कृष्णमेघः", "मेघमाला"],
       correctIndex: 2,
       explanation: "काला बादल होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-138",
       question: "'श्वेता गौः' इत्यस्य समस्तपदं किम्?",
       options: ["गोशाला", "गोपालः", "गोसेवा", "श्वेतगौः"],
       correctIndex: 3,
       explanation: "सफेद गाय के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-139",
       question: "'महत् वनम्' इत्यस्य समस्तपदं किम्?",
       options: ["महावनम्", "वनवासः", "वनपालः", "वनमार्गः"],
       correctIndex: 0,
       explanation: "बड़ा वन होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-140",
       question: "'दीर्घा रात्रिः' इत्यस्य समस्तपदं किम्?",
       options: ["रात्रिभोजनम्", "दीर्घरात्रिः", "रात्रिकालः", "रात्रिवासः"],
       correctIndex: 1,
       explanation: "लम्बी रात्रि के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-141",
       question: "'उत्तमः छात्रः' इत्यस्य समस्तपदं किम्?",
       options: ["छात्रावासः", "छात्रसमूहः", "उत्तमच्छात्रः", "छात्रजीवनम्"],
       correctIndex: 2,
       explanation: "उत्तम छात्र के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-142",
       question: "'विशाला सभा' इत्यस्य समस्तपदं किम्?",
       options: ["सभाध्यक्षः", "सभागृहम्", "सभासदः", "विशालसभा"],
       correctIndex: 3,
       explanation: "विशाल सभा में विशेषण-विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-143",
       question: "'महती आशा' इत्यस्य समस्तपदं किम्?",
       options: ["महाशा", "आशाभङ्गः", "आशाहीनः", "आशायुक्तः"],
       correctIndex: 0,
       explanation: "महती आशा का समस्त पद महाशा है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-144",
       question: "'पक्वं फलम्' इत्यस्य समस्तपदं किम्?",
       options: ["फलाहारः", "पक्वफलम्", "फलरसः", "फलविक्रयः"],
       correctIndex: 1,
       explanation: "पका हुआ फल होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-145",
       question: "'शुष्कं पत्रम्' इत्यस्य समस्तपदं किम्?",
       options: ["पत्रलेखनम्", "पत्रपेटिका", "शुष्कपत्रम्", "पत्रवाहकः"],
       correctIndex: 2,
       explanation: "सूखा पत्ता होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-146",
       question: "'हरितं तृणम्' इत्यस्य समस्तपदं किम्?",
       options: ["तृणक्षेत्रम्", "तृणसमूहः", "तृणमूलम्", "हरिततृणम्"],
       correctIndex: 3,
       explanation: "हरी घास के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-147",
       question: "'महात्मा' इत्यस्य कर्मधारयविग्रहः कः?",
       options: ["महान् आत्मा", "आत्मनः पुत्रः", "आत्मना कृतम्", "आत्मने हितम्"],
       correctIndex: 0,
       explanation: "महान् आत्मा के अर्थ में कर्मधारय समास है। संदर्भ के अनुसार बहुव्रीहि विग्रह भी संभव है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-148",
       question: "'महर्षिः' इत्यस्य विग्रहः कः?",
       options: ["ऋषेः पुत्रः", "महान् ऋषिः", "ऋषिणा कृतम्", "ऋषये दानम्"],
       correctIndex: 1,
       explanation: "महान ऋषि के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-149",
       question: "'महादेवः' इत्यस्य कर्मधारयविग्रहः कः?",
       options: ["देवस्य पुत्रः", "देवेन रक्षितः", "महान् देवः", "देवाय दानम्"],
       correctIndex: 2,
       explanation: "महान देव के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-150",
       question: "'महाकविः' इत्यस्य विग्रहः कः?",
       options: ["कवेः पुत्रः", "कविना लिखितम्", "कवये पुरस्कारः", "महान् कविः"],
       correctIndex: 3,
       explanation: "महान कवि होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-151",
       question: "'महाग्रन्थः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1220,14 +1220,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "महान ग्रन्थ के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-152",
       question: "'महासागरः' इत्यस्य विग्रहः कः?",
       options: ["सागरस्य जलम्", "महान् सागरः", "सागरे स्थितः", "सागरं गतः"],
       correctIndex: 1,
       explanation: "विशाल सागर के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-153",
       question: "'महायुद्धम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1239,7 +1239,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "बड़े युद्ध के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-154",
       question: "'महाविद्यालयः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1251,14 +1251,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "महान विद्यालय के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-155",
       question: "'महानगरम्' इत्यस्य विग्रहः कः?",
       options: ["महत् नगरम्", "नगरस्य मार्गः", "नगरे वासः", "नगरं गतः"],
       correctIndex: 0,
       explanation: "बड़े नगर के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-156",
       question: "'महापर्वतः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1270,7 +1270,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "महान पर्वत में विशेषण-विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-157",
       question: "'मुखचन्द्रः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1283,7 +1283,7 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "मुख पर चन्द्र का रूपक आरोपित होने के कारण रूपक कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-158",
       question: "'चरणकमलम्' इत्यस्य रूपकविग्रहः कः?",
       options: ["चरणस्य कमलम्", "चरणे कमलम्", "चरणेन कमलम्", "चरणमेव कमलम्"],
@@ -1291,14 +1291,14 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "चरण को कमल के रूप में प्रस्तुत करने से रूपक कर्मधारय बनता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-159",
       question: "'करकमलम्' इत्यस्य रूपकविग्रहः कः?",
       options: ["कर एव कमलम्", "करस्य कमलम्", "करे कमलम्", "करेण कमलम्"],
       correctIndex: 0,
       explanation: "हाथ को कमल के रूप में प्रस्तुत किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-160",
       question: "'ज्ञानदीपः' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1310,7 +1310,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "ज्ञान पर दीपक का रूपक आरोपित किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-161",
       question: "'विद्याधनम्' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1322,7 +1322,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "विद्या को ही धन माना गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-162",
       question: "'क्रोधाग्निः' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1334,7 +1334,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "क्रोध को अग्नि के रूप में प्रस्तुत किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-163",
       question: "'संसारसागरः' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1346,7 +1346,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "संसार पर सागर का रूपक आरोपित किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-164",
       question: "'भक्तिरसः' इत्यस्य रूपकविग्रहः कः?",
       options: ["भक्तेः रसः", "भक्तिरेव रसः", "भक्त्या रसः", "भक्तौ रसः"],
@@ -1354,7 +1354,7 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "भक्ति को रस के रूप में प्रस्तुत करने पर रूपक कर्मधारय होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-165",
       question: "'वचनामृतम्' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1366,7 +1366,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "वचन को अमृत के समान मूल्यवान मानकर रूपक बनाया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-166",
       question: "'जीवनसङ्ग्रामः' इत्यस्य रूपकविग्रहः कः?",
       options: [
@@ -1378,7 +1378,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "जीवन को संघर्ष के रूप में प्रस्तुत किया गया है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-167",
       question: "'चन्द्रमुखम्' इत्यस्य उपमाविग्रहः कः?",
       options: [
@@ -1390,14 +1390,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "चन्द्रमा के समान मुख के अर्थ में उपमान कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-168",
       question: "'कमलनयनम्' इत्यस्य उपमाविग्रहः कः?",
       options: ["कमलस्य नयनम्", "कमलमिव नयनम्", "कमले नयनम्", "कमलेन नयनम्"],
       correctIndex: 1,
       explanation: "कमल के समान नेत्र के अर्थ में कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-169",
       question: "'वज्रकठोरः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1409,7 +1409,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "वज्र के समान कठोर होने के कारण उपमान कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-170",
       question: "'कुसुमकोमलः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1421,21 +1421,21 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "फूल के समान कोमल होने के कारण उपमान कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-171",
       question: "'घनश्यामः' इत्यस्य विग्रहः कः?",
       options: ["घन इव श्यामः", "घनस्य श्यामः", "घने श्यामः", "घनेन श्यामः"],
       correctIndex: 0,
       explanation: "बादल के समान श्याम होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-172",
       question: "'हिमशीतलः' इत्यस्य विग्रहः कः?",
       options: ["हिमस्य शीतलः", "हिममिव शीतलः", "हिमे शीतलः", "हिमाय शीतलः"],
       correctIndex: 1,
       explanation: "बर्फ के समान शीतल होने के कारण उपमान कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-173",
       question: "'काककृष्णः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1447,7 +1447,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "कौए के समान काला होने के कारण उपमान कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-174",
       question: "'कज्जलश्यामः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1459,7 +1459,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "काजल के समान श्याम होने के कारण कर्मधारय समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-175",
       question: "'पुरुषसिंहः' इत्यस्य उपमाविग्रहः कः?",
       options: [
@@ -1472,70 +1472,70 @@ class Class10SanskritGrammarCh02 {
       explanation:
           "सिंह के समान श्रेष्ठ या वीर पुरुष के अर्थ में उपमित कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-176",
       question: "'मुखकमलम्' इत्यस्य उपमाविग्रहः कः?",
       options: ["मुखस्य कमलम्", "मुखं कमलमिव", "मुखे कमलम्", "मुखेन कमलम्"],
       correctIndex: 1,
       explanation: "कमल के समान मुख के अर्थ में उपमित कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-177",
       question: "कर्मधारयसमासस्य उदाहरणं किम्?",
       options: ["राजपुत्रः", "मातापितरौ", "नीलोत्पलम्", "प्रतिदिनम्"],
       correctIndex: 2,
       explanation: "नीलम् उत्पलम् = नीलोत्पलम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-178",
       question: "अधोलिखितेषु कः कर्मधारयसमासः नास्ति?",
       options: ["महापुरुषः", "श्वेतवस्त्रम्", "मधुरफलम्", "राजपुत्रः"],
       correctIndex: 3,
       explanation: "राज्ञः पुत्रः = राजपुत्रः। यह षष्ठी तत्पुरुष है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-179",
       question: "'नीलकमलम्' इत्यत्र विशेषणं किम्?",
       options: ["नीलम्", "कमलम्", "जलम्", "पुष्पम्"],
       correctIndex: 0,
       explanation: "नीलम् कमल के रंग की विशेषता बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-180",
       question: "'मधुरवाणी' इत्यत्र विशेष्यं किम्?",
       options: ["मधुरा", "वाणी", "मधु", "वचनम्"],
       correctIndex: 1,
       explanation: "वाणी की विशेषता मधुरा शब्द द्वारा बताई गई है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-181",
       question: "'महापुरुषः' इत्यत्र विशेषणं किम्?",
       options: ["पुरुषः", "महत्त्वम्", "महान्", "जनः"],
       correctIndex: 2,
       explanation: "महान् शब्द पुरुष की विशेषता बताता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-182",
       question: "'श्वेतवस्त्रम्' इत्यत्र विशेष्यं किम्?",
       options: ["श्वेतम्", "वर्णः", "शुक्लम्", "वस्त्रम्"],
       correctIndex: 3,
       explanation: "वस्त्रम् विशेष्य और श्वेतम् विशेषण है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-183",
       question: "'उपमानकर्मधारयस्य' उदाहरणं किम्?",
       options: ["वज्रकठोरः", "राजभवनम्", "त्रिभुवनम्", "यथाशक्ति"],
       correctIndex: 0,
       explanation: "वज्रमिव कठोरः में उपमा का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-184",
       question: "'रूपककर्मधारयस्य' उदाहरणं किम्?",
       options: ["ग्रामगतः", "ज्ञानदीपः", "मातापितरौ", "पञ्चवटी"],
       correctIndex: 1,
       explanation: "ज्ञानमेव दीपः के अर्थ में रूपक कर्मधारय है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-185",
       question: "कर्मधारयसमासः कस्य समासस्य भेदः अस्ति?",
       options: [
@@ -1547,35 +1547,35 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "संस्कृत व्याकरण में कर्मधारय को तत्पुरुष समास का एक भेद माना जाता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-186",
       question: "'महानदी' तथा 'महाकविः' इत्यनयोः समानः समासः कः?",
       options: ["द्विगुः", "द्वन्द्वः", "अव्ययीभावः", "कर्मधारयः"],
       correctIndex: 3,
       explanation: "दोनों में विशेषण और विशेष्य का संबंध है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-187",
       question: "द्विगुसमासे पूर्वपदं कीदृशं भवति?",
       options: ["संख्यावाचकम्", "क्रियावाचकम्", "अव्ययम्", "सर्वनाम"],
       correctIndex: 0,
       explanation: "द्विगु समास का पूर्वपद संख्यावाचक होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-188",
       question: "समाहारद्विगुसमासे कस्य बोधः भवति?",
       options: ["निषेधस्य", "समूहस्य", "क्रियायाः", "कालस्य"],
       correctIndex: 1,
       explanation: "समाहार द्विगु समास में वस्तुओं के समूह का बोध होता है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-189",
       question: "'त्रिभुवनम्' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "बहुव्रीहिः", "द्विगुः", "अव्ययीभावः"],
       correctIndex: 2,
       explanation: "त्रयाणां भुवनानां समाहारः = त्रिभुवनम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-190",
       question: "'पञ्चवटी' इत्यस्य विग्रहः कः?",
       options: [
@@ -1587,7 +1587,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "पाँच वट वृक्षों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-191",
       question: "'त्रिफला' इत्यस्य विग्रहः कः?",
       options: [
@@ -1599,14 +1599,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "तीन फलों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-192",
       question: "'चतुर्युगम्' इत्यत्र कः समासः अस्ति?",
       options: ["द्वन्द्वः", "द्विगुः", "बहुव्रीहिः", "अव्ययीभावः"],
       correctIndex: 1,
       explanation: "चतुर्णां युगानां समाहारः = चतुर्युगम्।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-193",
       question: "'सप्ताहः' इत्यस्य विग्रहः कः?",
       options: [
@@ -1618,7 +1618,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "सात दिनों के समूह को सप्ताह कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-194",
       question: "'नवरात्रम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1630,7 +1630,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "नौ रात्रियों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-195",
       question: "'पञ्चपात्रम्' इत्यस्य समाहारविग्रहः कः?",
       options: [
@@ -1642,7 +1642,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "पाँच पात्रों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-196",
       question: "'त्रिलोकी' इत्यस्य विग्रहः कः?",
       options: [
@@ -1654,7 +1654,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "तीन लोकों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-197",
       question: "'चतुर्वेदम्' इत्यस्य समाहारविग्रहः कः?",
       options: [
@@ -1666,7 +1666,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 2,
       explanation: "चार वेदों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-198",
       question: "'पञ्चाङ्गम्' इत्यस्य समाहारविग्रहः कः?",
       options: [
@@ -1678,35 +1678,35 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 3,
       explanation: "पाँच अंगों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-199",
       question: "'त्रयाणां रात्रिणां समाहारः' इत्यस्य समस्तपदं किम्?",
       options: ["त्रिरात्रम्", "त्रिभुवनम्", "त्रिलोकी", "त्रिफला"],
       correctIndex: 0,
       explanation: "तीन रात्रियों के समूह को त्रिरात्रम् कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-200",
       question: "'द्वयोः अह्नोः समाहारः' इत्यस्य समस्तपदं किम्?",
       options: ["सप्ताहः", "द्व्यहम्", "त्र्यहम्", "दशाहः"],
       correctIndex: 1,
       explanation: "दो दिनों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-201",
       question: "'त्रयाणाम् अह्नां समाहारः' इत्यस्य समस्तपदं किम्?",
       options: ["द्व्यहम्", "सप्ताहः", "त्र्यहम्", "दशाहः"],
       correctIndex: 2,
       explanation: "तीन दिनों के समूह को त्र्यहम् कहते हैं।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-202",
       question: "'दशानाम् अह्नां समाहारः' इत्यस्य समस्तपदं किम्?",
       options: ["सप्ताहः", "त्र्यहम्", "द्व्यहम्", "दशाहः"],
       correctIndex: 3,
       explanation: "दस दिनों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-203",
       question: "'त्रिमासम्' इत्यस्य समाहारविग्रहः कः?",
       options: [
@@ -1718,7 +1718,7 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 0,
       explanation: "तीन महीनों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-204",
       question: "'पञ्चमूलम्' इत्यस्य विग्रहः कः?",
       options: [
@@ -1730,14 +1730,14 @@ class Class10SanskritGrammarCh02 {
       correctIndex: 1,
       explanation: "पाँच मूलों के समूह के अर्थ में द्विगु समास है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-205",
       question: "अधोलिखितेषु कः द्विगुसमासः अस्ति?",
       options: ["नीलकमलम्", "राजपुत्रः", "त्रिभुवनम्", "मातापितरौ"],
       correctIndex: 2,
       explanation: "त्रिभुवनम् में संख्यावाचक पूर्वपद और समूह का अर्थ है।",
     ),
-    MCQQuestion(
+    SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-206",
       question: "द्विगुसमासः कस्य समासस्य भेदः अस्ति?",
       options: [
