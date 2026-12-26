@@ -1,9 +1,8 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vision_class/screens/all_subjects_screen.dart';
 import 'package:vision_class/screens/hindi_chapter_list_screen.dart';
 import 'package:vision_class/screens/practice/mcq_practice_page.dart';
-import 'package:vision_class/screens/practice/practice_collections_screen.dart';
 
 void main() {
   testWidgets('Hindi grammar screens do not show class labels', (tester) async {
@@ -18,20 +17,35 @@ void main() {
     expect(find.textContaining('Class'), findsNothing);
   });
 
-  testWidgets('Sanskrit grammar collection does not show class labels', (
+  testWidgets('Sanskrit grammar opens the last Samas set without a class label', (
     tester,
   ) async {
-    SharedPreferences.setMockInitialValues({'selected_class': 10});
     await tester.pumpWidget(
-      const MaterialApp(
-        home: PracticeCollectionsScreen(
-          title: 'Sanskrit Grammar',
-          subjectFilter: 'Sanskrit Grammar',
-        ),
-      ),
+      const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
     );
     await tester.pumpAndSettle();
 
+    await tester.tap(find.text('Sanskrit Grammar'));
+    await tester.pumpAndSettle();
+    expect(find.text('Chapter Practice'), findsOneWidget);
+    expect(find.textContaining('Class'), findsNothing);
+
+    await tester.tap(find.text('समास'));
+    await tester.pumpAndSettle();
+    final lastSet = find.text('Set 6');
+    await tester.scrollUntilVisible(lastSet, 200);
+    await tester.tap(lastSet);
+    await tester.pumpAndSettle();
+
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.classNumber, 10);
+    expect(quiz.chapter, 'समास');
+    expect(quiz.setNumber, 6);
+    expect(quiz.showClassLabel, isFalse);
+    expect(
+      quiz.questions.map((question) => question.id),
+      [for (var number = 501; number <= 506; number++) 'BSEB-10-SKG-02-$number'],
+    );
     expect(find.textContaining('Class'), findsNothing);
   });
 
