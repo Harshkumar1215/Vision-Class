@@ -49,7 +49,7 @@ class EnglishChapterListScreen extends StatelessWidget {
         builder: (_) => SocialStudiesPracticeSetListScreen(
           classNumber: 10,
           chapterName: title,
-          subject: 'English (अंग्रेज़ी)',
+          subject: class10EnglishLiteratureSubject,
           setSize: _setSize,
           questions: [
             for (final question in questions)

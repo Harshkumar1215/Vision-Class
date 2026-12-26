@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/class_10/english/english_chapters.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_spacing.dart';
 import '../../services/rewarded_hint_ad_manager.dart';
@@ -561,38 +562,41 @@ class _MistakeReviewScreenState extends State<MistakeReviewScreen> {
                       ? 'सही उत्तर उपलब्ध नहीं है।'
                       : 'Correct answer unavailable.',
                 ),
-                const SizedBox(height: 12),
-                _ResultCard(
-                  color: card,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        isHindi
-                            ? 'सही उत्तर क्यों है?'
-                            : 'Why is this correct?',
-                        style: TextStyle(
-                          color: textColor,
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
+                if (widget.result.subject != class10EnglishLiteratureSubject ||
+                    question.explanation.trim().isNotEmpty) ...[
+                  const SizedBox(height: 12),
+                  _ResultCard(
+                    color: card,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          isHindi
+                              ? 'सही उत्तर क्यों है?'
+                              : 'Why is this correct?',
+                          style: TextStyle(
+                            color: textColor,
+                            fontSize: 16,
+                            fontWeight: FontWeight.w700,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 8),
-                      SelectableText(
-                        question.explanation.trim().isEmpty
-                            ? isHindi
-                                  ? 'इस प्रश्न का विस्तृत समाधान अभी उपलब्ध नहीं है।'
-                                  : 'A detailed explanation is not available yet.'
-                            : question.explanation,
-                        style: TextStyle(
-                          color: textColor,
-                          fontSize: 14,
-                          height: 1.6,
+                        const SizedBox(height: 8),
+                        SelectableText(
+                          question.explanation.trim().isEmpty
+                              ? isHindi
+                                    ? 'इस प्रश्न का विस्तृत समाधान अभी उपलब्ध नहीं है।'
+                                    : 'A detailed explanation is not available yet.'
+                              : question.explanation,
+                          style: TextStyle(
+                            color: textColor,
+                            fontSize: 14,
+                            height: 1.6,
+                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
-                ),
+                ],
                 const SizedBox(height: 12),
                 InlineBannerAd(
                   key: ValueKey('mistake-review-banner-${question.questionId}'),

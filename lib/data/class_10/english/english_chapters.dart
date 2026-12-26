@@ -1,3 +1,5 @@
+const class10EnglishLiteratureSubject = 'English (अंग्रेज़ी)';
+
 const class10EnglishChapters = <String, List<String>>{
   'Prose': [
     'The Pace for Living',
