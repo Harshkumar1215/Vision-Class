@@ -30,6 +30,7 @@ void main() {
     expect(find.text('Practice').hitTestable(), findsNothing);
 
     online = true;
+    await tester.ensureVisible(find.text('Retry Connection'));
     await tester.tap(find.text('Retry Connection'));
     await tester.pumpAndSettle();
     expect(find.text('Internet Connection Required'), findsNothing);

@@ -144,11 +144,16 @@ class NoInternetDialog extends StatelessWidget {
                           else
                             const Icon(Icons.refresh_rounded, color: gold),
                           const SizedBox(width: 10),
-                          Text(
-                            isChecking
-                                ? 'Checking Connection...'
-                                : 'Retry Connection',
-                            style: const TextStyle(fontWeight: FontWeight.w700),
+                          Flexible(
+                            child: Text(
+                              isChecking
+                                  ? 'Checking Connection...'
+                                  : 'Retry Connection',
+                              textAlign: TextAlign.center,
+                              style: const TextStyle(
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
                           ),
                         ],
                       ),
