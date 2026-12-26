@@ -1,10 +1,12 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/class_10/english_grammar/english_grammar_question_bank.dart';
 import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
 import '../../design_system/practice_sets_gui.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_components.dart';
 import '../../design_system/vision_spacing.dart';
+import '../history_chapter_list_screen.dart';
 import 'mcq_practice_page.dart';
 
 enum GrammarCurriculum {
@@ -104,6 +106,9 @@ class GrammarCurriculumScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (curriculum == GrammarCurriculum.english && selectedClass == 10) {
+      return _englishPractice(context);
+    }
     return Scaffold(
       appBar: AppBar(title: Text(curriculum.title)),
       body: VisionScreenBody(
@@ -140,6 +145,62 @@ class GrammarCurriculumScreen extends StatelessWidget {
                 ),
               ),
           ],
+        ],
+      ),
+    );
+  }
+
+  Widget _englishPractice(BuildContext context) {
+    const setSize = SocialStudiesPracticeSetListScreen.questionsPerSet;
+    return Scaffold(
+      appBar: AppBar(title: Text(curriculum.title)),
+      body: VisionScreenBody(
+        children: [
+          VisionPremiumBanner(
+            title: curriculum.title,
+            description: '$class10EnglishGrammarQuestionCount MCQs across '
+                '${class10EnglishGrammarChapters.length} chapters',
+            icon: Icons.translate_outlined,
+          ),
+          const SizedBox(height: VisionSpacing.section),
+          const VisionSectionTitle('Chapter Practice'),
+          const SizedBox(height: VisionSpacing.item),
+          for (final (index, (title, questions))
+              in class10EnglishGrammarChapters.indexed)
+            Padding(
+              padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+              child: VisionCard(
+                child: ListTile(
+                  leading: CircleAvatar(child: Text('${index + 1}')),
+                  title: Text(title),
+                  subtitle: Text(
+                    '${questions.length} MCQs · '
+                    '${(questions.length + setSize - 1) ~/ setSize} Sets',
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push<void>(
+                    MaterialPageRoute(
+                      builder: (_) => SocialStudiesPracticeSetListScreen(
+                        classNumber: selectedClass,
+                        chapterName: title,
+                        subject: curriculum.title,
+                        showClassLabel: false,
+                        questions: [
+                          for (final question in questions)
+                            MCQQuestion(
+                              id: question.id,
+                              question: question.question,
+                              options: question.options,
+                              correctIndex: question.correctIndex,
+                              explanation: question.explanation,
+                            ),
+                        ],
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
         ],
       ),
     );

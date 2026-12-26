@@ -12,6 +12,7 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
     required this.chapterName,
     required this.subject,
     required this.questions,
+    this.showClassLabel = true,
   });
 
   static const questionsPerSet = 50;
@@ -20,6 +21,7 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
   final String chapterName;
   final String subject;
   final List<MCQQuestion> questions;
+  final bool showClassLabel;
 
   @override
   Widget build(BuildContext context) {
@@ -59,6 +61,7 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
                     classNumber: classNumber,
                     setNumber: setNumber,
                     chapter: chapterName,
+                    showClassLabel: showClassLabel,
                     questions: sets[index],
                   ),
                 ),

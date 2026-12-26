@@ -64,6 +64,22 @@ class AllSubjectsScreen extends StatelessWidget {
               ),
             ),
           ),
+          if (selectedClass == 10)
+            _SubjectRow(
+              title: GrammarCurriculum.english.title,
+              subtitle: 'Chapters & Practice Sets',
+              icon: Icons.translate_outlined,
+              color: VisionColors.royalBlue,
+              onTap: () => Navigator.push(
+                context,
+                MaterialPageRoute(
+                  builder: (_) => GrammarCurriculumScreen(
+                    selectedClass: selectedClass,
+                    curriculum: GrammarCurriculum.english,
+                  ),
+                ),
+              ),
+            ),
           const SizedBox(height: VisionSpacing.section),
           const VisionSectionTitle('Class 10 Subjects'),
           const SizedBox(height: VisionSpacing.item),
