@@ -28,6 +28,7 @@ import '../services/history_question_service.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import '../design_system/vision_typography.dart';
 import 'history_chapter_list_screen.dart';
 import 'practice/mcq_practice_page.dart';
 
@@ -222,7 +223,10 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                         : VisionColors.oceanBlue,
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
-                  title: Text(chapters[i]),
+                  title: Text(
+                    chapters[i],
+                    style: VisionTypography.chapterTitle(context),
+                  ),
                   subtitle: questionCounts[i] > 0
                       ? Text(
                           '${questionCounts[i]} MCQs · '

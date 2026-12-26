@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../data/class_10/sanskrit/sanskrit_question_bank.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import '../design_system/vision_typography.dart';
 import 'history_chapter_list_screen.dart';
 import 'practice/mcq_practice_page.dart';
 
@@ -29,7 +30,10 @@ class SanskritChapterListScreen extends StatelessWidget {
               child: VisionCard(
                 child: ListTile(
                   leading: CircleAvatar(child: Text('${chapter.unit}')),
-                  title: Text(chapter.title),
+                  title: Text(
+                    chapter.title,
+                    style: VisionTypography.chapterTitle(context),
+                  ),
                   subtitle: Text(
                     '${chapter.questions.length} MCQs · '
                     '${(chapter.questions.length + _setSize - 1) ~/ _setSize} Sets',

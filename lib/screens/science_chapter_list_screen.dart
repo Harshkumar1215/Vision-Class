@@ -3,6 +3,7 @@ import 'package:material_ui/material_ui.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import '../design_system/vision_typography.dart';
 import '../design_system/practice_sets_gui.dart';
 import '../services/science_question_service.dart';
 import '../data/class_10/science/science_question_bank.dart';
@@ -74,8 +75,7 @@ class ScienceChapterListScreen extends StatelessWidget {
                         children: [
                           Text(
                             ch['name'] as String,
-                            style: Theme.of(context).textTheme.titleMedium
-                                ?.copyWith(fontWeight: FontWeight.bold),
+                            style: VisionTypography.chapterTitle(context),
                           ),
                           const SizedBox(height: 2),
                           Text(

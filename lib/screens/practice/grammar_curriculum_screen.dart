@@ -6,6 +6,7 @@ import '../../design_system/practice_sets_gui.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_components.dart';
 import '../../design_system/vision_spacing.dart';
+import '../../design_system/vision_typography.dart';
 import '../history_chapter_list_screen.dart';
 import 'mcq_practice_page.dart';
 
@@ -173,7 +174,10 @@ class GrammarCurriculumScreen extends StatelessWidget {
               child: VisionCard(
                 child: ListTile(
                   leading: CircleAvatar(child: Text('${index + 1}')),
-                  title: Text(title),
+                  title: Text(
+                    title,
+                    style: VisionTypography.chapterTitle(context),
+                  ),
                   subtitle: Text(
                     '${questions.length} MCQs · '
                     '${(questions.length + setSize - 1) ~/ setSize} Sets',
@@ -305,8 +309,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
                       children: [
                         Text(
                           title,
-                          style: Theme.of(context).textTheme.titleMedium
-                              ?.copyWith(fontWeight: FontWeight.bold),
+                          style: VisionTypography.chapterTitle(context),
                         ),
                         const SizedBox(height: 2),
                         Text(

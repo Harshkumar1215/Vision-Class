@@ -4,6 +4,7 @@ import '../data/class_10/english/english_chapters.dart';
 import '../data/class_10/english/english_literature_question_bank.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import '../design_system/vision_typography.dart';
 import 'history_chapter_list_screen.dart';
 import 'practice/mcq_practice_page.dart';
 
@@ -26,7 +27,10 @@ class EnglishChapterListScreen extends StatelessWidget {
               child: VisionCard(
                 child: ListTile(
                   leading: CircleAvatar(child: Text('${index + 1}')),
-                  title: Text(title),
+                  title: Text(
+                    title,
+                    style: VisionTypography.chapterTitle(context),
+                  ),
                   subtitle: Text(
                     '${class10EnglishLiteratureQuestions[title]!.length} MCQs · '
                     '${(class10EnglishLiteratureQuestions[title]!.length + _setSize - 1) ~/ _setSize} Sets',
