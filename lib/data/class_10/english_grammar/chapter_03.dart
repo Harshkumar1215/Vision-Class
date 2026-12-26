@@ -3273,3 +3273,829 @@ Answer: D) Before
 Explanation: Expressions such as "two days ago" generally change to "two days before".  
 
 
+Q401. What does "last week" generally become in Indirect Speech when the reporting time changes?
+A) The previous week
+B) The following week
+C) This week
+D) Next week
+Answer: A) The previous week
+Explanation: "Last week" changes to "the previous week" or "the week before".
+
+Q402. What does "next month" generally become in Indirect Speech?
+A) The previous month
+B) Last month
+C) The following month
+D) That month
+Answer: C) The following month
+Explanation: "Next month" generally changes to "the following month" when the reporting time changes.
+
+Q403. What does "last year" generally become in Indirect Speech?
+A) The following year
+B) The previous year
+C) This year
+D) Next year
+Answer: B) The previous year
+Explanation: "Last year" refers to the year before the original statement.
+
+Q404. What does "tonight" generally become when reported at a later time?
+A) Tomorrow night
+B) The previous night
+C) Next night
+D) That night
+Answer: D) That night
+Explanation: "Tonight" generally changes to "that night" when the reporting time changes.
+
+Q405. What does "the day after tomorrow" generally become in Indirect Speech?
+A) Two days later
+B) Two days before
+C) The previous day
+D) That day
+Answer: A) Two days later
+Explanation: The expression refers to two days after the original statement.
+
+Q406. What does "the day before yesterday" generally become in Indirect Speech?
+A) Two days later
+B) The following day
+C) Two days before
+D) Tomorrow
+Answer: C) Two days before
+Explanation: The expression refers to two days before the original statement.
+
+Q407. What does "this morning" generally become when reported on a later day?
+A) Tomorrow morning
+B) That morning
+C) Next morning
+D) Every morning
+Answer: B) That morning
+Explanation: "This morning" changes to "that morning" when the reporting day changes.
+
+Q408. What does "next Sunday" generally become in Indirect Speech when the reporting time changes?
+A) Last Sunday
+B) Every Sunday
+C) The previous Sunday
+D) The following Sunday
+Answer: D) The following Sunday
+Explanation: "Next Sunday" generally becomes "the following Sunday".
+
+Q409. Choose the correct expression: He said, "I am busy now."
+He said that he was busy ___.
+A) Then
+B) Tomorrow
+C) Yesterday
+D) Before
+Answer: A) Then
+Explanation: "Now" generally changes to "then" in a later report.
+
+Q410. Choose the correct expression: She said, "I will visit Delhi tomorrow."
+She said that she would visit Delhi ___.
+A) The previous day
+B) That day
+C) The following day
+D) Yesterday
+Answer: C) The following day
+Explanation: "Tomorrow" generally changes to "the following day".
+
+Q411. Choose the correct expression: Ravi said, "I met him yesterday."
+Ravi said that he had met him ___.
+A) The following day
+B) The previous day
+C) Tomorrow
+D) Next week
+Answer: B) The previous day
+Explanation: "Yesterday" generally changes to "the previous day".
+
+Q412. Choose the correct expression: She said, "I am feeling better today."
+She said that she was feeling better ___.
+A) Tomorrow
+B) The previous day
+C) Next week
+D) That day
+Answer: D) That day
+Explanation: "Today" changes to "that day" when reported on a different day.
+
+Q413. Choose the correct expression: He said, "I live here."
+He said that he lived ___.
+A) There
+B) Then
+C) Before
+D) Afterwards
+Answer: A) There
+Explanation: "Here" changes to "there" when reported from a different location.
+
+Q414. Choose the correct expression: She said, "I bought this dress."
+She said that she had bought ___ dress.
+A) These
+B) Those
+C) That
+D) Them
+Answer: C) That
+Explanation: "This" generally changes to "that" when the referenced object is no longer nearby.
+
+Q415. Choose the correct expression: He said, "I like these flowers."
+He said that he liked ___ flowers.
+A) That
+B) Those
+C) This
+D) There
+Answer: B) Those
+Explanation: The plural demonstrative "these" generally changes to "those".
+
+Q416. Choose the correct expression: She said, "I arrived two days ago."
+She said that she had arrived ___.
+A) Two days later
+B) Two days tomorrow
+C) Two days hence
+D) Two days before
+Answer: D) Two days before
+Explanation: "Ago" generally changes to "before" when the reporting time changes.
+
+Q417. Choose the correct expression: He said, "I will return next week."
+He said that he would return ___.
+A) The following week
+B) The previous week
+C) Last week
+D) That day
+Answer: A) The following week
+Explanation: "Next week" generally changes to "the following week".
+
+Q418. Choose the correct expression: She said, "I visited Patna last month."
+She said that she had visited Patna ___.
+A) The following month
+B) Next month
+C) The previous month
+D) Tomorrow
+Answer: C) The previous month
+Explanation: "Last month" generally changes to "the previous month".
+
+Q419. Choose the correct expression: He said, "I watched a film last night."
+He said that he had watched a film ___.
+A) The following night
+B) The previous night
+C) Tomorrow night
+D) Next week
+Answer: B) The previous night
+Explanation: "Last night" generally becomes "the previous night".
+
+Q420. Choose the correct expression: She said, "I will finish the work tonight."
+She said that she would finish the work ___.
+A) The previous night
+B) Yesterday
+C) Last week
+D) That night
+Answer: D) That night
+Explanation: "Tonight" generally changes to "that night".
+
+Q421. Change into Indirect Speech: He said, "I will meet Ravi tomorrow morning."
+A) He said that he would meet Ravi the following morning.
+B) He said that he would meet Ravi the previous morning.
+C) He said that he had met Ravi the following morning.
+D) He said that he would meet Ravi yesterday morning.
+Answer: A) He said that he would meet Ravi the following morning.
+Explanation: "Tomorrow morning" generally becomes "the following morning".
+
+Q422. Change into Indirect Speech: She said, "I received the letter yesterday evening."
+A) She said that she had received the letter the following evening.
+B) She said that she would receive the letter that evening.
+C) She said that she had received the letter the previous evening.
+D) She said that she received the letter tomorrow evening.
+Answer: C) She said that she had received the letter the previous evening.
+Explanation: "Yesterday evening" changes to "the previous evening".
+
+Q423. Change into Indirect Speech: Ravi said, "I will complete the project next month."
+A) Ravi said that he would complete the project the previous month.
+B) Ravi said that he would complete the project the following month.
+C) Ravi said that he had completed the project last month.
+D) Ravi said that he would complete the project yesterday.
+Answer: B) Ravi said that he would complete the project the following month.
+Explanation: "Will" changes to "would", and "next month" becomes "the following month".
+
+Q424. Change into Indirect Speech: She said, "I visited Mumbai last year."
+A) She said that she would visit Mumbai the following year.
+B) She said that she had visited Mumbai the following year.
+C) She said that she visits Mumbai every year.
+D) She said that she had visited Mumbai the previous year.
+Answer: D) She said that she had visited Mumbai the previous year.
+Explanation: "Last year" changes to "the previous year".
+
+Q425. Change into Indirect Speech: He said, "I will leave the day after tomorrow."
+A) He said that he would leave two days later.
+B) He said that he would leave two days before.
+C) He said that he had left two days later.
+D) He said that he would leave the previous day.
+Answer: A) He said that he would leave two days later.
+Explanation: "The day after tomorrow" can be reported as "two days later".
+
+Q426. Change into Indirect Speech: She said, "I saw him the day before yesterday."
+A) She said that she would see him two days later.
+B) She said that she had seen him the following day.
+C) She said that she had seen him two days before.
+D) She said that she had seen him tomorrow.
+Answer: C) She said that she had seen him two days before.
+Explanation: "The day before yesterday" becomes "two days before".
+
+Q427. Change into Indirect Speech: He said, "I came here three years ago."
+A) He said that he would go there three years later.
+B) He said that he had come there three years before.
+C) He said that he had come there three years later.
+D) He said that he comes here every year.
+Answer: B) He said that he had come there three years before.
+Explanation: "Here" generally becomes "there", and "ago" becomes "before".
+
+Q428. Change into Indirect Speech: She said, "I will buy these books tomorrow."
+A) She said that she would buy those books the previous day.
+B) She said that she had bought those books the following day.
+C) She said that she would buy that book yesterday.
+D) She said that she would buy those books the following day.
+Answer: D) She said that she would buy those books the following day.
+Explanation: "These" becomes "those", and "tomorrow" becomes "the following day".
+
+Q429. When may expressions such as "today" and "here" remain unchanged in Indirect Speech?
+A) When the original time and place references are still appropriate.
+B) Only when the sentence is interrogative.
+C) Only when the sentence is negative.
+D) They must always change.
+Answer: A) When the original time and place references are still appropriate.
+Explanation: Changes in time and place expressions depend on the reporting context.
+
+Q430. Which pair shows the correct conventional change of time expression?
+A) Yesterday → The following day
+B) Tomorrow → The previous day
+C) Last week → The previous week
+D) Now → Tomorrow
+Answer: C) Last week → The previous week
+Explanation: "Last week" generally becomes "the previous week" in a later report.
+
+Q431. Which reporting verb generally replaces "said to" in an assertive sentence?
+A) Asked
+B) Told
+C) Ordered
+D) Exclaimed
+Answer: B) Told
+Explanation: In assertive sentences, "said to + person" generally changes to "told + person".
+
+Q432. Which reporting verb is commonly used for an interrogative sentence?
+A) Wished
+B) Prayed
+C) Ordered
+D) Asked
+Answer: D) Asked
+Explanation: "Asked" is used to report questions.
+
+Q433. Which reporting verb is most suitable for a command?
+A) Ordered
+B) Wished
+C) Exclaimed
+D) Prayed
+Answer: A) Ordered
+Explanation: "Ordered" is used to report commands given with authority.
+
+Q434. Which reporting verb is most suitable for advice?
+A) Asked
+B) Exclaimed
+C) Advised
+D) Prayed
+Answer: C) Advised
+Explanation: "Advised" is used when the speaker gives guidance or recommendations.
+
+Q435. Which reporting verb is most suitable for a polite request?
+A) Ordered
+B) Requested
+C) Declared
+D) Exclaimed
+Answer: B) Requested
+Explanation: "Requested" is used to report polite requests.
+
+Q436. Which reporting verb is suitable for an optative sentence expressing a blessing?
+A) Asked
+B) Ordered
+C) Warned
+D) Wished
+Answer: D) Wished
+Explanation: "Wished" is commonly used to report blessings and good wishes.
+
+Q437. Which reporting verb is most suitable for a prayer?
+A) Prayed
+B) Told
+C) Asked
+D) Suggested
+Answer: A) Prayed
+Explanation: "Prayed" is used to report prayers.
+
+Q438. Which reporting verb is generally used for an exclamatory sentence?
+A) Ordered
+B) Requested
+C) Exclaimed
+D) Advised
+Answer: C) Exclaimed
+Explanation: "Exclaimed" reports strong feelings such as joy, sorrow or surprise.
+
+Q439. Which reporting verb is suitable for a suggestion beginning with "Let us"?
+A) Ordered
+B) Suggested
+C) Warned
+D) Denied
+Answer: B) Suggested
+Explanation: "Let us" commonly introduces a collective suggestion.
+
+Q440. Which reporting verb expresses prohibition?
+A) Praised
+B) Promised
+C) Admitted
+D) Forbade
+Answer: D) Forbade
+Explanation: "Forbade" indicates that someone was prohibited from doing something.
+
+Q441. Choose the correct reporting verb: He said to me, "Be careful of the slippery floor."
+He ___ me to be careful of the slippery floor.
+A) Warned
+B) Thanked
+C) Congratulated
+D) Denied
+Answer: A) Warned
+Explanation: The speaker alerts the listener to a possible danger.
+
+Q442. Choose the correct reporting verb: She said, "I am sorry for my mistake."
+She ___ for her mistake.
+A) Promised
+B) Ordered
+C) Apologised
+D) Suggested
+Answer: C) Apologised
+Explanation: "Apologised" is used when someone expresses regret for a mistake.
+
+Q443. Choose the correct reporting verb: He said to Ravi, "Thank you for your help."
+He ___ Ravi for his help.
+A) Blamed
+B) Thanked
+C) Warned
+D) Ordered
+Answer: B) Thanked
+Explanation: An expression of gratitude is reported using "thanked".
+
+Q444. Choose the correct reporting verb: She said to Rani, "Congratulations on your success!"
+She ___ Rani on her success.
+A) Warned
+B) Questioned
+C) Blamed
+D) Congratulated
+Answer: D) Congratulated
+Explanation: "Congratulated" is used to report appreciation of someone's achievement.
+
+Q445. Choose the correct reporting verb: He said to me, "I promise to return your book."
+He ___ to return my book.
+A) Promised
+B) Denied
+C) Exclaimed
+D) Warned
+Answer: A) Promised
+Explanation: "Promised" reports a commitment to perform an action.
+
+Q446. Choose the correct reporting verb: The boy said, "Yes, I broke the window."
+The boy ___ that he had broken the window.
+A) Denied
+B) Requested
+C) Admitted
+D) Ordered
+Answer: C) Admitted
+Explanation: "Admitted" indicates acceptance of responsibility or truth.
+
+Q447. Choose the correct reporting verb: He said, "I did not steal the money."
+He ___ having stolen the money.
+A) Admitted
+B) Denied
+C) Promised
+D) Suggested
+Answer: B) Denied
+Explanation: "Denied" is used when someone rejects an allegation.
+
+Q448. Choose the correct reporting verb: She said to me, "You should consult a doctor."
+She ___ me to consult a doctor.
+A) Congratulated
+B) Thanked
+C) Denied
+D) Advised
+Answer: D) Advised
+Explanation: The sentence expresses advice.
+
+Q449. Choose the correct reporting verb: He said to his friends, "Let us organise a meeting."
+He ___ that they should organise a meeting.
+A) Proposed
+B) Denied
+C) Warned
+D) Apologised
+Answer: A) Proposed
+Explanation: "Proposed" is suitable for reporting a collective plan or suggestion.
+
+Q450. Choose the correct reporting verb: The teacher said to the boy, "Well done!"
+The teacher ___ the boy.
+A) Punished
+B) Questioned
+C) Praised
+D) Warned
+Answer: C) Praised
+Explanation: "Well done" expresses praise and approval.
+
+Q451. Choose the correct reporting verb: She said to me, "Would you like to attend my birthday party?"
+She ___ me to attend her birthday party.
+A) Warned
+B) Invited
+C) Denied
+D) Blamed
+Answer: B) Invited
+Explanation: "Invited" is used when someone asks another person to attend an event.
+
+Q452. Choose the correct reporting verb: He said, "I will not accept this offer."
+He ___ to accept the offer.
+A) Agreed
+B) Promised
+C) Requested
+D) Refused
+Answer: D) Refused
+Explanation: "Refused" indicates unwillingness to accept or perform something.
+
+Q453. Choose the correct reporting verb: She said, "Yes, I will help you."
+She ___ to help me.
+A) Agreed
+B) Refused
+C) Denied
+D) Warned
+Answer: A) Agreed
+Explanation: "Agreed" expresses willingness or consent.
+
+Q454. Choose the correct reporting verb: Mother said to me, "Remember to take your umbrella."
+Mother ___ me to take my umbrella.
+A) Blamed
+B) Congratulated
+C) Reminded
+D) Denied
+Answer: C) Reminded
+Explanation: "Reminded" is used when someone asks another person not to forget something.
+
+Q455. Which sentence uses the reporting verb "told" correctly?
+A) He told that he was tired.
+B) He told me that he was tired.
+C) He told to me that he was tired.
+D) He told me was tired.
+Answer: B) He told me that he was tired.
+Explanation: "Told" normally requires a person as its object before the reported clause.
+
+Q456. Which sentence uses the reporting verb "said" correctly?
+A) He said me that he was busy.
+B) He said to that he was busy.
+C) He said me he was busy.
+D) He said that he was busy.
+Answer: D) He said that he was busy.
+Explanation: "Said" can be followed directly by a that-clause without a personal object.
+
+Q457. Which sentence uses the reporting verb "suggested" correctly?
+A) He suggested that we should leave early.
+B) He suggested us to leave early.
+C) He suggested that should we leave early.
+D) He suggested we to leave early.
+Answer: A) He suggested that we should leave early.
+Explanation: "Suggested" can be followed by a that-clause containing "should".
+
+Q458. Which sentence uses the reporting verb "requested" correctly?
+A) She requested me helping her.
+B) She requested me to helped her.
+C) She requested me to help her.
+D) She requested me help her yesterday.
+Answer: C) She requested me to help her.
+Explanation: The correct structure is requested + object + to-infinitive.
+
+Q459. Which sentence uses the reporting verb "asked" correctly?
+A) He asked me that where I lived.
+B) He asked me where I lived.
+C) He asked me where did I live.
+D) He asked me if where I lived.
+Answer: B) He asked me where I lived.
+Explanation: A reported WH-question retains the question word and uses statement word order.
+
+Q460. Which reporting verb is most suitable for the sentence "Hurrah! We have succeeded!"?
+A) Advised
+B) Ordered
+C) Questioned
+D) Exclaimed with joy
+Answer: D) Exclaimed with joy
+Explanation: "Hurrah" expresses happiness or excitement about success.
+
+Q461. Change into Indirect Speech: He said to me, "I do not know your address."
+A) He told me that he did not know my address.
+B) He told me that I did not know his address.
+C) He asked me whether he knew my address.
+D) He told me that he does not knew my address.
+Answer: A) He told me that he did not know my address.
+Explanation: "I" becomes "he", "your" becomes "my", and "do not know" becomes "did not know".
+
+Q462. Change into Indirect Speech: She said to Ravi, "Have you returned my book?"
+A) She told Ravi that he had returned her book.
+B) She asked Ravi whether had he returned her book.
+C) She asked Ravi whether he had returned her book.
+D) She asked Ravi that he returned her book.
+Answer: C) She asked Ravi whether he had returned her book.
+Explanation: The yes-or-no question uses "whether", and Present Perfect changes to Past Perfect.
+
+Q463. Change into Indirect Speech: The teacher said to the students, "Do not write on the walls."
+A) The teacher instructed the students to write on the walls.
+B) The teacher instructed the students not to write on the walls.
+C) The teacher said that the students did not write on the walls.
+D) The teacher asked whether the students wrote on the walls.
+Answer: B) The teacher instructed the students not to write on the walls.
+Explanation: A negative instruction is reported using "not to + base verb".
+
+Q464. Change into Indirect Speech: She said, "What a wonderful opportunity it is!"
+A) She asked whether it was a wonderful opportunity.
+B) She ordered everyone to accept the opportunity.
+C) She exclaimed with sorrow that it was a wonderful opportunity.
+D) She exclaimed with delight that it was a wonderful opportunity.
+Answer: D) She exclaimed with delight that it was a wonderful opportunity.
+Explanation: The exclamation expresses delight and changes into a declarative clause.
+
+Q465. Change into Indirect Speech: He said to his son, "May you become successful!"
+A) He wished that his son might become successful.
+B) He ordered his son to become successful.
+C) He asked whether his son was successful.
+D) He said that his son had become successful.
+Answer: A) He wished that his son might become successful.
+Explanation: The optative sentence expresses a wish, and "may" changes to "might".
+
+Q466. Change into Indirect Speech: Ravi said, "I cannot attend the class today."
+A) Ravi said that he cannot attended the class that day.
+B) Ravi said that I could not attend the class that day.
+C) Ravi said that he could not attend the class that day.
+D) Ravi said that he could not attended the class tomorrow.
+Answer: C) Ravi said that he could not attend the class that day.
+Explanation: "Cannot" becomes "could not", and "today" generally becomes "that day".
+
+Q467. Change into Indirect Speech: She said to me, "Why did you not call me yesterday?"
+A) She asked me why did I not call her yesterday.
+B) She asked me why I had not called her the previous day.
+C) She told me why I had not called her the previous day.
+D) She asked me that I had not called her yesterday.
+Answer: B) She asked me why I had not called her the previous day.
+Explanation: The WH-question retains "why", and "yesterday" becomes "the previous day".
+
+Q468. Change into Indirect Speech: Father said to me, "Please bring me my spectacles."
+A) Father ordered me bringing him his spectacles.
+B) Father said that I brought him his spectacles.
+C) Father requested me to bring me my spectacles.
+D) Father requested me to bring him his spectacles.
+Answer: D) Father requested me to bring him his spectacles.
+Explanation: The request uses a to-infinitive, and the pronouns change according to the speaker.
+
+Q469. Change into Indirect Speech: The teacher said, "The sun is a star."
+A) The teacher said that the sun is a star.
+B) The teacher said that the sun had been a star.
+C) The teacher said that the sun will be a star.
+D) The teacher said that the sun has become a star.
+Answer: A) The teacher said that the sun is a star.
+Explanation: Scientific facts generally retain their original tense.
+
+Q470. Change into Indirect Speech: He said, "Alas! I have failed again."
+A) He exclaimed with joy that he had failed again.
+B) He asked whether he had failed again.
+C) He exclaimed with sorrow that he had failed again.
+D) He exclaimed with sorrow that I had failed again.
+Answer: C) He exclaimed with sorrow that he had failed again.
+Explanation: "Alas" expresses sorrow, and Present Perfect changes to Past Perfect.
+
+Q471. Change into Indirect Speech: She said to her friends, "Let us prepare for the examination together."
+A) She ordered her friends to prepare for the examination.
+B) She suggested that they should prepare for the examination together.
+C) She said that they had prepared for the examination together.
+D) She suggested them to prepared for the examination.
+Answer: B) She suggested that they should prepare for the examination together.
+Explanation: "Let us" expresses a collective suggestion.
+
+Q472. Change into Indirect Speech: He said to me, "Will you lend me your bicycle tomorrow?"
+A) He asked me that I would lend him my bicycle tomorrow.
+B) He told me that I would lend him my bicycle.
+C) He asked me whether would I lend him my bicycle.
+D) He asked me whether I would lend him my bicycle the following day.
+Answer: D) He asked me whether I would lend him my bicycle the following day.
+Explanation: "Will" becomes "would", and the pronouns and time expression change appropriately.
+
+Q473. Change into Indirect Speech: She says, "I have completed my assignment."
+A) She says that she has completed her assignment.
+B) She says that she had completed her assignment.
+C) She says that I have completed my assignment.
+D) She says that she completed her assignment.
+Answer: A) She says that she has completed her assignment.
+Explanation: The present reporting verb "says" does not normally require tense backshift.
+
+Q474. Change into Indirect Speech: He said, "I had never visited this place before."
+A) He said that he has never visited that place before.
+B) He said that I had never visited that place before.
+C) He said that he had never visited that place before.
+D) He said that he would never visit that place.
+Answer: C) He said that he had never visited that place before.
+Explanation: Past Perfect remains unchanged, and "this" generally becomes "that".
+
+Q475. Change into Indirect Speech: The doctor said to Ravi, "Do not forget to take your medicine."
+A) The doctor advised Ravi to forget his medicine.
+B) The doctor reminded Ravi not to forget to take his medicine.
+C) The doctor said that Ravi did not take his medicine.
+D) The doctor asked whether Ravi had taken his medicine.
+Answer: B) The doctor reminded Ravi not to forget to take his medicine.
+Explanation: The negative reminder is reported using "reminded + object + not to-infinitive".
+
+Q476. Change into Indirect Speech: She said, "How beautifully the children are dancing!"
+A) She asked how beautifully the children were dancing.
+B) She exclaimed that how beautifully were the children dancing.
+C) She ordered the children to dance beautifully.
+D) She exclaimed with admiration that the children were dancing very beautifully.
+Answer: D) She exclaimed with admiration that the children were dancing very beautifully.
+Explanation: The exclamatory expression becomes a statement, and Present Continuous changes to Past Continuous.
+
+Q477. Change into Indirect Speech: He said to me, "Where have you kept my keys?"
+A) He asked me where I had kept his keys.
+B) He asked me where had I kept his keys.
+C) He told me where I had kept his keys.
+D) He asked me where I have kept my keys.
+Answer: A) He asked me where I had kept his keys.
+Explanation: Present Perfect changes to Past Perfect, and "my" becomes "his".
+
+Q478. Change into Indirect Speech: The children said, "Hurrah! We will visit the zoo tomorrow."
+A) The children exclaimed with sorrow that they would visit the zoo.
+B) The children asked whether they would visit the zoo.
+C) The children exclaimed with joy that they would visit the zoo the following day.
+D) The children exclaimed with joy that we would visit the zoo yesterday.
+Answer: C) The children exclaimed with joy that they would visit the zoo the following day.
+Explanation: "Hurrah" expresses joy, "will" becomes "would", and "tomorrow" becomes "the following day".
+
+Q479. Change into Indirect Speech: He said to his friend, "I am sorry for hurting you."
+A) He congratulated his friend on hurting him.
+B) He apologised to his friend for hurting him.
+C) He thanked his friend for hurting him.
+D) He ordered his friend not to hurt him.
+Answer: B) He apologised to his friend for hurting him.
+Explanation: An expression of regret can be reported using "apologised".
+
+Q480. Change into Indirect Speech: She said to me, "May God fulfil your wishes!"
+A) She asked whether God had fulfilled my wishes.
+B) She ordered God to fulfil my wishes.
+C) She exclaimed that God had fulfilled my wishes.
+D) She prayed that God might fulfil my wishes.
+Answer: D) She prayed that God might fulfil my wishes.
+Explanation: The sentence expresses a prayer, and "your" becomes "my".
+
+Q481. Change into Direct Speech: He told me that he was preparing for the examination.
+A) He said to me, "I am preparing for the examination."
+B) He said to me, "You are preparing for the examination."
+C) He said to me, "I have prepared for the examination."
+D) He said to me, "I will prepare for the examination."
+Answer: A) He said to me, "I am preparing for the examination."
+Explanation: Past Continuous in reported speech can correspond to Present Continuous in direct speech.
+
+Q482. Change into Direct Speech: She asked Ravi whether he liked music.
+A) She said to Ravi, "I like music."
+B) She said to Ravi, "Will you like music?"
+C) She said to Ravi, "Do you like music?"
+D) She said to Ravi, "Why do you like music?"
+Answer: C) She said to Ravi, "Do you like music?"
+Explanation: The reported yes-or-no question can be restored using "do" and the original pronoun "you".
+
+Q483. Change into Direct Speech: The teacher advised me to study regularly.
+A) The teacher said to me, "You studied regularly."
+B) The teacher said to me, "Study regularly."
+C) The teacher said to me, "Do not study regularly."
+D) The teacher said to me, "Did you study regularly?"
+Answer: B) The teacher said to me, "Study regularly."
+Explanation: Reported advice can be expressed as a direct imperative.
+
+Q484. Change into Direct Speech: He exclaimed with sorrow that he had lost his wallet.
+A) He said, "Hurrah! I have lost my wallet."
+B) He said, "Have I lost my wallet?"
+C) He said, "May I lose my wallet!"
+D) He said, "Alas! I have lost my wallet."
+Answer: D) He said, "Alas! I have lost my wallet."
+Explanation: "Alas" expresses sorrow in direct speech.
+
+Q485. Change into Direct Speech: She wished that I might succeed in life.
+A) She said to me, "May you succeed in life!"
+B) She said to me, "Have you succeeded in life?"
+C) She said to me, "You have succeeded in life."
+D) She said to me, "You will never succeed in life."
+Answer: A) She said to me, "May you succeed in life!"
+Explanation: The reported wish changes into a direct optative sentence.
+
+Q486. Change into Direct Speech: Ravi said that he would visit Patna the following day.
+A) Ravi said, "I visited Patna yesterday."
+B) Ravi said, "I visit Patna every day."
+C) Ravi said, "I will visit Patna tomorrow."
+D) Ravi said, "I have visited Patna today."
+Answer: C) Ravi said, "I will visit Patna tomorrow."
+Explanation: "Would" can correspond to "will", and "the following day" to "tomorrow".
+
+Q487. Change into Direct Speech: She asked me where I had found her bag.
+A) She said to me, "Where will you find my bag?"
+B) She said to me, "Where did you find my bag?"
+C) She said to me, "Where do I find your bag?"
+D) She said to me, "Have you lost my bag?"
+Answer: B) She said to me, "Where did you find my bag?"
+Explanation: Past Perfect in reported speech can correspond to Simple Past in the original question.
+
+Q488. Change into Direct Speech: He requested me not to make noise.
+A) He said to me, "Make noise."
+B) He said to me, "You made noise."
+C) He said to me, "Did you make noise?"
+D) He said to me, "Please do not make noise."
+Answer: D) He said to me, "Please do not make noise."
+Explanation: A negative reported request becomes a direct imperative using "please do not".
+
+Q489. Change into Direct Speech: The boys suggested that they should play football.
+A) The boys said, "Let us play football."
+B) The boys said, "We played football."
+C) The boys said, "Do not play football."
+D) The boys said, "Have we played football?"
+Answer: A) The boys said, "Let us play football."
+Explanation: A collective suggestion can be expressed using "Let us".
+
+Q490. Change into Direct Speech: She exclaimed with admiration that the painting was very beautiful.
+A) She said, "Is the painting beautiful?"
+B) She said, "Paint a beautiful picture."
+C) She said, "How beautiful the painting is!"
+D) She said, "May the painting be beautiful!"
+Answer: C) She said, "How beautiful the painting is!"
+Explanation: "How" introduces an exclamation expressing admiration.
+
+Q491. Identify the type of sentence: "May you live a happy life!"
+A) Assertive
+B) Optative
+C) Interrogative
+D) Imperative
+Answer: B) Optative
+Explanation: The sentence expresses a wish or blessing.
+
+Q492. Identify the type of sentence: "What a beautiful morning it is!"
+A) Imperative
+B) Assertive
+C) Interrogative
+D) Exclamatory
+Answer: D) Exclamatory
+Explanation: The sentence expresses a strong feeling of admiration.
+
+Q493. Identify the type of sentence: "Please close the door."
+A) Imperative
+B) Optative
+C) Assertive
+D) Interrogative
+Answer: A) Imperative
+Explanation: The sentence expresses a polite request.
+
+Q494. Identify the type of sentence: "Where are you going?"
+A) Assertive
+B) Optative
+C) Interrogative
+D) Exclamatory
+Answer: C) Interrogative
+Explanation: The sentence asks a question.
+
+Q495. Identify the type of sentence: "I enjoy reading books."
+A) Imperative
+B) Assertive
+C) Optative
+D) Interrogative
+Answer: B) Assertive
+Explanation: The sentence makes a statement.
+
+Q496. Which sentence is correctly written in Direct Speech?
+A) He said that "I am happy."
+B) He said, I am happy.
+C) He said "that I am happy".
+D) He said, "I am happy."
+Answer: D) He said, "I am happy."
+Explanation: Direct Speech presents the speaker's exact words within quotation marks.
+
+Q497. Which sentence is correctly written in Indirect Speech?
+A) He said that he was happy.
+B) He said that "he was happy."
+C) He said, "He was happy."
+D) He said that was he happy.
+Answer: A) He said that he was happy.
+Explanation: Indirect Speech reports the meaning of the original words without quotation marks.
+
+Q498. Which of the following is the correct structure for reporting a WH-question?
+A) Asked + object + that + question word + verb + subject
+B) Asked + object + if + question word + verb
+C) Asked + object + question word + subject + verb
+D) Told + object + question word + verb + subject
+Answer: C) Asked + object + question word + subject + verb
+Explanation: Reported WH-questions retain their question word and follow statement word order.
+
+Q499. Which of the following is the correct structure for reporting a negative imperative?
+A) Reporting verb + object + do not + V1
+B) Reporting verb + object + not to + V1
+C) Reporting verb + object + not + V3
+D) Reporting verb + object + that + not + V1
+Answer: B) Reporting verb + object + not to + V1
+Explanation: Negative commands, requests and advice generally use "not to" followed by the base verb.
+
+Q500. What is the main difference between Direct Speech and Indirect Speech?
+A) Direct Speech always uses Present Tense, while Indirect Speech always uses Past Tense.
+B) Direct Speech is used only for questions.
+C) Indirect Speech always changes the original meaning.
+D) Direct Speech presents the speaker's exact words, while Indirect Speech reports their meaning without necessarily repeating the exact words.
+Answer: D) Direct Speech presents the speaker's exact words, while Indirect Speech reports their meaning without necessarily repeating the exact words.
+Explanation: Direct Speech quotes the original words, whereas Indirect Speech reports the message with appropriate grammatical and contextual changes.   
+
