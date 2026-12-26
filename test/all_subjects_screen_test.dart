@@ -2,6 +2,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:vision_class/screens/all_subjects_screen.dart';
 import 'package:vision_class/screens/history_chapter_list_screen.dart';
+import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
@@ -25,6 +26,13 @@ void main() {
     );
     expect(practice.questions, hasLength(500));
     expect(practice.questions.first.id, 'BSEB-10-DM-01-001');
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(50));
+    expect(find.text('प्राकृतिक आपदाओं का प्रमुख कारण क्या है?'), findsOneWidget);
+    expect(tester.takeException(), isNull);
   });
 
   testWidgets('all subjects lists Hindi and Sanskrit grammar', (tester) async {
