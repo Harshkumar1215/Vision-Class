@@ -1,3 +1,5 @@
+import '../../../screens/practice/mcq_practice_page.dart';
+
 class Class10SanskritGrammarCh01 {
   static const String title = 'संधि';
 
@@ -7,4005 +9,3507 @@ class Class10SanskritGrammarCh01 {
     'विसर्ग संधि',
     'संधि-विच्छेद',
   ];
+
+  static const questions = <MCQQuestion>[
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-001",
+      question: "संधि का शाब्दिक अर्थ क्या है?",
+      options: ["अलगाव", "मेल", "परिवर्तन", "विभाजन"],
+      correctIndex: 1,
+      explanation: "दो वर्णों के मेल से होने वाले परिवर्तन को संधि कहते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-002",
+      question: "संस्कृत व्याकरण में संधि के मुख्य भेद कितने हैं?",
+      options: ["दो", "चार", "तीन", "पाँच"],
+      correctIndex: 2,
+      explanation: "संधि के तीन मुख्य भेद स्वर, व्यंजन और विसर्ग संधि हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-003",
+      question: "दो स्वरों के मेल से होने वाली संधि क्या कहलाती है?",
+      options: ["स्वर संधि", "व्यंजन संधि", "विसर्ग संधि", "समास"],
+      correctIndex: 0,
+      explanation: "दो स्वर वर्णों के मेल से होने वाला परिवर्तन स्वर संधि कहलाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-004",
+      question: "स्वर संधि का दूसरा नाम क्या है?",
+      options: ["हल् संधि", "विसर्ग संधि", "व्यंजन संधि", "अच् संधि"],
+      correctIndex: 3,
+      explanation: "संस्कृत व्याकरण में स्वरों को अच् कहा जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-005",
+      question: "स्वर संधि के प्रमुख भेद कितने हैं?",
+      options: ["तीन", "पाँच", "सात", "चार"],
+      correctIndex: 1,
+      explanation: "दीर्घ, गुण, वृद्धि, यण् और अयादि स्वर संधि के पाँच प्रमुख भेद हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-006",
+      question: "दीर्घ संधि का सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "वृद्धिरेचि", "अकः सवर्णे दीर्घः", "इको यणचि"],
+      correctIndex: 2,
+      explanation: "सवर्ण स्वरों के मेल से दीर्घ स्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-007",
+      question: "अ + अ का संधि रूप क्या होगा?",
+      options: ["आ", "इ", "ए", "ओ"],
+      correctIndex: 0,
+      explanation: "दीर्घ संधि के अनुसार अ + अ = आ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-008",
+      question: "अ + आ का संधि रूप क्या होगा?",
+      options: ["अ", "ए", "ऐ", "आ"],
+      correctIndex: 3,
+      explanation: "अ और आ के मेल से आ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-009",
+      question: "आ + अ का संधि रूप क्या होगा?",
+      options: ["ओ", "आ", "ए", "ऐ"],
+      correctIndex: 1,
+      explanation: "आ + अ = आ दीर्घ संधि का नियम है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-010",
+      question: "आ + आ का संधि रूप क्या होगा?",
+      options: ["अ", "ऐ", "आ", "औ"],
+      correctIndex: 2,
+      explanation: "दो आ स्वरों के मेल से आ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-011",
+      question: "इ + इ का संधि रूप क्या होगा?",
+      options: ["ई", "ए", "ऐ", "इ"],
+      correctIndex: 0,
+      explanation: "इ + इ = ई दीर्घ संधि का उदाहरण है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-012",
+      question: "इ + ई का संधि रूप क्या होगा?",
+      options: ["इ", "ए", "य्", "ई"],
+      correctIndex: 3,
+      explanation: "इ और ई के मेल से ई बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-013",
+      question: "ई + इ का संधि रूप क्या होगा?",
+      options: ["ए", "ई", "ऐ", "इ"],
+      correctIndex: 1,
+      explanation: "ई + इ = ई होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-014",
+      question: "ई + ई का संधि रूप क्या होगा?",
+      options: ["इ", "ऐ", "ई", "ए"],
+      correctIndex: 2,
+      explanation: "दो ई स्वरों के मेल से ई बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-015",
+      question: "उ + उ का संधि रूप क्या होगा?",
+      options: ["ऊ", "ओ", "औ", "उ"],
+      correctIndex: 0,
+      explanation: "उ + उ = ऊ दीर्घ संधि का नियम है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-016",
+      question: "उ + ऊ का संधि रूप क्या होगा?",
+      options: ["ओ", "औ", "उ", "ऊ"],
+      correctIndex: 3,
+      explanation: "उ और ऊ के मेल से ऊ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-017",
+      question: "ऊ + उ का संधि रूप क्या होगा?",
+      options: ["उ", "ऊ", "ओ", "औ"],
+      correctIndex: 1,
+      explanation: "ऊ + उ = ऊ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-018",
+      question: "ऊ + ऊ का संधि रूप क्या होगा?",
+      options: ["ओ", "औ", "ऊ", "उ"],
+      correctIndex: 2,
+      explanation: "दो ऊ स्वरों के मेल से ऊ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-019",
+      question: "देव + आलय का संधि रूप क्या है?",
+      options: ["देवालय", "देवलय", "देवोलय", "देवेलय"],
+      correctIndex: 0,
+      explanation: "अ + आ = आ होने से देवालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-020",
+      question: "विद्या + आलय का संधि रूप क्या है?",
+      options: ["विद्योलय", "विद्येलय", "विदयालय", "विद्यालय"],
+      correctIndex: 3,
+      explanation: "आ + आ = आ होने से विद्यालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-021",
+      question: "हिम + आलय का संधि रूप क्या है?",
+      options: ["हिमोलय", "हिमालय", "हिमेलय", "हिमलय"],
+      correctIndex: 1,
+      explanation: "अ + आ = आ होने से हिमालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-022",
+      question: "धर्म + अर्थ का संधि रूप क्या है?",
+      options: ["धर्मर्थ", "धर्मेर्थ", "धर्मार्थ", "धर्मोर्थ"],
+      correctIndex: 2,
+      explanation: "अ + अ = आ होने से धर्मार्थ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-023",
+      question: "पुस्तक + आलय का संधि रूप क्या है?",
+      options: ["पुस्तकालय", "पुस्तकलय", "पुस्तकेलय", "पुस्तकोलय"],
+      correctIndex: 0,
+      explanation: "अ + आ = आ होने से पुस्तकालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-024",
+      question: "शिव + आलय का संधि रूप क्या है?",
+      options: ["शिवोलय", "शिवेलय", "शिवलय", "शिवालय"],
+      correctIndex: 3,
+      explanation: "अ + आ = आ होने से शिवालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-025",
+      question: "महा + आत्मा का संधि रूप क्या है?",
+      options: ["महोत्मा", "महात्मा", "महेत्मा", "महातमा"],
+      correctIndex: 1,
+      explanation: "आ + आ = आ होने से महात्मा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-026",
+      question: "परम + आत्मा का संधि रूप क्या है?",
+      options: ["परमोात्मा", "परमेत्मा", "परमात्मा", "परमत्मा"],
+      correctIndex: 2,
+      explanation: "अ + आ = आ होने से परमात्मा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-027",
+      question: "सूर्य + अस्त का संधि रूप क्या है?",
+      options: ["सूर्यास्त", "सूर्यस्त", "सूर्येस्त", "सूर्योस्त"],
+      correctIndex: 0,
+      explanation: "अ + अ = आ होने से सूर्यास्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-028",
+      question: "राम + अवतार का संधि रूप क्या है?",
+      options: ["रामोवतार", "रामेवतार", "रामवतार", "रामावतार"],
+      correctIndex: 3,
+      explanation: "अ + अ = आ होने से रामावतार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-029",
+      question: "दया + आनन्द का संधि रूप क्या है?",
+      options: ["दयोनन्द", "दयानन्द", "दयेनन्द", "दयनन्द"],
+      correctIndex: 1,
+      explanation: "आ + आ = आ होने से दयानन्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-030",
+      question: "विद्या + अर्थी का संधि रूप क्या है?",
+      options: ["विद्यर्थी", "विद्योर्थी", "विद्यार्थी", "विद्येर्थी"],
+      correctIndex: 2,
+      explanation: "आ + अ = आ होने से विद्यार्थी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-031",
+      question: "गिरि + ईश का संधि रूप क्या है?",
+      options: ["गिरीश", "गिरेश", "गिरैश", "गिरिश"],
+      correctIndex: 0,
+      explanation: "इ + ई = ई होने से गिरीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-032",
+      question: "हरि + ईश का संधि रूप क्या है?",
+      options: ["हरेश", "हरैश", "हरिश", "हरीश"],
+      correctIndex: 3,
+      explanation: "इ + ई = ई होने से हरीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-033",
+      question: "कवि + इन्द्र का संधि रूप क्या है?",
+      options: ["कवेन्द्र", "कवीन्द्र", "कविन्द्र", "कवैन्द्र"],
+      correctIndex: 1,
+      explanation: "इ + इ = ई होने से कवीन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-034",
+      question: "मुनि + इन्द्र का संधि रूप क्या है?",
+      options: ["मुनेन्द्र", "मुनिन्द्र", "मुनीन्द्र", "मुनैन्द्र"],
+      correctIndex: 2,
+      explanation: "इ + इ = ई होने से मुनीन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-035",
+      question: "रवि + इन्द्र का संधि रूप क्या है?",
+      options: ["रवीन्द्र", "रवेन्द्र", "रविन्द्र", "रवैन्द्र"],
+      correctIndex: 0,
+      explanation: "इ + इ = ई होने से रवीन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-036",
+      question: "कपि + ईश का संधि रूप क्या है?",
+      options: ["कपेश", "कपैश", "कपिश", "कपीश"],
+      correctIndex: 3,
+      explanation: "इ + ई = ई होने से कपीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-037",
+      question: "मही + इन्द्र का संधि रूप क्या है?",
+      options: ["महेन्द्र", "महीन्द्र", "महिन्द्र", "महैन्द्र"],
+      correctIndex: 1,
+      explanation: "ई + इ = ई होने से महीन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-038",
+      question: "रजनी + ईश का संधि रूप क्या है?",
+      options: ["रजनेश", "रजनिश", "रजनीश", "रजनैश"],
+      correctIndex: 2,
+      explanation: "ई + ई = ई होने से रजनीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-039",
+      question: "सु + उक्ति का संधि रूप क्या है?",
+      options: ["सूक्ति", "सोक्ति", "सौक्ति", "सुक्ति"],
+      correctIndex: 0,
+      explanation: "उ + उ = ऊ होने से सूक्ति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-040",
+      question: "भानु + उदय का संधि रूप क्या है?",
+      options: ["भानोदय", "भानौदय", "भानुदय", "भानूदय"],
+      correctIndex: 3,
+      explanation: "उ + उ = ऊ होने से भानूदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-041",
+      question: "गुरु + उपदेश का संधि रूप क्या है?",
+      options: ["गुरोपदेश", "गुरूपदेश", "गुरुपदेश", "गुरौपदेश"],
+      correctIndex: 1,
+      explanation: "उ + उ = ऊ होने से गुरूपदेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-042",
+      question: "लघु + उत्तर का संधि रूप क्या है?",
+      options: ["लघोत्तर", "लघुत्तर", "लघूत्तर", "लघौत्तर"],
+      correctIndex: 2,
+      explanation: "उ + उ = ऊ होने से लघूत्तर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-043",
+      question: "सिन्धु + ऊर्मि का संधि रूप क्या है?",
+      options: ["सिन्धूर्मि", "सिन्धोर्मि", "सिन्धौर्मि", "सिन्धुर्मि"],
+      correctIndex: 0,
+      explanation: "उ + ऊ = ऊ होने से सिन्धूर्मि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-044",
+      question: "वधू + उत्सव का संधि रूप क्या है?",
+      options: ["वधोत्सव", "वधौत्सव", "वधुत्सव", "वधूत्सव"],
+      correctIndex: 3,
+      explanation: "ऊ + उ = ऊ होने से वधूत्सव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-045",
+      question: "गुण संधि का सूत्र कौन-सा है?",
+      options: ["वृद्धिरेचि", "आद्गुणः", "इको यणचि", "अकः सवर्णे दीर्घः"],
+      correctIndex: 1,
+      explanation: "आद्गुणः गुण संधि का सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-046",
+      question: "अ + इ का संधि रूप क्या होगा?",
+      options: ["ऐ", "ई", "ए", "आ"],
+      correctIndex: 2,
+      explanation: "गुण संधि में अ + इ = ए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-047",
+      question: "अ + ई का संधि रूप क्या होगा?",
+      options: ["ए", "ऐ", "ई", "आ"],
+      correctIndex: 0,
+      explanation: "अ और ई के मेल से ए बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-048",
+      question: "आ + इ का संधि रूप क्या होगा?",
+      options: ["ऐ", "ई", "आ", "ए"],
+      correctIndex: 3,
+      explanation: "गुण संधि के अनुसार आ + इ = ए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-049",
+      question: "आ + ई का संधि रूप क्या होगा?",
+      options: ["ऐ", "ए", "ई", "इ"],
+      correctIndex: 1,
+      explanation: "आ और ई के मेल से ए बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-050",
+      question: "अ + उ का संधि रूप क्या होगा?",
+      options: ["औ", "ऊ", "ओ", "आ"],
+      correctIndex: 2,
+      explanation: "गुण संधि में अ + उ = ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-051",
+      question: "अ + ऊ का संधि रूप क्या होगा?",
+      options: ["ओ", "औ", "ऊ", "उ"],
+      correctIndex: 0,
+      explanation: "अ और ऊ के मेल से ओ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-052",
+      question: "आ + उ का संधि रूप क्या होगा?",
+      options: ["औ", "ऊ", "आ", "ओ"],
+      correctIndex: 3,
+      explanation: "आ + उ = ओ गुण संधि का नियम है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-053",
+      question: "आ + ऊ का संधि रूप क्या होगा?",
+      options: ["औ", "ओ", "ऊ", "आ"],
+      correctIndex: 1,
+      explanation: "आ और ऊ के मेल से ओ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-054",
+      question: "अ + ऋ का संधि रूप क्या होगा?",
+      options: ["आर्", "ऋ", "अर्", "र्"],
+      correctIndex: 2,
+      explanation: "गुण संधि में अ + ऋ = अर् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-055",
+      question: "आ + ऋ का संधि रूप क्या होगा?",
+      options: ["अर्", "आर्", "ऋ", "र्"],
+      correctIndex: 0,
+      explanation: "गुण संधि के अनुसार आ + ऋ = अर् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-056",
+      question: "देव + इन्द्र का संधि रूप क्या है?",
+      options: ["देवेन्द्र", "देवीन्द्र", "देवैन्द्र", "देविन्द्र"],
+      correctIndex: 0,
+      explanation: "अ + इ = ए होने से देवेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-057",
+      question: "नर + इन्द्र का संधि रूप क्या है?",
+      options: ["नरीन्द्र", "नरेन्द्र", "नरैन्द्र", "नरिन्द्र"],
+      correctIndex: 1,
+      explanation: "अ + इ = ए होने से नरेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-058",
+      question: "महा + इन्द्र का संधि रूप क्या है?",
+      options: ["महैन्द्र", "महीन्द्र", "महेन्द्र", "महिन्द्र"],
+      correctIndex: 2,
+      explanation: "आ + इ = ए होने से महेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-059",
+      question: "गण + ईश का संधि रूप क्या है?",
+      options: ["गणीश", "गणैश", "गणिश", "गणेश"],
+      correctIndex: 3,
+      explanation: "अ + ई = ए होने से गणेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-060",
+      question: "परम + ईश्वर का संधि रूप क्या है?",
+      options: ["परमेश्वर", "परमीश्वर", "परमौश्वर", "परमिश्वर"],
+      correctIndex: 0,
+      explanation: "अ + ई = ए होने से परमेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-061",
+      question: "महा + ईश्वर का संधि रूप क्या है?",
+      options: ["महीश्वर", "महेश्वर", "महैश्वर", "महोश्वर"],
+      correctIndex: 1,
+      explanation: "आ + ई = ए होने से महेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-062",
+      question: "लोक + ईश का संधि रूप क्या है?",
+      options: ["लोकीश", "लोकैश", "लोकेश", "लोकिश"],
+      correctIndex: 2,
+      explanation: "अ + ई = ए होने से लोकेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-063",
+      question: "दिन + ईश का संधि रूप क्या है?",
+      options: ["दिनीश", "दिनैश", "दिनिश", "दिनेश"],
+      correctIndex: 3,
+      explanation: "अ + ई = ए होने से दिनेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-064",
+      question: "सुर + इन्द्र का संधि रूप क्या है?",
+      options: ["सुरेन्द्र", "सुरीन्द्र", "सुरैन्द्र", "सुरिन्द्र"],
+      correctIndex: 0,
+      explanation: "अ + इ = ए होने से सुरेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-065",
+      question: "राज + इन्द्र का संधि रूप क्या है?",
+      options: ["राजीन्द्र", "राजेन्द्र", "राजैन्द्र", "राजिन्द्र"],
+      correctIndex: 1,
+      explanation: "अ + इ = ए होने से राजेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-066",
+      question: "गज + इन्द्र का संधि रूप क्या है?",
+      options: ["गजीन्द्र", "गजैन्द्र", "गजेन्द्र", "गजिन्द्र"],
+      correctIndex: 2,
+      explanation: "अ + इ = ए होने से गजेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-067",
+      question: "नील + उत्पल का संधि रूप क्या है?",
+      options: ["नीलूत्पल", "नीलौत्पल", "नीलुत्पल", "नीलोत्पल"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से नीलोत्पल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-068",
+      question: "सूर्य + उदय का संधि रूप क्या है?",
+      options: ["सूर्योदय", "सूर्युदय", "सूर्यौदय", "सूर्यादय"],
+      correctIndex: 0,
+      explanation: "अ + उ = ओ होने से सूर्योदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-069",
+      question: "चन्द्र + उदय का संधि रूप क्या है?",
+      options: ["चन्द्रुदय", "चन्द्रोदय", "चन्द्रौदय", "चन्द्रादय"],
+      correctIndex: 1,
+      explanation: "अ + उ = ओ होने से चन्द्रोदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-070",
+      question: "महा + उत्सव का संधि रूप क्या है?",
+      options: ["महौत्सव", "महूत्सव", "महोत्सव", "महुत्सव"],
+      correctIndex: 2,
+      explanation: "आ + उ = ओ होने से महोत्सव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-071",
+      question: "पर + उपकार का संधि रूप क्या है?",
+      options: ["परुपकार", "परौपकार", "परूपकार", "परोपकार"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से परोपकार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-072",
+      question: "हित + उपदेश का संधि रूप क्या है?",
+      options: ["हितोपदेश", "हितुपदेश", "हितौपदेश", "हितूपदेश"],
+      correctIndex: 0,
+      explanation: "अ + उ = ओ होने से हितोपदेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-073",
+      question: "पुरुष + उत्तम का संधि रूप क्या है?",
+      options: ["पुरुषुत्तम", "पुरुषोत्तम", "पुरुषौत्तम", "पुरुषूत्तम"],
+      correctIndex: 1,
+      explanation: "अ + उ = ओ होने से पुरुषोत्तम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-074",
+      question: "नर + उत्तम का संधि रूप क्या है?",
+      options: ["नरुत्तम", "नरौत्तम", "नरोत्तम", "नरूत्तम"],
+      correctIndex: 2,
+      explanation: "अ + उ = ओ होने से नरोत्तम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-075",
+      question: "गंगा + उदक का संधि रूप क्या है?",
+      options: ["गंगौदक", "गंगुदक", "गंगूदक", "गंगोदक"],
+      correctIndex: 3,
+      explanation: "आ + उ = ओ होने से गंगोदक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-076",
+      question: "यथा + उचित का संधि रूप क्या है?",
+      options: ["यथोचित", "यथौचित", "यथुचित", "यथूचित"],
+      correctIndex: 0,
+      explanation: "आ + उ = ओ होने से यथोचित बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-077",
+      question: "महा + ऊर्मि का संधि रूप क्या है?",
+      options: ["महौर्मि", "महोर्मि", "महूर्मि", "महुर्मि"],
+      correctIndex: 1,
+      explanation: "आ + ऊ = ओ होने से महोर्मि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-078",
+      question: "देव + ऋषि का संधि रूप क्या है?",
+      options: ["देवार्षि", "देवऋषि", "देवर्षि", "देवेर्षि"],
+      correctIndex: 2,
+      explanation: "अ + ऋ = अर् होने से देवर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-079",
+      question: "महा + ऋषि का संधि रूप क्या है?",
+      options: ["महार्षि", "महऋषि", "महेर्षि", "महर्षि"],
+      correctIndex: 3,
+      explanation: "आ + ऋ = अर् होने से महर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-080",
+      question: "राज + ऋषि का संधि रूप क्या है?",
+      options: ["राजर्षि", "राजार्षि", "राजेर्षि", "राजऋषि"],
+      correctIndex: 0,
+      explanation: "अ + ऋ = अर् होने से राजर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-081",
+      question: "ब्रह्म + ऋषि का संधि रूप क्या है?",
+      options: ["ब्रह्मार्षि", "ब्रह्मर्षि", "ब्रह्मेर्षि", "ब्रह्मऋषि"],
+      correctIndex: 1,
+      explanation: "अ + ऋ = अर् होने से ब्रह्मर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-082",
+      question: "सप्त + ऋषि का संधि रूप क्या है?",
+      options: ["सप्तार्षि", "सप्तेर्षि", "सप्तर्षि", "सप्तऋषि"],
+      correctIndex: 2,
+      explanation: "अ + ऋ = अर् होने से सप्तर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-083",
+      question: "वृद्धि संधि का सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "इको यणचि", "एचोऽयवायावः", "वृद्धिरेचि"],
+      correctIndex: 3,
+      explanation: "वृद्धिरेचि वृद्धि संधि का सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-084",
+      question: "अ + ए का संधि रूप क्या होगा?",
+      options: ["ऐ", "ए", "ई", "आ"],
+      correctIndex: 0,
+      explanation: "वृद्धि संधि में अ + ए = ऐ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-085",
+      question: "अ + ऐ का संधि रूप क्या होगा?",
+      options: ["ए", "ऐ", "आ", "ई"],
+      correctIndex: 1,
+      explanation: "अ और ऐ के मेल से ऐ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-086",
+      question: "आ + ए का संधि रूप क्या होगा?",
+      options: ["ए", "आ", "ऐ", "ई"],
+      correctIndex: 2,
+      explanation: "वृद्धि संधि के अनुसार आ + ए = ऐ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-087",
+      question: "आ + ऐ का संधि रूप क्या होगा?",
+      options: ["ए", "ई", "आ", "ऐ"],
+      correctIndex: 3,
+      explanation: "आ और ऐ के मेल से ऐ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-088",
+      question: "अ + ओ का संधि रूप क्या होगा?",
+      options: ["औ", "ओ", "ऊ", "आ"],
+      correctIndex: 0,
+      explanation: "वृद्धि संधि में अ + ओ = औ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-089",
+      question: "अ + औ का संधि रूप क्या होगा?",
+      options: ["ओ", "औ", "ऊ", "उ"],
+      correctIndex: 1,
+      explanation: "अ और औ के मेल से औ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-090",
+      question: "आ + ओ का संधि रूप क्या होगा?",
+      options: ["ओ", "ऊ", "औ", "आ"],
+      correctIndex: 2,
+      explanation: "वृद्धि संधि के अनुसार आ + ओ = औ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-091",
+      question: "आ + औ का संधि रूप क्या होगा?",
+      options: ["ओ", "ऊ", "आ", "औ"],
+      correctIndex: 3,
+      explanation: "आ और औ के मेल से औ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-092",
+      question: "सदा + एव का संधि रूप क्या है?",
+      options: ["सदैव", "सदेव", "सदाव", "सदिव"],
+      correctIndex: 0,
+      explanation: "आ + ए = ऐ होने से सदैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-093",
+      question: "तथा + एव का संधि रूप क्या है?",
+      options: ["तथेव", "तथैव", "तथाव", "तथिव"],
+      correctIndex: 1,
+      explanation: "आ + ए = ऐ होने से तथैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-094",
+      question: "यथा + एव का संधि रूप क्या है?",
+      options: ["यथेव", "यथाव", "यथैव", "यथिव"],
+      correctIndex: 2,
+      explanation: "आ + ए = ऐ होने से यथैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-095",
+      question: "एक + एक का संधि रूप क्या है?",
+      options: ["एकेक", "एकाक", "एकिक", "एकैक"],
+      correctIndex: 3,
+      explanation: "अ + ए = ऐ होने से एकैक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-096",
+      question: "मत + ऐक्य का संधि रूप क्या है?",
+      options: ["मतैक्य", "मतेक्य", "मताक्य", "मतिक्य"],
+      correctIndex: 0,
+      explanation: "अ + ऐ = ऐ होने से मतैक्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-097",
+      question: "महा + ऐश्वर्य का संधि रूप क्या है?",
+      options: ["महेश्वर्य", "महैश्वर्य", "महीश्वर्य", "महाश्वर्य"],
+      correctIndex: 1,
+      explanation: "आ + ऐ = ऐ होने से महैश्वर्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-098",
+      question: "जल + ओघ का संधि रूप क्या है?",
+      options: ["जलोघ", "जलूघ", "जलौघ", "जलाघ"],
+      correctIndex: 2,
+      explanation: "अ + ओ = औ होने से जलौघ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-099",
+      question: "वन + औषधि का संधि रूप क्या है?",
+      options: ["वनोषधि", "वनूषधि", "वनाषधि", "वनौषधि"],
+      correctIndex: 3,
+      explanation: "अ + औ = औ होने से वनौषधि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-100",
+      question: "महा + औषधि का संधि रूप क्या है?",
+      options: ["महौषधि", "महोषधि", "महूषधि", "महाषधि"],
+      correctIndex: 0,
+      explanation: "आ + औ = औ होने से महौषधि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-101",
+      question: "यण् संधि का सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "इको यणचि", "वृद्धिरेचि", "एचोऽयवायावः"],
+      correctIndex: 1,
+      explanation: "इको यणचि यण् संधि का सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-102",
+      question: "यण् संधि में इ और ई के स्थान पर कौन-सा वर्ण आता है?",
+      options: ["व्", "र्", "य्", "ल्"],
+      correctIndex: 2,
+      explanation: "असमान स्वर परे होने पर इ और ई के स्थान पर य् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-103",
+      question: "यण् संधि में उ और ऊ के स्थान पर कौन-सा वर्ण आता है?",
+      options: ["व्", "य्", "र्", "ल्"],
+      correctIndex: 0,
+      explanation: "असमान स्वर परे होने पर उ और ऊ के स्थान पर व् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-104",
+      question: "यण् संधि में ऋ के स्थान पर कौन-सा वर्ण आता है?",
+      options: ["य्", "व्", "ल्", "र्"],
+      correctIndex: 3,
+      explanation: "असमान स्वर परे होने पर ऋ के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-105",
+      question: "यण् संधि में ऌ के स्थान पर कौन-सा वर्ण आता है?",
+      options: ["र्", "ल्", "व्", "य्"],
+      correctIndex: 1,
+      explanation: "असमान स्वर परे होने पर ऌ के स्थान पर ल् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-106",
+      question: "इति + आदि का संधि रूप क्या है?",
+      options: ["इतीदि", "इतेदि", "इत्यादि", "इतादि"],
+      correctIndex: 2,
+      explanation: "इ + आ = या होने से इत्यादि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-107",
+      question: "प्रति + एक का संधि रूप क्या है?",
+      options: ["प्रत्येक", "प्रतीक", "प्रतेक", "प्रतैक"],
+      correctIndex: 0,
+      explanation: "इ + ए = ये होने से प्रत्येक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-108",
+      question: "अति + अधिक का संधि रूप क्या है?",
+      options: ["अताधिक", "अतीधिक", "अतेधिक", "अत्यधिक"],
+      correctIndex: 3,
+      explanation: "इ + अ = य होने से अत्यधिक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-109",
+      question: "अति + आचार का संधि रूप क्या है?",
+      options: ["अताचार", "अत्याचार", "अतीचार", "अतेचार"],
+      correctIndex: 1,
+      explanation: "इ + आ = या होने से अत्याचार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-110",
+      question: "अति + उत्तम का संधि रूप क्या है?",
+      options: ["अतोत्तम", "अतूत्तम", "अत्युत्तम", "अतौत्तम"],
+      correctIndex: 2,
+      explanation: "इ + उ = यु होने से अत्युत्तम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-111",
+      question: "अति + आवश्यक का संधि रूप क्या है?",
+      options: ["अत्यावश्यक", "अतावश्यक", "अतीवश्यक", "अतेवश्यक"],
+      correctIndex: 0,
+      explanation: "इ के स्थान पर य् होने से अत्यावश्यक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-112",
+      question: "अभि + आगत का संधि रूप क्या है?",
+      options: ["अभिगत", "अभागत", "अभीगत", "अभ्यागत"],
+      correctIndex: 3,
+      explanation: "इ + आ = या होने से अभ्यागत बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-113",
+      question: "अभि + उदय का संधि रूप क्या है?",
+      options: ["अभोदय", "अभ्युदय", "अभूदय", "अभौदय"],
+      correctIndex: 1,
+      explanation: "इ + उ = यु होने से अभ्युदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-114",
+      question: "अभि + अर्थना का संधि रूप क्या है?",
+      options: ["अभार्थना", "अभीर्थना", "अभ्यर्थना", "अभेर्थना"],
+      correctIndex: 2,
+      explanation: "इ + अ = य होने से अभ्यर्थना बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-115",
+      question: "अधि + अक्ष का संधि रूप क्या है?",
+      options: ["अध्यक्ष", "अधाक्ष", "अधीक्ष", "अधेक्ष"],
+      correctIndex: 0,
+      explanation: "इ के स्थान पर य् होने से अध्यक्ष बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-116",
+      question: "अधि + अयन का संधि रूप क्या है?",
+      options: ["अधायन", "अधीयन", "अधेयन", "अध्ययन"],
+      correctIndex: 3,
+      explanation: "इ + अ = य होने से अध्ययन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-117",
+      question: "अधि + आत्म का संधि रूप क्या है?",
+      options: ["अधात्म", "अध्यात्म", "अधीत्म", "अधेत्म"],
+      correctIndex: 1,
+      explanation: "इ + आ = या होने से अध्यात्म बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-118",
+      question: "अधि + आपक का संधि रूप क्या है?",
+      options: ["अधापक", "अधीपक", "अध्यापक", "अधेपक"],
+      correctIndex: 2,
+      explanation: "इ + आ = या होने से अध्यापक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-119",
+      question: "प्रति + उत्तर का संधि रूप क्या है?",
+      options: ["प्रत्युत्तर", "प्रतोत्तर", "प्रतूत्तर", "प्रतौत्तर"],
+      correctIndex: 0,
+      explanation: "इ + उ = यु होने से प्रत्युत्तर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-120",
+      question: "प्रति + आशा का संधि रूप क्या है?",
+      options: ["प्रताशा", "प्रतीशा", "प्रतैशा", "प्रत्याशा"],
+      correctIndex: 3,
+      explanation: "इ + आ = या होने से प्रत्याशा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-121",
+      question: "प्रति + अक्ष का संधि रूप क्या है?",
+      options: ["प्रताक्ष", "प्रत्यक्ष", "प्रतीक्ष", "प्रतेक्ष"],
+      correctIndex: 1,
+      explanation: "इ + अ = य होने से प्रत्यक्ष बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-122",
+      question: "यदि + अपि का संधि रूप क्या है?",
+      options: ["यदापि", "यदीपि", "यद्यपि", "यदेपि"],
+      correctIndex: 2,
+      explanation: "इ + अ = य होने से यद्यपि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-123",
+      question: "नदी + अम्बु का संधि रूप क्या है?",
+      options: ["नद्यम्बु", "नदीम्बु", "नदाम्बु", "नदेम्बु"],
+      correctIndex: 0,
+      explanation: "ई के स्थान पर य् होने से नद्यम्बु बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-124",
+      question: "देवी + आगमन का संधि रूप क्या है?",
+      options: ["देवागमन", "देवीगमन", "देवेगमन", "देव्यागमन"],
+      correctIndex: 3,
+      explanation: "ई + आ = या होने से देव्यागमन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-125",
+      question: "सु + आगतम् का संधि रूप क्या है?",
+      options: ["सूगतम्", "स्वागतम्", "सोगतम्", "सौगतम्"],
+      correctIndex: 1,
+      explanation: "उ + आ = वा होने से स्वागतम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-126",
+      question: "सु + अल्प का संधि रूप क्या है?",
+      options: ["साल्प", "सोल्प", "स्वल्प", "सूल्प"],
+      correctIndex: 2,
+      explanation: "उ + अ = व होने से स्वल्प बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-127",
+      question: "अनु + एषण का संधि रूप क्या है?",
+      options: ["अन्वेषण", "अनूषण", "अनोषण", "अनैषण"],
+      correctIndex: 0,
+      explanation: "उ + ए = वे होने से अन्वेषण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-128",
+      question: "अनु + अय का संधि रूप क्या है?",
+      options: ["अनाय", "अनूय", "अनोय", "अन्वय"],
+      correctIndex: 3,
+      explanation: "उ + अ = व होने से अन्वय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-129",
+      question: "अनु + इति का संधि रूप क्या है?",
+      options: ["अनेति", "अन्विति", "अनूति", "अनोति"],
+      correctIndex: 1,
+      explanation: "उ + इ = वि होने से अन्विति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-130",
+      question: "मधु + अरि का संधि रूप क्या है?",
+      options: ["मधारि", "मधूरि", "मध्वरि", "मधोरि"],
+      correctIndex: 2,
+      explanation: "उ के स्थान पर व् होने से मध्वरि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-131",
+      question: "गुरु + आज्ञा का संधि रूप क्या है?",
+      options: ["गुर्वाज्ञा", "गुराज्ञा", "गुरूज्ञा", "गुरोज्ञा"],
+      correctIndex: 0,
+      explanation: "उ + आ = वा होने से गुर्वाज्ञा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-132",
+      question: "वधू + आगमन का संधि रूप क्या है?",
+      options: ["वधागमन", "वधूगमन", "वधोगमन", "वध्वागमन"],
+      correctIndex: 3,
+      explanation: "ऊ के स्थान पर व् होने से वध्वागमन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-133",
+      question: "पितृ + आज्ञा का संधि रूप क्या है?",
+      options: ["पिताज्ञा", "पित्राज्ञा", "पितृज्ञा", "पितोाज्ञा"],
+      correctIndex: 1,
+      explanation: "ऋ के स्थान पर र् होने से पित्राज्ञा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-134",
+      question: "मातृ + आदेश का संधि रूप क्या है?",
+      options: ["मातादेश", "मातृदेश", "मात्रादेश", "मातोदेश"],
+      correctIndex: 2,
+      explanation: "ऋ + आ = रा होने से मात्रादेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-135",
+      question: "अयादि संधि का सूत्र कौन-सा है?",
+      options: ["एचोऽयवायावः", "आद्गुणः", "वृद्धिरेचि", "इको यणचि"],
+      correctIndex: 0,
+      explanation: "एचोऽयवायावः अयादि संधि का सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-136",
+      question: "अयादि संधि में ए के स्थान पर क्या होता है?",
+      options: ["अव्", "आय्", "आव्", "अय्"],
+      correctIndex: 3,
+      explanation: "स्वर परे होने पर ए के स्थान पर अय् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-137",
+      question: "अयादि संधि में ऐ के स्थान पर क्या होता है?",
+      options: ["अय्", "आय्", "अव्", "आव्"],
+      correctIndex: 1,
+      explanation: "स्वर परे होने पर ऐ के स्थान पर आय् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-138",
+      question: "अयादि संधि में ओ के स्थान पर क्या होता है?",
+      options: ["अय्", "आय्", "अव्", "आव्"],
+      correctIndex: 2,
+      explanation: "स्वर परे होने पर ओ के स्थान पर अव् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-139",
+      question: "अयादि संधि में औ के स्थान पर क्या होता है?",
+      options: ["आव्", "अव्", "अय्", "आय्"],
+      correctIndex: 0,
+      explanation: "स्वर परे होने पर औ के स्थान पर आव् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-140",
+      question: "ने + अन का संधि रूप क्या है?",
+      options: ["नान", "नीन", "नेन", "नयन"],
+      correctIndex: 3,
+      explanation: "ए के स्थान पर अय् होने से नयन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-141",
+      question: "शे + अन का संधि रूप क्या है?",
+      options: ["शान", "शयन", "शीन", "शेन"],
+      correctIndex: 1,
+      explanation: "ए के स्थान पर अय् होने से शयन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-142",
+      question: "गै + अक का संधि रूप क्या है?",
+      options: ["गयक", "गेक", "गायक", "गौक"],
+      correctIndex: 2,
+      explanation: "ऐ के स्थान पर आय् होने से गायक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-143",
+      question: "नै + अक का संधि रूप क्या है?",
+      options: ["नायक", "नयक", "नेक", "नौक"],
+      correctIndex: 0,
+      explanation: "ऐ के स्थान पर आय् होने से नायक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-144",
+      question: "पो + अन का संधि रूप क्या है?",
+      options: ["पान", "पायन", "पोन", "पवन"],
+      correctIndex: 3,
+      explanation: "ओ के स्थान पर अव् होने से पवन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-145",
+      question: "भो + अन का संधि रूप क्या है?",
+      options: ["भान", "भवन", "भोन", "भावन"],
+      correctIndex: 1,
+      explanation: "ओ के स्थान पर अव् होने से भवन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-146",
+      question: "नौ + इक का संधि रूप क्या है?",
+      options: ["नविक", "नौक", "नाविक", "नायक"],
+      correctIndex: 2,
+      explanation: "औ के स्थान पर आव् होने से नाविक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-147",
+      question: "पौ + अक का संधि रूप क्या है?",
+      options: ["पावक", "पवक", "पायक", "पोक"],
+      correctIndex: 0,
+      explanation: "औ के स्थान पर आव् होने से पावक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-148",
+      question: "स्वागत शब्द में कौन-सी संधि है?",
+      options: ["गुण संधि", "वृद्धि संधि", "दीर्घ संधि", "यण् संधि"],
+      correctIndex: 3,
+      explanation: "सु + आगत = स्वागत में उ के स्थान पर व् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-149",
+      question: "गायक शब्द में कौन-सी संधि है?",
+      options: ["दीर्घ संधि", "अयादि संधि", "गुण संधि", "यण् संधि"],
+      correctIndex: 1,
+      explanation: "गै + अक = गायक में ऐ के स्थान पर आय् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-150",
+      question: "निम्नलिखित में कौन-सा शब्द वृद्धि संधि का उदाहरण है?",
+      options: ["इत्यादि", "विद्यालय", "सदैव", "महोत्सव"],
+      correctIndex: 2,
+      explanation: "सदा + एव = सदैव में आ + ए = ऐ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-151",
+      question: "व्यंजन संधि का दूसरा नाम क्या है?",
+      options: ["हल् संधि", "अच् संधि", "स्वर संधि", "विसर्ग संधि"],
+      correctIndex: 0,
+      explanation: "संस्कृत व्याकरण में व्यंजनों को हल् कहा जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-152",
+      question: "व्यंजन संधि में मुख्य रूप से किस वर्ण में परिवर्तन होता है?",
+      options: ["केवल स्वर में", "केवल विसर्ग में", "केवल मात्रा में", "व्यंजन में"],
+      correctIndex: 3,
+      explanation: "व्यंजन संधि में संधि के कारण व्यंजन वर्ण में परिवर्तन होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-153",
+      question: "जश्त्व संधि का प्रमुख सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "झलां जशोऽन्ते", "वृद्धिरेचि", "इको यणचि"],
+      correctIndex: 1,
+      explanation: "पद के अन्त में झल् वर्णों के स्थान पर जश् वर्ण होने का यह सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-154",
+      question: "निम्नलिखित में कौन-सा जश् वर्ण है?",
+      options: ["क्", "च्", "ग्", "त्"],
+      correctIndex: 2,
+      explanation: "जश् प्रत्याहार में ज्, ब्, ग्, ड् और द् आते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-155",
+      question: "क् का जश्त्व रूप क्या है?",
+      options: ["ग्", "ख्", "घ्", "ङ्"],
+      correctIndex: 0,
+      explanation: "जश्त्व संधि में क् के स्थान पर ग् हो सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-156",
+      question: "च् का जश्त्व रूप क्या है?",
+      options: ["छ्", "झ्", "ञ्", "ज्"],
+      correctIndex: 3,
+      explanation: "जश्त्व संधि में च् के स्थान पर ज् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-157",
+      question: "ट् का जश्त्व रूप क्या है?",
+      options: ["ठ्", "ड्", "ढ्", "ण्"],
+      correctIndex: 1,
+      explanation: "जश्त्व संधि में ट् के स्थान पर ड् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-158",
+      question: "त् का जश्त्व रूप क्या है?",
+      options: ["थ्", "ध्", "द्", "न्"],
+      correctIndex: 2,
+      explanation: "जश्त्व संधि में त् के स्थान पर द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-159",
+      question: "प् का जश्त्व रूप क्या है?",
+      options: ["ब्", "फ्", "भ्", "म्"],
+      correctIndex: 0,
+      explanation: "जश्त्व संधि में प् के स्थान पर ब् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-160",
+      question: "वाक् + ईश का संधि रूप क्या है?",
+      options: ["वाकीश", "वाखीश", "वाघीश", "वागीश"],
+      correctIndex: 3,
+      explanation: "क् के स्थान पर ग् होने से वागीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-161",
+      question: "दिक् + अम्बर का संधि रूप क्या है?",
+      options: ["दिकम्बर", "दिगम्बर", "दिखम्बर", "दिघम्बर"],
+      correctIndex: 1,
+      explanation: "क् के स्थान पर ग् होने से दिगम्बर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-162",
+      question: "दिक् + गज का संधि रूप क्या है?",
+      options: ["दिक्गज", "दिख्गज", "दिग्गज", "दिघ्गज"],
+      correctIndex: 2,
+      explanation: "क् के स्थान पर ग् होने से दिग्गज बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-163",
+      question: "वाक् + दान का संधि रूप क्या है?",
+      options: ["वाग्दान", "वाक्दान", "वाख्दान", "वाघ्दान"],
+      correctIndex: 0,
+      explanation: "क् के स्थान पर ग् होने से वाग्दान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-164",
+      question: "षट् + आनन का संधि रूप क्या है?",
+      options: ["षटानन", "षठानन", "षढानन", "षडानन"],
+      correctIndex: 3,
+      explanation: "ट् के स्थान पर ड् होने से षडानन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-165",
+      question: "षट् + दर्शन का संधि रूप क्या है?",
+      options: ["षट्दर्शन", "षड्दर्शन", "षठ्दर्शन", "षढ्दर्शन"],
+      correctIndex: 1,
+      explanation: "ट् के स्थान पर ड् होने से षड्दर्शन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-166",
+      question: "सत् + आचार का संधि रूप क्या है?",
+      options: ["सताचार", "सथाचार", "सदाचार", "सधाचार"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर द् होने से सदाचार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-167",
+      question: "सत् + गुण का संधि रूप क्या है?",
+      options: ["सद्गुण", "सत्गुण", "सथ्गुण", "सध्गुण"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर द् होने से सद्गुण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-168",
+      question: "सत् + गति का संधि रूप क्या है?",
+      options: ["सत्गति", "सथ्गति", "सध्गति", "सद्गति"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से सद्गति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-169",
+      question: "सत् + भाव का संधि रूप क्या है?",
+      options: ["सत्भाव", "सद्भाव", "सथ्भाव", "सध्भाव"],
+      correctIndex: 1,
+      explanation: "त् के स्थान पर द् होने से सद्भाव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-170",
+      question: "सत् + बुद्धि का संधि रूप क्या है?",
+      options: ["सत्बुद्धि", "सथ्बुद्धि", "सद्बुद्धि", "सध्बुद्धि"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर द् होने से सद्बुद्धि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-171",
+      question: "सत् + उपयोग का संधि रूप क्या है?",
+      options: ["सदुपयोग", "सतुपयोग", "सथुपयोग", "सधुपयोग"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर द् होने से सदुपयोग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-172",
+      question: "जगत् + ईश का संधि रूप क्या है?",
+      options: ["जगतीश", "जगथीश", "जगधीश", "जगदीश"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से जगदीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-173",
+      question: "जगत् + अम्बा का संधि रूप क्या है?",
+      options: ["जगतम्बा", "जगदम्बा", "जगथम्बा", "जगधम्बा"],
+      correctIndex: 1,
+      explanation: "त् के स्थान पर द् होने से जगदम्बा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-174",
+      question: "जगत् + गुरु का संधि रूप क्या है?",
+      options: ["जगत्गुरु", "जगथ्गुरु", "जगद्गुरु", "जगध्गुरु"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर द् होने से जगद्गुरु बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-175",
+      question: "उत् + गम का संधि रूप क्या है?",
+      options: ["उद्गम", "उत्कम", "उत्गम", "उध्गम"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर द् होने से उद्गम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-176",
+      question: "उत् + घाटन का संधि रूप क्या है?",
+      options: ["उत्घाटन", "उथ्घाटन", "उध्घाटन", "उद्घाटन"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से उद्घाटन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-177",
+      question: "उत् + भव का संधि रूप क्या है?",
+      options: ["उत्भव", "उद्भव", "उथ्भव", "उध्भव"],
+      correctIndex: 1,
+      explanation: "त् के स्थान पर द् होने से उद्भव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-178",
+      question: "उत् + बोधन का संधि रूप क्या है?",
+      options: ["उत्बोधन", "उथ्बोधन", "उद्बोधन", "उध्बोधन"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर द् होने से उद्बोधन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-179",
+      question: "उत् + योग का संधि रूप क्या है?",
+      options: ["उद्योग", "उत्योग", "उथ्योग", "उध्योग"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर द् होने से उद्योग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-180",
+      question: "उत् + वेग का संधि रूप क्या है?",
+      options: ["उत्वेग", "उथ्वेग", "उध्वेग", "उद्वेग"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से उद्वेग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-181",
+      question: "श्चुत्व संधि का सूत्र कौन-सा है?",
+      options: ["ष्टुना ष्टुः", "स्तोः श्चुना श्चुः", "झलां जशोऽन्ते", "मोऽनुस्वारः"],
+      correctIndex: 1,
+      explanation: "इस सूत्र के अनुसार स् तथा तवर्ग का श् तथा चवर्ग से मेल होने पर श्चुत्व होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-182",
+      question: "त् + च का संधि रूप क्या होता है?",
+      options: ["त्च", "द्च", "च्च", "ज्च"],
+      correctIndex: 2,
+      explanation: "श्चुत्व संधि में त् के स्थान पर च् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-183",
+      question: "सत् + चरित्र का संधि रूप क्या है?",
+      options: ["सच्चरित्र", "सत्चरित्र", "सद्चरित्र", "सज्चरित्र"],
+      correctIndex: 0,
+      explanation: "त् + च = च्च होने से सच्चरित्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-184",
+      question: "सत् + चित् का संधि रूप क्या है?",
+      options: ["सत्चित्", "सद्चित्", "सज्चित्", "सच्चित्"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर च् होने से सच्चित् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-185",
+      question: "उत् + चारण का संधि रूप क्या है?",
+      options: ["उत्चारण", "उच्चारण", "उद्चारण", "उज्चारण"],
+      correctIndex: 1,
+      explanation: "त् + च = च्च होने से उच्चारण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-186",
+      question: "उत् + छेद का संधि रूप क्या है?",
+      options: ["उत्छेद", "उद्छेद", "उच्छेद", "उज्छेद"],
+      correctIndex: 2,
+      explanation: "त् + छ = च्छ होने से उच्छेद बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-187",
+      question: "उत् + छ्वास का संधि रूप क्या है?",
+      options: ["उच्छ्वास", "उत्छ्वास", "उद्छ्वास", "उज्छ्वास"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर च् होने से उच्छ्वास बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-188",
+      question: "सत् + जन का संधि रूप क्या है?",
+      options: ["सत्जन", "सद्जन", "सच्जन", "सज्जन"],
+      correctIndex: 3,
+      explanation: "श्चुत्व और जश्त्व के परिणामस्वरूप त् + ज = ज्ज होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-189",
+      question: "उत् + ज्वल का संधि रूप क्या है?",
+      options: ["उत्ज्वल", "उज्ज्वल", "उद्ज्वल", "उच्च्वल"],
+      correctIndex: 1,
+      explanation: "त् + ज = ज्ज होने से उज्ज्वल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-190",
+      question: "उत् + जीवन का संधि रूप क्या है?",
+      options: ["उत्जीवन", "उद्जीवन", "उज्जीवन", "उच्चीवन"],
+      correctIndex: 2,
+      explanation: "त् + ज = ज्ज होने से उज्जीवन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-191",
+      question: "ष्टुत्व संधि का सूत्र कौन-सा है?",
+      options: ["ष्टुना ष्टुः", "आद्गुणः", "मोऽनुस्वारः", "स्तोः श्चुना श्चुः"],
+      correctIndex: 0,
+      explanation: "इस सूत्र के अनुसार स् तथा तवर्ग का ष् तथा टवर्ग से मेल होने पर ष्टुत्व होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-192",
+      question: "ष्टुत्व संधि में तवर्ग के स्थान पर कौन-सा वर्ग आता है?",
+      options: ["कवर्ग", "चवर्ग", "पवर्ग", "टवर्ग"],
+      correctIndex: 3,
+      explanation: "ष्टुत्व संधि में तवर्ग के स्थान पर टवर्ग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-193",
+      question: "तत् + टीका का संधि रूप क्या है?",
+      options: ["तत्तीका", "तट्टीका", "तद्टीका", "तठ्टीका"],
+      correctIndex: 1,
+      explanation: "त् + ट् = ट्ट् होने से तट्टीका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-194",
+      question: "अनुस्वार संधि का प्रमुख सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "वृद्धिरेचि", "मोऽनुस्वारः", "इको यणचि"],
+      correctIndex: 2,
+      explanation: "व्यंजन परे होने पर पदान्त म् के स्थान पर अनुस्वार होने का यह सूत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-195",
+      question: "सम् + सार का संधि रूप क्या है?",
+      options: ["संसार", "सम्सार", "सन्सार", "सष्सार"],
+      correctIndex: 0,
+      explanation: "म् के स्थान पर अनुस्वार होने से संसार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-196",
+      question: "सम् + योग का संधि रूप क्या है?",
+      options: ["सम्योग", "सन्योग", "सञ्योग", "संयोग"],
+      correctIndex: 3,
+      explanation: "म् के स्थान पर अनुस्वार होने से संयोग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-197",
+      question: "सम् + वाद का संधि रूप क्या है?",
+      options: ["सम्वाद", "संवाद", "सन्वाद", "सव्वाद"],
+      correctIndex: 1,
+      explanation: "म् के स्थान पर अनुस्वार होने से संवाद बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-198",
+      question: "सम् + हार का संधि रूप क्या है?",
+      options: ["सम्हार", "सन्हार", "संहार", "सह्हार"],
+      correctIndex: 2,
+      explanation: "म् के स्थान पर अनुस्वार होने से संहार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-199",
+      question: "सम् + विधान का संधि रूप क्या है?",
+      options: ["संविधान", "सम्विधान", "सन्विधान", "सव्विधान"],
+      correctIndex: 0,
+      explanation: "म् के स्थान पर अनुस्वार होने से संविधान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-200",
+      question: "सम् + रक्षण का संधि रूप क्या है?",
+      options: ["सम्रक्षण", "सन्रक्षण", "सर्रक्षण", "संरक्षण"],
+      correctIndex: 3,
+      explanation: "म् के स्थान पर अनुस्वार होने से संरक्षण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-201",
+      question: "सम् + कल्प का संधि रूप क्या है?",
+      options: ["समकल्प", "सङ्कल्प", "सन्कल्प", "सकल्प"],
+      correctIndex: 1,
+      explanation: "क् के पहले म् के स्थान पर ङ् होने से सङ्कल्प बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-202",
+      question: "सम् + गम का संधि रूप क्या है?",
+      options: ["समगम", "सन्गम", "सङ्गम", "सगम"],
+      correctIndex: 2,
+      explanation: "ग् के पहले म् के स्थान पर ङ् होने से सङ्गम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-203",
+      question: "सम् + चय का संधि रूप क्या है?",
+      options: ["सञ्चय", "समचय", "सन्चय", "सचय"],
+      correctIndex: 0,
+      explanation: "च् के पहले म् के स्थान पर ञ् होने से सञ्चय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-204",
+      question: "सम् + चार का संधि रूप क्या है?",
+      options: ["समचार", "सन्चार", "सचार", "सञ्चार"],
+      correctIndex: 3,
+      explanation: "चवर्ग के पहले अनुस्वार का परसवर्ण ञ् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-205",
+      question: "सम् + जय का संधि रूप क्या है?",
+      options: ["समजय", "सञ्जय", "सन्जय", "सजय"],
+      correctIndex: 1,
+      explanation: "ज् के पहले म् के स्थान पर ञ् होने से सञ्जय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-206",
+      question: "सम् + तोष का संधि रूप क्या है?",
+      options: ["समतोष", "सत्तोष", "सन्तोष", "सतोस"],
+      correctIndex: 2,
+      explanation: "त् के पहले म् के स्थान पर न् होने से सन्तोष बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-207",
+      question: "सम् + ताप का संधि रूप क्या है?",
+      options: ["सन्ताप", "समताप", "सत्ताप", "सन्त्ताप"],
+      correctIndex: 0,
+      explanation: "तवर्ग के पहले अनुस्वार का परसवर्ण न् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-208",
+      question: "सम् + धान का संधि रूप क्या है?",
+      options: ["समधान", "सद्धान", "सधान", "सन्धान"],
+      correctIndex: 3,
+      explanation: "ध् के पहले म् के स्थान पर न् होने से सन्धान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-209",
+      question: "सम् + देश का संधि रूप क्या है?",
+      options: ["समदेश", "सन्देश", "सद्देश", "सदेश"],
+      correctIndex: 1,
+      explanation: "द् के पहले म् के स्थान पर न् होने से सन्देश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-210",
+      question: "सम् + देह का संधि रूप क्या है?",
+      options: ["समदेह", "सद्देह", "सन्देह", "सदेह"],
+      correctIndex: 2,
+      explanation: "द् के पहले म् का परसवर्ण न् होने से सन्देह बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-211",
+      question: "सम् + पूर्ण का संधि रूप क्या है?",
+      options: ["सम्पूर्ण", "समपूर्ण", "सन्पूर्ण", "सपूर्ण"],
+      correctIndex: 0,
+      explanation: "पवर्ग के पहले अनुस्वार का परसवर्ण म् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-212",
+      question: "सम् + बन्ध का संधि रूप क्या है?",
+      options: ["समबन्ध", "सब्बन्ध", "सन्बन्ध", "सम्बन्ध"],
+      correctIndex: 3,
+      explanation: "ब् के पहले परसवर्ण म् होने से सम्बन्ध बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-213",
+      question: "सम् + भव का संधि रूप क्या है?",
+      options: ["समभव", "सम्भव", "सन्भव", "सभव"],
+      correctIndex: 1,
+      explanation: "भ् के पहले परसवर्ण म् होने से सम्भव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-214",
+      question: "सम् + मान का संधि रूप क्या है?",
+      options: ["समान", "सन्मान", "सम्मान", "संमान्य"],
+      correctIndex: 2,
+      explanation: "म् के साथ म् के मेल से सम्मान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-215",
+      question: "सम् + मति का संधि रूप क्या है?",
+      options: ["सम्मति", "समति", "सन्मति", "समन्ति"],
+      correctIndex: 0,
+      explanation: "म् + म् के मेल से सम्मति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-216",
+      question: "सम् + मुख का संधि रूप क्या है?",
+      options: ["समुख", "सन्मुख", "सवमुख", "सम्मुख"],
+      correctIndex: 3,
+      explanation: "म् के साथ म् के मेल से सम्मुख बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-217",
+      question: "सम् + निधि का परसवर्णयुक्त संधि रूप क्या है?",
+      options: ["सम्निधि", "सन्निधि", "सनिधि", "सद्धिधि"],
+      correctIndex: 1,
+      explanation: "न् के पहले अनुस्वार का परसवर्ण न् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-218",
+      question: "सम् + न्यास का परसवर्णयुक्त संधि रूप क्या है?",
+      options: ["समन्यास", "सन्यास", "सन्न्यास", "सद्न्यास"],
+      correctIndex: 2,
+      explanation: "म् के स्थान पर न् होने से सन्न्यास बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-219",
+      question: "अनुस्वार के परसवर्ण का सूत्र कौन-सा है?",
+      options: ["अनुस्वारस्य ययि परसवर्णः", "आद्गुणः", "इको यणचि", "वृद्धिरेचि"],
+      correctIndex: 0,
+      explanation: "इस सूत्र से अनुस्वार के स्थान पर अगले वर्ण का सवर्ण होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-220",
+      question: "कवर्ग का पंचम वर्ण कौन-सा है?",
+      options: ["ञ्", "न्", "म्", "ङ्"],
+      correctIndex: 3,
+      explanation: "कवर्ग के वर्ण क्, ख्, ग्, घ् और ङ् हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-221",
+      question: "चवर्ग का पंचम वर्ण कौन-सा है?",
+      options: ["ङ्", "ञ्", "ण्", "न्"],
+      correctIndex: 1,
+      explanation: "चवर्ग के वर्ण च्, छ्, ज्, झ् और ञ् हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-222",
+      question: "टवर्ग का पंचम वर्ण कौन-सा है?",
+      options: ["न्", "म्", "ण्", "ङ्"],
+      correctIndex: 2,
+      explanation: "टवर्ग के वर्ण ट्, ठ्, ड्, ढ् और ण् हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-223",
+      question: "तवर्ग का पंचम वर्ण कौन-सा है?",
+      options: ["न्", "ण्", "ञ्", "म्"],
+      correctIndex: 0,
+      explanation: "तवर्ग के वर्ण त्, थ्, द्, ध् और न् हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-224",
+      question: "पवर्ग का पंचम वर्ण कौन-सा है?",
+      options: ["न्", "ङ्", "ञ्", "म्"],
+      correctIndex: 3,
+      explanation: "पवर्ग के वर्ण प्, फ्, ब्, भ् और म् हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-225",
+      question: "उत् + नति का प्रचलित संधि रूप क्या है?",
+      options: ["उत्नति", "उन्नति", "उद्नति", "उनति"],
+      correctIndex: 1,
+      explanation: "नासिक्य वर्ण न् के पहले त् का न् होने से उन्नति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-226",
+      question: "उत् + नयन का प्रचलित संधि रूप क्या है?",
+      options: ["उत्नयन", "उद्नयन", "उन्नयन", "उनयन"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर न् होने से उन्नयन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-227",
+      question: "सत् + मार्ग का प्रचलित संधि रूप क्या है?",
+      options: ["सन्मार्ग", "सत्मार्ग", "सद्मार्ग", "समार्ग"],
+      correctIndex: 0,
+      explanation: "म् के पहले त् का नासिक्य रूप न् होने से सन्मार्ग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-228",
+      question: "सत् + मान का प्रचलित संधि रूप क्या है?",
+      options: ["सत्मान", "सद्मान", "सम्मान", "सन्मान"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर न् होने से सन्मान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-229",
+      question: "जगत् + नाथ का प्रचलित संधि रूप क्या है?",
+      options: ["जगत्नाथ", "जगन्नाथ", "जगद्नाथ", "जगनाथ"],
+      correctIndex: 1,
+      explanation: "न् के पहले त् के स्थान पर न् होने से जगन्नाथ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-230",
+      question: "षट् + मास का नासिक्य संधि रूप क्या है?",
+      options: ["षट्मास", "षड्मास", "षण्मास", "षन्मास"],
+      correctIndex: 2,
+      explanation: "टवर्ग का नासिक्य वर्ण ण् होने से षण्मास बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-231",
+      question: "प्रत्यङ् + मुख का संधि रूप क्या है?",
+      options: ["प्रत्यङ्मुख", "प्रत्यन्मुख", "प्रत्यग्मुख", "प्रत्यम्मुख"],
+      correctIndex: 0,
+      explanation: "यहाँ ङ् और म् का संयोग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-232",
+      question: "उत् + लेख का संधि रूप क्या है?",
+      options: ["उत्लेख", "उद्लेख", "उलेख", "उल्लेख"],
+      correctIndex: 3,
+      explanation: "ल् के पहले त् के स्थान पर ल् होने से उल्लेख बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-233",
+      question: "उत् + लास का संधि रूप क्या है?",
+      options: ["उत्लास", "उल्लास", "उद्लास", "उलास"],
+      correctIndex: 1,
+      explanation: "त् + ल् = ल्ल् होने से उल्लास बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-234",
+      question: "उत् + लङ्घन का संधि रूप क्या है?",
+      options: ["उत्लङ्घन", "उद्लङ्घन", "उल्लङ्घन", "उलङ्घन"],
+      correctIndex: 2,
+      explanation: "ल् के पहले त् के स्थान पर ल् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-235",
+      question: "तत् + लीन का संधि रूप क्या है?",
+      options: ["तल्लीन", "तत्लीन", "तद्लीन", "तलीन"],
+      correctIndex: 0,
+      explanation: "त् + ल् = ल्ल् होने से तल्लीन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-236",
+      question: "त् के बाद ल् आने पर लत्व संधि का परिणाम क्या होता है?",
+      options: ["द्ल्", "त्ल्", "न्ल्", "ल्ल्"],
+      correctIndex: 3,
+      explanation: "लत्व संधि में त् के स्थान पर ल् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-237",
+      question: "उत् + हार का धकारयुक्त संधि रूप क्या है?",
+      options: ["उत्हार", "उद्धार", "उद्हार", "उधार"],
+      correctIndex: 1,
+      explanation: "त् का द् तथा ह् का ध् होने से उद्धार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-238",
+      question: "उत् + हरण का धकारयुक्त संधि रूप क्या है?",
+      options: ["उत्हरण", "उद्हरण", "उद्धरण", "उधरण"],
+      correctIndex: 2,
+      explanation: "त् और ह् के संयोग में द्ध होने से उद्धरण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-239",
+      question: "उत् + हत का धकारयुक्त संधि रूप क्या है?",
+      options: ["उद्धत", "उत्हत", "उद्हत", "उधत"],
+      correctIndex: 0,
+      explanation: "त् का द् और ह् का ध् होने से उद्धत बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-240",
+      question: "तत् + हित का धकारयुक्त संधि रूप क्या है?",
+      options: ["तत्हित", "तद्हित", "तहित", "तद्धित"],
+      correctIndex: 3,
+      explanation: "त् और ह् के संयोग से द्ध होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-241",
+      question: "आ + छादन का संधि रूप क्या है?",
+      options: ["आछादन", "आच्छादन", "अच्छादन", "आचादन"],
+      correctIndex: 1,
+      explanation: "दीर्घ स्वर के बाद छ् के पहले च् का आगम होने से आच्छादन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-242",
+      question: "परि + छेद का संधि रूप क्या है?",
+      options: ["परिछेद", "परीछेद", "परिच्छेद", "परिचेद"],
+      correctIndex: 2,
+      explanation: "ह्रस्व स्वर के बाद छ् के पहले च् का आगम होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-243",
+      question: "अनु + छेद का संधि रूप क्या है?",
+      options: ["अनुच्छेद", "अनुछेद", "अनूछेद", "अनुचेद"],
+      correctIndex: 0,
+      explanation: "उ के बाद छ् के पहले च् का आगम होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-244",
+      question: "वि + छेद का संधि रूप क्या है?",
+      options: ["विछेद", "वीछेद", "विचेद", "विच्छेद"],
+      correctIndex: 3,
+      explanation: "इ के बाद छ् के पहले च् का आगम होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-245",
+      question: "स्व + छन्द का संधि रूप क्या है?",
+      options: ["स्वछन्द", "स्वच्छन्द", "स्वाच्छन्द", "स्वचन्द"],
+      correctIndex: 1,
+      explanation: "अ के बाद छ् के पहले च् का आगम होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-246",
+      question: "वि + छिन्न का संधि रूप क्या है?",
+      options: ["विछिन्न", "वीछिन्न", "विच्छिन्न", "विचिन्न"],
+      correctIndex: 2,
+      explanation: "छ् के पहले च् का आगम होने से विच्छिन्न बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-247",
+      question: "ह्रस्व स्वर के बाद छ् आने पर तुगागम का सूत्र कौन-सा है?",
+      options: ["छे च", "आद्गुणः", "मोऽनुस्वारः", "वृद्धिरेचि"],
+      correctIndex: 0,
+      explanation: "इस सूत्र के अनुसार ह्रस्व स्वर के बाद छ् होने पर तुगागम होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-248",
+      question: "सम् + आगम का संधि रूप क्या है?",
+      options: ["सङागम", "संआगम", "सन्नागम", "समागम"],
+      correctIndex: 3,
+      explanation: "स्वर परे होने पर म् का अनुस्वार नहीं होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-249",
+      question: "सम् + उदय का संधि रूप क्या है?",
+      options: ["संउदय", "समुदय", "सन्नुदय", "सङुदय"],
+      correctIndex: 1,
+      explanation: "उ स्वर परे होने से म् अपने मूल रूप में रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-250",
+      question: "निम्नलिखित में कौन-सा व्यंजन संधि का उदाहरण है?",
+      options: ["विद्यालय", "महोत्सव", "सद्भावना", "सदैव"],
+      correctIndex: 2,
+      explanation: "सत् + भावना में त् के स्थान पर द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-251",
+      question: "विसर्ग संधि किसे कहते हैं?",
+      options: ["विसर्ग के बाद स्वर या व्यंजन आने से होने वाला वर्ण परिवर्तन", "केवल दो स्वरों का मेल", "केवल दो शब्दों का समास", "केवल शब्दों का विभाजन"],
+      correctIndex: 0,
+      explanation: "विसर्ग के साथ अगले वर्ण के मेल से होने वाला परिवर्तन विसर्ग संधि कहलाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-252",
+      question: "विसर्ग का चिह्न कौन-सा है?",
+      options: ["ं", "ँ", "ऽ", "ः"],
+      correctIndex: 3,
+      explanation: "संस्कृत में विसर्ग को ः चिह्न से प्रदर्शित किया जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-253",
+      question: "विसर्ग के स्थान पर स् होने का प्रमुख सूत्र कौन-सा है?",
+      options: ["आद्गुणः", "विसर्जनीयस्य सः", "इको यणचि", "मोऽनुस्वारः"],
+      correctIndex: 1,
+      explanation: "इस सूत्र से निर्धारित परिस्थितियों में विसर्ग के स्थान पर स् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-254",
+      question: "निः + चल का संधि रूप क्या है?",
+      options: ["निःचल", "निस्चल", "निश्चल", "निष्चल"],
+      correctIndex: 2,
+      explanation: "च् के पहले विसर्ग का श् होने से निश्चल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-255",
+      question: "निः + चय का संधि रूप क्या है?",
+      options: ["निश्चय", "निस्चय", "निष्चय", "निरचय"],
+      correctIndex: 0,
+      explanation: "च् के पहले विसर्ग का श् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-256",
+      question: "निः + चिन्त का संधि रूप क्या है?",
+      options: ["निस्चिन्त", "निष्चिन्त", "निरचिन्त", "निश्चिन्त"],
+      correctIndex: 3,
+      explanation: "विसर्ग का श् होने से निश्चिन्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-257",
+      question: "दुः + चरित्र का संधि रूप क्या है?",
+      options: ["दुस्चरित्र", "दुश्चरित्र", "दुष्चरित्र", "दुरचरित्र"],
+      correctIndex: 1,
+      explanation: "च् के पहले विसर्ग का श् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-258",
+      question: "दुः + चेष्टा का संधि रूप क्या है?",
+      options: ["दुस्चेष्टा", "दुष्चेष्टा", "दुश्चेष्टा", "दुरचेष्टा"],
+      correctIndex: 2,
+      explanation: "च् के पहले विसर्ग के स्थान पर श् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-259",
+      question: "निः + छल का संधि रूप क्या है?",
+      options: ["निश्छल", "निस्छल", "निष्छल", "निरछल"],
+      correctIndex: 0,
+      explanation: "छ् के पहले विसर्ग का श् होने से निश्छल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-260",
+      question: "निः + छिद्र का संधि रूप क्या है?",
+      options: ["निस्छिद्र", "निष्छिद्र", "निरछिद्र", "निश्छिद्र"],
+      correctIndex: 3,
+      explanation: "छ् के पहले विसर्ग के स्थान पर श् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-261",
+      question: "निः + तार का संधि रूप क्या है?",
+      options: ["निष्टार", "निस्तार", "निश्तार", "निरतार"],
+      correctIndex: 1,
+      explanation: "त् के पहले विसर्ग के स्थान पर स् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-262",
+      question: "निः + तेज का संधि रूप क्या है?",
+      options: ["निष्तेज", "निश्तेज", "निस्तेज", "निरतेज"],
+      correctIndex: 2,
+      explanation: "त् के पहले विसर्ग का स् होने से निस्तेज बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-263",
+      question: "दुः + तर का संधि रूप क्या है?",
+      options: ["दुस्तर", "दुष्तर", "दुश्तर", "दुरतर"],
+      correctIndex: 0,
+      explanation: "त् के पहले विसर्ग के स्थान पर स् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-264",
+      question: "नमः + ते का संधि रूप क्या है?",
+      options: ["नमष्टे", "नमश्ते", "नमरते", "नमस्ते"],
+      correctIndex: 3,
+      explanation: "त् के पहले विसर्ग का स् होने से नमस्ते बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-265",
+      question: "मनः + ताप का संधि रूप क्या है?",
+      options: ["मनष्टाप", "मनस्ताप", "मनोत्ताप", "मनश्ताप"],
+      correctIndex: 1,
+      explanation: "त् के पहले विसर्ग का स् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-266",
+      question: "निः + ठुर का संधि रूप क्या है?",
+      options: ["निस्ठुर", "निश्ठुर", "निष्ठुर", "निरठुर"],
+      correctIndex: 2,
+      explanation: "ठ् के पहले विसर्ग के स्थान पर ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-267",
+      question: "धनुः + टङ्कार का संधि रूप क्या है?",
+      options: ["धनुष्टङ्कार", "धनुस्टङ्कार", "धनुश्टङ्कार", "धनुर्टङ्कार"],
+      correctIndex: 0,
+      explanation: "ट् के पहले विसर्ग का ष् होने से धनुष्टङ्कार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-268",
+      question: "निः + कपट का संधि रूप क्या है?",
+      options: ["निस्कपट", "निश्कपट", "निरकपट", "निष्कपट"],
+      correctIndex: 3,
+      explanation: "इस शब्द में इ के बाद विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-269",
+      question: "निः + काम का संधि रूप क्या है?",
+      options: ["निस्काम", "निष्काम", "निश्काम", "निरकाम"],
+      correctIndex: 1,
+      explanation: "निः के बाद काम आने से निष्काम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-270",
+      question: "निः + कारण का संधि रूप क्या है?",
+      options: ["निस्कारण", "निश्कारण", "निष्कारण", "निरकारण"],
+      correctIndex: 2,
+      explanation: "क् के पहले इस स्थिति में विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-271",
+      question: "निः + क्रिय का संधि रूप क्या है?",
+      options: ["निष्क्रिय", "निस्क्रिय", "निश्क्रिय", "निरक्रिय"],
+      correctIndex: 0,
+      explanation: "विसर्ग का ष् होने से निष्क्रिय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-272",
+      question: "निः + कलङ्क का संधि रूप क्या है?",
+      options: ["निस्कलङ्क", "निश्कलङ्क", "निरकलङ्क", "निष्कलङ्क"],
+      correctIndex: 3,
+      explanation: "निः और कलङ्क के मेल से निष्कलङ्क बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-273",
+      question: "निः + फल का संधि रूप क्या है?",
+      options: ["निस्फल", "निष्फल", "निश्फल", "निरफल"],
+      correctIndex: 1,
+      explanation: "इस स्थिति में फ् के पहले विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-274",
+      question: "निः + पाप का संधि रूप क्या है?",
+      options: ["निस्पाप", "निश्पाप", "निष्पाप", "निरपाप"],
+      correctIndex: 2,
+      explanation: "निः और पाप के मेल से निष्पाप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-275",
+      question: "निः + पक्ष का संधि रूप क्या है?",
+      options: ["निष्पक्ष", "निस्पक्ष", "निश्पक्ष", "निरपक्ष"],
+      correctIndex: 0,
+      explanation: "विसर्ग का ष् होने से निष्पक्ष बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-276",
+      question: "निः + प्राण का संधि रूप क्या है?",
+      options: ["निस्प्राण", "निश्प्राण", "निरप्राण", "निष्प्राण"],
+      correctIndex: 3,
+      explanation: "प् के पहले इस स्थिति में विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-277",
+      question: "निः + प्रयोजन का संधि रूप क्या है?",
+      options: ["निस्प्रयोजन", "निष्प्रयोजन", "निश्प्रयोजन", "निरप्रयोजन"],
+      correctIndex: 1,
+      explanation: "निः और प्रयोजन के मेल से निष्प्रयोजन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-278",
+      question: "दुः + कर्म का संधि रूप क्या है?",
+      options: ["दुस्कर्म", "दुश्कर्म", "दुष्कर्म", "दुरकर्म"],
+      correctIndex: 2,
+      explanation: "इस स्थिति में उ के बाद विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-279",
+      question: "दुः + कर का संधि रूप क्या है?",
+      options: ["दुष्कर", "दुस्कर", "दुश्कर", "दुरकर"],
+      correctIndex: 0,
+      explanation: "दुः और कर के मेल से दुष्कर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-280",
+      question: "दुः + कृत का संधि रूप क्या है?",
+      options: ["दुस्कृत", "दुश्कृत", "दुरकृत", "दुष्कृत"],
+      correctIndex: 3,
+      explanation: "विसर्ग के स्थान पर ष् होने से दुष्कृत बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-281",
+      question: "दुः + काल का संधि रूप क्या है?",
+      options: ["दुस्काल", "दुष्काल", "दुश्काल", "दुरकाल"],
+      correctIndex: 1,
+      explanation: "दुः और काल के मेल से दुष्काल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-282",
+      question: "दुः + प्राप्य का संधि रूप क्या है?",
+      options: ["दुस्प्राप्य", "दुश्प्राप्य", "दुष्प्राप्य", "दुरप्राप्य"],
+      correctIndex: 2,
+      explanation: "इस स्थिति में प् के पहले विसर्ग का ष् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-283",
+      question: "दुः + परिणाम का संधि रूप क्या है?",
+      options: ["दुष्परिणाम", "दुस्परिणाम", "दुश्परिणाम", "दुरपरिणाम"],
+      correctIndex: 0,
+      explanation: "दुः और परिणाम के मेल से दुष्परिणाम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-284",
+      question: "दुः + प्रभाव का संधि रूप क्या है?",
+      options: ["दुस्प्रभाव", "दुश्प्रभाव", "दुरप्रभाव", "दुष्प्रभाव"],
+      correctIndex: 3,
+      explanation: "विसर्ग का ष् होने से दुष्प्रभाव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-285",
+      question: "निः + धन का संधि रूप क्या है?",
+      options: ["निस्धन", "निर्धन", "निष्धन", "निश्धन"],
+      correctIndex: 1,
+      explanation: "ध् के पहले विसर्ग का र् होने से निर्धन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-286",
+      question: "निः + दोष का संधि रूप क्या है?",
+      options: ["निस्दोष", "निष्दोष", "निर्दोष", "निश्दोष"],
+      correctIndex: 2,
+      explanation: "द् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-287",
+      question: "निः + भय का संधि रूप क्या है?",
+      options: ["निर्भय", "निस्भय", "निष्भय", "निश्भय"],
+      correctIndex: 0,
+      explanation: "भ् के पहले विसर्ग का र् होने से निर्भय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-288",
+      question: "निः + बल का संधि रूप क्या है?",
+      options: ["निस्बल", "निष्बल", "निश्बल", "निर्बल"],
+      correctIndex: 3,
+      explanation: "ब् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-289",
+      question: "निः + मल का संधि रूप क्या है?",
+      options: ["निस्मल", "निर्मल", "निष्मल", "निश्मल"],
+      correctIndex: 1,
+      explanation: "म् के पहले विसर्ग का र् होने से निर्मल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-290",
+      question: "निः + गुण का संधि रूप क्या है?",
+      options: ["निस्गुण", "निष्गुण", "निर्गुण", "निश्गुण"],
+      correctIndex: 2,
+      explanation: "ग् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-291",
+      question: "निः + जन का संधि रूप क्या है?",
+      options: ["निर्जन", "निस्जन", "निष्जन", "निश्जन"],
+      correctIndex: 0,
+      explanation: "ज् के पहले विसर्ग का र् होने से निर्जन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-292",
+      question: "निः + जल का संधि रूप क्या है?",
+      options: ["निस्जल", "निष्जल", "निश्जल", "निर्जल"],
+      correctIndex: 3,
+      explanation: "ज् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-293",
+      question: "निः + जीवन का संधि रूप क्या है?",
+      options: ["निस्जीवन", "निर्जीवन", "निष्जीवन", "निश्जीवन"],
+      correctIndex: 1,
+      explanation: "विसर्ग का र् होने से निर्जीवन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-294",
+      question: "निः + दय का संधि रूप क्या है?",
+      options: ["निस्दय", "निष्दय", "निर्दय", "निश्दय"],
+      correctIndex: 2,
+      explanation: "द् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-295",
+      question: "निः + देश का संधि रूप क्या है?",
+      options: ["निर्देश", "निस्देश", "निष्देश", "निश्देश"],
+      correctIndex: 0,
+      explanation: "निः और देश के मेल से निर्देश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-296",
+      question: "निः + नय का संधि रूप क्या है?",
+      options: ["निस्नय", "निष्नय", "निश्नय", "निर्णय़"],
+      correctIndex: 3,
+      explanation: "विसर्ग का र् तथा णत्व के कारण न् का ण् होने से निर्णय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-297",
+      question: "निः + वाण का संधि रूप क्या है?",
+      options: ["निस्वाण", "निर्वाण", "निष्वाण", "निश्वाण"],
+      correctIndex: 1,
+      explanation: "व् के पहले विसर्ग का र् होने से निर्वाण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-298",
+      question: "निः + विकार का संधि रूप क्या है?",
+      options: ["निस्विकार", "निष्विकार", "निर्विकार", "निश्विकार"],
+      correctIndex: 2,
+      explanation: "व् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-299",
+      question: "निः + विरोध का संधि रूप क्या है?",
+      options: ["निर्विरोध", "निस्विरोध", "निष्विरोध", "निश्विरोध"],
+      correctIndex: 0,
+      explanation: "विसर्ग का र् होने से निर्विरोध बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-300",
+      question: "निः + लज्ज का संधि रूप क्या है?",
+      options: ["निस्लज्ज", "निष्लज्ज", "निश्लज्ज", "निर्लज्ज"],
+      correctIndex: 3,
+      explanation: "ल् के पहले विसर्ग का र् होने से निर्लज्ज बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-301",
+      question: "निः + आशा का संधि रूप क्या है?",
+      options: ["निराशा", "निशाशा", "निषाशा", "निसाशा"],
+      correctIndex: 0,
+      explanation: "आ स्वर के पहले विसर्ग का र् होने से निराशा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-302",
+      question: "निः + अर्थक का संधि रूप क्या है?",
+      options: ["निशर्थक", "निरर्थक", "निसर्थक", "निषर्थक"],
+      correctIndex: 1,
+      explanation: "अ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-303",
+      question: "निः + आधार का संधि रूप क्या है?",
+      options: ["निषाधार", "निशाधार", "निराधार", "निसाधार"],
+      correctIndex: 2,
+      explanation: "विसर्ग के स्थान पर र् होने से निराधार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-304",
+      question: "निः + आहार का संधि रूप क्या है?",
+      options: ["निसाहार", "निशाहार", "निषाहार", "निराहार"],
+      correctIndex: 3,
+      explanation: "आ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-305",
+      question: "निः + उपाय का संधि रूप क्या है?",
+      options: ["निरुपाय", "निषुपाय", "निशुपाय", "निसुपाय"],
+      correctIndex: 0,
+      explanation: "उ स्वर के पहले विसर्ग का र् होने से निरुपाय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-306",
+      question: "निः + उत्साह का संधि रूप क्या है?",
+      options: ["निसुत्साह", "निरुत्साह", "निषुत्साह", "निशुत्साह"],
+      correctIndex: 1,
+      explanation: "विसर्ग के स्थान पर र् होने से निरुत्साह बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-307",
+      question: "निः + ईह का संधि रूप क्या है?",
+      options: ["निशीह", "निषीह", "निरीह", "निसीह"],
+      correctIndex: 2,
+      explanation: "ई स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-308",
+      question: "निः + अपराध का संधि रूप क्या है?",
+      options: ["निसपराध", "निषपराध", "निशपराध", "निरपराध"],
+      correctIndex: 3,
+      explanation: "अ स्वर के पहले विसर्ग का र् होने से निरपराध बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-309",
+      question: "दुः + आचार का संधि रूप क्या है?",
+      options: ["दुराचार", "दुसाचार", "दुषाचार", "दुशाचार"],
+      correctIndex: 0,
+      explanation: "आ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-310",
+      question: "दुः + आत्मा का संधि रूप क्या है?",
+      options: ["दुसात्मा", "दुरात्मा", "दुषात्मा", "दुशात्मा"],
+      correctIndex: 1,
+      explanation: "विसर्ग के स्थान पर र् होने से दुरात्मा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-311",
+      question: "दुः + गति का संधि रूप क्या है?",
+      options: ["दुस्गति", "दुष्गति", "दुर्गति", "दुश्गति"],
+      correctIndex: 2,
+      explanation: "ग् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-312",
+      question: "दुः + गुण का संधि रूप क्या है?",
+      options: ["दुस्गुण", "दुष्गुण", "दुश्गुण", "दुर्गुण"],
+      correctIndex: 3,
+      explanation: "विसर्ग के स्थान पर र् होने से दुर्गुण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-313",
+      question: "दुः + जन का संधि रूप क्या है?",
+      options: ["दुर्जन", "दुस्जन", "दुष्जन", "दुश्जन"],
+      correctIndex: 0,
+      explanation: "ज् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-314",
+      question: "दुः + बल का संधि रूप क्या है?",
+      options: ["दुस्बल", "दुर्बल", "दुष्बल", "दुश्बल"],
+      correctIndex: 1,
+      explanation: "ब् के पहले विसर्ग का र् होने से दुर्बल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-315",
+      question: "दुः + भाग्य का संधि रूप क्या है?",
+      options: ["दुस्भाग्य", "दुष्भाग्य", "दुर्भाग्य", "दुश्भाग्य"],
+      correctIndex: 2,
+      explanation: "भ् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-316",
+      question: "दुः + बुद्धि का संधि रूप क्या है?",
+      options: ["दुस्बुद्धि", "दुष्बुद्धि", "दुश्बुद्धि", "दुर्बुद्धि"],
+      correctIndex: 3,
+      explanation: "विसर्ग का र् होने से दुर्बुद्धि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-317",
+      question: "दुः + लभ का संधि रूप क्या है?",
+      options: ["दुर्लभ", "दुस्लभ", "दुष्लभ", "दुश्लभ"],
+      correctIndex: 0,
+      explanation: "ल् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-318",
+      question: "दुः + गन्ध का संधि रूप क्या है?",
+      options: ["दुस्गन्ध", "दुर्गन्ध", "दुष्गन्ध", "दुश्गन्ध"],
+      correctIndex: 1,
+      explanation: "ग् के पहले विसर्ग का र् होने से दुर्गन्ध बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-319",
+      question: "दुः + व्यवहार का संधि रूप क्या है?",
+      options: ["दुस्व्यवहार", "दुष्व्यवहार", "दुर्व्यवहार", "दुश्व्यवहार"],
+      correctIndex: 2,
+      explanation: "व् के पहले विसर्ग के स्थान पर र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-320",
+      question: "दुः + उपयोग का संधि रूप क्या है?",
+      options: ["दुसुपयोग", "दुषुपयोग", "दुशुपयोग", "दुरुपयोग"],
+      correctIndex: 3,
+      explanation: "उ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-321",
+      question: "मनः + हर का संधि रूप क्या है?",
+      options: ["मनोहर", "मनहर", "मनस्हर", "मनर्हर"],
+      correctIndex: 0,
+      explanation: "अः के बाद ह् आने पर अः का ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-322",
+      question: "मनः + रथ का संधि रूप क्या है?",
+      options: ["मनरथ", "मनोरथ", "मनस्रथ", "मनारथ"],
+      correctIndex: 1,
+      explanation: "अः के बाद र् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-323",
+      question: "मनः + बल का संधि रूप क्या है?",
+      options: ["मनर्बल", "मनस्बल", "मनोबल", "मनाबल"],
+      correctIndex: 2,
+      explanation: "अः के बाद ब् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-324",
+      question: "मनः + भाव का संधि रूप क्या है?",
+      options: ["मनर्भाव", "मनस्भाव", "मनाभाव", "मनोभाव"],
+      correctIndex: 3,
+      explanation: "अः के बाद भ् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-325",
+      question: "मनः + विकार का संधि रूप क्या है?",
+      options: ["मनोविकार", "मनर्विकार", "मनस्विकार", "मनाविकार"],
+      correctIndex: 0,
+      explanation: "अः के बाद व् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-326",
+      question: "मनः + योग का संधि रूप क्या है?",
+      options: ["मनर्योग", "मनोयोग", "मनस्योग", "मनायोग"],
+      correctIndex: 1,
+      explanation: "अः के बाद य् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-327",
+      question: "तपः + वन का संधि रूप क्या है?",
+      options: ["तपर्वन", "तपस्वन", "तपोवन", "तपावन"],
+      correctIndex: 2,
+      explanation: "अः के बाद व् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-328",
+      question: "तपः + धन का संधि रूप क्या है?",
+      options: ["तपर्धन", "तपस्धन", "तपाधन", "तपोधन"],
+      correctIndex: 3,
+      explanation: "अः के बाद ध् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-329",
+      question: "यशः + दा का संधि रूप क्या है?",
+      options: ["यशोदा", "यशर्दा", "यशस्दा", "यशादा"],
+      correctIndex: 0,
+      explanation: "अः के बाद द् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-330",
+      question: "यशः + गान का संधि रूप क्या है?",
+      options: ["यशर्गान", "यशोगान", "यशस्गान", "यशागान"],
+      correctIndex: 1,
+      explanation: "अः के बाद ग् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-331",
+      question: "अधः + गति का संधि रूप क्या है?",
+      options: ["अधर्गति", "अधस्गति", "अधोगति", "अधागति"],
+      correctIndex: 2,
+      explanation: "अः के बाद ग् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-332",
+      question: "अधः + मुख का संधि रूप क्या है?",
+      options: ["अधर्मुख", "अधस्मुख", "अधामुख", "अधोमुख"],
+      correctIndex: 3,
+      explanation: "अः के बाद म् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-333",
+      question: "सरः + ज का संधि रूप क्या है?",
+      options: ["सरोज", "सर्ज", "सरस्ज", "सराज"],
+      correctIndex: 0,
+      explanation: "अः के बाद ज् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-334",
+      question: "पयः + धर का संधि रूप क्या है?",
+      options: ["पयर्धर", "पयोधर", "पयस्धर", "पयाधर"],
+      correctIndex: 1,
+      explanation: "अः के बाद ध् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-335",
+      question: "पयः + निधि का संधि रूप क्या है?",
+      options: ["पयर्निधि", "पयस्निधि", "पयोनिधि", "पयानिधि"],
+      correctIndex: 2,
+      explanation: "अः के बाद न् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-336",
+      question: "वयः + वृद्ध का संधि रूप क्या है?",
+      options: ["वयर्वृद्ध", "वयसवृद्ध", "वयावृद्ध", "वयोवृद्ध"],
+      correctIndex: 3,
+      explanation: "अः के बाद व् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-337",
+      question: "तेजः + मय का संधि रूप क्या है?",
+      options: ["तेजोमय", "तेजर्मय", "तेजस्मय", "तेजामय"],
+      correctIndex: 0,
+      explanation: "अः के बाद म् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-338",
+      question: "रजः + गुण का संधि रूप क्या है?",
+      options: ["रजर्गुण", "रजोगुण", "रजस्गुण", "रजागुण"],
+      correctIndex: 1,
+      explanation: "अः के बाद ग् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-339",
+      question: "तमः + गुण का संधि रूप क्या है?",
+      options: ["तमर्गुण", "तमस्गुण", "तमोगुण", "तमागुण"],
+      correctIndex: 2,
+      explanation: "अः के बाद ग् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-340",
+      question: "रामः + अस्ति का संधि रूप क्या है?",
+      options: ["रामास्ति", "रामरस्ति", "रामस्ति", "रामोऽस्ति"],
+      correctIndex: 3,
+      explanation: "अः के बाद अ आने पर ओ तथा अवग्रह होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-341",
+      question: "बालकः + अयम् का संधि रूप क्या है?",
+      options: ["बालकोऽयम्", "बालकायम्", "बालकस्यम्", "बालकरयम्"],
+      correctIndex: 0,
+      explanation: "अः + अ के संयोग से ओऽ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-342",
+      question: "कः + अपि का संधि रूप क्या है?",
+      options: ["कापि", "कोऽपि", "करपि", "कसपि"],
+      correctIndex: 1,
+      explanation: "अः के बाद अ आने पर ओऽ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-343",
+      question: "सः + गच्छति का संधि रूप क्या है?",
+      options: ["सो गच्छति", "सर् गच्छति", "स गच्छति", "सस् गच्छति"],
+      correctIndex: 2,
+      explanation: "सः के बाद व्यंजन आने पर विशेष नियम से विसर्ग का लोप होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-344",
+      question: "रामः + इति का संधि रूप क्या है?",
+      options: ["रामोऽति", "रामरिति", "रामेति", "राम इति"],
+      correctIndex: 3,
+      explanation: "अः के बाद अ से भिन्न स्वर आने पर विसर्ग का लोप होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-345",
+      question: "निः + रस का संधि रूप क्या है?",
+      options: ["नीरस", "निररस", "निसरस", "निषरस"],
+      correctIndex: 0,
+      explanation: "र् के पहले विसर्ग का लोप और इ का ई होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-346",
+      question: "निः + रोग का संधि रूप क्या है?",
+      options: ["निर्रोग", "नीरोग", "निस्रोग", "निष्रोग"],
+      correctIndex: 1,
+      explanation: "र् के पहले विसर्ग का लोप तथा पूर्ववर्ती इ का दीर्घ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-347",
+      question: "दुः + राज का संधि रूप क्या है?",
+      options: ["दुर्राज", "दुस्राज", "दूराज", "दुष्राज"],
+      correctIndex: 2,
+      explanation: "र् के पहले विसर्ग का लोप तथा उ का ऊ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-348",
+      question: "अन्तः + करण का संधि रूप क्या है?",
+      options: ["अन्तस्करण", "अन्तोकरण", "अन्तर्करण", "अन्तःकरण"],
+      correctIndex: 3,
+      explanation: "इस शब्द में क् के पहले विसर्ग बना रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-349",
+      question: "प्रातः + काल का संधि रूप क्या है?",
+      options: ["प्रातःकाल", "प्रातस्काल", "प्रातोकाल", "प्रातार्काल"],
+      correctIndex: 0,
+      explanation: "इस संयोग में क् के पहले विसर्ग बना रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-350",
+      question: "पुनः + जन्म का संधि रूप क्या है?",
+      options: ["पुनोजन्म", "पुनर्जन्म", "पुनस्जन्म", "पुनाजन्म"],
+      correctIndex: 1,
+      explanation: "पुनः के विसर्ग का र् होने से पुनर्जन्म बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-351",
+      question: "हिमाचल का सही संधि-विच्छेद क्या है?",
+      options: ["हिमा + चल", "हिम + चल", "हिम + अचल", "हि + माचल"],
+      correctIndex: 2,
+      explanation: "अ + अ = आ होने से हिमाचल बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-352",
+      question: "देवर्षि का सही संधि-विच्छेद क्या है?",
+      options: ["देवा + ऋषि", "देव + र्षि", "दे + वर्षि", "देव + ऋषि"],
+      correctIndex: 3,
+      explanation: "अ + ऋ = अर् होने से देवर्षि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-353",
+      question: "महाशय का सही संधि-विच्छेद क्या है?",
+      options: ["महा + आशय", "महा + शय", "मह + शय", "महा + अय"],
+      correctIndex: 0,
+      explanation: "आ + आ = आ होने से महाशय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-354",
+      question: "रत्नाकर का सही संधि-विच्छेद क्या है?",
+      options: ["रत्ना + कर", "रत्न + आकर", "रत् + नाकर", "रत्न + कर"],
+      correctIndex: 1,
+      explanation: "अ + आ = आ होने से रत्नाकर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-355",
+      question: "भोजनालय का सही संधि-विच्छेद क्या है?",
+      options: ["भोज + नालय", "भोजन + लय", "भोजन + आलय", "भोज + आलय"],
+      correctIndex: 2,
+      explanation: "अ + आ = आ होने से भोजनालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-356",
+      question: "चिकित्सालय का सही संधि-विच्छेद क्या है?",
+      options: ["चिकित्सा + लय", "चिकित्स + लय", "चिकित् + साल्य", "चिकित्सा + आलय"],
+      correctIndex: 3,
+      explanation: "आ + आ = आ होने से चिकित्सालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-357",
+      question: "न्यायालय का सही संधि-विच्छेद क्या है?",
+      options: ["न्याय + आलय", "न्या + यालय", "न्याय + लय", "न्याया + लय"],
+      correctIndex: 0,
+      explanation: "अ + आ = आ होने से न्यायालय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-358",
+      question: "धर्मात्मा का सही संधि-विच्छेद क्या है?",
+      options: ["धर्मा + त्मा", "धर्म + आत्मा", "धर् + मात्मा", "धर्म + त्मा"],
+      correctIndex: 1,
+      explanation: "अ + आ = आ होने से धर्मात्मा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-359",
+      question: "सत्याग्रह का सही संधि-विच्छेद क्या है?",
+      options: ["सत्या + ग्रह", "सत्य + ग्रह", "सत्य + आग्रह", "सत् + याग्रह"],
+      correctIndex: 2,
+      explanation: "अ + आ = आ होने से सत्याग्रह बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-360",
+      question: "स्वाध्याय का सही संधि-विच्छेद क्या है?",
+      options: ["स्वा + ध्याय", "स्व + ध्याय", "स् + वाध्याय", "स्व + अध्याय"],
+      correctIndex: 3,
+      explanation: "अ + अ = आ होने से स्वाध्याय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-361",
+      question: "जनार्दन का सही संधि-विच्छेद क्या है?",
+      options: ["जन + अर्दन", "जना + र्दन", "जन + र्दन", "ज + नार्दन"],
+      correctIndex: 0,
+      explanation: "अ + अ = आ होने से जनार्दन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-362",
+      question: "यथार्थ का सही संधि-विच्छेद क्या है?",
+      options: ["यथ + र्थ", "यथा + अर्थ", "यथा + र्थ", "य + थार्थ"],
+      correctIndex: 1,
+      explanation: "आ + अ = आ होने से यथार्थ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-363",
+      question: "शरणागत का सही संधि-विच्छेद क्या है?",
+      options: ["शरणा + गत", "शरण + गत", "शरण + आगत", "शर + णागत"],
+      correctIndex: 2,
+      explanation: "अ + आ = आ होने से शरणागत बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-364",
+      question: "देवागमन का सही संधि-विच्छेद क्या है?",
+      options: ["देवा + गमन", "देव + गमन", "दे + वागमन", "देव + आगमन"],
+      correctIndex: 3,
+      explanation: "अ + आ = आ होने से देवागमन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-365",
+      question: "मुनीश का सही संधि-विच्छेद क्या है?",
+      options: ["मुनि + ईश", "मुन + ईश", "मुनी + श", "मु + नीश"],
+      correctIndex: 0,
+      explanation: "इ + ई = ई होने से मुनीश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-366",
+      question: "योगीन्द्र का सही संधि-विच्छेद क्या है?",
+      options: ["योग + इन्द्र", "योगी + इन्द्र", "योगी + न्द्र", "योग + न्द्र"],
+      correctIndex: 1,
+      explanation: "ई + इ = ई होने से योगीन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-367",
+      question: "अतीव का सही संधि-विच्छेद क्या है?",
+      options: ["अत + इव", "अती + व", "अति + इव", "अ + तीव"],
+      correctIndex: 2,
+      explanation: "इ + इ = ई होने से अतीव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-368",
+      question: "भानूदय का सही संधि-विच्छेद क्या है?",
+      options: ["भान + उदय", "भानू + दय", "भानु + दय", "भानु + उदय"],
+      correctIndex: 3,
+      explanation: "उ + उ = ऊ होने से भानूदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-369",
+      question: "वधूत्सव का सही संधि-विच्छेद क्या है?",
+      options: ["वधू + उत्सव", "वधु + त्सव", "वधू + त्सव", "वध + उत्सव"],
+      correctIndex: 0,
+      explanation: "ऊ + उ = ऊ होने से वधूत्सव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-370",
+      question: "गङ्गेश का सही संधि-विच्छेद क्या है?",
+      options: ["गङ्ग + श", "गङ्गा + ईश", "गङ्गे + श", "गङ्ग + एश"],
+      correctIndex: 1,
+      explanation: "आ + ई = ए होने से गङ्गेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-371",
+      question: "उमेश का सही संधि-विच्छेद क्या है?",
+      options: ["उम + श", "उमा + श", "उमा + ईश", "उ + मेश"],
+      correctIndex: 2,
+      explanation: "आ + ई = ए होने से उमेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-372",
+      question: "रमेश का सही संधि-विच्छेद क्या है?",
+      options: ["रम + श", "रमा + श", "रमे + श", "रमा + ईश"],
+      correctIndex: 3,
+      explanation: "आ + ई = ए होने से रमेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-373",
+      question: "नरेश का सही संधि-विच्छेद क्या है?",
+      options: ["नर + ईश", "नरे + श", "नर + श", "न + रेश"],
+      correctIndex: 0,
+      explanation: "अ + ई = ए होने से नरेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-374",
+      question: "नागेश का सही संधि-विच्छेद क्या है?",
+      options: ["नाग + श", "नाग + ईश", "ना + गेश", "नागे + श"],
+      correctIndex: 1,
+      explanation: "अ + ई = ए होने से नागेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-375",
+      question: "भुवनेश्वर का सही संधि-विच्छेद क्या है?",
+      options: ["भुवन + श्वर", "भुवने + श्वर", "भुवन + ईश्वर", "भुव + नेश्वर"],
+      correctIndex: 2,
+      explanation: "अ + ई = ए होने से भुवनेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-376",
+      question: "हृदयोद्गार का सही संधि-विच्छेद क्या है?",
+      options: ["हृदय + द्गार", "हृदयो + गार", "हृदय + गार", "हृदय + उद्गार"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से हृदयोद्गार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-377",
+      question: "नवोदय का सही संधि-विच्छेद क्या है?",
+      options: ["नव + उदय", "नव + दय", "नवो + दय", "न + वोदय"],
+      correctIndex: 0,
+      explanation: "अ + उ = ओ होने से नवोदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-378",
+      question: "लोकोपकार का सही संधि-विच्छेद क्या है?",
+      options: ["लोक + पकार", "लोक + उपकार", "लोको + पकार", "लो + कोपकार"],
+      correctIndex: 1,
+      explanation: "अ + उ = ओ होने से लोकोपकार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-379",
+      question: "लोकोक्ति का सही संधि-विच्छेद क्या है?",
+      options: ["लोक + क्ति", "लोको + क्ति", "लोक + उक्ति", "लो + कोक्ति"],
+      correctIndex: 2,
+      explanation: "अ + उ = ओ होने से लोकोक्ति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-380",
+      question: "प्रश्नोत्तर का सही संधि-विच्छेद क्या है?",
+      options: ["प्रश्न + त्तर", "प्रश्नो + त्तर", "प्रश् + नोत्तर", "प्रश्न + उत्तर"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से प्रश्नोत्तर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-381",
+      question: "जलोदर का सही संधि-विच्छेद क्या है?",
+      options: ["जल + उदर", "जल + दर", "जलो + दर", "ज + लोदर"],
+      correctIndex: 0,
+      explanation: "अ + उ = ओ होने से जलोदर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-382",
+      question: "धर्मोपदेश का सही संधि-विच्छेद क्या है?",
+      options: ["धर्म + पदेश", "धर्म + उपदेश", "धर्मो + पदेश", "धर् + मोपदेश"],
+      correctIndex: 1,
+      explanation: "अ + उ = ओ होने से धर्मोपदेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-383",
+      question: "ज्ञानोदय का सही संधि-विच्छेद क्या है?",
+      options: ["ज्ञान + दय", "ज्ञानो + दय", "ज्ञान + उदय", "ज्ञा + नोदय"],
+      correctIndex: 2,
+      explanation: "अ + उ = ओ होने से ज्ञानोदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-384",
+      question: "महोदय का सही संधि-विच्छेद क्या है?",
+      options: ["मह + दय", "महो + दय", "महा + दय", "महा + उदय"],
+      correctIndex: 3,
+      explanation: "आ + उ = ओ होने से महोदय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-385",
+      question: "आत्मोत्सर्ग का सही संधि-विच्छेद क्या है?",
+      options: ["आत्म + उत्सर्ग", "आत्म + त्सर्ग", "आत्मो + त्सर्ग", "आत् + मोत्सर्ग"],
+      correctIndex: 0,
+      explanation: "अ + उ = ओ होने से आत्मोत्सर्ग बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-386",
+      question: "महैश्वर्य का सही संधि-विच्छेद क्या है?",
+      options: ["महा + ईश्वर्य", "महा + ऐश्वर्य", "महै + श्वर्य", "मह + श्वर्य"],
+      correctIndex: 1,
+      explanation: "आ + ऐ = ऐ होने से महैश्वर्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-387",
+      question: "तत्रैव का सही संधि-विच्छेद क्या है?",
+      options: ["तत्र + इव", "तत्रै + व", "तत्र + एव", "तत् + रैव"],
+      correctIndex: 2,
+      explanation: "अ + ए = ऐ होने से तत्रैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-388",
+      question: "अत्रैव का सही संधि-विच्छेद क्या है?",
+      options: ["अत्र + इव", "अत्रै + व", "अ + त्रैव", "अत्र + एव"],
+      correctIndex: 3,
+      explanation: "अ + ए = ऐ होने से अत्रैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-389",
+      question: "अद्यैव का सही संधि-विच्छेद क्या है?",
+      options: ["अद्य + एव", "अद्य + इव", "अद्यै + व", "अ + द्यैव"],
+      correctIndex: 0,
+      explanation: "अ + ए = ऐ होने से अद्यैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-390",
+      question: "अधुनैव का सही संधि-विच्छेद क्या है?",
+      options: ["अधुना + इव", "अधुना + एव", "अधुनै + व", "अधु + नैव"],
+      correctIndex: 1,
+      explanation: "आ + ए = ऐ होने से अधुनैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-391",
+      question: "यत्रैव का सही संधि-विच्छेद क्या है?",
+      options: ["यत्र + इव", "यत्रै + व", "यत्र + एव", "य + त्रैव"],
+      correctIndex: 2,
+      explanation: "अ + ए = ऐ होने से यत्रैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-392",
+      question: "तदैव का सही संधि-विच्छेद क्या है?",
+      options: ["तदा + इव", "तदै + व", "तद् + ऐव", "तदा + एव"],
+      correctIndex: 3,
+      explanation: "आ + ए = ऐ होने से तदैव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-393",
+      question: "कदापि का सही संधि-विच्छेद क्या है?",
+      options: ["कदा + अपि", "कद + पि", "कदा + पि", "क + दापि"],
+      correctIndex: 0,
+      explanation: "आ + अ = आ होने से कदापि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-394",
+      question: "एकैकस्य का सही संधि-विच्छेद क्या है?",
+      options: ["एक + कस्य", "एक + एकस्य", "एकै + कस्य", "एका + कस्य"],
+      correctIndex: 1,
+      explanation: "अ + ए = ऐ होने से एकैकस्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-395",
+      question: "महौजस् का सही संधि-विच्छेद क्या है?",
+      options: ["महा + जस्", "मह + जस्", "महा + ओजस्", "महौ + जस्"],
+      correctIndex: 2,
+      explanation: "आ + ओ = औ होने से महौजस् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-396",
+      question: "दिव्यौषधि का सही संधि-विच्छेद क्या है?",
+      options: ["दिव्य + षधि", "दिव्यौ + षधि", "दिव् + यौषधि", "दिव्य + औषधि"],
+      correctIndex: 3,
+      explanation: "अ + औ = औ होने से दिव्यौषधि बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-397",
+      question: "परमौदार्य का सही संधि-विच्छेद क्या है?",
+      options: ["परम + औदार्य", "परम + दार्य", "परमौ + दार्य", "पर + मौदार्य"],
+      correctIndex: 0,
+      explanation: "अ + औ = औ होने से परमौदार्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-398",
+      question: "महौषधम् का सही संधि-विच्छेद क्या है?",
+      options: ["महा + षधम्", "महा + औषधम्", "महौ + षधम्", "मह + षधम्"],
+      correctIndex: 1,
+      explanation: "आ + औ = औ होने से महौषधम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-399",
+      question: "अत्यल्प का सही संधि-विच्छेद क्या है?",
+      options: ["अत + अल्प", "अत्य + ल्प", "अति + अल्प", "अ + त्यल्प"],
+      correctIndex: 2,
+      explanation: "इ के स्थान पर य् होने से अत्यल्प बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-400",
+      question: "अत्यन्त का सही संधि-विच्छेद क्या है?",
+      options: ["अत्य + न्त", "अत + अन्त", "अ + त्यन्त", "अति + अन्त"],
+      correctIndex: 3,
+      explanation: "यण् संधि में इ के स्थान पर य् होने से अत्यन्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-401",
+      question: "अन्वर्थ का सही संधि-विच्छेद क्या है?",
+      options: ["अनु + अर्थ", "अन + अर्थ", "अन्व + र्थ", "अन् + वर्थ"],
+      correctIndex: 0,
+      explanation: "यण् संधि में उ के स्थान पर व् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-402",
+      question: "अभ्युत्थान का सही संधि-विच्छेद क्या है?",
+      options: ["अभ्य + उत्थान", "अभि + उत्थान", "अभ + उत्थान", "अभि + त्थान"],
+      correctIndex: 1,
+      explanation: "इ + उ = यु होने से अभ्युत्थान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-403",
+      question: "अभ्युदित का सही संधि-विच्छेद क्या है?",
+      options: ["अभ्य + उदित", "अभ + उदित", "अभि + उदित", "अभि + दित"],
+      correctIndex: 2,
+      explanation: "यण् संधि में इ के स्थान पर य् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-404",
+      question: "प्रत्युपकार का सही संधि-विच्छेद क्या है?",
+      options: ["प्रत्य + उपकार", "प्रत + उपकार", "प्रति + पकार", "प्रति + उपकार"],
+      correctIndex: 3,
+      explanation: "इ + उ = यु होने से प्रत्युपकार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-405",
+      question: "प्रत्यागमन का सही संधि-विच्छेद क्या है?",
+      options: ["प्रति + आगमन", "प्रत्य + आगमन", "प्रति + गमन", "प्रत + आगमन"],
+      correctIndex: 0,
+      explanation: "इ + आ = या होने से प्रत्यागमन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-406",
+      question: "प्रत्यादेश का सही संधि-विच्छेद क्या है?",
+      options: ["प्रत + आदेश", "प्रति + आदेश", "प्रत्य + देश", "प्रति + देश"],
+      correctIndex: 1,
+      explanation: "इ के स्थान पर य् होने से प्रत्यादेश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-407",
+      question: "प्रत्यर्पण का सही संधि-विच्छेद क्या है?",
+      options: ["प्रत्य + र्पण", "प्रत + अर्पण", "प्रति + अर्पण", "प्रति + र्पण"],
+      correctIndex: 2,
+      explanation: "इ + अ = य होने से प्रत्यर्पण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-408",
+      question: "पर्यावरण का सही संधि-विच्छेद क्या है?",
+      options: ["पर + आवरण", "पर्य + आवरण", "परि + वरण", "परि + आवरण"],
+      correctIndex: 3,
+      explanation: "यण् संधि में इ + आ = या होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-409",
+      question: "पर्याप्त का सही संधि-विच्छेद क्या है?",
+      options: ["परि + आप्त", "पर + आप्त", "पर्य + आप्त", "परि + प्त"],
+      correctIndex: 0,
+      explanation: "इ के स्थान पर य् होने से पर्याप्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-410",
+      question: "पर्यन्त का सही संधि-विच्छेद क्या है?",
+      options: ["पर + अन्त", "परि + अन्त", "पर्य + न्त", "परि + न्त"],
+      correctIndex: 1,
+      explanation: "इ + अ = य होने से पर्यन्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-411",
+      question: "पर्यवेक्षण का सही संधि-विच्छेद क्या है?",
+      options: ["पर + अवेक्षण", "पर्य + वेक्षण", "परि + अवेक्षण", "परि + वेक्षण"],
+      correctIndex: 2,
+      explanation: "इ के स्थान पर य् होने से पर्यवेक्षण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-412",
+      question: "पर्याय का सही संधि-विच्छेद क्या है?",
+      options: ["पर + आय", "पर्य + आय", "परि + य", "परि + आय"],
+      correctIndex: 3,
+      explanation: "इ + आ = या होने से पर्याय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-413",
+      question: "पर्यटक का सही संधि-विच्छेद क्या है?",
+      options: ["परि + अटक", "पर + अटक", "पर्य + टक", "परि + टक"],
+      correctIndex: 0,
+      explanation: "इ + अ = य होने से पर्यटक बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-414",
+      question: "पर्युषित का सही संधि-विच्छेद क्या है?",
+      options: ["पर + उषित", "परि + उषित", "पर्य + षित", "परि + षित"],
+      correctIndex: 1,
+      explanation: "इ + उ = यु होने से पर्युषित बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-415",
+      question: "व्याकरण का सही संधि-विच्छेद क्या है?",
+      options: ["वि + करण", "व्य + आकरण", "वि + आकरण", "वा + करण"],
+      correctIndex: 2,
+      explanation: "इ + आ = या होने से व्याकरण बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-416",
+      question: "व्यायाम का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + आयाम", "वि + याम", "वा + आयाम", "वि + आयाम"],
+      correctIndex: 3,
+      explanation: "इ के स्थान पर य् होने से व्यायाम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-417",
+      question: "व्यर्थ का सही संधि-विच्छेद क्या है?",
+      options: ["वि + अर्थ", "व्य + र्थ", "व + अर्थ", "वि + र्थ"],
+      correctIndex: 0,
+      explanation: "इ + अ = य होने से व्यर्थ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-418",
+      question: "व्युत्पत्ति का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + उत्पत्ति", "वि + उत्पत्ति", "वि + त्पत्ति", "व + उत्पत्ति"],
+      correctIndex: 1,
+      explanation: "इ + उ = यु होने से व्युत्पत्ति बनती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-419",
+      question: "व्याख्या का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + आख्या", "वि + ख्या", "वि + आख्या", "व + आख्या"],
+      correctIndex: 2,
+      explanation: "इ + आ = या होने से व्याख्या बनती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-420",
+      question: "व्यवस्था का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + अवस्था", "वि + वस्था", "व + अवस्था", "वि + अवस्था"],
+      correctIndex: 3,
+      explanation: "इ के स्थान पर य् होने से व्यवस्था बनती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-421",
+      question: "व्यसन का सही संधि-विच्छेद क्या है?",
+      options: ["वि + असन", "व्य + सन", "वि + सन", "व + असन"],
+      correctIndex: 0,
+      explanation: "इ + अ = य होने से व्यसन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-422",
+      question: "व्याप्त का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + आप्त", "वि + आप्त", "वि + प्त", "व + आप्त"],
+      correctIndex: 1,
+      explanation: "इ + आ = या होने से व्याप्त बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-423",
+      question: "व्यास का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + आस", "वि + स", "वि + आस", "व + आस"],
+      correctIndex: 2,
+      explanation: "यण् संधि में इ के स्थान पर य् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-424",
+      question: "व्यतिक्रम का सही संधि-विच्छेद क्या है?",
+      options: ["व्य + तिक्रम", "वि + तिक्रम", "व + अतिक्रम", "वि + अतिक्रम"],
+      correctIndex: 3,
+      explanation: "इ + अ = य होने से व्यतिक्रम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-425",
+      question: "अन्वागत का सही संधि-विच्छेद क्या है?",
+      options: ["अनु + आगत", "अन + आगत", "अन्व + गत", "अनु + गत"],
+      correctIndex: 0,
+      explanation: "उ + आ = वा होने से अन्वागत बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-426",
+      question: "अन्विष्ट का सही संधि-विच्छेद क्या है?",
+      options: ["अन + इष्ट", "अनु + इष्ट", "अन्व + ष्ट", "अनु + ष्ट"],
+      correctIndex: 1,
+      explanation: "उ + इ = वि होने से अन्विष्ट बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-427",
+      question: "स्वस्ति का सही संधि-विच्छेद क्या है?",
+      options: ["स्व + स्ति", "सु + स्ति", "सु + अस्ति", "स + वस्ति"],
+      correctIndex: 2,
+      explanation: "उ के स्थान पर व् होने से स्वस्ति बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-428",
+      question: "स्वाधीन का सही संधि-विच्छेद क्या है?",
+      options: ["सु + अधीन", "स्वा + धीन", "स्व + धीन", "स्व + अधीन"],
+      correctIndex: 3,
+      explanation: "अ + अ = आ होने से स्वाधीन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-429",
+      question: "स्वार्थ का सही संधि-विच्छेद क्या है?",
+      options: ["स्व + अर्थ", "सु + अर्थ", "स्वा + र्थ", "स्व + र्थ"],
+      correctIndex: 0,
+      explanation: "दीर्घ संधि में अ + अ = आ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-430",
+      question: "स्वाभिमान का सही संधि-विच्छेद क्या है?",
+      options: ["सु + अभिमान", "स्व + अभिमान", "स्वा + भिमान", "स्व + भिमान"],
+      correctIndex: 1,
+      explanation: "अ + अ = आ होने से स्वाभिमान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-431",
+      question: "स्वानुभव का सही संधि-विच्छेद क्या है?",
+      options: ["सु + अनुभव", "स्वा + नुभव", "स्व + अनुभव", "स्व + नुभव"],
+      correctIndex: 2,
+      explanation: "अ + अ = आ होने से स्वानुभव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-432",
+      question: "सूर्यातप का सही संधि-विच्छेद क्या है?",
+      options: ["सूर्य + तप", "सूर्या + तप", "सूर् + यातप", "सूर्य + आतप"],
+      correctIndex: 3,
+      explanation: "अ + आ = आ होने से सूर्यातप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-433",
+      question: "वर्षारम्भ का सही संधि-विच्छेद क्या है?",
+      options: ["वर्षा + आरम्भ", "वर्षा + रम्भ", "वर्ष + रम्भ", "वर् + षारम्भ"],
+      correctIndex: 0,
+      explanation: "आ + आ = आ होने से वर्षारम्भ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-434",
+      question: "विद्याभ्यास का सही संधि-विच्छेद क्या है?",
+      options: ["विद्या + भ्यास", "विद्या + अभ्यास", "विद्य + भ्यास", "विद् + याभ्यास"],
+      correctIndex: 1,
+      explanation: "आ + अ = आ होने से विद्याभ्यास बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-435",
+      question: "सीमोल्लङ्घन का सही संधि-विच्छेद क्या है?",
+      options: ["सीमा + ल्लङ्घन", "सीम + लङ्घन", "सीमा + उल्लङ्घन", "सीम + ओल्लङ्घन"],
+      correctIndex: 2,
+      explanation: "आ + उ = ओ होने से सीमोल्लङ्घन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-436",
+      question: "विवाहोत्सव का सही संधि-विच्छेद क्या है?",
+      options: ["विवाह + त्सव", "विवा + होत्सव", "विवाहो + त्सव", "विवाह + उत्सव"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से विवाहोत्सव बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-437",
+      question: "जन्मोत्सव का सही संधि-विच्छेद क्या है?",
+      options: ["जन्म + उत्सव", "जन्म + त्सव", "जन्मो + त्सव", "जन् + मोत्सव"],
+      correctIndex: 0,
+      explanation: "गुण संधि में अ + उ = ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-438",
+      question: "ग्रामोद्धार का सही संधि-विच्छेद क्या है?",
+      options: ["ग्राम + द्धार", "ग्राम + उद्धार", "ग्रामो + द्धार", "ग्रा + मोद्धार"],
+      correctIndex: 1,
+      explanation: "अ + उ = ओ होने से ग्रामोद्धार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-439",
+      question: "राष्ट्रोत्थान का सही संधि-विच्छेद क्या है?",
+      options: ["राष्ट्र + त्थान", "राष्ट्रो + त्थान", "राष्ट्र + उत्थान", "राष् + त्रोत्थान"],
+      correctIndex: 2,
+      explanation: "अ + उ = ओ होने से राष्ट्रोत्थान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-440",
+      question: "नरोद्धार का सही संधि-विच्छेद क्या है?",
+      options: ["नर + द्धार", "नरो + द्धार", "न + रोद्धार", "नर + उद्धार"],
+      correctIndex: 3,
+      explanation: "अ + उ = ओ होने से नरोद्धार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-441",
+      question: "देहोत्सर्ग का सही संधि-विच्छेद क्या है?",
+      options: ["देह + उत्सर्ग", "देह + त्सर्ग", "देहो + त्सर्ग", "दे + होत्सर्ग"],
+      correctIndex: 0,
+      explanation: "गुण संधि में अ + उ = ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-442",
+      question: "लोकेश्वर का सही संधि-विच्छेद क्या है?",
+      options: ["लोक + श्वर", "लोक + ईश्वर", "लोके + श्वर", "लो + केश्वर"],
+      correctIndex: 1,
+      explanation: "अ + ई = ए होने से लोकेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-443",
+      question: "शैलेन्द्र का सही संधि-विच्छेद क्या है?",
+      options: ["शैल + न्द्र", "शैले + न्द्र", "शैल + इन्द्र", "शै + लेन्द्र"],
+      correctIndex: 2,
+      explanation: "अ + इ = ए होने से शैलेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-444",
+      question: "खगेन्द्र का सही संधि-विच्छेद क्या है?",
+      options: ["खग + न्द्र", "खगे + न्द्र", "ख + गेन्द्र", "खग + इन्द्र"],
+      correctIndex: 3,
+      explanation: "अ + इ = ए होने से खगेन्द्र बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-445",
+      question: "अमरेन्द्र का सही संधि-विच्छेद क्या है?",
+      options: ["अमर + इन्द्र", "अमर + न्द्र", "अमरे + न्द्र", "अम + रेन्द्र"],
+      correctIndex: 0,
+      explanation: "गुण संधि में अ + इ = ए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-446",
+      question: "योगेश्वर का सही संधि-विच्छेद क्या है?",
+      options: ["योग + श्वर", "योग + ईश्वर", "योगे + श्वर", "यो + गेश्वर"],
+      correctIndex: 1,
+      explanation: "अ + ई = ए होने से योगेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-447",
+      question: "राजेश्वर का सही संधि-विच्छेद क्या है?",
+      options: ["राज + श्वर", "राजे + श्वर", "राज + ईश्वर", "रा + जेश्वर"],
+      correctIndex: 2,
+      explanation: "अ + ई = ए होने से राजेश्वर बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-448",
+      question: "नरेन्द्रः का सही संधि-विच्छेद क्या है?",
+      options: ["नर + न्द्रः", "नरे + न्द्रः", "न + रेन्द्रः", "नर + इन्द्रः"],
+      correctIndex: 3,
+      explanation: "अ + इ = ए होने से नरेन्द्रः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-449",
+      question: "हितैषी का सही संधि-विच्छेद क्या है?",
+      options: ["हित + एषी", "हित + इषी", "हितै + षी", "हि + तैषी"],
+      correctIndex: 0,
+      explanation: "अ + ए = ऐ होने से हितैषी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-450",
+      question: "जनैकता का सही संधि-विच्छेद क्या है?",
+      options: ["जन + कता", "जन + एकता", "जनै + कता", "ज + नैकता"],
+      correctIndex: 1,
+      explanation: "वृद्धि संधि में अ + ए = ऐ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-451",
+      question: "सदिच्छा का सही संधि-विच्छेद क्या है?",
+      options: ["सदि + च्छा", "सद + इच्छा", "सत् + इच्छा", "सत + इच्छा"],
+      correctIndex: 2,
+      explanation: "व्यंजन संधि में त् के स्थान पर द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-452",
+      question: "सद्विचार का सही संधि-विच्छेद क्या है?",
+      options: ["सद + विचार", "सत + विचार", "सद्वि + चार", "सत् + विचार"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से सद्विचार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-453",
+      question: "सद्वचन का सही संधि-विच्छेद क्या है?",
+      options: ["सत् + वचन", "सद + वचन", "सत + वचन", "सद्व + चन"],
+      correctIndex: 0,
+      explanation: "त् का द् होने से सद्वचन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-454",
+      question: "सदाशय का सही संधि-विच्छेद क्या है?",
+      options: ["सत + आशय", "सत् + आशय", "सद + शय", "सदा + शय"],
+      correctIndex: 1,
+      explanation: "त् के स्थान पर द् होने से सदाशय बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-455",
+      question: "सद्व्यवहार का सही संधि-विच्छेद क्या है?",
+      options: ["सद + व्यवहार", "सत + व्यवहार", "सत् + व्यवहार", "सद्व्य + वहार"],
+      correctIndex: 2,
+      explanation: "जश्त्व संधि में त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-456",
+      question: "सद्ग्रन्थ का सही संधि-विच्छेद क्या है?",
+      options: ["सद + ग्रन्थ", "सत + ग्रन्थ", "सद्ग + रन्थ", "सत् + ग्रन्थ"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से सद्ग्रन्थ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-457",
+      question: "उद्गार का सही संधि-विच्छेद क्या है?",
+      options: ["उत् + गार", "उद + गार", "उत + गार", "उ + द्गार"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर द् होने से उद्गार बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-458",
+      question: "उद्भेदन का सही संधि-विच्छेद क्या है?",
+      options: ["उद + भेदन", "उत् + भेदन", "उत + भेदन", "उ + द्भेदन"],
+      correctIndex: 1,
+      explanation: "त् का द् होने से उद्भेदन बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-459",
+      question: "उद्गीत का सही संधि-विच्छेद क्या है?",
+      options: ["उद + गीत", "उत + गीत", "उत् + गीत", "उ + द्गीत"],
+      correctIndex: 2,
+      explanation: "व्यंजन संधि में त् के स्थान पर द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-460",
+      question: "उद्बुद्ध का सही संधि-विच्छेद क्या है?",
+      options: ["उद + बुद्ध", "उत + बुद्ध", "उ + द्बुद्ध", "उत् + बुद्ध"],
+      correctIndex: 3,
+      explanation: "त् का द् होने से उद्बुद्ध बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-461",
+      question: "उद्यान का सही संधि-विच्छेद क्या है?",
+      options: ["उत् + यान", "उद + यान", "उत + यान", "उ + द्यान"],
+      correctIndex: 0,
+      explanation: "य् के पहले त् का द् होने से उद्यान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-462",
+      question: "उद्यम का सही संधि-विच्छेद क्या है?",
+      options: ["उद + यम", "उत् + यम", "उत + यम", "उ + द्यम"],
+      correctIndex: 1,
+      explanation: "त् के स्थान पर द् होने से उद्यम बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-463",
+      question: "उद्वाह का सही संधि-विच्छेद क्या है?",
+      options: ["उद + वाह", "उत + वाह", "उत् + वाह", "उ + द्वाह"],
+      correctIndex: 2,
+      explanation: "व् के पहले त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-464",
+      question: "उद्विग्न का सही संधि-विच्छेद क्या है?",
+      options: ["उद + विग्न", "उत + विग्न", "उ + द्विग्न", "उत् + विग्न"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर द् होने से उद्विग्न बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-465",
+      question: "तद्रूप का सही संधि-विच्छेद क्या है?",
+      options: ["तत् + रूप", "तद + रूप", "तत + रूप", "त + द्रूप"],
+      correctIndex: 0,
+      explanation: "र् के पहले त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-466",
+      question: "तदनुसार का सही संधि-विच्छेद क्या है?",
+      options: ["तद + अनुसार", "तत् + अनुसार", "तत + अनुसार", "त + दनुसार"],
+      correctIndex: 1,
+      explanation: "अ स्वर के पहले त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-467",
+      question: "तदर्थ का सही संधि-विच्छेद क्या है?",
+      options: ["तद + अर्थ", "तत + अर्थ", "तत् + अर्थ", "त + दर्थ"],
+      correctIndex: 2,
+      explanation: "त् के स्थान पर द् होने से तदर्थ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-468",
+      question: "तद्वत् का सही संधि-विच्छेद क्या है?",
+      options: ["तद + वत्", "तत + वत्", "त + द्वत्", "तत् + वत्"],
+      correctIndex: 3,
+      explanation: "व् के पहले त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-469",
+      question: "तद्भव का सही संधि-विच्छेद क्या है?",
+      options: ["तत् + भव", "तद + भव", "तत + भव", "त + द्भव"],
+      correctIndex: 0,
+      explanation: "भ् के पहले त् का द् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-470",
+      question: "तज्जन्य का सही संधि-विच्छेद क्या है?",
+      options: ["तज् + न्य", "तत् + जन्य", "तत + जन्य", "त + ज्जन्य"],
+      correctIndex: 1,
+      explanation: "त् + ज के मेल से ज्ज होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-471",
+      question: "तच्चित्रम् का सही संधि-विच्छेद क्या है?",
+      options: ["तच + चित्रम्", "तत + चित्रम्", "तत् + चित्रम्", "त + च्चित्रम्"],
+      correctIndex: 2,
+      explanation: "त् + च = च्च होने से तच्चित्रम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-472",
+      question: "तच्छब्दः का सही संधि-विच्छेद क्या है?",
+      options: ["तच् + शब्दः", "तत + शब्दः", "त + छब्दः", "तत् + शब्दः"],
+      correctIndex: 3,
+      explanation: "श्चुत्व तथा छत्व के परिणामस्वरूप तच्छब्दः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-473",
+      question: "उच्छिष्ट का सही संधि-विच्छेद क्या है?",
+      options: ["उत् + शिष्ट", "उत + शिष्ट", "उच् + इष्ट", "उ + च्छिष्ट"],
+      correctIndex: 0,
+      explanation: "त् और श् के संयोग से यहाँ च्छ बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-474",
+      question: "उच्छृङ्खल का सही संधि-विच्छेद क्या है?",
+      options: ["उत + शृङ्खल", "उत् + शृङ्खल", "उच् + ऋङ्खल", "उ + च्छृङ्खल"],
+      correctIndex: 1,
+      explanation: "व्यंजन संधि के कारण त् और श् का च्छ रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-475",
+      question: "सच्छास्त्र का सही संधि-विच्छेद क्या है?",
+      options: ["सच + शास्त्र", "सत + शास्त्र", "सत् + शास्त्र", "स + च्छास्त्र"],
+      correctIndex: 2,
+      explanation: "त् और श् के संयोग से च्छ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-476",
+      question: "सच्चेष्टा का सही संधि-विच्छेद क्या है?",
+      options: ["सच + चेष्टा", "सत + चेष्टा", "स + च्चेष्टा", "सत् + चेष्टा"],
+      correctIndex: 3,
+      explanation: "त् + च = च्च होने से सच्चेष्टा बनती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-477",
+      question: "सज्ज्ञान का सही संधि-विच्छेद क्या है?",
+      options: ["सत् + ज्ञान", "सत + ज्ञान", "सज + ज्ञान", "स + ज्ज्ञान"],
+      correctIndex: 0,
+      explanation: "त् के स्थान पर ज् होने से सज्ज्ञान बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-478",
+      question: "उन्नत का सही संधि-विच्छेद क्या है?",
+      options: ["उत + नत", "उत् + नत", "उन + नत", "उ + न्नत"],
+      correctIndex: 1,
+      explanation: "नासिक्य वर्ण न् के पहले त् का न् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-479",
+      question: "उन्मुख का सही संधि-विच्छेद क्या है?",
+      options: ["उत + मुख", "उन + मुख", "उत् + मुख", "उ + न्मुख"],
+      correctIndex: 2,
+      explanation: "म् के पहले त् का नासिक्य रूप न् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-480",
+      question: "उन्माद का सही संधि-विच्छेद क्या है?",
+      options: ["उन + माद", "उत + माद", "उ + न्माद", "उत् + माद"],
+      correctIndex: 3,
+      explanation: "त् के स्थान पर न् होने से उन्माद बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-481",
+      question: "बहिर्गमन का सही संधि-विच्छेद क्या है?",
+      options: ["बहिः + गमन", "बहि + गमन", "बहिर + गमन", "बहि + र्गमन"],
+      correctIndex: 0,
+      explanation: "ग् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-482",
+      question: "बहिर्मुख का सही संधि-विच्छेद क्या है?",
+      options: ["बहि + मुख", "बहिः + मुख", "बहिर + मुख", "बहि + र्मुख"],
+      correctIndex: 1,
+      explanation: "म् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-483",
+      question: "बहिर्देश का सही संधि-विच्छेद क्या है?",
+      options: ["बहि + देश", "बहिर + देश", "बहिः + देश", "बहि + र्देश"],
+      correctIndex: 2,
+      explanation: "द् के पहले विसर्ग का र् होने से बहिर्देश बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-484",
+      question: "बहिरङ्ग का सही संधि-विच्छेद क्या है?",
+      options: ["बहि + रङ्ग", "बहि + अङ्ग", "बहिर + अङ्ग", "बहिः + अङ्ग"],
+      correctIndex: 3,
+      explanation: "अ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-485",
+      question: "अन्तर्मनस् का सही संधि-विच्छेद क्या है?",
+      options: ["अन्तः + मनस्", "अन्त + मनस्", "अन्तर + मनस्", "अन्त + र्मनस्"],
+      correctIndex: 0,
+      explanation: "म् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-486",
+      question: "अन्तर्मुख का सही संधि-विच्छेद क्या है?",
+      options: ["अन्त + मुख", "अन्तः + मुख", "अन्तर + मुख", "अन्त + र्मुख"],
+      correctIndex: 1,
+      explanation: "विसर्ग का र् होने से अन्तर्मुख बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-487",
+      question: "अन्तर्दृष्टि का सही संधि-विच्छेद क्या है?",
+      options: ["अन्त + दृष्टि", "अन्तर + दृष्टि", "अन्तः + दृष्टि", "अन्त + र्दृष्टि"],
+      correctIndex: 2,
+      explanation: "द् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-488",
+      question: "अन्तर्धान का सही संधि-विच्छेद क्या है?",
+      options: ["अन्त + धान", "अन्तर + धान", "अन्त + र्धान", "अन्तः + धान"],
+      correctIndex: 3,
+      explanation: "ध् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-489",
+      question: "अन्तर्गत का सही संधि-विच्छेद क्या है?",
+      options: ["अन्तः + गत", "अन्त + गत", "अन्तर + गत", "अन्त + र्गत"],
+      correctIndex: 0,
+      explanation: "ग् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-490",
+      question: "अन्तर्विरोध का सही संधि-विच्छेद क्या है?",
+      options: ["अन्त + विरोध", "अन्तः + विरोध", "अन्तर + विरोध", "अन्त + र्विरोध"],
+      correctIndex: 1,
+      explanation: "व् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-491",
+      question: "पुनरागमन का सही संधि-विच्छेद क्या है?",
+      options: ["पुन + आगमन", "पुनर + आगमन", "पुनः + आगमन", "पुनः + गमन"],
+      correctIndex: 2,
+      explanation: "आ स्वर के पहले पुनः का विसर्ग र् में बदलता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-492",
+      question: "पुनरुक्ति का सही संधि-विच्छेद क्या है?",
+      options: ["पुन + उक्ति", "पुनर + उक्ति", "पुनः + क्ति", "पुनः + उक्ति"],
+      correctIndex: 3,
+      explanation: "उ स्वर के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-493",
+      question: "पुनर्निर्माण का सही संधि-विच्छेद क्या है?",
+      options: ["पुनः + निर्माण", "पुन + निर्माण", "पुनर + निर्माण", "पुन + र्निर्माण"],
+      correctIndex: 0,
+      explanation: "न् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-494",
+      question: "पुनर्जीवन का सही संधि-विच्छेद क्या है?",
+      options: ["पुन + जीवन", "पुनः + जीवन", "पुनर + जीवन", "पुन + र्जीवन"],
+      correctIndex: 1,
+      explanation: "ज् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-495",
+      question: "पुनर्विवाह का सही संधि-विच्छेद क्या है?",
+      options: ["पुन + विवाह", "पुनर + विवाह", "पुनः + विवाह", "पुन + र्विवाह"],
+      correctIndex: 2,
+      explanation: "व् के पहले विसर्ग का र् होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-496",
+      question: "शिरोभाग का सही संधि-विच्छेद क्या है?",
+      options: ["शिर + भाग", "शिरो + भाग", "शिरा + भाग", "शिरः + भाग"],
+      correctIndex: 3,
+      explanation: "अः के बाद भ् आने पर अः का ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-497",
+      question: "शिरोमणि का सही संधि-विच्छेद क्या है?",
+      options: ["शिरः + मणि", "शिर + मणि", "शिरो + मणि", "शिरा + मणि"],
+      correctIndex: 0,
+      explanation: "अः के बाद म् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-498",
+      question: "मनोज का सही संधि-विच्छेद क्या है?",
+      options: ["मन + ज", "मनः + ज", "मनो + ज", "मना + ज"],
+      correctIndex: 1,
+      explanation: "अः के बाद ज् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-499",
+      question: "मनोबलम् का सही संधि-विच्छेद क्या है?",
+      options: ["मन + बलम्", "मनो + बलम्", "मनः + बलम्", "मना + बलम्"],
+      correctIndex: 2,
+      explanation: "अः के बाद ब् आने पर ओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-01-500",
+      question: "शिवोऽहम् का सही संधि-विच्छेद क्या है?",
+      options: ["शिव + अहम्", "शिवो + हम्", "शिवा + हम्", "शिवः + अहम्"],
+      correctIndex: 3,
+      explanation: "अः के बाद अ आने पर ओ तथा अवग्रह होता है।",
+    ),
+  ];
 }
-
-प्रश्न 1. संधि का शाब्दिक अर्थ क्या है?
-A. अलगाव
-B. मेल
-C. परिवर्तन
-D. विभाजन
-सही उत्तर: B. मेल
-व्याख्या: दो वर्णों के मेल से होने वाले परिवर्तन को संधि कहते हैं।
-
-प्रश्न 2. संस्कृत व्याकरण में संधि के मुख्य भेद कितने हैं?
-A. दो
-B. चार
-C. तीन
-D. पाँच
-सही उत्तर: C. तीन
-व्याख्या: संधि के तीन मुख्य भेद स्वर, व्यंजन और विसर्ग संधि हैं।
-
-प्रश्न 3. दो स्वरों के मेल से होने वाली संधि क्या कहलाती है?
-A. स्वर संधि
-B. व्यंजन संधि
-C. विसर्ग संधि
-D. समास
-सही उत्तर: A. स्वर संधि
-व्याख्या: दो स्वर वर्णों के मेल से होने वाला परिवर्तन स्वर संधि कहलाता है।
-
-प्रश्न 4. स्वर संधि का दूसरा नाम क्या है?
-A. हल् संधि
-B. विसर्ग संधि
-C. व्यंजन संधि
-D. अच् संधि
-सही उत्तर: D. अच् संधि
-व्याख्या: संस्कृत व्याकरण में स्वरों को अच् कहा जाता है।
-
-प्रश्न 5. स्वर संधि के प्रमुख भेद कितने हैं?
-A. तीन
-B. पाँच
-C. सात
-D. चार
-सही उत्तर: B. पाँच
-व्याख्या: दीर्घ, गुण, वृद्धि, यण् और अयादि स्वर संधि के पाँच प्रमुख भेद हैं।
-
-प्रश्न 6. दीर्घ संधि का सूत्र कौन-सा है?
-A. आद्गुणः
-B. वृद्धिरेचि
-C. अकः सवर्णे दीर्घः
-D. इको यणचि
-सही उत्तर: C. अकः सवर्णे दीर्घः
-व्याख्या: सवर्ण स्वरों के मेल से दीर्घ स्वर बनता है।
-
-प्रश्न 7. अ + अ का संधि रूप क्या होगा?
-A. आ
-B. इ
-C. ए
-D. ओ
-सही उत्तर: A. आ
-व्याख्या: दीर्घ संधि के अनुसार अ + अ = आ होता है।
-
-प्रश्न 8. अ + आ का संधि रूप क्या होगा?
-A. अ
-B. ए
-C. ऐ
-D. आ
-सही उत्तर: D. आ
-व्याख्या: अ और आ के मेल से आ बनता है।
-
-प्रश्न 9. आ + अ का संधि रूप क्या होगा?
-A. ओ
-B. आ
-C. ए
-D. ऐ
-सही उत्तर: B. आ
-व्याख्या: आ + अ = आ दीर्घ संधि का नियम है।
-
-प्रश्न 10. आ + आ का संधि रूप क्या होगा?
-A. अ
-B. ऐ
-C. आ
-D. औ
-सही उत्तर: C. आ
-व्याख्या: दो आ स्वरों के मेल से आ बनता है।
-
-प्रश्न 11. इ + इ का संधि रूप क्या होगा?
-A. ई
-B. ए
-C. ऐ
-D. इ
-सही उत्तर: A. ई
-व्याख्या: इ + इ = ई दीर्घ संधि का उदाहरण है।
-
-प्रश्न 12. इ + ई का संधि रूप क्या होगा?
-A. इ
-B. ए
-C. य्
-D. ई
-सही उत्तर: D. ई
-व्याख्या: इ और ई के मेल से ई बनता है।
-
-प्रश्न 13. ई + इ का संधि रूप क्या होगा?
-A. ए
-B. ई
-C. ऐ
-D. इ
-सही उत्तर: B. ई
-व्याख्या: ई + इ = ई होता है।
-
-प्रश्न 14. ई + ई का संधि रूप क्या होगा?
-A. इ
-B. ऐ
-C. ई
-D. ए
-सही उत्तर: C. ई
-व्याख्या: दो ई स्वरों के मेल से ई बनता है।
-
-प्रश्न 15. उ + उ का संधि रूप क्या होगा?
-A. ऊ
-B. ओ
-C. औ
-D. उ
-सही उत्तर: A. ऊ
-व्याख्या: उ + उ = ऊ दीर्घ संधि का नियम है।
-
-प्रश्न 16. उ + ऊ का संधि रूप क्या होगा?
-A. ओ
-B. औ
-C. उ
-D. ऊ
-सही उत्तर: D. ऊ
-व्याख्या: उ और ऊ के मेल से ऊ बनता है।
-
-प्रश्न 17. ऊ + उ का संधि रूप क्या होगा?
-A. उ
-B. ऊ
-C. ओ
-D. औ
-सही उत्तर: B. ऊ
-व्याख्या: ऊ + उ = ऊ होता है।
-
-प्रश्न 18. ऊ + ऊ का संधि रूप क्या होगा?
-A. ओ
-B. औ
-C. ऊ
-D. उ
-सही उत्तर: C. ऊ
-व्याख्या: दो ऊ स्वरों के मेल से ऊ बनता है।
-
-प्रश्न 19. देव + आलय का संधि रूप क्या है?
-A. देवालय
-B. देवलय
-C. देवोलय
-D. देवेलय
-सही उत्तर: A. देवालय
-व्याख्या: अ + आ = आ होने से देवालय बनता है।
-
-प्रश्न 20. विद्या + आलय का संधि रूप क्या है?
-A. विद्योलय
-B. विद्येलय
-C. विदयालय
-D. विद्यालय
-सही उत्तर: D. विद्यालय
-व्याख्या: आ + आ = आ होने से विद्यालय बनता है।
-
-प्रश्न 21. हिम + आलय का संधि रूप क्या है?
-A. हिमोलय
-B. हिमालय
-C. हिमेलय
-D. हिमलय
-सही उत्तर: B. हिमालय
-व्याख्या: अ + आ = आ होने से हिमालय बनता है।
-
-प्रश्न 22. धर्म + अर्थ का संधि रूप क्या है?
-A. धर्मर्थ
-B. धर्मेर्थ
-C. धर्मार्थ
-D. धर्मोर्थ
-सही उत्तर: C. धर्मार्थ
-व्याख्या: अ + अ = आ होने से धर्मार्थ बनता है।
-
-प्रश्न 23. पुस्तक + आलय का संधि रूप क्या है?
-A. पुस्तकालय
-B. पुस्तकलय
-C. पुस्तकेलय
-D. पुस्तकोलय
-सही उत्तर: A. पुस्तकालय
-व्याख्या: अ + आ = आ होने से पुस्तकालय बनता है।
-
-प्रश्न 24. शिव + आलय का संधि रूप क्या है?
-A. शिवोलय
-B. शिवेलय
-C. शिवलय
-D. शिवालय
-सही उत्तर: D. शिवालय
-व्याख्या: अ + आ = आ होने से शिवालय बनता है।
-
-प्रश्न 25. महा + आत्मा का संधि रूप क्या है?
-A. महोत्मा
-B. महात्मा
-C. महेत्मा
-D. महातमा
-सही उत्तर: B. महात्मा
-व्याख्या: आ + आ = आ होने से महात्मा बनता है।
-
-प्रश्न 26. परम + आत्मा का संधि रूप क्या है?
-A. परमोात्मा
-B. परमेत्मा
-C. परमात्मा
-D. परमत्मा
-सही उत्तर: C. परमात्मा
-व्याख्या: अ + आ = आ होने से परमात्मा बनता है।
-
-प्रश्न 27. सूर्य + अस्त का संधि रूप क्या है?
-A. सूर्यास्त
-B. सूर्यस्त
-C. सूर्येस्त
-D. सूर्योस्त
-सही उत्तर: A. सूर्यास्त
-व्याख्या: अ + अ = आ होने से सूर्यास्त बनता है।
-
-प्रश्न 28. राम + अवतार का संधि रूप क्या है?
-A. रामोवतार
-B. रामेवतार
-C. रामवतार
-D. रामावतार
-सही उत्तर: D. रामावतार
-व्याख्या: अ + अ = आ होने से रामावतार बनता है।
-
-प्रश्न 29. दया + आनन्द का संधि रूप क्या है?
-A. दयोनन्द
-B. दयानन्द
-C. दयेनन्द
-D. दयनन्द
-सही उत्तर: B. दयानन्द
-व्याख्या: आ + आ = आ होने से दयानन्द बनता है।
-
-प्रश्न 30. विद्या + अर्थी का संधि रूप क्या है?
-A. विद्यर्थी
-B. विद्योर्थी
-C. विद्यार्थी
-D. विद्येर्थी
-सही उत्तर: C. विद्यार्थी
-व्याख्या: आ + अ = आ होने से विद्यार्थी बनता है।
-
-प्रश्न 31. गिरि + ईश का संधि रूप क्या है?
-A. गिरीश
-B. गिरेश
-C. गिरैश
-D. गिरिश
-सही उत्तर: A. गिरीश
-व्याख्या: इ + ई = ई होने से गिरीश बनता है।
-
-प्रश्न 32. हरि + ईश का संधि रूप क्या है?
-A. हरेश
-B. हरैश
-C. हरिश
-D. हरीश
-सही उत्तर: D. हरीश
-व्याख्या: इ + ई = ई होने से हरीश बनता है।
-
-प्रश्न 33. कवि + इन्द्र का संधि रूप क्या है?
-A. कवेन्द्र
-B. कवीन्द्र
-C. कविन्द्र
-D. कवैन्द्र
-सही उत्तर: B. कवीन्द्र
-व्याख्या: इ + इ = ई होने से कवीन्द्र बनता है।
-
-प्रश्न 34. मुनि + इन्द्र का संधि रूप क्या है?
-A. मुनेन्द्र
-B. मुनिन्द्र
-C. मुनीन्द्र
-D. मुनैन्द्र
-सही उत्तर: C. मुनीन्द्र
-व्याख्या: इ + इ = ई होने से मुनीन्द्र बनता है।
-
-प्रश्न 35. रवि + इन्द्र का संधि रूप क्या है?
-A. रवीन्द्र
-B. रवेन्द्र
-C. रविन्द्र
-D. रवैन्द्र
-सही उत्तर: A. रवीन्द्र
-व्याख्या: इ + इ = ई होने से रवीन्द्र बनता है।
-
-प्रश्न 36. कपि + ईश का संधि रूप क्या है?
-A. कपेश
-B. कपैश
-C. कपिश
-D. कपीश
-सही उत्तर: D. कपीश
-व्याख्या: इ + ई = ई होने से कपीश बनता है।
-
-प्रश्न 37. मही + इन्द्र का संधि रूप क्या है?
-A. महेन्द्र
-B. महीन्द्र
-C. महिन्द्र
-D. महैन्द्र
-सही उत्तर: B. महीन्द्र
-व्याख्या: ई + इ = ई होने से महीन्द्र बनता है।
-
-प्रश्न 38. रजनी + ईश का संधि रूप क्या है?
-A. रजनेश
-B. रजनिश
-C. रजनीश
-D. रजनैश
-सही उत्तर: C. रजनीश
-व्याख्या: ई + ई = ई होने से रजनीश बनता है।
-
-प्रश्न 39. सु + उक्ति का संधि रूप क्या है?
-A. सूक्ति
-B. सोक्ति
-C. सौक्ति
-D. सुक्ति
-सही उत्तर: A. सूक्ति
-व्याख्या: उ + उ = ऊ होने से सूक्ति बनता है।
-
-प्रश्न 40. भानु + उदय का संधि रूप क्या है?
-A. भानोदय
-B. भानौदय
-C. भानुदय
-D. भानूदय
-सही उत्तर: D. भानूदय
-व्याख्या: उ + उ = ऊ होने से भानूदय बनता है।
-
-प्रश्न 41. गुरु + उपदेश का संधि रूप क्या है?
-A. गुरोपदेश
-B. गुरूपदेश
-C. गुरुपदेश
-D. गुरौपदेश
-सही उत्तर: B. गुरूपदेश
-व्याख्या: उ + उ = ऊ होने से गुरूपदेश बनता है।
-
-प्रश्न 42. लघु + उत्तर का संधि रूप क्या है?
-A. लघोत्तर
-B. लघुत्तर
-C. लघूत्तर
-D. लघौत्तर
-सही उत्तर: C. लघूत्तर
-व्याख्या: उ + उ = ऊ होने से लघूत्तर बनता है।
-
-प्रश्न 43. सिन्धु + ऊर्मि का संधि रूप क्या है?
-A. सिन्धूर्मि
-B. सिन्धोर्मि
-C. सिन्धौर्मि
-D. सिन्धुर्मि
-सही उत्तर: A. सिन्धूर्मि
-व्याख्या: उ + ऊ = ऊ होने से सिन्धूर्मि बनता है।
-
-प्रश्न 44. वधू + उत्सव का संधि रूप क्या है?
-A. वधोत्सव
-B. वधौत्सव
-C. वधुत्सव
-D. वधूत्सव
-सही उत्तर: D. वधूत्सव
-व्याख्या: ऊ + उ = ऊ होने से वधूत्सव बनता है।
-
-प्रश्न 45. गुण संधि का सूत्र कौन-सा है?
-A. वृद्धिरेचि
-B. आद्गुणः
-C. इको यणचि
-D. अकः सवर्णे दीर्घः
-सही उत्तर: B. आद्गुणः
-व्याख्या: आद्गुणः गुण संधि का सूत्र है।
-
-प्रश्न 46. अ + इ का संधि रूप क्या होगा?
-A. ऐ
-B. ई
-C. ए
-D. आ
-सही उत्तर: C. ए
-व्याख्या: गुण संधि में अ + इ = ए होता है।
-
-प्रश्न 47. अ + ई का संधि रूप क्या होगा?
-A. ए
-B. ऐ
-C. ई
-D. आ
-सही उत्तर: A. ए
-व्याख्या: अ और ई के मेल से ए बनता है।
-
-प्रश्न 48. आ + इ का संधि रूप क्या होगा?
-A. ऐ
-B. ई
-C. आ
-D. ए
-सही उत्तर: D. ए
-व्याख्या: गुण संधि के अनुसार आ + इ = ए होता है।
-
-प्रश्न 49. आ + ई का संधि रूप क्या होगा?
-A. ऐ
-B. ए
-C. ई
-D. इ
-सही उत्तर: B. ए
-व्याख्या: आ और ई के मेल से ए बनता है।
-
-प्रश्न 50. अ + उ का संधि रूप क्या होगा?
-A. औ
-B. ऊ
-C. ओ
-D. आ
-सही उत्तर: C. ओ
-व्याख्या: गुण संधि में अ + उ = ओ होता है।
-
-प्रश्न 51. अ + ऊ का संधि रूप क्या होगा?
-A. ओ
-B. औ
-C. ऊ
-D. उ
-सही उत्तर: A. ओ
-व्याख्या: अ और ऊ के मेल से ओ बनता है।
-
-प्रश्न 52. आ + उ का संधि रूप क्या होगा?
-A. औ
-B. ऊ
-C. आ
-D. ओ
-सही उत्तर: D. ओ
-व्याख्या: आ + उ = ओ गुण संधि का नियम है।
-
-प्रश्न 53. आ + ऊ का संधि रूप क्या होगा?
-A. औ
-B. ओ
-C. ऊ
-D. आ
-सही उत्तर: B. ओ
-व्याख्या: आ और ऊ के मेल से ओ बनता है।
-
-प्रश्न 54. अ + ऋ का संधि रूप क्या होगा?
-A. आर्
-B. ऋ
-C. अर्
-D. र्
-सही उत्तर: C. अर्
-व्याख्या: गुण संधि में अ + ऋ = अर् होता है।
-
-प्रश्न 55. आ + ऋ का संधि रूप क्या होगा?
-A. अर्
-B. आर्
-C. ऋ
-D. र्
-सही उत्तर: A. अर्
-व्याख्या: गुण संधि के अनुसार आ + ऋ = अर् होता है।
-
-प्रश्न 56. देव + इन्द्र का संधि रूप क्या है?
-A. देवेन्द्र
-B. देवीन्द्र
-C. देवैन्द्र
-D. देविन्द्र
-सही उत्तर: A. देवेन्द्र
-व्याख्या: अ + इ = ए होने से देवेन्द्र बनता है।
-
-प्रश्न 57. नर + इन्द्र का संधि रूप क्या है?
-A. नरीन्द्र
-B. नरेन्द्र
-C. नरैन्द्र
-D. नरिन्द्र
-सही उत्तर: B. नरेन्द्र
-व्याख्या: अ + इ = ए होने से नरेन्द्र बनता है।
-
-प्रश्न 58. महा + इन्द्र का संधि रूप क्या है?
-A. महैन्द्र
-B. महीन्द्र
-C. महेन्द्र
-D. महिन्द्र
-सही उत्तर: C. महेन्द्र
-व्याख्या: आ + इ = ए होने से महेन्द्र बनता है।
-
-प्रश्न 59. गण + ईश का संधि रूप क्या है?
-A. गणीश
-B. गणैश
-C. गणिश
-D. गणेश
-सही उत्तर: D. गणेश
-व्याख्या: अ + ई = ए होने से गणेश बनता है।
-
-प्रश्न 60. परम + ईश्वर का संधि रूप क्या है?
-A. परमेश्वर
-B. परमीश्वर
-C. परमौश्वर
-D. परमिश्वर
-सही उत्तर: A. परमेश्वर
-व्याख्या: अ + ई = ए होने से परमेश्वर बनता है।
-
-प्रश्न 61. महा + ईश्वर का संधि रूप क्या है?
-A. महीश्वर
-B. महेश्वर
-C. महैश्वर
-D. महोश्वर
-सही उत्तर: B. महेश्वर
-व्याख्या: आ + ई = ए होने से महेश्वर बनता है।
-
-प्रश्न 62. लोक + ईश का संधि रूप क्या है?
-A. लोकीश
-B. लोकैश
-C. लोकेश
-D. लोकिश
-सही उत्तर: C. लोकेश
-व्याख्या: अ + ई = ए होने से लोकेश बनता है।
-
-प्रश्न 63. दिन + ईश का संधि रूप क्या है?
-A. दिनीश
-B. दिनैश
-C. दिनिश
-D. दिनेश
-सही उत्तर: D. दिनेश
-व्याख्या: अ + ई = ए होने से दिनेश बनता है।
-
-प्रश्न 64. सुर + इन्द्र का संधि रूप क्या है?
-A. सुरेन्द्र
-B. सुरीन्द्र
-C. सुरैन्द्र
-D. सुरिन्द्र
-सही उत्तर: A. सुरेन्द्र
-व्याख्या: अ + इ = ए होने से सुरेन्द्र बनता है।
-
-प्रश्न 65. राज + इन्द्र का संधि रूप क्या है?
-A. राजीन्द्र
-B. राजेन्द्र
-C. राजैन्द्र
-D. राजिन्द्र
-सही उत्तर: B. राजेन्द्र
-व्याख्या: अ + इ = ए होने से राजेन्द्र बनता है।
-
-प्रश्न 66. गज + इन्द्र का संधि रूप क्या है?
-A. गजीन्द्र
-B. गजैन्द्र
-C. गजेन्द्र
-D. गजिन्द्र
-सही उत्तर: C. गजेन्द्र
-व्याख्या: अ + इ = ए होने से गजेन्द्र बनता है।
-
-प्रश्न 67. नील + उत्पल का संधि रूप क्या है?
-A. नीलूत्पल
-B. नीलौत्पल
-C. नीलुत्पल
-D. नीलोत्पल
-सही उत्तर: D. नीलोत्पल
-व्याख्या: अ + उ = ओ होने से नीलोत्पल बनता है।
-
-प्रश्न 68. सूर्य + उदय का संधि रूप क्या है?
-A. सूर्योदय
-B. सूर्युदय
-C. सूर्यौदय
-D. सूर्यादय
-सही उत्तर: A. सूर्योदय
-व्याख्या: अ + उ = ओ होने से सूर्योदय बनता है।
-
-प्रश्न 69. चन्द्र + उदय का संधि रूप क्या है?
-A. चन्द्रुदय
-B. चन्द्रोदय
-C. चन्द्रौदय
-D. चन्द्रादय
-सही उत्तर: B. चन्द्रोदय
-व्याख्या: अ + उ = ओ होने से चन्द्रोदय बनता है।
-
-प्रश्न 70. महा + उत्सव का संधि रूप क्या है?
-A. महौत्सव
-B. महूत्सव
-C. महोत्सव
-D. महुत्सव
-सही उत्तर: C. महोत्सव
-व्याख्या: आ + उ = ओ होने से महोत्सव बनता है।
-
-प्रश्न 71. पर + उपकार का संधि रूप क्या है?
-A. परुपकार
-B. परौपकार
-C. परूपकार
-D. परोपकार
-सही उत्तर: D. परोपकार
-व्याख्या: अ + उ = ओ होने से परोपकार बनता है।
-
-प्रश्न 72. हित + उपदेश का संधि रूप क्या है?
-A. हितोपदेश
-B. हितुपदेश
-C. हितौपदेश
-D. हितूपदेश
-सही उत्तर: A. हितोपदेश
-व्याख्या: अ + उ = ओ होने से हितोपदेश बनता है।
-
-प्रश्न 73. पुरुष + उत्तम का संधि रूप क्या है?
-A. पुरुषुत्तम
-B. पुरुषोत्तम
-C. पुरुषौत्तम
-D. पुरुषूत्तम
-सही उत्तर: B. पुरुषोत्तम
-व्याख्या: अ + उ = ओ होने से पुरुषोत्तम बनता है।
-
-प्रश्न 74. नर + उत्तम का संधि रूप क्या है?
-A. नरुत्तम
-B. नरौत्तम
-C. नरोत्तम
-D. नरूत्तम
-सही उत्तर: C. नरोत्तम
-व्याख्या: अ + उ = ओ होने से नरोत्तम बनता है।
-
-प्रश्न 75. गंगा + उदक का संधि रूप क्या है?
-A. गंगौदक
-B. गंगुदक
-C. गंगूदक
-D. गंगोदक
-सही उत्तर: D. गंगोदक
-व्याख्या: आ + उ = ओ होने से गंगोदक बनता है।
-
-प्रश्न 76. यथा + उचित का संधि रूप क्या है?
-A. यथोचित
-B. यथौचित
-C. यथुचित
-D. यथूचित
-सही उत्तर: A. यथोचित
-व्याख्या: आ + उ = ओ होने से यथोचित बनता है।
-
-प्रश्न 77. महा + ऊर्मि का संधि रूप क्या है?
-A. महौर्मि
-B. महोर्मि
-C. महूर्मि
-D. महुर्मि
-सही उत्तर: B. महोर्मि
-व्याख्या: आ + ऊ = ओ होने से महोर्मि बनता है।
-
-प्रश्न 78. देव + ऋषि का संधि रूप क्या है?
-A. देवार्षि
-B. देवऋषि
-C. देवर्षि
-D. देवेर्षि
-सही उत्तर: C. देवर्षि
-व्याख्या: अ + ऋ = अर् होने से देवर्षि बनता है।
-
-प्रश्न 79. महा + ऋषि का संधि रूप क्या है?
-A. महार्षि
-B. महऋषि
-C. महेर्षि
-D. महर्षि
-सही उत्तर: D. महर्षि
-व्याख्या: आ + ऋ = अर् होने से महर्षि बनता है।
-
-प्रश्न 80. राज + ऋषि का संधि रूप क्या है?
-A. राजर्षि
-B. राजार्षि
-C. राजेर्षि
-D. राजऋषि
-सही उत्तर: A. राजर्षि
-व्याख्या: अ + ऋ = अर् होने से राजर्षि बनता है।
-
-प्रश्न 81. ब्रह्म + ऋषि का संधि रूप क्या है?
-A. ब्रह्मार्षि
-B. ब्रह्मर्षि
-C. ब्रह्मेर्षि
-D. ब्रह्मऋषि
-सही उत्तर: B. ब्रह्मर्षि
-व्याख्या: अ + ऋ = अर् होने से ब्रह्मर्षि बनता है।
-
-प्रश्न 82. सप्त + ऋषि का संधि रूप क्या है?
-A. सप्तार्षि
-B. सप्तेर्षि
-C. सप्तर्षि
-D. सप्तऋषि
-सही उत्तर: C. सप्तर्षि
-व्याख्या: अ + ऋ = अर् होने से सप्तर्षि बनता है।
-
-प्रश्न 83. वृद्धि संधि का सूत्र कौन-सा है?
-A. आद्गुणः
-B. इको यणचि
-C. एचोऽयवायावः
-D. वृद्धिरेचि
-सही उत्तर: D. वृद्धिरेचि
-व्याख्या: वृद्धिरेचि वृद्धि संधि का सूत्र है।
-
-प्रश्न 84. अ + ए का संधि रूप क्या होगा?
-A. ऐ
-B. ए
-C. ई
-D. आ
-सही उत्तर: A. ऐ
-व्याख्या: वृद्धि संधि में अ + ए = ऐ होता है।
-
-प्रश्न 85. अ + ऐ का संधि रूप क्या होगा?
-A. ए
-B. ऐ
-C. आ
-D. ई
-सही उत्तर: B. ऐ
-व्याख्या: अ और ऐ के मेल से ऐ बनता है।
-
-प्रश्न 86. आ + ए का संधि रूप क्या होगा?
-A. ए
-B. आ
-C. ऐ
-D. ई
-सही उत्तर: C. ऐ
-व्याख्या: वृद्धि संधि के अनुसार आ + ए = ऐ होता है।
-
-प्रश्न 87. आ + ऐ का संधि रूप क्या होगा?
-A. ए
-B. ई
-C. आ
-D. ऐ
-सही उत्तर: D. ऐ
-व्याख्या: आ और ऐ के मेल से ऐ बनता है।
-
-प्रश्न 88. अ + ओ का संधि रूप क्या होगा?
-A. औ
-B. ओ
-C. ऊ
-D. आ
-सही उत्तर: A. औ
-व्याख्या: वृद्धि संधि में अ + ओ = औ होता है।
-
-प्रश्न 89. अ + औ का संधि रूप क्या होगा?
-A. ओ
-B. औ
-C. ऊ
-D. उ
-सही उत्तर: B. औ
-व्याख्या: अ और औ के मेल से औ बनता है।
-
-प्रश्न 90. आ + ओ का संधि रूप क्या होगा?
-A. ओ
-B. ऊ
-C. औ
-D. आ
-सही उत्तर: C. औ
-व्याख्या: वृद्धि संधि के अनुसार आ + ओ = औ होता है।
-
-प्रश्न 91. आ + औ का संधि रूप क्या होगा?
-A. ओ
-B. ऊ
-C. आ
-D. औ
-सही उत्तर: D. औ
-व्याख्या: आ और औ के मेल से औ बनता है।
-
-प्रश्न 92. सदा + एव का संधि रूप क्या है?
-A. सदैव
-B. सदेव
-C. सदाव
-D. सदिव
-सही उत्तर: A. सदैव
-व्याख्या: आ + ए = ऐ होने से सदैव बनता है।
-
-प्रश्न 93. तथा + एव का संधि रूप क्या है?
-A. तथेव
-B. तथैव
-C. तथाव
-D. तथिव
-सही उत्तर: B. तथैव
-व्याख्या: आ + ए = ऐ होने से तथैव बनता है।
-
-प्रश्न 94. यथा + एव का संधि रूप क्या है?
-A. यथेव
-B. यथाव
-C. यथैव
-D. यथिव
-सही उत्तर: C. यथैव
-व्याख्या: आ + ए = ऐ होने से यथैव बनता है।
-
-प्रश्न 95. एक + एक का संधि रूप क्या है?
-A. एकेक
-B. एकाक
-C. एकिक
-D. एकैक
-सही उत्तर: D. एकैक
-व्याख्या: अ + ए = ऐ होने से एकैक बनता है।
-
-प्रश्न 96. मत + ऐक्य का संधि रूप क्या है?
-A. मतैक्य
-B. मतेक्य
-C. मताक्य
-D. मतिक्य
-सही उत्तर: A. मतैक्य
-व्याख्या: अ + ऐ = ऐ होने से मतैक्य बनता है।
-
-प्रश्न 97. महा + ऐश्वर्य का संधि रूप क्या है?
-A. महेश्वर्य
-B. महैश्वर्य
-C. महीश्वर्य
-D. महाश्वर्य
-सही उत्तर: B. महैश्वर्य
-व्याख्या: आ + ऐ = ऐ होने से महैश्वर्य बनता है।
-
-प्रश्न 98. जल + ओघ का संधि रूप क्या है?
-A. जलोघ
-B. जलूघ
-C. जलौघ
-D. जलाघ
-सही उत्तर: C. जलौघ
-व्याख्या: अ + ओ = औ होने से जलौघ बनता है।
-
-प्रश्न 99. वन + औषधि का संधि रूप क्या है?
-A. वनोषधि
-B. वनूषधि
-C. वनाषधि
-D. वनौषधि
-सही उत्तर: D. वनौषधि
-व्याख्या: अ + औ = औ होने से वनौषधि बनता है।
-
-प्रश्न 100. महा + औषधि का संधि रूप क्या है?
-A. महौषधि
-B. महोषधि
-C. महूषधि
-D. महाषधि
-सही उत्तर: A. महौषधि
-व्याख्या: आ + औ = औ होने से महौषधि बनता है।
-
-प्रश्न 101. यण् संधि का सूत्र कौन-सा है?
-A. आद्गुणः
-B. इको यणचि
-C. वृद्धिरेचि
-D. एचोऽयवायावः
-सही उत्तर: B. इको यणचि
-व्याख्या: इको यणचि यण् संधि का सूत्र है।
-
-प्रश्न 102. यण् संधि में इ और ई के स्थान पर कौन-सा वर्ण आता है?
-A. व्
-B. र्
-C. य्
-D. ल्
-सही उत्तर: C. य्
-व्याख्या: असमान स्वर परे होने पर इ और ई के स्थान पर य् होता है।
-
-प्रश्न 103. यण् संधि में उ और ऊ के स्थान पर कौन-सा वर्ण आता है?
-A. व्
-B. य्
-C. र्
-D. ल्
-सही उत्तर: A. व्
-व्याख्या: असमान स्वर परे होने पर उ और ऊ के स्थान पर व् होता है।
-
-प्रश्न 104. यण् संधि में ऋ के स्थान पर कौन-सा वर्ण आता है?
-A. य्
-B. व्
-C. ल्
-D. र्
-सही उत्तर: D. र्
-व्याख्या: असमान स्वर परे होने पर ऋ के स्थान पर र् होता है।
-
-प्रश्न 105. यण् संधि में ऌ के स्थान पर कौन-सा वर्ण आता है?
-A. र्
-B. ल्
-C. व्
-D. य्
-सही उत्तर: B. ल्
-व्याख्या: असमान स्वर परे होने पर ऌ के स्थान पर ल् होता है।
-
-प्रश्न 106. इति + आदि का संधि रूप क्या है?
-A. इतीदि
-B. इतेदि
-C. इत्यादि
-D. इतादि
-सही उत्तर: C. इत्यादि
-व्याख्या: इ + आ = या होने से इत्यादि बनता है।
-
-प्रश्न 107. प्रति + एक का संधि रूप क्या है?
-A. प्रत्येक
-B. प्रतीक
-C. प्रतेक
-D. प्रतैक
-सही उत्तर: A. प्रत्येक
-व्याख्या: इ + ए = ये होने से प्रत्येक बनता है।
-
-प्रश्न 108. अति + अधिक का संधि रूप क्या है?
-A. अताधिक
-B. अतीधिक
-C. अतेधिक
-D. अत्यधिक
-सही उत्तर: D. अत्यधिक
-व्याख्या: इ + अ = य होने से अत्यधिक बनता है।
-
-प्रश्न 109. अति + आचार का संधि रूप क्या है?
-A. अताचार
-B. अत्याचार
-C. अतीचार
-D. अतेचार
-सही उत्तर: B. अत्याचार
-व्याख्या: इ + आ = या होने से अत्याचार बनता है।
-
-प्रश्न 110. अति + उत्तम का संधि रूप क्या है?
-A. अतोत्तम
-B. अतूत्तम
-C. अत्युत्तम
-D. अतौत्तम
-सही उत्तर: C. अत्युत्तम
-व्याख्या: इ + उ = यु होने से अत्युत्तम बनता है।
-
-प्रश्न 111. अति + आवश्यक का संधि रूप क्या है?
-A. अत्यावश्यक
-B. अतावश्यक
-C. अतीवश्यक
-D. अतेवश्यक
-सही उत्तर: A. अत्यावश्यक
-व्याख्या: इ के स्थान पर य् होने से अत्यावश्यक बनता है।
-
-प्रश्न 112. अभि + आगत का संधि रूप क्या है?
-A. अभिगत
-B. अभागत
-C. अभीगत
-D. अभ्यागत
-सही उत्तर: D. अभ्यागत
-व्याख्या: इ + आ = या होने से अभ्यागत बनता है।
-
-प्रश्न 113. अभि + उदय का संधि रूप क्या है?
-A. अभोदय
-B. अभ्युदय
-C. अभूदय
-D. अभौदय
-सही उत्तर: B. अभ्युदय
-व्याख्या: इ + उ = यु होने से अभ्युदय बनता है।
-
-प्रश्न 114. अभि + अर्थना का संधि रूप क्या है?
-A. अभार्थना
-B. अभीर्थना
-C. अभ्यर्थना
-D. अभेर्थना
-सही उत्तर: C. अभ्यर्थना
-व्याख्या: इ + अ = य होने से अभ्यर्थना बनता है।
-
-प्रश्न 115. अधि + अक्ष का संधि रूप क्या है?
-A. अध्यक्ष
-B. अधाक्ष
-C. अधीक्ष
-D. अधेक्ष
-सही उत्तर: A. अध्यक्ष
-व्याख्या: इ के स्थान पर य् होने से अध्यक्ष बनता है।
-
-प्रश्न 116. अधि + अयन का संधि रूप क्या है?
-A. अधायन
-B. अधीयन
-C. अधेयन
-D. अध्ययन
-सही उत्तर: D. अध्ययन
-व्याख्या: इ + अ = य होने से अध्ययन बनता है।
-
-प्रश्न 117. अधि + आत्म का संधि रूप क्या है?
-A. अधात्म
-B. अध्यात्म
-C. अधीत्म
-D. अधेत्म
-सही उत्तर: B. अध्यात्म
-व्याख्या: इ + आ = या होने से अध्यात्म बनता है।
-
-प्रश्न 118. अधि + आपक का संधि रूप क्या है?
-A. अधापक
-B. अधीपक
-C. अध्यापक
-D. अधेपक
-सही उत्तर: C. अध्यापक
-व्याख्या: इ + आ = या होने से अध्यापक बनता है।
-
-प्रश्न 119. प्रति + उत्तर का संधि रूप क्या है?
-A. प्रत्युत्तर
-B. प्रतोत्तर
-C. प्रतूत्तर
-D. प्रतौत्तर
-सही उत्तर: A. प्रत्युत्तर
-व्याख्या: इ + उ = यु होने से प्रत्युत्तर बनता है।
-
-प्रश्न 120. प्रति + आशा का संधि रूप क्या है?
-A. प्रताशा
-B. प्रतीशा
-C. प्रतैशा
-D. प्रत्याशा
-सही उत्तर: D. प्रत्याशा
-व्याख्या: इ + आ = या होने से प्रत्याशा बनता है।
-
-प्रश्न 121. प्रति + अक्ष का संधि रूप क्या है?
-A. प्रताक्ष
-B. प्रत्यक्ष
-C. प्रतीक्ष
-D. प्रतेक्ष
-सही उत्तर: B. प्रत्यक्ष
-व्याख्या: इ + अ = य होने से प्रत्यक्ष बनता है।
-
-प्रश्न 122. यदि + अपि का संधि रूप क्या है?
-A. यदापि
-B. यदीपि
-C. यद्यपि
-D. यदेपि
-सही उत्तर: C. यद्यपि
-व्याख्या: इ + अ = य होने से यद्यपि बनता है।
-
-प्रश्न 123. नदी + अम्बु का संधि रूप क्या है?
-A. नद्यम्बु
-B. नदीम्बु
-C. नदाम्बु
-D. नदेम्बु
-सही उत्तर: A. नद्यम्बु
-व्याख्या: ई के स्थान पर य् होने से नद्यम्बु बनता है।
-
-प्रश्न 124. देवी + आगमन का संधि रूप क्या है?
-A. देवागमन
-B. देवीगमन
-C. देवेगमन
-D. देव्यागमन
-सही उत्तर: D. देव्यागमन
-व्याख्या: ई + आ = या होने से देव्यागमन बनता है।
-
-प्रश्न 125. सु + आगतम् का संधि रूप क्या है?
-A. सूगतम्
-B. स्वागतम्
-C. सोगतम्
-D. सौगतम्
-सही उत्तर: B. स्वागतम्
-व्याख्या: उ + आ = वा होने से स्वागतम् बनता है।
-
-प्रश्न 126. सु + अल्प का संधि रूप क्या है?
-A. साल्प
-B. सोल्प
-C. स्वल्प
-D. सूल्प
-सही उत्तर: C. स्वल्प
-व्याख्या: उ + अ = व होने से स्वल्प बनता है।
-
-प्रश्न 127. अनु + एषण का संधि रूप क्या है?
-A. अन्वेषण
-B. अनूषण
-C. अनोषण
-D. अनैषण
-सही उत्तर: A. अन्वेषण
-व्याख्या: उ + ए = वे होने से अन्वेषण बनता है।
-
-प्रश्न 128. अनु + अय का संधि रूप क्या है?
-A. अनाय
-B. अनूय
-C. अनोय
-D. अन्वय
-सही उत्तर: D. अन्वय
-व्याख्या: उ + अ = व होने से अन्वय बनता है।
-
-प्रश्न 129. अनु + इति का संधि रूप क्या है?
-A. अनेति
-B. अन्विति
-C. अनूति
-D. अनोति
-सही उत्तर: B. अन्विति
-व्याख्या: उ + इ = वि होने से अन्विति बनता है।
-
-प्रश्न 130. मधु + अरि का संधि रूप क्या है?
-A. मधारि
-B. मधूरि
-C. मध्वरि
-D. मधोरि
-सही उत्तर: C. मध्वरि
-व्याख्या: उ के स्थान पर व् होने से मध्वरि बनता है।
-
-प्रश्न 131. गुरु + आज्ञा का संधि रूप क्या है?
-A. गुर्वाज्ञा
-B. गुराज्ञा
-C. गुरूज्ञा
-D. गुरोज्ञा
-सही उत्तर: A. गुर्वाज्ञा
-व्याख्या: उ + आ = वा होने से गुर्वाज्ञा बनता है।
-
-प्रश्न 132. वधू + आगमन का संधि रूप क्या है?
-A. वधागमन
-B. वधूगमन
-C. वधोगमन
-D. वध्वागमन
-सही उत्तर: D. वध्वागमन
-व्याख्या: ऊ के स्थान पर व् होने से वध्वागमन बनता है।
-
-प्रश्न 133. पितृ + आज्ञा का संधि रूप क्या है?
-A. पिताज्ञा
-B. पित्राज्ञा
-C. पितृज्ञा
-D. पितोाज्ञा
-सही उत्तर: B. पित्राज्ञा
-व्याख्या: ऋ के स्थान पर र् होने से पित्राज्ञा बनता है।
-
-प्रश्न 134. मातृ + आदेश का संधि रूप क्या है?
-A. मातादेश
-B. मातृदेश
-C. मात्रादेश
-D. मातोदेश
-सही उत्तर: C. मात्रादेश
-व्याख्या: ऋ + आ = रा होने से मात्रादेश बनता है।
-
-प्रश्न 135. अयादि संधि का सूत्र कौन-सा है?
-A. एचोऽयवायावः
-B. आद्गुणः
-C. वृद्धिरेचि
-D. इको यणचि
-सही उत्तर: A. एचोऽयवायावः
-व्याख्या: एचोऽयवायावः अयादि संधि का सूत्र है।
-
-प्रश्न 136. अयादि संधि में ए के स्थान पर क्या होता है?
-A. अव्
-B. आय्
-C. आव्
-D. अय्
-सही उत्तर: D. अय्
-व्याख्या: स्वर परे होने पर ए के स्थान पर अय् होता है।
-
-प्रश्न 137. अयादि संधि में ऐ के स्थान पर क्या होता है?
-A. अय्
-B. आय्
-C. अव्
-D. आव्
-सही उत्तर: B. आय्
-व्याख्या: स्वर परे होने पर ऐ के स्थान पर आय् होता है।
-
-प्रश्न 138. अयादि संधि में ओ के स्थान पर क्या होता है?
-A. अय्
-B. आय्
-C. अव्
-D. आव्
-सही उत्तर: C. अव्
-व्याख्या: स्वर परे होने पर ओ के स्थान पर अव् होता है।
-
-प्रश्न 139. अयादि संधि में औ के स्थान पर क्या होता है?
-A. आव्
-B. अव्
-C. अय्
-D. आय्
-सही उत्तर: A. आव्
-व्याख्या: स्वर परे होने पर औ के स्थान पर आव् होता है।
-
-प्रश्न 140. ने + अन का संधि रूप क्या है?
-A. नान
-B. नीन
-C. नेन
-D. नयन
-सही उत्तर: D. नयन
-व्याख्या: ए के स्थान पर अय् होने से नयन बनता है।
-
-प्रश्न 141. शे + अन का संधि रूप क्या है?
-A. शान
-B. शयन
-C. शीन
-D. शेन
-सही उत्तर: B. शयन
-व्याख्या: ए के स्थान पर अय् होने से शयन बनता है।
-
-प्रश्न 142. गै + अक का संधि रूप क्या है?
-A. गयक
-B. गेक
-C. गायक
-D. गौक
-सही उत्तर: C. गायक
-व्याख्या: ऐ के स्थान पर आय् होने से गायक बनता है।
-
-प्रश्न 143. नै + अक का संधि रूप क्या है?
-A. नायक
-B. नयक
-C. नेक
-D. नौक
-सही उत्तर: A. नायक
-व्याख्या: ऐ के स्थान पर आय् होने से नायक बनता है।
-
-प्रश्न 144. पो + अन का संधि रूप क्या है?
-A. पान
-B. पायन
-C. पोन
-D. पवन
-सही उत्तर: D. पवन
-व्याख्या: ओ के स्थान पर अव् होने से पवन बनता है।
-
-प्रश्न 145. भो + अन का संधि रूप क्या है?
-A. भान
-B. भवन
-C. भोन
-D. भावन
-सही उत्तर: B. भवन
-व्याख्या: ओ के स्थान पर अव् होने से भवन बनता है।
-
-प्रश्न 146. नौ + इक का संधि रूप क्या है?
-A. नविक
-B. नौक
-C. नाविक
-D. नायक
-सही उत्तर: C. नाविक
-व्याख्या: औ के स्थान पर आव् होने से नाविक बनता है।
-
-प्रश्न 147. पौ + अक का संधि रूप क्या है?
-A. पावक
-B. पवक
-C. पायक
-D. पोक
-सही उत्तर: A. पावक
-व्याख्या: औ के स्थान पर आव् होने से पावक बनता है।
-
-प्रश्न 148. स्वागत शब्द में कौन-सी संधि है?
-A. गुण संधि
-B. वृद्धि संधि
-C. दीर्घ संधि
-D. यण् संधि
-सही उत्तर: D. यण् संधि
-व्याख्या: सु + आगत = स्वागत में उ के स्थान पर व् होता है।
-
-प्रश्न 149. गायक शब्द में कौन-सी संधि है?
-A. दीर्घ संधि
-B. अयादि संधि
-C. गुण संधि
-D. यण् संधि
-सही उत्तर: B. अयादि संधि
-व्याख्या: गै + अक = गायक में ऐ के स्थान पर आय् होता है।
-
-प्रश्न 150. निम्नलिखित में कौन-सा शब्द वृद्धि संधि का उदाहरण है?
-A. इत्यादि
-B. विद्यालय
-C. सदैव
-D. महोत्सव
-सही उत्तर: C. सदैव
-व्याख्या: सदा + एव = सदैव में आ + ए = ऐ होता है।
-
-प्रश्न 151. व्यंजन संधि का दूसरा नाम क्या है?
-A. हल् संधि
-B. अच् संधि
-C. स्वर संधि
-D. विसर्ग संधि
-सही उत्तर: A. हल् संधि
-व्याख्या: संस्कृत व्याकरण में व्यंजनों को हल् कहा जाता है।
-
-प्रश्न 152. व्यंजन संधि में मुख्य रूप से किस वर्ण में परिवर्तन होता है?
-A. केवल स्वर में
-B. केवल विसर्ग में
-C. केवल मात्रा में
-D. व्यंजन में
-सही उत्तर: D. व्यंजन में
-व्याख्या: व्यंजन संधि में संधि के कारण व्यंजन वर्ण में परिवर्तन होता है।
-
-प्रश्न 153. जश्त्व संधि का प्रमुख सूत्र कौन-सा है?
-A. आद्गुणः
-B. झलां जशोऽन्ते
-C. वृद्धिरेचि
-D. इको यणचि
-सही उत्तर: B. झलां जशोऽन्ते
-व्याख्या: पद के अन्त में झल् वर्णों के स्थान पर जश् वर्ण होने का यह सूत्र है।
-
-प्रश्न 154. निम्नलिखित में कौन-सा जश् वर्ण है?
-A. क्
-B. च्
-C. ग्
-D. त्
-सही उत्तर: C. ग्
-व्याख्या: जश् प्रत्याहार में ज्, ब्, ग्, ड् और द् आते हैं।
-
-प्रश्न 155. क् का जश्त्व रूप क्या है?
-A. ग्
-B. ख्
-C. घ्
-D. ङ्
-सही उत्तर: A. ग्
-व्याख्या: जश्त्व संधि में क् के स्थान पर ग् हो सकता है।
-
-प्रश्न 156. च् का जश्त्व रूप क्या है?
-A. छ्
-B. झ्
-C. ञ्
-D. ज्
-सही उत्तर: D. ज्
-व्याख्या: जश्त्व संधि में च् के स्थान पर ज् होता है।
-
-प्रश्न 157. ट् का जश्त्व रूप क्या है?
-A. ठ्
-B. ड्
-C. ढ्
-D. ण्
-सही उत्तर: B. ड्
-व्याख्या: जश्त्व संधि में ट् के स्थान पर ड् होता है।
-
-प्रश्न 158. त् का जश्त्व रूप क्या है?
-A. थ्
-B. ध्
-C. द्
-D. न्
-सही उत्तर: C. द्
-व्याख्या: जश्त्व संधि में त् के स्थान पर द् होता है।
-
-प्रश्न 159. प् का जश्त्व रूप क्या है?
-A. ब्
-B. फ्
-C. भ्
-D. म्
-सही उत्तर: A. ब्
-व्याख्या: जश्त्व संधि में प् के स्थान पर ब् होता है।
-
-प्रश्न 160. वाक् + ईश का संधि रूप क्या है?
-A. वाकीश
-B. वाखीश
-C. वाघीश
-D. वागीश
-सही उत्तर: D. वागीश
-व्याख्या: क् के स्थान पर ग् होने से वागीश बनता है।
-
-प्रश्न 161. दिक् + अम्बर का संधि रूप क्या है?
-A. दिकम्बर
-B. दिगम्बर
-C. दिखम्बर
-D. दिघम्बर
-सही उत्तर: B. दिगम्बर
-व्याख्या: क् के स्थान पर ग् होने से दिगम्बर बनता है।
-
-प्रश्न 162. दिक् + गज का संधि रूप क्या है?
-A. दिक्गज
-B. दिख्गज
-C. दिग्गज
-D. दिघ्गज
-सही उत्तर: C. दिग्गज
-व्याख्या: क् के स्थान पर ग् होने से दिग्गज बनता है।
-
-प्रश्न 163. वाक् + दान का संधि रूप क्या है?
-A. वाग्दान
-B. वाक्दान
-C. वाख्दान
-D. वाघ्दान
-सही उत्तर: A. वाग्दान
-व्याख्या: क् के स्थान पर ग् होने से वाग्दान बनता है।
-
-प्रश्न 164. षट् + आनन का संधि रूप क्या है?
-A. षटानन
-B. षठानन
-C. षढानन
-D. षडानन
-सही उत्तर: D. षडानन
-व्याख्या: ट् के स्थान पर ड् होने से षडानन बनता है।
-
-प्रश्न 165. षट् + दर्शन का संधि रूप क्या है?
-A. षट्दर्शन
-B. षड्दर्शन
-C. षठ्दर्शन
-D. षढ्दर्शन
-सही उत्तर: B. षड्दर्शन
-व्याख्या: ट् के स्थान पर ड् होने से षड्दर्शन बनता है।
-
-प्रश्न 166. सत् + आचार का संधि रूप क्या है?
-A. सताचार
-B. सथाचार
-C. सदाचार
-D. सधाचार
-सही उत्तर: C. सदाचार
-व्याख्या: त् के स्थान पर द् होने से सदाचार बनता है।
-
-प्रश्न 167. सत् + गुण का संधि रूप क्या है?
-A. सद्गुण
-B. सत्गुण
-C. सथ्गुण
-D. सध्गुण
-सही उत्तर: A. सद्गुण
-व्याख्या: त् के स्थान पर द् होने से सद्गुण बनता है।
-
-प्रश्न 168. सत् + गति का संधि रूप क्या है?
-A. सत्गति
-B. सथ्गति
-C. सध्गति
-D. सद्गति
-सही उत्तर: D. सद्गति
-व्याख्या: त् के स्थान पर द् होने से सद्गति बनता है।
-
-प्रश्न 169. सत् + भाव का संधि रूप क्या है?
-A. सत्भाव
-B. सद्भाव
-C. सथ्भाव
-D. सध्भाव
-सही उत्तर: B. सद्भाव
-व्याख्या: त् के स्थान पर द् होने से सद्भाव बनता है।
-
-प्रश्न 170. सत् + बुद्धि का संधि रूप क्या है?
-A. सत्बुद्धि
-B. सथ्बुद्धि
-C. सद्बुद्धि
-D. सध्बुद्धि
-सही उत्तर: C. सद्बुद्धि
-व्याख्या: त् के स्थान पर द् होने से सद्बुद्धि बनता है।
-
-प्रश्न 171. सत् + उपयोग का संधि रूप क्या है?
-A. सदुपयोग
-B. सतुपयोग
-C. सथुपयोग
-D. सधुपयोग
-सही उत्तर: A. सदुपयोग
-व्याख्या: त् के स्थान पर द् होने से सदुपयोग बनता है।
-
-प्रश्न 172. जगत् + ईश का संधि रूप क्या है?
-A. जगतीश
-B. जगथीश
-C. जगधीश
-D. जगदीश
-सही उत्तर: D. जगदीश
-व्याख्या: त् के स्थान पर द् होने से जगदीश बनता है।
-
-प्रश्न 173. जगत् + अम्बा का संधि रूप क्या है?
-A. जगतम्बा
-B. जगदम्बा
-C. जगथम्बा
-D. जगधम्बा
-सही उत्तर: B. जगदम्बा
-व्याख्या: त् के स्थान पर द् होने से जगदम्बा बनता है।
-
-प्रश्न 174. जगत् + गुरु का संधि रूप क्या है?
-A. जगत्गुरु
-B. जगथ्गुरु
-C. जगद्गुरु
-D. जगध्गुरु
-सही उत्तर: C. जगद्गुरु
-व्याख्या: त् के स्थान पर द् होने से जगद्गुरु बनता है।
-
-प्रश्न 175. उत् + गम का संधि रूप क्या है?
-A. उद्गम
-B. उत्कम
-C. उत्गम
-D. उध्गम
-सही उत्तर: A. उद्गम
-व्याख्या: त् के स्थान पर द् होने से उद्गम बनता है।
-
-प्रश्न 176. उत् + घाटन का संधि रूप क्या है?
-A. उत्घाटन
-B. उथ्घाटन
-C. उध्घाटन
-D. उद्घाटन
-सही उत्तर: D. उद्घाटन
-व्याख्या: त् के स्थान पर द् होने से उद्घाटन बनता है।
-
-प्रश्न 177. उत् + भव का संधि रूप क्या है?
-A. उत्भव
-B. उद्भव
-C. उथ्भव
-D. उध्भव
-सही उत्तर: B. उद्भव
-व्याख्या: त् के स्थान पर द् होने से उद्भव बनता है।
-
-प्रश्न 178. उत् + बोधन का संधि रूप क्या है?
-A. उत्बोधन
-B. उथ्बोधन
-C. उद्बोधन
-D. उध्बोधन
-सही उत्तर: C. उद्बोधन
-व्याख्या: त् के स्थान पर द् होने से उद्बोधन बनता है।
-
-प्रश्न 179. उत् + योग का संधि रूप क्या है?
-A. उद्योग
-B. उत्योग
-C. उथ्योग
-D. उध्योग
-सही उत्तर: A. उद्योग
-व्याख्या: त् के स्थान पर द् होने से उद्योग बनता है।
-
-प्रश्न 180. उत् + वेग का संधि रूप क्या है?
-A. उत्वेग
-B. उथ्वेग
-C. उध्वेग
-D. उद्वेग
-सही उत्तर: D. उद्वेग
-व्याख्या: त् के स्थान पर द् होने से उद्वेग बनता है।
-
-प्रश्न 181. श्चुत्व संधि का सूत्र कौन-सा है?
-A. ष्टुना ष्टुः
-B. स्तोः श्चुना श्चुः
-C. झलां जशोऽन्ते
-D. मोऽनुस्वारः
-सही उत्तर: B. स्तोः श्चुना श्चुः
-व्याख्या: इस सूत्र के अनुसार स् तथा तवर्ग का श् तथा चवर्ग से मेल होने पर श्चुत्व होता है।
-
-प्रश्न 182. त् + च का संधि रूप क्या होता है?
-A. त्च
-B. द्च
-C. च्च
-D. ज्च
-सही उत्तर: C. च्च
-व्याख्या: श्चुत्व संधि में त् के स्थान पर च् होता है।
-
-प्रश्न 183. सत् + चरित्र का संधि रूप क्या है?
-A. सच्चरित्र
-B. सत्चरित्र
-C. सद्चरित्र
-D. सज्चरित्र
-सही उत्तर: A. सच्चरित्र
-व्याख्या: त् + च = च्च होने से सच्चरित्र बनता है।
-
-प्रश्न 184. सत् + चित् का संधि रूप क्या है?
-A. सत्चित्
-B. सद्चित्
-C. सज्चित्
-D. सच्चित्
-सही उत्तर: D. सच्चित्
-व्याख्या: त् के स्थान पर च् होने से सच्चित् बनता है।
-
-प्रश्न 185. उत् + चारण का संधि रूप क्या है?
-A. उत्चारण
-B. उच्चारण
-C. उद्चारण
-D. उज्चारण
-सही उत्तर: B. उच्चारण
-व्याख्या: त् + च = च्च होने से उच्चारण बनता है।
-
-प्रश्न 186. उत् + छेद का संधि रूप क्या है?
-A. उत्छेद
-B. उद्छेद
-C. उच्छेद
-D. उज्छेद
-सही उत्तर: C. उच्छेद
-व्याख्या: त् + छ = च्छ होने से उच्छेद बनता है।
-
-प्रश्न 187. उत् + छ्वास का संधि रूप क्या है?
-A. उच्छ्वास
-B. उत्छ्वास
-C. उद्छ्वास
-D. उज्छ्वास
-सही उत्तर: A. उच्छ्वास
-व्याख्या: त् के स्थान पर च् होने से उच्छ्वास बनता है।
-
-प्रश्न 188. सत् + जन का संधि रूप क्या है?
-A. सत्जन
-B. सद्जन
-C. सच्जन
-D. सज्जन
-सही उत्तर: D. सज्जन
-व्याख्या: श्चुत्व और जश्त्व के परिणामस्वरूप त् + ज = ज्ज होता है।
-
-प्रश्न 189. उत् + ज्वल का संधि रूप क्या है?
-A. उत्ज्वल
-B. उज्ज्वल
-C. उद्ज्वल
-D. उच्च्वल
-सही उत्तर: B. उज्ज्वल
-व्याख्या: त् + ज = ज्ज होने से उज्ज्वल बनता है।
-
-प्रश्न 190. उत् + जीवन का संधि रूप क्या है?
-A. उत्जीवन
-B. उद्जीवन
-C. उज्जीवन
-D. उच्चीवन
-सही उत्तर: C. उज्जीवन
-व्याख्या: त् + ज = ज्ज होने से उज्जीवन बनता है।
-
-प्रश्न 191. ष्टुत्व संधि का सूत्र कौन-सा है?
-A. ष्टुना ष्टुः
-B. आद्गुणः
-C. मोऽनुस्वारः
-D. स्तोः श्चुना श्चुः
-सही उत्तर: A. ष्टुना ष्टुः
-व्याख्या: इस सूत्र के अनुसार स् तथा तवर्ग का ष् तथा टवर्ग से मेल होने पर ष्टुत्व होता है।
-
-प्रश्न 192. ष्टुत्व संधि में तवर्ग के स्थान पर कौन-सा वर्ग आता है?
-A. कवर्ग
-B. चवर्ग
-C. पवर्ग
-D. टवर्ग
-सही उत्तर: D. टवर्ग
-व्याख्या: ष्टुत्व संधि में तवर्ग के स्थान पर टवर्ग होता है।
-
-प्रश्न 193. तत् + टीका का संधि रूप क्या है?
-A. तत्तीका
-B. तट्टीका
-C. तद्टीका
-D. तठ्टीका
-सही उत्तर: B. तट्टीका
-व्याख्या: त् + ट् = ट्ट् होने से तट्टीका बनता है।
-
-प्रश्न 194. अनुस्वार संधि का प्रमुख सूत्र कौन-सा है?
-A. आद्गुणः
-B. वृद्धिरेचि
-C. मोऽनुस्वारः
-D. इको यणचि
-सही उत्तर: C. मोऽनुस्वारः
-व्याख्या: व्यंजन परे होने पर पदान्त म् के स्थान पर अनुस्वार होने का यह सूत्र है।
-
-प्रश्न 195. सम् + सार का संधि रूप क्या है?
-A. संसार
-B. सम्सार
-C. सन्सार
-D. सष्सार
-सही उत्तर: A. संसार
-व्याख्या: म् के स्थान पर अनुस्वार होने से संसार बनता है।
-
-प्रश्न 196. सम् + योग का संधि रूप क्या है?
-A. सम्योग
-B. सन्योग
-C. सञ्योग
-D. संयोग
-सही उत्तर: D. संयोग
-व्याख्या: म् के स्थान पर अनुस्वार होने से संयोग बनता है।
-
-प्रश्न 197. सम् + वाद का संधि रूप क्या है?
-A. सम्वाद
-B. संवाद
-C. सन्वाद
-D. सव्वाद
-सही उत्तर: B. संवाद
-व्याख्या: म् के स्थान पर अनुस्वार होने से संवाद बनता है।
-
-प्रश्न 198. सम् + हार का संधि रूप क्या है?
-A. सम्हार
-B. सन्हार
-C. संहार
-D. सह्हार
-सही उत्तर: C. संहार
-व्याख्या: म् के स्थान पर अनुस्वार होने से संहार बनता है।
-
-प्रश्न 199. सम् + विधान का संधि रूप क्या है?
-A. संविधान
-B. सम्विधान
-C. सन्विधान
-D. सव्विधान
-सही उत्तर: A. संविधान
-व्याख्या: म् के स्थान पर अनुस्वार होने से संविधान बनता है।
-
-प्रश्न 200. सम् + रक्षण का संधि रूप क्या है?
-A. सम्रक्षण
-B. सन्रक्षण
-C. सर्रक्षण
-D. संरक्षण
-सही उत्तर: D. संरक्षण
-व्याख्या: म् के स्थान पर अनुस्वार होने से संरक्षण बनता है।
-
-प्रश्न 201. सम् + कल्प का संधि रूप क्या है?
-A. समकल्प
-B. सङ्कल्प
-C. सन्कल्प
-D. सकल्प
-सही उत्तर: B. सङ्कल्प
-व्याख्या: क् के पहले म् के स्थान पर ङ् होने से सङ्कल्प बनता है।
-
-प्रश्न 202. सम् + गम का संधि रूप क्या है?
-A. समगम
-B. सन्गम
-C. सङ्गम
-D. सगम
-सही उत्तर: C. सङ्गम
-व्याख्या: ग् के पहले म् के स्थान पर ङ् होने से सङ्गम बनता है।
-
-प्रश्न 203. सम् + चय का संधि रूप क्या है?
-A. सञ्चय
-B. समचय
-C. सन्चय
-D. सचय
-सही उत्तर: A. सञ्चय
-व्याख्या: च् के पहले म् के स्थान पर ञ् होने से सञ्चय बनता है।
-
-प्रश्न 204. सम् + चार का संधि रूप क्या है?
-A. समचार
-B. सन्चार
-C. सचार
-D. सञ्चार
-सही उत्तर: D. सञ्चार
-व्याख्या: चवर्ग के पहले अनुस्वार का परसवर्ण ञ् होता है।
-
-प्रश्न 205. सम् + जय का संधि रूप क्या है?
-A. समजय
-B. सञ्जय
-C. सन्जय
-D. सजय
-सही उत्तर: B. सञ्जय
-व्याख्या: ज् के पहले म् के स्थान पर ञ् होने से सञ्जय बनता है।
-
-प्रश्न 206. सम् + तोष का संधि रूप क्या है?
-A. समतोष
-B. सत्तोष
-C. सन्तोष
-D. सतोस
-सही उत्तर: C. सन्तोष
-व्याख्या: त् के पहले म् के स्थान पर न् होने से सन्तोष बनता है।
-
-प्रश्न 207. सम् + ताप का संधि रूप क्या है?
-A. सन्ताप
-B. समताप
-C. सत्ताप
-D. सन्त्ताप
-सही उत्तर: A. सन्ताप
-व्याख्या: तवर्ग के पहले अनुस्वार का परसवर्ण न् होता है।
-
-प्रश्न 208. सम् + धान का संधि रूप क्या है?
-A. समधान
-B. सद्धान
-C. सधान
-D. सन्धान
-सही उत्तर: D. सन्धान
-व्याख्या: ध् के पहले म् के स्थान पर न् होने से सन्धान बनता है।
-
-प्रश्न 209. सम् + देश का संधि रूप क्या है?
-A. समदेश
-B. सन्देश
-C. सद्देश
-D. सदेश
-सही उत्तर: B. सन्देश
-व्याख्या: द् के पहले म् के स्थान पर न् होने से सन्देश बनता है।
-
-प्रश्न 210. सम् + देह का संधि रूप क्या है?
-A. समदेह
-B. सद्देह
-C. सन्देह
-D. सदेह
-सही उत्तर: C. सन्देह
-व्याख्या: द् के पहले म् का परसवर्ण न् होने से सन्देह बनता है।
-
-प्रश्न 211. सम् + पूर्ण का संधि रूप क्या है?
-A. सम्पूर्ण
-B. समपूर्ण
-C. सन्पूर्ण
-D. सपूर्ण
-सही उत्तर: A. सम्पूर्ण
-व्याख्या: पवर्ग के पहले अनुस्वार का परसवर्ण म् होता है।
-
-प्रश्न 212. सम् + बन्ध का संधि रूप क्या है?
-A. समबन्ध
-B. सब्बन्ध
-C. सन्बन्ध
-D. सम्बन्ध
-सही उत्तर: D. सम्बन्ध
-व्याख्या: ब् के पहले परसवर्ण म् होने से सम्बन्ध बनता है।
-
-प्रश्न 213. सम् + भव का संधि रूप क्या है?
-A. समभव
-B. सम्भव
-C. सन्भव
-D. सभव
-सही उत्तर: B. सम्भव
-व्याख्या: भ् के पहले परसवर्ण म् होने से सम्भव बनता है।
-
-प्रश्न 214. सम् + मान का संधि रूप क्या है?
-A. समान
-B. सन्मान
-C. सम्मान
-D. संमान्य
-सही उत्तर: C. सम्मान
-व्याख्या: म् के साथ म् के मेल से सम्मान बनता है।
-
-प्रश्न 215. सम् + मति का संधि रूप क्या है?
-A. सम्मति
-B. समति
-C. सन्मति
-D. समन्ति
-सही उत्तर: A. सम्मति
-व्याख्या: म् + म् के मेल से सम्मति बनता है।
-
-प्रश्न 216. सम् + मुख का संधि रूप क्या है?
-A. समुख
-B. सन्मुख
-C. सवमुख
-D. सम्मुख
-सही उत्तर: D. सम्मुख
-व्याख्या: म् के साथ म् के मेल से सम्मुख बनता है।
-
-प्रश्न 217. सम् + निधि का परसवर्णयुक्त संधि रूप क्या है?
-A. सम्निधि
-B. सन्निधि
-C. सनिधि
-D. सद्धिधि
-सही उत्तर: B. सन्निधि
-व्याख्या: न् के पहले अनुस्वार का परसवर्ण न् होता है।
-
-प्रश्न 218. सम् + न्यास का परसवर्णयुक्त संधि रूप क्या है?
-A. समन्यास
-B. सन्यास
-C. सन्न्यास
-D. सद्न्यास
-सही उत्तर: C. सन्न्यास
-व्याख्या: म् के स्थान पर न् होने से सन्न्यास बनता है।
-
-प्रश्न 219. अनुस्वार के परसवर्ण का सूत्र कौन-सा है?
-A. अनुस्वारस्य ययि परसवर्णः
-B. आद्गुणः
-C. इको यणचि
-D. वृद्धिरेचि
-सही उत्तर: A. अनुस्वारस्य ययि परसवर्णः
-व्याख्या: इस सूत्र से अनुस्वार के स्थान पर अगले वर्ण का सवर्ण होता है।
-
-प्रश्न 220. कवर्ग का पंचम वर्ण कौन-सा है?
-A. ञ्
-B. न्
-C. म्
-D. ङ्
-सही उत्तर: D. ङ्
-व्याख्या: कवर्ग के वर्ण क्, ख्, ग्, घ् और ङ् हैं।
-
-प्रश्न 221. चवर्ग का पंचम वर्ण कौन-सा है?
-A. ङ्
-B. ञ्
-C. ण्
-D. न्
-सही उत्तर: B. ञ्
-व्याख्या: चवर्ग के वर्ण च्, छ्, ज्, झ् और ञ् हैं।
-
-प्रश्न 222. टवर्ग का पंचम वर्ण कौन-सा है?
-A. न्
-B. म्
-C. ण्
-D. ङ्
-सही उत्तर: C. ण्
-व्याख्या: टवर्ग के वर्ण ट्, ठ्, ड्, ढ् और ण् हैं।
-
-प्रश्न 223. तवर्ग का पंचम वर्ण कौन-सा है?
-A. न्
-B. ण्
-C. ञ्
-D. म्
-सही उत्तर: A. न्
-व्याख्या: तवर्ग के वर्ण त्, थ्, द्, ध् और न् हैं।
-
-प्रश्न 224. पवर्ग का पंचम वर्ण कौन-सा है?
-A. न्
-B. ङ्
-C. ञ्
-D. म्
-सही उत्तर: D. म्
-व्याख्या: पवर्ग के वर्ण प्, फ्, ब्, भ् और म् हैं।
-
-प्रश्न 225. उत् + नति का प्रचलित संधि रूप क्या है?
-A. उत्नति
-B. उन्नति
-C. उद्नति
-D. उनति
-सही उत्तर: B. उन्नति
-व्याख्या: नासिक्य वर्ण न् के पहले त् का न् होने से उन्नति बनता है।
-
-प्रश्न 226. उत् + नयन का प्रचलित संधि रूप क्या है?
-A. उत्नयन
-B. उद्नयन
-C. उन्नयन
-D. उनयन
-सही उत्तर: C. उन्नयन
-व्याख्या: त् के स्थान पर न् होने से उन्नयन बनता है।
-
-प्रश्न 227. सत् + मार्ग का प्रचलित संधि रूप क्या है?
-A. सन्मार्ग
-B. सत्मार्ग
-C. सद्मार्ग
-D. समार्ग
-सही उत्तर: A. सन्मार्ग
-व्याख्या: म् के पहले त् का नासिक्य रूप न् होने से सन्मार्ग बनता है।
-
-प्रश्न 228. सत् + मान का प्रचलित संधि रूप क्या है?
-A. सत्मान
-B. सद्मान
-C. सम्मान
-D. सन्मान
-सही उत्तर: D. सन्मान
-व्याख्या: त् के स्थान पर न् होने से सन्मान बनता है।
-
-प्रश्न 229. जगत् + नाथ का प्रचलित संधि रूप क्या है?
-A. जगत्नाथ
-B. जगन्नाथ
-C. जगद्नाथ
-D. जगनाथ
-सही उत्तर: B. जगन्नाथ
-व्याख्या: न् के पहले त् के स्थान पर न् होने से जगन्नाथ बनता है।
-
-प्रश्न 230. षट् + मास का नासिक्य संधि रूप क्या है?
-A. षट्मास
-B. षड्मास
-C. षण्मास
-D. षन्मास
-सही उत्तर: C. षण्मास
-व्याख्या: टवर्ग का नासिक्य वर्ण ण् होने से षण्मास बनता है।
-
-प्रश्न 231. प्रत्यङ् + मुख का संधि रूप क्या है?
-A. प्रत्यङ्मुख
-B. प्रत्यन्मुख
-C. प्रत्यग्मुख
-D. प्रत्यम्मुख
-सही उत्तर: A. प्रत्यङ्मुख
-व्याख्या: यहाँ ङ् और म् का संयोग होता है।
-
-प्रश्न 232. उत् + लेख का संधि रूप क्या है?
-A. उत्लेख
-B. उद्लेख
-C. उलेख
-D. उल्लेख
-सही उत्तर: D. उल्लेख
-व्याख्या: ल् के पहले त् के स्थान पर ल् होने से उल्लेख बनता है।
-
-प्रश्न 233. उत् + लास का संधि रूप क्या है?
-A. उत्लास
-B. उल्लास
-C. उद्लास
-D. उलास
-सही उत्तर: B. उल्लास
-व्याख्या: त् + ल् = ल्ल् होने से उल्लास बनता है।
-
-प्रश्न 234. उत् + लङ्घन का संधि रूप क्या है?
-A. उत्लङ्घन
-B. उद्लङ्घन
-C. उल्लङ्घन
-D. उलङ्घन
-सही उत्तर: C. उल्लङ्घन
-व्याख्या: ल् के पहले त् के स्थान पर ल् होता है।
-
-प्रश्न 235. तत् + लीन का संधि रूप क्या है?
-A. तल्लीन
-B. तत्लीन
-C. तद्लीन
-D. तलीन
-सही उत्तर: A. तल्लीन
-व्याख्या: त् + ल् = ल्ल् होने से तल्लीन बनता है।
-
-प्रश्न 236. त् के बाद ल् आने पर लत्व संधि का परिणाम क्या होता है?
-A. द्ल्
-B. त्ल्
-C. न्ल्
-D. ल्ल्
-सही उत्तर: D. ल्ल्
-व्याख्या: लत्व संधि में त् के स्थान पर ल् होता है।
-
-प्रश्न 237. उत् + हार का धकारयुक्त संधि रूप क्या है?
-A. उत्हार
-B. उद्धार
-C. उद्हार
-D. उधार
-सही उत्तर: B. उद्धार
-व्याख्या: त् का द् तथा ह् का ध् होने से उद्धार बनता है।
-
-प्रश्न 238. उत् + हरण का धकारयुक्त संधि रूप क्या है?
-A. उत्हरण
-B. उद्हरण
-C. उद्धरण
-D. उधरण
-सही उत्तर: C. उद्धरण
-व्याख्या: त् और ह् के संयोग में द्ध होने से उद्धरण बनता है।
-
-प्रश्न 239. उत् + हत का धकारयुक्त संधि रूप क्या है?
-A. उद्धत
-B. उत्हत
-C. उद्हत
-D. उधत
-सही उत्तर: A. उद्धत
-व्याख्या: त् का द् और ह् का ध् होने से उद्धत बनता है।
-
-प्रश्न 240. तत् + हित का धकारयुक्त संधि रूप क्या है?
-A. तत्हित
-B. तद्हित
-C. तहित
-D. तद्धित
-सही उत्तर: D. तद्धित
-व्याख्या: त् और ह् के संयोग से द्ध होता है।
-
-प्रश्न 241. आ + छादन का संधि रूप क्या है?
-A. आछादन
-B. आच्छादन
-C. अच्छादन
-D. आचादन
-सही उत्तर: B. आच्छादन
-व्याख्या: दीर्घ स्वर के बाद छ् के पहले च् का आगम होने से आच्छादन बनता है।
-
-प्रश्न 242. परि + छेद का संधि रूप क्या है?
-A. परिछेद
-B. परीछेद
-C. परिच्छेद
-D. परिचेद
-सही उत्तर: C. परिच्छेद
-व्याख्या: ह्रस्व स्वर के बाद छ् के पहले च् का आगम होता है।
-
-प्रश्न 243. अनु + छेद का संधि रूप क्या है?
-A. अनुच्छेद
-B. अनुछेद
-C. अनूछेद
-D. अनुचेद
-सही उत्तर: A. अनुच्छेद
-व्याख्या: उ के बाद छ् के पहले च् का आगम होता है।
-
-प्रश्न 244. वि + छेद का संधि रूप क्या है?
-A. विछेद
-B. वीछेद
-C. विचेद
-D. विच्छेद
-सही उत्तर: D. विच्छेद
-व्याख्या: इ के बाद छ् के पहले च् का आगम होता है।
-
-प्रश्न 245. स्व + छन्द का संधि रूप क्या है?
-A. स्वछन्द
-B. स्वच्छन्द
-C. स्वाच्छन्द
-D. स्वचन्द
-सही उत्तर: B. स्वच्छन्द
-व्याख्या: अ के बाद छ् के पहले च् का आगम होता है।
-
-प्रश्न 246. वि + छिन्न का संधि रूप क्या है?
-A. विछिन्न
-B. वीछिन्न
-C. विच्छिन्न
-D. विचिन्न
-सही उत्तर: C. विच्छिन्न
-व्याख्या: छ् के पहले च् का आगम होने से विच्छिन्न बनता है।
-
-प्रश्न 247. ह्रस्व स्वर के बाद छ् आने पर तुगागम का सूत्र कौन-सा है?
-A. छे च
-B. आद्गुणः
-C. मोऽनुस्वारः
-D. वृद्धिरेचि
-सही उत्तर: A. छे च
-व्याख्या: इस सूत्र के अनुसार ह्रस्व स्वर के बाद छ् होने पर तुगागम होता है।
-
-प्रश्न 248. सम् + आगम का संधि रूप क्या है?
-A. सङागम
-B. संआगम
-C. सन्नागम
-D. समागम
-सही उत्तर: D. समागम
-व्याख्या: स्वर परे होने पर म् का अनुस्वार नहीं होता है।
-
-प्रश्न 249. सम् + उदय का संधि रूप क्या है?
-A. संउदय
-B. समुदय
-C. सन्नुदय
-D. सङुदय
-सही उत्तर: B. समुदय
-व्याख्या: उ स्वर परे होने से म् अपने मूल रूप में रहता है।
-
-प्रश्न 250. निम्नलिखित में कौन-सा व्यंजन संधि का उदाहरण है?
-A. विद्यालय
-B. महोत्सव
-C. सद्भावना
-D. सदैव
-सही उत्तर: C. सद्भावना
-व्याख्या: सत् + भावना में त् के स्थान पर द् होता है।
-
-प्रश्न 251. विसर्ग संधि किसे कहते हैं?
-A. विसर्ग के बाद स्वर या व्यंजन आने से होने वाला वर्ण परिवर्तन
-B. केवल दो स्वरों का मेल
-C. केवल दो शब्दों का समास
-D. केवल शब्दों का विभाजन
-सही उत्तर: A. विसर्ग के बाद स्वर या व्यंजन आने से होने वाला वर्ण परिवर्तन
-व्याख्या: विसर्ग के साथ अगले वर्ण के मेल से होने वाला परिवर्तन विसर्ग संधि कहलाता है।
-
-प्रश्न 252. विसर्ग का चिह्न कौन-सा है?
-A. ं
-B. ँ
-C. ऽ
-D. ः
-सही उत्तर: D. ः
-व्याख्या: संस्कृत में विसर्ग को ः चिह्न से प्रदर्शित किया जाता है।
-
-प्रश्न 253. विसर्ग के स्थान पर स् होने का प्रमुख सूत्र कौन-सा है?
-A. आद्गुणः
-B. विसर्जनीयस्य सः
-C. इको यणचि
-D. मोऽनुस्वारः
-सही उत्तर: B. विसर्जनीयस्य सः
-व्याख्या: इस सूत्र से निर्धारित परिस्थितियों में विसर्ग के स्थान पर स् होता है।
-
-प्रश्न 254. निः + चल का संधि रूप क्या है?
-A. निःचल
-B. निस्चल
-C. निश्चल
-D. निष्चल
-सही उत्तर: C. निश्चल
-व्याख्या: च् के पहले विसर्ग का श् होने से निश्चल बनता है।
-
-प्रश्न 255. निः + चय का संधि रूप क्या है?
-A. निश्चय
-B. निस्चय
-C. निष्चय
-D. निरचय
-सही उत्तर: A. निश्चय
-व्याख्या: च् के पहले विसर्ग का श् होता है।
-
-प्रश्न 256. निः + चिन्त का संधि रूप क्या है?
-A. निस्चिन्त
-B. निष्चिन्त
-C. निरचिन्त
-D. निश्चिन्त
-सही उत्तर: D. निश्चिन्त
-व्याख्या: विसर्ग का श् होने से निश्चिन्त बनता है।
-
-प्रश्न 257. दुः + चरित्र का संधि रूप क्या है?
-A. दुस्चरित्र
-B. दुश्चरित्र
-C. दुष्चरित्र
-D. दुरचरित्र
-सही उत्तर: B. दुश्चरित्र
-व्याख्या: च् के पहले विसर्ग का श् होता है।
-
-प्रश्न 258. दुः + चेष्टा का संधि रूप क्या है?
-A. दुस्चेष्टा
-B. दुष्चेष्टा
-C. दुश्चेष्टा
-D. दुरचेष्टा
-सही उत्तर: C. दुश्चेष्टा
-व्याख्या: च् के पहले विसर्ग के स्थान पर श् होता है।
-
-प्रश्न 259. निः + छल का संधि रूप क्या है?
-A. निश्छल
-B. निस्छल
-C. निष्छल
-D. निरछल
-सही उत्तर: A. निश्छल
-व्याख्या: छ् के पहले विसर्ग का श् होने से निश्छल बनता है।
-
-प्रश्न 260. निः + छिद्र का संधि रूप क्या है?
-A. निस्छिद्र
-B. निष्छिद्र
-C. निरछिद्र
-D. निश्छिद्र
-सही उत्तर: D. निश्छिद्र
-व्याख्या: छ् के पहले विसर्ग के स्थान पर श् होता है।
-
-प्रश्न 261. निः + तार का संधि रूप क्या है?
-A. निष्टार
-B. निस्तार
-C. निश्तार
-D. निरतार
-सही उत्तर: B. निस्तार
-व्याख्या: त् के पहले विसर्ग के स्थान पर स् होता है।
-
-प्रश्न 262. निः + तेज का संधि रूप क्या है?
-A. निष्तेज
-B. निश्तेज
-C. निस्तेज
-D. निरतेज
-सही उत्तर: C. निस्तेज
-व्याख्या: त् के पहले विसर्ग का स् होने से निस्तेज बनता है।
-
-प्रश्न 263. दुः + तर का संधि रूप क्या है?
-A. दुस्तर
-B. दुष्तर
-C. दुश्तर
-D. दुरतर
-सही उत्तर: A. दुस्तर
-व्याख्या: त् के पहले विसर्ग के स्थान पर स् होता है।
-
-प्रश्न 264. नमः + ते का संधि रूप क्या है?
-A. नमष्टे
-B. नमश्ते
-C. नमरते
-D. नमस्ते
-सही उत्तर: D. नमस्ते
-व्याख्या: त् के पहले विसर्ग का स् होने से नमस्ते बनता है।
-
-प्रश्न 265. मनः + ताप का संधि रूप क्या है?
-A. मनष्टाप
-B. मनस्ताप
-C. मनोत्ताप
-D. मनश्ताप
-सही उत्तर: B. मनस्ताप
-व्याख्या: त् के पहले विसर्ग का स् होता है।
-
-प्रश्न 266. निः + ठुर का संधि रूप क्या है?
-A. निस्ठुर
-B. निश्ठुर
-C. निष्ठुर
-D. निरठुर
-सही उत्तर: C. निष्ठुर
-व्याख्या: ठ् के पहले विसर्ग के स्थान पर ष् होता है।
-
-प्रश्न 267. धनुः + टङ्कार का संधि रूप क्या है?
-A. धनुष्टङ्कार
-B. धनुस्टङ्कार
-C. धनुश्टङ्कार
-D. धनुर्टङ्कार
-सही उत्तर: A. धनुष्टङ्कार
-व्याख्या: ट् के पहले विसर्ग का ष् होने से धनुष्टङ्कार बनता है।
-
-प्रश्न 268. निः + कपट का संधि रूप क्या है?
-A. निस्कपट
-B. निश्कपट
-C. निरकपट
-D. निष्कपट
-सही उत्तर: D. निष्कपट
-व्याख्या: इस शब्द में इ के बाद विसर्ग का ष् होता है।
-
-प्रश्न 269. निः + काम का संधि रूप क्या है?
-A. निस्काम
-B. निष्काम
-C. निश्काम
-D. निरकाम
-सही उत्तर: B. निष्काम
-व्याख्या: निः के बाद काम आने से निष्काम बनता है।
-
-प्रश्न 270. निः + कारण का संधि रूप क्या है?
-A. निस्कारण
-B. निश्कारण
-C. निष्कारण
-D. निरकारण
-सही उत्तर: C. निष्कारण
-व्याख्या: क् के पहले इस स्थिति में विसर्ग का ष् होता है।
-
-प्रश्न 271. निः + क्रिय का संधि रूप क्या है?
-A. निष्क्रिय
-B. निस्क्रिय
-C. निश्क्रिय
-D. निरक्रिय
-सही उत्तर: A. निष्क्रिय
-व्याख्या: विसर्ग का ष् होने से निष्क्रिय बनता है।
-
-प्रश्न 272. निः + कलङ्क का संधि रूप क्या है?
-A. निस्कलङ्क
-B. निश्कलङ्क
-C. निरकलङ्क
-D. निष्कलङ्क
-सही उत्तर: D. निष्कलङ्क
-व्याख्या: निः और कलङ्क के मेल से निष्कलङ्क बनता है।
-
-प्रश्न 273. निः + फल का संधि रूप क्या है?
-A. निस्फल
-B. निष्फल
-C. निश्फल
-D. निरफल
-सही उत्तर: B. निष्फल
-व्याख्या: इस स्थिति में फ् के पहले विसर्ग का ष् होता है।
-
-प्रश्न 274. निः + पाप का संधि रूप क्या है?
-A. निस्पाप
-B. निश्पाप
-C. निष्पाप
-D. निरपाप
-सही उत्तर: C. निष्पाप
-व्याख्या: निः और पाप के मेल से निष्पाप बनता है।
-
-प्रश्न 275. निः + पक्ष का संधि रूप क्या है?
-A. निष्पक्ष
-B. निस्पक्ष
-C. निश्पक्ष
-D. निरपक्ष
-सही उत्तर: A. निष्पक्ष
-व्याख्या: विसर्ग का ष् होने से निष्पक्ष बनता है।
-
-प्रश्न 276. निः + प्राण का संधि रूप क्या है?
-A. निस्प्राण
-B. निश्प्राण
-C. निरप्राण
-D. निष्प्राण
-सही उत्तर: D. निष्प्राण
-व्याख्या: प् के पहले इस स्थिति में विसर्ग का ष् होता है।
-
-प्रश्न 277. निः + प्रयोजन का संधि रूप क्या है?
-A. निस्प्रयोजन
-B. निष्प्रयोजन
-C. निश्प्रयोजन
-D. निरप्रयोजन
-सही उत्तर: B. निष्प्रयोजन
-व्याख्या: निः और प्रयोजन के मेल से निष्प्रयोजन बनता है।
-
-प्रश्न 278. दुः + कर्म का संधि रूप क्या है?
-A. दुस्कर्म
-B. दुश्कर्म
-C. दुष्कर्म
-D. दुरकर्म
-सही उत्तर: C. दुष्कर्म
-व्याख्या: इस स्थिति में उ के बाद विसर्ग का ष् होता है।
-
-प्रश्न 279. दुः + कर का संधि रूप क्या है?
-A. दुष्कर
-B. दुस्कर
-C. दुश्कर
-D. दुरकर
-सही उत्तर: A. दुष्कर
-व्याख्या: दुः और कर के मेल से दुष्कर बनता है।
-
-प्रश्न 280. दुः + कृत का संधि रूप क्या है?
-A. दुस्कृत
-B. दुश्कृत
-C. दुरकृत
-D. दुष्कृत
-सही उत्तर: D. दुष्कृत
-व्याख्या: विसर्ग के स्थान पर ष् होने से दुष्कृत बनता है।
-
-प्रश्न 281. दुः + काल का संधि रूप क्या है?
-A. दुस्काल
-B. दुष्काल
-C. दुश्काल
-D. दुरकाल
-सही उत्तर: B. दुष्काल
-व्याख्या: दुः और काल के मेल से दुष्काल बनता है।
-
-प्रश्न 282. दुः + प्राप्य का संधि रूप क्या है?
-A. दुस्प्राप्य
-B. दुश्प्राप्य
-C. दुष्प्राप्य
-D. दुरप्राप्य
-सही उत्तर: C. दुष्प्राप्य
-व्याख्या: इस स्थिति में प् के पहले विसर्ग का ष् होता है।
-
-प्रश्न 283. दुः + परिणाम का संधि रूप क्या है?
-A. दुष्परिणाम
-B. दुस्परिणाम
-C. दुश्परिणाम
-D. दुरपरिणाम
-सही उत्तर: A. दुष्परिणाम
-व्याख्या: दुः और परिणाम के मेल से दुष्परिणाम बनता है।
-
-प्रश्न 284. दुः + प्रभाव का संधि रूप क्या है?
-A. दुस्प्रभाव
-B. दुश्प्रभाव
-C. दुरप्रभाव
-D. दुष्प्रभाव
-सही उत्तर: D. दुष्प्रभाव
-व्याख्या: विसर्ग का ष् होने से दुष्प्रभाव बनता है।
-
-प्रश्न 285. निः + धन का संधि रूप क्या है?
-A. निस्धन
-B. निर्धन
-C. निष्धन
-D. निश्धन
-सही उत्तर: B. निर्धन
-व्याख्या: ध् के पहले विसर्ग का र् होने से निर्धन बनता है।
-
-प्रश्न 286. निः + दोष का संधि रूप क्या है?
-A. निस्दोष
-B. निष्दोष
-C. निर्दोष
-D. निश्दोष
-सही उत्तर: C. निर्दोष
-व्याख्या: द् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 287. निः + भय का संधि रूप क्या है?
-A. निर्भय
-B. निस्भय
-C. निष्भय
-D. निश्भय
-सही उत्तर: A. निर्भय
-व्याख्या: भ् के पहले विसर्ग का र् होने से निर्भय बनता है।
-
-प्रश्न 288. निः + बल का संधि रूप क्या है?
-A. निस्बल
-B. निष्बल
-C. निश्बल
-D. निर्बल
-सही उत्तर: D. निर्बल
-व्याख्या: ब् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 289. निः + मल का संधि रूप क्या है?
-A. निस्मल
-B. निर्मल
-C. निष्मल
-D. निश्मल
-सही उत्तर: B. निर्मल
-व्याख्या: म् के पहले विसर्ग का र् होने से निर्मल बनता है।
-
-प्रश्न 290. निः + गुण का संधि रूप क्या है?
-A. निस्गुण
-B. निष्गुण
-C. निर्गुण
-D. निश्गुण
-सही उत्तर: C. निर्गुण
-व्याख्या: ग् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 291. निः + जन का संधि रूप क्या है?
-A. निर्जन
-B. निस्जन
-C. निष्जन
-D. निश्जन
-सही उत्तर: A. निर्जन
-व्याख्या: ज् के पहले विसर्ग का र् होने से निर्जन बनता है।
-
-प्रश्न 292. निः + जल का संधि रूप क्या है?
-A. निस्जल
-B. निष्जल
-C. निश्जल
-D. निर्जल
-सही उत्तर: D. निर्जल
-व्याख्या: ज् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 293. निः + जीवन का संधि रूप क्या है?
-A. निस्जीवन
-B. निर्जीवन
-C. निष्जीवन
-D. निश्जीवन
-सही उत्तर: B. निर्जीवन
-व्याख्या: विसर्ग का र् होने से निर्जीवन बनता है।
-
-प्रश्न 294. निः + दय का संधि रूप क्या है?
-A. निस्दय
-B. निष्दय
-C. निर्दय
-D. निश्दय
-सही उत्तर: C. निर्दय
-व्याख्या: द् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 295. निः + देश का संधि रूप क्या है?
-A. निर्देश
-B. निस्देश
-C. निष्देश
-D. निश्देश
-सही उत्तर: A. निर्देश
-व्याख्या: निः और देश के मेल से निर्देश बनता है।
-
-प्रश्न 296. निः + नय का संधि रूप क्या है?
-A. निस्नय
-B. निष्नय
-C. निश्नय
-D. निर्णय़
-सही उत्तर: D. निर्णय
-व्याख्या: विसर्ग का र् तथा णत्व के कारण न् का ण् होने से निर्णय बनता है।
-
-प्रश्न 297. निः + वाण का संधि रूप क्या है?
-A. निस्वाण
-B. निर्वाण
-C. निष्वाण
-D. निश्वाण
-सही उत्तर: B. निर्वाण
-व्याख्या: व् के पहले विसर्ग का र् होने से निर्वाण बनता है।
-
-प्रश्न 298. निः + विकार का संधि रूप क्या है?
-A. निस्विकार
-B. निष्विकार
-C. निर्विकार
-D. निश्विकार
-सही उत्तर: C. निर्विकार
-व्याख्या: व् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 299. निः + विरोध का संधि रूप क्या है?
-A. निर्विरोध
-B. निस्विरोध
-C. निष्विरोध
-D. निश्विरोध
-सही उत्तर: A. निर्विरोध
-व्याख्या: विसर्ग का र् होने से निर्विरोध बनता है।
-
-प्रश्न 300. निः + लज्ज का संधि रूप क्या है?
-A. निस्लज्ज
-B. निष्लज्ज
-C. निश्लज्ज
-D. निर्लज्ज
-सही उत्तर: D. निर्लज्ज
-व्याख्या: ल् के पहले विसर्ग का र् होने से निर्लज्ज बनता है।
-
-प्रश्न 301. निः + आशा का संधि रूप क्या है?
-A. निराशा
-B. निशाशा
-C. निषाशा
-D. निसाशा
-सही उत्तर: A. निराशा
-व्याख्या: आ स्वर के पहले विसर्ग का र् होने से निराशा बनता है।
-
-प्रश्न 302. निः + अर्थक का संधि रूप क्या है?
-A. निशर्थक
-B. निरर्थक
-C. निसर्थक
-D. निषर्थक
-सही उत्तर: B. निरर्थक
-व्याख्या: अ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 303. निः + आधार का संधि रूप क्या है?
-A. निषाधार
-B. निशाधार
-C. निराधार
-D. निसाधार
-सही उत्तर: C. निराधार
-व्याख्या: विसर्ग के स्थान पर र् होने से निराधार बनता है।
-
-प्रश्न 304. निः + आहार का संधि रूप क्या है?
-A. निसाहार
-B. निशाहार
-C. निषाहार
-D. निराहार
-सही उत्तर: D. निराहार
-व्याख्या: आ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 305. निः + उपाय का संधि रूप क्या है?
-A. निरुपाय
-B. निषुपाय
-C. निशुपाय
-D. निसुपाय
-सही उत्तर: A. निरुपाय
-व्याख्या: उ स्वर के पहले विसर्ग का र् होने से निरुपाय बनता है।
-
-प्रश्न 306. निः + उत्साह का संधि रूप क्या है?
-A. निसुत्साह
-B. निरुत्साह
-C. निषुत्साह
-D. निशुत्साह
-सही उत्तर: B. निरुत्साह
-व्याख्या: विसर्ग के स्थान पर र् होने से निरुत्साह बनता है।
-
-प्रश्न 307. निः + ईह का संधि रूप क्या है?
-A. निशीह
-B. निषीह
-C. निरीह
-D. निसीह
-सही उत्तर: C. निरीह
-व्याख्या: ई स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 308. निः + अपराध का संधि रूप क्या है?
-A. निसपराध
-B. निषपराध
-C. निशपराध
-D. निरपराध
-सही उत्तर: D. निरपराध
-व्याख्या: अ स्वर के पहले विसर्ग का र् होने से निरपराध बनता है।
-
-प्रश्न 309. दुः + आचार का संधि रूप क्या है?
-A. दुराचार
-B. दुसाचार
-C. दुषाचार
-D. दुशाचार
-सही उत्तर: A. दुराचार
-व्याख्या: आ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 310. दुः + आत्मा का संधि रूप क्या है?
-A. दुसात्मा
-B. दुरात्मा
-C. दुषात्मा
-D. दुशात्मा
-सही उत्तर: B. दुरात्मा
-व्याख्या: विसर्ग के स्थान पर र् होने से दुरात्मा बनता है।
-
-प्रश्न 311. दुः + गति का संधि रूप क्या है?
-A. दुस्गति
-B. दुष्गति
-C. दुर्गति
-D. दुश्गति
-सही उत्तर: C. दुर्गति
-व्याख्या: ग् के पहले विसर्ग का र् होता है।
-
-प्रश्न 312. दुः + गुण का संधि रूप क्या है?
-A. दुस्गुण
-B. दुष्गुण
-C. दुश्गुण
-D. दुर्गुण
-सही उत्तर: D. दुर्गुण
-व्याख्या: विसर्ग के स्थान पर र् होने से दुर्गुण बनता है।
-
-प्रश्न 313. दुः + जन का संधि रूप क्या है?
-A. दुर्जन
-B. दुस्जन
-C. दुष्जन
-D. दुश्जन
-सही उत्तर: A. दुर्जन
-व्याख्या: ज् के पहले विसर्ग का र् होता है।
-
-प्रश्न 314. दुः + बल का संधि रूप क्या है?
-A. दुस्बल
-B. दुर्बल
-C. दुष्बल
-D. दुश्बल
-सही उत्तर: B. दुर्बल
-व्याख्या: ब् के पहले विसर्ग का र् होने से दुर्बल बनता है।
-
-प्रश्न 315. दुः + भाग्य का संधि रूप क्या है?
-A. दुस्भाग्य
-B. दुष्भाग्य
-C. दुर्भाग्य
-D. दुश्भाग्य
-सही उत्तर: C. दुर्भाग्य
-व्याख्या: भ् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 316. दुः + बुद्धि का संधि रूप क्या है?
-A. दुस्बुद्धि
-B. दुष्बुद्धि
-C. दुश्बुद्धि
-D. दुर्बुद्धि
-सही उत्तर: D. दुर्बुद्धि
-व्याख्या: विसर्ग का र् होने से दुर्बुद्धि बनता है।
-
-प्रश्न 317. दुः + लभ का संधि रूप क्या है?
-A. दुर्लभ
-B. दुस्लभ
-C. दुष्लभ
-D. दुश्लभ
-सही उत्तर: A. दुर्लभ
-व्याख्या: ल् के पहले विसर्ग का र् होता है।
-
-प्रश्न 318. दुः + गन्ध का संधि रूप क्या है?
-A. दुस्गन्ध
-B. दुर्गन्ध
-C. दुष्गन्ध
-D. दुश्गन्ध
-सही उत्तर: B. दुर्गन्ध
-व्याख्या: ग् के पहले विसर्ग का र् होने से दुर्गन्ध बनता है।
-
-प्रश्न 319. दुः + व्यवहार का संधि रूप क्या है?
-A. दुस्व्यवहार
-B. दुष्व्यवहार
-C. दुर्व्यवहार
-D. दुश्व्यवहार
-सही उत्तर: C. दुर्व्यवहार
-व्याख्या: व् के पहले विसर्ग के स्थान पर र् होता है।
-
-प्रश्न 320. दुः + उपयोग का संधि रूप क्या है?
-A. दुसुपयोग
-B. दुषुपयोग
-C. दुशुपयोग
-D. दुरुपयोग
-सही उत्तर: D. दुरुपयोग
-व्याख्या: उ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 321. मनः + हर का संधि रूप क्या है?
-A. मनोहर
-B. मनहर
-C. मनस्हर
-D. मनर्हर
-सही उत्तर: A. मनोहर
-व्याख्या: अः के बाद ह् आने पर अः का ओ होता है।
-
-प्रश्न 322. मनः + रथ का संधि रूप क्या है?
-A. मनरथ
-B. मनोरथ
-C. मनस्रथ
-D. मनारथ
-सही उत्तर: B. मनोरथ
-व्याख्या: अः के बाद र् आने पर ओ होता है।
-
-प्रश्न 323. मनः + बल का संधि रूप क्या है?
-A. मनर्बल
-B. मनस्बल
-C. मनोबल
-D. मनाबल
-सही उत्तर: C. मनोबल
-व्याख्या: अः के बाद ब् आने पर ओ होता है।
-
-प्रश्न 324. मनः + भाव का संधि रूप क्या है?
-A. मनर्भाव
-B. मनस्भाव
-C. मनाभाव
-D. मनोभाव
-सही उत्तर: D. मनोभाव
-व्याख्या: अः के बाद भ् आने पर ओ होता है।
-
-प्रश्न 325. मनः + विकार का संधि रूप क्या है?
-A. मनोविकार
-B. मनर्विकार
-C. मनस्विकार
-D. मनाविकार
-सही उत्तर: A. मनोविकार
-व्याख्या: अः के बाद व् आने पर ओ होता है।
-
-प्रश्न 326. मनः + योग का संधि रूप क्या है?
-A. मनर्योग
-B. मनोयोग
-C. मनस्योग
-D. मनायोग
-सही उत्तर: B. मनोयोग
-व्याख्या: अः के बाद य् आने पर ओ होता है।
-
-प्रश्न 327. तपः + वन का संधि रूप क्या है?
-A. तपर्वन
-B. तपस्वन
-C. तपोवन
-D. तपावन
-सही उत्तर: C. तपोवन
-व्याख्या: अः के बाद व् आने पर ओ होता है।
-
-प्रश्न 328. तपः + धन का संधि रूप क्या है?
-A. तपर्धन
-B. तपस्धन
-C. तपाधन
-D. तपोधन
-सही उत्तर: D. तपोधन
-व्याख्या: अः के बाद ध् आने पर ओ होता है।
-
-प्रश्न 329. यशः + दा का संधि रूप क्या है?
-A. यशोदा
-B. यशर्दा
-C. यशस्दा
-D. यशादा
-सही उत्तर: A. यशोदा
-व्याख्या: अः के बाद द् आने पर ओ होता है।
-
-प्रश्न 330. यशः + गान का संधि रूप क्या है?
-A. यशर्गान
-B. यशोगान
-C. यशस्गान
-D. यशागान
-सही उत्तर: B. यशोगान
-व्याख्या: अः के बाद ग् आने पर ओ होता है।
-
-प्रश्न 331. अधः + गति का संधि रूप क्या है?
-A. अधर्गति
-B. अधस्गति
-C. अधोगति
-D. अधागति
-सही उत्तर: C. अधोगति
-व्याख्या: अः के बाद ग् आने पर ओ होता है।
-
-प्रश्न 332. अधः + मुख का संधि रूप क्या है?
-A. अधर्मुख
-B. अधस्मुख
-C. अधामुख
-D. अधोमुख
-सही उत्तर: D. अधोमुख
-व्याख्या: अः के बाद म् आने पर ओ होता है।
-
-प्रश्न 333. सरः + ज का संधि रूप क्या है?
-A. सरोज
-B. सर्ज
-C. सरस्ज
-D. सराज
-सही उत्तर: A. सरोज
-व्याख्या: अः के बाद ज् आने पर ओ होता है।
-
-प्रश्न 334. पयः + धर का संधि रूप क्या है?
-A. पयर्धर
-B. पयोधर
-C. पयस्धर
-D. पयाधर
-सही उत्तर: B. पयोधर
-व्याख्या: अः के बाद ध् आने पर ओ होता है।
-
-प्रश्न 335. पयः + निधि का संधि रूप क्या है?
-A. पयर्निधि
-B. पयस्निधि
-C. पयोनिधि
-D. पयानिधि
-सही उत्तर: C. पयोनिधि
-व्याख्या: अः के बाद न् आने पर ओ होता है।
-
-प्रश्न 336. वयः + वृद्ध का संधि रूप क्या है?
-A. वयर्वृद्ध
-B. वयसवृद्ध
-C. वयावृद्ध
-D. वयोवृद्ध
-सही उत्तर: D. वयोवृद्ध
-व्याख्या: अः के बाद व् आने पर ओ होता है।
-
-प्रश्न 337. तेजः + मय का संधि रूप क्या है?
-A. तेजोमय
-B. तेजर्मय
-C. तेजस्मय
-D. तेजामय
-सही उत्तर: A. तेजोमय
-व्याख्या: अः के बाद म् आने पर ओ होता है।
-
-प्रश्न 338. रजः + गुण का संधि रूप क्या है?
-A. रजर्गुण
-B. रजोगुण
-C. रजस्गुण
-D. रजागुण
-सही उत्तर: B. रजोगुण
-व्याख्या: अः के बाद ग् आने पर ओ होता है।
-
-प्रश्न 339. तमः + गुण का संधि रूप क्या है?
-A. तमर्गुण
-B. तमस्गुण
-C. तमोगुण
-D. तमागुण
-सही उत्तर: C. तमोगुण
-व्याख्या: अः के बाद ग् आने पर ओ होता है।
-
-प्रश्न 340. रामः + अस्ति का संधि रूप क्या है?
-A. रामास्ति
-B. रामरस्ति
-C. रामस्ति
-D. रामोऽस्ति
-सही उत्तर: D. रामोऽस्ति
-व्याख्या: अः के बाद अ आने पर ओ तथा अवग्रह होता है।
-
-प्रश्न 341. बालकः + अयम् का संधि रूप क्या है?
-A. बालकोऽयम्
-B. बालकायम्
-C. बालकस्यम्
-D. बालकरयम्
-सही उत्तर: A. बालकोऽयम्
-व्याख्या: अः + अ के संयोग से ओऽ होता है।
-
-प्रश्न 342. कः + अपि का संधि रूप क्या है?
-A. कापि
-B. कोऽपि
-C. करपि
-D. कसपि
-सही उत्तर: B. कोऽपि
-व्याख्या: अः के बाद अ आने पर ओऽ होता है।
-
-प्रश्न 343. सः + गच्छति का संधि रूप क्या है?
-A. सो गच्छति
-B. सर् गच्छति
-C. स गच्छति
-D. सस् गच्छति
-सही उत्तर: C. स गच्छति
-व्याख्या: सः के बाद व्यंजन आने पर विशेष नियम से विसर्ग का लोप होता है।
-
-प्रश्न 344. रामः + इति का संधि रूप क्या है?
-A. रामोऽति
-B. रामरिति
-C. रामेति
-D. राम इति
-सही उत्तर: D. राम इति
-व्याख्या: अः के बाद अ से भिन्न स्वर आने पर विसर्ग का लोप होता है।
-
-प्रश्न 345. निः + रस का संधि रूप क्या है?
-A. नीरस
-B. निररस
-C. निसरस
-D. निषरस
-सही उत्तर: A. नीरस
-व्याख्या: र् के पहले विसर्ग का लोप और इ का ई होता है।
-
-प्रश्न 346. निः + रोग का संधि रूप क्या है?
-A. निर्रोग
-B. नीरोग
-C. निस्रोग
-D. निष्रोग
-सही उत्तर: B. नीरोग
-व्याख्या: र् के पहले विसर्ग का लोप तथा पूर्ववर्ती इ का दीर्घ होता है।
-
-प्रश्न 347. दुः + राज का संधि रूप क्या है?
-A. दुर्राज
-B. दुस्राज
-C. दूराज
-D. दुष्राज
-सही उत्तर: C. दूराज
-व्याख्या: र् के पहले विसर्ग का लोप तथा उ का ऊ होता है।
-
-प्रश्न 348. अन्तः + करण का संधि रूप क्या है?
-A. अन्तस्करण
-B. अन्तोकरण
-C. अन्तर्करण
-D. अन्तःकरण
-सही उत्तर: D. अन्तःकरण
-व्याख्या: इस शब्द में क् के पहले विसर्ग बना रहता है।
-
-प्रश्न 349. प्रातः + काल का संधि रूप क्या है?
-A. प्रातःकाल
-B. प्रातस्काल
-C. प्रातोकाल
-D. प्रातार्काल
-सही उत्तर: A. प्रातःकाल
-व्याख्या: इस संयोग में क् के पहले विसर्ग बना रहता है।
-
-प्रश्न 350. पुनः + जन्म का संधि रूप क्या है?
-A. पुनोजन्म
-B. पुनर्जन्म
-C. पुनस्जन्म
-D. पुनाजन्म
-सही उत्तर: B. पुनर्जन्म
-व्याख्या: पुनः के विसर्ग का र् होने से पुनर्जन्म बनता है।
-
-प्रश्न 351. हिमाचल का सही संधि-विच्छेद क्या है?
-A. हिमा + चल
-B. हिम + चल
-C. हिम + अचल
-D. हि + माचल
-सही उत्तर: C. हिम + अचल
-व्याख्या: अ + अ = आ होने से हिमाचल बनता है।
-
-प्रश्न 352. देवर्षि का सही संधि-विच्छेद क्या है?
-A. देवा + ऋषि
-B. देव + र्षि
-C. दे + वर्षि
-D. देव + ऋषि
-सही उत्तर: D. देव + ऋषि
-व्याख्या: अ + ऋ = अर् होने से देवर्षि बनता है।
-
-प्रश्न 353. महाशय का सही संधि-विच्छेद क्या है?
-A. महा + आशय
-B. महा + शय
-C. मह + शय
-D. महा + अय
-सही उत्तर: A. महा + आशय
-व्याख्या: आ + आ = आ होने से महाशय बनता है।
-
-प्रश्न 354. रत्नाकर का सही संधि-विच्छेद क्या है?
-A. रत्ना + कर
-B. रत्न + आकर
-C. रत् + नाकर
-D. रत्न + कर
-सही उत्तर: B. रत्न + आकर
-व्याख्या: अ + आ = आ होने से रत्नाकर बनता है।
-
-प्रश्न 355. भोजनालय का सही संधि-विच्छेद क्या है?
-A. भोज + नालय
-B. भोजन + लय
-C. भोजन + आलय
-D. भोज + आलय
-सही उत्तर: C. भोजन + आलय
-व्याख्या: अ + आ = आ होने से भोजनालय बनता है।
-
-प्रश्न 356. चिकित्सालय का सही संधि-विच्छेद क्या है?
-A. चिकित्सा + लय
-B. चिकित्स + लय
-C. चिकित् + साल्य
-D. चिकित्सा + आलय
-सही उत्तर: D. चिकित्सा + आलय
-व्याख्या: आ + आ = आ होने से चिकित्सालय बनता है।
-
-प्रश्न 357. न्यायालय का सही संधि-विच्छेद क्या है?
-A. न्याय + आलय
-B. न्या + यालय
-C. न्याय + लय
-D. न्याया + लय
-सही उत्तर: A. न्याय + आलय
-व्याख्या: अ + आ = आ होने से न्यायालय बनता है।
-
-प्रश्न 358. धर्मात्मा का सही संधि-विच्छेद क्या है?
-A. धर्मा + त्मा
-B. धर्म + आत्मा
-C. धर् + मात्मा
-D. धर्म + त्मा
-सही उत्तर: B. धर्म + आत्मा
-व्याख्या: अ + आ = आ होने से धर्मात्मा बनता है।
-
-प्रश्न 359. सत्याग्रह का सही संधि-विच्छेद क्या है?
-A. सत्या + ग्रह
-B. सत्य + ग्रह
-C. सत्य + आग्रह
-D. सत् + याग्रह
-सही उत्तर: C. सत्य + आग्रह
-व्याख्या: अ + आ = आ होने से सत्याग्रह बनता है।
-
-प्रश्न 360. स्वाध्याय का सही संधि-विच्छेद क्या है?
-A. स्वा + ध्याय
-B. स्व + ध्याय
-C. स् + वाध्याय
-D. स्व + अध्याय
-सही उत्तर: D. स्व + अध्याय
-व्याख्या: अ + अ = आ होने से स्वाध्याय बनता है।
-
-प्रश्न 361. जनार्दन का सही संधि-विच्छेद क्या है?
-A. जन + अर्दन
-B. जना + र्दन
-C. जन + र्दन
-D. ज + नार्दन
-सही उत्तर: A. जन + अर्दन
-व्याख्या: अ + अ = आ होने से जनार्दन बनता है।
-
-प्रश्न 362. यथार्थ का सही संधि-विच्छेद क्या है?
-A. यथ + र्थ
-B. यथा + अर्थ
-C. यथा + र्थ
-D. य + थार्थ
-सही उत्तर: B. यथा + अर्थ
-व्याख्या: आ + अ = आ होने से यथार्थ बनता है।
-
-प्रश्न 363. शरणागत का सही संधि-विच्छेद क्या है?
-A. शरणा + गत
-B. शरण + गत
-C. शरण + आगत
-D. शर + णागत
-सही उत्तर: C. शरण + आगत
-व्याख्या: अ + आ = आ होने से शरणागत बनता है।
-
-प्रश्न 364. देवागमन का सही संधि-विच्छेद क्या है?
-A. देवा + गमन
-B. देव + गमन
-C. दे + वागमन
-D. देव + आगमन
-सही उत्तर: D. देव + आगमन
-व्याख्या: अ + आ = आ होने से देवागमन बनता है।
-
-प्रश्न 365. मुनीश का सही संधि-विच्छेद क्या है?
-A. मुनि + ईश
-B. मुन + ईश
-C. मुनी + श
-D. मु + नीश
-सही उत्तर: A. मुनि + ईश
-व्याख्या: इ + ई = ई होने से मुनीश बनता है।
-
-प्रश्न 366. योगीन्द्र का सही संधि-विच्छेद क्या है?
-A. योग + इन्द्र
-B. योगी + इन्द्र
-C. योगी + न्द्र
-D. योग + न्द्र
-सही उत्तर: B. योगी + इन्द्र
-व्याख्या: ई + इ = ई होने से योगीन्द्र बनता है।
-
-प्रश्न 367. अतीव का सही संधि-विच्छेद क्या है?
-A. अत + इव
-B. अती + व
-C. अति + इव
-D. अ + तीव
-सही उत्तर: C. अति + इव
-व्याख्या: इ + इ = ई होने से अतीव बनता है।
-
-प्रश्न 368. भानूदय का सही संधि-विच्छेद क्या है?
-A. भान + उदय
-B. भानू + दय
-C. भानु + दय
-D. भानु + उदय
-सही उत्तर: D. भानु + उदय
-व्याख्या: उ + उ = ऊ होने से भानूदय बनता है।
-
-प्रश्न 369. वधूत्सव का सही संधि-विच्छेद क्या है?
-A. वधू + उत्सव
-B. वधु + त्सव
-C. वधू + त्सव
-D. वध + उत्सव
-सही उत्तर: A. वधू + उत्सव
-व्याख्या: ऊ + उ = ऊ होने से वधूत्सव बनता है।
-
-प्रश्न 370. गङ्गेश का सही संधि-विच्छेद क्या है?
-A. गङ्ग + श
-B. गङ्गा + ईश
-C. गङ्गे + श
-D. गङ्ग + एश
-सही उत्तर: B. गङ्गा + ईश
-व्याख्या: आ + ई = ए होने से गङ्गेश बनता है।
-
-प्रश्न 371. उमेश का सही संधि-विच्छेद क्या है?
-A. उम + श
-B. उमा + श
-C. उमा + ईश
-D. उ + मेश
-सही उत्तर: C. उमा + ईश
-व्याख्या: आ + ई = ए होने से उमेश बनता है।
-
-प्रश्न 372. रमेश का सही संधि-विच्छेद क्या है?
-A. रम + श
-B. रमा + श
-C. रमे + श
-D. रमा + ईश
-सही उत्तर: D. रमा + ईश
-व्याख्या: आ + ई = ए होने से रमेश बनता है।
-
-प्रश्न 373. नरेश का सही संधि-विच्छेद क्या है?
-A. नर + ईश
-B. नरे + श
-C. नर + श
-D. न + रेश
-सही उत्तर: A. नर + ईश
-व्याख्या: अ + ई = ए होने से नरेश बनता है।
-
-प्रश्न 374. नागेश का सही संधि-विच्छेद क्या है?
-A. नाग + श
-B. नाग + ईश
-C. ना + गेश
-D. नागे + श
-सही उत्तर: B. नाग + ईश
-व्याख्या: अ + ई = ए होने से नागेश बनता है।
-
-प्रश्न 375. भुवनेश्वर का सही संधि-विच्छेद क्या है?
-A. भुवन + श्वर
-B. भुवने + श्वर
-C. भुवन + ईश्वर
-D. भुव + नेश्वर
-सही उत्तर: C. भुवन + ईश्वर
-व्याख्या: अ + ई = ए होने से भुवनेश्वर बनता है।
-
-प्रश्न 376. हृदयोद्गार का सही संधि-विच्छेद क्या है?
-A. हृदय + द्गार
-B. हृदयो + गार
-C. हृदय + गार
-D. हृदय + उद्गार
-सही उत्तर: D. हृदय + उद्गार
-व्याख्या: अ + उ = ओ होने से हृदयोद्गार बनता है।
-
-प्रश्न 377. नवोदय का सही संधि-विच्छेद क्या है?
-A. नव + उदय
-B. नव + दय
-C. नवो + दय
-D. न + वोदय
-सही उत्तर: A. नव + उदय
-व्याख्या: अ + उ = ओ होने से नवोदय बनता है।
-
-प्रश्न 378. लोकोपकार का सही संधि-विच्छेद क्या है?
-A. लोक + पकार
-B. लोक + उपकार
-C. लोको + पकार
-D. लो + कोपकार
-सही उत्तर: B. लोक + उपकार
-व्याख्या: अ + उ = ओ होने से लोकोपकार बनता है।
-
-प्रश्न 379. लोकोक्ति का सही संधि-विच्छेद क्या है?
-A. लोक + क्ति
-B. लोको + क्ति
-C. लोक + उक्ति
-D. लो + कोक्ति
-सही उत्तर: C. लोक + उक्ति
-व्याख्या: अ + उ = ओ होने से लोकोक्ति बनता है।
-
-प्रश्न 380. प्रश्नोत्तर का सही संधि-विच्छेद क्या है?
-A. प्रश्न + त्तर
-B. प्रश्नो + त्तर
-C. प्रश् + नोत्तर
-D. प्रश्न + उत्तर
-सही उत्तर: D. प्रश्न + उत्तर
-व्याख्या: अ + उ = ओ होने से प्रश्नोत्तर बनता है।
-
-प्रश्न 381. जलोदर का सही संधि-विच्छेद क्या है?
-A. जल + उदर
-B. जल + दर
-C. जलो + दर
-D. ज + लोदर
-सही उत्तर: A. जल + उदर
-व्याख्या: अ + उ = ओ होने से जलोदर बनता है।
-
-प्रश्न 382. धर्मोपदेश का सही संधि-विच्छेद क्या है?
-A. धर्म + पदेश
-B. धर्म + उपदेश
-C. धर्मो + पदेश
-D. धर् + मोपदेश
-सही उत्तर: B. धर्म + उपदेश
-व्याख्या: अ + उ = ओ होने से धर्मोपदेश बनता है।
-
-प्रश्न 383. ज्ञानोदय का सही संधि-विच्छेद क्या है?
-A. ज्ञान + दय
-B. ज्ञानो + दय
-C. ज्ञान + उदय
-D. ज्ञा + नोदय
-सही उत्तर: C. ज्ञान + उदय
-व्याख्या: अ + उ = ओ होने से ज्ञानोदय बनता है।
-
-प्रश्न 384. महोदय का सही संधि-विच्छेद क्या है?
-A. मह + दय
-B. महो + दय
-C. महा + दय
-D. महा + उदय
-सही उत्तर: D. महा + उदय
-व्याख्या: आ + उ = ओ होने से महोदय बनता है।
-
-प्रश्न 385. आत्मोत्सर्ग का सही संधि-विच्छेद क्या है?
-A. आत्म + उत्सर्ग
-B. आत्म + त्सर्ग
-C. आत्मो + त्सर्ग
-D. आत् + मोत्सर्ग
-सही उत्तर: A. आत्म + उत्सर्ग
-व्याख्या: अ + उ = ओ होने से आत्मोत्सर्ग बनता है।
-
-प्रश्न 386. महैश्वर्य का सही संधि-विच्छेद क्या है?
-A. महा + ईश्वर्य
-B. महा + ऐश्वर्य
-C. महै + श्वर्य
-D. मह + श्वर्य
-सही उत्तर: B. महा + ऐश्वर्य
-व्याख्या: आ + ऐ = ऐ होने से महैश्वर्य बनता है।
-
-प्रश्न 387. तत्रैव का सही संधि-विच्छेद क्या है?
-A. तत्र + इव
-B. तत्रै + व
-C. तत्र + एव
-D. तत् + रैव
-सही उत्तर: C. तत्र + एव
-व्याख्या: अ + ए = ऐ होने से तत्रैव बनता है।
-
-प्रश्न 388. अत्रैव का सही संधि-विच्छेद क्या है?
-A. अत्र + इव
-B. अत्रै + व
-C. अ + त्रैव
-D. अत्र + एव
-सही उत्तर: D. अत्र + एव
-व्याख्या: अ + ए = ऐ होने से अत्रैव बनता है।
-
-प्रश्न 389. अद्यैव का सही संधि-विच्छेद क्या है?
-A. अद्य + एव
-B. अद्य + इव
-C. अद्यै + व
-D. अ + द्यैव
-सही उत्तर: A. अद्य + एव
-व्याख्या: अ + ए = ऐ होने से अद्यैव बनता है।
-
-प्रश्न 390. अधुनैव का सही संधि-विच्छेद क्या है?
-A. अधुना + इव
-B. अधुना + एव
-C. अधुनै + व
-D. अधु + नैव
-सही उत्तर: B. अधुना + एव
-व्याख्या: आ + ए = ऐ होने से अधुनैव बनता है।
-
-प्रश्न 391. यत्रैव का सही संधि-विच्छेद क्या है?
-A. यत्र + इव
-B. यत्रै + व
-C. यत्र + एव
-D. य + त्रैव
-सही उत्तर: C. यत्र + एव
-व्याख्या: अ + ए = ऐ होने से यत्रैव बनता है।
-
-प्रश्न 392. तदैव का सही संधि-विच्छेद क्या है?
-A. तदा + इव
-B. तदै + व
-C. तद् + ऐव
-D. तदा + एव
-सही उत्तर: D. तदा + एव
-व्याख्या: आ + ए = ऐ होने से तदैव बनता है।
-
-प्रश्न 393. कदापि का सही संधि-विच्छेद क्या है?
-A. कदा + अपि
-B. कद + पि
-C. कदा + पि
-D. क + दापि
-सही उत्तर: A. कदा + अपि
-व्याख्या: आ + अ = आ होने से कदापि बनता है।
-
-प्रश्न 394. एकैकस्य का सही संधि-विच्छेद क्या है?
-A. एक + कस्य
-B. एक + एकस्य
-C. एकै + कस्य
-D. एका + कस्य
-सही उत्तर: B. एक + एकस्य
-व्याख्या: अ + ए = ऐ होने से एकैकस्य बनता है।
-
-प्रश्न 395. महौजस् का सही संधि-विच्छेद क्या है?
-A. महा + जस्
-B. मह + जस्
-C. महा + ओजस्
-D. महौ + जस्
-सही उत्तर: C. महा + ओजस्
-व्याख्या: आ + ओ = औ होने से महौजस् बनता है।
-
-प्रश्न 396. दिव्यौषधि का सही संधि-विच्छेद क्या है?
-A. दिव्य + षधि
-B. दिव्यौ + षधि
-C. दिव् + यौषधि
-D. दिव्य + औषधि
-सही उत्तर: D. दिव्य + औषधि
-व्याख्या: अ + औ = औ होने से दिव्यौषधि बनता है।
-
-प्रश्न 397. परमौदार्य का सही संधि-विच्छेद क्या है?
-A. परम + औदार्य
-B. परम + दार्य
-C. परमौ + दार्य
-D. पर + मौदार्य
-सही उत्तर: A. परम + औदार्य
-व्याख्या: अ + औ = औ होने से परमौदार्य बनता है।
-
-प्रश्न 398. महौषधम् का सही संधि-विच्छेद क्या है?
-A. महा + षधम्
-B. महा + औषधम्
-C. महौ + षधम्
-D. मह + षधम्
-सही उत्तर: B. महा + औषधम्
-व्याख्या: आ + औ = औ होने से महौषधम् बनता है।
-
-प्रश्न 399. अत्यल्प का सही संधि-विच्छेद क्या है?
-A. अत + अल्प
-B. अत्य + ल्प
-C. अति + अल्प
-D. अ + त्यल्प
-सही उत्तर: C. अति + अल्प
-व्याख्या: इ के स्थान पर य् होने से अत्यल्प बनता है।
-
-प्रश्न 400. अत्यन्त का सही संधि-विच्छेद क्या है?
-A. अत्य + न्त
-B. अत + अन्त
-C. अ + त्यन्त
-D. अति + अन्त
-सही उत्तर: D. अति + अन्त
-व्याख्या: यण् संधि में इ के स्थान पर य् होने से अत्यन्त बनता है।
-
-प्रश्न 401. अन्वर्थ का सही संधि-विच्छेद क्या है?
-A. अनु + अर्थ
-B. अन + अर्थ
-C. अन्व + र्थ
-D. अन् + वर्थ
-सही उत्तर: A. अनु + अर्थ
-व्याख्या: यण् संधि में उ के स्थान पर व् होता है।
-
-प्रश्न 402. अभ्युत्थान का सही संधि-विच्छेद क्या है?
-A. अभ्य + उत्थान
-B. अभि + उत्थान
-C. अभ + उत्थान
-D. अभि + त्थान
-सही उत्तर: B. अभि + उत्थान
-व्याख्या: इ + उ = यु होने से अभ्युत्थान बनता है।
-
-प्रश्न 403. अभ्युदित का सही संधि-विच्छेद क्या है?
-A. अभ्य + उदित
-B. अभ + उदित
-C. अभि + उदित
-D. अभि + दित
-सही उत्तर: C. अभि + उदित
-व्याख्या: यण् संधि में इ के स्थान पर य् होता है।
-
-प्रश्न 404. प्रत्युपकार का सही संधि-विच्छेद क्या है?
-A. प्रत्य + उपकार
-B. प्रत + उपकार
-C. प्रति + पकार
-D. प्रति + उपकार
-सही उत्तर: D. प्रति + उपकार
-व्याख्या: इ + उ = यु होने से प्रत्युपकार बनता है।
-
-प्रश्न 405. प्रत्यागमन का सही संधि-विच्छेद क्या है?
-A. प्रति + आगमन
-B. प्रत्य + आगमन
-C. प्रति + गमन
-D. प्रत + आगमन
-सही उत्तर: A. प्रति + आगमन
-व्याख्या: इ + आ = या होने से प्रत्यागमन बनता है।
-
-प्रश्न 406. प्रत्यादेश का सही संधि-विच्छेद क्या है?
-A. प्रत + आदेश
-B. प्रति + आदेश
-C. प्रत्य + देश
-D. प्रति + देश
-सही उत्तर: B. प्रति + आदेश
-व्याख्या: इ के स्थान पर य् होने से प्रत्यादेश बनता है।
-
-प्रश्न 407. प्रत्यर्पण का सही संधि-विच्छेद क्या है?
-A. प्रत्य + र्पण
-B. प्रत + अर्पण
-C. प्रति + अर्पण
-D. प्रति + र्पण
-सही उत्तर: C. प्रति + अर्पण
-व्याख्या: इ + अ = य होने से प्रत्यर्पण बनता है।
-
-प्रश्न 408. पर्यावरण का सही संधि-विच्छेद क्या है?
-A. पर + आवरण
-B. पर्य + आवरण
-C. परि + वरण
-D. परि + आवरण
-सही उत्तर: D. परि + आवरण
-व्याख्या: यण् संधि में इ + आ = या होता है।
-
-प्रश्न 409. पर्याप्त का सही संधि-विच्छेद क्या है?
-A. परि + आप्त
-B. पर + आप्त
-C. पर्य + आप्त
-D. परि + प्त
-सही उत्तर: A. परि + आप्त
-व्याख्या: इ के स्थान पर य् होने से पर्याप्त बनता है।
-
-प्रश्न 410. पर्यन्त का सही संधि-विच्छेद क्या है?
-A. पर + अन्त
-B. परि + अन्त
-C. पर्य + न्त
-D. परि + न्त
-सही उत्तर: B. परि + अन्त
-व्याख्या: इ + अ = य होने से पर्यन्त बनता है।
-
-प्रश्न 411. पर्यवेक्षण का सही संधि-विच्छेद क्या है?
-A. पर + अवेक्षण
-B. पर्य + वेक्षण
-C. परि + अवेक्षण
-D. परि + वेक्षण
-सही उत्तर: C. परि + अवेक्षण
-व्याख्या: इ के स्थान पर य् होने से पर्यवेक्षण बनता है।
-
-प्रश्न 412. पर्याय का सही संधि-विच्छेद क्या है?
-A. पर + आय
-B. पर्य + आय
-C. परि + य
-D. परि + आय
-सही उत्तर: D. परि + आय
-व्याख्या: इ + आ = या होने से पर्याय बनता है।
-
-प्रश्न 413. पर्यटक का सही संधि-विच्छेद क्या है?
-A. परि + अटक
-B. पर + अटक
-C. पर्य + टक
-D. परि + टक
-सही उत्तर: A. परि + अटक
-व्याख्या: इ + अ = य होने से पर्यटक बनता है।
-
-प्रश्न 414. पर्युषित का सही संधि-विच्छेद क्या है?
-A. पर + उषित
-B. परि + उषित
-C. पर्य + षित
-D. परि + षित
-सही उत्तर: B. परि + उषित
-व्याख्या: इ + उ = यु होने से पर्युषित बनता है।
-
-प्रश्न 415. व्याकरण का सही संधि-विच्छेद क्या है?
-A. वि + करण
-B. व्य + आकरण
-C. वि + आकरण
-D. वा + करण
-सही उत्तर: C. वि + आकरण
-व्याख्या: इ + आ = या होने से व्याकरण बनता है।
-
-प्रश्न 416. व्यायाम का सही संधि-विच्छेद क्या है?
-A. व्य + आयाम
-B. वि + याम
-C. वा + आयाम
-D. वि + आयाम
-सही उत्तर: D. वि + आयाम
-व्याख्या: इ के स्थान पर य् होने से व्यायाम बनता है।
-
-प्रश्न 417. व्यर्थ का सही संधि-विच्छेद क्या है?
-A. वि + अर्थ
-B. व्य + र्थ
-C. व + अर्थ
-D. वि + र्थ
-सही उत्तर: A. वि + अर्थ
-व्याख्या: इ + अ = य होने से व्यर्थ बनता है।
-
-प्रश्न 418. व्युत्पत्ति का सही संधि-विच्छेद क्या है?
-A. व्य + उत्पत्ति
-B. वि + उत्पत्ति
-C. वि + त्पत्ति
-D. व + उत्पत्ति
-सही उत्तर: B. वि + उत्पत्ति
-व्याख्या: इ + उ = यु होने से व्युत्पत्ति बनती है।
-
-प्रश्न 419. व्याख्या का सही संधि-विच्छेद क्या है?
-A. व्य + आख्या
-B. वि + ख्या
-C. वि + आख्या
-D. व + आख्या
-सही उत्तर: C. वि + आख्या
-व्याख्या: इ + आ = या होने से व्याख्या बनती है।
-
-प्रश्न 420. व्यवस्था का सही संधि-विच्छेद क्या है?
-A. व्य + अवस्था
-B. वि + वस्था
-C. व + अवस्था
-D. वि + अवस्था
-सही उत्तर: D. वि + अवस्था
-व्याख्या: इ के स्थान पर य् होने से व्यवस्था बनती है।
-
-प्रश्न 421. व्यसन का सही संधि-विच्छेद क्या है?
-A. वि + असन
-B. व्य + सन
-C. वि + सन
-D. व + असन
-सही उत्तर: A. वि + असन
-व्याख्या: इ + अ = य होने से व्यसन बनता है।
-
-प्रश्न 422. व्याप्त का सही संधि-विच्छेद क्या है?
-A. व्य + आप्त
-B. वि + आप्त
-C. वि + प्त
-D. व + आप्त
-सही उत्तर: B. वि + आप्त
-व्याख्या: इ + आ = या होने से व्याप्त बनता है।
-
-प्रश्न 423. व्यास का सही संधि-विच्छेद क्या है?
-A. व्य + आस
-B. वि + स
-C. वि + आस
-D. व + आस
-सही उत्तर: C. वि + आस
-व्याख्या: यण् संधि में इ के स्थान पर य् होता है।
-
-प्रश्न 424. व्यतिक्रम का सही संधि-विच्छेद क्या है?
-A. व्य + तिक्रम
-B. वि + तिक्रम
-C. व + अतिक्रम
-D. वि + अतिक्रम
-सही उत्तर: D. वि + अतिक्रम
-व्याख्या: इ + अ = य होने से व्यतिक्रम बनता है।
-
-प्रश्न 425. अन्वागत का सही संधि-विच्छेद क्या है?
-A. अनु + आगत
-B. अन + आगत
-C. अन्व + गत
-D. अनु + गत
-सही उत्तर: A. अनु + आगत
-व्याख्या: उ + आ = वा होने से अन्वागत बनता है।
-
-प्रश्न 426. अन्विष्ट का सही संधि-विच्छेद क्या है?
-A. अन + इष्ट
-B. अनु + इष्ट
-C. अन्व + ष्ट
-D. अनु + ष्ट
-सही उत्तर: B. अनु + इष्ट
-व्याख्या: उ + इ = वि होने से अन्विष्ट बनता है।
-
-प्रश्न 427. स्वस्ति का सही संधि-विच्छेद क्या है?
-A. स्व + स्ति
-B. सु + स्ति
-C. सु + अस्ति
-D. स + वस्ति
-सही उत्तर: C. सु + अस्ति
-व्याख्या: उ के स्थान पर व् होने से स्वस्ति बनता है।
-
-प्रश्न 428. स्वाधीन का सही संधि-विच्छेद क्या है?
-A. सु + अधीन
-B. स्वा + धीन
-C. स्व + धीन
-D. स्व + अधीन
-सही उत्तर: D. स्व + अधीन
-व्याख्या: अ + अ = आ होने से स्वाधीन बनता है।
-
-प्रश्न 429. स्वार्थ का सही संधि-विच्छेद क्या है?
-A. स्व + अर्थ
-B. सु + अर्थ
-C. स्वा + र्थ
-D. स्व + र्थ
-सही उत्तर: A. स्व + अर्थ
-व्याख्या: दीर्घ संधि में अ + अ = आ होता है।
-
-प्रश्न 430. स्वाभिमान का सही संधि-विच्छेद क्या है?
-A. सु + अभिमान
-B. स्व + अभिमान
-C. स्वा + भिमान
-D. स्व + भिमान
-सही उत्तर: B. स्व + अभिमान
-व्याख्या: अ + अ = आ होने से स्वाभिमान बनता है।
-
-प्रश्न 431. स्वानुभव का सही संधि-विच्छेद क्या है?
-A. सु + अनुभव
-B. स्वा + नुभव
-C. स्व + अनुभव
-D. स्व + नुभव
-सही उत्तर: C. स्व + अनुभव
-व्याख्या: अ + अ = आ होने से स्वानुभव बनता है।
-
-प्रश्न 432. सूर्यातप का सही संधि-विच्छेद क्या है?
-A. सूर्य + तप
-B. सूर्या + तप
-C. सूर् + यातप
-D. सूर्य + आतप
-सही उत्तर: D. सूर्य + आतप
-व्याख्या: अ + आ = आ होने से सूर्यातप बनता है।
-
-प्रश्न 433. वर्षारम्भ का सही संधि-विच्छेद क्या है?
-A. वर्षा + आरम्भ
-B. वर्षा + रम्भ
-C. वर्ष + रम्भ
-D. वर् + षारम्भ
-सही उत्तर: A. वर्षा + आरम्भ
-व्याख्या: आ + आ = आ होने से वर्षारम्भ बनता है।
-
-प्रश्न 434. विद्याभ्यास का सही संधि-विच्छेद क्या है?
-A. विद्या + भ्यास
-B. विद्या + अभ्यास
-C. विद्य + भ्यास
-D. विद् + याभ्यास
-सही उत्तर: B. विद्या + अभ्यास
-व्याख्या: आ + अ = आ होने से विद्याभ्यास बनता है।
-
-प्रश्न 435. सीमोल्लङ्घन का सही संधि-विच्छेद क्या है?
-A. सीमा + ल्लङ्घन
-B. सीम + लङ्घन
-C. सीमा + उल्लङ्घन
-D. सीम + ओल्लङ्घन
-सही उत्तर: C. सीमा + उल्लङ्घन
-व्याख्या: आ + उ = ओ होने से सीमोल्लङ्घन बनता है।
-
-प्रश्न 436. विवाहोत्सव का सही संधि-विच्छेद क्या है?
-A. विवाह + त्सव
-B. विवा + होत्सव
-C. विवाहो + त्सव
-D. विवाह + उत्सव
-सही उत्तर: D. विवाह + उत्सव
-व्याख्या: अ + उ = ओ होने से विवाहोत्सव बनता है।
-
-प्रश्न 437. जन्मोत्सव का सही संधि-विच्छेद क्या है?
-A. जन्म + उत्सव
-B. जन्म + त्सव
-C. जन्मो + त्सव
-D. जन् + मोत्सव
-सही उत्तर: A. जन्म + उत्सव
-व्याख्या: गुण संधि में अ + उ = ओ होता है।
-
-प्रश्न 438. ग्रामोद्धार का सही संधि-विच्छेद क्या है?
-A. ग्राम + द्धार
-B. ग्राम + उद्धार
-C. ग्रामो + द्धार
-D. ग्रा + मोद्धार
-सही उत्तर: B. ग्राम + उद्धार
-व्याख्या: अ + उ = ओ होने से ग्रामोद्धार बनता है।
-
-प्रश्न 439. राष्ट्रोत्थान का सही संधि-विच्छेद क्या है?
-A. राष्ट्र + त्थान
-B. राष्ट्रो + त्थान
-C. राष्ट्र + उत्थान
-D. राष् + त्रोत्थान
-सही उत्तर: C. राष्ट्र + उत्थान
-व्याख्या: अ + उ = ओ होने से राष्ट्रोत्थान बनता है।
-
-प्रश्न 440. नरोद्धार का सही संधि-विच्छेद क्या है?
-A. नर + द्धार
-B. नरो + द्धार
-C. न + रोद्धार
-D. नर + उद्धार
-सही उत्तर: D. नर + उद्धार
-व्याख्या: अ + उ = ओ होने से नरोद्धार बनता है।
-
-प्रश्न 441. देहोत्सर्ग का सही संधि-विच्छेद क्या है?
-A. देह + उत्सर्ग
-B. देह + त्सर्ग
-C. देहो + त्सर्ग
-D. दे + होत्सर्ग
-सही उत्तर: A. देह + उत्सर्ग
-व्याख्या: गुण संधि में अ + उ = ओ होता है।
-
-प्रश्न 442. लोकेश्वर का सही संधि-विच्छेद क्या है?
-A. लोक + श्वर
-B. लोक + ईश्वर
-C. लोके + श्वर
-D. लो + केश्वर
-सही उत्तर: B. लोक + ईश्वर
-व्याख्या: अ + ई = ए होने से लोकेश्वर बनता है।
-
-प्रश्न 443. शैलेन्द्र का सही संधि-विच्छेद क्या है?
-A. शैल + न्द्र
-B. शैले + न्द्र
-C. शैल + इन्द्र
-D. शै + लेन्द्र
-सही उत्तर: C. शैल + इन्द्र
-व्याख्या: अ + इ = ए होने से शैलेन्द्र बनता है।
-
-प्रश्न 444. खगेन्द्र का सही संधि-विच्छेद क्या है?
-A. खग + न्द्र
-B. खगे + न्द्र
-C. ख + गेन्द्र
-D. खग + इन्द्र
-सही उत्तर: D. खग + इन्द्र
-व्याख्या: अ + इ = ए होने से खगेन्द्र बनता है।
-
-प्रश्न 445. अमरेन्द्र का सही संधि-विच्छेद क्या है?
-A. अमर + इन्द्र
-B. अमर + न्द्र
-C. अमरे + न्द्र
-D. अम + रेन्द्र
-सही उत्तर: A. अमर + इन्द्र
-व्याख्या: गुण संधि में अ + इ = ए होता है।
-
-प्रश्न 446. योगेश्वर का सही संधि-विच्छेद क्या है?
-A. योग + श्वर
-B. योग + ईश्वर
-C. योगे + श्वर
-D. यो + गेश्वर
-सही उत्तर: B. योग + ईश्वर
-व्याख्या: अ + ई = ए होने से योगेश्वर बनता है।
-
-प्रश्न 447. राजेश्वर का सही संधि-विच्छेद क्या है?
-A. राज + श्वर
-B. राजे + श्वर
-C. राज + ईश्वर
-D. रा + जेश्वर
-सही उत्तर: C. राज + ईश्वर
-व्याख्या: अ + ई = ए होने से राजेश्वर बनता है।
-
-प्रश्न 448. नरेन्द्रः का सही संधि-विच्छेद क्या है?
-A. नर + न्द्रः
-B. नरे + न्द्रः
-C. न + रेन्द्रः
-D. नर + इन्द्रः
-सही उत्तर: D. नर + इन्द्रः
-व्याख्या: अ + इ = ए होने से नरेन्द्रः बनता है।
-
-प्रश्न 449. हितैषी का सही संधि-विच्छेद क्या है?
-A. हित + एषी
-B. हित + इषी
-C. हितै + षी
-D. हि + तैषी
-सही उत्तर: A. हित + एषी
-व्याख्या: अ + ए = ऐ होने से हितैषी बनता है।
-
-प्रश्न 450. जनैकता का सही संधि-विच्छेद क्या है?
-A. जन + कता
-B. जन + एकता
-C. जनै + कता
-D. ज + नैकता
-सही उत्तर: B. जन + एकता
-व्याख्या: वृद्धि संधि में अ + ए = ऐ होता है।
-
-प्रश्न 451. सदिच्छा का सही संधि-विच्छेद क्या है?
-A. सदि + च्छा
-B. सद + इच्छा
-C. सत् + इच्छा
-D. सत + इच्छा
-सही उत्तर: C. सत् + इच्छा
-व्याख्या: व्यंजन संधि में त् के स्थान पर द् होता है।
-
-प्रश्न 452. सद्विचार का सही संधि-विच्छेद क्या है?
-A. सद + विचार
-B. सत + विचार
-C. सद्वि + चार
-D. सत् + विचार
-सही उत्तर: D. सत् + विचार
-व्याख्या: त् के स्थान पर द् होने से सद्विचार बनता है।
-
-प्रश्न 453. सद्वचन का सही संधि-विच्छेद क्या है?
-A. सत् + वचन
-B. सद + वचन
-C. सत + वचन
-D. सद्व + चन
-सही उत्तर: A. सत् + वचन
-व्याख्या: त् का द् होने से सद्वचन बनता है।
-
-प्रश्न 454. सदाशय का सही संधि-विच्छेद क्या है?
-A. सत + आशय
-B. सत् + आशय
-C. सद + शय
-D. सदा + शय
-सही उत्तर: B. सत् + आशय
-व्याख्या: त् के स्थान पर द् होने से सदाशय बनता है।
-
-प्रश्न 455. सद्व्यवहार का सही संधि-विच्छेद क्या है?
-A. सद + व्यवहार
-B. सत + व्यवहार
-C. सत् + व्यवहार
-D. सद्व्य + वहार
-सही उत्तर: C. सत् + व्यवहार
-व्याख्या: जश्त्व संधि में त् का द् होता है।
-
-प्रश्न 456. सद्ग्रन्थ का सही संधि-विच्छेद क्या है?
-A. सद + ग्रन्थ
-B. सत + ग्रन्थ
-C. सद्ग + रन्थ
-D. सत् + ग्रन्थ
-सही उत्तर: D. सत् + ग्रन्थ
-व्याख्या: त् के स्थान पर द् होने से सद्ग्रन्थ बनता है।
-
-प्रश्न 457. उद्गार का सही संधि-विच्छेद क्या है?
-A. उत् + गार
-B. उद + गार
-C. उत + गार
-D. उ + द्गार
-सही उत्तर: A. उत् + गार
-व्याख्या: त् के स्थान पर द् होने से उद्गार बनता है।
-
-प्रश्न 458. उद्भेदन का सही संधि-विच्छेद क्या है?
-A. उद + भेदन
-B. उत् + भेदन
-C. उत + भेदन
-D. उ + द्भेदन
-सही उत्तर: B. उत् + भेदन
-व्याख्या: त् का द् होने से उद्भेदन बनता है।
-
-प्रश्न 459. उद्गीत का सही संधि-विच्छेद क्या है?
-A. उद + गीत
-B. उत + गीत
-C. उत् + गीत
-D. उ + द्गीत
-सही उत्तर: C. उत् + गीत
-व्याख्या: व्यंजन संधि में त् के स्थान पर द् होता है।
-
-प्रश्न 460. उद्बुद्ध का सही संधि-विच्छेद क्या है?
-A. उद + बुद्ध
-B. उत + बुद्ध
-C. उ + द्बुद्ध
-D. उत् + बुद्ध
-सही उत्तर: D. उत् + बुद्ध
-व्याख्या: त् का द् होने से उद्बुद्ध बनता है।
-
-प्रश्न 461. उद्यान का सही संधि-विच्छेद क्या है?
-A. उत् + यान
-B. उद + यान
-C. उत + यान
-D. उ + द्यान
-सही उत्तर: A. उत् + यान
-व्याख्या: य् के पहले त् का द् होने से उद्यान बनता है।
-
-प्रश्न 462. उद्यम का सही संधि-विच्छेद क्या है?
-A. उद + यम
-B. उत् + यम
-C. उत + यम
-D. उ + द्यम
-सही उत्तर: B. उत् + यम
-व्याख्या: त् के स्थान पर द् होने से उद्यम बनता है।
-
-प्रश्न 463. उद्वाह का सही संधि-विच्छेद क्या है?
-A. उद + वाह
-B. उत + वाह
-C. उत् + वाह
-D. उ + द्वाह
-सही उत्तर: C. उत् + वाह
-व्याख्या: व् के पहले त् का द् होता है।
-
-प्रश्न 464. उद्विग्न का सही संधि-विच्छेद क्या है?
-A. उद + विग्न
-B. उत + विग्न
-C. उ + द्विग्न
-D. उत् + विग्न
-सही उत्तर: D. उत् + विग्न
-व्याख्या: त् के स्थान पर द् होने से उद्विग्न बनता है।
-
-प्रश्न 465. तद्रूप का सही संधि-विच्छेद क्या है?
-A. तत् + रूप
-B. तद + रूप
-C. तत + रूप
-D. त + द्रूप
-सही उत्तर: A. तत् + रूप
-व्याख्या: र् के पहले त् का द् होता है।
-
-प्रश्न 466. तदनुसार का सही संधि-विच्छेद क्या है?
-A. तद + अनुसार
-B. तत् + अनुसार
-C. तत + अनुसार
-D. त + दनुसार
-सही उत्तर: B. तत् + अनुसार
-व्याख्या: अ स्वर के पहले त् का द् होता है।
-
-प्रश्न 467. तदर्थ का सही संधि-विच्छेद क्या है?
-A. तद + अर्थ
-B. तत + अर्थ
-C. तत् + अर्थ
-D. त + दर्थ
-सही उत्तर: C. तत् + अर्थ
-व्याख्या: त् के स्थान पर द् होने से तदर्थ बनता है।
-
-प्रश्न 468. तद्वत् का सही संधि-विच्छेद क्या है?
-A. तद + वत्
-B. तत + वत्
-C. त + द्वत्
-D. तत् + वत्
-सही उत्तर: D. तत् + वत्
-व्याख्या: व् के पहले त् का द् होता है।
-
-प्रश्न 469. तद्भव का सही संधि-विच्छेद क्या है?
-A. तत् + भव
-B. तद + भव
-C. तत + भव
-D. त + द्भव
-सही उत्तर: A. तत् + भव
-व्याख्या: भ् के पहले त् का द् होता है।
-
-प्रश्न 470. तज्जन्य का सही संधि-विच्छेद क्या है?
-A. तज् + न्य
-B. तत् + जन्य
-C. तत + जन्य
-D. त + ज्जन्य
-सही उत्तर: B. तत् + जन्य
-व्याख्या: त् + ज के मेल से ज्ज होता है।
-
-प्रश्न 471. तच्चित्रम् का सही संधि-विच्छेद क्या है?
-A. तच + चित्रम्
-B. तत + चित्रम्
-C. तत् + चित्रम्
-D. त + च्चित्रम्
-सही उत्तर: C. तत् + चित्रम्
-व्याख्या: त् + च = च्च होने से तच्चित्रम् बनता है।
-
-प्रश्न 472. तच्छब्दः का सही संधि-विच्छेद क्या है?
-A. तच् + शब्दः
-B. तत + शब्दः
-C. त + छब्दः
-D. तत् + शब्दः
-सही उत्तर: D. तत् + शब्दः
-व्याख्या: श्चुत्व तथा छत्व के परिणामस्वरूप तच्छब्दः बनता है।
-
-प्रश्न 473. उच्छिष्ट का सही संधि-विच्छेद क्या है?
-A. उत् + शिष्ट
-B. उत + शिष्ट
-C. उच् + इष्ट
-D. उ + च्छिष्ट
-सही उत्तर: A. उत् + शिष्ट
-व्याख्या: त् और श् के संयोग से यहाँ च्छ बनता है।
-
-प्रश्न 474. उच्छृङ्खल का सही संधि-विच्छेद क्या है?
-A. उत + शृङ्खल
-B. उत् + शृङ्खल
-C. उच् + ऋङ्खल
-D. उ + च्छृङ्खल
-सही उत्तर: B. उत् + शृङ्खल
-व्याख्या: व्यंजन संधि के कारण त् और श् का च्छ रूप बनता है।
-
-प्रश्न 475. सच्छास्त्र का सही संधि-विच्छेद क्या है?
-A. सच + शास्त्र
-B. सत + शास्त्र
-C. सत् + शास्त्र
-D. स + च्छास्त्र
-सही उत्तर: C. सत् + शास्त्र
-व्याख्या: त् और श् के संयोग से च्छ होता है।
-
-प्रश्न 476. सच्चेष्टा का सही संधि-विच्छेद क्या है?
-A. सच + चेष्टा
-B. सत + चेष्टा
-C. स + च्चेष्टा
-D. सत् + चेष्टा
-सही उत्तर: D. सत् + चेष्टा
-व्याख्या: त् + च = च्च होने से सच्चेष्टा बनती है।
-
-प्रश्न 477. सज्ज्ञान का सही संधि-विच्छेद क्या है?
-A. सत् + ज्ञान
-B. सत + ज्ञान
-C. सज + ज्ञान
-D. स + ज्ज्ञान
-सही उत्तर: A. सत् + ज्ञान
-व्याख्या: त् के स्थान पर ज् होने से सज्ज्ञान बनता है।
-
-प्रश्न 478. उन्नत का सही संधि-विच्छेद क्या है?
-A. उत + नत
-B. उत् + नत
-C. उन + नत
-D. उ + न्नत
-सही उत्तर: B. उत् + नत
-व्याख्या: नासिक्य वर्ण न् के पहले त् का न् होता है।
-
-प्रश्न 479. उन्मुख का सही संधि-विच्छेद क्या है?
-A. उत + मुख
-B. उन + मुख
-C. उत् + मुख
-D. उ + न्मुख
-सही उत्तर: C. उत् + मुख
-व्याख्या: म् के पहले त् का नासिक्य रूप न् होता है।
-
-प्रश्न 480. उन्माद का सही संधि-विच्छेद क्या है?
-A. उन + माद
-B. उत + माद
-C. उ + न्माद
-D. उत् + माद
-सही उत्तर: D. उत् + माद
-व्याख्या: त् के स्थान पर न् होने से उन्माद बनता है।
-
-प्रश्न 481. बहिर्गमन का सही संधि-विच्छेद क्या है?
-A. बहिः + गमन
-B. बहि + गमन
-C. बहिर + गमन
-D. बहि + र्गमन
-सही उत्तर: A. बहिः + गमन
-व्याख्या: ग् के पहले विसर्ग का र् होता है।
-
-प्रश्न 482. बहिर्मुख का सही संधि-विच्छेद क्या है?
-A. बहि + मुख
-B. बहिः + मुख
-C. बहिर + मुख
-D. बहि + र्मुख
-सही उत्तर: B. बहिः + मुख
-व्याख्या: म् के पहले विसर्ग का र् होता है।
-
-प्रश्न 483. बहिर्देश का सही संधि-विच्छेद क्या है?
-A. बहि + देश
-B. बहिर + देश
-C. बहिः + देश
-D. बहि + र्देश
-सही उत्तर: C. बहिः + देश
-व्याख्या: द् के पहले विसर्ग का र् होने से बहिर्देश बनता है।
-
-प्रश्न 484. बहिरङ्ग का सही संधि-विच्छेद क्या है?
-A. बहि + रङ्ग
-B. बहि + अङ्ग
-C. बहिर + अङ्ग
-D. बहिः + अङ्ग
-सही उत्तर: D. बहिः + अङ्ग
-व्याख्या: अ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 485. अन्तर्मनस् का सही संधि-विच्छेद क्या है?
-A. अन्तः + मनस्
-B. अन्त + मनस्
-C. अन्तर + मनस्
-D. अन्त + र्मनस्
-सही उत्तर: A. अन्तः + मनस्
-व्याख्या: म् के पहले विसर्ग का र् होता है।
-
-प्रश्न 486. अन्तर्मुख का सही संधि-विच्छेद क्या है?
-A. अन्त + मुख
-B. अन्तः + मुख
-C. अन्तर + मुख
-D. अन्त + र्मुख
-सही उत्तर: B. अन्तः + मुख
-व्याख्या: विसर्ग का र् होने से अन्तर्मुख बनता है।
-
-प्रश्न 487. अन्तर्दृष्टि का सही संधि-विच्छेद क्या है?
-A. अन्त + दृष्टि
-B. अन्तर + दृष्टि
-C. अन्तः + दृष्टि
-D. अन्त + र्दृष्टि
-सही उत्तर: C. अन्तः + दृष्टि
-व्याख्या: द् के पहले विसर्ग का र् होता है।
-
-प्रश्न 488. अन्तर्धान का सही संधि-विच्छेद क्या है?
-A. अन्त + धान
-B. अन्तर + धान
-C. अन्त + र्धान
-D. अन्तः + धान
-सही उत्तर: D. अन्तः + धान
-व्याख्या: ध् के पहले विसर्ग का र् होता है।
-
-प्रश्न 489. अन्तर्गत का सही संधि-विच्छेद क्या है?
-A. अन्तः + गत
-B. अन्त + गत
-C. अन्तर + गत
-D. अन्त + र्गत
-सही उत्तर: A. अन्तः + गत
-व्याख्या: ग् के पहले विसर्ग का र् होता है।
-
-प्रश्न 490. अन्तर्विरोध का सही संधि-विच्छेद क्या है?
-A. अन्त + विरोध
-B. अन्तः + विरोध
-C. अन्तर + विरोध
-D. अन्त + र्विरोध
-सही उत्तर: B. अन्तः + विरोध
-व्याख्या: व् के पहले विसर्ग का र् होता है।
-
-प्रश्न 491. पुनरागमन का सही संधि-विच्छेद क्या है?
-A. पुन + आगमन
-B. पुनर + आगमन
-C. पुनः + आगमन
-D. पुनः + गमन
-सही उत्तर: C. पुनः + आगमन
-व्याख्या: आ स्वर के पहले पुनः का विसर्ग र् में बदलता है।
-
-प्रश्न 492. पुनरुक्ति का सही संधि-विच्छेद क्या है?
-A. पुन + उक्ति
-B. पुनर + उक्ति
-C. पुनः + क्ति
-D. पुनः + उक्ति
-सही उत्तर: D. पुनः + उक्ति
-व्याख्या: उ स्वर के पहले विसर्ग का र् होता है।
-
-प्रश्न 493. पुनर्निर्माण का सही संधि-विच्छेद क्या है?
-A. पुनः + निर्माण
-B. पुन + निर्माण
-C. पुनर + निर्माण
-D. पुन + र्निर्माण
-सही उत्तर: A. पुनः + निर्माण
-व्याख्या: न् के पहले विसर्ग का र् होता है।
-
-प्रश्न 494. पुनर्जीवन का सही संधि-विच्छेद क्या है?
-A. पुन + जीवन
-B. पुनः + जीवन
-C. पुनर + जीवन
-D. पुन + र्जीवन
-सही उत्तर: B. पुनः + जीवन
-व्याख्या: ज् के पहले विसर्ग का र् होता है।
-
-प्रश्न 495. पुनर्विवाह का सही संधि-विच्छेद क्या है?
-A. पुन + विवाह
-B. पुनर + विवाह
-C. पुनः + विवाह
-D. पुन + र्विवाह
-सही उत्तर: C. पुनः + विवाह
-व्याख्या: व् के पहले विसर्ग का र् होता है।
-
-प्रश्न 496. शिरोभाग का सही संधि-विच्छेद क्या है?
-A. शिर + भाग
-B. शिरो + भाग
-C. शिरा + भाग
-D. शिरः + भाग
-सही उत्तर: D. शिरः + भाग
-व्याख्या: अः के बाद भ् आने पर अः का ओ होता है।
-
-प्रश्न 497. शिरोमणि का सही संधि-विच्छेद क्या है?
-A. शिरः + मणि
-B. शिर + मणि
-C. शिरो + मणि
-D. शिरा + मणि
-सही उत्तर: A. शिरः + मणि
-व्याख्या: अः के बाद म् आने पर ओ होता है।
-
-प्रश्न 498. मनोज का सही संधि-विच्छेद क्या है?
-A. मन + ज
-B. मनः + ज
-C. मनो + ज
-D. मना + ज
-सही उत्तर: B. मनः + ज
-व्याख्या: अः के बाद ज् आने पर ओ होता है।
-
-प्रश्न 499. मनोबलम् का सही संधि-विच्छेद क्या है?
-A. मन + बलम्
-B. मनो + बलम्
-C. मनः + बलम्
-D. मना + बलम्
-सही उत्तर: C. मनः + बलम्
-व्याख्या: अः के बाद ब् आने पर ओ होता है।
-
-प्रश्न 500. शिवोऽहम् का सही संधि-विच्छेद क्या है?
-A. शिव + अहम्
-B. शिवो + हम्
-C. शिवा + हम्
-D. शिवः + अहम्
-सही उत्तर: D. शिवः + अहम्
-व्याख्या: अः के बाद अ आने पर ओ तथा अवग्रह होता है।
-

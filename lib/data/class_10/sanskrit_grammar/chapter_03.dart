@@ -1,3 +1,5 @@
+import '../../../screens/practice/mcq_practice_page.dart';
+
 class Class10SanskritGrammarCh03 {
   static const String title = 'उपसर्ग, प्रत्यय और अव्यय';
 
@@ -8,4005 +10,3507 @@ class Class10SanskritGrammarCh03 {
     'स्त्री प्रत्यय',
     'अव्यय',
   ];
+
+  static const questions = <MCQQuestion>[
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-001",
+      question: "संस्कृत व्याकरण में उपसर्गों की संख्या कितनी है?",
+      options: ["18", "20", "22", "25"],
+      correctIndex: 2,
+      explanation: "संस्कृत व्याकरण में कुल 22 उपसर्ग होते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-002",
+      question: "उपसर्ग का प्रयोग धातु के किस भाग में होता है?",
+      options: ["पहले", "बाद में", "मध्य में", "अंत में"],
+      correctIndex: 0,
+      explanation: "उपसर्ग धातु के पहले जुड़कर उसके अर्थ में परिवर्तन करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-003",
+      question: "'प्रहारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परा", "प्रति", "परि", "प्र"],
+      correctIndex: 3,
+      explanation: "प्रहारः शब्द में 'प्र' उपसर्ग है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-004",
+      question: "'पराजयः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परि", "परा", "प्रति", "प्र"],
+      correctIndex: 1,
+      explanation: "परा + जयः = पराजयः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-005",
+      question: "'अपमानः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अनु", "अव", "अप", "अभि"],
+      correctIndex: 2,
+      explanation: "अप + मानः = अपमानः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-006",
+      question: "'अनुकरणम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अनु", "अप", "अव", "अधि"],
+      correctIndex: 0,
+      explanation: "अनु + करणम् = अनुकरणम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-007",
+      question: "'अवगुणः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अनु", "अप", "अव"],
+      correctIndex: 3,
+      explanation: "अव + गुणः = अवगुणः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-008",
+      question: "'निगमनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निर्", "नि", "निस्", "अनु"],
+      correctIndex: 1,
+      explanation: "नि + गमनम् = निगमनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-009",
+      question: "'निर्दोषः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["नि", "दुर्", "निर्", "सु"],
+      correctIndex: 2,
+      explanation: "निर् + दोषः = निर्दोषः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-010",
+      question: "'निष्कपटः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निस्", "नि", "सु", "दुर्"],
+      correctIndex: 0,
+      explanation: "निस् + कपटः = निष्कपटः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-011",
+      question: "'दुर्गुणः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सु", "नि", "निर्", "दुर्"],
+      correctIndex: 3,
+      explanation: "दुर् + गुणः = दुर्गुणः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-012",
+      question: "'दुष्कर्म' शब्द में कौन-सा उपसर्ग है?",
+      options: ["दुर्", "दुस्", "निर्", "सु"],
+      correctIndex: 1,
+      explanation: "दुस् + कर्म = दुष्कर्म।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-013",
+      question: "'सुगन्धः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सम्", "सह", "सु", "अनु"],
+      correctIndex: 2,
+      explanation: "सु + गन्धः = सुगन्धः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-014",
+      question: "'उत्थानम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उद्", "उप", "अनु", "अव"],
+      correctIndex: 0,
+      explanation: "उद् + स्थानम् = उत्थानम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-015",
+      question: "'अभिमानः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अधि", "अति", "अनु", "अभि"],
+      correctIndex: 3,
+      explanation: "अभि + मानः = अभिमानः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-016",
+      question: "'अधिकारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अधि", "अति", "अपि"],
+      correctIndex: 1,
+      explanation: "अधि + कारः = अधिकारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-017",
+      question: "'अतिवृष्टिः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अधि", "अति", "अनु"],
+      correctIndex: 2,
+      explanation: "अति + वृष्टिः = अतिवृष्टिः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-018",
+      question: "'प्रतिकारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["प्रति", "परि", "परा", "प्र"],
+      correctIndex: 0,
+      explanation: "प्रति + कारः = प्रतिकारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-019",
+      question: "'परिक्रमा' शब्द में कौन-सा उपसर्ग है?",
+      options: ["प्रति", "प्र", "परा", "परि"],
+      correctIndex: 3,
+      explanation: "परि + क्रमा = परिक्रमा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-020",
+      question: "'उपकारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उद्", "उप", "अप", "अव"],
+      correctIndex: 1,
+      explanation: "उप + कारः = उपकारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-021",
+      question: "'आगमनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अनु", "अभि", "आ", "अव"],
+      correctIndex: 2,
+      explanation: "आ + गमनम् = आगमनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-022",
+      question: "'वियोगः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["वि", "नि", "सु", "प्रति"],
+      correctIndex: 0,
+      explanation: "वि + योगः = वियोगः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-023",
+      question: "'संगमः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सु", "अनु", "नि", "सम्"],
+      correctIndex: 3,
+      explanation: "सम् + गमः = संगमः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-024",
+      question: "'अपिधानम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अपि", "अधि", "अति"],
+      correctIndex: 1,
+      explanation: "अपि + धानम् = अपिधानम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-025",
+      question: "'प्रगमनम्' शब्द का सही उपसर्ग-विभाजन क्या है?",
+      options: ["परा + गमनम्", "परि + गमनम्", "प्र + गमनम्", "प्रति + गमनम्"],
+      correctIndex: 2,
+      explanation: "प्रगमनम् में 'प्र' उपसर्ग है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-026",
+      question: "'प्रवेशः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["प्र", "प्रति", "परि", "परा"],
+      correctIndex: 0,
+      explanation: "प्र + वेशः = प्रवेशः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-027",
+      question: "'पराभवः' शब्द का सही उपसर्ग-विभाजन क्या है?",
+      options: ["परि + भवः", "प्रति + भवः", "प्र + भवः", "परा + भवः"],
+      correctIndex: 3,
+      explanation: "पराभवः का अर्थ पराजय है और इसमें 'परा' उपसर्ग है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-028",
+      question: "'अपहरणम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अव", "अप", "अनु", "अभि"],
+      correctIndex: 1,
+      explanation: "अप + हरणम् = अपहरणम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-029",
+      question: "'अनुगमनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अव", "अप", "अनु", "अति"],
+      correctIndex: 2,
+      explanation: "अनु + गमनम् = अनुगमनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-030",
+      question: "'अवरोधः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अव", "अप", "आ", "अभि"],
+      correctIndex: 0,
+      explanation: "अव + रोधः = अवरोधः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-031",
+      question: "'निवासः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निस्", "निर्", "वि", "नि"],
+      correctIndex: 3,
+      explanation: "नि + वासः = निवासः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-032",
+      question: "'निर्भयः' शब्द का सही उपसर्ग-विभाजन क्या है?",
+      options: ["नि + भयः", "निर् + भयः", "दुर् + भयः", "सु + भयः"],
+      correctIndex: 1,
+      explanation: "निर्भयः का अर्थ भय से रहित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-033",
+      question: "'निष्फलः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["नि", "निर्", "निस्", "सु"],
+      correctIndex: 2,
+      explanation: "निस् + फलः = निष्फलः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-034",
+      question: "'दुर्जनः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["दुर्", "निर्", "सु", "नि"],
+      correctIndex: 0,
+      explanation: "दुर् + जनः = दुर्जनः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-035",
+      question: "'दुश्चरित्रम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सु", "निर्", "वि", "दुस्"],
+      correctIndex: 3,
+      explanation: "दुस् + चरित्रम् = दुश्चरित्रम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-036",
+      question: "'सुपुत्रः' शब्द का सही उपसर्ग-विभाजन क्या है?",
+      options: ["सम् + पुत्रः", "सु + पुत्रः", "अनु + पुत्रः", "उप + पुत्रः"],
+      correctIndex: 1,
+      explanation: "सुपुत्रः का अर्थ अच्छा पुत्र है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-037",
+      question: "'उद्गमः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उप", "अव", "उद्", "अनु"],
+      correctIndex: 2,
+      explanation: "उद् + गमः = उद्गमः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-038",
+      question: "'अभिनयः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अधि", "अति", "अपि"],
+      correctIndex: 0,
+      explanation: "अभि + नयः = अभिनयः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-039",
+      question: "'अधिवासः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अति", "अनु", "अधि"],
+      correctIndex: 3,
+      explanation: "अधि + वासः = अधिवासः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-040",
+      question: "'अतिक्रमणम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अधि", "अति", "अभि", "अनु"],
+      correctIndex: 1,
+      explanation: "अति + क्रमणम् = अतिक्रमणम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-041",
+      question: "'प्रतिदिनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परि", "परा", "प्रति", "प्र"],
+      correctIndex: 2,
+      explanation: "प्रति + दिनम् = प्रतिदिनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-042",
+      question: "'परिवर्तनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परि", "प्रति", "परा", "प्र"],
+      correctIndex: 0,
+      explanation: "परि + वर्तनम् = परिवर्तनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-043",
+      question: "'उपदेशः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उद्", "अप", "अव", "उप"],
+      correctIndex: 3,
+      explanation: "उप + देशः = उपदेशः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-044",
+      question: "'आहारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अव", "आ", "अनु", "अप"],
+      correctIndex: 1,
+      explanation: "आ + हारः = आहारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-045",
+      question: "'विनाशः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["नि", "निर्", "वि", "सु"],
+      correctIndex: 2,
+      explanation: "वि + नाशः = विनाशः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-046",
+      question: "'संयोगः' शब्द का सही उपसर्ग-विभाजन क्या है?",
+      options: ["सम् + योगः", "सु + योगः", "वि + योगः", "अनु + योगः"],
+      correctIndex: 0,
+      explanation: "सम् उपसर्ग के जुड़ने से संयोगः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-047",
+      question: "'प्रकाशः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परि", "प्रति", "परा", "प्र"],
+      correctIndex: 3,
+      explanation: "प्र + काशः = प्रकाशः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-048",
+      question: "'पराक्रमः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["परि", "परा", "प्रति", "प्र"],
+      correctIndex: 1,
+      explanation: "परा + क्रमः = पराक्रमः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-049",
+      question: "'अपकारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उप", "अनु", "अप", "अव"],
+      correctIndex: 2,
+      explanation: "अप + कारः = अपकारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-050",
+      question: "'अनुशासनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अनु", "अव", "अप", "अभि"],
+      correctIndex: 0,
+      explanation: "अनु + शासनम् = अनुशासनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-051",
+      question: "'अवतारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["आ", "अनु", "अप", "अव"],
+      correctIndex: 3,
+      explanation: "अव + तारः = अवतारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-052",
+      question: "'निबन्धः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निर्", "नि", "निस्", "वि"],
+      correctIndex: 1,
+      explanation: "नि + बन्धः = निबन्धः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-053",
+      question: "'निर्गमनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["नि", "वि", "निर्", "सु"],
+      correctIndex: 2,
+      explanation: "निर् + गमनम् = निर्गमनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-054",
+      question: "'निश्चलः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निस्", "नि", "निर्", "वि"],
+      correctIndex: 0,
+      explanation: "निस् + चलः = निश्चलः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-055",
+      question: "'दुर्बलः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["निर्", "नि", "सु", "दुर्"],
+      correctIndex: 3,
+      explanation: "दुर् + बलः = दुर्बलः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-056",
+      question: "'दुष्प्रापः' शब्द में आरम्भिक उपसर्ग कौन-सा है?",
+      options: ["निर्", "दुस्", "सु", "प्रति"],
+      correctIndex: 1,
+      explanation: "दुस् + प्रापः = दुष्प्रापः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-057",
+      question: "'सुलभः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सम्", "उप", "सु", "वि"],
+      correctIndex: 2,
+      explanation: "सु + लभः = सुलभः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-058",
+      question: "'उद्धारः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उद्", "उप", "अनु", "अव"],
+      correctIndex: 0,
+      explanation: "उद् + हारः = उद्धारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-059",
+      question: "'अभिवादनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अधि", "अति", "अपि", "अभि"],
+      correctIndex: 3,
+      explanation: "अभि + वादनम् = अभिवादनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-060",
+      question: "'अध्ययनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अभि", "अधि", "अति", "अनु"],
+      correctIndex: 1,
+      explanation: "अधि + अयनम् = अध्ययनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-061",
+      question: "'अत्याचारः' शब्द में आरम्भिक उपसर्ग कौन-सा है?",
+      options: ["अधि", "अभि", "अति", "अनु"],
+      correctIndex: 2,
+      explanation: "अति + आचारः = अत्याचारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-062",
+      question: "'प्रतियोगिता' शब्द में कौन-सा उपसर्ग है?",
+      options: ["प्रति", "परि", "परा", "प्र"],
+      correctIndex: 0,
+      explanation: "प्रति + योगिता = प्रतियोगिता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-063",
+      question: "'परिभ्रमणम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["प्रति", "प्र", "परा", "परि"],
+      correctIndex: 3,
+      explanation: "परि + भ्रमणम् = परिभ्रमणम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-064",
+      question: "'उपवनम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["उद्", "उप", "अप", "अव"],
+      correctIndex: 1,
+      explanation: "उप + वनम् = उपवनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-065",
+      question: "'आकर्षणम्' शब्द में कौन-सा उपसर्ग है?",
+      options: ["अप", "अव", "आ", "अनु"],
+      correctIndex: 2,
+      explanation: "आ + कर्षणम् = आकर्षणम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-066",
+      question: "'विभागः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["वि", "नि", "सु", "सम्"],
+      correctIndex: 0,
+      explanation: "वि + भागः = विभागः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-067",
+      question: "'सम्पत्तिः' शब्द में कौन-सा उपसर्ग है?",
+      options: ["सु", "नि", "वि", "सम्"],
+      correctIndex: 3,
+      explanation: "सम् + पत्तिः = सम्पत्तिः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-068",
+      question: "निम्नलिखित में से कौन-सा उपसर्ग है?",
+      options: ["क्त्वा", "प्र", "तुमुन्", "ल्यप्"],
+      correctIndex: 1,
+      explanation: "'प्र' उपसर्ग है, जबकि अन्य विकल्प कृत् प्रत्यय हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-069",
+      question: "निम्नलिखित में से कौन-सा उपसर्ग नहीं है?",
+      options: ["अनु", "प्रति", "क्त्वा", "परि"],
+      correctIndex: 2,
+      explanation: "क्त्वा कृत् प्रत्यय है, उपसर्ग नहीं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-070",
+      question: "'सु' उपसर्ग सामान्यतः किस अर्थ का बोध कराता है?",
+      options: ["अच्छा", "बुरा", "विपरीत", "रहित"],
+      correctIndex: 0,
+      explanation: "सु उपसर्ग श्रेष्ठता या अच्छाई का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-071",
+      question: "'दुर्' उपसर्ग सामान्यतः किस अर्थ का बोध कराता है?",
+      options: ["अच्छा", "समीप", "साथ", "बुरा या कठिन"],
+      correctIndex: 3,
+      explanation: "दुर् उपसर्ग बुराई या कठिनाई का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-072",
+      question: "'अति' उपसर्ग सामान्यतः किस अर्थ में प्रयुक्त होता है?",
+      options: ["कमी", "अधिकता", "निकटता", "अभाव"],
+      correctIndex: 1,
+      explanation: "अति उपसर्ग सीमा से अधिक होने का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-073",
+      question: "'उप' उपसर्ग किस अर्थ का बोध करा सकता है?",
+      options: ["विरोध", "अभाव", "समीपता", "अधिकता"],
+      correctIndex: 2,
+      explanation: "उप उपसर्ग निकटता का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-074",
+      question: "'अनु' उपसर्ग सामान्यतः किस अर्थ में प्रयुक्त होता है?",
+      options: ["पीछे या अनुसरण", "विरोध", "अधिकता", "अभाव"],
+      correctIndex: 0,
+      explanation: "अनु उपसर्ग पीछे चलने या अनुसरण का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-075",
+      question: "'परि' उपसर्ग किस अर्थ का बोध करा सकता है?",
+      options: ["नीचे", "पीछे", "अभाव", "चारों ओर"],
+      correctIndex: 3,
+      explanation: "परिक्रमा जैसे शब्दों में परि चारों ओर का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-076",
+      question: "'सम्' उपसर्ग सामान्यतः किस अर्थ का बोध करा सकता है?",
+      options: ["अलगाव", "साथ या एकत्र", "विरोध", "अभाव"],
+      correctIndex: 1,
+      explanation: "सम् उपसर्ग मिलन या एकत्र होने का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-077",
+      question: "'वि' उपसर्ग किस अर्थ का बोध करा सकता है?",
+      options: ["समीपता", "मिलन", "पृथकता", "अच्छाई"],
+      correctIndex: 2,
+      explanation: "वियोग जैसे शब्दों में वि अलगाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-078",
+      question: "'निर्' उपसर्ग किस अर्थ का बोध करा सकता है?",
+      options: ["रहित", "अधिक", "समीप", "साथ"],
+      correctIndex: 0,
+      explanation: "निर्दोष और निर्भय जैसे शब्दों में निर् अभाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-079",
+      question: "'सु + गमः' से कौन-सा शब्द बनेगा?",
+      options: ["दुर्गमः", "आगमः", "निर्गमः", "सुगमः"],
+      correctIndex: 3,
+      explanation: "सुगमः का अर्थ आसानी से पहुँचने योग्य है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-080",
+      question: "'दुर् + गमः' से कौन-सा शब्द बनेगा?",
+      options: ["सुगमः", "दुर्गमः", "आगमः", "संगमः"],
+      correctIndex: 1,
+      explanation: "दुर्गमः का अर्थ कठिनाई से पहुँचने योग्य है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-081",
+      question: "'प्र + गति:' से कौन-सा शब्द बनेगा?",
+      options: ["परागतिः", "प्रतिगतिः", "प्रगतिः", "अवगतिः"],
+      correctIndex: 2,
+      explanation: "प्र + गतिः = प्रगतिः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-082",
+      question: "'उप + स्थितिः' से कौन-सा शब्द बनेगा?",
+      options: ["उपस्थितिः", "प्रस्थितिः", "अवस्थितिः", "संस्थितिः"],
+      correctIndex: 0,
+      explanation: "उप उपसर्ग के जुड़ने से उपस्थितिः शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-083",
+      question: "'वि + चारः' से कौन-सा शब्द बनेगा?",
+      options: ["प्रचारः", "आचारः", "संचारः", "विचारः"],
+      correctIndex: 3,
+      explanation: "वि + चारः = विचारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-084",
+      question: "'सम् + चारः' से कौन-सा शब्द बनेगा?",
+      options: ["विचारः", "संचारः", "प्रचारः", "आचारः"],
+      correctIndex: 1,
+      explanation: "सम् उपसर्ग के जुड़ने से संचारः शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-085",
+      question: "'प्र + चारः' से कौन-सा शब्द बनेगा?",
+      options: ["विचारः", "आचारः", "प्रचारः", "संचारः"],
+      correctIndex: 2,
+      explanation: "प्र + चारः = प्रचारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-086",
+      question: "'आ + चारः' से कौन-सा शब्द बनेगा?",
+      options: ["आचारः", "विचारः", "प्रचारः", "संचारः"],
+      correctIndex: 0,
+      explanation: "आ + चारः = आचारः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-087",
+      question: "'उद् + घाटनम्' से कौन-सा शब्द बनेगा?",
+      options: ["उपघाटनम्", "प्रघाटनम्", "अवघाटनम्", "उद्घाटनम्"],
+      correctIndex: 3,
+      explanation: "उद् उपसर्ग के जुड़ने से उद्घाटनम् शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-088",
+      question: "'अभि + नन्दनम्' से कौन-सा शब्द बनेगा?",
+      options: ["अनुनन्दनम्", "अभिनन्दनम्", "अधिनन्दनम्", "उपनन्दनम्"],
+      correctIndex: 1,
+      explanation: "अभि + नन्दनम् = अभिनन्दनम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-089",
+      question: "'अधि + ईशः' से कौन-सा शब्द बनेगा?",
+      options: ["अभीशः", "अतीशः", "अधीशः", "उपेशः"],
+      correctIndex: 2,
+      explanation: "अधि और ईशः के संयोग से अधीशः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-090",
+      question: "'अति + अन्तम्' से कौन-सा शब्द बनेगा?",
+      options: ["अत्यन्तम्", "अध्यान्तम्", "अभ्यन्तम्", "पर्यन्तम्"],
+      correctIndex: 0,
+      explanation: "अति + अन्तम् में यण् सन्धि से अत्यन्तम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-091",
+      question: "'प्रति + उत्तरम्' से कौन-सा शब्द बनेगा?",
+      options: ["परोत्तरम्", "प्रउत्तरम्", "परित्तरम्", "प्रत्युत्तरम्"],
+      correctIndex: 3,
+      explanation: "प्रति + उत्तरम् में यण् सन्धि से प्रत्युत्तरम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-092",
+      question: "'परि + ईक्षा' से कौन-सा शब्द बनेगा?",
+      options: ["प्रतीक्षा", "परीक्षा", "समीक्षा", "उपेक्षा"],
+      correctIndex: 1,
+      explanation: "परि + ईक्षा = परीक्षा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-093",
+      question: "'उप + आसना' से कौन-सा शब्द बनेगा?",
+      options: ["अपासना", "अवासना", "उपासना", "अनुसना"],
+      correctIndex: 2,
+      explanation: "उप + आसना में दीर्घ सन्धि से उपासना बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-094",
+      question: "'आ + गच्छति' से कौन-सा शब्द बनेगा?",
+      options: ["आगच्छति", "अनुगच्छति", "निर्गच्छति", "उपगच्छति"],
+      correctIndex: 0,
+      explanation: "आ उपसर्ग गच्छति के पहले जुड़कर आने का अर्थ देता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-095",
+      question: "निम्नलिखित में से किस शब्द में 'प्रति' उपसर्ग है?",
+      options: ["परिभाषा", "पराजयः", "प्रहारः", "प्रतिज्ञा"],
+      correctIndex: 3,
+      explanation: "प्रति + ज्ञा = प्रतिज्ञा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-096",
+      question: "निम्नलिखित में से किस शब्द में 'वि' उपसर्ग है?",
+      options: ["निवेदनम्", "विशेषः", "उपदेशः", "प्रवेशः"],
+      correctIndex: 1,
+      explanation: "वि + शेषः = विशेषः।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-097",
+      question: "निम्नलिखित में से कौन-सा उपसर्ग और शब्द का युग्म सही है?",
+      options: ["प्र — पराजयः", "अनु — अपमानः", "उप — उपकारः", "वि — निवासः"],
+      correctIndex: 2,
+      explanation: "उपकारः शब्द में उप उपसर्ग है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-098",
+      question: "निम्नलिखित में से कौन-सा उपसर्ग-विभाजन गलत है?",
+      options: ["परि + जयः = पराजयः", "सु + गुणः = सुगुणः", "वि + योगः = वियोगः", "उप + कारः = उपकारः"],
+      correctIndex: 0,
+      explanation: "पराजयः का सही विभाजन परा + जयः है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-099",
+      question: "पाणिनि के अनुसार उपसर्ग की संज्ञा किस सूत्र से होती है?",
+      options: ["सुप्तिङन्तं पदम्", "हलन्त्यम्", "आदिरन्त्येन सहेता", "उपसर्गाः क्रियायोगे"],
+      correctIndex: 3,
+      explanation: "क्रिया के साथ प्रयुक्त प्रादि शब्दों की उपसर्ग संज्ञा होती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-100",
+      question: "संस्कृत के 22 उपसर्गों का सही समूह कौन-सा है?",
+      options: ["प्र, परा, अप, अनु, अव, नि, निर्, निस्, दुर्, दुस्, वि, आ, सु, उद्, अभि, प्रति, परि, उप, अधि, अति, अपि, सम्", "प्र, परा, अनु, क्त्वा, ल्यप्, तुमुन्", "सु, वि, क्त, शतृ, शानच्", "प्र, अनु, टाप्, ङीप्, तल्"],
+      correctIndex: 0,
+      explanation: "विकल्प A में संस्कृत व्याकरण के सभी 22 उपसर्ग दिए गए हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-101",
+      question: "धातु के अंत में लगने वाले प्रत्यय को क्या कहते हैं?",
+      options: ["तद्धित प्रत्यय", "कृत् प्रत्यय", "स्त्री प्रत्यय", "उपसर्ग"],
+      correctIndex: 1,
+      explanation: "धातु के बाद लगने वाले कृत् प्रत्यय से कृदन्त शब्द बनते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-102",
+      question: "कृत् प्रत्यय से बने शब्द क्या कहलाते हैं?",
+      options: ["कृदन्त", "तद्धितान्त", "उपसर्ग", "समास"],
+      correctIndex: 0,
+      explanation: "धातु और कृत् प्रत्यय के योग से बने शब्द कृदन्त कहलाते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-103",
+      question: "निम्नलिखित में से कौन-सा कृत् प्रत्यय है?",
+      options: ["टाप्", "ङीप्", "क्त्वा", "मतुप्"],
+      correctIndex: 2,
+      explanation: "क्त्वा धातु के साथ प्रयुक्त होने वाला कृत् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-104",
+      question: "'क्त्वा' प्रत्यय का सामान्य अर्थ क्या होता है?",
+      options: ["करने वाला", "करने योग्य", "करने के लिए", "करके"],
+      correctIndex: 3,
+      explanation: "क्त्वा प्रत्यय पहले पूर्ण हुई क्रिया का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-105",
+      question: "'गत्वा' शब्द में कौन-सा प्रत्यय है?",
+      options: ["ल्यप्", "क्त्वा", "तुमुन्", "क्त"],
+      correctIndex: 1,
+      explanation: "गम् + क्त्वा = गत्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-106",
+      question: "'पठ् + क्त्वा' से कौन-सा शब्द बनेगा?",
+      options: ["पठित्वा", "पठितुम्", "पठितः", "पठन्"],
+      correctIndex: 0,
+      explanation: "पठ् धातु में क्त्वा प्रत्यय लगाने से पठित्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-107",
+      question: "'लिखित्वा' शब्द में मूल धातु कौन-सी है?",
+      options: ["पठ्", "दृश्", "लिख्", "गम्"],
+      correctIndex: 2,
+      explanation: "लिख् + क्त्वा = लिखित्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-108",
+      question: "'कृ + क्त्वा' का सही रूप क्या है?",
+      options: ["कर्तुम्", "कृतः", "करणम्", "कृत्वा"],
+      correctIndex: 3,
+      explanation: "कृ धातु में क्त्वा प्रत्यय लगाने से कृत्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-109",
+      question: "'दृष्ट्वा' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त", "क्त्वा", "ल्यप्", "शतृ"],
+      correctIndex: 1,
+      explanation: "दृश् + क्त्वा = दृष्ट्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-110",
+      question: "'भुज् + क्त्वा' से कौन-सा शब्द बनेगा?",
+      options: ["भुक्त्वा", "भोक्तुम्", "भुक्तः", "भोजनम्"],
+      correctIndex: 0,
+      explanation: "भुज् धातु में क्त्वा प्रत्यय लगाने से भुक्त्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-111",
+      question: "'पीत्वा' शब्द की मूल धातु क्या है?",
+      options: ["पत्", "पठ्", "पा", "पच्"],
+      correctIndex: 2,
+      explanation: "पा + क्त्वा = पीत्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-112",
+      question: "'श्रु + क्त्वा' का सही रूप क्या है?",
+      options: ["श्रोतुम्", "श्रुतः", "श्रवणम्", "श्रुत्वा"],
+      correctIndex: 3,
+      explanation: "श्रु धातु में क्त्वा प्रत्यय लगाने से श्रुत्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-113",
+      question: "'हसित्वा' शब्द का अर्थ क्या है?",
+      options: ["हँसने के लिए", "हँसकर", "हँसने वाला", "हँसने योग्य"],
+      correctIndex: 1,
+      explanation: "हस् + क्त्वा = हसित्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-114",
+      question: "'दा + क्त्वा' से कौन-सा शब्द बनेगा?",
+      options: ["दत्त्वा", "दातुम्", "दत्तः", "दानम्"],
+      correctIndex: 0,
+      explanation: "दा धातु में क्त्वा प्रत्यय लगाने से दत्त्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-115",
+      question: "'नीत्वा' शब्द में मूल धातु कौन-सी है?",
+      options: ["नृत्", "नम्", "नी", "नश्"],
+      correctIndex: 2,
+      explanation: "नी + क्त्वा = नीत्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-116",
+      question: "'स्ना + क्त्वा' का सही रूप क्या है?",
+      options: ["स्नातुम्", "स्नातः", "स्नानम्", "स्नात्वा"],
+      correctIndex: 3,
+      explanation: "स्ना धातु में क्त्वा प्रत्यय लगाने से स्नात्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-117",
+      question: "'स्थित्वा' शब्द की मूल धातु कौन-सी है?",
+      options: ["स्मृ", "स्था", "सद्", "अस्"],
+      correctIndex: 1,
+      explanation: "स्था + क्त्वा = स्थित्वा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-118",
+      question: "'ज्ञा + क्त्वा' से कौन-सा शब्द बनेगा?",
+      options: ["ज्ञात्वा", "ज्ञातुम्", "ज्ञातः", "ज्ञानम्"],
+      correctIndex: 0,
+      explanation: "ज्ञा धातु में क्त्वा प्रत्यय लगाने से ज्ञात्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-119",
+      question: "'स्मृत्वा' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["स्मृ + क्त", "स्मृ + तुमुन्", "स्मृ + क्त्वा", "स्मृ + ल्यप्"],
+      correctIndex: 2,
+      explanation: "स्मृत्वा का अर्थ स्मरण करके है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-120",
+      question: "'त्यज् + क्त्वा' का सही रूप क्या है?",
+      options: ["त्यक्तः", "त्यक्तुम्", "त्यागः", "त्यक्त्वा"],
+      correctIndex: 3,
+      explanation: "त्यज् धातु में क्त्वा प्रत्यय लगाने से त्यक्त्वा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-121",
+      question: "उपसर्गयुक्त धातु में सामान्यतः क्त्वा के स्थान पर कौन-सा प्रत्यय होता है?",
+      options: ["तुमुन्", "ल्यप्", "क्तवतु", "शतृ"],
+      correctIndex: 1,
+      explanation: "उपसर्गयुक्त धातु में पूर्वकालिक क्रिया के लिए सामान्यतः ल्यप् का प्रयोग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-122",
+      question: "'आगत्य' शब्द में कौन-सा प्रत्यय है?",
+      options: ["ल्यप्", "क्त्वा", "क्त", "तुमुन्"],
+      correctIndex: 0,
+      explanation: "आ + गम् + ल्यप् = आगत्य।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-123",
+      question: "'प्र + नम् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["प्रणामः", "प्रणन्तुम्", "प्रणम्य", "प्रणतः"],
+      correctIndex: 2,
+      explanation: "प्र उपसर्ग और नम् धातु में ल्यप् प्रत्यय से प्रणम्य बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-124",
+      question: "'उपविश्य' शब्द का सही विभाजन क्या है?",
+      options: ["उप + विश् + क्त्वा", "उप + विश् + क्त", "उप + विश् + तुमुन्", "उप + विश् + ल्यप्"],
+      correctIndex: 3,
+      explanation: "उपविश्य का अर्थ बैठकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-125",
+      question: "'वि + लोक् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["विलोकितः", "विलोक्य", "विलोकितुम्", "विलोकनम्"],
+      correctIndex: 1,
+      explanation: "विलोक्य का अर्थ देखकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-126",
+      question: "'प्रविश्य' शब्द की मूल धातु क्या है?",
+      options: ["विश्", "वस्", "वद्", "वृ"],
+      correctIndex: 0,
+      explanation: "प्र + विश् + ल्यप् = प्रविश्य।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-127",
+      question: "'आ + दा + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["आदानम्", "आदातुम्", "आदाय", "आदत्तः"],
+      correctIndex: 2,
+      explanation: "आदाय का अर्थ लेकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-128",
+      question: "'विहाय' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त", "क्त्वा", "तुमुन्", "ल्यप्"],
+      correctIndex: 3,
+      explanation: "वि + हा + ल्यप् = विहाय।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-129",
+      question: "'सम् + गम् + ल्यप्' का सही रूप क्या है?",
+      options: ["संगमः", "संगत्य", "संगतः", "संगन्तुम्"],
+      correctIndex: 1,
+      explanation: "संगत्य का अर्थ मिलकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-130",
+      question: "'प्रहृत्य' शब्द का सही विभाजन क्या है?",
+      options: ["प्र + हृ + ल्यप्", "प्र + हृ + क्त्वा", "प्र + हृ + तुमुन्", "प्र + हृ + क्त"],
+      correctIndex: 0,
+      explanation: "प्रहृत्य शब्द में ल्यप् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-131",
+      question: "'अनु + गम् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["अनुगमनम्", "अनुगतः", "अनुगत्य", "अनुगन्तुम्"],
+      correctIndex: 2,
+      explanation: "अनुगत्य का अर्थ पीछे जाकर या अनुसरण करके है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-132",
+      question: "'उत्थाय' शब्द की मूल धातु कौन-सी है?",
+      options: ["गम्", "कृ", "भू", "स्था"],
+      correctIndex: 3,
+      explanation: "उद् + स्था + ल्यप् = उत्थाय।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-133",
+      question: "'प्र + क्षाल् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["प्रक्षालनम्", "प्रक्षाल्य", "प्रक्षालितः", "प्रक्षालितुम्"],
+      correctIndex: 1,
+      explanation: "प्रक्षाल्य का अर्थ धोकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-134",
+      question: "'अवलोक्य' शब्द में कौन-सा प्रत्यय है?",
+      options: ["ल्यप्", "क्त्वा", "क्त", "शतृ"],
+      correctIndex: 0,
+      explanation: "अव + लोक् + ल्यप् = अवलोक्य।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-135",
+      question: "'आ + नी + ल्यप्' का सही रूप क्या है?",
+      options: ["आनयनम्", "आनेतुम्", "आनीय", "आनीतः"],
+      correctIndex: 2,
+      explanation: "आनीय का अर्थ लाकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-136",
+      question: "'परित्यज्य' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "क्त", "तुमुन्", "ल्यप्"],
+      correctIndex: 3,
+      explanation: "परि + त्यज् + ल्यप् = परित्यज्य।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-137",
+      question: "'वि + चिन्त् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["विचिन्तितः", "विचिन्त्य", "विचिन्तनम्", "विचिन्तितुम्"],
+      correctIndex: 1,
+      explanation: "विचिन्त्य का अर्थ विचार करके है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-138",
+      question: "'निपत्य' शब्द का सही विभाजन क्या है?",
+      options: ["नि + पत् + ल्यप्", "नि + पत् + क्त्वा", "नि + पत् + क्त", "नि + पत् + तुमुन्"],
+      correctIndex: 0,
+      explanation: "निपत्य का अर्थ गिरकर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-139",
+      question: "'प्र + आप् + ल्यप्' से कौन-सा शब्द बनेगा?",
+      options: ["प्राप्तः", "प्राप्तुम्", "प्राप्य", "प्राप्तिः"],
+      correctIndex: 2,
+      explanation: "प्राप्य का अर्थ प्राप्त करके है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-140",
+      question: "निम्नलिखित में से कौन-सा ल्यप् प्रत्ययान्त शब्द नहीं है?",
+      options: ["आगत्य", "प्रणम्य", "उपविश्य", "पठित्वा"],
+      correctIndex: 3,
+      explanation: "पठित्वा में क्त्वा प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-141",
+      question: "'तुमुन्' प्रत्यय किस अर्थ में प्रयुक्त होता है?",
+      options: ["करके", "करने के लिए", "करने वाला", "किया हुआ"],
+      correctIndex: 1,
+      explanation: "तुमुन् प्रत्यय क्रिया के उद्देश्य का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-142",
+      question: "'गम् + तुमुन्' का सही रूप क्या है?",
+      options: ["गन्तुम्", "गत्वा", "गतः", "गच्छन्"],
+      correctIndex: 0,
+      explanation: "गन्तुम् का अर्थ जाने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-143",
+      question: "'पठितुम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "ल्यप्", "तुमुन्", "क्त"],
+      correctIndex: 2,
+      explanation: "पठ् + तुमुन् = पठितुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-144",
+      question: "'कृ + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["कृत्वा", "कृतः", "करणम्", "कर्तुम्"],
+      correctIndex: 3,
+      explanation: "कर्तुम् का अर्थ करने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-145",
+      question: "'द्रष्टुम्' शब्द की मूल धातु कौन-सी है?",
+      options: ["दा", "दृश्", "धृ", "दह्"],
+      correctIndex: 1,
+      explanation: "दृश् + तुमुन् = द्रष्टुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-146",
+      question: "'भुज् + तुमुन्' का सही रूप क्या है?",
+      options: ["भोक्तुम्", "भुक्त्वा", "भुक्तः", "भोजनम्"],
+      correctIndex: 0,
+      explanation: "भोक्तुम् का अर्थ खाने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-147",
+      question: "'पातुम्' शब्द का अर्थ क्या है?",
+      options: ["पीकर", "पढ़ने के लिए", "पीने के लिए", "पीने वाला"],
+      correctIndex: 2,
+      explanation: "पा + तुमुन् = पातुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-148",
+      question: "'श्रु + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["श्रुत्वा", "श्रुतः", "श्रवणम्", "श्रोतुम्"],
+      correctIndex: 3,
+      explanation: "श्रोतुम् का अर्थ सुनने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-149",
+      question: "'दातुम्' शब्द में मूल धातु कौन-सी है?",
+      options: ["दृश्", "दा", "धा", "दह्"],
+      correctIndex: 1,
+      explanation: "दा + तुमुन् = दातुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-150",
+      question: "'लिख् + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["लिखितुम्", "लिखित्वा", "लिखितः", "लेखनम्"],
+      correctIndex: 0,
+      explanation: "लिखितुम् का अर्थ लिखने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-151",
+      question: "'हसितुम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "ल्यप्", "तुमुन्", "क्तवतु"],
+      correctIndex: 2,
+      explanation: "हस् + तुमुन् = हसितुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-152",
+      question: "'नी + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["नीत्वा", "नीतः", "नयनम्", "नेतुम्"],
+      correctIndex: 3,
+      explanation: "नेतुम् का अर्थ ले जाने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-153",
+      question: "'स्थातुम्' शब्द की मूल धातु क्या है?",
+      options: ["सद्", "स्था", "स्मृ", "अस्"],
+      correctIndex: 1,
+      explanation: "स्था + तुमुन् = स्थातुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-154",
+      question: "'ज्ञा + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["ज्ञातुम्", "ज्ञात्वा", "ज्ञातः", "ज्ञानम्"],
+      correctIndex: 0,
+      explanation: "ज्ञातुम् का अर्थ जानने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-155",
+      question: "'स्मर्तुम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "ल्यप्", "तुमुन्", "क्त"],
+      correctIndex: 2,
+      explanation: "स्मृ + तुमुन् = स्मर्तुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-156",
+      question: "'त्यज् + तुमुन्' का सही रूप क्या है?",
+      options: ["त्यक्त्वा", "त्यक्तः", "त्यागः", "त्यक्तुम्"],
+      correctIndex: 3,
+      explanation: "त्यक्तुम् का अर्थ छोड़ने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-157",
+      question: "'वक्तुम्' शब्द की मूल धातु कौन-सी है?",
+      options: ["वद्", "वच्", "वस्", "विश्"],
+      correctIndex: 1,
+      explanation: "वच् + तुमुन् = वक्तुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-158",
+      question: "'भू + तुमुन्' से कौन-सा शब्द बनेगा?",
+      options: ["भवितुम्", "भूत्वा", "भूतः", "भवनम्"],
+      correctIndex: 0,
+      explanation: "भवितुम् का अर्थ होने के लिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-159",
+      question: "'क्रीडितुम्' शब्द का अर्थ क्या है?",
+      options: ["खेलकर", "खेलता हुआ", "खेलने के लिए", "खेला हुआ"],
+      correctIndex: 2,
+      explanation: "क्रीड् + तुमुन् = क्रीडितुम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-160",
+      question: "निम्नलिखित में से कौन-सा तुमुन् प्रत्ययान्त शब्द नहीं है?",
+      options: ["गन्तुम्", "पठितुम्", "कर्तुम्", "दृष्ट्वा"],
+      correctIndex: 3,
+      explanation: "दृष्ट्वा में क्त्वा प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-161",
+      question: "'क्त' प्रत्यय सामान्यतः किस काल का बोध कराता है?",
+      options: ["वर्तमान काल", "भूतकाल", "भविष्यत् काल", "आज्ञा"],
+      correctIndex: 1,
+      explanation: "क्त प्रत्यय सामान्यतः पूर्ण हो चुकी क्रिया का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-162",
+      question: "'कृ + क्त' से कौन-सा पुल्लिंग रूप बनेगा?",
+      options: ["कृतः", "कृत्वा", "कर्तुम्", "कुर्वन्"],
+      correctIndex: 0,
+      explanation: "कृ + क्त से कृत बनता है, जिसका पुल्लिंग रूप कृतः है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-163",
+      question: "'गतः' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "तुमुन्", "क्त", "ल्यप्"],
+      correctIndex: 2,
+      explanation: "गम् + क्त से गत शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-164",
+      question: "'पठ् + क्त' का पुल्लिंग रूप क्या है?",
+      options: ["पठित्वा", "पठितुम्", "पठन्", "पठितः"],
+      correctIndex: 3,
+      explanation: "पठ् धातु में क्त प्रत्यय से पठितः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-165",
+      question: "'लिखितः' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "क्त", "ल्यप्", "तुमुन्"],
+      correctIndex: 1,
+      explanation: "लिख् + क्त से लिखित शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-166",
+      question: "'दृश् + क्त' का पुल्लिंग रूप क्या है?",
+      options: ["दृष्टः", "दृष्ट्वा", "द्रष्टुम्", "दर्शनम्"],
+      correctIndex: 0,
+      explanation: "दृष्टः का अर्थ देखा हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-167",
+      question: "'श्रुतः' शब्द की मूल धातु क्या है?",
+      options: ["स्मृ", "शृ", "श्रु", "श्रम्"],
+      correctIndex: 2,
+      explanation: "श्रु + क्त से श्रुत शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-168",
+      question: "'दा + क्त' का पुल्लिंग रूप क्या है?",
+      options: ["दातुम्", "दत्त्वा", "दानम्", "दत्तः"],
+      correctIndex: 3,
+      explanation: "दत्तः का अर्थ दिया हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-169",
+      question: "'पीतः' शब्द की मूल धातु कौन-सी है?",
+      options: ["पत्", "पा", "पच्", "पठ्"],
+      correctIndex: 1,
+      explanation: "पा + क्त से पीत शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-170",
+      question: "'भुज् + क्त' का पुल्लिंग रूप क्या है?",
+      options: ["भुक्तः", "भुक्त्वा", "भोक्तुम्", "भोजनम्"],
+      correctIndex: 0,
+      explanation: "भुक्तः का अर्थ खाया हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-171",
+      question: "'क्तवतु' प्रत्यय किसका बोध कराता है?",
+      options: ["भविष्य में होने वाली क्रिया", "क्रिया के उद्देश्य", "भूतकाल में कार्य करने वाले कर्ता", "कार्य करने की योग्यता"],
+      correctIndex: 2,
+      explanation: "क्तवतु प्रत्यय भूतकाल में कार्य कर चुके कर्ता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-172",
+      question: "'गम् + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["गतः", "गत्वा", "गन्तुम्", "गतवान्"],
+      correctIndex: 3,
+      explanation: "गतवान् का अर्थ गया हुआ या गया है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-173",
+      question: "'पठितवान्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त", "क्तवतु", "शतृ", "तुमुन्"],
+      correctIndex: 1,
+      explanation: "पठ् + क्तवतु से पठितवत् बनता है, जिसका रूप पठितवान् है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-174",
+      question: "'कृ + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["कृतवान्", "कृतः", "कृत्वा", "कर्तुम्"],
+      correctIndex: 0,
+      explanation: "कृतवान् का अर्थ कार्य कर चुका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-175",
+      question: "'लिखितवान्' शब्द की मूल धातु कौन-सी है?",
+      options: ["लभ्", "पठ्", "लिख्", "वद्"],
+      correctIndex: 2,
+      explanation: "लिख् धातु में क्तवतु प्रत्यय से लिखितवान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-176",
+      question: "'दृश् + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["दृष्टः", "दृष्ट्वा", "द्रष्टुम्", "दृष्टवान्"],
+      correctIndex: 3,
+      explanation: "दृष्टवान् का अर्थ देख चुका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-177",
+      question: "'श्रुतवान्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त", "क्तवतु", "क्त्वा", "ल्यप्"],
+      correctIndex: 1,
+      explanation: "श्रु धातु में क्तवतु प्रत्यय से श्रुतवान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-178",
+      question: "'दा + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["दत्तवान्", "दत्तः", "दत्त्वा", "दातुम्"],
+      correctIndex: 0,
+      explanation: "दत्तवान् का अर्थ दे चुका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-179",
+      question: "'गतवती' शब्द में कौन-सा कृत् प्रत्यय है?",
+      options: ["क्त", "क्त्वा", "क्तवतु", "तुमुन्"],
+      correctIndex: 2,
+      explanation: "गतवती क्तवतु प्रत्ययान्त शब्द का स्त्रीलिंग रूप है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-180",
+      question: "'भुक्तवान्' शब्द का अर्थ क्या है?",
+      options: ["खाने के लिए", "खाकर", "खाने योग्य", "खा चुका है"],
+      correctIndex: 3,
+      explanation: "भुज् धातु में क्तवतु प्रत्यय से भुक्तवान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-181",
+      question: "'शतृ' प्रत्यय सामान्यतः किसका बोध कराता है?",
+      options: ["पूर्ण भूतकालिक क्रिया", "वर्तमान में हो रही क्रिया", "क्रिया का उद्देश्य", "क्रिया की समाप्ति"],
+      correctIndex: 1,
+      explanation: "शतृ प्रत्यय वर्तमान में कार्य करते हुए कर्ता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-182",
+      question: "'गम् + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["गच्छन्", "गतः", "गत्वा", "गन्तुम्"],
+      correctIndex: 0,
+      explanation: "गच्छन् का अर्थ जाता हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-183",
+      question: "'पठन्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त", "क्त्वा", "शतृ", "तुमुन्"],
+      correctIndex: 2,
+      explanation: "पठ् धातु में शतृ प्रत्यय से पठन् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-184",
+      question: "'कृ + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["कृतः", "कृत्वा", "कर्तुम्", "कुर्वन्"],
+      correctIndex: 3,
+      explanation: "कुर्वन् का अर्थ करता हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-185",
+      question: "'लिखन्' शब्द का अर्थ क्या है?",
+      options: ["लिखकर", "लिखता हुआ", "लिखने के लिए", "लिखा हुआ"],
+      correctIndex: 1,
+      explanation: "लिखन् शतृ प्रत्ययान्त शब्द है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-186",
+      question: "'हस् + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["हसन्", "हसित्वा", "हसितुम्", "हसितः"],
+      correctIndex: 0,
+      explanation: "हसन् का अर्थ हँसता हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-187",
+      question: "'वदन्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["क्त्वा", "क्त", "शतृ", "ल्यप्"],
+      correctIndex: 2,
+      explanation: "वद् धातु में शतृ प्रत्यय से वदन् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-188",
+      question: "'शानच्' प्रत्यय सामान्यतः किस पद की धातुओं के वर्तमानकालिक कृदन्त बनाने में प्रयुक्त होता है?",
+      options: ["केवल परस्मैपद", "केवल अव्यय", "केवल संज्ञा", "आत्मनेपद"],
+      correctIndex: 3,
+      explanation: "आत्मनेपद की धातुओं के वर्तमानकालिक कृदन्त बनाने में शानच् का प्रयोग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-189",
+      question: "'सेवमानः' शब्द में कौन-सा प्रत्यय है?",
+      options: ["शतृ", "शानच्", "क्त्वा", "तुमुन्"],
+      correctIndex: 1,
+      explanation: "सेव् धातु में शानच् प्रत्यय से सेवमानः रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-190",
+      question: "'लभ् + शानच्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["लभमानः", "लब्धः", "लब्ध्वा", "लब्धुम्"],
+      correctIndex: 0,
+      explanation: "लभमानः का अर्थ प्राप्त करता हुआ है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-191",
+      question: "'वन्दमानः' शब्द की मूल धातु कौन-सी है?",
+      options: ["वद्", "वस्", "वन्द्", "विश्"],
+      correctIndex: 2,
+      explanation: "वन्द् धातु में शानच् प्रत्यय से वन्दमानः बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-192",
+      question: "'तव्यत्' प्रत्यय सामान्यतः किस अर्थ में प्रयुक्त होता है?",
+      options: ["करके", "करता हुआ", "करने के लिए", "करना चाहिए"],
+      correctIndex: 3,
+      explanation: "तव्यत् प्रत्यय कर्तव्यता या आवश्यक कार्य का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-193",
+      question: "'कृ + तव्यत्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["कृतम्", "कर्तव्यम्", "कृत्वा", "कर्तुम्"],
+      correctIndex: 1,
+      explanation: "कर्तव्यम् का अर्थ करना चाहिए या करने योग्य है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-194",
+      question: "'पठितव्यम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तव्यत्", "क्त्वा", "तुमुन्", "क्त"],
+      correctIndex: 0,
+      explanation: "पठ् धातु में तव्यत् प्रत्यय से पठितव्यम् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-195",
+      question: "'गम् + तव्यत्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["गन्तुम्", "गत्वा", "गन्तव्यम्", "गतम्"],
+      correctIndex: 2,
+      explanation: "गन्तव्यम् का अर्थ जाना चाहिए है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-196",
+      question: "'अनीयर्' प्रत्यय किस अर्थ का बोध कराता है?",
+      options: ["करके", "करने के लिए", "किया हुआ", "करने योग्य"],
+      correctIndex: 3,
+      explanation: "अनीयर् प्रत्यय योग्यता या कर्तव्यता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-197",
+      question: "'पठ् + अनीयर्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["पठित्वा", "पठनीयम्", "पठितुम्", "पठितम्"],
+      correctIndex: 1,
+      explanation: "पठनीयम् का अर्थ पढ़ने योग्य है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-198",
+      question: "'करणीयम्' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["कृ + अनीयर्", "कृ + क्त्वा", "कृ + तुमुन्", "कृ + क्त"],
+      correctIndex: 0,
+      explanation: "करणीयम् का अर्थ करने योग्य है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-199",
+      question: "'ण्वुल्' प्रत्यय से बनने वाले शब्द सामान्यतः किसका बोध कराते हैं?",
+      options: ["क्रिया की समाप्ति", "क्रिया के उद्देश्य", "कार्य करने वाले कर्ता", "पूर्वकालिक क्रिया"],
+      correctIndex: 2,
+      explanation: "ण्वुल् प्रत्यय से कार्य करने वाले व्यक्ति का बोध होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-200",
+      question: "'पठ् + ण्वुल्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["पठित्वा", "पठितुम्", "पठितः", "पाठकः"],
+      correctIndex: 3,
+      explanation: "पठ् धातु में ण्वुल् प्रत्यय से पाठक शब्द बनता है, जिसका अर्थ पढ़ने वाला है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-201",
+      question: "प्रातिपदिक के बाद लगने वाले तद्धित संज्ञक प्रत्यय को क्या कहते हैं?",
+      options: ["कृत् प्रत्यय", "स्त्री प्रत्यय", "तद्धित प्रत्यय", "उपसर्ग"],
+      correctIndex: 2,
+      explanation: "तद्धित प्रत्यय प्रातिपदिक के बाद लगते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-202",
+      question: "तद्धित प्रत्यय से बने शब्द क्या कहलाते हैं?",
+      options: ["तद्धितान्त", "कृदन्त", "अव्यय", "धातु"],
+      correctIndex: 0,
+      explanation: "तद्धित प्रत्यय के योग से बने शब्द तद्धितान्त कहलाते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-203",
+      question: "निम्नलिखित में से कौन-सा तद्धित प्रत्यय है?",
+      options: ["क्त्वा", "ल्यप्", "तुमुन्", "मतुप्"],
+      correctIndex: 3,
+      explanation: "मतुप् एक तद्धित प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-204",
+      question: "निम्नलिखित में से कौन-सा तद्धित प्रत्यय नहीं है?",
+      options: ["तल्", "क्त्वा", "त्व", "ठक्"],
+      correctIndex: 1,
+      explanation: "क्त्वा कृत् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-205",
+      question: "तद्धित प्रत्यय किसके बाद लगाया जाता है?",
+      options: ["केवल धातु", "उपसर्ग", "प्रातिपदिक", "विभक्ति"],
+      correctIndex: 2,
+      explanation: "तद्धित प्रत्यय प्रातिपदिक के बाद लगाया जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-206",
+      question: "'मतुप्' प्रत्यय किस अर्थ का बोध कराता है?",
+      options: ["किसी वस्तु या गुण से युक्त", "करके", "करने के लिए", "किया हुआ"],
+      correctIndex: 0,
+      explanation: "मतुप् प्रत्यय किसी गुण या वस्तु के होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-207",
+      question: "'धनवान्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तल्", "त्व", "ठक्", "मतुप्"],
+      correctIndex: 3,
+      explanation: "धन + मतुप् से धनवत् बनता है, जिसका पुल्लिंग प्रथमा एकवचन धनवान् है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-208",
+      question: "'गुण + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["गुणता", "गुणवान्", "गुणत्वम्", "गुणम्"],
+      correctIndex: 1,
+      explanation: "गुणवान् का अर्थ गुणों से युक्त व्यक्ति है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-209",
+      question: "'बलवान्' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["बल + तल्", "बल + त्व", "बल + मतुप्", "बल + ठक्"],
+      correctIndex: 2,
+      explanation: "बलवान् का अर्थ बल से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-210",
+      question: "'बुद्धि + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["बुद्धिमान्", "बुद्धिवान्", "बुद्धिता", "बुद्धित्वम्"],
+      correctIndex: 0,
+      explanation: "बुद्धिमान् का अर्थ बुद्धि से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-211",
+      question: "'शक्तिमान्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["त्व", "तल्", "ठक्", "मतुप्"],
+      correctIndex: 3,
+      explanation: "शक्ति + मतुप् से शक्तिमान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-212",
+      question: "'श्री + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["श्रीवान्", "श्रीमान्", "श्रीत्वम्", "श्रीता"],
+      correctIndex: 1,
+      explanation: "श्रीमान् का अर्थ श्री या समृद्धि से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-213",
+      question: "'कीर्तिमान्' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["कीर्तन", "कीर्तित", "कीर्ति", "कीर्तनीय"],
+      correctIndex: 2,
+      explanation: "कीर्ति + मतुप् से कीर्तिमान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-214",
+      question: "'रूप + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["रूपवान्", "रूपमान्", "रूपता", "रूपत्वम्"],
+      correctIndex: 0,
+      explanation: "रूपवान् का अर्थ सुंदर रूप से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-215",
+      question: "'तेजस्विन्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["मतुप्", "तल्", "त्व", "विनि"],
+      correctIndex: 3,
+      explanation: "तेजस् + विनि से तेजस्विन् शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-216",
+      question: "'विद्या + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["विद्यामान्", "विद्यावान्", "विद्याता", "विद्यत्वम्"],
+      correctIndex: 1,
+      explanation: "विद्यावान् का अर्थ विद्या से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-217",
+      question: "'धैर्यवान्' शब्द में मूल प्रातिपदिक क्या है?",
+      options: ["धीर", "धृति", "धैर्य", "धारण"],
+      correctIndex: 2,
+      explanation: "धैर्य + मतुप् से धैर्यवान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-218",
+      question: "'भाग्य + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["भाग्यवान्", "भाग्यमान्", "भाग्यता", "भाग्यत्वम्"],
+      correctIndex: 0,
+      explanation: "भाग्यवान् का अर्थ अच्छे भाग्य से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-219",
+      question: "'लक्ष्मीमान्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तल्", "त्व", "ठक्", "मतुप्"],
+      correctIndex: 3,
+      explanation: "लक्ष्मी + मतुप् से लक्ष्मीमान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-220",
+      question: "'शील + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["शीलमान्", "शीलवान्", "शीलता", "शीलत्वम्"],
+      correctIndex: 1,
+      explanation: "शीलवान् का अर्थ शील से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-221",
+      question: "'त्व' प्रत्यय किस अर्थ में प्रयुक्त होता है?",
+      options: ["अपत्य", "संबंध", "भाव", "क्रिया"],
+      correctIndex: 2,
+      explanation: "त्व प्रत्यय किसी गुण, अवस्था या भाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-222",
+      question: "'मनुष्य + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["मनुष्यत्वम्", "मनुष्यता", "मनुष्यवान्", "मनुष्यः"],
+      correctIndex: 0,
+      explanation: "मनुष्यत्वम् का अर्थ मनुष्य होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-223",
+      question: "'बालत्वम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तल्", "मतुप्", "ठक्", "त्व"],
+      correctIndex: 3,
+      explanation: "बाल + त्व = बालत्वम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-224",
+      question: "'मित्र + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["मित्रता", "मित्रत्वम्", "मित्रवान्", "मैत्री"],
+      correctIndex: 1,
+      explanation: "मित्रत्वम् मित्र होने के भाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-225",
+      question: "'देवत्वम्' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["देव + तल्", "देव + मतुप्", "देव + त्व", "देव + ठक्"],
+      correctIndex: 2,
+      explanation: "देवत्वम् का अर्थ देव होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-226",
+      question: "'गुरु + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["गुरुत्वम्", "गुरुता", "गुरुमान्", "गुरुवान्"],
+      correctIndex: 0,
+      explanation: "गुरु + त्व = गुरुत्वम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-227",
+      question: "'लघुत्वम्' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["लघुता", "लघुतर", "लघुतम", "लघु"],
+      correctIndex: 3,
+      explanation: "लघु + त्व से लघुत्वम् बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-228",
+      question: "'महत् + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["महता", "महत्त्वम्", "महत्त्ववान्", "महती"],
+      correctIndex: 1,
+      explanation: "महत्त्वम् महान होने के भाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-229",
+      question: "'पशुत्वम्' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तल्", "ठक्", "त्व", "मतुप्"],
+      correctIndex: 2,
+      explanation: "पशु + त्व = पशुत्वम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-230",
+      question: "'सुन्दर + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["सुन्दरत्वम्", "सुन्दरता", "सुन्दरी", "सुन्दरवान्"],
+      correctIndex: 0,
+      explanation: "सुन्दरत्वम् सुंदर होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-231",
+      question: "'कठिनत्वम्' शब्द में मूल प्रातिपदिक क्या है?",
+      options: ["कठिनता", "कठिनतर", "कठिनतम", "कठिन"],
+      correctIndex: 3,
+      explanation: "कठिन + त्व = कठिनत्वम्।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-232",
+      question: "'सरल + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["सरलता", "सरलत्वम्", "सरली", "सरलवान्"],
+      correctIndex: 1,
+      explanation: "सरलत्वम् सरल होने के भाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-233",
+      question: "त्व प्रत्ययान्त भाववाचक शब्द सामान्यतः किस लिंग में होते हैं?",
+      options: ["पुल्लिंग", "स्त्रीलिंग", "नपुंसकलिंग", "उभयलिंग"],
+      correctIndex: 2,
+      explanation: "त्व प्रत्ययान्त भाववाचक शब्द नपुंसकलिंग होते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-234",
+      question: "'एक + त्व' से कौन-सा शब्द बनेगा?",
+      options: ["एकत्वम्", "एकता", "एकवान्", "एकिका"],
+      correctIndex: 0,
+      explanation: "एकत्वम् एक होने के भाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-235",
+      question: "'पूर्णत्वम्' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["पूर्ण + तल्", "पूर्ण + ठक्", "पूर्ण + मतुप्", "पूर्ण + त्व"],
+      correctIndex: 3,
+      explanation: "पूर्णत्वम् पूर्ण होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-236",
+      question: "'तल्' प्रत्यय किस अर्थ का बोध कराता है?",
+      options: ["अपत्य", "भाव", "क्रिया", "उद्देश्य"],
+      correctIndex: 1,
+      explanation: "तल् प्रत्यय किसी गुण या अवस्था का भाव व्यक्त करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-237",
+      question: "'सुन्दर + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["सुन्दरत्वम्", "सुन्दरी", "सुन्दरता", "सुन्दरवान्"],
+      correctIndex: 2,
+      explanation: "तल् प्रत्यय का दृश्य रूप ता होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-238",
+      question: "'सरलता' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तल्", "त्व", "मतुप्", "ठक्"],
+      correctIndex: 0,
+      explanation: "सरल + तल् = सरलता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-239",
+      question: "'मित्र + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["मित्रत्वम्", "मित्रवान्", "मित्रम्", "मित्रता"],
+      correctIndex: 3,
+      explanation: "मित्रता मित्र होने के भाव का बोध कराती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-240",
+      question: "'मानवता' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["मानव + त्व", "मानव + तल्", "मानव + मतुप्", "मानव + ठक्"],
+      correctIndex: 1,
+      explanation: "मानव + तल् = मानवता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-241",
+      question: "'कठिन + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["कठिनत्वम्", "कठिनवान्", "कठिनता", "कठिनी"],
+      correctIndex: 2,
+      explanation: "कठिनता कठिन होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-242",
+      question: "'मधुरता' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["मधुर", "मधु", "माधुर्य", "मधुरत्व"],
+      correctIndex: 0,
+      explanation: "मधुर + तल् = मधुरता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-243",
+      question: "'पवित्र + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["पवित्रत्वम्", "पवित्रवान्", "पवित्री", "पवित्रता"],
+      correctIndex: 3,
+      explanation: "पवित्रता पवित्र होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-244",
+      question: "'शुद्धता' शब्द में कौन-सा प्रत्यय है?",
+      options: ["त्व", "तल्", "मतुप्", "ठक्"],
+      correctIndex: 1,
+      explanation: "शुद्ध + तल् = शुद्धता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-245",
+      question: "'समान + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["समानत्वम्", "समानवान्", "समानता", "समानी"],
+      correctIndex: 2,
+      explanation: "समानता समान होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-246",
+      question: "'नम्रता' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["नम्र", "नम्", "नमित", "नमस्कार"],
+      correctIndex: 0,
+      explanation: "नम्र + तल् = नम्रता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-247",
+      question: "'उदार + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["उदारत्वम्", "उदारवान्", "उदारी", "उदारता"],
+      correctIndex: 3,
+      explanation: "उदारता उदार होने का भाव है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-248",
+      question: "'एकता' शब्द में कौन-सा प्रत्यय है?",
+      options: ["त्व", "तल्", "मतुप्", "ठक्"],
+      correctIndex: 1,
+      explanation: "एक + तल् = एकता।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-249",
+      question: "तल् प्रत्ययान्त भाववाचक शब्द किस लिंग में होते हैं?",
+      options: ["पुल्लिंग", "नपुंसकलिंग", "स्त्रीलिंग", "उभयलिंग"],
+      correctIndex: 2,
+      explanation: "तल् प्रत्यय से बने भाववाचक शब्द स्त्रीलिंग होते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-250",
+      question: "'पूर्ण + तल्' से कौन-सा शब्द बनेगा?",
+      options: ["पूर्णता", "पूर्णत्वम्", "पूर्णवान्", "पूर्णिका"],
+      correctIndex: 0,
+      explanation: "पूर्णता पूर्ण होने के भाव का बोध कराती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-251",
+      question: "'ठक्' प्रत्यय का सामान्य दृश्य रूप क्या होता है?",
+      options: ["ता", "त्व", "वत्", "इक"],
+      correctIndex: 3,
+      explanation: "ठक् प्रत्यय के स्थान पर इक रूप होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-252",
+      question: "'धर्म + ठक्' से कौन-सा शब्द बनेगा?",
+      options: ["धर्मता", "धार्मिक", "धर्मत्वम्", "धर्मवान्"],
+      correctIndex: 1,
+      explanation: "धर्म + ठक् = धार्मिक।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-253",
+      question: "'धार्मिक' शब्द में कौन-सा प्रत्यय है?",
+      options: ["मतुप्", "तल्", "ठक्", "त्व"],
+      correctIndex: 2,
+      explanation: "धार्मिक शब्द धर्म प्रातिपदिक में ठक् प्रत्यय से बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-254",
+      question: "'अर्थ + ठक्' से कौन-सा शब्द बनेगा?",
+      options: ["आर्थिक", "अर्थता", "अर्थत्वम्", "अर्थवान्"],
+      correctIndex: 0,
+      explanation: "आर्थिक का अर्थ अर्थ या धन से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-255",
+      question: "'दैविक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["दिव्", "दिव्य", "देवता", "देव"],
+      correctIndex: 3,
+      explanation: "देव से दैविक शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-256",
+      question: "'न्याय + ठक्' से कौन-सा शब्द बनेगा?",
+      options: ["न्यायता", "नैयायिक", "न्यायत्वम्", "न्यायवान्"],
+      correctIndex: 1,
+      explanation: "नैयायिक न्यायशास्त्र के ज्ञाता या उससे संबंधित व्यक्ति को कहते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-257",
+      question: "'व्याकरण का अध्ययन करने वाला' किसे कहते हैं?",
+      options: ["धार्मिक", "आर्थिक", "वैयाकरण", "सामाजिक"],
+      correctIndex: 2,
+      explanation: "वैयाकरण व्याकरणशास्त्र के ज्ञाता को कहते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-258",
+      question: "'सामाजिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["समाज", "समान", "समूह", "समुदाय"],
+      correctIndex: 0,
+      explanation: "सामाजिक शब्द समाज से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-259",
+      question: "'शारीरिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["शिरस्", "शक्ति", "शरीरिन्", "शरीर"],
+      correctIndex: 3,
+      explanation: "शारीरिक का अर्थ शरीर से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-260",
+      question: "'मानसिक' शब्द किससे संबंधित है?",
+      options: ["शरीर", "मन", "धन", "धर्म"],
+      correctIndex: 1,
+      explanation: "मानसिक शब्द मनस् प्रातिपदिक से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-261",
+      question: "'पारिवारिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["परिवेश", "परिवर्तन", "परिवार", "परिजन"],
+      correctIndex: 2,
+      explanation: "पारिवारिक का अर्थ परिवार से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-262",
+      question: "'ऐतिहासिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["इतिहास", "ऐतिह्य", "ऐश्वर्य", "इति"],
+      correctIndex: 0,
+      explanation: "ऐतिहासिक शब्द इतिहास से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-263",
+      question: "'वैदिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["विद्या", "विद्वान्", "वेदना", "वेद"],
+      correctIndex: 3,
+      explanation: "वैदिक का अर्थ वेद से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-264",
+      question: "'लौकिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["लोकता", "लोक", "लोचन", "लौकिकता"],
+      correctIndex: 1,
+      explanation: "लौकिक का अर्थ लोक से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-265",
+      question: "'नैतिक' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["नियम", "न्याय", "नीति", "नियति"],
+      correctIndex: 2,
+      explanation: "नैतिक का अर्थ नीति से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-266",
+      question: "'अण्' प्रत्यय किस अर्थ में प्रयुक्त हो सकता है?",
+      options: ["अपत्य या वंशज", "करके", "करने के लिए", "करता हुआ"],
+      correctIndex: 0,
+      explanation: "अण् प्रत्यय अपत्य अर्थात् संतान या वंशज का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-267",
+      question: "'पाण्डु + अण्' से कौन-सा शब्द बनेगा?",
+      options: ["पाण्डवता", "पाण्डुत्वम्", "पाण्डुमान्", "पाण्डव"],
+      correctIndex: 3,
+      explanation: "पाण्डव का अर्थ पाण्डु का पुत्र या वंशज है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-268",
+      question: "'राघव' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["राम", "रघु", "राघव", "रघुनाथ"],
+      correctIndex: 1,
+      explanation: "रघु + अण् = राघव।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-269",
+      question: "'यदु + अण्' से कौन-सा शब्द बनेगा?",
+      options: ["यदुता", "यदुत्वम्", "यादव", "यदुमान्"],
+      correctIndex: 2,
+      explanation: "यादव का अर्थ यदु का वंशज है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-270",
+      question: "'दानव' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["दनु", "दान", "दाता", "दानव"],
+      correctIndex: 0,
+      explanation: "दनु + अण् = दानव।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-271",
+      question: "'मनु + अण्' से कौन-सा शब्द बनेगा?",
+      options: ["मनुता", "मनुत्वम्", "मनुमान्", "मानव"],
+      correctIndex: 3,
+      explanation: "मानव शब्द मनु से संबंधित है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-272",
+      question: "'वासुदेव' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["वासु", "वसुदेव", "देव", "वसुन्धरा"],
+      correctIndex: 1,
+      explanation: "वसुदेव + अण् = वासुदेव।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-273",
+      question: "'द्रुपद + अण्' से बनने वाले शब्द का स्त्रीलिंग रूप क्या है?",
+      options: ["द्रुपदता", "द्रुपदिका", "द्रौपदी", "द्रुपदत्वम्"],
+      correctIndex: 2,
+      explanation: "द्रुपद से द्रौपद और उसका स्त्रीलिंग द्रौपदी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-274",
+      question: "'जनक की पुत्री' के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      options: ["जानकी", "राघवी", "कौन्तेयी", "द्रौपदी"],
+      correctIndex: 0,
+      explanation: "जानकी का अर्थ जनक की पुत्री है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-275",
+      question: "'कुरु के वंशज' के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      options: ["यादव", "पाण्डव", "राघव", "कौरव"],
+      correctIndex: 3,
+      explanation: "कौरव शब्द कुरु के वंशज का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-276",
+      question: "'इनि' प्रत्यय किस अर्थ का बोध कराता है?",
+      options: ["क्रिया की समाप्ति", "किसी वस्तु या गुण से युक्त", "क्रिया का उद्देश्य", "भूतकाल"],
+      correctIndex: 1,
+      explanation: "इनि प्रत्यय किसी वस्तु या गुण के होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-277",
+      question: "'धन + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["धनता", "धनत्वम्", "धनी", "धनम्"],
+      correctIndex: 2,
+      explanation: "धन + इनि से धनिन् बनता है, जिसका प्रथमा एकवचन धनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-278",
+      question: "'गुणी' शब्द में कौन-सा प्रत्यय है?",
+      options: ["इनि", "तल्", "त्व", "ठक्"],
+      correctIndex: 0,
+      explanation: "गुण + इनि से गुणिन् और उसका रूप गुणी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-279",
+      question: "'बल + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["बलता", "बलत्वम्", "बलम्", "बली"],
+      correctIndex: 3,
+      explanation: "बलिन् का प्रथमा एकवचन बली है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-280",
+      question: "'सुखी' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["सुखता", "सुख", "सुखत्व", "सुखिन्"],
+      correctIndex: 1,
+      explanation: "सुख + इनि से सुखिन् और उसका रूप सुखी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-281",
+      question: "'दुःख + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["दुःखता", "दुःखत्वम्", "दुःखी", "दुःखम्"],
+      correctIndex: 2,
+      explanation: "दुःखी का अर्थ दुःख से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-282",
+      question: "'रोगी' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["रोग + इनि", "रोग + तल्", "रोग + त्व", "रोग + ठक्"],
+      correctIndex: 0,
+      explanation: "रोगिन् का प्रथमा एकवचन रोगी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-283",
+      question: "'ज्ञान + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["ज्ञानता", "ज्ञानत्वम्", "ज्ञानम्", "ज्ञानी"],
+      correctIndex: 3,
+      explanation: "ज्ञानी का अर्थ ज्ञान से युक्त है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-284",
+      question: "'योगी' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["युक्त", "योग", "योग्यता", "योजना"],
+      correctIndex: 1,
+      explanation: "योग + इनि से योगिन् और उसका रूप योगी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-285",
+      question: "'त्याग + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["त्यागता", "त्यागत्वम्", "त्यागी", "त्यागम्"],
+      correctIndex: 2,
+      explanation: "त्यागिन् का प्रथमा एकवचन त्यागी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-286",
+      question: "'तरप्' प्रत्यय किस अवस्था का बोध कराता है?",
+      options: ["तुलनात्मक अवस्था", "सामान्य अवस्था", "सर्वोच्च अवस्था", "भूतकाल"],
+      correctIndex: 0,
+      explanation: "तरप् प्रत्यय दो वस्तुओं या व्यक्तियों की तुलना में अधिकता बताता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-287",
+      question: "'तमप्' प्रत्यय किस अवस्था का बोध कराता है?",
+      options: ["सामान्य अवस्था", "तुलनात्मक अवस्था", "क्रिया की अवस्था", "सर्वोच्च अवस्था"],
+      correctIndex: 3,
+      explanation: "तमप् प्रत्यय सबसे अधिक गुण होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-288",
+      question: "'सुन्दर + तरप्' से कौन-सा शब्द बनेगा?",
+      options: ["सुन्दरतम", "सुन्दरतर", "सुन्दरता", "सुन्दरत्व"],
+      correctIndex: 1,
+      explanation: "सुन्दरतर का अर्थ अधिक सुंदर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-289",
+      question: "'सुन्दर + तमप्' से कौन-सा शब्द बनेगा?",
+      options: ["सुन्दरतर", "सुन्दरता", "सुन्दरतम", "सुन्दरत्व"],
+      correctIndex: 2,
+      explanation: "सुन्दरतम का अर्थ सबसे सुंदर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-290",
+      question: "'लघुतर' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तरप्", "तमप्", "तल्", "त्व"],
+      correctIndex: 0,
+      explanation: "लघु + तरप् = लघुतर।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-291",
+      question: "'लघुतम' शब्द में कौन-सा प्रत्यय है?",
+      options: ["तरप्", "मतुप्", "तल्", "तमप्"],
+      correctIndex: 3,
+      explanation: "लघु + तमप् = लघुतम।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-292",
+      question: "'सरल + तरप्' से कौन-सा शब्द बनेगा?",
+      options: ["सरलतम", "सरलतर", "सरलता", "सरलत्व"],
+      correctIndex: 1,
+      explanation: "सरलतर का अर्थ अधिक सरल है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-293",
+      question: "'कठिन + तमप्' से कौन-सा शब्द बनेगा?",
+      options: ["कठिनतर", "कठिनता", "कठिनतम", "कठिनत्व"],
+      correctIndex: 2,
+      explanation: "कठिनतम का अर्थ सबसे कठिन है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-294",
+      question: "'मधुरतर' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["मधुर + तरप्", "मधुर + तमप्", "मधुर + तल्", "मधुर + त्व"],
+      correctIndex: 0,
+      explanation: "मधुरतर का अर्थ अधिक मधुर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-295",
+      question: "'उत्तम' शब्द में कौन-सा प्रत्यय है?",
+      options: ["मतुप्", "तल्", "त्व", "तमप्"],
+      correctIndex: 3,
+      explanation: "उद् में तमप् प्रत्यय के योग से उत्तम शब्द बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-296",
+      question: "निम्नलिखित में से कौन-सा प्रत्यय और शब्द का युग्म सही है?",
+      options: ["तल् — धनवान्", "मतुप् — बुद्धिमान्", "त्व — सरलता", "क्त्वा — मानवता"],
+      correctIndex: 1,
+      explanation: "बुद्धि + मतुप् से बुद्धिमान् रूप बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-297",
+      question: "निम्नलिखित में से कौन-सा प्रत्यय-विभाजन गलत है?",
+      options: ["मित्र + त्व = मित्रत्वम्", "सरल + तल् = सरलता", "धन + क्त्वा = धनवान्", "धर्म + ठक् = धार्मिक"],
+      correctIndex: 2,
+      explanation: "धनवान् में मतुप् प्रत्यय है, क्त्वा नहीं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-298",
+      question: "'मानवता' और 'मानवत्वम्' में क्रमशः कौन-से प्रत्यय हैं?",
+      options: ["तल् और त्व", "त्व और तल्", "मतुप् और ठक्", "इनि और अण्"],
+      correctIndex: 0,
+      explanation: "मानवता में तल् और मानवत्वम् में त्व प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-299",
+      question: "निम्नलिखित में से कौन-सा शब्द तद्धित प्रत्ययान्त नहीं है?",
+      options: ["धनवान्", "धार्मिक", "सरलता", "गत्वा"],
+      correctIndex: 3,
+      explanation: "गत्वा क्त्वा कृत् प्रत्यय से बना शब्द है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-300",
+      question: "कृत् प्रत्यय और तद्धित प्रत्यय में मुख्य अंतर क्या है?",
+      options: ["दोनों केवल धातु में लगते हैं।", "कृत् प्रत्यय धातु में और तद्धित प्रत्यय प्रातिपदिक में लगते हैं।", "दोनों केवल उपसर्ग में लगते हैं।", "दोनों में कोई अंतर नहीं है।"],
+      correctIndex: 1,
+      explanation: "कृत् प्रत्यय से कृदन्त और तद्धित प्रत्यय से तद्धितान्त शब्द बनते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-301",
+      question: "स्त्रीलिंग शब्दों के निर्माण में प्रयुक्त प्रत्यय क्या कहलाते हैं?",
+      options: ["कृत् प्रत्यय", "स्त्री प्रत्यय", "तद्धित प्रत्यय", "उपसर्ग"],
+      correctIndex: 1,
+      explanation: "स्त्रीलिंग शब्दों के निर्माण में स्त्री प्रत्ययों का प्रयोग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-302",
+      question: "निम्नलिखित में से कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "क्त्वा", "तुमुन्", "मतुप्"],
+      correctIndex: 0,
+      explanation: "टाप् संस्कृत का एक प्रमुख स्त्री प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-303",
+      question: "निम्नलिखित में से कौन-सा स्त्री प्रत्यय नहीं है?",
+      options: ["टाप्", "ङीप्", "ङीष्", "ल्यप्"],
+      correctIndex: 3,
+      explanation: "ल्यप् कृत् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-304",
+      question: "टाप् प्रत्यय का शेष रूप क्या होता है?",
+      options: ["इ", "ई", "आ", "ऊ"],
+      correctIndex: 2,
+      explanation: "टाप् प्रत्यय में इत् वर्णों के लोप के बाद आ शेष रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-305",
+      question: "ङीप् प्रत्यय का शेष रूप क्या होता है?",
+      options: ["आ", "ई", "ऊ", "ए"],
+      correctIndex: 1,
+      explanation: "ङीप् प्रत्यय में इत् वर्णों के लोप के बाद ई शेष रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-306",
+      question: "ङीष् प्रत्यय का शेष रूप क्या होता है?",
+      options: ["ई", "आ", "उ", "ओ"],
+      correctIndex: 0,
+      explanation: "ङीष् प्रत्यय का शेष रूप ई होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-307",
+      question: "ङीन् प्रत्यय का शेष रूप क्या होता है?",
+      options: ["आ", "इ", "ऊ", "ई"],
+      correctIndex: 3,
+      explanation: "ङीन् प्रत्यय में इत् वर्णों के लोप के बाद ई शेष रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-308",
+      question: "पाणिनीय व्याकरण में स्त्री प्रत्ययों का अधिकार किस सूत्र से प्रारम्भ होता है?",
+      options: ["उपसर्गाः क्रियायोगे", "हलन्त्यम्", "स्त्रियाम्", "सुप्तिङन्तं पदम्"],
+      correctIndex: 2,
+      explanation: "अष्टाध्यायी का स्त्रियाम् सूत्र स्त्री प्रत्ययों का अधिकार स्थापित करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-309",
+      question: "निम्नलिखित में से कौन-सा आकारान्त स्त्रीलिंग शब्द है?",
+      options: ["बालकः", "बालिका", "बालकम्", "बालकाः"],
+      correctIndex: 1,
+      explanation: "बालिका आकारान्त स्त्रीलिंग शब्द है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-310",
+      question: "निम्नलिखित में से कौन-सा ईकारान्त स्त्रीलिंग शब्द है?",
+      options: ["कुमारी", "बालकः", "फलम्", "पुस्तकम्"],
+      correctIndex: 0,
+      explanation: "कुमारी शब्द ईकारान्त स्त्रीलिंग है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-311",
+      question: "'बाल + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["बालः", "बालम्", "बाला", "बालाः"],
+      correctIndex: 2,
+      explanation: "बाल प्रातिपदिक में टाप् प्रत्यय लगाने से बाला बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-312",
+      question: "'अज + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["अजः", "अजी", "अजम्", "अजा"],
+      correctIndex: 3,
+      explanation: "अजा का अर्थ बकरी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-313",
+      question: "'वृद्धा' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "ङीप्", "ङीष्", "ङीन्"],
+      correctIndex: 0,
+      explanation: "वृद्ध + टाप् = वृद्धा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-314",
+      question: "'प्रिय + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["प्रियम्", "प्रिया", "प्रियः", "प्रिये"],
+      correctIndex: 1,
+      explanation: "प्रिय प्रातिपदिक में टाप् प्रत्यय लगाने से प्रिया बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-315",
+      question: "'सरला' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["सरल + ङीप्", "सरल + तल्", "सरल + त्व", "सरल + टाप्"],
+      correctIndex: 3,
+      explanation: "सरला शब्द सरल का स्त्रीलिंग रूप है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-316",
+      question: "'मूर्ख + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["मूर्खी", "मूर्खम्", "मूर्खा", "मूर्खः"],
+      correctIndex: 2,
+      explanation: "मूर्ख का स्त्रीलिंग रूप मूर्खा है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-317",
+      question: "'चतुरा' शब्द में कौन-सा प्रत्यय है?",
+      options: ["टाप्", "मतुप्", "क्त्वा", "ङीप्"],
+      correctIndex: 0,
+      explanation: "चतुर + टाप् = चतुरा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-318",
+      question: "'दुर्बल + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["दुर्बली", "दुर्बला", "दुर्बलः", "दुर्बलम्"],
+      correctIndex: 1,
+      explanation: "दुर्बल का स्त्रीलिंग रूप दुर्बला है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-319",
+      question: "'कुशला' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["कुशल + त्व", "कुशल + मतुप्", "कुशल + ङीप्", "कुशल + टाप्"],
+      correctIndex: 3,
+      explanation: "कुशल में टाप् प्रत्यय लगाने से कुशला बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-320",
+      question: "'प्रसन्न + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["प्रसन्नी", "प्रसन्नम्", "प्रसन्ना", "प्रसन्नः"],
+      correctIndex: 2,
+      explanation: "प्रसन्न का स्त्रीलिंग रूप प्रसन्ना है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-321",
+      question: "'शुद्धा' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["ङीप्", "टाप्", "ङीष्", "ङीन्"],
+      correctIndex: 1,
+      explanation: "शुद्ध + टाप् = शुद्धा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-322",
+      question: "'पवित्र + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["पवित्रा", "पवित्री", "पवित्रम्", "पवित्रः"],
+      correctIndex: 0,
+      explanation: "पवित्र का स्त्रीलिंग रूप पवित्रा है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-323",
+      question: "'नम्रा' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["नम्", "नम्रता", "नम्रत्व", "नम्र"],
+      correctIndex: 3,
+      explanation: "नम्र + टाप् = नम्रा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-324",
+      question: "'उदार + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["उदारी", "उदारम्", "उदारा", "उदारः"],
+      correctIndex: 2,
+      explanation: "उदार का स्त्रीलिंग रूप उदारा है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-325",
+      question: "'दीर्घा' शब्द में कौन-सा प्रत्यय है?",
+      options: ["टाप्", "त्व", "ङीप्", "मतुप्"],
+      correctIndex: 0,
+      explanation: "दीर्घ + टाप् = दीर्घा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-326",
+      question: "'विशाल + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["विशाली", "विशाला", "विशालम्", "विशालः"],
+      correctIndex: 1,
+      explanation: "विशाल का स्त्रीलिंग रूप विशाला है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-327",
+      question: "'पूर्णा' शब्द का सही प्रत्यय-विभाजन क्या है?",
+      options: ["पूर्ण + त्व", "पूर्ण + तल्", "पूर्ण + ङीप्", "पूर्ण + टाप्"],
+      correctIndex: 3,
+      explanation: "पूर्ण में टाप् प्रत्यय लगाने से पूर्णा बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-328",
+      question: "'नूतन + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["नूतनी", "नूतनम्", "नूतना", "नूतनः"],
+      correctIndex: 2,
+      explanation: "नूतन का स्त्रीलिंग रूप नूतना है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-329",
+      question: "'प्राचीना' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "ङीप्", "ङीन्", "ङीष्"],
+      correctIndex: 0,
+      explanation: "प्राचीन + टाप् = प्राचीना।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-330",
+      question: "'सफल + टाप्' से कौन-सा शब्द बनेगा?",
+      options: ["सफली", "सफला", "सफलम्", "सफलः"],
+      correctIndex: 1,
+      explanation: "सफल का स्त्रीलिंग रूप सफला है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-331",
+      question: "'बाला' का पुल्लिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["बालम्", "बाले", "बालः", "बालाय"],
+      correctIndex: 2,
+      explanation: "बालः का स्त्रीलिंग रूप बाला है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-332",
+      question: "'बालक' का स्त्रीलिंग रूप क्या है?",
+      options: ["बालकी", "बालकम्", "बालकः", "बालिका"],
+      correctIndex: 3,
+      explanation: "बालक में टाप् प्रत्यय तथा आवश्यक वर्ण-परिवर्तन से बालिका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-333",
+      question: "'बालिका' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "ङीप्", "ङीष्", "ङीन्"],
+      correctIndex: 0,
+      explanation: "बालक प्रातिपदिक में टाप् प्रत्यय से बालिका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-334",
+      question: "'शिक्षक' का स्त्रीलिंग रूप क्या है?",
+      options: ["शिक्षकी", "शिक्षिका", "शिक्षकम्", "शिक्षकः"],
+      correctIndex: 1,
+      explanation: "शिक्षक का स्त्रीलिंग रूप शिक्षिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-335",
+      question: "'लेखिका' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["ङीप्", "ङीष्", "ङीन्", "टाप्"],
+      correctIndex: 3,
+      explanation: "लेखक प्रातिपदिक में टाप् प्रत्यय से लेखिका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-336",
+      question: "'गायक' का स्त्रीलिंग रूप क्या है?",
+      options: ["गायकी", "गायकम्", "गायिका", "गायकः"],
+      correctIndex: 2,
+      explanation: "गायक का स्त्रीलिंग रूप गायिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-337",
+      question: "'नायिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?",
+      options: ["नायक", "नायिका", "नायकी", "नयन"],
+      correctIndex: 0,
+      explanation: "नायक का स्त्रीलिंग रूप नायिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-338",
+      question: "'सेवक' का स्त्रीलिंग रूप क्या है?",
+      options: ["सेवकी", "सेविका", "सेवकम्", "सेवकः"],
+      correctIndex: 1,
+      explanation: "सेवक में स्त्री प्रत्यय लगाने से सेविका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-339",
+      question: "'पाठिका' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["ङीप्", "ङीन्", "ङीष्", "टाप्"],
+      correctIndex: 3,
+      explanation: "पाठक प्रातिपदिक में टाप् प्रत्यय से पाठिका बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-340",
+      question: "'नर्तक' का स्त्रीलिंग रूप क्या है?",
+      options: ["नर्तकीम्", "नर्तकम्", "नर्तकी", "नर्तकः"],
+      correctIndex: 2,
+      explanation: "नर्तक का प्रचलित स्त्रीलिंग रूप नर्तकी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-341",
+      question: "'अध्यापक' का स्त्रीलिंग रूप क्या है?",
+      options: ["अध्यापिका", "अध्यापकी", "अध्यापकम्", "अध्यापकः"],
+      correctIndex: 0,
+      explanation: "अध्यापक का स्त्रीलिंग रूप अध्यापिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-342",
+      question: "'सञ्चालिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?",
+      options: ["सञ्चालन", "सञ्चालक", "सञ्चालिका", "सञ्चालित"],
+      correctIndex: 1,
+      explanation: "सञ्चालक का स्त्रीलिंग रूप सञ्चालिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-343",
+      question: "'पालक' का स्त्रीलिंग रूप क्या है?",
+      options: ["पालकी", "पालकम्", "पालकः", "पालिका"],
+      correctIndex: 3,
+      explanation: "पालक का स्त्रीलिंग रूप पालिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-344",
+      question: "'रक्षिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?",
+      options: ["रक्षण", "रक्षित", "रक्षक", "रक्षा"],
+      correctIndex: 2,
+      explanation: "रक्षक का स्त्रीलिंग रूप रक्षिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-345",
+      question: "'पूजक' का स्त्रीलिंग रूप क्या है?",
+      options: ["पूजिका", "पूजकम्", "पूजकः", "पूजितम्"],
+      correctIndex: 0,
+      explanation: "पूजक का स्त्रीलिंग रूप पूजिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-346",
+      question: "'कुमार + ङीप्' से कौन-सा शब्द बनेगा?",
+      options: ["कुमारा", "कुमारी", "कुमारम्", "कुमारः"],
+      correctIndex: 1,
+      explanation: "कुमार में ङीप् प्रत्यय लगाने से कुमारी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-347",
+      question: "'कुमारी' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "ङीन्", "मतुप्", "ङीप्"],
+      correctIndex: 3,
+      explanation: "कुमार + ङीप् = कुमारी।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-348",
+      question: "'देव' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?",
+      options: ["देवम्", "देवः", "देवी", "देवेन"],
+      correctIndex: 2,
+      explanation: "देव का स्त्रीलिंग रूप देवी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-349",
+      question: "'देवी' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["ङीप्", "टाप्", "मतुप्", "तल्"],
+      correctIndex: 0,
+      explanation: "देव + ङीप् = देवी।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-350",
+      question: "'पुत्र' का ईकारान्त स्त्रीलिंग रूप क्या है?",
+      options: ["पुत्रम्", "पुत्री", "पुत्रः", "पुत्रेण"],
+      correctIndex: 1,
+      explanation: "पुत्र का स्त्रीलिंग रूप पुत्री है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-351",
+      question: "'पुत्री' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["पुत्रता", "पुत्रत्व", "पुत्र", "पुत्रिका"],
+      correctIndex: 2,
+      explanation: "पुत्री शब्द पुत्र प्रातिपदिक से बना है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-352",
+      question: "'गोप' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?",
+      options: ["गोपः", "गोपम्", "गोपेन", "गोपी"],
+      correctIndex: 3,
+      explanation: "गोप का स्त्रीलिंग रूप गोपी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-353",
+      question: "'गौरी' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["गौर", "गुरु", "गोप", "गुण"],
+      correctIndex: 0,
+      explanation: "गौर का स्त्रीलिंग रूप गौरी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-354",
+      question: "'सुन्दर' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?",
+      options: ["सुन्दरम्", "सुन्दरी", "सुन्दरः", "सुन्दरेण"],
+      correctIndex: 1,
+      explanation: "सुन्दर का ईकारान्त स्त्रीलिंग रूप सुन्दरी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-355",
+      question: "'महती' शब्द का मूल प्रातिपदिक क्या है?",
+      options: ["महिमा", "महत्त्व", "महान्", "महत्"],
+      correctIndex: 3,
+      explanation: "महत् प्रातिपदिक का स्त्रीलिंग रूप महती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-356",
+      question: "'भगवत्' का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["भगवान्", "भगवतम्", "भगवती", "भगवतः"],
+      correctIndex: 2,
+      explanation: "भगवत् का स्त्रीलिंग रूप भगवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-357",
+      question: "'धनवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["धनवती", "धनवता", "धनवानि", "धनवतम्"],
+      correctIndex: 0,
+      explanation: "धनवत् प्रातिपदिक का स्त्रीलिंग रूप धनवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-358",
+      question: "'गुणवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["गुणवता", "गुणवती", "गुणवानि", "गुणवतम्"],
+      correctIndex: 1,
+      explanation: "गुणवत् का स्त्रीलिंग रूप गुणवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-359",
+      question: "'बलवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["बलवता", "बलवतम्", "बलवानि", "बलवती"],
+      correctIndex: 3,
+      explanation: "बलवत् का स्त्रीलिंग रूप बलवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-360",
+      question: "'बुद्धिमान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["बुद्धिमाना", "बुद्धिमतम्", "बुद्धिमती", "बुद्धिमानः"],
+      correctIndex: 2,
+      explanation: "बुद्धिमत् का स्त्रीलिंग रूप बुद्धिमती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-361",
+      question: "'श्रीमान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["श्रीमती", "श्रीमाना", "श्रीमतम्", "श्रीमानि"],
+      correctIndex: 0,
+      explanation: "श्रीमत् प्रातिपदिक का स्त्रीलिंग रूप श्रीमती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-362",
+      question: "'शक्तिमान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["शक्तिमाना", "शक्तिमती", "शक्तिमतम्", "शक्तिमानः"],
+      correctIndex: 1,
+      explanation: "शक्तिमत् का स्त्रीलिंग रूप शक्तिमती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-363",
+      question: "'कीर्तिमान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["कीर्तिमाना", "कीर्तिमतम्", "कीर्तिमती", "कीर्तिमानः"],
+      correctIndex: 2,
+      explanation: "कीर्तिमत् का स्त्रीलिंग रूप कीर्तिमती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-364",
+      question: "'रूपवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["रूपवता", "रूपवतम्", "रूपवानि", "रूपवती"],
+      correctIndex: 3,
+      explanation: "रूपवत् का स्त्रीलिंग रूप रूपवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-365",
+      question: "'भाग्यवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["भाग्यवती", "भाग्यवता", "भाग्यवतम्", "भाग्यवानि"],
+      correctIndex: 0,
+      explanation: "भाग्यवत् का स्त्रीलिंग रूप भाग्यवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-366",
+      question: "'शीलवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["शीलवता", "शीलवती", "शीलवतम्", "शीलवानि"],
+      correctIndex: 1,
+      explanation: "शीलवत् का स्त्रीलिंग रूप शीलवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-367",
+      question: "'विद्यावान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["विद्यावता", "विद्यावतम्", "विद्यावानः", "विद्यावती"],
+      correctIndex: 3,
+      explanation: "विद्यावत् का स्त्रीलिंग रूप विद्यावती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-368",
+      question: "'धैर्यवान्' का स्त्रीलिंग रूप क्या है?",
+      options: ["धैर्यवता", "धैर्यवतम्", "धैर्यवती", "धैर्यवानि"],
+      correctIndex: 2,
+      explanation: "धैर्यवत् का स्त्रीलिंग रूप धैर्यवती है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-369",
+      question: "'धनवती' शब्द का स्त्री प्रत्यय लगाने से पहले का प्रातिपदिक क्या है?",
+      options: ["धनवत्", "धनवान्", "धनवती", "धनता"],
+      correctIndex: 0,
+      explanation: "धनवत् प्रातिपदिक में ङीप् प्रत्यय से धनवती बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-370",
+      question: "'बुद्धिमती' शब्द में कौन-सा स्त्री प्रत्यय है?",
+      options: ["टाप्", "ङीप्", "तल्", "त्व"],
+      correctIndex: 1,
+      explanation: "बुद्धिमत् + ङीप् = बुद्धिमती।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-371",
+      question: "'योगी' का स्त्रीलिंग रूप क्या है?",
+      options: ["योगिनी", "योगा", "योगिनम्", "योगिनः"],
+      correctIndex: 0,
+      explanation: "योगिन् का स्त्रीलिंग रूप योगिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-372",
+      question: "'धनी' का स्त्रीलिंग रूप क्या है?",
+      options: ["धना", "धनिका", "धनिनी", "धनम्"],
+      correctIndex: 2,
+      explanation: "धनिन् का स्त्रीलिंग रूप धनिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-373",
+      question: "'गुणी' का स्त्रीलिंग रूप क्या है?",
+      options: ["गुणा", "गुणिनी", "गुणम्", "गुणिनः"],
+      correctIndex: 1,
+      explanation: "गुणिन् का स्त्रीलिंग रूप गुणिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-374",
+      question: "'बली' का स्त्रीलिंग रूप क्या है?",
+      options: ["बला", "बलम्", "बलिनः", "बलिनी"],
+      correctIndex: 3,
+      explanation: "बलिन् का स्त्रीलिंग रूप बलिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-375",
+      question: "'सुखी' का स्त्रीलिंग रूप क्या है?",
+      options: ["सुखिनी", "सुखा", "सुखम्", "सुखिनः"],
+      correctIndex: 0,
+      explanation: "सुखिन् का स्त्रीलिंग रूप सुखिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-376",
+      question: "'दुःखी' का स्त्रीलिंग रूप क्या है?",
+      options: ["दुःखा", "दुःखिनी", "दुःखम्", "दुःखिनः"],
+      correctIndex: 1,
+      explanation: "दुःखिन् का स्त्रीलिंग रूप दुःखिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-377",
+      question: "'रोगी' का स्त्रीलिंग रूप क्या है?",
+      options: ["रोगा", "रोगम्", "रोगिणी", "रोगिनः"],
+      correctIndex: 2,
+      explanation: "रोगिन् का स्त्रीलिंग रूप रोगिणी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-378",
+      question: "'ज्ञानी' का स्त्रीलिंग रूप क्या है?",
+      options: ["ज्ञाना", "ज्ञानम्", "ज्ञानिनः", "ज्ञानिनी"],
+      correctIndex: 3,
+      explanation: "ज्ञानिन् का स्त्रीलिंग रूप ज्ञानिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-379",
+      question: "'त्यागी' का स्त्रीलिंग रूप क्या है?",
+      options: ["त्यागिनी", "त्यागा", "त्यागम्", "त्यागिनः"],
+      correctIndex: 0,
+      explanation: "त्यागिन् का स्त्रीलिंग रूप त्यागिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-380",
+      question: "'तपस्वी' का स्त्रीलिंग रूप क्या है?",
+      options: ["तपस्वा", "तपस्विनी", "तपस्विनम्", "तपस्विनः"],
+      correctIndex: 1,
+      explanation: "तपस्विन् का स्त्रीलिंग रूप तपस्विनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-381",
+      question: "'तेजस्वी' का स्त्रीलिंग रूप क्या है?",
+      options: ["तेजस्वा", "तेजस्विनम्", "तेजस्विनी", "तेजस्विनः"],
+      correctIndex: 2,
+      explanation: "तेजस्विन् का स्त्रीलिंग रूप तेजस्विनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-382",
+      question: "'यशस्वी' का स्त्रीलिंग रूप क्या है?",
+      options: ["यशस्वा", "यशस्विनम्", "यशस्विनः", "यशस्विनी"],
+      correctIndex: 3,
+      explanation: "यशस्विन् का स्त्रीलिंग रूप यशस्विनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-383",
+      question: "'योगिनी' शब्द का सही स्त्री प्रत्यय-विभाजन क्या है?",
+      options: ["योगिन् + ङीप्", "योगिन् + टाप्", "योगिन् + तल्", "योगिन् + त्व"],
+      correctIndex: 0,
+      explanation: "योगिन् में ङीप् प्रत्यय लगाने से योगिनी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-384",
+      question: "'हस्ती' का स्त्रीलिंग रूप क्या है?",
+      options: ["हस्ता", "हस्तिनी", "हस्तम्", "हस्तिनः"],
+      correctIndex: 1,
+      explanation: "हस्तिन् का स्त्रीलिंग रूप हस्तिनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-385",
+      question: "'पक्षी' का स्त्रीलिंग रूप क्या है?",
+      options: ["पक्षा", "पक्षम्", "पक्षिणी", "पक्षिणः"],
+      correctIndex: 2,
+      explanation: "पक्षिन् का स्त्रीलिंग रूप पक्षिणी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-386",
+      question: "'इन्द्र' की पत्नी के लिए कौन-सा स्त्रीलिंग शब्द प्रयुक्त होता है?",
+      options: ["इन्द्रा", "इन्द्रिका", "इन्द्रम्", "इन्द्राणी"],
+      correctIndex: 3,
+      explanation: "इन्द्राणी इन्द्र की पत्नी का नाम है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-387",
+      question: "'इन्द्राणी' शब्द के निर्माण में कौन-सा स्त्री प्रत्यय प्रयुक्त होता है?",
+      options: ["ङीष्", "टाप्", "क्त्वा", "तुमुन्"],
+      correctIndex: 0,
+      explanation: "इन्द्र से इन्द्राणी बनाने में ङीष् प्रत्यय और आनुक् आगम का प्रयोग होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-388",
+      question: "'वरुण' की पत्नी के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      options: ["वरुणा", "वरुणानी", "वरुणम्", "वरुणः"],
+      correctIndex: 1,
+      explanation: "वरुणानी वरुण की पत्नी का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-389",
+      question: "'आचार्य' की पत्नी के लिए कौन-सा विशेष स्त्रीलिंग शब्द प्रयुक्त होता है?",
+      options: ["आचार्यः", "आचार्यम्", "आचार्याणी", "आचार्येण"],
+      correctIndex: 2,
+      explanation: "आचार्याणी शब्द आचार्य की पत्नी का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-390",
+      question: "'भव' अर्थात् शिव की पत्नी का नाम क्या है?",
+      options: ["भवः", "भवम्", "भवेन", "भवानी"],
+      correctIndex: 3,
+      explanation: "भवानी शिव की पत्नी पार्वती का एक नाम है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-391",
+      question: "'मातुल' की पत्नी के लिए कौन-सा शब्द प्रयुक्त होता है?",
+      options: ["मातुलानी", "मातुलः", "मातुलम्", "मातुलेन"],
+      correctIndex: 0,
+      explanation: "मातुलानी का अर्थ मामी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-392",
+      question: "'यवन' का स्त्रीलिंग रूप क्या है?",
+      options: ["यवना", "यवनी", "यवनम्", "यवनः"],
+      correctIndex: 1,
+      explanation: "यवन का स्त्रीलिंग रूप यवनी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-393",
+      question: "'राजन्' का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?",
+      options: ["राजा", "राजम्", "राज्ञी", "राज्ञः"],
+      correctIndex: 2,
+      explanation: "राजन् का स्त्रीलिंग रूप राज्ञी है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-394",
+      question: "'राज्ञी' शब्द के निर्माण में कौन-सा स्त्री प्रत्यय प्रयुक्त होता है?",
+      options: ["टाप्", "तल्", "त्व", "ङीप्"],
+      correctIndex: 3,
+      explanation: "राजन् में ङीप् प्रत्यय तथा आवश्यक वर्ण-परिवर्तन से राज्ञी बनता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-395",
+      question: "निम्नलिखित में से कौन-सा पुल्लिंग और स्त्रीलिंग का सही युग्म है?",
+      options: ["शिक्षक — शिक्षिका", "बालक — बालकम्", "देव — देवः", "योगी — योगम्"],
+      correctIndex: 0,
+      explanation: "शिक्षक का स्त्रीलिंग रूप शिक्षिका है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-396",
+      question: "निम्नलिखित में से कौन-सा स्त्रीलिंग रूप गलत है?",
+      options: ["कुमार — कुमारी", "बालक — बालकम्", "लेखक — लेखिका", "गायक — गायिका"],
+      correctIndex: 1,
+      explanation: "बालक का स्त्रीलिंग रूप बालिका है, बालकम् नहीं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-397",
+      question: "'बाला' और 'कुमारी' में क्रमशः कौन-से स्त्री प्रत्यय हैं?",
+      options: ["ङीप् और टाप्", "तल् और त्व", "टाप् और ङीप्", "क्त्वा और ल्यप्"],
+      correctIndex: 2,
+      explanation: "बाला में टाप् तथा कुमारी में ङीप् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-398",
+      question: "निम्नलिखित में से किस शब्द में टाप् प्रत्यय नहीं है?",
+      options: ["बाला", "प्रिया", "सरला", "कुमारी"],
+      correctIndex: 3,
+      explanation: "कुमारी शब्द में ङीप् प्रत्यय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-399",
+      question: "निम्नलिखित में से कौन-सा स्त्री प्रत्ययों का समूह है?",
+      options: ["टाप्, ङीप्, ङीष्, ङीन्", "क्त्वा, ल्यप्, तुमुन्", "मतुप्, तल्, त्व", "प्र, परा, अप, अनु"],
+      correctIndex: 0,
+      explanation: "टाप्, ङीप्, ङीष् और ङीन् स्त्री प्रत्यय हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-400",
+      question: "स्त्री प्रत्यय का मुख्य कार्य क्या है?",
+      options: ["धातु का अर्थ बदलना", "स्त्रीलिंग शब्दों का निर्माण करना", "भूतकाल का बोध कराना", "उपसर्ग का निर्माण करना"],
+      correctIndex: 1,
+      explanation: "स्त्री प्रत्ययों का मुख्य कार्य स्त्रीलिंग प्रातिपदिकों का निर्माण करना है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-401",
+      question: "जिन शब्दों के रूप में लिंग, वचन और विभक्ति के कारण परिवर्तन नहीं होता, उन्हें क्या कहते हैं?",
+      options: ["संज्ञा", "सर्वनाम", "अव्यय", "विशेषण"],
+      correctIndex: 2,
+      explanation: "अव्यय शब्दों का रूप अपरिवर्तित रहता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-402",
+      question: "निम्नलिखित में से कौन-सा अव्यय है?",
+      options: ["च", "बालकः", "लता", "फलम्"],
+      correctIndex: 0,
+      explanation: "च एक अव्यय है, जिसका अर्थ और होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-403",
+      question: "निम्नलिखित में से कौन-सा अव्यय नहीं है?",
+      options: ["अत्र", "तत्र", "सर्वदा", "बालकः"],
+      correctIndex: 3,
+      explanation: "बालकः एक संज्ञा पद है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-404",
+      question: "'अत्र' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["वहाँ", "यहाँ", "कहाँ", "जहाँ"],
+      correctIndex: 1,
+      explanation: "अत्र का अर्थ यहाँ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-405",
+      question: "'तत्र' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["वहाँ", "यहाँ", "कब", "कैसे"],
+      correctIndex: 0,
+      explanation: "तत्र किसी स्थान का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-406",
+      question: "'कुत्र' अव्यय का अर्थ क्या है?",
+      options: ["यहाँ", "वहाँ", "कहाँ", "कभी"],
+      correctIndex: 2,
+      explanation: "कुत्र स्थान पूछने के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-407",
+      question: "'यत्र' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["वहाँ", "यहाँ", "कहाँ", "जहाँ"],
+      correctIndex: 3,
+      explanation: "यत्र का अर्थ जहाँ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-408",
+      question: "'सर्वत्र' अव्यय का अर्थ क्या है?",
+      options: ["कहीं नहीं", "सब जगह", "एक जगह", "वहाँ"],
+      correctIndex: 1,
+      explanation: "सर्वत्र का अर्थ सभी स्थानों पर होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-409",
+      question: "'अन्यत्र' अव्यय का अर्थ क्या है?",
+      options: ["दूसरी जगह", "यहाँ", "सब जगह", "उसी जगह"],
+      correctIndex: 0,
+      explanation: "अन्यत्र का अर्थ किसी अन्य स्थान पर है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-410",
+      question: "'एकत्र' अव्यय का अर्थ क्या है?",
+      options: ["अलग-अलग", "चारों ओर", "एक स्थान पर", "दूर"],
+      correctIndex: 2,
+      explanation: "एकत्र का अर्थ एक जगह या इकट्ठे होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-411",
+      question: "'अद्य' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["कल", "आज", "परसों", "प्रतिदिन"],
+      correctIndex: 1,
+      explanation: "अद्य वर्तमान दिन का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-412",
+      question: "'श्वः' अव्यय का अर्थ क्या है?",
+      options: ["बीता हुआ कल", "आज", "प्रतिदिन", "आने वाला कल"],
+      correctIndex: 3,
+      explanation: "श्वः भविष्य के अगले दिन का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-413",
+      question: "'ह्यः' अव्यय का अर्थ क्या है?",
+      options: ["बीता हुआ कल", "आने वाला कल", "आज", "अभी"],
+      correctIndex: 0,
+      explanation: "ह्यः पिछले दिन का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-414",
+      question: "'परश्वः' अव्यय का अर्थ क्या है?",
+      options: ["आज", "बीता हुआ कल", "आने वाला परसों", "प्रतिदिन"],
+      correctIndex: 2,
+      explanation: "परश्वः आने वाले परसों का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-415",
+      question: "'परह्यः' अव्यय का अर्थ क्या है?",
+      options: ["आने वाला परसों", "बीता हुआ परसों", "आज", "अभी"],
+      correctIndex: 1,
+      explanation: "परह्यः दो दिन पहले का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-416",
+      question: "'इदानीम्' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["पहले", "बाद में", "कभी", "अभी"],
+      correctIndex: 3,
+      explanation: "इदानीम् वर्तमान समय का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-417",
+      question: "'अधुना' अव्यय का अर्थ क्या है?",
+      options: ["अब", "तब", "कब", "जब"],
+      correctIndex: 0,
+      explanation: "अधुना का अर्थ वर्तमान समय में होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-418",
+      question: "'कदा' अव्यय का अर्थ क्या है?",
+      options: ["जब", "तब", "कब", "अब"],
+      correctIndex: 2,
+      explanation: "कदा समय पूछने के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-419",
+      question: "'यदा' अव्यय का अर्थ क्या है?",
+      options: ["तब", "जब", "कब", "कभी"],
+      correctIndex: 1,
+      explanation: "यदा समय संबंधी उपवाक्य में प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-420",
+      question: "'तदा' अव्यय का अर्थ क्या है?",
+      options: ["जब", "कब", "अब", "तब"],
+      correctIndex: 3,
+      explanation: "तदा का अर्थ उस समय होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-421",
+      question: "'सदा' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["हमेशा", "कभी-कभी", "कभी नहीं", "तुरंत"],
+      correctIndex: 0,
+      explanation: "सदा का अर्थ हर समय होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-422",
+      question: "'सर्वदा' अव्यय का अर्थ क्या है?",
+      options: ["एक बार", "कभी", "सदैव", "बाद में"],
+      correctIndex: 2,
+      explanation: "सर्वदा का अर्थ हमेशा होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-423",
+      question: "'कदाचित्' अव्यय का अर्थ क्या है?",
+      options: ["हमेशा", "कभी या किसी समय", "प्रतिदिन", "कभी नहीं"],
+      correctIndex: 1,
+      explanation: "कदाचित् अनिश्चित समय का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-424",
+      question: "'प्रतिदिनम्' अव्यय का अर्थ क्या है?",
+      options: ["प्रत्येक सप्ताह", "प्रत्येक मास", "प्रत्येक वर्ष", "प्रत्येक दिन"],
+      correctIndex: 3,
+      explanation: "प्रतिदिनम् का अर्थ रोज होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-425",
+      question: "'प्रातः' अव्यय का अर्थ क्या है?",
+      options: ["सुबह", "दोपहर", "शाम", "रात"],
+      correctIndex: 0,
+      explanation: "प्रातः सुबह के समय का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-426",
+      question: "'सायम्' अव्यय का अर्थ क्या है?",
+      options: ["सुबह", "दोपहर", "शाम", "आधी रात"],
+      correctIndex: 2,
+      explanation: "सायम् संध्याकाल का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-427",
+      question: "'पूर्वम्' अव्यय का अर्थ क्या है?",
+      options: ["बाद में", "पहले", "तुरंत", "हमेशा"],
+      correctIndex: 1,
+      explanation: "पूर्वम् पहले के समय का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-428",
+      question: "'पश्चात्' अव्यय का अर्थ क्या है?",
+      options: ["पहले", "ऊपर", "नीचे", "बाद में"],
+      correctIndex: 3,
+      explanation: "पश्चात् का अर्थ बाद में या पीछे होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-429",
+      question: "'सपदि' अव्यय का अर्थ क्या है?",
+      options: ["तुरंत", "धीरे-धीरे", "कभी-कभी", "बहुत देर से"],
+      correctIndex: 0,
+      explanation: "सपदि का अर्थ तत्काल होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-430",
+      question: "'झटिति' अव्यय का अर्थ क्या है?",
+      options: ["धीरे", "पहले", "तुरंत", "बाद में"],
+      correctIndex: 2,
+      explanation: "झटिति शीघ्रता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-431",
+      question: "'शनैः' अव्यय का अर्थ क्या है?",
+      options: ["शीघ्र", "धीरे", "जोर से", "तुरंत"],
+      correctIndex: 1,
+      explanation: "शनैः धीमी गति का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-432",
+      question: "'शीघ्रम्' अव्यय का अर्थ क्या है?",
+      options: ["धीरे", "कभी", "बाद में", "जल्दी"],
+      correctIndex: 3,
+      explanation: "शीघ्रम् का अर्थ जल्दी होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-433",
+      question: "'सहसा' अव्यय का अर्थ क्या है?",
+      options: ["अचानक", "प्रतिदिन", "धीरे-धीरे", "हमेशा"],
+      correctIndex: 0,
+      explanation: "सहसा आकस्मिक क्रिया का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-434",
+      question: "'पुनः' अव्यय का अर्थ क्या है?",
+      options: ["कभी नहीं", "केवल एक बार", "फिर से", "अभी"],
+      correctIndex: 2,
+      explanation: "पुनः किसी कार्य के दोबारा होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-435",
+      question: "'पुनः पुनः' का अर्थ क्या है?",
+      options: ["कभी-कभी", "बार-बार", "एक बार", "कभी नहीं"],
+      correctIndex: 1,
+      explanation: "पुनः पुनः किसी कार्य की आवृत्ति बताता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-436",
+      question: "'सकृत्' अव्यय का अर्थ क्या है?",
+      options: ["दो बार", "तीन बार", "बार-बार", "एक बार"],
+      correctIndex: 3,
+      explanation: "सकृत् का अर्थ एक बार होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-437",
+      question: "'द्विः' अव्यय का अर्थ क्या है?",
+      options: ["दो बार", "एक बार", "तीन बार", "चार बार"],
+      correctIndex: 0,
+      explanation: "द्विः दो बार होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-438",
+      question: "'त्रिः' अव्यय का अर्थ क्या है?",
+      options: ["दो बार", "चार बार", "तीन बार", "एक बार"],
+      correctIndex: 2,
+      explanation: "त्रिः का अर्थ तीन बार होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-439",
+      question: "'बहुधा' अव्यय का अर्थ क्या है?",
+      options: ["एक प्रकार से", "अनेक प्रकार से", "दो बार", "कभी नहीं"],
+      correctIndex: 1,
+      explanation: "बहुधा अनेक प्रकारों का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-440",
+      question: "'कथम्' अव्यय का अर्थ क्या है?",
+      options: ["कब", "कहाँ", "क्यों", "कैसे"],
+      correctIndex: 3,
+      explanation: "कथम् क्रिया की रीति पूछने के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-441",
+      question: "'यथा' अव्यय का अर्थ क्या है?",
+      options: ["जैसे", "वैसे", "कैसे", "कहाँ"],
+      correctIndex: 0,
+      explanation: "यथा किसी रीति या प्रकार का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-442",
+      question: "'तथा' अव्यय का अर्थ क्या है?",
+      options: ["जैसे", "कैसे", "वैसे", "क्यों"],
+      correctIndex: 2,
+      explanation: "तथा का अर्थ उसी प्रकार होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-443",
+      question: "'कुतः' अव्यय का स्थान संबंधी अर्थ क्या है?",
+      options: ["कहाँ", "कहाँ से", "यहाँ", "वहाँ"],
+      correctIndex: 1,
+      explanation: "कुतः किसी स्थान के स्रोत को पूछने के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-444",
+      question: "'यतः' अव्यय का स्थान संबंधी अर्थ क्या है?",
+      options: ["वहाँ से", "यहाँ से", "कहाँ से", "जहाँ से"],
+      correctIndex: 3,
+      explanation: "यतः का अर्थ जिस स्थान से होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-445",
+      question: "'ततः' अव्यय का स्थान संबंधी अर्थ क्या है?",
+      options: ["वहाँ से", "यहाँ से", "कहाँ से", "जहाँ से"],
+      correctIndex: 0,
+      explanation: "ततः का अर्थ उस स्थान से होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-446",
+      question: "'इतः' अव्यय का अर्थ क्या है?",
+      options: ["वहाँ से", "कहाँ से", "यहाँ से", "जहाँ से"],
+      correctIndex: 2,
+      explanation: "इतः निकटवर्ती स्थान से प्रस्थान का बोध करा सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-447",
+      question: "'अतः' अव्यय का कारण संबंधी अर्थ क्या है?",
+      options: ["लेकिन", "इसलिए", "अथवा", "यदि"],
+      correctIndex: 1,
+      explanation: "अतः किसी कारण के परिणाम को व्यक्त करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-448",
+      question: "'च' अव्यय का हिन्दी अर्थ क्या है?",
+      options: ["या", "लेकिन", "नहीं", "और"],
+      correctIndex: 3,
+      explanation: "च दो शब्दों या वाक्यांशों को जोड़ता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-449",
+      question: "'वा' अव्यय का अर्थ क्या है?",
+      options: ["अथवा", "और", "नहीं", "केवल"],
+      correctIndex: 0,
+      explanation: "वा विकल्प का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-450",
+      question: "'अथवा' अव्यय का अर्थ क्या है?",
+      options: ["क्योंकि", "इसलिए", "या", "तथा"],
+      correctIndex: 2,
+      explanation: "अथवा का प्रयोग विकल्प व्यक्त करने के लिए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-451",
+      question: "'अपि' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["नहीं", "भी", "केवल", "किन्तु"],
+      correctIndex: 1,
+      explanation: "अपि का अर्थ भी होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-452",
+      question: "'एव' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["भी", "और", "या", "ही"],
+      correctIndex: 3,
+      explanation: "एव किसी शब्द के अर्थ पर विशेष बल देता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-453",
+      question: "'तु' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["परन्तु", "और", "अथवा", "इसलिए"],
+      correctIndex: 0,
+      explanation: "तु विरोध या भिन्नता व्यक्त करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-454",
+      question: "'किन्तु' अव्यय का अर्थ क्या है?",
+      options: ["क्योंकि", "इसलिए", "लेकिन", "और"],
+      correctIndex: 2,
+      explanation: "किन्तु विरोधी विचारों को जोड़ता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-455",
+      question: "'परन्तु' अव्यय का अर्थ क्या है?",
+      options: ["अथवा", "लेकिन", "इसलिए", "क्योंकि"],
+      correctIndex: 1,
+      explanation: "परन्तु विरोध का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-456",
+      question: "'यदि' अव्यय का अर्थ क्या है?",
+      options: ["तब", "जब", "इसलिए", "अगर"],
+      correctIndex: 3,
+      explanation: "यदि शर्त का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-457",
+      question: "'तर्हि' अव्यय का अर्थ क्या है?",
+      options: ["तो", "यदि", "क्योंकि", "और"],
+      correctIndex: 0,
+      explanation: "तर्हि का प्रयोग शर्त के परिणाम को व्यक्त करने के लिए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-458",
+      question: "'यद्यपि' अव्यय का अर्थ क्या है?",
+      options: ["इसलिए", "क्योंकि", "यद्यपि या हालाँकि", "अथवा"],
+      correctIndex: 2,
+      explanation: "यद्यपि किसी तथ्य को स्वीकार करते हुए विरोधी कथन प्रस्तुत करता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-459",
+      question: "'तथापि' अव्यय का अर्थ क्या है?",
+      options: ["इसलिए", "फिर भी", "क्योंकि", "अथवा"],
+      correctIndex: 1,
+      explanation: "तथापि का प्रयोग विरोधी परिणाम व्यक्त करने के लिए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-460",
+      question: "'यतः' अव्यय का कारणवाचक अर्थ क्या है?",
+      options: ["अथवा", "लेकिन", "इसलिए", "क्योंकि"],
+      correctIndex: 3,
+      explanation: "यतः कारण बताने के लिए भी प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-461",
+      question: "'न' अव्यय का अर्थ क्या है?",
+      options: ["नहीं", "हाँ", "भी", "ही"],
+      correctIndex: 0,
+      explanation: "न निषेध का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-462",
+      question: "'मा' अव्यय का निषेधात्मक अर्थ क्या है?",
+      options: ["हाँ", "अवश्य", "मत", "भी"],
+      correctIndex: 2,
+      explanation: "मा किसी कार्य को करने से रोकने के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-463",
+      question: "'आम्' अव्यय का अर्थ क्या है?",
+      options: ["नहीं", "हाँ", "कभी", "शायद"],
+      correctIndex: 1,
+      explanation: "आम् स्वीकृति का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-464",
+      question: "'अवश्यम्' अव्यय का अर्थ क्या है?",
+      options: ["कभी नहीं", "शायद", "कभी-कभी", "जरूर"],
+      correctIndex: 3,
+      explanation: "अवश्यम् निश्चितता या आवश्यकता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-465",
+      question: "'नूनम्' अव्यय का अर्थ क्या है?",
+      options: ["निश्चय ही", "कभी नहीं", "धीरे-धीरे", "यहाँ"],
+      correctIndex: 0,
+      explanation: "नूनम् निश्चितता का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-466",
+      question: "'खलु' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["नहीं", "कहाँ", "वास्तव में", "कभी"],
+      correctIndex: 2,
+      explanation: "खलु कथन की पुष्टि या विशेष बल के लिए प्रयुक्त होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-467",
+      question: "'हि' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["अथवा", "क्योंकि या निश्चय ही", "कहाँ", "कब"],
+      correctIndex: 1,
+      explanation: "हि कारण या कथन पर बल व्यक्त कर सकता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-468",
+      question: "'इति' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["यहाँ", "वहाँ", "कब", "ऐसा"],
+      correctIndex: 3,
+      explanation: "इति का प्रयोग कथन या उद्धरण की समाप्ति में होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-469",
+      question: "'इव' अव्यय का अर्थ क्या है?",
+      options: ["के समान", "के बिना", "के साथ", "के लिए"],
+      correctIndex: 0,
+      explanation: "इव उपमा का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-470",
+      question: "'सह' अव्यय का अर्थ क्या है?",
+      options: ["बिना", "दूर", "साथ", "ऊपर"],
+      correctIndex: 2,
+      explanation: "सह किसी के साथ होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-471",
+      question: "'विना' अव्यय का अर्थ क्या है?",
+      options: ["साथ", "बिना", "पास", "सामने"],
+      correctIndex: 1,
+      explanation: "विना किसी वस्तु या व्यक्ति के अभाव का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-472",
+      question: "'अलम्' अव्यय का सामान्य अर्थ क्या है?",
+      options: ["अधिक", "कम", "कभी", "पर्याप्त"],
+      correctIndex: 3,
+      explanation: "अलम् का अर्थ पर्याप्त या बस होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-473",
+      question: "'उपरि' अव्यय का अर्थ क्या है?",
+      options: ["ऊपर", "नीचे", "सामने", "पीछे"],
+      correctIndex: 0,
+      explanation: "उपरि ऊपरी स्थान का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-474",
+      question: "'अधः' अव्यय का अर्थ क्या है?",
+      options: ["ऊपर", "सामने", "नीचे", "पास"],
+      correctIndex: 2,
+      explanation: "अधः निचले स्थान का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-475",
+      question: "'बहिः' अव्यय का अर्थ क्या है?",
+      options: ["अंदर", "बाहर", "ऊपर", "नीचे"],
+      correctIndex: 1,
+      explanation: "बहिः बाहरी स्थान का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-476",
+      question: "'अन्तः' अव्यय का अर्थ क्या है?",
+      options: ["बाहर", "ऊपर", "दूर", "अंदर"],
+      correctIndex: 3,
+      explanation: "अन्तः आंतरिक स्थान का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-477",
+      question: "'पुरतः' अव्यय का अर्थ क्या है?",
+      options: ["सामने", "पीछे", "ऊपर", "नीचे"],
+      correctIndex: 0,
+      explanation: "पुरतः आगे या सामने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-478",
+      question: "'पृष्ठतः' अव्यय का अर्थ क्या है?",
+      options: ["सामने", "ऊपर", "पीछे", "अंदर"],
+      correctIndex: 2,
+      explanation: "पृष्ठतः पीछे की दिशा का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-479",
+      question: "'समन्ततः' अव्यय का अर्थ क्या है?",
+      options: ["एक ओर", "चारों ओर", "नीचे", "अंदर"],
+      correctIndex: 1,
+      explanation: "समन्ततः सभी दिशाओं का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-480",
+      question: "'उभयतः' अव्यय का अर्थ क्या है?",
+      options: ["एक ओर", "चारों ओर", "कहीं नहीं", "दोनों ओर"],
+      correctIndex: 3,
+      explanation: "उभयतः दोनों दिशाओं का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-481",
+      question: "'उच्चैः' अव्यय का अर्थ क्या है?",
+      options: ["ऊँचे स्वर में", "धीरे स्वर में", "कभी-कभी", "चुपचाप"],
+      correctIndex: 0,
+      explanation: "उच्चैः ऊँचे स्वर या ऊँचाई का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-482",
+      question: "'नीचैः' अव्यय का अर्थ क्या है?",
+      options: ["ऊँचे स्वर में", "शीघ्रता से", "धीमे स्वर में", "अचानक"],
+      correctIndex: 2,
+      explanation: "नीचैः नीचे या धीमे स्वर का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-483",
+      question: "'वृथा' अव्यय का अर्थ क्या है?",
+      options: ["सफलतापूर्वक", "व्यर्थ", "अवश्य", "प्रसन्नतापूर्वक"],
+      correctIndex: 1,
+      explanation: "वृथा निष्फल या निरर्थक कार्य का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-484",
+      question: "'स्वयम्' अव्यय का अर्थ क्या है?",
+      options: ["दूसरा", "सभी", "कोई", "स्वयं"],
+      correctIndex: 3,
+      explanation: "स्वयम् अपने आप का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-485",
+      question: "'मिथ्या' अव्यय का अर्थ क्या है?",
+      options: ["झूठा या असत्य रूप से", "सत्य रूप से", "धीरे-धीरे", "जल्दी"],
+      correctIndex: 0,
+      explanation: "मिथ्या असत्य या गलत रूप से होने का बोध कराता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-486",
+      question: "'रामः ____ विद्यालयं गच्छति।' वाक्य में 'प्रतिदिन' के लिए सही अव्यय चुनिए।",
+      options: ["ह्यः", "श्वः", "प्रतिदिनम्", "कुत्र"],
+      correctIndex: 2,
+      explanation: "रामः प्रतिदिनम् विद्यालयं गच्छति अर्थात् राम रोज विद्यालय जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-487",
+      question: "'त्वं ____ गच्छसि?' वाक्य में 'कहाँ' के लिए सही अव्यय क्या होगा?",
+      options: ["अत्र", "कुत्र", "तत्र", "सर्वत्र"],
+      correctIndex: 1,
+      explanation: "त्वं कुत्र गच्छसि अर्थात् तुम कहाँ जाते हो?",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-488",
+      question: "'____ रविवासरः अस्ति।' वाक्य में 'आज' के लिए सही अव्यय चुनिए।",
+      options: ["ह्यः", "श्वः", "कदा", "अद्य"],
+      correctIndex: 3,
+      explanation: "अद्य रविवासरः अस्ति अर्थात् आज रविवार है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-489",
+      question: "'अहं ____ विद्यालयं गमिष्यामि।' वाक्य में 'आने वाले कल' के लिए सही अव्यय चुनिए।",
+      options: ["श्वः", "ह्यः", "परह्यः", "यदा"],
+      correctIndex: 0,
+      explanation: "अहं श्वः विद्यालयं गमिष्यामि अर्थात् मैं कल विद्यालय जाऊँगा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-490",
+      question: "'____ अहं विद्यालयम् अगच्छम्।' वाक्य में 'बीते हुए कल' के लिए सही अव्यय चुनिए।",
+      options: ["श्वः", "परश्वः", "ह्यः", "कदा"],
+      correctIndex: 2,
+      explanation: "ह्यः अहं विद्यालयम् अगच्छम् अर्थात् मैं बीते हुए कल विद्यालय गया था।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-491",
+      question: "'रामः श्यामः ____ पठतः।' रिक्त स्थान में सही संयोजक अव्यय चुनिए।",
+      options: ["न", "च", "मा", "विना"],
+      correctIndex: 1,
+      explanation: "रामः श्यामः च पठतः अर्थात् राम और श्याम पढ़ते हैं।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-492",
+      question: "'____ परिश्रमं करोषि, तर्हि सफलः भविष्यसि।' रिक्त स्थान में सही अव्यय चुनिए।",
+      options: ["तदा", "अत्र", "पुनः", "यदि"],
+      correctIndex: 3,
+      explanation: "यदि और तर्हि का प्रयोग शर्त तथा उसके परिणाम के लिए होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-493",
+      question: "'यदा सूर्यः उदेति, ____ प्रकाशः भवति।' रिक्त स्थान में सही अव्यय चुनिए।",
+      options: ["तदा", "कदा", "कुत्र", "कथम्"],
+      correctIndex: 0,
+      explanation: "यदा और तदा का प्रयोग जब और तब के अर्थ में होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-494",
+      question: "'यत्र धर्मः, ____ जयः।' रिक्त स्थान में सही अव्यय चुनिए।",
+      options: ["कुत्र", "कदा", "तत्र", "कथम्"],
+      correctIndex: 2,
+      explanation: "यत्र धर्मः तत्र जयः अर्थात् जहाँ धर्म है, वहाँ विजय है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-495",
+      question: "'____ राजा तथा प्रजा।' रिक्त स्थान में सही अव्यय चुनिए।",
+      options: ["कदा", "यथा", "तदा", "कुत्र"],
+      correctIndex: 1,
+      explanation: "यथा राजा तथा प्रजा अर्थात् जैसा राजा वैसी प्रजा।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-496",
+      question: "'____ गच्छ।' वाक्य में 'मत जाओ' के लिए सही अव्यय चुनिए।",
+      options: ["अपि", "एव", "च", "मा"],
+      correctIndex: 3,
+      explanation: "मा गच्छ का अर्थ मत जाओ होता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-497",
+      question: "'सः मित्रेण ____ गच्छति।' रिक्त स्थान में 'साथ' के लिए सही अव्यय चुनिए।",
+      options: ["सह", "विना", "बहिः", "अधः"],
+      correctIndex: 0,
+      explanation: "सः मित्रेण सह गच्छति अर्थात् वह मित्र के साथ जाता है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-498",
+      question: "'जलं ____ जीवनं न सम्भवति।' रिक्त स्थान में सही अव्यय चुनिए।",
+      options: ["सह", "अपि", "विना", "च"],
+      correctIndex: 2,
+      explanation: "जलं विना जीवनं न सम्भवति अर्थात् जल के बिना जीवन संभव नहीं है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-499",
+      question: "निम्नलिखित में से कौन-सा अव्यय और अर्थ का युग्म गलत है?",
+      options: ["अद्य — आज", "श्वः — बीता हुआ कल", "अत्र — यहाँ", "सर्वदा — हमेशा"],
+      correctIndex: 1,
+      explanation: "श्वः का अर्थ आने वाला कल है, जबकि ह्यः का अर्थ बीता हुआ कल है।",
+    ),
+    MCQQuestion(
+      id: "BSEB-10-SKG-03-500",
+      question: "अव्यय शब्दों के संबंध में कौन-सा कथन सही है?",
+      options: ["इनके रूप केवल लिंग के अनुसार बदलते हैं।", "इनके रूप केवल वचन के अनुसार बदलते हैं।", "इनके रूप केवल विभक्ति के अनुसार बदलते हैं।", "इनके रूप लिंग, वचन और विभक्ति के कारण नहीं बदलते हैं।"],
+      correctIndex: 3,
+      explanation: "अव्यय शब्दों का प्रमुख लक्षण उनके रूप का अपरिवर्तित रहना है।",
+    ),
+  ];
 }
-
-प्रश्न 1. संस्कृत व्याकरण में उपसर्गों की संख्या कितनी है?
-A. 18
-B. 20
-C. 22
-D. 25
-सही उत्तर: C. 22
-व्याख्या: संस्कृत व्याकरण में कुल 22 उपसर्ग होते हैं।
-
-प्रश्न 2. उपसर्ग का प्रयोग धातु के किस भाग में होता है?
-A. पहले
-B. बाद में
-C. मध्य में
-D. अंत में
-सही उत्तर: A. पहले
-व्याख्या: उपसर्ग धातु के पहले जुड़कर उसके अर्थ में परिवर्तन करता है।
-
-प्रश्न 3. 'प्रहारः' शब्द में कौन-सा उपसर्ग है?
-A. परा
-B. प्रति
-C. परि
-D. प्र
-सही उत्तर: D. प्र
-व्याख्या: प्रहारः शब्द में 'प्र' उपसर्ग है।
-
-प्रश्न 4. 'पराजयः' शब्द में कौन-सा उपसर्ग है?
-A. परि
-B. परा
-C. प्रति
-D. प्र
-सही उत्तर: B. परा
-व्याख्या: परा + जयः = पराजयः।
-
-प्रश्न 5. 'अपमानः' शब्द में कौन-सा उपसर्ग है?
-A. अनु
-B. अव
-C. अप
-D. अभि
-सही उत्तर: C. अप
-व्याख्या: अप + मानः = अपमानः।
-
-प्रश्न 6. 'अनुकरणम्' शब्द में कौन-सा उपसर्ग है?
-A. अनु
-B. अप
-C. अव
-D. अधि
-सही उत्तर: A. अनु
-व्याख्या: अनु + करणम् = अनुकरणम्।
-
-प्रश्न 7. 'अवगुणः' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अनु
-C. अप
-D. अव
-सही उत्तर: D. अव
-व्याख्या: अव + गुणः = अवगुणः।
-
-प्रश्न 8. 'निगमनम्' शब्द में कौन-सा उपसर्ग है?
-A. निर्
-B. नि
-C. निस्
-D. अनु
-सही उत्तर: B. नि
-व्याख्या: नि + गमनम् = निगमनम्।
-
-प्रश्न 9. 'निर्दोषः' शब्द में कौन-सा उपसर्ग है?
-A. नि
-B. दुर्
-C. निर्
-D. सु
-सही उत्तर: C. निर्
-व्याख्या: निर् + दोषः = निर्दोषः।
-
-प्रश्न 10. 'निष्कपटः' शब्द में कौन-सा उपसर्ग है?
-A. निस्
-B. नि
-C. सु
-D. दुर्
-सही उत्तर: A. निस्
-व्याख्या: निस् + कपटः = निष्कपटः।
-
-प्रश्न 11. 'दुर्गुणः' शब्द में कौन-सा उपसर्ग है?
-A. सु
-B. नि
-C. निर्
-D. दुर्
-सही उत्तर: D. दुर्
-व्याख्या: दुर् + गुणः = दुर्गुणः।
-
-प्रश्न 12. 'दुष्कर्म' शब्द में कौन-सा उपसर्ग है?
-A. दुर्
-B. दुस्
-C. निर्
-D. सु
-सही उत्तर: B. दुस्
-व्याख्या: दुस् + कर्म = दुष्कर्म।
-
-प्रश्न 13. 'सुगन्धः' शब्द में कौन-सा उपसर्ग है?
-A. सम्
-B. सह
-C. सु
-D. अनु
-सही उत्तर: C. सु
-व्याख्या: सु + गन्धः = सुगन्धः।
-
-प्रश्न 14. 'उत्थानम्' शब्द में कौन-सा उपसर्ग है?
-A. उद्
-B. उप
-C. अनु
-D. अव
-सही उत्तर: A. उद्
-व्याख्या: उद् + स्थानम् = उत्थानम्।
-
-प्रश्न 15. 'अभिमानः' शब्द में कौन-सा उपसर्ग है?
-A. अधि
-B. अति
-C. अनु
-D. अभि
-सही उत्तर: D. अभि
-व्याख्या: अभि + मानः = अभिमानः।
-
-प्रश्न 16. 'अधिकारः' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अधि
-C. अति
-D. अपि
-सही उत्तर: B. अधि
-व्याख्या: अधि + कारः = अधिकारः।
-
-प्रश्न 17. 'अतिवृष्टिः' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अधि
-C. अति
-D. अनु
-सही उत्तर: C. अति
-व्याख्या: अति + वृष्टिः = अतिवृष्टिः।
-
-प्रश्न 18. 'प्रतिकारः' शब्द में कौन-सा उपसर्ग है?
-A. प्रति
-B. परि
-C. परा
-D. प्र
-सही उत्तर: A. प्रति
-व्याख्या: प्रति + कारः = प्रतिकारः।
-
-प्रश्न 19. 'परिक्रमा' शब्द में कौन-सा उपसर्ग है?
-A. प्रति
-B. प्र
-C. परा
-D. परि
-सही उत्तर: D. परि
-व्याख्या: परि + क्रमा = परिक्रमा।
-
-प्रश्न 20. 'उपकारः' शब्द में कौन-सा उपसर्ग है?
-A. उद्
-B. उप
-C. अप
-D. अव
-सही उत्तर: B. उप
-व्याख्या: उप + कारः = उपकारः।
-
-प्रश्न 21. 'आगमनम्' शब्द में कौन-सा उपसर्ग है?
-A. अनु
-B. अभि
-C. आ
-D. अव
-सही उत्तर: C. आ
-व्याख्या: आ + गमनम् = आगमनम्।
-
-प्रश्न 22. 'वियोगः' शब्द में कौन-सा उपसर्ग है?
-A. वि
-B. नि
-C. सु
-D. प्रति
-सही उत्तर: A. वि
-व्याख्या: वि + योगः = वियोगः।
-
-प्रश्न 23. 'संगमः' शब्द में कौन-सा उपसर्ग है?
-A. सु
-B. अनु
-C. नि
-D. सम्
-सही उत्तर: D. सम्
-व्याख्या: सम् + गमः = संगमः।
-
-प्रश्न 24. 'अपिधानम्' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अपि
-C. अधि
-D. अति
-सही उत्तर: B. अपि
-व्याख्या: अपि + धानम् = अपिधानम्।
-
-प्रश्न 25. 'प्रगमनम्' शब्द का सही उपसर्ग-विभाजन क्या है?
-A. परा + गमनम्
-B. परि + गमनम्
-C. प्र + गमनम्
-D. प्रति + गमनम्
-सही उत्तर: C. प्र + गमनम्
-व्याख्या: प्रगमनम् में 'प्र' उपसर्ग है।
-
-प्रश्न 26. 'प्रवेशः' शब्द में कौन-सा उपसर्ग है?
-A. प्र
-B. प्रति
-C. परि
-D. परा
-सही उत्तर: A. प्र
-व्याख्या: प्र + वेशः = प्रवेशः।
-
-प्रश्न 27. 'पराभवः' शब्द का सही उपसर्ग-विभाजन क्या है?
-A. परि + भवः
-B. प्रति + भवः
-C. प्र + भवः
-D. परा + भवः
-सही उत्तर: D. परा + भवः
-व्याख्या: पराभवः का अर्थ पराजय है और इसमें 'परा' उपसर्ग है।
-
-प्रश्न 28. 'अपहरणम्' शब्द में कौन-सा उपसर्ग है?
-A. अव
-B. अप
-C. अनु
-D. अभि
-सही उत्तर: B. अप
-व्याख्या: अप + हरणम् = अपहरणम्।
-
-प्रश्न 29. 'अनुगमनम्' शब्द में कौन-सा उपसर्ग है?
-A. अव
-B. अप
-C. अनु
-D. अति
-सही उत्तर: C. अनु
-व्याख्या: अनु + गमनम् = अनुगमनम्।
-
-प्रश्न 30. 'अवरोधः' शब्द में कौन-सा उपसर्ग है?
-A. अव
-B. अप
-C. आ
-D. अभि
-सही उत्तर: A. अव
-व्याख्या: अव + रोधः = अवरोधः।
-
-प्रश्न 31. 'निवासः' शब्द में कौन-सा उपसर्ग है?
-A. निस्
-B. निर्
-C. वि
-D. नि
-सही उत्तर: D. नि
-व्याख्या: नि + वासः = निवासः।
-
-प्रश्न 32. 'निर्भयः' शब्द का सही उपसर्ग-विभाजन क्या है?
-A. नि + भयः
-B. निर् + भयः
-C. दुर् + भयः
-D. सु + भयः
-सही उत्तर: B. निर् + भयः
-व्याख्या: निर्भयः का अर्थ भय से रहित है।
-
-प्रश्न 33. 'निष्फलः' शब्द में कौन-सा उपसर्ग है?
-A. नि
-B. निर्
-C. निस्
-D. सु
-सही उत्तर: C. निस्
-व्याख्या: निस् + फलः = निष्फलः।
-
-प्रश्न 34. 'दुर्जनः' शब्द में कौन-सा उपसर्ग है?
-A. दुर्
-B. निर्
-C. सु
-D. नि
-सही उत्तर: A. दुर्
-व्याख्या: दुर् + जनः = दुर्जनः।
-
-प्रश्न 35. 'दुश्चरित्रम्' शब्द में कौन-सा उपसर्ग है?
-A. सु
-B. निर्
-C. वि
-D. दुस्
-सही उत्तर: D. दुस्
-व्याख्या: दुस् + चरित्रम् = दुश्चरित्रम्।
-
-प्रश्न 36. 'सुपुत्रः' शब्द का सही उपसर्ग-विभाजन क्या है?
-A. सम् + पुत्रः
-B. सु + पुत्रः
-C. अनु + पुत्रः
-D. उप + पुत्रः
-सही उत्तर: B. सु + पुत्रः
-व्याख्या: सुपुत्रः का अर्थ अच्छा पुत्र है।
-
-प्रश्न 37. 'उद्गमः' शब्द में कौन-सा उपसर्ग है?
-A. उप
-B. अव
-C. उद्
-D. अनु
-सही उत्तर: C. उद्
-व्याख्या: उद् + गमः = उद्गमः।
-
-प्रश्न 38. 'अभिनयः' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अधि
-C. अति
-D. अपि
-सही उत्तर: A. अभि
-व्याख्या: अभि + नयः = अभिनयः।
-
-प्रश्न 39. 'अधिवासः' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अति
-C. अनु
-D. अधि
-सही उत्तर: D. अधि
-व्याख्या: अधि + वासः = अधिवासः।
-
-प्रश्न 40. 'अतिक्रमणम्' शब्द में कौन-सा उपसर्ग है?
-A. अधि
-B. अति
-C. अभि
-D. अनु
-सही उत्तर: B. अति
-व्याख्या: अति + क्रमणम् = अतिक्रमणम्।
-
-प्रश्न 41. 'प्रतिदिनम्' शब्द में कौन-सा उपसर्ग है?
-A. परि
-B. परा
-C. प्रति
-D. प्र
-सही उत्तर: C. प्रति
-व्याख्या: प्रति + दिनम् = प्रतिदिनम्।
-
-प्रश्न 42. 'परिवर्तनम्' शब्द में कौन-सा उपसर्ग है?
-A. परि
-B. प्रति
-C. परा
-D. प्र
-सही उत्तर: A. परि
-व्याख्या: परि + वर्तनम् = परिवर्तनम्।
-
-प्रश्न 43. 'उपदेशः' शब्द में कौन-सा उपसर्ग है?
-A. उद्
-B. अप
-C. अव
-D. उप
-सही उत्तर: D. उप
-व्याख्या: उप + देशः = उपदेशः।
-
-प्रश्न 44. 'आहारः' शब्द में कौन-सा उपसर्ग है?
-A. अव
-B. आ
-C. अनु
-D. अप
-सही उत्तर: B. आ
-व्याख्या: आ + हारः = आहारः।
-
-प्रश्न 45. 'विनाशः' शब्द में कौन-सा उपसर्ग है?
-A. नि
-B. निर्
-C. वि
-D. सु
-सही उत्तर: C. वि
-व्याख्या: वि + नाशः = विनाशः।
-
-प्रश्न 46. 'संयोगः' शब्द का सही उपसर्ग-विभाजन क्या है?
-A. सम् + योगः
-B. सु + योगः
-C. वि + योगः
-D. अनु + योगः
-सही उत्तर: A. सम् + योगः
-व्याख्या: सम् उपसर्ग के जुड़ने से संयोगः बनता है।
-
-प्रश्न 47. 'प्रकाशः' शब्द में कौन-सा उपसर्ग है?
-A. परि
-B. प्रति
-C. परा
-D. प्र
-सही उत्तर: D. प्र
-व्याख्या: प्र + काशः = प्रकाशः।
-
-प्रश्न 48. 'पराक्रमः' शब्द में कौन-सा उपसर्ग है?
-A. परि
-B. परा
-C. प्रति
-D. प्र
-सही उत्तर: B. परा
-व्याख्या: परा + क्रमः = पराक्रमः।
-
-प्रश्न 49. 'अपकारः' शब्द में कौन-सा उपसर्ग है?
-A. उप
-B. अनु
-C. अप
-D. अव
-सही उत्तर: C. अप
-व्याख्या: अप + कारः = अपकारः।
-
-प्रश्न 50. 'अनुशासनम्' शब्द में कौन-सा उपसर्ग है?
-A. अनु
-B. अव
-C. अप
-D. अभि
-सही उत्तर: A. अनु
-व्याख्या: अनु + शासनम् = अनुशासनम्।
-
-प्रश्न 51. 'अवतारः' शब्द में कौन-सा उपसर्ग है?
-A. आ
-B. अनु
-C. अप
-D. अव
-सही उत्तर: D. अव
-व्याख्या: अव + तारः = अवतारः।
-
-प्रश्न 52. 'निबन्धः' शब्द में कौन-सा उपसर्ग है?
-A. निर्
-B. नि
-C. निस्
-D. वि
-सही उत्तर: B. नि
-व्याख्या: नि + बन्धः = निबन्धः।
-
-प्रश्न 53. 'निर्गमनम्' शब्द में कौन-सा उपसर्ग है?
-A. नि
-B. वि
-C. निर्
-D. सु
-सही उत्तर: C. निर्
-व्याख्या: निर् + गमनम् = निर्गमनम्।
-
-प्रश्न 54. 'निश्चलः' शब्द में कौन-सा उपसर्ग है?
-A. निस्
-B. नि
-C. निर्
-D. वि
-सही उत्तर: A. निस्
-व्याख्या: निस् + चलः = निश्चलः।
-
-प्रश्न 55. 'दुर्बलः' शब्द में कौन-सा उपसर्ग है?
-A. निर्
-B. नि
-C. सु
-D. दुर्
-सही उत्तर: D. दुर्
-व्याख्या: दुर् + बलः = दुर्बलः।
-
-प्रश्न 56. 'दुष्प्रापः' शब्द में आरम्भिक उपसर्ग कौन-सा है?
-A. निर्
-B. दुस्
-C. सु
-D. प्रति
-सही उत्तर: B. दुस्
-व्याख्या: दुस् + प्रापः = दुष्प्रापः।
-
-प्रश्न 57. 'सुलभः' शब्द में कौन-सा उपसर्ग है?
-A. सम्
-B. उप
-C. सु
-D. वि
-सही उत्तर: C. सु
-व्याख्या: सु + लभः = सुलभः।
-
-प्रश्न 58. 'उद्धारः' शब्द में कौन-सा उपसर्ग है?
-A. उद्
-B. उप
-C. अनु
-D. अव
-सही उत्तर: A. उद्
-व्याख्या: उद् + हारः = उद्धारः।
-
-प्रश्न 59. 'अभिवादनम्' शब्द में कौन-सा उपसर्ग है?
-A. अधि
-B. अति
-C. अपि
-D. अभि
-सही उत्तर: D. अभि
-व्याख्या: अभि + वादनम् = अभिवादनम्।
-
-प्रश्न 60. 'अध्ययनम्' शब्द में कौन-सा उपसर्ग है?
-A. अभि
-B. अधि
-C. अति
-D. अनु
-सही उत्तर: B. अधि
-व्याख्या: अधि + अयनम् = अध्ययनम्।
-
-प्रश्न 61. 'अत्याचारः' शब्द में आरम्भिक उपसर्ग कौन-सा है?
-A. अधि
-B. अभि
-C. अति
-D. अनु
-सही उत्तर: C. अति
-व्याख्या: अति + आचारः = अत्याचारः।
-
-प्रश्न 62. 'प्रतियोगिता' शब्द में कौन-सा उपसर्ग है?
-A. प्रति
-B. परि
-C. परा
-D. प्र
-सही उत्तर: A. प्रति
-व्याख्या: प्रति + योगिता = प्रतियोगिता।
-
-प्रश्न 63. 'परिभ्रमणम्' शब्द में कौन-सा उपसर्ग है?
-A. प्रति
-B. प्र
-C. परा
-D. परि
-सही उत्तर: D. परि
-व्याख्या: परि + भ्रमणम् = परिभ्रमणम्।
-
-प्रश्न 64. 'उपवनम्' शब्द में कौन-सा उपसर्ग है?
-A. उद्
-B. उप
-C. अप
-D. अव
-सही उत्तर: B. उप
-व्याख्या: उप + वनम् = उपवनम्।
-
-प्रश्न 65. 'आकर्षणम्' शब्द में कौन-सा उपसर्ग है?
-A. अप
-B. अव
-C. आ
-D. अनु
-सही उत्तर: C. आ
-व्याख्या: आ + कर्षणम् = आकर्षणम्।
-
-प्रश्न 66. 'विभागः' शब्द में कौन-सा उपसर्ग है?
-A. वि
-B. नि
-C. सु
-D. सम्
-सही उत्तर: A. वि
-व्याख्या: वि + भागः = विभागः।
-
-प्रश्न 67. 'सम्पत्तिः' शब्द में कौन-सा उपसर्ग है?
-A. सु
-B. नि
-C. वि
-D. सम्
-सही उत्तर: D. सम्
-व्याख्या: सम् + पत्तिः = सम्पत्तिः।
-
-प्रश्न 68. निम्नलिखित में से कौन-सा उपसर्ग है?
-A. क्त्वा
-B. प्र
-C. तुमुन्
-D. ल्यप्
-सही उत्तर: B. प्र
-व्याख्या: 'प्र' उपसर्ग है, जबकि अन्य विकल्प कृत् प्रत्यय हैं।
-
-प्रश्न 69. निम्नलिखित में से कौन-सा उपसर्ग नहीं है?
-A. अनु
-B. प्रति
-C. क्त्वा
-D. परि
-सही उत्तर: C. क्त्वा
-व्याख्या: क्त्वा कृत् प्रत्यय है, उपसर्ग नहीं।
-
-प्रश्न 70. 'सु' उपसर्ग सामान्यतः किस अर्थ का बोध कराता है?
-A. अच्छा
-B. बुरा
-C. विपरीत
-D. रहित
-सही उत्तर: A. अच्छा
-व्याख्या: सु उपसर्ग श्रेष्ठता या अच्छाई का बोध करा सकता है।
-
-प्रश्न 71. 'दुर्' उपसर्ग सामान्यतः किस अर्थ का बोध कराता है?
-A. अच्छा
-B. समीप
-C. साथ
-D. बुरा या कठिन
-सही उत्तर: D. बुरा या कठिन
-व्याख्या: दुर् उपसर्ग बुराई या कठिनाई का बोध करा सकता है।
-
-प्रश्न 72. 'अति' उपसर्ग सामान्यतः किस अर्थ में प्रयुक्त होता है?
-A. कमी
-B. अधिकता
-C. निकटता
-D. अभाव
-सही उत्तर: B. अधिकता
-व्याख्या: अति उपसर्ग सीमा से अधिक होने का बोध करा सकता है।
-
-प्रश्न 73. 'उप' उपसर्ग किस अर्थ का बोध करा सकता है?
-A. विरोध
-B. अभाव
-C. समीपता
-D. अधिकता
-सही उत्तर: C. समीपता
-व्याख्या: उप उपसर्ग निकटता का बोध करा सकता है।
-
-प्रश्न 74. 'अनु' उपसर्ग सामान्यतः किस अर्थ में प्रयुक्त होता है?
-A. पीछे या अनुसरण
-B. विरोध
-C. अधिकता
-D. अभाव
-सही उत्तर: A. पीछे या अनुसरण
-व्याख्या: अनु उपसर्ग पीछे चलने या अनुसरण का बोध करा सकता है।
-
-प्रश्न 75. 'परि' उपसर्ग किस अर्थ का बोध करा सकता है?
-A. नीचे
-B. पीछे
-C. अभाव
-D. चारों ओर
-सही उत्तर: D. चारों ओर
-व्याख्या: परिक्रमा जैसे शब्दों में परि चारों ओर का बोध कराता है।
-
-प्रश्न 76. 'सम्' उपसर्ग सामान्यतः किस अर्थ का बोध करा सकता है?
-A. अलगाव
-B. साथ या एकत्र
-C. विरोध
-D. अभाव
-सही उत्तर: B. साथ या एकत्र
-व्याख्या: सम् उपसर्ग मिलन या एकत्र होने का बोध करा सकता है।
-
-प्रश्न 77. 'वि' उपसर्ग किस अर्थ का बोध करा सकता है?
-A. समीपता
-B. मिलन
-C. पृथकता
-D. अच्छाई
-सही उत्तर: C. पृथकता
-व्याख्या: वियोग जैसे शब्दों में वि अलगाव का बोध कराता है।
-
-प्रश्न 78. 'निर्' उपसर्ग किस अर्थ का बोध करा सकता है?
-A. रहित
-B. अधिक
-C. समीप
-D. साथ
-सही उत्तर: A. रहित
-व्याख्या: निर्दोष और निर्भय जैसे शब्दों में निर् अभाव का बोध कराता है।
-
-प्रश्न 79. 'सु + गमः' से कौन-सा शब्द बनेगा?
-A. दुर्गमः
-B. आगमः
-C. निर्गमः
-D. सुगमः
-सही उत्तर: D. सुगमः
-व्याख्या: सुगमः का अर्थ आसानी से पहुँचने योग्य है।
-
-प्रश्न 80. 'दुर् + गमः' से कौन-सा शब्द बनेगा?
-A. सुगमः
-B. दुर्गमः
-C. आगमः
-D. संगमः
-सही उत्तर: B. दुर्गमः
-व्याख्या: दुर्गमः का अर्थ कठिनाई से पहुँचने योग्य है।
-
-प्रश्न 81. 'प्र + गति:' से कौन-सा शब्द बनेगा?
-A. परागतिः
-B. प्रतिगतिः
-C. प्रगतिः
-D. अवगतिः
-सही उत्तर: C. प्रगतिः
-व्याख्या: प्र + गतिः = प्रगतिः।
-
-प्रश्न 82. 'उप + स्थितिः' से कौन-सा शब्द बनेगा?
-A. उपस्थितिः
-B. प्रस्थितिः
-C. अवस्थितिः
-D. संस्थितिः
-सही उत्तर: A. उपस्थितिः
-व्याख्या: उप उपसर्ग के जुड़ने से उपस्थितिः शब्द बनता है।
-
-प्रश्न 83. 'वि + चारः' से कौन-सा शब्द बनेगा?
-A. प्रचारः
-B. आचारः
-C. संचारः
-D. विचारः
-सही उत्तर: D. विचारः
-व्याख्या: वि + चारः = विचारः।
-
-प्रश्न 84. 'सम् + चारः' से कौन-सा शब्द बनेगा?
-A. विचारः
-B. संचारः
-C. प्रचारः
-D. आचारः
-सही उत्तर: B. संचारः
-व्याख्या: सम् उपसर्ग के जुड़ने से संचारः शब्द बनता है।
-
-प्रश्न 85. 'प्र + चारः' से कौन-सा शब्द बनेगा?
-A. विचारः
-B. आचारः
-C. प्रचारः
-D. संचारः
-सही उत्तर: C. प्रचारः
-व्याख्या: प्र + चारः = प्रचारः।
-
-प्रश्न 86. 'आ + चारः' से कौन-सा शब्द बनेगा?
-A. आचारः
-B. विचारः
-C. प्रचारः
-D. संचारः
-सही उत्तर: A. आचारः
-व्याख्या: आ + चारः = आचारः।
-
-प्रश्न 87. 'उद् + घाटनम्' से कौन-सा शब्द बनेगा?
-A. उपघाटनम्
-B. प्रघाटनम्
-C. अवघाटनम्
-D. उद्घाटनम्
-सही उत्तर: D. उद्घाटनम्
-व्याख्या: उद् उपसर्ग के जुड़ने से उद्घाटनम् शब्द बनता है।
-
-प्रश्न 88. 'अभि + नन्दनम्' से कौन-सा शब्द बनेगा?
-A. अनुनन्दनम्
-B. अभिनन्दनम्
-C. अधिनन्दनम्
-D. उपनन्दनम्
-सही उत्तर: B. अभिनन्दनम्
-व्याख्या: अभि + नन्दनम् = अभिनन्दनम्।
-
-प्रश्न 89. 'अधि + ईशः' से कौन-सा शब्द बनेगा?
-A. अभीशः
-B. अतीशः
-C. अधीशः
-D. उपेशः
-सही उत्तर: C. अधीशः
-व्याख्या: अधि और ईशः के संयोग से अधीशः बनता है।
-
-प्रश्न 90. 'अति + अन्तम्' से कौन-सा शब्द बनेगा?
-A. अत्यन्तम्
-B. अध्यान्तम्
-C. अभ्यन्तम्
-D. पर्यन्तम्
-सही उत्तर: A. अत्यन्तम्
-व्याख्या: अति + अन्तम् में यण् सन्धि से अत्यन्तम् बनता है।
-
-प्रश्न 91. 'प्रति + उत्तरम्' से कौन-सा शब्द बनेगा?
-A. परोत्तरम्
-B. प्रउत्तरम्
-C. परित्तरम्
-D. प्रत्युत्तरम्
-सही उत्तर: D. प्रत्युत्तरम्
-व्याख्या: प्रति + उत्तरम् में यण् सन्धि से प्रत्युत्तरम् बनता है।
-
-प्रश्न 92. 'परि + ईक्षा' से कौन-सा शब्द बनेगा?
-A. प्रतीक्षा
-B. परीक्षा
-C. समीक्षा
-D. उपेक्षा
-सही उत्तर: B. परीक्षा
-व्याख्या: परि + ईक्षा = परीक्षा।
-
-प्रश्न 93. 'उप + आसना' से कौन-सा शब्द बनेगा?
-A. अपासना
-B. अवासना
-C. उपासना
-D. अनुसना
-सही उत्तर: C. उपासना
-व्याख्या: उप + आसना में दीर्घ सन्धि से उपासना बनता है।
-
-प्रश्न 94. 'आ + गच्छति' से कौन-सा शब्द बनेगा?
-A. आगच्छति
-B. अनुगच्छति
-C. निर्गच्छति
-D. उपगच्छति
-सही उत्तर: A. आगच्छति
-व्याख्या: आ उपसर्ग गच्छति के पहले जुड़कर आने का अर्थ देता है।
-
-प्रश्न 95. निम्नलिखित में से किस शब्द में 'प्रति' उपसर्ग है?
-A. परिभाषा
-B. पराजयः
-C. प्रहारः
-D. प्रतिज्ञा
-सही उत्तर: D. प्रतिज्ञा
-व्याख्या: प्रति + ज्ञा = प्रतिज्ञा।
-
-प्रश्न 96. निम्नलिखित में से किस शब्द में 'वि' उपसर्ग है?
-A. निवेदनम्
-B. विशेषः
-C. उपदेशः
-D. प्रवेशः
-सही उत्तर: B. विशेषः
-व्याख्या: वि + शेषः = विशेषः।
-
-प्रश्न 97. निम्नलिखित में से कौन-सा उपसर्ग और शब्द का युग्म सही है?
-A. प्र — पराजयः
-B. अनु — अपमानः
-C. उप — उपकारः
-D. वि — निवासः
-सही उत्तर: C. उप — उपकारः
-व्याख्या: उपकारः शब्द में उप उपसर्ग है।
-
-प्रश्न 98. निम्नलिखित में से कौन-सा उपसर्ग-विभाजन गलत है?
-A. परि + जयः = पराजयः
-B. सु + गुणः = सुगुणः
-C. वि + योगः = वियोगः
-D. उप + कारः = उपकारः
-सही उत्तर: A. परि + जयः = पराजयः
-व्याख्या: पराजयः का सही विभाजन परा + जयः है।
-
-प्रश्न 99. पाणिनि के अनुसार उपसर्ग की संज्ञा किस सूत्र से होती है?
-A. सुप्तिङन्तं पदम्
-B. हलन्त्यम्
-C. आदिरन्त्येन सहेता
-D. उपसर्गाः क्रियायोगे
-सही उत्तर: D. उपसर्गाः क्रियायोगे
-व्याख्या: क्रिया के साथ प्रयुक्त प्रादि शब्दों की उपसर्ग संज्ञा होती है।
-
-प्रश्न 100. संस्कृत के 22 उपसर्गों का सही समूह कौन-सा है?
-A. प्र, परा, अप, अनु, अव, नि, निर्, निस्, दुर्, दुस्, वि, आ, सु, उद्, अभि, प्रति, परि, उप, अधि, अति, अपि, सम्
-B. प्र, परा, अनु, क्त्वा, ल्यप्, तुमुन्
-C. सु, वि, क्त, शतृ, शानच्
-D. प्र, अनु, टाप्, ङीप्, तल्
-सही उत्तर: A. प्र, परा, अप, अनु, अव, नि, निर्, निस्, दुर्, दुस्, वि, आ, सु, उद्, अभि, प्रति, परि, उप, अधि, अति, अपि, सम्
-व्याख्या: विकल्प A में संस्कृत व्याकरण के सभी 22 उपसर्ग दिए गए हैं।
-
-प्रश्न 101. धातु के अंत में लगने वाले प्रत्यय को क्या कहते हैं?
-A. तद्धित प्रत्यय
-B. कृत् प्रत्यय
-C. स्त्री प्रत्यय
-D. उपसर्ग
-सही उत्तर: B. कृत् प्रत्यय
-व्याख्या: धातु के बाद लगने वाले कृत् प्रत्यय से कृदन्त शब्द बनते हैं।
-
-प्रश्न 102. कृत् प्रत्यय से बने शब्द क्या कहलाते हैं?
-A. कृदन्त
-B. तद्धितान्त
-C. उपसर्ग
-D. समास
-सही उत्तर: A. कृदन्त
-व्याख्या: धातु और कृत् प्रत्यय के योग से बने शब्द कृदन्त कहलाते हैं।
-
-प्रश्न 103. निम्नलिखित में से कौन-सा कृत् प्रत्यय है?
-A. टाप्
-B. ङीप्
-C. क्त्वा
-D. मतुप्
-सही उत्तर: C. क्त्वा
-व्याख्या: क्त्वा धातु के साथ प्रयुक्त होने वाला कृत् प्रत्यय है।
-
-प्रश्न 104. 'क्त्वा' प्रत्यय का सामान्य अर्थ क्या होता है?
-A. करने वाला
-B. करने योग्य
-C. करने के लिए
-D. करके
-सही उत्तर: D. करके
-व्याख्या: क्त्वा प्रत्यय पहले पूर्ण हुई क्रिया का बोध कराता है।
-
-प्रश्न 105. 'गत्वा' शब्द में कौन-सा प्रत्यय है?
-A. ल्यप्
-B. क्त्वा
-C. तुमुन्
-D. क्त
-सही उत्तर: B. क्त्वा
-व्याख्या: गम् + क्त्वा = गत्वा।
-
-प्रश्न 106. 'पठ् + क्त्वा' से कौन-सा शब्द बनेगा?
-A. पठित्वा
-B. पठितुम्
-C. पठितः
-D. पठन्
-सही उत्तर: A. पठित्वा
-व्याख्या: पठ् धातु में क्त्वा प्रत्यय लगाने से पठित्वा बनता है।
-
-प्रश्न 107. 'लिखित्वा' शब्द में मूल धातु कौन-सी है?
-A. पठ्
-B. दृश्
-C. लिख्
-D. गम्
-सही उत्तर: C. लिख्
-व्याख्या: लिख् + क्त्वा = लिखित्वा।
-
-प्रश्न 108. 'कृ + क्त्वा' का सही रूप क्या है?
-A. कर्तुम्
-B. कृतः
-C. करणम्
-D. कृत्वा
-सही उत्तर: D. कृत्वा
-व्याख्या: कृ धातु में क्त्वा प्रत्यय लगाने से कृत्वा बनता है।
-
-प्रश्न 109. 'दृष्ट्वा' शब्द में कौन-सा प्रत्यय है?
-A. क्त
-B. क्त्वा
-C. ल्यप्
-D. शतृ
-सही उत्तर: B. क्त्वा
-व्याख्या: दृश् + क्त्वा = दृष्ट्वा।
-
-प्रश्न 110. 'भुज् + क्त्वा' से कौन-सा शब्द बनेगा?
-A. भुक्त्वा
-B. भोक्तुम्
-C. भुक्तः
-D. भोजनम्
-सही उत्तर: A. भुक्त्वा
-व्याख्या: भुज् धातु में क्त्वा प्रत्यय लगाने से भुक्त्वा बनता है।
-
-प्रश्न 111. 'पीत्वा' शब्द की मूल धातु क्या है?
-A. पत्
-B. पठ्
-C. पा
-D. पच्
-सही उत्तर: C. पा
-व्याख्या: पा + क्त्वा = पीत्वा।
-
-प्रश्न 112. 'श्रु + क्त्वा' का सही रूप क्या है?
-A. श्रोतुम्
-B. श्रुतः
-C. श्रवणम्
-D. श्रुत्वा
-सही उत्तर: D. श्रुत्वा
-व्याख्या: श्रु धातु में क्त्वा प्रत्यय लगाने से श्रुत्वा बनता है।
-
-प्रश्न 113. 'हसित्वा' शब्द का अर्थ क्या है?
-A. हँसने के लिए
-B. हँसकर
-C. हँसने वाला
-D. हँसने योग्य
-सही उत्तर: B. हँसकर
-व्याख्या: हस् + क्त्वा = हसित्वा।
-
-प्रश्न 114. 'दा + क्त्वा' से कौन-सा शब्द बनेगा?
-A. दत्त्वा
-B. दातुम्
-C. दत्तः
-D. दानम्
-सही उत्तर: A. दत्त्वा
-व्याख्या: दा धातु में क्त्वा प्रत्यय लगाने से दत्त्वा बनता है।
-
-प्रश्न 115. 'नीत्वा' शब्द में मूल धातु कौन-सी है?
-A. नृत्
-B. नम्
-C. नी
-D. नश्
-सही उत्तर: C. नी
-व्याख्या: नी + क्त्वा = नीत्वा।
-
-प्रश्न 116. 'स्ना + क्त्वा' का सही रूप क्या है?
-A. स्नातुम्
-B. स्नातः
-C. स्नानम्
-D. स्नात्वा
-सही उत्तर: D. स्नात्वा
-व्याख्या: स्ना धातु में क्त्वा प्रत्यय लगाने से स्नात्वा बनता है।
-
-प्रश्न 117. 'स्थित्वा' शब्द की मूल धातु कौन-सी है?
-A. स्मृ
-B. स्था
-C. सद्
-D. अस्
-सही उत्तर: B. स्था
-व्याख्या: स्था + क्त्वा = स्थित्वा।
-
-प्रश्न 118. 'ज्ञा + क्त्वा' से कौन-सा शब्द बनेगा?
-A. ज्ञात्वा
-B. ज्ञातुम्
-C. ज्ञातः
-D. ज्ञानम्
-सही उत्तर: A. ज्ञात्वा
-व्याख्या: ज्ञा धातु में क्त्वा प्रत्यय लगाने से ज्ञात्वा बनता है।
-
-प्रश्न 119. 'स्मृत्वा' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. स्मृ + क्त
-B. स्मृ + तुमुन्
-C. स्मृ + क्त्वा
-D. स्मृ + ल्यप्
-सही उत्तर: C. स्मृ + क्त्वा
-व्याख्या: स्मृत्वा का अर्थ स्मरण करके है।
-
-प्रश्न 120. 'त्यज् + क्त्वा' का सही रूप क्या है?
-A. त्यक्तः
-B. त्यक्तुम्
-C. त्यागः
-D. त्यक्त्वा
-सही उत्तर: D. त्यक्त्वा
-व्याख्या: त्यज् धातु में क्त्वा प्रत्यय लगाने से त्यक्त्वा बनता है।
-
-प्रश्न 121. उपसर्गयुक्त धातु में सामान्यतः क्त्वा के स्थान पर कौन-सा प्रत्यय होता है?
-A. तुमुन्
-B. ल्यप्
-C. क्तवतु
-D. शतृ
-सही उत्तर: B. ल्यप्
-व्याख्या: उपसर्गयुक्त धातु में पूर्वकालिक क्रिया के लिए सामान्यतः ल्यप् का प्रयोग होता है।
-
-प्रश्न 122. 'आगत्य' शब्द में कौन-सा प्रत्यय है?
-A. ल्यप्
-B. क्त्वा
-C. क्त
-D. तुमुन्
-सही उत्तर: A. ल्यप्
-व्याख्या: आ + गम् + ल्यप् = आगत्य।
-
-प्रश्न 123. 'प्र + नम् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. प्रणामः
-B. प्रणन्तुम्
-C. प्रणम्य
-D. प्रणतः
-सही उत्तर: C. प्रणम्य
-व्याख्या: प्र उपसर्ग और नम् धातु में ल्यप् प्रत्यय से प्रणम्य बनता है।
-
-प्रश्न 124. 'उपविश्य' शब्द का सही विभाजन क्या है?
-A. उप + विश् + क्त्वा
-B. उप + विश् + क्त
-C. उप + विश् + तुमुन्
-D. उप + विश् + ल्यप्
-सही उत्तर: D. उप + विश् + ल्यप्
-व्याख्या: उपविश्य का अर्थ बैठकर है।
-
-प्रश्न 125. 'वि + लोक् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. विलोकितः
-B. विलोक्य
-C. विलोकितुम्
-D. विलोकनम्
-सही उत्तर: B. विलोक्य
-व्याख्या: विलोक्य का अर्थ देखकर है।
-
-प्रश्न 126. 'प्रविश्य' शब्द की मूल धातु क्या है?
-A. विश्
-B. वस्
-C. वद्
-D. वृ
-सही उत्तर: A. विश्
-व्याख्या: प्र + विश् + ल्यप् = प्रविश्य।
-
-प्रश्न 127. 'आ + दा + ल्यप्' से कौन-सा शब्द बनेगा?
-A. आदानम्
-B. आदातुम्
-C. आदाय
-D. आदत्तः
-सही उत्तर: C. आदाय
-व्याख्या: आदाय का अर्थ लेकर है।
-
-प्रश्न 128. 'विहाय' शब्द में कौन-सा प्रत्यय है?
-A. क्त
-B. क्त्वा
-C. तुमुन्
-D. ल्यप्
-सही उत्तर: D. ल्यप्
-व्याख्या: वि + हा + ल्यप् = विहाय।
-
-प्रश्न 129. 'सम् + गम् + ल्यप्' का सही रूप क्या है?
-A. संगमः
-B. संगत्य
-C. संगतः
-D. संगन्तुम्
-सही उत्तर: B. संगत्य
-व्याख्या: संगत्य का अर्थ मिलकर है।
-
-प्रश्न 130. 'प्रहृत्य' शब्द का सही विभाजन क्या है?
-A. प्र + हृ + ल्यप्
-B. प्र + हृ + क्त्वा
-C. प्र + हृ + तुमुन्
-D. प्र + हृ + क्त
-सही उत्तर: A. प्र + हृ + ल्यप्
-व्याख्या: प्रहृत्य शब्द में ल्यप् प्रत्यय है।
-
-प्रश्न 131. 'अनु + गम् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. अनुगमनम्
-B. अनुगतः
-C. अनुगत्य
-D. अनुगन्तुम्
-सही उत्तर: C. अनुगत्य
-व्याख्या: अनुगत्य का अर्थ पीछे जाकर या अनुसरण करके है।
-
-प्रश्न 132. 'उत्थाय' शब्द की मूल धातु कौन-सी है?
-A. गम्
-B. कृ
-C. भू
-D. स्था
-सही उत्तर: D. स्था
-व्याख्या: उद् + स्था + ल्यप् = उत्थाय।
-
-प्रश्न 133. 'प्र + क्षाल् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. प्रक्षालनम्
-B. प्रक्षाल्य
-C. प्रक्षालितः
-D. प्रक्षालितुम्
-सही उत्तर: B. प्रक्षाल्य
-व्याख्या: प्रक्षाल्य का अर्थ धोकर है।
-
-प्रश्न 134. 'अवलोक्य' शब्द में कौन-सा प्रत्यय है?
-A. ल्यप्
-B. क्त्वा
-C. क्त
-D. शतृ
-सही उत्तर: A. ल्यप्
-व्याख्या: अव + लोक् + ल्यप् = अवलोक्य।
-
-प्रश्न 135. 'आ + नी + ल्यप्' का सही रूप क्या है?
-A. आनयनम्
-B. आनेतुम्
-C. आनीय
-D. आनीतः
-सही उत्तर: C. आनीय
-व्याख्या: आनीय का अर्थ लाकर है।
-
-प्रश्न 136. 'परित्यज्य' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. क्त
-C. तुमुन्
-D. ल्यप्
-सही उत्तर: D. ल्यप्
-व्याख्या: परि + त्यज् + ल्यप् = परित्यज्य।
-
-प्रश्न 137. 'वि + चिन्त् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. विचिन्तितः
-B. विचिन्त्य
-C. विचिन्तनम्
-D. विचिन्तितुम्
-सही उत्तर: B. विचिन्त्य
-व्याख्या: विचिन्त्य का अर्थ विचार करके है।
-
-प्रश्न 138. 'निपत्य' शब्द का सही विभाजन क्या है?
-A. नि + पत् + ल्यप्
-B. नि + पत् + क्त्वा
-C. नि + पत् + क्त
-D. नि + पत् + तुमुन्
-सही उत्तर: A. नि + पत् + ल्यप्
-व्याख्या: निपत्य का अर्थ गिरकर है।
-
-प्रश्न 139. 'प्र + आप् + ल्यप्' से कौन-सा शब्द बनेगा?
-A. प्राप्तः
-B. प्राप्तुम्
-C. प्राप्य
-D. प्राप्तिः
-सही उत्तर: C. प्राप्य
-व्याख्या: प्राप्य का अर्थ प्राप्त करके है।
-
-प्रश्न 140. निम्नलिखित में से कौन-सा ल्यप् प्रत्ययान्त शब्द नहीं है?
-A. आगत्य
-B. प्रणम्य
-C. उपविश्य
-D. पठित्वा
-सही उत्तर: D. पठित्वा
-व्याख्या: पठित्वा में क्त्वा प्रत्यय है।
-
-प्रश्न 141. 'तुमुन्' प्रत्यय किस अर्थ में प्रयुक्त होता है?
-A. करके
-B. करने के लिए
-C. करने वाला
-D. किया हुआ
-सही उत्तर: B. करने के लिए
-व्याख्या: तुमुन् प्रत्यय क्रिया के उद्देश्य का बोध कराता है।
-
-प्रश्न 142. 'गम् + तुमुन्' का सही रूप क्या है?
-A. गन्तुम्
-B. गत्वा
-C. गतः
-D. गच्छन्
-सही उत्तर: A. गन्तुम्
-व्याख्या: गन्तुम् का अर्थ जाने के लिए है।
-
-प्रश्न 143. 'पठितुम्' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. ल्यप्
-C. तुमुन्
-D. क्त
-सही उत्तर: C. तुमुन्
-व्याख्या: पठ् + तुमुन् = पठितुम्।
-
-प्रश्न 144. 'कृ + तुमुन्' से कौन-सा शब्द बनेगा?
-A. कृत्वा
-B. कृतः
-C. करणम्
-D. कर्तुम्
-सही उत्तर: D. कर्तुम्
-व्याख्या: कर्तुम् का अर्थ करने के लिए है।
-
-प्रश्न 145. 'द्रष्टुम्' शब्द की मूल धातु कौन-सी है?
-A. दा
-B. दृश्
-C. धृ
-D. दह्
-सही उत्तर: B. दृश्
-व्याख्या: दृश् + तुमुन् = द्रष्टुम्।
-
-प्रश्न 146. 'भुज् + तुमुन्' का सही रूप क्या है?
-A. भोक्तुम्
-B. भुक्त्वा
-C. भुक्तः
-D. भोजनम्
-सही उत्तर: A. भोक्तुम्
-व्याख्या: भोक्तुम् का अर्थ खाने के लिए है।
-
-प्रश्न 147. 'पातुम्' शब्द का अर्थ क्या है?
-A. पीकर
-B. पढ़ने के लिए
-C. पीने के लिए
-D. पीने वाला
-सही उत्तर: C. पीने के लिए
-व्याख्या: पा + तुमुन् = पातुम्।
-
-प्रश्न 148. 'श्रु + तुमुन्' से कौन-सा शब्द बनेगा?
-A. श्रुत्वा
-B. श्रुतः
-C. श्रवणम्
-D. श्रोतुम्
-सही उत्तर: D. श्रोतुम्
-व्याख्या: श्रोतुम् का अर्थ सुनने के लिए है।
-
-प्रश्न 149. 'दातुम्' शब्द में मूल धातु कौन-सी है?
-A. दृश्
-B. दा
-C. धा
-D. दह्
-सही उत्तर: B. दा
-व्याख्या: दा + तुमुन् = दातुम्।
-
-प्रश्न 150. 'लिख् + तुमुन्' से कौन-सा शब्द बनेगा?
-A. लिखितुम्
-B. लिखित्वा
-C. लिखितः
-D. लेखनम्
-सही उत्तर: A. लिखितुम्
-व्याख्या: लिखितुम् का अर्थ लिखने के लिए है।
-
-प्रश्न 151. 'हसितुम्' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. ल्यप्
-C. तुमुन्
-D. क्तवतु
-सही उत्तर: C. तुमुन्
-व्याख्या: हस् + तुमुन् = हसितुम्।
-
-प्रश्न 152. 'नी + तुमुन्' से कौन-सा शब्द बनेगा?
-A. नीत्वा
-B. नीतः
-C. नयनम्
-D. नेतुम्
-सही उत्तर: D. नेतुम्
-व्याख्या: नेतुम् का अर्थ ले जाने के लिए है।
-
-प्रश्न 153. 'स्थातुम्' शब्द की मूल धातु क्या है?
-A. सद्
-B. स्था
-C. स्मृ
-D. अस्
-सही उत्तर: B. स्था
-व्याख्या: स्था + तुमुन् = स्थातुम्।
-
-प्रश्न 154. 'ज्ञा + तुमुन्' से कौन-सा शब्द बनेगा?
-A. ज्ञातुम्
-B. ज्ञात्वा
-C. ज्ञातः
-D. ज्ञानम्
-सही उत्तर: A. ज्ञातुम्
-व्याख्या: ज्ञातुम् का अर्थ जानने के लिए है।
-
-प्रश्न 155. 'स्मर्तुम्' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. ल्यप्
-C. तुमुन्
-D. क्त
-सही उत्तर: C. तुमुन्
-व्याख्या: स्मृ + तुमुन् = स्मर्तुम्।
-
-प्रश्न 156. 'त्यज् + तुमुन्' का सही रूप क्या है?
-A. त्यक्त्वा
-B. त्यक्तः
-C. त्यागः
-D. त्यक्तुम्
-सही उत्तर: D. त्यक्तुम्
-व्याख्या: त्यक्तुम् का अर्थ छोड़ने के लिए है।
-
-प्रश्न 157. 'वक्तुम्' शब्द की मूल धातु कौन-सी है?
-A. वद्
-B. वच्
-C. वस्
-D. विश्
-सही उत्तर: B. वच्
-व्याख्या: वच् + तुमुन् = वक्तुम्।
-
-प्रश्न 158. 'भू + तुमुन्' से कौन-सा शब्द बनेगा?
-A. भवितुम्
-B. भूत्वा
-C. भूतः
-D. भवनम्
-सही उत्तर: A. भवितुम्
-व्याख्या: भवितुम् का अर्थ होने के लिए है।
-
-प्रश्न 159. 'क्रीडितुम्' शब्द का अर्थ क्या है?
-A. खेलकर
-B. खेलता हुआ
-C. खेलने के लिए
-D. खेला हुआ
-सही उत्तर: C. खेलने के लिए
-व्याख्या: क्रीड् + तुमुन् = क्रीडितुम्।
-
-प्रश्न 160. निम्नलिखित में से कौन-सा तुमुन् प्रत्ययान्त शब्द नहीं है?
-A. गन्तुम्
-B. पठितुम्
-C. कर्तुम्
-D. दृष्ट्वा
-सही उत्तर: D. दृष्ट्वा
-व्याख्या: दृष्ट्वा में क्त्वा प्रत्यय है।
-
-प्रश्न 161. 'क्त' प्रत्यय सामान्यतः किस काल का बोध कराता है?
-A. वर्तमान काल
-B. भूतकाल
-C. भविष्यत् काल
-D. आज्ञा
-सही उत्तर: B. भूतकाल
-व्याख्या: क्त प्रत्यय सामान्यतः पूर्ण हो चुकी क्रिया का बोध कराता है।
-
-प्रश्न 162. 'कृ + क्त' से कौन-सा पुल्लिंग रूप बनेगा?
-A. कृतः
-B. कृत्वा
-C. कर्तुम्
-D. कुर्वन्
-सही उत्तर: A. कृतः
-व्याख्या: कृ + क्त से कृत बनता है, जिसका पुल्लिंग रूप कृतः है।
-
-प्रश्न 163. 'गतः' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. तुमुन्
-C. क्त
-D. ल्यप्
-सही उत्तर: C. क्त
-व्याख्या: गम् + क्त से गत शब्द बनता है।
-
-प्रश्न 164. 'पठ् + क्त' का पुल्लिंग रूप क्या है?
-A. पठित्वा
-B. पठितुम्
-C. पठन्
-D. पठितः
-सही उत्तर: D. पठितः
-व्याख्या: पठ् धातु में क्त प्रत्यय से पठितः बनता है।
-
-प्रश्न 165. 'लिखितः' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. क्त
-C. ल्यप्
-D. तुमुन्
-सही उत्तर: B. क्त
-व्याख्या: लिख् + क्त से लिखित शब्द बनता है।
-
-प्रश्न 166. 'दृश् + क्त' का पुल्लिंग रूप क्या है?
-A. दृष्टः
-B. दृष्ट्वा
-C. द्रष्टुम्
-D. दर्शनम्
-सही उत्तर: A. दृष्टः
-व्याख्या: दृष्टः का अर्थ देखा हुआ है।
-
-प्रश्न 167. 'श्रुतः' शब्द की मूल धातु क्या है?
-A. स्मृ
-B. शृ
-C. श्रु
-D. श्रम्
-सही उत्तर: C. श्रु
-व्याख्या: श्रु + क्त से श्रुत शब्द बनता है।
-
-प्रश्न 168. 'दा + क्त' का पुल्लिंग रूप क्या है?
-A. दातुम्
-B. दत्त्वा
-C. दानम्
-D. दत्तः
-सही उत्तर: D. दत्तः
-व्याख्या: दत्तः का अर्थ दिया हुआ है।
-
-प्रश्न 169. 'पीतः' शब्द की मूल धातु कौन-सी है?
-A. पत्
-B. पा
-C. पच्
-D. पठ्
-सही उत्तर: B. पा
-व्याख्या: पा + क्त से पीत शब्द बनता है।
-
-प्रश्न 170. 'भुज् + क्त' का पुल्लिंग रूप क्या है?
-A. भुक्तः
-B. भुक्त्वा
-C. भोक्तुम्
-D. भोजनम्
-सही उत्तर: A. भुक्तः
-व्याख्या: भुक्तः का अर्थ खाया हुआ है।
-
-प्रश्न 171. 'क्तवतु' प्रत्यय किसका बोध कराता है?
-A. भविष्य में होने वाली क्रिया
-B. क्रिया के उद्देश्य
-C. भूतकाल में कार्य करने वाले कर्ता
-D. कार्य करने की योग्यता
-सही उत्तर: C. भूतकाल में कार्य करने वाले कर्ता
-व्याख्या: क्तवतु प्रत्यय भूतकाल में कार्य कर चुके कर्ता का बोध कराता है।
-
-प्रश्न 172. 'गम् + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. गतः
-B. गत्वा
-C. गन्तुम्
-D. गतवान्
-सही उत्तर: D. गतवान्
-व्याख्या: गतवान् का अर्थ गया हुआ या गया है।
-
-प्रश्न 173. 'पठितवान्' शब्द में कौन-सा प्रत्यय है?
-A. क्त
-B. क्तवतु
-C. शतृ
-D. तुमुन्
-सही उत्तर: B. क्तवतु
-व्याख्या: पठ् + क्तवतु से पठितवत् बनता है, जिसका रूप पठितवान् है।
-
-प्रश्न 174. 'कृ + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. कृतवान्
-B. कृतः
-C. कृत्वा
-D. कर्तुम्
-सही उत्तर: A. कृतवान्
-व्याख्या: कृतवान् का अर्थ कार्य कर चुका है।
-
-प्रश्न 175. 'लिखितवान्' शब्द की मूल धातु कौन-सी है?
-A. लभ्
-B. पठ्
-C. लिख्
-D. वद्
-सही उत्तर: C. लिख्
-व्याख्या: लिख् धातु में क्तवतु प्रत्यय से लिखितवान् रूप बनता है।
-
-प्रश्न 176. 'दृश् + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. दृष्टः
-B. दृष्ट्वा
-C. द्रष्टुम्
-D. दृष्टवान्
-सही उत्तर: D. दृष्टवान्
-व्याख्या: दृष्टवान् का अर्थ देख चुका है।
-
-प्रश्न 177. 'श्रुतवान्' शब्द में कौन-सा प्रत्यय है?
-A. क्त
-B. क्तवतु
-C. क्त्वा
-D. ल्यप्
-सही उत्तर: B. क्तवतु
-व्याख्या: श्रु धातु में क्तवतु प्रत्यय से श्रुतवान् रूप बनता है।
-
-प्रश्न 178. 'दा + क्तवतु' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. दत्तवान्
-B. दत्तः
-C. दत्त्वा
-D. दातुम्
-सही उत्तर: A. दत्तवान्
-व्याख्या: दत्तवान् का अर्थ दे चुका है।
-
-प्रश्न 179. 'गतवती' शब्द में कौन-सा कृत् प्रत्यय है?
-A. क्त
-B. क्त्वा
-C. क्तवतु
-D. तुमुन्
-सही उत्तर: C. क्तवतु
-व्याख्या: गतवती क्तवतु प्रत्ययान्त शब्द का स्त्रीलिंग रूप है।
-
-प्रश्न 180. 'भुक्तवान्' शब्द का अर्थ क्या है?
-A. खाने के लिए
-B. खाकर
-C. खाने योग्य
-D. खा चुका है
-सही उत्तर: D. खा चुका है
-व्याख्या: भुज् धातु में क्तवतु प्रत्यय से भुक्तवान् रूप बनता है।
-
-प्रश्न 181. 'शतृ' प्रत्यय सामान्यतः किसका बोध कराता है?
-A. पूर्ण भूतकालिक क्रिया
-B. वर्तमान में हो रही क्रिया
-C. क्रिया का उद्देश्य
-D. क्रिया की समाप्ति
-सही उत्तर: B. वर्तमान में हो रही क्रिया
-व्याख्या: शतृ प्रत्यय वर्तमान में कार्य करते हुए कर्ता का बोध कराता है।
-
-प्रश्न 182. 'गम् + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. गच्छन्
-B. गतः
-C. गत्वा
-D. गन्तुम्
-सही उत्तर: A. गच्छन्
-व्याख्या: गच्छन् का अर्थ जाता हुआ है।
-
-प्रश्न 183. 'पठन्' शब्द में कौन-सा प्रत्यय है?
-A. क्त
-B. क्त्वा
-C. शतृ
-D. तुमुन्
-सही उत्तर: C. शतृ
-व्याख्या: पठ् धातु में शतृ प्रत्यय से पठन् रूप बनता है।
-
-प्रश्न 184. 'कृ + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. कृतः
-B. कृत्वा
-C. कर्तुम्
-D. कुर्वन्
-सही उत्तर: D. कुर्वन्
-व्याख्या: कुर्वन् का अर्थ करता हुआ है।
-
-प्रश्न 185. 'लिखन्' शब्द का अर्थ क्या है?
-A. लिखकर
-B. लिखता हुआ
-C. लिखने के लिए
-D. लिखा हुआ
-सही उत्तर: B. लिखता हुआ
-व्याख्या: लिखन् शतृ प्रत्ययान्त शब्द है।
-
-प्रश्न 186. 'हस् + शतृ' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. हसन्
-B. हसित्वा
-C. हसितुम्
-D. हसितः
-सही उत्तर: A. हसन्
-व्याख्या: हसन् का अर्थ हँसता हुआ है।
-
-प्रश्न 187. 'वदन्' शब्द में कौन-सा प्रत्यय है?
-A. क्त्वा
-B. क्त
-C. शतृ
-D. ल्यप्
-सही उत्तर: C. शतृ
-व्याख्या: वद् धातु में शतृ प्रत्यय से वदन् रूप बनता है।
-
-प्रश्न 188. 'शानच्' प्रत्यय सामान्यतः किस पद की धातुओं के वर्तमानकालिक कृदन्त बनाने में प्रयुक्त होता है?
-A. केवल परस्मैपद
-B. केवल अव्यय
-C. केवल संज्ञा
-D. आत्मनेपद
-सही उत्तर: D. आत्मनेपद
-व्याख्या: आत्मनेपद की धातुओं के वर्तमानकालिक कृदन्त बनाने में शानच् का प्रयोग होता है।
-
-प्रश्न 189. 'सेवमानः' शब्द में कौन-सा प्रत्यय है?
-A. शतृ
-B. शानच्
-C. क्त्वा
-D. तुमुन्
-सही उत्तर: B. शानच्
-व्याख्या: सेव् धातु में शानच् प्रत्यय से सेवमानः रूप बनता है।
-
-प्रश्न 190. 'लभ् + शानच्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. लभमानः
-B. लब्धः
-C. लब्ध्वा
-D. लब्धुम्
-सही उत्तर: A. लभमानः
-व्याख्या: लभमानः का अर्थ प्राप्त करता हुआ है।
-
-प्रश्न 191. 'वन्दमानः' शब्द की मूल धातु कौन-सी है?
-A. वद्
-B. वस्
-C. वन्द्
-D. विश्
-सही उत्तर: C. वन्द्
-व्याख्या: वन्द् धातु में शानच् प्रत्यय से वन्दमानः बनता है।
-
-प्रश्न 192. 'तव्यत्' प्रत्यय सामान्यतः किस अर्थ में प्रयुक्त होता है?
-A. करके
-B. करता हुआ
-C. करने के लिए
-D. करना चाहिए
-सही उत्तर: D. करना चाहिए
-व्याख्या: तव्यत् प्रत्यय कर्तव्यता या आवश्यक कार्य का बोध कराता है।
-
-प्रश्न 193. 'कृ + तव्यत्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?
-A. कृतम्
-B. कर्तव्यम्
-C. कृत्वा
-D. कर्तुम्
-सही उत्तर: B. कर्तव्यम्
-व्याख्या: कर्तव्यम् का अर्थ करना चाहिए या करने योग्य है।
-
-प्रश्न 194. 'पठितव्यम्' शब्द में कौन-सा प्रत्यय है?
-A. तव्यत्
-B. क्त्वा
-C. तुमुन्
-D. क्त
-सही उत्तर: A. तव्यत्
-व्याख्या: पठ् धातु में तव्यत् प्रत्यय से पठितव्यम् रूप बनता है।
-
-प्रश्न 195. 'गम् + तव्यत्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?
-A. गन्तुम्
-B. गत्वा
-C. गन्तव्यम्
-D. गतम्
-सही उत्तर: C. गन्तव्यम्
-व्याख्या: गन्तव्यम् का अर्थ जाना चाहिए है।
-
-प्रश्न 196. 'अनीयर्' प्रत्यय किस अर्थ का बोध कराता है?
-A. करके
-B. करने के लिए
-C. किया हुआ
-D. करने योग्य
-सही उत्तर: D. करने योग्य
-व्याख्या: अनीयर् प्रत्यय योग्यता या कर्तव्यता का बोध कराता है।
-
-प्रश्न 197. 'पठ् + अनीयर्' का नपुंसकलिंग प्रथमा एकवचन रूप क्या है?
-A. पठित्वा
-B. पठनीयम्
-C. पठितुम्
-D. पठितम्
-सही उत्तर: B. पठनीयम्
-व्याख्या: पठनीयम् का अर्थ पढ़ने योग्य है।
-
-प्रश्न 198. 'करणीयम्' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. कृ + अनीयर्
-B. कृ + क्त्वा
-C. कृ + तुमुन्
-D. कृ + क्त
-सही उत्तर: A. कृ + अनीयर्
-व्याख्या: करणीयम् का अर्थ करने योग्य है।
-
-प्रश्न 199. 'ण्वुल्' प्रत्यय से बनने वाले शब्द सामान्यतः किसका बोध कराते हैं?
-A. क्रिया की समाप्ति
-B. क्रिया के उद्देश्य
-C. कार्य करने वाले कर्ता
-D. पूर्वकालिक क्रिया
-सही उत्तर: C. कार्य करने वाले कर्ता
-व्याख्या: ण्वुल् प्रत्यय से कार्य करने वाले व्यक्ति का बोध होता है।
-
-प्रश्न 200. 'पठ् + ण्वुल्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. पठित्वा
-B. पठितुम्
-C. पठितः
-D. पाठकः
-सही उत्तर: D. पाठकः
-व्याख्या: पठ् धातु में ण्वुल् प्रत्यय से पाठक शब्द बनता है, जिसका अर्थ पढ़ने वाला है।
-
-प्रश्न 201. प्रातिपदिक के बाद लगने वाले तद्धित संज्ञक प्रत्यय को क्या कहते हैं?
-A. कृत् प्रत्यय
-B. स्त्री प्रत्यय
-C. तद्धित प्रत्यय
-D. उपसर्ग
-सही उत्तर: C. तद्धित प्रत्यय
-व्याख्या: तद्धित प्रत्यय प्रातिपदिक के बाद लगते हैं।
-
-प्रश्न 202. तद्धित प्रत्यय से बने शब्द क्या कहलाते हैं?
-A. तद्धितान्त
-B. कृदन्त
-C. अव्यय
-D. धातु
-सही उत्तर: A. तद्धितान्त
-व्याख्या: तद्धित प्रत्यय के योग से बने शब्द तद्धितान्त कहलाते हैं।
-
-प्रश्न 203. निम्नलिखित में से कौन-सा तद्धित प्रत्यय है?
-A. क्त्वा
-B. ल्यप्
-C. तुमुन्
-D. मतुप्
-सही उत्तर: D. मतुप्
-व्याख्या: मतुप् एक तद्धित प्रत्यय है।
-
-प्रश्न 204. निम्नलिखित में से कौन-सा तद्धित प्रत्यय नहीं है?
-A. तल्
-B. क्त्वा
-C. त्व
-D. ठक्
-सही उत्तर: B. क्त्वा
-व्याख्या: क्त्वा कृत् प्रत्यय है।
-
-प्रश्न 205. तद्धित प्रत्यय किसके बाद लगाया जाता है?
-A. केवल धातु
-B. उपसर्ग
-C. प्रातिपदिक
-D. विभक्ति
-सही उत्तर: C. प्रातिपदिक
-व्याख्या: तद्धित प्रत्यय प्रातिपदिक के बाद लगाया जाता है।
-
-प्रश्न 206. 'मतुप्' प्रत्यय किस अर्थ का बोध कराता है?
-A. किसी वस्तु या गुण से युक्त
-B. करके
-C. करने के लिए
-D. किया हुआ
-सही उत्तर: A. किसी वस्तु या गुण से युक्त
-व्याख्या: मतुप् प्रत्यय किसी गुण या वस्तु के होने का बोध कराता है।
-
-प्रश्न 207. 'धनवान्' शब्द में कौन-सा प्रत्यय है?
-A. तल्
-B. त्व
-C. ठक्
-D. मतुप्
-सही उत्तर: D. मतुप्
-व्याख्या: धन + मतुप् से धनवत् बनता है, जिसका पुल्लिंग प्रथमा एकवचन धनवान् है।
-
-प्रश्न 208. 'गुण + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. गुणता
-B. गुणवान्
-C. गुणत्वम्
-D. गुणम्
-सही उत्तर: B. गुणवान्
-व्याख्या: गुणवान् का अर्थ गुणों से युक्त व्यक्ति है।
-
-प्रश्न 209. 'बलवान्' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. बल + तल्
-B. बल + त्व
-C. बल + मतुप्
-D. बल + ठक्
-सही उत्तर: C. बल + मतुप्
-व्याख्या: बलवान् का अर्थ बल से युक्त है।
-
-प्रश्न 210. 'बुद्धि + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. बुद्धिमान्
-B. बुद्धिवान्
-C. बुद्धिता
-D. बुद्धित्वम्
-सही उत्तर: A. बुद्धिमान्
-व्याख्या: बुद्धिमान् का अर्थ बुद्धि से युक्त है।
-
-प्रश्न 211. 'शक्तिमान्' शब्द में कौन-सा प्रत्यय है?
-A. त्व
-B. तल्
-C. ठक्
-D. मतुप्
-सही उत्तर: D. मतुप्
-व्याख्या: शक्ति + मतुप् से शक्तिमान् रूप बनता है।
-
-प्रश्न 212. 'श्री + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. श्रीवान्
-B. श्रीमान्
-C. श्रीत्वम्
-D. श्रीता
-सही उत्तर: B. श्रीमान्
-व्याख्या: श्रीमान् का अर्थ श्री या समृद्धि से युक्त है।
-
-प्रश्न 213. 'कीर्तिमान्' शब्द का मूल प्रातिपदिक क्या है?
-A. कीर्तन
-B. कीर्तित
-C. कीर्ति
-D. कीर्तनीय
-सही उत्तर: C. कीर्ति
-व्याख्या: कीर्ति + मतुप् से कीर्तिमान् रूप बनता है।
-
-प्रश्न 214. 'रूप + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. रूपवान्
-B. रूपमान्
-C. रूपता
-D. रूपत्वम्
-सही उत्तर: A. रूपवान्
-व्याख्या: रूपवान् का अर्थ सुंदर रूप से युक्त है।
-
-प्रश्न 215. 'तेजस्विन्' शब्द में कौन-सा प्रत्यय है?
-A. मतुप्
-B. तल्
-C. त्व
-D. विनि
-सही उत्तर: D. विनि
-व्याख्या: तेजस् + विनि से तेजस्विन् शब्द बनता है।
-
-प्रश्न 216. 'विद्या + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. विद्यामान्
-B. विद्यावान्
-C. विद्याता
-D. विद्यत्वम्
-सही उत्तर: B. विद्यावान्
-व्याख्या: विद्यावान् का अर्थ विद्या से युक्त है।
-
-प्रश्न 217. 'धैर्यवान्' शब्द में मूल प्रातिपदिक क्या है?
-A. धीर
-B. धृति
-C. धैर्य
-D. धारण
-सही उत्तर: C. धैर्य
-व्याख्या: धैर्य + मतुप् से धैर्यवान् रूप बनता है।
-
-प्रश्न 218. 'भाग्य + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. भाग्यवान्
-B. भाग्यमान्
-C. भाग्यता
-D. भाग्यत्वम्
-सही उत्तर: A. भाग्यवान्
-व्याख्या: भाग्यवान् का अर्थ अच्छे भाग्य से युक्त है।
-
-प्रश्न 219. 'लक्ष्मीमान्' शब्द में कौन-सा प्रत्यय है?
-A. तल्
-B. त्व
-C. ठक्
-D. मतुप्
-सही उत्तर: D. मतुप्
-व्याख्या: लक्ष्मी + मतुप् से लक्ष्मीमान् रूप बनता है।
-
-प्रश्न 220. 'शील + मतुप्' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. शीलमान्
-B. शीलवान्
-C. शीलता
-D. शीलत्वम्
-सही उत्तर: B. शीलवान्
-व्याख्या: शीलवान् का अर्थ शील से युक्त है।
-
-प्रश्न 221. 'त्व' प्रत्यय किस अर्थ में प्रयुक्त होता है?
-A. अपत्य
-B. संबंध
-C. भाव
-D. क्रिया
-सही उत्तर: C. भाव
-व्याख्या: त्व प्रत्यय किसी गुण, अवस्था या भाव का बोध कराता है।
-
-प्रश्न 222. 'मनुष्य + त्व' से कौन-सा शब्द बनेगा?
-A. मनुष्यत्वम्
-B. मनुष्यता
-C. मनुष्यवान्
-D. मनुष्यः
-सही उत्तर: A. मनुष्यत्वम्
-व्याख्या: मनुष्यत्वम् का अर्थ मनुष्य होने का भाव है।
-
-प्रश्न 223. 'बालत्वम्' शब्द में कौन-सा प्रत्यय है?
-A. तल्
-B. मतुप्
-C. ठक्
-D. त्व
-सही उत्तर: D. त्व
-व्याख्या: बाल + त्व = बालत्वम्।
-
-प्रश्न 224. 'मित्र + त्व' से कौन-सा शब्द बनेगा?
-A. मित्रता
-B. मित्रत्वम्
-C. मित्रवान्
-D. मैत्री
-सही उत्तर: B. मित्रत्वम्
-व्याख्या: मित्रत्वम् मित्र होने के भाव का बोध कराता है।
-
-प्रश्न 225. 'देवत्वम्' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. देव + तल्
-B. देव + मतुप्
-C. देव + त्व
-D. देव + ठक्
-सही उत्तर: C. देव + त्व
-व्याख्या: देवत्वम् का अर्थ देव होने का भाव है।
-
-प्रश्न 226. 'गुरु + त्व' से कौन-सा शब्द बनेगा?
-A. गुरुत्वम्
-B. गुरुता
-C. गुरुमान्
-D. गुरुवान्
-सही उत्तर: A. गुरुत्वम्
-व्याख्या: गुरु + त्व = गुरुत्वम्।
-
-प्रश्न 227. 'लघुत्वम्' शब्द का मूल प्रातिपदिक क्या है?
-A. लघुता
-B. लघुतर
-C. लघुतम
-D. लघु
-सही उत्तर: D. लघु
-व्याख्या: लघु + त्व से लघुत्वम् बनता है।
-
-प्रश्न 228. 'महत् + त्व' से कौन-सा शब्द बनेगा?
-A. महता
-B. महत्त्वम्
-C. महत्त्ववान्
-D. महती
-सही उत्तर: B. महत्त्वम्
-व्याख्या: महत्त्वम् महान होने के भाव का बोध कराता है।
-
-प्रश्न 229. 'पशुत्वम्' शब्द में कौन-सा प्रत्यय है?
-A. तल्
-B. ठक्
-C. त्व
-D. मतुप्
-सही उत्तर: C. त्व
-व्याख्या: पशु + त्व = पशुत्वम्।
-
-प्रश्न 230. 'सुन्दर + त्व' से कौन-सा शब्द बनेगा?
-A. सुन्दरत्वम्
-B. सुन्दरता
-C. सुन्दरी
-D. सुन्दरवान्
-सही उत्तर: A. सुन्दरत्वम्
-व्याख्या: सुन्दरत्वम् सुंदर होने का भाव है।
-
-प्रश्न 231. 'कठिनत्वम्' शब्द में मूल प्रातिपदिक क्या है?
-A. कठिनता
-B. कठिनतर
-C. कठिनतम
-D. कठिन
-सही उत्तर: D. कठिन
-व्याख्या: कठिन + त्व = कठिनत्वम्।
-
-प्रश्न 232. 'सरल + त्व' से कौन-सा शब्द बनेगा?
-A. सरलता
-B. सरलत्वम्
-C. सरली
-D. सरलवान्
-सही उत्तर: B. सरलत्वम्
-व्याख्या: सरलत्वम् सरल होने के भाव का बोध कराता है।
-
-प्रश्न 233. त्व प्रत्ययान्त भाववाचक शब्द सामान्यतः किस लिंग में होते हैं?
-A. पुल्लिंग
-B. स्त्रीलिंग
-C. नपुंसकलिंग
-D. उभयलिंग
-सही उत्तर: C. नपुंसकलिंग
-व्याख्या: त्व प्रत्ययान्त भाववाचक शब्द नपुंसकलिंग होते हैं।
-
-प्रश्न 234. 'एक + त्व' से कौन-सा शब्द बनेगा?
-A. एकत्वम्
-B. एकता
-C. एकवान्
-D. एकिका
-सही उत्तर: A. एकत्वम्
-व्याख्या: एकत्वम् एक होने के भाव का बोध कराता है।
-
-प्रश्न 235. 'पूर्णत्वम्' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. पूर्ण + तल्
-B. पूर्ण + ठक्
-C. पूर्ण + मतुप्
-D. पूर्ण + त्व
-सही उत्तर: D. पूर्ण + त्व
-व्याख्या: पूर्णत्वम् पूर्ण होने का भाव है।
-
-प्रश्न 236. 'तल्' प्रत्यय किस अर्थ का बोध कराता है?
-A. अपत्य
-B. भाव
-C. क्रिया
-D. उद्देश्य
-सही उत्तर: B. भाव
-व्याख्या: तल् प्रत्यय किसी गुण या अवस्था का भाव व्यक्त करता है।
-
-प्रश्न 237. 'सुन्दर + तल्' से कौन-सा शब्द बनेगा?
-A. सुन्दरत्वम्
-B. सुन्दरी
-C. सुन्दरता
-D. सुन्दरवान्
-सही उत्तर: C. सुन्दरता
-व्याख्या: तल् प्रत्यय का दृश्य रूप ता होता है।
-
-प्रश्न 238. 'सरलता' शब्द में कौन-सा प्रत्यय है?
-A. तल्
-B. त्व
-C. मतुप्
-D. ठक्
-सही उत्तर: A. तल्
-व्याख्या: सरल + तल् = सरलता।
-
-प्रश्न 239. 'मित्र + तल्' से कौन-सा शब्द बनेगा?
-A. मित्रत्वम्
-B. मित्रवान्
-C. मित्रम्
-D. मित्रता
-सही उत्तर: D. मित्रता
-व्याख्या: मित्रता मित्र होने के भाव का बोध कराती है।
-
-प्रश्न 240. 'मानवता' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. मानव + त्व
-B. मानव + तल्
-C. मानव + मतुप्
-D. मानव + ठक्
-सही उत्तर: B. मानव + तल्
-व्याख्या: मानव + तल् = मानवता।
-
-प्रश्न 241. 'कठिन + तल्' से कौन-सा शब्द बनेगा?
-A. कठिनत्वम्
-B. कठिनवान्
-C. कठिनता
-D. कठिनी
-सही उत्तर: C. कठिनता
-व्याख्या: कठिनता कठिन होने का भाव है।
-
-प्रश्न 242. 'मधुरता' शब्द का मूल प्रातिपदिक क्या है?
-A. मधुर
-B. मधु
-C. माधुर्य
-D. मधुरत्व
-सही उत्तर: A. मधुर
-व्याख्या: मधुर + तल् = मधुरता।
-
-प्रश्न 243. 'पवित्र + तल्' से कौन-सा शब्द बनेगा?
-A. पवित्रत्वम्
-B. पवित्रवान्
-C. पवित्री
-D. पवित्रता
-सही उत्तर: D. पवित्रता
-व्याख्या: पवित्रता पवित्र होने का भाव है।
-
-प्रश्न 244. 'शुद्धता' शब्द में कौन-सा प्रत्यय है?
-A. त्व
-B. तल्
-C. मतुप्
-D. ठक्
-सही उत्तर: B. तल्
-व्याख्या: शुद्ध + तल् = शुद्धता।
-
-प्रश्न 245. 'समान + तल्' से कौन-सा शब्द बनेगा?
-A. समानत्वम्
-B. समानवान्
-C. समानता
-D. समानी
-सही उत्तर: C. समानता
-व्याख्या: समानता समान होने का भाव है।
-
-प्रश्न 246. 'नम्रता' शब्द का मूल प्रातिपदिक क्या है?
-A. नम्र
-B. नम्
-C. नमित
-D. नमस्कार
-सही उत्तर: A. नम्र
-व्याख्या: नम्र + तल् = नम्रता।
-
-प्रश्न 247. 'उदार + तल्' से कौन-सा शब्द बनेगा?
-A. उदारत्वम्
-B. उदारवान्
-C. उदारी
-D. उदारता
-सही उत्तर: D. उदारता
-व्याख्या: उदारता उदार होने का भाव है।
-
-प्रश्न 248. 'एकता' शब्द में कौन-सा प्रत्यय है?
-A. त्व
-B. तल्
-C. मतुप्
-D. ठक्
-सही उत्तर: B. तल्
-व्याख्या: एक + तल् = एकता।
-
-प्रश्न 249. तल् प्रत्ययान्त भाववाचक शब्द किस लिंग में होते हैं?
-A. पुल्लिंग
-B. नपुंसकलिंग
-C. स्त्रीलिंग
-D. उभयलिंग
-सही उत्तर: C. स्त्रीलिंग
-व्याख्या: तल् प्रत्यय से बने भाववाचक शब्द स्त्रीलिंग होते हैं।
-
-प्रश्न 250. 'पूर्ण + तल्' से कौन-सा शब्द बनेगा?
-A. पूर्णता
-B. पूर्णत्वम्
-C. पूर्णवान्
-D. पूर्णिका
-सही उत्तर: A. पूर्णता
-व्याख्या: पूर्णता पूर्ण होने के भाव का बोध कराती है।
-
-प्रश्न 251. 'ठक्' प्रत्यय का सामान्य दृश्य रूप क्या होता है?
-A. ता
-B. त्व
-C. वत्
-D. इक
-सही उत्तर: D. इक
-व्याख्या: ठक् प्रत्यय के स्थान पर इक रूप होता है।
-
-प्रश्न 252. 'धर्म + ठक्' से कौन-सा शब्द बनेगा?
-A. धर्मता
-B. धार्मिक
-C. धर्मत्वम्
-D. धर्मवान्
-सही उत्तर: B. धार्मिक
-व्याख्या: धर्म + ठक् = धार्मिक।
-
-प्रश्न 253. 'धार्मिक' शब्द में कौन-सा प्रत्यय है?
-A. मतुप्
-B. तल्
-C. ठक्
-D. त्व
-सही उत्तर: C. ठक्
-व्याख्या: धार्मिक शब्द धर्म प्रातिपदिक में ठक् प्रत्यय से बनता है।
-
-प्रश्न 254. 'अर्थ + ठक्' से कौन-सा शब्द बनेगा?
-A. आर्थिक
-B. अर्थता
-C. अर्थत्वम्
-D. अर्थवान्
-सही उत्तर: A. आर्थिक
-व्याख्या: आर्थिक का अर्थ अर्थ या धन से संबंधित है।
-
-प्रश्न 255. 'दैविक' शब्द का मूल प्रातिपदिक क्या है?
-A. दिव्
-B. दिव्य
-C. देवता
-D. देव
-सही उत्तर: D. देव
-व्याख्या: देव से दैविक शब्द बनता है।
-
-प्रश्न 256. 'न्याय + ठक्' से कौन-सा शब्द बनेगा?
-A. न्यायता
-B. नैयायिक
-C. न्यायत्वम्
-D. न्यायवान्
-सही उत्तर: B. नैयायिक
-व्याख्या: नैयायिक न्यायशास्त्र के ज्ञाता या उससे संबंधित व्यक्ति को कहते हैं।
-
-प्रश्न 257. 'व्याकरण का अध्ययन करने वाला' किसे कहते हैं?
-A. धार्मिक
-B. आर्थिक
-C. वैयाकरण
-D. सामाजिक
-सही उत्तर: C. वैयाकरण
-व्याख्या: वैयाकरण व्याकरणशास्त्र के ज्ञाता को कहते हैं।
-
-प्रश्न 258. 'सामाजिक' शब्द का मूल प्रातिपदिक क्या है?
-A. समाज
-B. समान
-C. समूह
-D. समुदाय
-सही उत्तर: A. समाज
-व्याख्या: सामाजिक शब्द समाज से संबंधित है।
-
-प्रश्न 259. 'शारीरिक' शब्द का मूल प्रातिपदिक क्या है?
-A. शिरस्
-B. शक्ति
-C. शरीरिन्
-D. शरीर
-सही उत्तर: D. शरीर
-व्याख्या: शारीरिक का अर्थ शरीर से संबंधित है।
-
-प्रश्न 260. 'मानसिक' शब्द किससे संबंधित है?
-A. शरीर
-B. मन
-C. धन
-D. धर्म
-सही उत्तर: B. मन
-व्याख्या: मानसिक शब्द मनस् प्रातिपदिक से संबंधित है।
-
-प्रश्न 261. 'पारिवारिक' शब्द का मूल प्रातिपदिक क्या है?
-A. परिवेश
-B. परिवर्तन
-C. परिवार
-D. परिजन
-सही उत्तर: C. परिवार
-व्याख्या: पारिवारिक का अर्थ परिवार से संबंधित है।
-
-प्रश्न 262. 'ऐतिहासिक' शब्द का मूल प्रातिपदिक क्या है?
-A. इतिहास
-B. ऐतिह्य
-C. ऐश्वर्य
-D. इति
-सही उत्तर: A. इतिहास
-व्याख्या: ऐतिहासिक शब्द इतिहास से संबंधित है।
-
-प्रश्न 263. 'वैदिक' शब्द का मूल प्रातिपदिक क्या है?
-A. विद्या
-B. विद्वान्
-C. वेदना
-D. वेद
-सही उत्तर: D. वेद
-व्याख्या: वैदिक का अर्थ वेद से संबंधित है।
-
-प्रश्न 264. 'लौकिक' शब्द का मूल प्रातिपदिक क्या है?
-A. लोकता
-B. लोक
-C. लोचन
-D. लौकिकता
-सही उत्तर: B. लोक
-व्याख्या: लौकिक का अर्थ लोक से संबंधित है।
-
-प्रश्न 265. 'नैतिक' शब्द का मूल प्रातिपदिक क्या है?
-A. नियम
-B. न्याय
-C. नीति
-D. नियति
-सही उत्तर: C. नीति
-व्याख्या: नैतिक का अर्थ नीति से संबंधित है।
-
-प्रश्न 266. 'अण्' प्रत्यय किस अर्थ में प्रयुक्त हो सकता है?
-A. अपत्य या वंशज
-B. करके
-C. करने के लिए
-D. करता हुआ
-सही उत्तर: A. अपत्य या वंशज
-व्याख्या: अण् प्रत्यय अपत्य अर्थात् संतान या वंशज का बोध करा सकता है।
-
-प्रश्न 267. 'पाण्डु + अण्' से कौन-सा शब्द बनेगा?
-A. पाण्डवता
-B. पाण्डुत्वम्
-C. पाण्डुमान्
-D. पाण्डव
-सही उत्तर: D. पाण्डव
-व्याख्या: पाण्डव का अर्थ पाण्डु का पुत्र या वंशज है।
-
-प्रश्न 268. 'राघव' शब्द का मूल प्रातिपदिक क्या है?
-A. राम
-B. रघु
-C. राघव
-D. रघुनाथ
-सही उत्तर: B. रघु
-व्याख्या: रघु + अण् = राघव।
-
-प्रश्न 269. 'यदु + अण्' से कौन-सा शब्द बनेगा?
-A. यदुता
-B. यदुत्वम्
-C. यादव
-D. यदुमान्
-सही उत्तर: C. यादव
-व्याख्या: यादव का अर्थ यदु का वंशज है।
-
-प्रश्न 270. 'दानव' शब्द का मूल प्रातिपदिक क्या है?
-A. दनु
-B. दान
-C. दाता
-D. दानव
-सही उत्तर: A. दनु
-व्याख्या: दनु + अण् = दानव।
-
-प्रश्न 271. 'मनु + अण्' से कौन-सा शब्द बनेगा?
-A. मनुता
-B. मनुत्वम्
-C. मनुमान्
-D. मानव
-सही उत्तर: D. मानव
-व्याख्या: मानव शब्द मनु से संबंधित है।
-
-प्रश्न 272. 'वासुदेव' शब्द का मूल प्रातिपदिक क्या है?
-A. वासु
-B. वसुदेव
-C. देव
-D. वसुन्धरा
-सही उत्तर: B. वसुदेव
-व्याख्या: वसुदेव + अण् = वासुदेव।
-
-प्रश्न 273. 'द्रुपद + अण्' से बनने वाले शब्द का स्त्रीलिंग रूप क्या है?
-A. द्रुपदता
-B. द्रुपदिका
-C. द्रौपदी
-D. द्रुपदत्वम्
-सही उत्तर: C. द्रौपदी
-व्याख्या: द्रुपद से द्रौपद और उसका स्त्रीलिंग द्रौपदी बनता है।
-
-प्रश्न 274. 'जनक की पुत्री' के लिए कौन-सा शब्द प्रयुक्त होता है?
-A. जानकी
-B. राघवी
-C. कौन्तेयी
-D. द्रौपदी
-सही उत्तर: A. जानकी
-व्याख्या: जानकी का अर्थ जनक की पुत्री है।
-
-प्रश्न 275. 'कुरु के वंशज' के लिए कौन-सा शब्द प्रयुक्त होता है?
-A. यादव
-B. पाण्डव
-C. राघव
-D. कौरव
-सही उत्तर: D. कौरव
-व्याख्या: कौरव शब्द कुरु के वंशज का बोध कराता है।
-
-प्रश्न 276. 'इनि' प्रत्यय किस अर्थ का बोध कराता है?
-A. क्रिया की समाप्ति
-B. किसी वस्तु या गुण से युक्त
-C. क्रिया का उद्देश्य
-D. भूतकाल
-सही उत्तर: B. किसी वस्तु या गुण से युक्त
-व्याख्या: इनि प्रत्यय किसी वस्तु या गुण के होने का बोध कराता है।
-
-प्रश्न 277. 'धन + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. धनता
-B. धनत्वम्
-C. धनी
-D. धनम्
-सही उत्तर: C. धनी
-व्याख्या: धन + इनि से धनिन् बनता है, जिसका प्रथमा एकवचन धनी है।
-
-प्रश्न 278. 'गुणी' शब्द में कौन-सा प्रत्यय है?
-A. इनि
-B. तल्
-C. त्व
-D. ठक्
-सही उत्तर: A. इनि
-व्याख्या: गुण + इनि से गुणिन् और उसका रूप गुणी बनता है।
-
-प्रश्न 279. 'बल + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. बलता
-B. बलत्वम्
-C. बलम्
-D. बली
-सही उत्तर: D. बली
-व्याख्या: बलिन् का प्रथमा एकवचन बली है।
-
-प्रश्न 280. 'सुखी' शब्द का मूल प्रातिपदिक क्या है?
-A. सुखता
-B. सुख
-C. सुखत्व
-D. सुखिन्
-सही उत्तर: B. सुख
-व्याख्या: सुख + इनि से सुखिन् और उसका रूप सुखी बनता है।
-
-प्रश्न 281. 'दुःख + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. दुःखता
-B. दुःखत्वम्
-C. दुःखी
-D. दुःखम्
-सही उत्तर: C. दुःखी
-व्याख्या: दुःखी का अर्थ दुःख से युक्त है।
-
-प्रश्न 282. 'रोगी' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. रोग + इनि
-B. रोग + तल्
-C. रोग + त्व
-D. रोग + ठक्
-सही उत्तर: A. रोग + इनि
-व्याख्या: रोगिन् का प्रथमा एकवचन रोगी है।
-
-प्रश्न 283. 'ज्ञान + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. ज्ञानता
-B. ज्ञानत्वम्
-C. ज्ञानम्
-D. ज्ञानी
-सही उत्तर: D. ज्ञानी
-व्याख्या: ज्ञानी का अर्थ ज्ञान से युक्त है।
-
-प्रश्न 284. 'योगी' शब्द का मूल प्रातिपदिक क्या है?
-A. युक्त
-B. योग
-C. योग्यता
-D. योजना
-सही उत्तर: B. योग
-व्याख्या: योग + इनि से योगिन् और उसका रूप योगी बनता है।
-
-प्रश्न 285. 'त्याग + इनि' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. त्यागता
-B. त्यागत्वम्
-C. त्यागी
-D. त्यागम्
-सही उत्तर: C. त्यागी
-व्याख्या: त्यागिन् का प्रथमा एकवचन त्यागी है।
-
-प्रश्न 286. 'तरप्' प्रत्यय किस अवस्था का बोध कराता है?
-A. तुलनात्मक अवस्था
-B. सामान्य अवस्था
-C. सर्वोच्च अवस्था
-D. भूतकाल
-सही उत्तर: A. तुलनात्मक अवस्था
-व्याख्या: तरप् प्रत्यय दो वस्तुओं या व्यक्तियों की तुलना में अधिकता बताता है।
-
-प्रश्न 287. 'तमप्' प्रत्यय किस अवस्था का बोध कराता है?
-A. सामान्य अवस्था
-B. तुलनात्मक अवस्था
-C. क्रिया की अवस्था
-D. सर्वोच्च अवस्था
-सही उत्तर: D. सर्वोच्च अवस्था
-व्याख्या: तमप् प्रत्यय सबसे अधिक गुण होने का बोध कराता है।
-
-प्रश्न 288. 'सुन्दर + तरप्' से कौन-सा शब्द बनेगा?
-A. सुन्दरतम
-B. सुन्दरतर
-C. सुन्दरता
-D. सुन्दरत्व
-सही उत्तर: B. सुन्दरतर
-व्याख्या: सुन्दरतर का अर्थ अधिक सुंदर है।
-
-प्रश्न 289. 'सुन्दर + तमप्' से कौन-सा शब्द बनेगा?
-A. सुन्दरतर
-B. सुन्दरता
-C. सुन्दरतम
-D. सुन्दरत्व
-सही उत्तर: C. सुन्दरतम
-व्याख्या: सुन्दरतम का अर्थ सबसे सुंदर है।
-
-प्रश्न 290. 'लघुतर' शब्द में कौन-सा प्रत्यय है?
-A. तरप्
-B. तमप्
-C. तल्
-D. त्व
-सही उत्तर: A. तरप्
-व्याख्या: लघु + तरप् = लघुतर।
-
-प्रश्न 291. 'लघुतम' शब्द में कौन-सा प्रत्यय है?
-A. तरप्
-B. मतुप्
-C. तल्
-D. तमप्
-सही उत्तर: D. तमप्
-व्याख्या: लघु + तमप् = लघुतम।
-
-प्रश्न 292. 'सरल + तरप्' से कौन-सा शब्द बनेगा?
-A. सरलतम
-B. सरलतर
-C. सरलता
-D. सरलत्व
-सही उत्तर: B. सरलतर
-व्याख्या: सरलतर का अर्थ अधिक सरल है।
-
-प्रश्न 293. 'कठिन + तमप्' से कौन-सा शब्द बनेगा?
-A. कठिनतर
-B. कठिनता
-C. कठिनतम
-D. कठिनत्व
-सही उत्तर: C. कठिनतम
-व्याख्या: कठिनतम का अर्थ सबसे कठिन है।
-
-प्रश्न 294. 'मधुरतर' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. मधुर + तरप्
-B. मधुर + तमप्
-C. मधुर + तल्
-D. मधुर + त्व
-सही उत्तर: A. मधुर + तरप्
-व्याख्या: मधुरतर का अर्थ अधिक मधुर है।
-
-प्रश्न 295. 'उत्तम' शब्द में कौन-सा प्रत्यय है?
-A. मतुप्
-B. तल्
-C. त्व
-D. तमप्
-सही उत्तर: D. तमप्
-व्याख्या: उद् में तमप् प्रत्यय के योग से उत्तम शब्द बनता है।
-
-प्रश्न 296. निम्नलिखित में से कौन-सा प्रत्यय और शब्द का युग्म सही है?
-A. तल् — धनवान्
-B. मतुप् — बुद्धिमान्
-C. त्व — सरलता
-D. क्त्वा — मानवता
-सही उत्तर: B. मतुप् — बुद्धिमान्
-व्याख्या: बुद्धि + मतुप् से बुद्धिमान् रूप बनता है।
-
-प्रश्न 297. निम्नलिखित में से कौन-सा प्रत्यय-विभाजन गलत है?
-A. मित्र + त्व = मित्रत्वम्
-B. सरल + तल् = सरलता
-C. धन + क्त्वा = धनवान्
-D. धर्म + ठक् = धार्मिक
-सही उत्तर: C. धन + क्त्वा = धनवान्
-व्याख्या: धनवान् में मतुप् प्रत्यय है, क्त्वा नहीं।
-
-प्रश्न 298. 'मानवता' और 'मानवत्वम्' में क्रमशः कौन-से प्रत्यय हैं?
-A. तल् और त्व
-B. त्व और तल्
-C. मतुप् और ठक्
-D. इनि और अण्
-सही उत्तर: A. तल् और त्व
-व्याख्या: मानवता में तल् और मानवत्वम् में त्व प्रत्यय है।
-
-प्रश्न 299. निम्नलिखित में से कौन-सा शब्द तद्धित प्रत्ययान्त नहीं है?
-A. धनवान्
-B. धार्मिक
-C. सरलता
-D. गत्वा
-सही उत्तर: D. गत्वा
-व्याख्या: गत्वा क्त्वा कृत् प्रत्यय से बना शब्द है।
-
-प्रश्न 300. कृत् प्रत्यय और तद्धित प्रत्यय में मुख्य अंतर क्या है?
-A. दोनों केवल धातु में लगते हैं।
-B. कृत् प्रत्यय धातु में और तद्धित प्रत्यय प्रातिपदिक में लगते हैं।
-C. दोनों केवल उपसर्ग में लगते हैं।
-D. दोनों में कोई अंतर नहीं है।
-सही उत्तर: B. कृत् प्रत्यय धातु में और तद्धित प्रत्यय प्रातिपदिक में लगते हैं।
-व्याख्या: कृत् प्रत्यय से कृदन्त और तद्धित प्रत्यय से तद्धितान्त शब्द बनते हैं।
-
-प्रश्न 301. स्त्रीलिंग शब्दों के निर्माण में प्रयुक्त प्रत्यय क्या कहलाते हैं?
-A. कृत् प्रत्यय
-B. स्त्री प्रत्यय
-C. तद्धित प्रत्यय
-D. उपसर्ग
-सही उत्तर: B. स्त्री प्रत्यय
-व्याख्या: स्त्रीलिंग शब्दों के निर्माण में स्त्री प्रत्ययों का प्रयोग होता है।
-
-प्रश्न 302. निम्नलिखित में से कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. क्त्वा
-C. तुमुन्
-D. मतुप्
-सही उत्तर: A. टाप्
-व्याख्या: टाप् संस्कृत का एक प्रमुख स्त्री प्रत्यय है।
-
-प्रश्न 303. निम्नलिखित में से कौन-सा स्त्री प्रत्यय नहीं है?
-A. टाप्
-B. ङीप्
-C. ङीष्
-D. ल्यप्
-सही उत्तर: D. ल्यप्
-व्याख्या: ल्यप् कृत् प्रत्यय है।
-
-प्रश्न 304. टाप् प्रत्यय का शेष रूप क्या होता है?
-A. इ
-B. ई
-C. आ
-D. ऊ
-सही उत्तर: C. आ
-व्याख्या: टाप् प्रत्यय में इत् वर्णों के लोप के बाद आ शेष रहता है।
-
-प्रश्न 305. ङीप् प्रत्यय का शेष रूप क्या होता है?
-A. आ
-B. ई
-C. ऊ
-D. ए
-सही उत्तर: B. ई
-व्याख्या: ङीप् प्रत्यय में इत् वर्णों के लोप के बाद ई शेष रहता है।
-
-प्रश्न 306. ङीष् प्रत्यय का शेष रूप क्या होता है?
-A. ई
-B. आ
-C. उ
-D. ओ
-सही उत्तर: A. ई
-व्याख्या: ङीष् प्रत्यय का शेष रूप ई होता है।
-
-प्रश्न 307. ङीन् प्रत्यय का शेष रूप क्या होता है?
-A. आ
-B. इ
-C. ऊ
-D. ई
-सही उत्तर: D. ई
-व्याख्या: ङीन् प्रत्यय में इत् वर्णों के लोप के बाद ई शेष रहता है।
-
-प्रश्न 308. पाणिनीय व्याकरण में स्त्री प्रत्ययों का अधिकार किस सूत्र से प्रारम्भ होता है?
-A. उपसर्गाः क्रियायोगे
-B. हलन्त्यम्
-C. स्त्रियाम्
-D. सुप्तिङन्तं पदम्
-सही उत्तर: C. स्त्रियाम्
-व्याख्या: अष्टाध्यायी का स्त्रियाम् सूत्र स्त्री प्रत्ययों का अधिकार स्थापित करता है।
-
-प्रश्न 309. निम्नलिखित में से कौन-सा आकारान्त स्त्रीलिंग शब्द है?
-A. बालकः
-B. बालिका
-C. बालकम्
-D. बालकाः
-सही उत्तर: B. बालिका
-व्याख्या: बालिका आकारान्त स्त्रीलिंग शब्द है।
-
-प्रश्न 310. निम्नलिखित में से कौन-सा ईकारान्त स्त्रीलिंग शब्द है?
-A. कुमारी
-B. बालकः
-C. फलम्
-D. पुस्तकम्
-सही उत्तर: A. कुमारी
-व्याख्या: कुमारी शब्द ईकारान्त स्त्रीलिंग है।
-
-प्रश्न 311. 'बाल + टाप्' से कौन-सा शब्द बनेगा?
-A. बालः
-B. बालम्
-C. बाला
-D. बालाः
-सही उत्तर: C. बाला
-व्याख्या: बाल प्रातिपदिक में टाप् प्रत्यय लगाने से बाला बनता है।
-
-प्रश्न 312. 'अज + टाप्' से कौन-सा शब्द बनेगा?
-A. अजः
-B. अजी
-C. अजम्
-D. अजा
-सही उत्तर: D. अजा
-व्याख्या: अजा का अर्थ बकरी है।
-
-प्रश्न 313. 'वृद्धा' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. ङीप्
-C. ङीष्
-D. ङीन्
-सही उत्तर: A. टाप्
-व्याख्या: वृद्ध + टाप् = वृद्धा।
-
-प्रश्न 314. 'प्रिय + टाप्' से कौन-सा शब्द बनेगा?
-A. प्रियम्
-B. प्रिया
-C. प्रियः
-D. प्रिये
-सही उत्तर: B. प्रिया
-व्याख्या: प्रिय प्रातिपदिक में टाप् प्रत्यय लगाने से प्रिया बनता है।
-
-प्रश्न 315. 'सरला' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. सरल + ङीप्
-B. सरल + तल्
-C. सरल + त्व
-D. सरल + टाप्
-सही उत्तर: D. सरल + टाप्
-व्याख्या: सरला शब्द सरल का स्त्रीलिंग रूप है।
-
-प्रश्न 316. 'मूर्ख + टाप्' से कौन-सा शब्द बनेगा?
-A. मूर्खी
-B. मूर्खम्
-C. मूर्खा
-D. मूर्खः
-सही उत्तर: C. मूर्खा
-व्याख्या: मूर्ख का स्त्रीलिंग रूप मूर्खा है।
-
-प्रश्न 317. 'चतुरा' शब्द में कौन-सा प्रत्यय है?
-A. टाप्
-B. मतुप्
-C. क्त्वा
-D. ङीप्
-सही उत्तर: A. टाप्
-व्याख्या: चतुर + टाप् = चतुरा।
-
-प्रश्न 318. 'दुर्बल + टाप्' से कौन-सा शब्द बनेगा?
-A. दुर्बली
-B. दुर्बला
-C. दुर्बलः
-D. दुर्बलम्
-सही उत्तर: B. दुर्बला
-व्याख्या: दुर्बल का स्त्रीलिंग रूप दुर्बला है।
-
-प्रश्न 319. 'कुशला' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. कुशल + त्व
-B. कुशल + मतुप्
-C. कुशल + ङीप्
-D. कुशल + टाप्
-सही उत्तर: D. कुशल + टाप्
-व्याख्या: कुशल में टाप् प्रत्यय लगाने से कुशला बनता है।
-
-प्रश्न 320. 'प्रसन्न + टाप्' से कौन-सा शब्द बनेगा?
-A. प्रसन्नी
-B. प्रसन्नम्
-C. प्रसन्ना
-D. प्रसन्नः
-सही उत्तर: C. प्रसन्ना
-व्याख्या: प्रसन्न का स्त्रीलिंग रूप प्रसन्ना है।
-
-प्रश्न 321. 'शुद्धा' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. ङीप्
-B. टाप्
-C. ङीष्
-D. ङीन्
-सही उत्तर: B. टाप्
-व्याख्या: शुद्ध + टाप् = शुद्धा।
-
-प्रश्न 322. 'पवित्र + टाप्' से कौन-सा शब्द बनेगा?
-A. पवित्रा
-B. पवित्री
-C. पवित्रम्
-D. पवित्रः
-सही उत्तर: A. पवित्रा
-व्याख्या: पवित्र का स्त्रीलिंग रूप पवित्रा है।
-
-प्रश्न 323. 'नम्रा' शब्द का मूल प्रातिपदिक क्या है?
-A. नम्
-B. नम्रता
-C. नम्रत्व
-D. नम्र
-सही उत्तर: D. नम्र
-व्याख्या: नम्र + टाप् = नम्रा।
-
-प्रश्न 324. 'उदार + टाप्' से कौन-सा शब्द बनेगा?
-A. उदारी
-B. उदारम्
-C. उदारा
-D. उदारः
-सही उत्तर: C. उदारा
-व्याख्या: उदार का स्त्रीलिंग रूप उदारा है।
-
-प्रश्न 325. 'दीर्घा' शब्द में कौन-सा प्रत्यय है?
-A. टाप्
-B. त्व
-C. ङीप्
-D. मतुप्
-सही उत्तर: A. टाप्
-व्याख्या: दीर्घ + टाप् = दीर्घा।
-
-प्रश्न 326. 'विशाल + टाप्' से कौन-सा शब्द बनेगा?
-A. विशाली
-B. विशाला
-C. विशालम्
-D. विशालः
-सही उत्तर: B. विशाला
-व्याख्या: विशाल का स्त्रीलिंग रूप विशाला है।
-
-प्रश्न 327. 'पूर्णा' शब्द का सही प्रत्यय-विभाजन क्या है?
-A. पूर्ण + त्व
-B. पूर्ण + तल्
-C. पूर्ण + ङीप्
-D. पूर्ण + टाप्
-सही उत्तर: D. पूर्ण + टाप्
-व्याख्या: पूर्ण में टाप् प्रत्यय लगाने से पूर्णा बनता है।
-
-प्रश्न 328. 'नूतन + टाप्' से कौन-सा शब्द बनेगा?
-A. नूतनी
-B. नूतनम्
-C. नूतना
-D. नूतनः
-सही उत्तर: C. नूतना
-व्याख्या: नूतन का स्त्रीलिंग रूप नूतना है।
-
-प्रश्न 329. 'प्राचीना' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. ङीप्
-C. ङीन्
-D. ङीष्
-सही उत्तर: A. टाप्
-व्याख्या: प्राचीन + टाप् = प्राचीना।
-
-प्रश्न 330. 'सफल + टाप्' से कौन-सा शब्द बनेगा?
-A. सफली
-B. सफला
-C. सफलम्
-D. सफलः
-सही उत्तर: B. सफला
-व्याख्या: सफल का स्त्रीलिंग रूप सफला है।
-
-प्रश्न 331. 'बाला' का पुल्लिंग प्रथमा एकवचन रूप क्या है?
-A. बालम्
-B. बाले
-C. बालः
-D. बालाय
-सही उत्तर: C. बालः
-व्याख्या: बालः का स्त्रीलिंग रूप बाला है।
-
-प्रश्न 332. 'बालक' का स्त्रीलिंग रूप क्या है?
-A. बालकी
-B. बालकम्
-C. बालकः
-D. बालिका
-सही उत्तर: D. बालिका
-व्याख्या: बालक में टाप् प्रत्यय तथा आवश्यक वर्ण-परिवर्तन से बालिका बनता है।
-
-प्रश्न 333. 'बालिका' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. ङीप्
-C. ङीष्
-D. ङीन्
-सही उत्तर: A. टाप्
-व्याख्या: बालक प्रातिपदिक में टाप् प्रत्यय से बालिका बनता है।
-
-प्रश्न 334. 'शिक्षक' का स्त्रीलिंग रूप क्या है?
-A. शिक्षकी
-B. शिक्षिका
-C. शिक्षकम्
-D. शिक्षकः
-सही उत्तर: B. शिक्षिका
-व्याख्या: शिक्षक का स्त्रीलिंग रूप शिक्षिका है।
-
-प्रश्न 335. 'लेखिका' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. ङीप्
-B. ङीष्
-C. ङीन्
-D. टाप्
-सही उत्तर: D. टाप्
-व्याख्या: लेखक प्रातिपदिक में टाप् प्रत्यय से लेखिका बनता है।
-
-प्रश्न 336. 'गायक' का स्त्रीलिंग रूप क्या है?
-A. गायकी
-B. गायकम्
-C. गायिका
-D. गायकः
-सही उत्तर: C. गायिका
-व्याख्या: गायक का स्त्रीलिंग रूप गायिका है।
-
-प्रश्न 337. 'नायिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?
-A. नायक
-B. नायिका
-C. नायकी
-D. नयन
-सही उत्तर: A. नायक
-व्याख्या: नायक का स्त्रीलिंग रूप नायिका है।
-
-प्रश्न 338. 'सेवक' का स्त्रीलिंग रूप क्या है?
-A. सेवकी
-B. सेविका
-C. सेवकम्
-D. सेवकः
-सही उत्तर: B. सेविका
-व्याख्या: सेवक में स्त्री प्रत्यय लगाने से सेविका बनता है।
-
-प्रश्न 339. 'पाठिका' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. ङीप्
-B. ङीन्
-C. ङीष्
-D. टाप्
-सही उत्तर: D. टाप्
-व्याख्या: पाठक प्रातिपदिक में टाप् प्रत्यय से पाठिका बनता है।
-
-प्रश्न 340. 'नर्तक' का स्त्रीलिंग रूप क्या है?
-A. नर्तकीम्
-B. नर्तकम्
-C. नर्तकी
-D. नर्तकः
-सही उत्तर: C. नर्तकी
-व्याख्या: नर्तक का प्रचलित स्त्रीलिंग रूप नर्तकी है।
-
-प्रश्न 341. 'अध्यापक' का स्त्रीलिंग रूप क्या है?
-A. अध्यापिका
-B. अध्यापकी
-C. अध्यापकम्
-D. अध्यापकः
-सही उत्तर: A. अध्यापिका
-व्याख्या: अध्यापक का स्त्रीलिंग रूप अध्यापिका है।
-
-प्रश्न 342. 'सञ्चालिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?
-A. सञ्चालन
-B. सञ्चालक
-C. सञ्चालिका
-D. सञ्चालित
-सही उत्तर: B. सञ्चालक
-व्याख्या: सञ्चालक का स्त्रीलिंग रूप सञ्चालिका है।
-
-प्रश्न 343. 'पालक' का स्त्रीलिंग रूप क्या है?
-A. पालकी
-B. पालकम्
-C. पालकः
-D. पालिका
-सही उत्तर: D. पालिका
-व्याख्या: पालक का स्त्रीलिंग रूप पालिका है।
-
-प्रश्न 344. 'रक्षिका' शब्द का मूल पुल्लिंग प्रातिपदिक क्या है?
-A. रक्षण
-B. रक्षित
-C. रक्षक
-D. रक्षा
-सही उत्तर: C. रक्षक
-व्याख्या: रक्षक का स्त्रीलिंग रूप रक्षिका है।
-
-प्रश्न 345. 'पूजक' का स्त्रीलिंग रूप क्या है?
-A. पूजिका
-B. पूजकम्
-C. पूजकः
-D. पूजितम्
-सही उत्तर: A. पूजिका
-व्याख्या: पूजक का स्त्रीलिंग रूप पूजिका है।
-
-प्रश्न 346. 'कुमार + ङीप्' से कौन-सा शब्द बनेगा?
-A. कुमारा
-B. कुमारी
-C. कुमारम्
-D. कुमारः
-सही उत्तर: B. कुमारी
-व्याख्या: कुमार में ङीप् प्रत्यय लगाने से कुमारी बनता है।
-
-प्रश्न 347. 'कुमारी' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. ङीन्
-C. मतुप्
-D. ङीप्
-सही उत्तर: D. ङीप्
-व्याख्या: कुमार + ङीप् = कुमारी।
-
-प्रश्न 348. 'देव' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?
-A. देवम्
-B. देवः
-C. देवी
-D. देवेन
-सही उत्तर: C. देवी
-व्याख्या: देव का स्त्रीलिंग रूप देवी है।
-
-प्रश्न 349. 'देवी' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. ङीप्
-B. टाप्
-C. मतुप्
-D. तल्
-सही उत्तर: A. ङीप्
-व्याख्या: देव + ङीप् = देवी।
-
-प्रश्न 350. 'पुत्र' का ईकारान्त स्त्रीलिंग रूप क्या है?
-A. पुत्रम्
-B. पुत्री
-C. पुत्रः
-D. पुत्रेण
-सही उत्तर: B. पुत्री
-व्याख्या: पुत्र का स्त्रीलिंग रूप पुत्री है।
-
-प्रश्न 351. 'पुत्री' शब्द का मूल प्रातिपदिक क्या है?
-A. पुत्रता
-B. पुत्रत्व
-C. पुत्र
-D. पुत्रिका
-सही उत्तर: C. पुत्र
-व्याख्या: पुत्री शब्द पुत्र प्रातिपदिक से बना है।
-
-प्रश्न 352. 'गोप' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?
-A. गोपः
-B. गोपम्
-C. गोपेन
-D. गोपी
-सही उत्तर: D. गोपी
-व्याख्या: गोप का स्त्रीलिंग रूप गोपी है।
-
-प्रश्न 353. 'गौरी' शब्द का मूल प्रातिपदिक क्या है?
-A. गौर
-B. गुरु
-C. गोप
-D. गुण
-सही उत्तर: A. गौर
-व्याख्या: गौर का स्त्रीलिंग रूप गौरी है।
-
-प्रश्न 354. 'सुन्दर' का प्रचलित ईकारान्त स्त्रीलिंग रूप क्या है?
-A. सुन्दरम्
-B. सुन्दरी
-C. सुन्दरः
-D. सुन्दरेण
-सही उत्तर: B. सुन्दरी
-व्याख्या: सुन्दर का ईकारान्त स्त्रीलिंग रूप सुन्दरी है।
-
-प्रश्न 355. 'महती' शब्द का मूल प्रातिपदिक क्या है?
-A. महिमा
-B. महत्त्व
-C. महान्
-D. महत्
-सही उत्तर: D. महत्
-व्याख्या: महत् प्रातिपदिक का स्त्रीलिंग रूप महती है।
-
-प्रश्न 356. 'भगवत्' का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?
-A. भगवान्
-B. भगवतम्
-C. भगवती
-D. भगवतः
-सही उत्तर: C. भगवती
-व्याख्या: भगवत् का स्त्रीलिंग रूप भगवती है।
-
-प्रश्न 357. 'धनवान्' का स्त्रीलिंग रूप क्या है?
-A. धनवती
-B. धनवता
-C. धनवानि
-D. धनवतम्
-सही उत्तर: A. धनवती
-व्याख्या: धनवत् प्रातिपदिक का स्त्रीलिंग रूप धनवती है।
-
-प्रश्न 358. 'गुणवान्' का स्त्रीलिंग रूप क्या है?
-A. गुणवता
-B. गुणवती
-C. गुणवानि
-D. गुणवतम्
-सही उत्तर: B. गुणवती
-व्याख्या: गुणवत् का स्त्रीलिंग रूप गुणवती है।
-
-प्रश्न 359. 'बलवान्' का स्त्रीलिंग रूप क्या है?
-A. बलवता
-B. बलवतम्
-C. बलवानि
-D. बलवती
-सही उत्तर: D. बलवती
-व्याख्या: बलवत् का स्त्रीलिंग रूप बलवती है।
-
-प्रश्न 360. 'बुद्धिमान्' का स्त्रीलिंग रूप क्या है?
-A. बुद्धिमाना
-B. बुद्धिमतम्
-C. बुद्धिमती
-D. बुद्धिमानः
-सही उत्तर: C. बुद्धिमती
-व्याख्या: बुद्धिमत् का स्त्रीलिंग रूप बुद्धिमती है।
-
-प्रश्न 361. 'श्रीमान्' का स्त्रीलिंग रूप क्या है?
-A. श्रीमती
-B. श्रीमाना
-C. श्रीमतम्
-D. श्रीमानि
-सही उत्तर: A. श्रीमती
-व्याख्या: श्रीमत् प्रातिपदिक का स्त्रीलिंग रूप श्रीमती है।
-
-प्रश्न 362. 'शक्तिमान्' का स्त्रीलिंग रूप क्या है?
-A. शक्तिमाना
-B. शक्तिमती
-C. शक्तिमतम्
-D. शक्तिमानः
-सही उत्तर: B. शक्तिमती
-व्याख्या: शक्तिमत् का स्त्रीलिंग रूप शक्तिमती है।
-
-प्रश्न 363. 'कीर्तिमान्' का स्त्रीलिंग रूप क्या है?
-A. कीर्तिमाना
-B. कीर्तिमतम्
-C. कीर्तिमती
-D. कीर्तिमानः
-सही उत्तर: C. कीर्तिमती
-व्याख्या: कीर्तिमत् का स्त्रीलिंग रूप कीर्तिमती है।
-
-प्रश्न 364. 'रूपवान्' का स्त्रीलिंग रूप क्या है?
-A. रूपवता
-B. रूपवतम्
-C. रूपवानि
-D. रूपवती
-सही उत्तर: D. रूपवती
-व्याख्या: रूपवत् का स्त्रीलिंग रूप रूपवती है।
-
-प्रश्न 365. 'भाग्यवान्' का स्त्रीलिंग रूप क्या है?
-A. भाग्यवती
-B. भाग्यवता
-C. भाग्यवतम्
-D. भाग्यवानि
-सही उत्तर: A. भाग्यवती
-व्याख्या: भाग्यवत् का स्त्रीलिंग रूप भाग्यवती है।
-
-प्रश्न 366. 'शीलवान्' का स्त्रीलिंग रूप क्या है?
-A. शीलवता
-B. शीलवती
-C. शीलवतम्
-D. शीलवानि
-सही उत्तर: B. शीलवती
-व्याख्या: शीलवत् का स्त्रीलिंग रूप शीलवती है।
-
-प्रश्न 367. 'विद्यावान्' का स्त्रीलिंग रूप क्या है?
-A. विद्यावता
-B. विद्यावतम्
-C. विद्यावानः
-D. विद्यावती
-सही उत्तर: D. विद्यावती
-व्याख्या: विद्यावत् का स्त्रीलिंग रूप विद्यावती है।
-
-प्रश्न 368. 'धैर्यवान्' का स्त्रीलिंग रूप क्या है?
-A. धैर्यवता
-B. धैर्यवतम्
-C. धैर्यवती
-D. धैर्यवानि
-सही उत्तर: C. धैर्यवती
-व्याख्या: धैर्यवत् का स्त्रीलिंग रूप धैर्यवती है।
-
-प्रश्न 369. 'धनवती' शब्द का स्त्री प्रत्यय लगाने से पहले का प्रातिपदिक क्या है?
-A. धनवत्
-B. धनवान्
-C. धनवती
-D. धनता
-सही उत्तर: A. धनवत्
-व्याख्या: धनवत् प्रातिपदिक में ङीप् प्रत्यय से धनवती बनता है।
-
-प्रश्न 370. 'बुद्धिमती' शब्द में कौन-सा स्त्री प्रत्यय है?
-A. टाप्
-B. ङीप्
-C. तल्
-D. त्व
-सही उत्तर: B. ङीप्
-व्याख्या: बुद्धिमत् + ङीप् = बुद्धिमती।
-
-प्रश्न 371. 'योगी' का स्त्रीलिंग रूप क्या है?
-A. योगिनी
-B. योगा
-C. योगिनम्
-D. योगिनः
-सही उत्तर: A. योगिनी
-व्याख्या: योगिन् का स्त्रीलिंग रूप योगिनी है।
-
-प्रश्न 372. 'धनी' का स्त्रीलिंग रूप क्या है?
-A. धना
-B. धनिका
-C. धनिनी
-D. धनम्
-सही उत्तर: C. धनिनी
-व्याख्या: धनिन् का स्त्रीलिंग रूप धनिनी है।
-
-प्रश्न 373. 'गुणी' का स्त्रीलिंग रूप क्या है?
-A. गुणा
-B. गुणिनी
-C. गुणम्
-D. गुणिनः
-सही उत्तर: B. गुणिनी
-व्याख्या: गुणिन् का स्त्रीलिंग रूप गुणिनी है।
-
-प्रश्न 374. 'बली' का स्त्रीलिंग रूप क्या है?
-A. बला
-B. बलम्
-C. बलिनः
-D. बलिनी
-सही उत्तर: D. बलिनी
-व्याख्या: बलिन् का स्त्रीलिंग रूप बलिनी है।
-
-प्रश्न 375. 'सुखी' का स्त्रीलिंग रूप क्या है?
-A. सुखिनी
-B. सुखा
-C. सुखम्
-D. सुखिनः
-सही उत्तर: A. सुखिनी
-व्याख्या: सुखिन् का स्त्रीलिंग रूप सुखिनी है।
-
-प्रश्न 376. 'दुःखी' का स्त्रीलिंग रूप क्या है?
-A. दुःखा
-B. दुःखिनी
-C. दुःखम्
-D. दुःखिनः
-सही उत्तर: B. दुःखिनी
-व्याख्या: दुःखिन् का स्त्रीलिंग रूप दुःखिनी है।
-
-प्रश्न 377. 'रोगी' का स्त्रीलिंग रूप क्या है?
-A. रोगा
-B. रोगम्
-C. रोगिणी
-D. रोगिनः
-सही उत्तर: C. रोगिणी
-व्याख्या: रोगिन् का स्त्रीलिंग रूप रोगिणी है।
-
-प्रश्न 378. 'ज्ञानी' का स्त्रीलिंग रूप क्या है?
-A. ज्ञाना
-B. ज्ञानम्
-C. ज्ञानिनः
-D. ज्ञानिनी
-सही उत्तर: D. ज्ञानिनी
-व्याख्या: ज्ञानिन् का स्त्रीलिंग रूप ज्ञानिनी है।
-
-प्रश्न 379. 'त्यागी' का स्त्रीलिंग रूप क्या है?
-A. त्यागिनी
-B. त्यागा
-C. त्यागम्
-D. त्यागिनः
-सही उत्तर: A. त्यागिनी
-व्याख्या: त्यागिन् का स्त्रीलिंग रूप त्यागिनी है।
-
-प्रश्न 380. 'तपस्वी' का स्त्रीलिंग रूप क्या है?
-A. तपस्वा
-B. तपस्विनी
-C. तपस्विनम्
-D. तपस्विनः
-सही उत्तर: B. तपस्विनी
-व्याख्या: तपस्विन् का स्त्रीलिंग रूप तपस्विनी है।
-
-प्रश्न 381. 'तेजस्वी' का स्त्रीलिंग रूप क्या है?
-A. तेजस्वा
-B. तेजस्विनम्
-C. तेजस्विनी
-D. तेजस्विनः
-सही उत्तर: C. तेजस्विनी
-व्याख्या: तेजस्विन् का स्त्रीलिंग रूप तेजस्विनी है।
-
-प्रश्न 382. 'यशस्वी' का स्त्रीलिंग रूप क्या है?
-A. यशस्वा
-B. यशस्विनम्
-C. यशस्विनः
-D. यशस्विनी
-सही उत्तर: D. यशस्विनी
-व्याख्या: यशस्विन् का स्त्रीलिंग रूप यशस्विनी है।
-
-प्रश्न 383. 'योगिनी' शब्द का सही स्त्री प्रत्यय-विभाजन क्या है?
-A. योगिन् + ङीप्
-B. योगिन् + टाप्
-C. योगिन् + तल्
-D. योगिन् + त्व
-सही उत्तर: A. योगिन् + ङीप्
-व्याख्या: योगिन् में ङीप् प्रत्यय लगाने से योगिनी बनता है।
-
-प्रश्न 384. 'हस्ती' का स्त्रीलिंग रूप क्या है?
-A. हस्ता
-B. हस्तिनी
-C. हस्तम्
-D. हस्तिनः
-सही उत्तर: B. हस्तिनी
-व्याख्या: हस्तिन् का स्त्रीलिंग रूप हस्तिनी है।
-
-प्रश्न 385. 'पक्षी' का स्त्रीलिंग रूप क्या है?
-A. पक्षा
-B. पक्षम्
-C. पक्षिणी
-D. पक्षिणः
-सही उत्तर: C. पक्षिणी
-व्याख्या: पक्षिन् का स्त्रीलिंग रूप पक्षिणी है।
-
-प्रश्न 386. 'इन्द्र' की पत्नी के लिए कौन-सा स्त्रीलिंग शब्द प्रयुक्त होता है?
-A. इन्द्रा
-B. इन्द्रिका
-C. इन्द्रम्
-D. इन्द्राणी
-सही उत्तर: D. इन्द्राणी
-व्याख्या: इन्द्राणी इन्द्र की पत्नी का नाम है।
-
-प्रश्न 387. 'इन्द्राणी' शब्द के निर्माण में कौन-सा स्त्री प्रत्यय प्रयुक्त होता है?
-A. ङीष्
-B. टाप्
-C. क्त्वा
-D. तुमुन्
-सही उत्तर: A. ङीष्
-व्याख्या: इन्द्र से इन्द्राणी बनाने में ङीष् प्रत्यय और आनुक् आगम का प्रयोग होता है।
-
-प्रश्न 388. 'वरुण' की पत्नी के लिए कौन-सा शब्द प्रयुक्त होता है?
-A. वरुणा
-B. वरुणानी
-C. वरुणम्
-D. वरुणः
-सही उत्तर: B. वरुणानी
-व्याख्या: वरुणानी वरुण की पत्नी का बोध कराता है।
-
-प्रश्न 389. 'आचार्य' की पत्नी के लिए कौन-सा विशेष स्त्रीलिंग शब्द प्रयुक्त होता है?
-A. आचार्यः
-B. आचार्यम्
-C. आचार्याणी
-D. आचार्येण
-सही उत्तर: C. आचार्याणी
-व्याख्या: आचार्याणी शब्द आचार्य की पत्नी का बोध कराता है।
-
-प्रश्न 390. 'भव' अर्थात् शिव की पत्नी का नाम क्या है?
-A. भवः
-B. भवम्
-C. भवेन
-D. भवानी
-सही उत्तर: D. भवानी
-व्याख्या: भवानी शिव की पत्नी पार्वती का एक नाम है।
-
-प्रश्न 391. 'मातुल' की पत्नी के लिए कौन-सा शब्द प्रयुक्त होता है?
-A. मातुलानी
-B. मातुलः
-C. मातुलम्
-D. मातुलेन
-सही उत्तर: A. मातुलानी
-व्याख्या: मातुलानी का अर्थ मामी है।
-
-प्रश्न 392. 'यवन' का स्त्रीलिंग रूप क्या है?
-A. यवना
-B. यवनी
-C. यवनम्
-D. यवनः
-सही उत्तर: B. यवनी
-व्याख्या: यवन का स्त्रीलिंग रूप यवनी है।
-
-प्रश्न 393. 'राजन्' का स्त्रीलिंग प्रथमा एकवचन रूप क्या है?
-A. राजा
-B. राजम्
-C. राज्ञी
-D. राज्ञः
-सही उत्तर: C. राज्ञी
-व्याख्या: राजन् का स्त्रीलिंग रूप राज्ञी है।
-
-प्रश्न 394. 'राज्ञी' शब्द के निर्माण में कौन-सा स्त्री प्रत्यय प्रयुक्त होता है?
-A. टाप्
-B. तल्
-C. त्व
-D. ङीप्
-सही उत्तर: D. ङीप्
-व्याख्या: राजन् में ङीप् प्रत्यय तथा आवश्यक वर्ण-परिवर्तन से राज्ञी बनता है।
-
-प्रश्न 395. निम्नलिखित में से कौन-सा पुल्लिंग और स्त्रीलिंग का सही युग्म है?
-A. शिक्षक — शिक्षिका
-B. बालक — बालकम्
-C. देव — देवः
-D. योगी — योगम्
-सही उत्तर: A. शिक्षक — शिक्षिका
-व्याख्या: शिक्षक का स्त्रीलिंग रूप शिक्षिका है।
-
-प्रश्न 396. निम्नलिखित में से कौन-सा स्त्रीलिंग रूप गलत है?
-A. कुमार — कुमारी
-B. बालक — बालकम्
-C. लेखक — लेखिका
-D. गायक — गायिका
-सही उत्तर: B. बालक — बालकम्
-व्याख्या: बालक का स्त्रीलिंग रूप बालिका है, बालकम् नहीं।
-
-प्रश्न 397. 'बाला' और 'कुमारी' में क्रमशः कौन-से स्त्री प्रत्यय हैं?
-A. ङीप् और टाप्
-B. तल् और त्व
-C. टाप् और ङीप्
-D. क्त्वा और ल्यप्
-सही उत्तर: C. टाप् और ङीप्
-व्याख्या: बाला में टाप् तथा कुमारी में ङीप् प्रत्यय है।
-
-प्रश्न 398. निम्नलिखित में से किस शब्द में टाप् प्रत्यय नहीं है?
-A. बाला
-B. प्रिया
-C. सरला
-D. कुमारी
-सही उत्तर: D. कुमारी
-व्याख्या: कुमारी शब्द में ङीप् प्रत्यय है।
-
-प्रश्न 399. निम्नलिखित में से कौन-सा स्त्री प्रत्ययों का समूह है?
-A. टाप्, ङीप्, ङीष्, ङीन्
-B. क्त्वा, ल्यप्, तुमुन्
-C. मतुप्, तल्, त्व
-D. प्र, परा, अप, अनु
-सही उत्तर: A. टाप्, ङीप्, ङीष्, ङीन्
-व्याख्या: टाप्, ङीप्, ङीष् और ङीन् स्त्री प्रत्यय हैं।
-
-प्रश्न 400. स्त्री प्रत्यय का मुख्य कार्य क्या है?
-A. धातु का अर्थ बदलना
-B. स्त्रीलिंग शब्दों का निर्माण करना
-C. भूतकाल का बोध कराना
-D. उपसर्ग का निर्माण करना
-सही उत्तर: B. स्त्रीलिंग शब्दों का निर्माण करना
-व्याख्या: स्त्री प्रत्ययों का मुख्य कार्य स्त्रीलिंग प्रातिपदिकों का निर्माण करना है।
-
-प्रश्न 401. जिन शब्दों के रूप में लिंग, वचन और विभक्ति के कारण परिवर्तन नहीं होता, उन्हें क्या कहते हैं?
-A. संज्ञा
-B. सर्वनाम
-C. अव्यय
-D. विशेषण
-सही उत्तर: C. अव्यय
-व्याख्या: अव्यय शब्दों का रूप अपरिवर्तित रहता है।
-
-प्रश्न 402. निम्नलिखित में से कौन-सा अव्यय है?
-A. च
-B. बालकः
-C. लता
-D. फलम्
-सही उत्तर: A. च
-व्याख्या: च एक अव्यय है, जिसका अर्थ और होता है।
-
-प्रश्न 403. निम्नलिखित में से कौन-सा अव्यय नहीं है?
-A. अत्र
-B. तत्र
-C. सर्वदा
-D. बालकः
-सही उत्तर: D. बालकः
-व्याख्या: बालकः एक संज्ञा पद है।
-
-प्रश्न 404. 'अत्र' अव्यय का हिन्दी अर्थ क्या है?
-A. वहाँ
-B. यहाँ
-C. कहाँ
-D. जहाँ
-सही उत्तर: B. यहाँ
-व्याख्या: अत्र का अर्थ यहाँ होता है।
-
-प्रश्न 405. 'तत्र' अव्यय का हिन्दी अर्थ क्या है?
-A. वहाँ
-B. यहाँ
-C. कब
-D. कैसे
-सही उत्तर: A. वहाँ
-व्याख्या: तत्र किसी स्थान का बोध कराता है।
-
-प्रश्न 406. 'कुत्र' अव्यय का अर्थ क्या है?
-A. यहाँ
-B. वहाँ
-C. कहाँ
-D. कभी
-सही उत्तर: C. कहाँ
-व्याख्या: कुत्र स्थान पूछने के लिए प्रयुक्त होता है।
-
-प्रश्न 407. 'यत्र' अव्यय का हिन्दी अर्थ क्या है?
-A. वहाँ
-B. यहाँ
-C. कहाँ
-D. जहाँ
-सही उत्तर: D. जहाँ
-व्याख्या: यत्र का अर्थ जहाँ होता है।
-
-प्रश्न 408. 'सर्वत्र' अव्यय का अर्थ क्या है?
-A. कहीं नहीं
-B. सब जगह
-C. एक जगह
-D. वहाँ
-सही उत्तर: B. सब जगह
-व्याख्या: सर्वत्र का अर्थ सभी स्थानों पर होता है।
-
-प्रश्न 409. 'अन्यत्र' अव्यय का अर्थ क्या है?
-A. दूसरी जगह
-B. यहाँ
-C. सब जगह
-D. उसी जगह
-सही उत्तर: A. दूसरी जगह
-व्याख्या: अन्यत्र का अर्थ किसी अन्य स्थान पर है।
-
-प्रश्न 410. 'एकत्र' अव्यय का अर्थ क्या है?
-A. अलग-अलग
-B. चारों ओर
-C. एक स्थान पर
-D. दूर
-सही उत्तर: C. एक स्थान पर
-व्याख्या: एकत्र का अर्थ एक जगह या इकट्ठे होता है।
-
-प्रश्न 411. 'अद्य' अव्यय का हिन्दी अर्थ क्या है?
-A. कल
-B. आज
-C. परसों
-D. प्रतिदिन
-सही उत्तर: B. आज
-व्याख्या: अद्य वर्तमान दिन का बोध कराता है।
-
-प्रश्न 412. 'श्वः' अव्यय का अर्थ क्या है?
-A. बीता हुआ कल
-B. आज
-C. प्रतिदिन
-D. आने वाला कल
-सही उत्तर: D. आने वाला कल
-व्याख्या: श्वः भविष्य के अगले दिन का बोध कराता है।
-
-प्रश्न 413. 'ह्यः' अव्यय का अर्थ क्या है?
-A. बीता हुआ कल
-B. आने वाला कल
-C. आज
-D. अभी
-सही उत्तर: A. बीता हुआ कल
-व्याख्या: ह्यः पिछले दिन का बोध कराता है।
-
-प्रश्न 414. 'परश्वः' अव्यय का अर्थ क्या है?
-A. आज
-B. बीता हुआ कल
-C. आने वाला परसों
-D. प्रतिदिन
-सही उत्तर: C. आने वाला परसों
-व्याख्या: परश्वः आने वाले परसों का बोध कराता है।
-
-प्रश्न 415. 'परह्यः' अव्यय का अर्थ क्या है?
-A. आने वाला परसों
-B. बीता हुआ परसों
-C. आज
-D. अभी
-सही उत्तर: B. बीता हुआ परसों
-व्याख्या: परह्यः दो दिन पहले का बोध कराता है।
-
-प्रश्न 416. 'इदानीम्' अव्यय का हिन्दी अर्थ क्या है?
-A. पहले
-B. बाद में
-C. कभी
-D. अभी
-सही उत्तर: D. अभी
-व्याख्या: इदानीम् वर्तमान समय का बोध कराता है।
-
-प्रश्न 417. 'अधुना' अव्यय का अर्थ क्या है?
-A. अब
-B. तब
-C. कब
-D. जब
-सही उत्तर: A. अब
-व्याख्या: अधुना का अर्थ वर्तमान समय में होता है।
-
-प्रश्न 418. 'कदा' अव्यय का अर्थ क्या है?
-A. जब
-B. तब
-C. कब
-D. अब
-सही उत्तर: C. कब
-व्याख्या: कदा समय पूछने के लिए प्रयुक्त होता है।
-
-प्रश्न 419. 'यदा' अव्यय का अर्थ क्या है?
-A. तब
-B. जब
-C. कब
-D. कभी
-सही उत्तर: B. जब
-व्याख्या: यदा समय संबंधी उपवाक्य में प्रयुक्त होता है।
-
-प्रश्न 420. 'तदा' अव्यय का अर्थ क्या है?
-A. जब
-B. कब
-C. अब
-D. तब
-सही उत्तर: D. तब
-व्याख्या: तदा का अर्थ उस समय होता है।
-
-प्रश्न 421. 'सदा' अव्यय का हिन्दी अर्थ क्या है?
-A. हमेशा
-B. कभी-कभी
-C. कभी नहीं
-D. तुरंत
-सही उत्तर: A. हमेशा
-व्याख्या: सदा का अर्थ हर समय होता है।
-
-प्रश्न 422. 'सर्वदा' अव्यय का अर्थ क्या है?
-A. एक बार
-B. कभी
-C. सदैव
-D. बाद में
-सही उत्तर: C. सदैव
-व्याख्या: सर्वदा का अर्थ हमेशा होता है।
-
-प्रश्न 423. 'कदाचित्' अव्यय का अर्थ क्या है?
-A. हमेशा
-B. कभी या किसी समय
-C. प्रतिदिन
-D. कभी नहीं
-सही उत्तर: B. कभी या किसी समय
-व्याख्या: कदाचित् अनिश्चित समय का बोध कराता है।
-
-प्रश्न 424. 'प्रतिदिनम्' अव्यय का अर्थ क्या है?
-A. प्रत्येक सप्ताह
-B. प्रत्येक मास
-C. प्रत्येक वर्ष
-D. प्रत्येक दिन
-सही उत्तर: D. प्रत्येक दिन
-व्याख्या: प्रतिदिनम् का अर्थ रोज होता है।
-
-प्रश्न 425. 'प्रातः' अव्यय का अर्थ क्या है?
-A. सुबह
-B. दोपहर
-C. शाम
-D. रात
-सही उत्तर: A. सुबह
-व्याख्या: प्रातः सुबह के समय का बोध कराता है।
-
-प्रश्न 426. 'सायम्' अव्यय का अर्थ क्या है?
-A. सुबह
-B. दोपहर
-C. शाम
-D. आधी रात
-सही उत्तर: C. शाम
-व्याख्या: सायम् संध्याकाल का बोध कराता है।
-
-प्रश्न 427. 'पूर्वम्' अव्यय का अर्थ क्या है?
-A. बाद में
-B. पहले
-C. तुरंत
-D. हमेशा
-सही उत्तर: B. पहले
-व्याख्या: पूर्वम् पहले के समय का बोध कराता है।
-
-प्रश्न 428. 'पश्चात्' अव्यय का अर्थ क्या है?
-A. पहले
-B. ऊपर
-C. नीचे
-D. बाद में
-सही उत्तर: D. बाद में
-व्याख्या: पश्चात् का अर्थ बाद में या पीछे होता है।
-
-प्रश्न 429. 'सपदि' अव्यय का अर्थ क्या है?
-A. तुरंत
-B. धीरे-धीरे
-C. कभी-कभी
-D. बहुत देर से
-सही उत्तर: A. तुरंत
-व्याख्या: सपदि का अर्थ तत्काल होता है।
-
-प्रश्न 430. 'झटिति' अव्यय का अर्थ क्या है?
-A. धीरे
-B. पहले
-C. तुरंत
-D. बाद में
-सही उत्तर: C. तुरंत
-व्याख्या: झटिति शीघ्रता का बोध कराता है।
-
-प्रश्न 431. 'शनैः' अव्यय का अर्थ क्या है?
-A. शीघ्र
-B. धीरे
-C. जोर से
-D. तुरंत
-सही उत्तर: B. धीरे
-व्याख्या: शनैः धीमी गति का बोध कराता है।
-
-प्रश्न 432. 'शीघ्रम्' अव्यय का अर्थ क्या है?
-A. धीरे
-B. कभी
-C. बाद में
-D. जल्दी
-सही उत्तर: D. जल्दी
-व्याख्या: शीघ्रम् का अर्थ जल्दी होता है।
-
-प्रश्न 433. 'सहसा' अव्यय का अर्थ क्या है?
-A. अचानक
-B. प्रतिदिन
-C. धीरे-धीरे
-D. हमेशा
-सही उत्तर: A. अचानक
-व्याख्या: सहसा आकस्मिक क्रिया का बोध कराता है।
-
-प्रश्न 434. 'पुनः' अव्यय का अर्थ क्या है?
-A. कभी नहीं
-B. केवल एक बार
-C. फिर से
-D. अभी
-सही उत्तर: C. फिर से
-व्याख्या: पुनः किसी कार्य के दोबारा होने का बोध कराता है।
-
-प्रश्न 435. 'पुनः पुनः' का अर्थ क्या है?
-A. कभी-कभी
-B. बार-बार
-C. एक बार
-D. कभी नहीं
-सही उत्तर: B. बार-बार
-व्याख्या: पुनः पुनः किसी कार्य की आवृत्ति बताता है।
-
-प्रश्न 436. 'सकृत्' अव्यय का अर्थ क्या है?
-A. दो बार
-B. तीन बार
-C. बार-बार
-D. एक बार
-सही उत्तर: D. एक बार
-व्याख्या: सकृत् का अर्थ एक बार होता है।
-
-प्रश्न 437. 'द्विः' अव्यय का अर्थ क्या है?
-A. दो बार
-B. एक बार
-C. तीन बार
-D. चार बार
-सही उत्तर: A. दो बार
-व्याख्या: द्विः दो बार होने का बोध कराता है।
-
-प्रश्न 438. 'त्रिः' अव्यय का अर्थ क्या है?
-A. दो बार
-B. चार बार
-C. तीन बार
-D. एक बार
-सही उत्तर: C. तीन बार
-व्याख्या: त्रिः का अर्थ तीन बार होता है।
-
-प्रश्न 439. 'बहुधा' अव्यय का अर्थ क्या है?
-A. एक प्रकार से
-B. अनेक प्रकार से
-C. दो बार
-D. कभी नहीं
-सही उत्तर: B. अनेक प्रकार से
-व्याख्या: बहुधा अनेक प्रकारों का बोध कराता है।
-
-प्रश्न 440. 'कथम्' अव्यय का अर्थ क्या है?
-A. कब
-B. कहाँ
-C. क्यों
-D. कैसे
-सही उत्तर: D. कैसे
-व्याख्या: कथम् क्रिया की रीति पूछने के लिए प्रयुक्त होता है।
-
-प्रश्न 441. 'यथा' अव्यय का अर्थ क्या है?
-A. जैसे
-B. वैसे
-C. कैसे
-D. कहाँ
-सही उत्तर: A. जैसे
-व्याख्या: यथा किसी रीति या प्रकार का बोध कराता है।
-
-प्रश्न 442. 'तथा' अव्यय का अर्थ क्या है?
-A. जैसे
-B. कैसे
-C. वैसे
-D. क्यों
-सही उत्तर: C. वैसे
-व्याख्या: तथा का अर्थ उसी प्रकार होता है।
-
-प्रश्न 443. 'कुतः' अव्यय का स्थान संबंधी अर्थ क्या है?
-A. कहाँ
-B. कहाँ से
-C. यहाँ
-D. वहाँ
-सही उत्तर: B. कहाँ से
-व्याख्या: कुतः किसी स्थान के स्रोत को पूछने के लिए प्रयुक्त होता है।
-
-प्रश्न 444. 'यतः' अव्यय का स्थान संबंधी अर्थ क्या है?
-A. वहाँ से
-B. यहाँ से
-C. कहाँ से
-D. जहाँ से
-सही उत्तर: D. जहाँ से
-व्याख्या: यतः का अर्थ जिस स्थान से होता है।
-
-प्रश्न 445. 'ततः' अव्यय का स्थान संबंधी अर्थ क्या है?
-A. वहाँ से
-B. यहाँ से
-C. कहाँ से
-D. जहाँ से
-सही उत्तर: A. वहाँ से
-व्याख्या: ततः का अर्थ उस स्थान से होता है।
-
-प्रश्न 446. 'इतः' अव्यय का अर्थ क्या है?
-A. वहाँ से
-B. कहाँ से
-C. यहाँ से
-D. जहाँ से
-सही उत्तर: C. यहाँ से
-व्याख्या: इतः निकटवर्ती स्थान से प्रस्थान का बोध करा सकता है।
-
-प्रश्न 447. 'अतः' अव्यय का कारण संबंधी अर्थ क्या है?
-A. लेकिन
-B. इसलिए
-C. अथवा
-D. यदि
-सही उत्तर: B. इसलिए
-व्याख्या: अतः किसी कारण के परिणाम को व्यक्त करता है।
-
-प्रश्न 448. 'च' अव्यय का हिन्दी अर्थ क्या है?
-A. या
-B. लेकिन
-C. नहीं
-D. और
-सही उत्तर: D. और
-व्याख्या: च दो शब्दों या वाक्यांशों को जोड़ता है।
-
-प्रश्न 449. 'वा' अव्यय का अर्थ क्या है?
-A. अथवा
-B. और
-C. नहीं
-D. केवल
-सही उत्तर: A. अथवा
-व्याख्या: वा विकल्प का बोध कराता है।
-
-प्रश्न 450. 'अथवा' अव्यय का अर्थ क्या है?
-A. क्योंकि
-B. इसलिए
-C. या
-D. तथा
-सही उत्तर: C. या
-व्याख्या: अथवा का प्रयोग विकल्प व्यक्त करने के लिए होता है।
-
-प्रश्न 451. 'अपि' अव्यय का सामान्य अर्थ क्या है?
-A. नहीं
-B. भी
-C. केवल
-D. किन्तु
-सही उत्तर: B. भी
-व्याख्या: अपि का अर्थ भी होता है।
-
-प्रश्न 452. 'एव' अव्यय का सामान्य अर्थ क्या है?
-A. भी
-B. और
-C. या
-D. ही
-सही उत्तर: D. ही
-व्याख्या: एव किसी शब्द के अर्थ पर विशेष बल देता है।
-
-प्रश्न 453. 'तु' अव्यय का सामान्य अर्थ क्या है?
-A. परन्तु
-B. और
-C. अथवा
-D. इसलिए
-सही उत्तर: A. परन्तु
-व्याख्या: तु विरोध या भिन्नता व्यक्त करता है।
-
-प्रश्न 454. 'किन्तु' अव्यय का अर्थ क्या है?
-A. क्योंकि
-B. इसलिए
-C. लेकिन
-D. और
-सही उत्तर: C. लेकिन
-व्याख्या: किन्तु विरोधी विचारों को जोड़ता है।
-
-प्रश्न 455. 'परन्तु' अव्यय का अर्थ क्या है?
-A. अथवा
-B. लेकिन
-C. इसलिए
-D. क्योंकि
-सही उत्तर: B. लेकिन
-व्याख्या: परन्तु विरोध का बोध कराता है।
-
-प्रश्न 456. 'यदि' अव्यय का अर्थ क्या है?
-A. तब
-B. जब
-C. इसलिए
-D. अगर
-सही उत्तर: D. अगर
-व्याख्या: यदि शर्त का बोध कराता है।
-
-प्रश्न 457. 'तर्हि' अव्यय का अर्थ क्या है?
-A. तो
-B. यदि
-C. क्योंकि
-D. और
-सही उत्तर: A. तो
-व्याख्या: तर्हि का प्रयोग शर्त के परिणाम को व्यक्त करने के लिए होता है।
-
-प्रश्न 458. 'यद्यपि' अव्यय का अर्थ क्या है?
-A. इसलिए
-B. क्योंकि
-C. यद्यपि या हालाँकि
-D. अथवा
-सही उत्तर: C. यद्यपि या हालाँकि
-व्याख्या: यद्यपि किसी तथ्य को स्वीकार करते हुए विरोधी कथन प्रस्तुत करता है।
-
-प्रश्न 459. 'तथापि' अव्यय का अर्थ क्या है?
-A. इसलिए
-B. फिर भी
-C. क्योंकि
-D. अथवा
-सही उत्तर: B. फिर भी
-व्याख्या: तथापि का प्रयोग विरोधी परिणाम व्यक्त करने के लिए होता है।
-
-प्रश्न 460. 'यतः' अव्यय का कारणवाचक अर्थ क्या है?
-A. अथवा
-B. लेकिन
-C. इसलिए
-D. क्योंकि
-सही उत्तर: D. क्योंकि
-व्याख्या: यतः कारण बताने के लिए भी प्रयुक्त होता है।
-
-प्रश्न 461. 'न' अव्यय का अर्थ क्या है?
-A. नहीं
-B. हाँ
-C. भी
-D. ही
-सही उत्तर: A. नहीं
-व्याख्या: न निषेध का बोध कराता है।
-
-प्रश्न 462. 'मा' अव्यय का निषेधात्मक अर्थ क्या है?
-A. हाँ
-B. अवश्य
-C. मत
-D. भी
-सही उत्तर: C. मत
-व्याख्या: मा किसी कार्य को करने से रोकने के लिए प्रयुक्त होता है।
-
-प्रश्न 463. 'आम्' अव्यय का अर्थ क्या है?
-A. नहीं
-B. हाँ
-C. कभी
-D. शायद
-सही उत्तर: B. हाँ
-व्याख्या: आम् स्वीकृति का बोध कराता है।
-
-प्रश्न 464. 'अवश्यम्' अव्यय का अर्थ क्या है?
-A. कभी नहीं
-B. शायद
-C. कभी-कभी
-D. जरूर
-सही उत्तर: D. जरूर
-व्याख्या: अवश्यम् निश्चितता या आवश्यकता का बोध कराता है।
-
-प्रश्न 465. 'नूनम्' अव्यय का अर्थ क्या है?
-A. निश्चय ही
-B. कभी नहीं
-C. धीरे-धीरे
-D. यहाँ
-सही उत्तर: A. निश्चय ही
-व्याख्या: नूनम् निश्चितता का बोध कराता है।
-
-प्रश्न 466. 'खलु' अव्यय का सामान्य अर्थ क्या है?
-A. नहीं
-B. कहाँ
-C. वास्तव में
-D. कभी
-सही उत्तर: C. वास्तव में
-व्याख्या: खलु कथन की पुष्टि या विशेष बल के लिए प्रयुक्त होता है।
-
-प्रश्न 467. 'हि' अव्यय का सामान्य अर्थ क्या है?
-A. अथवा
-B. क्योंकि या निश्चय ही
-C. कहाँ
-D. कब
-सही उत्तर: B. क्योंकि या निश्चय ही
-व्याख्या: हि कारण या कथन पर बल व्यक्त कर सकता है।
-
-प्रश्न 468. 'इति' अव्यय का सामान्य अर्थ क्या है?
-A. यहाँ
-B. वहाँ
-C. कब
-D. ऐसा
-सही उत्तर: D. ऐसा
-व्याख्या: इति का प्रयोग कथन या उद्धरण की समाप्ति में होता है।
-
-प्रश्न 469. 'इव' अव्यय का अर्थ क्या है?
-A. के समान
-B. के बिना
-C. के साथ
-D. के लिए
-सही उत्तर: A. के समान
-व्याख्या: इव उपमा का बोध कराता है।
-
-प्रश्न 470. 'सह' अव्यय का अर्थ क्या है?
-A. बिना
-B. दूर
-C. साथ
-D. ऊपर
-सही उत्तर: C. साथ
-व्याख्या: सह किसी के साथ होने का बोध कराता है।
-
-प्रश्न 471. 'विना' अव्यय का अर्थ क्या है?
-A. साथ
-B. बिना
-C. पास
-D. सामने
-सही उत्तर: B. बिना
-व्याख्या: विना किसी वस्तु या व्यक्ति के अभाव का बोध कराता है।
-
-प्रश्न 472. 'अलम्' अव्यय का सामान्य अर्थ क्या है?
-A. अधिक
-B. कम
-C. कभी
-D. पर्याप्त
-सही उत्तर: D. पर्याप्त
-व्याख्या: अलम् का अर्थ पर्याप्त या बस होता है।
-
-प्रश्न 473. 'उपरि' अव्यय का अर्थ क्या है?
-A. ऊपर
-B. नीचे
-C. सामने
-D. पीछे
-सही उत्तर: A. ऊपर
-व्याख्या: उपरि ऊपरी स्थान का बोध कराता है।
-
-प्रश्न 474. 'अधः' अव्यय का अर्थ क्या है?
-A. ऊपर
-B. सामने
-C. नीचे
-D. पास
-सही उत्तर: C. नीचे
-व्याख्या: अधः निचले स्थान का बोध कराता है।
-
-प्रश्न 475. 'बहिः' अव्यय का अर्थ क्या है?
-A. अंदर
-B. बाहर
-C. ऊपर
-D. नीचे
-सही उत्तर: B. बाहर
-व्याख्या: बहिः बाहरी स्थान का बोध कराता है।
-
-प्रश्न 476. 'अन्तः' अव्यय का अर्थ क्या है?
-A. बाहर
-B. ऊपर
-C. दूर
-D. अंदर
-सही उत्तर: D. अंदर
-व्याख्या: अन्तः आंतरिक स्थान का बोध कराता है।
-
-प्रश्न 477. 'पुरतः' अव्यय का अर्थ क्या है?
-A. सामने
-B. पीछे
-C. ऊपर
-D. नीचे
-सही उत्तर: A. सामने
-व्याख्या: पुरतः आगे या सामने का बोध कराता है।
-
-प्रश्न 478. 'पृष्ठतः' अव्यय का अर्थ क्या है?
-A. सामने
-B. ऊपर
-C. पीछे
-D. अंदर
-सही उत्तर: C. पीछे
-व्याख्या: पृष्ठतः पीछे की दिशा का बोध कराता है।
-
-प्रश्न 479. 'समन्ततः' अव्यय का अर्थ क्या है?
-A. एक ओर
-B. चारों ओर
-C. नीचे
-D. अंदर
-सही उत्तर: B. चारों ओर
-व्याख्या: समन्ततः सभी दिशाओं का बोध कराता है।
-
-प्रश्न 480. 'उभयतः' अव्यय का अर्थ क्या है?
-A. एक ओर
-B. चारों ओर
-C. कहीं नहीं
-D. दोनों ओर
-सही उत्तर: D. दोनों ओर
-व्याख्या: उभयतः दोनों दिशाओं का बोध कराता है।
-
-प्रश्न 481. 'उच्चैः' अव्यय का अर्थ क्या है?
-A. ऊँचे स्वर में
-B. धीरे स्वर में
-C. कभी-कभी
-D. चुपचाप
-सही उत्तर: A. ऊँचे स्वर में
-व्याख्या: उच्चैः ऊँचे स्वर या ऊँचाई का बोध कराता है।
-
-प्रश्न 482. 'नीचैः' अव्यय का अर्थ क्या है?
-A. ऊँचे स्वर में
-B. शीघ्रता से
-C. धीमे स्वर में
-D. अचानक
-सही उत्तर: C. धीमे स्वर में
-व्याख्या: नीचैः नीचे या धीमे स्वर का बोध कराता है।
-
-प्रश्न 483. 'वृथा' अव्यय का अर्थ क्या है?
-A. सफलतापूर्वक
-B. व्यर्थ
-C. अवश्य
-D. प्रसन्नतापूर्वक
-सही उत्तर: B. व्यर्थ
-व्याख्या: वृथा निष्फल या निरर्थक कार्य का बोध कराता है।
-
-प्रश्न 484. 'स्वयम्' अव्यय का अर्थ क्या है?
-A. दूसरा
-B. सभी
-C. कोई
-D. स्वयं
-सही उत्तर: D. स्वयं
-व्याख्या: स्वयम् अपने आप का बोध कराता है।
-
-प्रश्न 485. 'मिथ्या' अव्यय का अर्थ क्या है?
-A. झूठा या असत्य रूप से
-B. सत्य रूप से
-C. धीरे-धीरे
-D. जल्दी
-सही उत्तर: A. झूठा या असत्य रूप से
-व्याख्या: मिथ्या असत्य या गलत रूप से होने का बोध कराता है।
-
-प्रश्न 486. 'रामः ____ विद्यालयं गच्छति।' वाक्य में 'प्रतिदिन' के लिए सही अव्यय चुनिए।
-A. ह्यः
-B. श्वः
-C. प्रतिदिनम्
-D. कुत्र
-सही उत्तर: C. प्रतिदिनम्
-व्याख्या: रामः प्रतिदिनम् विद्यालयं गच्छति अर्थात् राम रोज विद्यालय जाता है।
-
-प्रश्न 487. 'त्वं ____ गच्छसि?' वाक्य में 'कहाँ' के लिए सही अव्यय क्या होगा?
-A. अत्र
-B. कुत्र
-C. तत्र
-D. सर्वत्र
-सही उत्तर: B. कुत्र
-व्याख्या: त्वं कुत्र गच्छसि अर्थात् तुम कहाँ जाते हो?
-
-प्रश्न 488. '____ रविवासरः अस्ति।' वाक्य में 'आज' के लिए सही अव्यय चुनिए।
-A. ह्यः
-B. श्वः
-C. कदा
-D. अद्य
-सही उत्तर: D. अद्य
-व्याख्या: अद्य रविवासरः अस्ति अर्थात् आज रविवार है।
-
-प्रश्न 489. 'अहं ____ विद्यालयं गमिष्यामि।' वाक्य में 'आने वाले कल' के लिए सही अव्यय चुनिए।
-A. श्वः
-B. ह्यः
-C. परह्यः
-D. यदा
-सही उत्तर: A. श्वः
-व्याख्या: अहं श्वः विद्यालयं गमिष्यामि अर्थात् मैं कल विद्यालय जाऊँगा।
-
-प्रश्न 490. '____ अहं विद्यालयम् अगच्छम्।' वाक्य में 'बीते हुए कल' के लिए सही अव्यय चुनिए।
-A. श्वः
-B. परश्वः
-C. ह्यः
-D. कदा
-सही उत्तर: C. ह्यः
-व्याख्या: ह्यः अहं विद्यालयम् अगच्छम् अर्थात् मैं बीते हुए कल विद्यालय गया था।
-
-प्रश्न 491. 'रामः श्यामः ____ पठतः।' रिक्त स्थान में सही संयोजक अव्यय चुनिए।
-A. न
-B. च
-C. मा
-D. विना
-सही उत्तर: B. च
-व्याख्या: रामः श्यामः च पठतः अर्थात् राम और श्याम पढ़ते हैं।
-
-प्रश्न 492. '____ परिश्रमं करोषि, तर्हि सफलः भविष्यसि।' रिक्त स्थान में सही अव्यय चुनिए।
-A. तदा
-B. अत्र
-C. पुनः
-D. यदि
-सही उत्तर: D. यदि
-व्याख्या: यदि और तर्हि का प्रयोग शर्त तथा उसके परिणाम के लिए होता है।
-
-प्रश्न 493. 'यदा सूर्यः उदेति, ____ प्रकाशः भवति।' रिक्त स्थान में सही अव्यय चुनिए।
-A. तदा
-B. कदा
-C. कुत्र
-D. कथम्
-सही उत्तर: A. तदा
-व्याख्या: यदा और तदा का प्रयोग जब और तब के अर्थ में होता है।
-
-प्रश्न 494. 'यत्र धर्मः, ____ जयः।' रिक्त स्थान में सही अव्यय चुनिए।
-A. कुत्र
-B. कदा
-C. तत्र
-D. कथम्
-सही उत्तर: C. तत्र
-व्याख्या: यत्र धर्मः तत्र जयः अर्थात् जहाँ धर्म है, वहाँ विजय है।
-
-प्रश्न 495. '____ राजा तथा प्रजा।' रिक्त स्थान में सही अव्यय चुनिए।
-A. कदा
-B. यथा
-C. तदा
-D. कुत्र
-सही उत्तर: B. यथा
-व्याख्या: यथा राजा तथा प्रजा अर्थात् जैसा राजा वैसी प्रजा।
-
-प्रश्न 496. '____ गच्छ।' वाक्य में 'मत जाओ' के लिए सही अव्यय चुनिए।
-A. अपि
-B. एव
-C. च
-D. मा
-सही उत्तर: D. मा
-व्याख्या: मा गच्छ का अर्थ मत जाओ होता है।
-
-प्रश्न 497. 'सः मित्रेण ____ गच्छति।' रिक्त स्थान में 'साथ' के लिए सही अव्यय चुनिए।
-A. सह
-B. विना
-C. बहिः
-D. अधः
-सही उत्तर: A. सह
-व्याख्या: सः मित्रेण सह गच्छति अर्थात् वह मित्र के साथ जाता है।
-
-प्रश्न 498. 'जलं ____ जीवनं न सम्भवति।' रिक्त स्थान में सही अव्यय चुनिए।
-A. सह
-B. अपि
-C. विना
-D. च
-सही उत्तर: C. विना
-व्याख्या: जलं विना जीवनं न सम्भवति अर्थात् जल के बिना जीवन संभव नहीं है।
-
-प्रश्न 499. निम्नलिखित में से कौन-सा अव्यय और अर्थ का युग्म गलत है?
-A. अद्य — आज
-B. श्वः — बीता हुआ कल
-C. अत्र — यहाँ
-D. सर्वदा — हमेशा
-सही उत्तर: B. श्वः — बीता हुआ कल
-व्याख्या: श्वः का अर्थ आने वाला कल है, जबकि ह्यः का अर्थ बीता हुआ कल है।
-
-प्रश्न 500. अव्यय शब्दों के संबंध में कौन-सा कथन सही है?
-A. इनके रूप केवल लिंग के अनुसार बदलते हैं।
-B. इनके रूप केवल वचन के अनुसार बदलते हैं।
-C. इनके रूप केवल विभक्ति के अनुसार बदलते हैं।
-D. इनके रूप लिंग, वचन और विभक्ति के कारण नहीं बदलते हैं।
-सही उत्तर: D. इनके रूप लिंग, वचन और विभक्ति के कारण नहीं बदलते हैं।
-व्याख्या: अव्यय शब्दों का प्रमुख लक्षण उनके रूप का अपरिवर्तित रहना है।
-

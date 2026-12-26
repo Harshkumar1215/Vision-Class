@@ -10,13 +10,13 @@ for (let i = 1; i <= 7; i++) {
   const quote = (value) => JSON.stringify(value).replaceAll('$', '\\$');
   const entries = blocks.map((block, index) => {
     const match = block.trim().match(/^प्रश्न (\d+)\. (.+)\nA\. (.+)\nB\. (.+)\nC\. (.+)\nD\. (.+)\nसही उत्तर: ([A-D])\. (.+)\nव्याख्या: ([\s\S]+)$/);
-    if (!match || +match[1] !== index + 1) throw Error(chapter + ' block ' + (index + 1) + ': ' + block.slice(0, 250));
+    if (!match) throw Error(chapter + ' block ' + (index + 1) + ': ' + block.slice(0, 250));
     const [, number, question, ...fields] = match;
     const options = fields.slice(0, 4).map(value => value.trim());
     const correctIndex = 'ABCD'.indexOf(fields[4]);
     if (options[correctIndex] !== fields[5].trim()) console.log('Answer text differs', chapter, number);
     return '    MCQQuestion(\n' +
-      '      id: "BSEB-10-SKG-' + chapter + '-' + number.padStart(3, '0') + '",\n' +
+      '      id: "BSEB-10-SKG-' + chapter + '-' + String(index + 1).padStart(3, '0') + '",\n' +
       '      question: ' + quote(question.trim()) + ',\n' +
       '      options: [' + options.map(quote).join(', ') + '],\n' +
       '      correctIndex: ' + correctIndex + ',\n' +
