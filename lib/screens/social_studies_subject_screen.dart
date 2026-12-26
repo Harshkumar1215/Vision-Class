@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../services/history_question_service.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import 'history_chapter_list_screen.dart';
 
 class SocialStudiesSubjectScreen extends StatelessWidget {
   const SocialStudiesSubjectScreen({
@@ -90,8 +92,24 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
                   title: Text(chapters[i]),
+                  subtitle: hindiTitle == 'इतिहास' && i == 0
+                      ? Text(
+                          '${HistoryQuestionService.getQuestionsForChapter(10, 1).length} MCQs · 10 Sets',
+                        )
+                      : null,
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: () {},
+                  onTap: hindiTitle == 'इतिहास' && i == 0
+                      ? () => Navigator.push(
+                          context,
+                          MaterialPageRoute(
+                            builder: (_) => HistoryPracticeSetListScreen(
+                              classNumber: 10,
+                              chapterNumber: 1,
+                              chapterName: chapters[i],
+                            ),
+                          ),
+                        )
+                      : null,
                 ),
               ),
             ),

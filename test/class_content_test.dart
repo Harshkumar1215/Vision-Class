@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:vision_class/services/hindi_question_service.dart';
+import 'package:vision_class/services/history_question_service.dart';
 import 'package:vision_class/services/math_question_service.dart';
 import 'package:vision_class/services/science_question_service.dart';
 
@@ -28,5 +29,25 @@ void main() {
       );
     }
     expect(HindiQuestionService.getQuestionsForChapter(10, 1), isNotEmpty);
+  });
+
+  test('Class 10 History Chapter 1 provides all questions in 10 sets', () {
+    final questions = HistoryQuestionService.getQuestionsForChapter(10, 1);
+    final sets = HistoryQuestionService.getPracticeSetsForChapter(10, 1);
+
+    expect(questions, hasLength(500));
+    expect(sets, hasLength(10));
+    expect(sets.every((set) => set.length == 50), isTrue);
+    expect(
+      questions.every(
+        (question) =>
+            question.options.length == 4 &&
+            question.correctIndex >= 0 &&
+            question.correctIndex < question.options.length,
+      ),
+      isTrue,
+    );
+    expect(HistoryQuestionService.getQuestionsForChapter(9, 1), isEmpty);
+    expect(HistoryQuestionService.getQuestionsForChapter(10, 2), isEmpty);
   });
 }
