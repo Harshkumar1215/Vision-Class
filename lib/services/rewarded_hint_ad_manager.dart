@@ -295,7 +295,12 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
     }
     if (_ad != null || _loading != null || _isShowing) return;
     if (_retryTimer?.isActive ?? false) return;
-    if (!await AdMobConsentManager.instance.canRequestAds()) {
+    final allowed = await AdMobConsentManager.instance.canRequestAds().timeout(
+      const Duration(seconds: 8),
+      onTimeout: () => false,
+    );
+    if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
+    if (!allowed) {
       _state = RewardedHintAdState.failed;
       return;
     }
@@ -336,6 +341,9 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
     final ad = _ad ?? await _loadAd(adUnitId);
     if (ad == null) return RewardedHintAdOutcome.unavailable;
     if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
+    if (_isShowing || !identical(_ad, ad)) {
+      return RewardedHintAdOutcome.unavailable;
+    }
 
     _retryTimer?.cancel();
     _retryTimer = null;
@@ -382,7 +390,7 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
           );
           gate.markRewardEarned();
         },
-      );
+      ).timeout(const Duration(seconds: 10));
     } catch (error) {
       disposeAd();
       _state = RewardedHintAdState.failed;
@@ -439,6 +447,12 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
       _loading = null;
       _scheduleRetry();
     }
+
+    final loadTimeout = Timer(
+      const Duration(seconds: 10),
+      () => failLoad('Rewarded ad loading timed out.'),
+    );
+    unawaited(completer.future.then<void>((_) => loadTimeout.cancel()));
 
     try {
       unawaited(

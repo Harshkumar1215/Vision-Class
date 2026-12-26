@@ -673,7 +673,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 style: eliminated ? TextStyle(color: disabledText) : null,
               ),
               trailing: eliminated
-                  ? Icon(Icons.cancel_outlined, color: disabledText)
+                  ? null
                   : selected
                   ? const Icon(
                       Icons.radio_button_checked,
@@ -846,7 +846,6 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
                 loading: _hintAdRequestActive,
                 glowing: _hintJustUnlocked,
                 onPressed: _requestHint,
-                onCancel: _cancelHintAdRequest,
               ),
               const SizedBox(height: 10),
               Row(
@@ -1402,7 +1401,6 @@ class _FiftyFiftyHintButton extends StatefulWidget {
     required this.loading,
     required this.glowing,
     required this.onPressed,
-    required this.onCancel,
   });
 
   final bool isHindi;
@@ -1412,7 +1410,6 @@ class _FiftyFiftyHintButton extends StatefulWidget {
   final bool loading;
   final bool glowing;
   final Future<void> Function() onPressed;
-  final VoidCallback onCancel;
 
   @override
   State<_FiftyFiftyHintButton> createState() => _FiftyFiftyHintButtonState();
@@ -1593,18 +1590,7 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                         ],
                       ),
                     ),
-                    if (widget.loading)
-                      IconButton(
-                        key: const ValueKey('hint-ad-cancel'),
-                        tooltip: widget.isHindi ? 'रद्द करें' : 'Cancel',
-                        onPressed: widget.onCancel,
-                        icon: Icon(Icons.close_rounded, color: foreground),
-                        constraints: const BoxConstraints(
-                          minWidth: 48,
-                          minHeight: 48,
-                        ),
-                      )
-                    else if (!widget.used)
+                    if (!widget.loading && !widget.used)
                       Icon(
                         Icons.play_circle_outline_rounded,
                         size: 20,
