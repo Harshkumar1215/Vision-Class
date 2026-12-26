@@ -2406,3 +2406,870 @@ D) He wished that I might be blessed with happiness.
 Answer: D) He wished that I might be blessed with happiness.
 Explanation: An optative blessing is reported using "wished that", with appropriate pronoun and modal changes.
 
+Q301. Choose the correct pronoun: He said, "I am hungry."
+He said that ___ was hungry.
+A) I
+B) You
+C) He
+D) They
+Answer: C) He
+Explanation: The first-person pronoun changes according to the subject of the reporting verb.
+
+Q302. Choose the correct pronoun: She said, "I am busy."
+She said that ___ was busy.
+A) She
+B) He
+C) I
+D) They
+Answer: A) She
+Explanation: "I" changes to "she" because the speaker is female.
+
+Q303. Choose the correct pronoun: They said, "We are ready."
+They said that ___ were ready.
+A) We
+B) You
+C) He
+D) They
+Answer: D) They
+Explanation: "We" changes to "they" according to the reporting subject.
+
+Q304. Choose the correct pronoun: Ravi said, "My bag is heavy."
+Ravi said that ___ bag was heavy.
+A) My
+B) His
+C) Her
+D) Their
+Answer: B) His
+Explanation: The possessive determiner "my" changes to "his".
+
+Q305. Choose the correct pronoun: Sita said, "My dress is new."
+Sita said that ___ dress was new.
+A) Her
+B) His
+C) Their
+D) My
+Answer: A) Her
+Explanation: "My" changes to "her" according to the female speaker.
+
+Q306. Choose the correct pronoun: The boys said, "Our school is beautiful."
+The boys said that ___ school was beautiful.
+A) His
+B) Our
+C) Their
+D) Your
+Answer: C) Their
+Explanation: "Our" changes to "their" according to the plural reporting subject.
+
+Q307. Choose the correct pronoun: He said to me, "You are intelligent."
+He told me that ___ was intelligent.
+A) He
+B) I
+C) She
+D) They
+Answer: B) I
+Explanation: The second-person pronoun changes according to the person addressed.
+
+Q308. Choose the correct pronoun: She said to Ravi, "You are honest."
+She told Ravi that ___ was honest.
+A) She
+B) I
+C) They
+D) He
+Answer: D) He
+Explanation: "You" refers to Ravi and changes to "he".
+
+Q309. Choose the correct pronoun: He said to Sita, "You are kind."
+He told Sita that ___ was kind.
+A) She
+B) He
+C) I
+D) We
+Answer: A) She
+Explanation: "You" refers to Sita and changes to "she".
+
+Q310. Choose the correct pronoun: The teacher said to the boys, "You are late."
+The teacher told the boys that ___ were late.
+A) We
+B) He
+C) They
+D) She
+Answer: C) They
+Explanation: The second-person pronoun refers to the boys and changes to "they".
+
+Q311. Choose the correct pronoun: She said to me, "Your handwriting is good."
+She told me that ___ handwriting was good.
+A) Her
+B) My
+C) His
+D) Their
+Answer: B) My
+Explanation: "Your" refers to the reporter and changes to "my".
+
+Q312. Choose the correct pronoun: He said to Ravi, "Your bicycle is new."
+He told Ravi that ___ bicycle was new.
+A) My
+B) Her
+C) Their
+D) His
+Answer: D) His
+Explanation: "Your" refers to Ravi and changes to "his".
+
+Q313. Choose the correct pronoun: She said to Rani, "Your answer is correct."
+She told Rani that ___ answer was correct.
+A) Her
+B) His
+C) My
+D) Our
+Answer: A) Her
+Explanation: The possessive determiner changes according to the person addressed.
+
+Q314. Choose the correct pronoun: The teacher said to the students, "Your examination is near."
+The teacher told the students that ___ examination was near.
+A) Our
+B) His
+C) Their
+D) Her
+Answer: C) Their
+Explanation: "Your" refers to the students and becomes "their".
+
+Q315. Choose the correct pronoun: He said to me, "I will help you."
+He told me that he would help ___.
+A) Him
+B) Me
+C) Her
+D) Them
+Answer: B) Me
+Explanation: The object pronoun "you" refers to the reporter and becomes "me".
+
+Q316. Choose the correct pronoun: She said to Ravi, "I trust you."
+She told Ravi that she trusted ___.
+A) Me
+B) Her
+C) Them
+D) Him
+Answer: D) Him
+Explanation: "You" refers to Ravi and takes the object form "him".
+
+Q317. Choose the correct pronoun: He said to Sita, "I respect you."
+He told Sita that he respected ___.
+A) Her
+B) Him
+C) Me
+D) Us
+Answer: A) Her
+Explanation: The object pronoun "you" changes to "her" according to the listener.
+
+Q318. Choose the correct pronoun: The teacher said to the students, "I will guide you."
+The teacher told the students that the teacher would guide ___.
+A) Him
+B) Us
+C) Them
+D) Her
+Answer: C) Them
+Explanation: "You" refers to the students and changes to the plural object pronoun "them".
+
+Q319. Choose the correct pronoun: Ravi said, "She helped me."
+Ravi said that she had helped ___.
+A) Her
+B) Him
+C) Them
+D) Us
+Answer: B) Him
+Explanation: The first-person object pronoun "me" changes to "him".
+
+Q320. Choose the correct pronoun: Sita said, "He called me."
+Sita said that he had called ___.
+A) Him
+B) Them
+C) Us
+D) Her
+Answer: D) Her
+Explanation: "Me" refers to Sita and changes to "her".
+
+Q321. Choose the correct pronoun: They said, "The teacher praised us."
+They said that the teacher had praised ___.
+A) Them
+B) Him
+C) Her
+D) Us
+Answer: A) Them
+Explanation: The first-person plural object pronoun "us" changes to "them".
+
+Q322. Choose the correct pronoun: He said, "This book is mine."
+He said that the book was ___.
+A) Yours
+B) Hers
+C) His
+D) Theirs
+Answer: C) His
+Explanation: The possessive pronoun "mine" changes to "his".
+
+Q323. Choose the correct pronoun: She said, "This pen is mine."
+She said that the pen was ___.
+A) His
+B) Hers
+C) Yours
+D) Ours
+Answer: B) Hers
+Explanation: "Mine" changes to "hers" according to the female speaker.
+
+Q324. Choose the correct pronoun: They said, "The house is ours."
+They said that the house was ___.
+A) Mine
+B) His
+C) Hers
+D) Theirs
+Answer: D) Theirs
+Explanation: The possessive pronoun "ours" changes to "theirs".
+
+Q325. Choose the correct pronoun: He said, "I did it myself."
+He said that he had done it ___.
+A) Himself
+B) Myself
+C) Herself
+D) Yourself
+Answer: A) Himself
+Explanation: The reflexive pronoun "myself" changes to "himself".
+
+Q326. Choose the correct pronoun: She said, "I prepared the meal myself."
+She said that she had prepared the meal ___.
+A) Himself
+B) Yourself
+C) Herself
+D) Themselves
+Answer: C) Herself
+Explanation: The reflexive pronoun agrees with the new subject "she".
+
+Q327. Choose the correct pronoun: They said, "We completed the work ourselves."
+They said that they had completed the work ___.
+A) Himself
+B) Themselves
+C) Herself
+D) Yourself
+Answer: B) Themselves
+Explanation: "Ourselves" changes to "themselves" according to the plural subject.
+
+Q328. Choose the correct pronoun: He said to me, "You should believe in yourself."
+He told me that I should believe in ___.
+A) Himself
+B) Herself
+C) Themselves
+D) Myself
+Answer: D) Myself
+Explanation: "Yourself" changes to "myself" because the reported subject is "I".
+
+Q329. Choose the correct pronoun: She said to Ravi, "You should introduce yourself."
+She told Ravi that he should introduce ___.
+A) Himself
+B) Herself
+C) Myself
+D) Ourselves
+Answer: A) Himself
+Explanation: "Yourself" refers to Ravi and becomes "himself".
+
+Q330. Choose the correct pronoun: The teacher said to the girls, "You should trust yourselves."
+The teacher told the girls that they should trust ___.
+A) Herself
+B) Ourselves
+C) Themselves
+D) Himself
+Answer: C) Themselves
+Explanation: The reflexive pronoun changes according to the plural subject "they".
+
+Q331. Change into Indirect Speech: Ravi said to me, "I have your book."
+A) Ravi told me that I had his book.
+B) Ravi told me that he had my book.
+C) Ravi told me that he had her book.
+D) Ravi told me that I had my book.
+Answer: B) Ravi told me that he had my book.
+Explanation: "I" changes to "he", and "your" changes to "my".
+
+Q332. Change into Indirect Speech: Sita said to Ravi, "I like your idea."
+A) Sita told Ravi that he liked her idea.
+B) Sita told Ravi that she liked my idea.
+C) Sita told Ravi that I liked his idea.
+D) Sita told Ravi that she liked his idea.
+Answer: D) Sita told Ravi that she liked his idea.
+Explanation: First-person pronouns follow the speaker, while second-person pronouns follow the listener.
+
+Q333. Change into Indirect Speech: He said to her, "My brother knows you."
+A) He told her that his brother knew her.
+B) He told her that her brother knew him.
+C) He told her that my brother knew her.
+D) He told her that his brother knew me.
+Answer: A) He told her that his brother knew her.
+Explanation: "My" becomes "his", and "you" becomes "her".
+
+Q334. Change into Indirect Speech: She said to me, "My sister likes your painting."
+A) She told me that my sister liked her painting.
+B) She told me that her sister liked his painting.
+C) She told me that her sister liked my painting.
+D) She told me that my sister liked my painting.
+Answer: C) She told me that her sister liked my painting.
+Explanation: "My" refers to the speaker, while "your" refers to the reporter.
+
+Q335. Change into Indirect Speech: The boys said to the teacher, "We respect you."
+A) The boys told the teacher that we respected them.
+B) The boys told the teacher that they respected the teacher.
+C) The boys told the teacher that he respected them.
+D) The boys told the teacher that they respected themselves.
+Answer: B) The boys told the teacher that they respected the teacher.
+Explanation: "We" refers to the boys, and "you" refers to the teacher.
+
+Q336. Change into Indirect Speech: He said to us, "I will visit your school."
+A) He told us that I would visit their school.
+B) He told us that he would visit his school.
+C) He told us that we would visit his school.
+D) He told us that he would visit our school.
+Answer: D) He told us that he would visit our school.
+Explanation: "I" becomes "he", and "your" becomes "our" because the listeners are "us".
+
+Q337. According to standard narration rules, first-person pronouns change according to which part of the reporting clause?
+A) Subject
+B) Object
+C) Adverb
+D) Conjunction
+Answer: A) Subject
+Explanation: First-person pronouns generally change according to the speaker or reporting subject.
+
+Q338. According to standard narration rules, second-person pronouns change according to whom?
+A) The speaker only
+B) An unrelated third person
+C) The person addressed
+D) Nobody
+Answer: C) The person addressed
+Explanation: Second-person pronouns refer to the listener or object of the reporting verb.
+
+Q339. What generally happens to third-person pronouns in indirect speech?
+A) They always become first-person pronouns.
+B) They remain unchanged when their referents remain the same.
+C) They always become second-person pronouns.
+D) They are always removed.
+Answer: B) They remain unchanged when their referents remain the same.
+Explanation: Third-person pronouns normally remain unchanged unless the reporting context requires adjustment.
+
+Q340. Which is the correct pronoun transformation in "He said, 'I love my country'"?
+A) I → She; My → Her
+B) I → They; My → Their
+C) I → You; My → Your
+D) I → He; My → His
+Answer: D) I → He; My → His
+Explanation: Both first-person expressions change according to the reporting subject "he".
+
+Q341. Under standard tense-backshift rules, Simple Present changes into which tense?
+A) Simple Past
+B) Past Perfect
+C) Present Perfect
+D) Simple Future
+Answer: A) Simple Past
+Explanation: After a past reporting verb, Simple Present generally changes to Simple Past.
+
+Q342. Present Continuous generally changes into which tense after a past reporting verb?
+A) Present Perfect
+B) Past Perfect
+C) Past Continuous
+D) Future Continuous
+Answer: C) Past Continuous
+Explanation: Is/am/are + verb-ing changes to was/were + verb-ing.
+
+Q343. Present Perfect generally changes into which tense?
+A) Simple Past
+B) Past Perfect
+C) Past Continuous
+D) Future Perfect
+Answer: B) Past Perfect
+Explanation: Has/have + V3 changes to had + V3.
+
+Q344. Present Perfect Continuous generally changes into which tense?
+A) Simple Past
+B) Present Continuous
+C) Past Perfect
+D) Past Perfect Continuous
+Answer: D) Past Perfect Continuous
+Explanation: Has/have been + verb-ing changes to had been + verb-ing.
+
+Q345. Simple Past generally changes into which tense under standard school narration rules?
+A) Past Perfect
+B) Simple Present
+C) Present Perfect
+D) Future Perfect
+Answer: A) Past Perfect
+Explanation: The past form of the verb generally changes to had + V3.
+
+Q346. Past Continuous generally changes into which tense?
+A) Present Continuous
+B) Simple Past
+C) Past Perfect Continuous
+D) Future Continuous
+Answer: C) Past Perfect Continuous
+Explanation: Was/were + verb-ing generally changes to had been + verb-ing.
+
+Q347. What happens to Past Perfect during tense backshift?
+A) It changes to Present Perfect.
+B) It remains Past Perfect.
+C) It changes to Simple Present.
+D) It changes to Future Perfect.
+Answer: B) It remains Past Perfect.
+Explanation: Past Perfect does not undergo further backshift.
+
+Q348. What happens to Past Perfect Continuous during tense backshift?
+A) It changes to Present Continuous.
+B) It changes to Simple Past.
+C) It changes to Present Perfect.
+D) It remains Past Perfect Continuous.
+Answer: D) It remains Past Perfect Continuous.
+Explanation: Past Perfect Continuous remains unchanged in reported speech.
+
+Q349. Which modal generally replaces "will" after a past reporting verb?
+A) Would
+B) Can
+C) Might
+D) Must
+Answer: A) Would
+Explanation: "Will" generally changes to "would" during tense backshift.
+
+Q350. Which modal generally replaces "can" in reported speech?
+A) May
+B) Should
+C) Could
+D) Would
+Answer: C) Could
+Explanation: "Can" generally changes to "could" after a past reporting verb.
+
+Q351. Which modal generally replaces "may" in reported speech?
+A) Must
+B) Might
+C) Would
+D) Shall
+Answer: B) Might
+Explanation: "May" generally changes to "might" during backshift.
+
+Q352. Which modal normally remains unchanged during tense backshift?
+A) Will
+B) Can
+C) May
+D) Should
+Answer: D) Should
+Explanation: "Should" generally remains unchanged in reported speech.
+
+Q353. Choose the correct verb: He said, "I eat rice."
+He said that he ___ rice.
+A) Ate
+B) Eats
+C) Eating
+D) Has eaten
+Answer: A) Ate
+Explanation: The Simple Present verb "eat" changes to the Simple Past form "ate".
+
+Q354. Choose the correct verb: She said, "I drink milk."
+She said that she ___ milk.
+A) Drinks
+B) Drinking
+C) Drank
+D) Has drunk
+Answer: C) Drank
+Explanation: The past form of "drink" is "drank".
+
+Q355. Choose the correct verb: He said, "I go to college."
+He said that he ___ to college.
+A) Goes
+B) Went
+C) Going
+D) Has gone
+Answer: B) Went
+Explanation: The Simple Past form of "go" is "went".
+
+Q356. Choose the correct verb: She said, "I understand the lesson."
+She said that she ___ the lesson.
+A) Understands
+B) Understanding
+C) Has understood
+D) Understood
+Answer: D) Understood
+Explanation: "Understand" changes to "understood" during backshift.
+
+Q357. Choose the correct verb: He said, "I am watching television."
+He said that he ___ television.
+A) Was watching
+B) Is watching
+C) Has watching
+D) Will watching
+Answer: A) Was watching
+Explanation: Present Continuous changes to Past Continuous.
+
+Q358. Choose the correct verb: They said, "We are learning English."
+They said that they ___ English.
+A) Are learning
+B) Have learning
+C) Were learning
+D) Had learn
+Answer: C) Were learning
+Explanation: "Are learning" changes to "were learning".
+
+Q359. Choose the correct verb: She said, "I have written a story."
+She said that she ___ a story.
+A) Has written
+B) Had written
+C) Had wrote
+D) Is writing
+Answer: B) Had written
+Explanation: Present Perfect changes to Past Perfect.
+
+Q360. Choose the correct verb: He said, "I have eaten breakfast."
+He said that he ___ breakfast.
+A) Has eaten
+B) Had ate
+C) Is eating
+D) Had eaten
+Answer: D) Had eaten
+Explanation: Past Perfect uses had + past participle.
+
+Q361. Choose the correct verb: They said, "We have completed the task."
+They said that they ___ the task.
+A) Had completed
+B) Have completed
+C) Are completing
+D) Had complete
+Answer: A) Had completed
+Explanation: "Have completed" changes to "had completed".
+
+Q362. Choose the correct verb: She said, "I have been teaching for ten years."
+She said that she ___ for ten years.
+A) Has been teaching
+B) Is teaching
+C) Had been teaching
+D) Had teaching
+Answer: C) Had been teaching
+Explanation: Present Perfect Continuous changes to Past Perfect Continuous.
+
+Q363. Choose the correct verb: He said, "I have been exercising."
+He said that he ___.
+A) Has been exercising
+B) Had been exercising
+C) Had exercising
+D) Will exercising
+Answer: B) Had been exercising
+Explanation: "Have been exercising" changes to "had been exercising".
+
+Q364. Choose the correct verb: She said, "I bought a bag."
+She said that she ___ a bag.
+A) Has bought
+B) Had buy
+C) Buys
+D) Had bought
+Answer: D) Had bought
+Explanation: Simple Past generally changes to Past Perfect.
+
+Q365. Choose the correct verb: He said, "I drank some water."
+He said that he ___ some water.
+A) Had drunk
+B) Had drank
+C) Has drunk
+D) Drinks
+Answer: A) Had drunk
+Explanation: The past participle of "drink" is "drunk".
+
+Q366. Choose the correct verb: She said, "I took the examination."
+She said that she ___ the examination.
+A) Has taken
+B) Had took
+C) Had taken
+D) Takes
+Answer: C) Had taken
+Explanation: The Past Perfect form of "take" is "had taken".
+
+Q367. Choose the correct verb: He said, "I spoke to the principal."
+He said that he ___ to the principal.
+A) Has spoken
+B) Had spoken
+C) Had spoke
+D) Speaks
+Answer: B) Had spoken
+Explanation: The past participle of "speak" is "spoken".
+
+Q368. Choose the correct verb: They said, "We were playing chess."
+They said that they ___ chess.
+A) Are playing
+B) Have been playing
+C) Had playing
+D) Had been playing
+Answer: D) Had been playing
+Explanation: Past Continuous generally changes to Past Perfect Continuous.
+
+Q369. Choose the correct verb: She said, "I was washing clothes."
+She said that she ___ clothes.
+A) Had been washing
+B) Is washing
+C) Has been washing
+D) Had washing
+Answer: A) Had been washing
+Explanation: "Was washing" changes to "had been washing".
+
+Q370. Choose the correct verb: He said, "I had finished the book."
+He said that he ___ the book.
+A) Has finished
+B) Had finish
+C) Had finished
+D) Is finishing
+Answer: C) Had finished
+Explanation: Past Perfect remains unchanged.
+
+Q371. Choose the correct verb: She said, "I had been sleeping."
+She said that she ___.
+A) Has been sleeping
+B) Had been sleeping
+C) Is sleeping
+D) Had sleeping
+Answer: B) Had been sleeping
+Explanation: Past Perfect Continuous does not undergo further backshift.
+
+Q372. Choose the correct verb: He said, "I will purchase a car."
+He said that he ___ a car.
+A) Will purchased
+B) Would purchased
+C) Had purchase
+D) Would purchase
+Answer: D) Would purchase
+Explanation: "Will" changes to "would", followed by the base verb.
+
+Q373. Choose the correct verb: She said, "I will be travelling."
+She said that she ___.
+A) Would be travelling
+B) Would travelling
+C) Will travelled
+D) Had travel
+Answer: A) Would be travelling
+Explanation: Future Continuous changes to would be + verb-ing.
+
+Q374. Choose the correct verb: He said, "I will have completed the work."
+He said that he ___ the work.
+A) Would completed
+B) Would have complete
+C) Would have completed
+D) Will had completed
+Answer: C) Would have completed
+Explanation: Future Perfect changes to would have + V3.
+
+Q375. Choose the correct verb: She said, "I can sing."
+She said that she ___.
+A) Can sang
+B) Could sing
+C) Could sang
+D) Would sung
+Answer: B) Could sing
+Explanation: "Can" changes to "could", followed by the base verb.
+
+Q376. Choose the correct verb: He said, "I may join the club."
+He said that he ___ the club.
+A) May joined
+B) Might joined
+C) Had join
+D) Might join
+Answer: D) Might join
+Explanation: "May" changes to "might" without changing the base verb.
+
+Q377. Choose the correct verb: She said, "I should study harder."
+She said that she ___ harder.
+A) Should study
+B) Should studied
+C) Shall studied
+D) Had study
+Answer: A) Should study
+Explanation: The modal "should" generally remains unchanged.
+
+Q378. Choose the correct verb: He said, "I might attend the function."
+He said that he ___ the function.
+A) Might attended
+B) May attended
+C) Might attend
+D) Had attend
+Answer: C) Might attend
+Explanation: "Might" generally remains unchanged during backshift.
+
+Q379. Choose the correct verb: She said, "I could swim at the age of six."
+She said that she ___ at the age of six.
+A) Can swam
+B) Could swim
+C) Could swam
+D) Would swum
+Answer: B) Could swim
+Explanation: "Could" remains unchanged and is followed by the base verb.
+
+Q380. Choose the correct verb: He said, "I must leave before sunset."
+He said that he ___ before sunset.
+A) Must left
+B) Had leave
+C) Has to left
+D) Had to leave
+Answer: D) Had to leave
+Explanation: "Must" expressing obligation can change to "had to".
+
+Q381. Choose the correct verb: He says, "I work hard."
+He says that he ___ hard.
+A) Works
+B) Worked
+C) Had worked
+D) Working
+Answer: A) Works
+Explanation: A present reporting verb does not normally require tense backshift.
+
+Q382. Choose the correct verb: She says, "I am preparing lunch."
+She says that she ___ lunch.
+A) Was preparing
+B) Had prepared
+C) Is preparing
+D) Had been preparing
+Answer: C) Is preparing
+Explanation: Present Continuous remains unchanged after the present reporting verb.
+
+Q383. Choose the correct verb: They say, "We have won the competition."
+They say that they ___ the competition.
+A) Had won
+B) Have won
+C) Have win
+D) Had win
+Answer: B) Have won
+Explanation: Present Perfect remains unchanged because the reporting verb is present.
+
+Q384. Choose the correct verb: He will say, "I am tired."
+He will say that he ___ tired.
+A) Was
+B) Had been
+C) Were
+D) Is
+Answer: D) Is
+Explanation: A future reporting verb does not normally require tense backshift.
+
+Q385. Choose the correct verb: The teacher said, "The earth is round."
+The teacher said that the earth ___ round.
+A) Is
+B) Had been
+C) Will be
+D) Has been
+Answer: A) Is
+Explanation: Universal truths generally retain the Simple Present Tense.
+
+Q386. Choose the correct verb: The teacher said, "Plants need sunlight."
+The teacher said that plants ___ sunlight.
+A) Had needed
+B) Will need
+C) Need
+D) Have needed
+Answer: C) Need
+Explanation: General scientific facts normally retain their present tense.
+
+Q387. Choose the correct verb: The teacher said, "A triangle has three sides."
+The teacher said that a triangle ___ three sides.
+A) Had had
+B) Has
+C) Will have
+D) Has had
+Answer: B) Has
+Explanation: Mathematical facts generally remain unchanged in reported speech.
+
+Q388. Choose the correct verb: He said, "Practice makes perfect."
+He said that practice ___ perfect.
+A) Had made
+B) Will make
+C) Has made
+D) Makes
+Answer: D) Makes
+Explanation: Proverbs and general truths normally retain their present tense.
+
+Q389. When is tense backshift generally unnecessary?
+A) When the reported statement expresses a universal truth.
+B) When every reported statement describes a completed past action.
+C) Whenever quotation marks are removed.
+D) Whenever the sentence contains a noun.
+Answer: A) When the reported statement expresses a universal truth.
+Explanation: Universal truths generally retain their original tense.
+
+Q390. Which pair shows the correct standard tense transformation?
+A) Present Perfect → Simple Future
+B) Past Perfect → Simple Present
+C) Present Continuous → Past Continuous
+D) Simple Present → Future Perfect
+Answer: C) Present Continuous → Past Continuous
+Explanation: Present Continuous generally changes to Past Continuous after a past reporting verb.
+
+Q391. When the reporting time changes, what does "now" generally become in indirect speech?
+A) Today
+B) Then
+C) Tomorrow
+D) Yesterday
+Answer: B) Then
+Explanation: "Now" generally changes to "then" when reporting from a later time.
+
+Q392. What does "today" generally become when the statement is reported on a later day?
+A) The previous day
+B) The following day
+C) Yesterday
+D) That day
+Answer: D) That day
+Explanation: "Today" changes to "that day" when the reporting day is different.
+
+Q393. What does "yesterday" generally become in indirect speech when the reporting time changes?
+A) The previous day
+B) The following day
+C) That day
+D) The next week
+Answer: A) The previous day
+Explanation: "Yesterday" refers to the day before the original statement.
+
+Q394. What does "tomorrow" generally become in indirect speech when the reporting time changes?
+A) The previous day
+B) That day
+C) The following day
+D) The last day
+Answer: C) The following day
+Explanation: "Tomorrow" changes to "the following day" or "the next day".
+
+Q395. What does "here" generally become when the speech is reported from a different place?
+A) Everywhere
+B) There
+C) Now
+D) Then
+Answer: B) There
+Explanation: "Here" changes to "there" when the reporting location changes.
+
+Q396. What does "this" generally become when the referenced object is no longer near the reporter?
+A) These
+B) Those
+C) Here
+D) That
+Answer: D) That
+Explanation: The demonstrative "this" generally changes to "that" when the context changes.
+
+Q397. What does "these" generally become in indirect speech when the context changes?
+A) Those
+B) That
+C) This
+D) There
+Answer: A) Those
+Explanation: The plural demonstrative "these" generally changes to "those".
+
+Q398. What does "last night" generally become when the reporting time changes?
+A) The following night
+B) Tonight
+C) The previous night
+D) Tomorrow night
+Answer: C) The previous night
+Explanation: "Last night" changes to "the previous night" or "the night before".
+
+Q399. What does "next week" generally become in indirect speech when the reporting time changes?
+A) The previous week
+B) The following week
+C) Last week
+D) Yesterday
+Answer: B) The following week
+Explanation: "Next week" refers to the week following the original statement.
+
+Q400. What does "ago" generally become in indirect speech when the reporting time changes?
+A) Later
+B) Tomorrow
+C) Afterwards
+D) Before
+Answer: D) Before
+Explanation: Expressions such as "two days ago" generally change to "two days before".  
+
+
