@@ -43,10 +43,12 @@ void main() {
         (question) =>
             question.options.length == 4 &&
             question.correctIndex >= 0 &&
-            question.correctIndex < question.options.length,
+            question.correctIndex < question.options.length &&
+            question.answer == question.options[question.correctIndex],
       ),
       isTrue,
     );
+    expect(questions.map((question) => question.id).toSet(), hasLength(500));
     expect(HistoryQuestionService.getQuestionsForChapter(9, 1), isEmpty);
     expect(HistoryQuestionService.getQuestionsForChapter(10, 2), isEmpty);
   });
