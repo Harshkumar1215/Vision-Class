@@ -26,10 +26,8 @@ abstract final class VisionTypography {
   );
 
   static TextStyle? chapterTitle(BuildContext context) =>
-      Theme.of(context).textTheme.titleMedium?.copyWith(
-        fontSize: 18,
-        fontWeight: FontWeight.w700,
-      );
+      Theme.of(context).textTheme.titleMedium
+          ?.copyWith(fontSize: 18, fontWeight: FontWeight.w700);
 
   static TextStyle question(Color color, {double fontSize = 18}) =>
       _style(fontSize, FontWeight.w500).copyWith(color: color);
