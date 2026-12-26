@@ -4830,18 +4830,5 @@ D) To connect words, clauses and ideas logically
 Answer: D) To connect words, clauses and ideas logically
 Explanation: Sentence connectors establish meaningful relationships between words, clauses and sentences.
 
-
-END OF SET 5
-
-CHAPTER 10: SENTENCE CONNECTORS – COMPLETED
-
-Total MCQs in This Set: 100
-Total MCQs Completed: 500/500
-Remaining MCQs: 0
-
-All Questions Include:
-- Four Multiple Choice Options
-- Correct Answer
-- Simple English Explanation
-- Class 10 Level Grammar Practice
-
+ 
+ 
