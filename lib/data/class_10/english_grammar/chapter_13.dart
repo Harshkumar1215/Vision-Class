@@ -1716,4 +1716,1564 @@ Answer: C) The examination begins at nine o'clock.
 Explanation: The preposition "at" is used before a specific clock time.
 
 
- 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 13: Sentence Correction
+Set 2: Questions 113–200 (Continuation)
+
+TOPIC 2: SUBJECT-VERB AGREEMENT ERRORS
+
+Q113. Choose the correct sentence.
+A) The rich is not always happy.
+B) The rich has not always happy.
+C) The rich are not always happy.
+D) The rich am not always happy.
+Answer: C) The rich are not always happy.
+Explanation: "The rich" refers to rich people collectively and takes a plural verb.
+
+Q114. Correct the sentence: Bread and butter are my usual breakfast.
+A) Bread and butter is my usual breakfast.
+B) Bread and butter have my usual breakfast.
+C) Bread and butter am my usual breakfast.
+D) Bread and butter be my usual breakfast.
+Answer: A) Bread and butter is my usual breakfast.
+Explanation: When bread and butter are considered one meal, a singular verb is used.
+
+Q115. Choose the correct sentence.
+A) All the students is present.
+B) All the students has present.
+C) All the students am present.
+D) All the students are present.
+Answer: D) All the students are present.
+Explanation: "Students" is a plural noun and requires a plural verb.
+
+Q116. Correct the sentence: The price of vegetables have increased.
+A) The price of vegetables are increased.
+B) The price of vegetables has increased.
+C) The price of vegetables have increasing.
+D) The price of vegetables has increase.
+Answer: B) The price of vegetables has increased.
+Explanation: The main subject "price" is singular and requires "has".
+
+Q117. Choose the correct sentence.
+A) More than one student have failed.
+B) More than one student are failed.
+C) More than one student has failed.
+D) More than one student having failed.
+Answer: C) More than one student has failed.
+Explanation: The expression "more than one" followed by a singular noun generally takes a singular verb.
+
+Q118. Correct the sentence: Many a student have made this mistake.
+A) Many a student has made this mistake.
+B) Many a student are made this mistake.
+C) Many a student have making this mistake.
+D) Many a student has make this mistake.
+Answer: A) Many a student has made this mistake.
+Explanation: "Many a" is followed by a singular noun and a singular verb.
+
+Q119. Choose the correct sentence.
+A) The equipment are expensive.
+B) The equipment have expensive.
+C) The equipment am expensive.
+D) The equipment is expensive.
+Answer: D) The equipment is expensive.
+Explanation: "Equipment" is an uncountable noun and takes a singular verb.
+
+Q120. Correct the sentence: The people of this village is helpful.
+A) The people of this village has helpful.
+B) The people of this village are helpful.
+C) The people of this village am helpful.
+D) The people of this village be helpful.
+Answer: B) The people of this village are helpful.
+Explanation: "People" is a plural noun and requires "are".
+
+Q121. Choose the correct sentence.
+A) Two-thirds of the land are fertile.
+B) Two-thirds of the land have fertile.
+C) Two-thirds of the land is fertile.
+D) Two-thirds of the land am fertile.
+Answer: C) Two-thirds of the land is fertile.
+Explanation: With fractions, the verb agrees with the noun following "of". Here, "land" is uncountable.
+
+Q122. Correct the sentence: Half of the apples is rotten.
+A) Half of the apples are rotten.
+B) Half of the apples has rotten.
+C) Half of the apples am rotten.
+D) Half of the apples be rotten.
+Answer: A) Half of the apples are rotten.
+Explanation: "Apples" is plural, so the verb must be plural.
+
+Q123. Choose the correct sentence.
+A) The United States are a country.
+B) The United States have a country.
+C) The United States am a country.
+D) The United States is a country.
+Answer: D) The United States is a country.
+Explanation: The name of a single country takes a singular verb.
+
+Q124. Correct the sentence: A bouquet of flowers are on the table.
+A) A bouquet of flowers have on the table.
+B) A bouquet of flowers is on the table.
+C) A bouquet of flowers am on the table.
+D) A bouquet of flowers be on the table.
+Answer: B) A bouquet of flowers is on the table.
+Explanation: The main subject "bouquet" is singular.
+
+Q125. Choose the correct sentence.
+A) The poet and the writer is attending the function.
+B) The poet and the writer has attending the function.
+C) The poet and the writer are attending the function.
+D) The poet and the writer am attending the function.
+Answer: C) The poet and the writer are attending the function.
+Explanation: The separate articles indicate two people, so a plural verb is required.
+
+Q126. Correct the sentence: Everything are ready for the examination.
+A) Everything is ready for the examination.
+B) Everything have ready for the examination.
+C) Everything am ready for the examination.
+D) Everything be ready for the examination.
+Answer: A) Everything is ready for the examination.
+Explanation: "Everything" is a singular indefinite pronoun.
+
+Q127. Choose the correct sentence.
+A) These spectacles is broken.
+B) These spectacles has broken.
+C) These spectacles am broken.
+D) These spectacles are broken.
+Answer: D) These spectacles are broken.
+Explanation: "Spectacles" is a plural noun and requires a plural verb.
+
+Q128. Correct the sentence: The principal, together with the teachers, are present.
+A) The principal, together with the teachers, have present.
+B) The principal, together with the teachers, is present.
+C) The principal, together with the teachers, am present.
+D) The principal, together with the teachers, be present.
+Answer: B) The principal, together with the teachers, is present.
+Explanation: The verb agrees with the main subject "principal".
+
+Q129. Choose the correct sentence.
+A) What he says are true.
+B) What he says have true.
+C) What he says is true.
+D) What he says am true.
+Answer: C) What he says is true.
+Explanation: A noun clause functioning as a single subject generally takes a singular verb.
+
+Q130. Correct the sentence: Reading books are a good habit.
+A) Reading books is a good habit.
+B) Reading books have a good habit.
+C) Reading books am a good habit.
+D) Reading books be a good habit.
+Answer: A) Reading books is a good habit.
+Explanation: The gerund phrase "reading books" functions as a singular subject.
+
+
+TOPIC 3: ARTICLE ERRORS (60 MCQs)
+
+Q131. Choose the correct sentence.
+A) He is a honest man.
+B) He is an honest man.
+C) He is honest man.
+D) He is an honestly man.
+Answer: B) He is an honest man.
+Explanation: The h in "honest" is silent, so the word begins with a vowel sound and takes "an".
+
+Q132. Correct the sentence: She is an university student.
+A) She is university student.
+B) She is a universities student.
+C) She is a university student.
+D) She is an university students.
+Answer: C) She is a university student.
+Explanation: "University" begins with a consonant sound /y/, so "a" is used.
+
+Q133. Choose the correct sentence.
+A) I saw an elephant in the zoo.
+B) I saw a elephant in the zoo.
+C) I saw elephant in the zoo.
+D) I saw an elephants in the zoo.
+Answer: A) I saw an elephant in the zoo.
+Explanation: "Elephant" begins with a vowel sound and requires "an".
+
+Q134. Correct the sentence: He bought an European painting.
+A) He bought European painting.
+B) He bought an European paintings.
+C) He bought a European paintings.
+D) He bought a European painting.
+Answer: D) He bought a European painting.
+Explanation: "European" begins with the consonant sound /y/, so "a" is correct.
+
+Q135. Choose the correct sentence.
+A) Sun rises in the east.
+B) The sun rises in the east.
+C) A sun rises in east.
+D) An sun rises in the east.
+Answer: B) The sun rises in the east.
+Explanation: The definite article "the" is used before unique objects such as the sun.
+
+Q136. Correct the sentence: She waited for a hour.
+A) She waited for hour.
+B) She waited for an hours.
+C) She waited for an hour.
+D) She waited for a hours.
+Answer: C) She waited for an hour.
+Explanation: The h in "hour" is silent, so "an" is used.
+
+Q137. Choose the correct sentence.
+A) He is an engineer.
+B) He is a engineer.
+C) He is engineer.
+D) He is an engineers.
+Answer: A) He is an engineer.
+Explanation: "Engineer" begins with a vowel sound.
+
+Q138. Correct the sentence: This is an useful book.
+A) This is useful book.
+B) This is an useful books.
+C) This is a useful books.
+D) This is a useful book.
+Answer: D) This is a useful book.
+Explanation: "Useful" begins with a consonant sound /y/, so it takes "a".
+
+Q139. Choose the correct sentence.
+A) Ganga is a major river of India.
+B) The Ganga is a major river of India.
+C) A Ganga is a major river of India.
+D) An Ganga is a major river of India.
+Answer: B) The Ganga is a major river of India.
+Explanation: The definite article "the" is generally used before the names of rivers.
+
+Q140. Correct the sentence: I have a umbrella.
+A) I have umbrella.
+B) I have an umbrellas.
+C) I have an umbrella.
+D) I have a umbrellas.
+Answer: C) I have an umbrella.
+Explanation: "Umbrella" begins with a vowel sound.
+
+Q141. Choose the correct sentence.
+A) He is a doctor.
+B) He is an doctor.
+C) He is doctor.
+D) He is a doctors.
+Answer: A) He is a doctor.
+Explanation: A singular countable noun referring to a profession requires an article.
+
+Q142. Correct the sentence: Mount Everest is a highest mountain in the world.
+A) Mount Everest is highest mountain in the world.
+B) Mount Everest is an highest mountain in the world.
+C) Mount Everest is a highest mountains in the world.
+D) Mount Everest is the highest mountain in the world.
+Answer: D) Mount Everest is the highest mountain in the world.
+Explanation: The definite article "the" is used before superlative adjectives.
+
+Q143. Choose the correct sentence.
+A) She ate a apple.
+B) She ate an apple.
+C) She ate apple.
+D) She ate an apples.
+Answer: B) She ate an apple.
+Explanation: "Apple" begins with a vowel sound and requires "an".
+
+Q144. Correct the sentence: He is a MLA.
+A) He is MLA.
+B) He is a MLAs.
+C) He is an MLA.
+D) He is an MLAs.
+Answer: C) He is an MLA.
+Explanation: The abbreviation "MLA" begins with the vowel sound /em/.
+
+Q145. Choose the correct sentence.
+A) The Taj Mahal is in Agra.
+B) A Taj Mahal is in Agra.
+C) An Taj Mahal is in Agra.
+D) Taj Mahal is in an Agra.
+Answer: A) The Taj Mahal is in Agra.
+Explanation: The definite article is conventionally used before the name "Taj Mahal".
+
+Q146. Correct the sentence: She plays a piano.
+A) She plays an piano.
+B) She plays piano a.
+C) She plays the pianos a.
+D) She plays the piano.
+Answer: D) She plays the piano.
+Explanation: When referring to the ability to play a musical instrument, school grammar generally uses "the".
+
+Q147. Choose the correct sentence.
+A) He has an one-rupee coin.
+B) He has a one-rupee coin.
+C) He has one-rupee coin.
+D) He has a one-rupee coins.
+Answer: B) He has a one-rupee coin.
+Explanation: "One" begins with the consonant sound /w/, so "a" is used.
+
+Q148. Correct the sentence: I saw a owl last night.
+A) I saw owl last night.
+B) I saw a owls last night.
+C) I saw an owl last night.
+D) I saw an owls last night.
+Answer: C) I saw an owl last night.
+Explanation: "Owl" begins with a vowel sound.
+
+Q149. Choose the correct sentence.
+A) Honesty is the best policy.
+B) An honesty is the best policy.
+C) A honesty is the best policy.
+D) Honesty is a best policy.
+Answer: A) Honesty is the best policy.
+Explanation: Abstract nouns used generally take no article, while superlatives take "the".
+
+Q150. Correct the sentence: He is a heir to the property.
+A) He is heir a to the property.
+B) He is an heirs to the property.
+C) He is a heirs to the property.
+D) He is an heir to the property.
+Answer: D) He is an heir to the property.
+Explanation: The h in "heir" is silent, so "an" is correct.
+
+Q151. Choose the correct sentence.
+A) The India is my country.
+B) India is my country.
+C) A India is my country.
+D) An India is my country.
+Answer: B) India is my country.
+Explanation: Most country names, including India, do not require an article.
+
+Q152. Correct the sentence: He bought an new bicycle.
+A) He bought new bicycle.
+B) He bought an new bicycles.
+C) He bought a new bicycle.
+D) He bought a new bicycles.
+Answer: C) He bought a new bicycle.
+Explanation: "New" begins with a consonant sound, so "a" is used.
+
+Q153. Choose the correct sentence.
+A) She is an intelligent girl.
+B) She is a intelligent girl.
+C) She is intelligent girl.
+D) She is an intelligent girls.
+Answer: A) She is an intelligent girl.
+Explanation: "Intelligent" begins with a vowel sound.
+
+Q154. Correct the sentence: Pacific Ocean is the largest ocean.
+A) A Pacific Ocean is the largest ocean.
+B) An Pacific Ocean is the largest ocean.
+C) Pacific Ocean is an largest ocean.
+D) The Pacific Ocean is the largest ocean.
+Answer: D) The Pacific Ocean is the largest ocean.
+Explanation: Names of oceans generally take the definite article "the".
+
+Q155. Choose the correct sentence.
+A) He is an good student.
+B) He is a good student.
+C) He is good student.
+D) He is a good students.
+Answer: B) He is a good student.
+Explanation: "Good" begins with a consonant sound.
+
+Q156. Correct the sentence: She is a M.A. student.
+A) She is M.A. student.
+B) She is a M.A. students.
+C) She is an M.A. student.
+D) She is an M.A. students.
+Answer: C) She is an M.A. student.
+Explanation: The letter M is pronounced /em/, which begins with a vowel sound.
+
+Q157. Choose the correct sentence.
+A) The Himalayas are in Asia.
+B) A Himalayas are in Asia.
+C) An Himalayas are in Asia.
+D) Himalayas are in an Asia.
+Answer: A) The Himalayas are in Asia.
+Explanation: Mountain ranges generally take the definite article "the".
+
+Q158. Correct the sentence: He is an young boy.
+A) He is young boy.
+B) He is an young boys.
+C) He is a young boys.
+D) He is a young boy.
+Answer: D) He is a young boy.
+Explanation: "Young" begins with a consonant sound.
+
+Q159. Choose the correct sentence.
+A) She gave me a orange.
+B) She gave me an orange.
+C) She gave me orange.
+D) She gave me an oranges.
+Answer: B) She gave me an orange.
+Explanation: "Orange" begins with a vowel sound.
+
+Q160. Correct the sentence: He is a tallest boy in the class.
+A) He is tallest boy in the class.
+B) He is an tallest boy in the class.
+C) He is the tallest boy in the class.
+D) He is a tallest boys in the class.
+Answer: C) He is the tallest boy in the class.
+Explanation: Superlative adjectives generally require "the".
+
+Q161. Choose the correct sentence.
+A) I drink milk every morning.
+B) I drink a milk every morning.
+C) I drink an milk every morning.
+D) I drink a milks every morning.
+Answer: A) I drink milk every morning.
+Explanation: Uncountable nouns used in a general sense do not take "a" or "an".
+
+Q162. Correct the sentence: She is an nurse.
+A) She is nurse.
+B) She is an nurses.
+C) She is a nurses.
+D) She is a nurse.
+Answer: D) She is a nurse.
+Explanation: "Nurse" begins with a consonant sound and requires "a".
+
+Q163. Choose the correct sentence.
+A) Moon shines at night.
+B) The moon shines at night.
+C) An moon shines at night.
+D) A moon shines at an night.
+Answer: B) The moon shines at night.
+Explanation: "The" is used before the moon when referring to Earth's natural satellite.
+
+Q164. Correct the sentence: He is a excellent player.
+A) He is excellent player.
+B) He is a excellent players.
+C) He is an excellent player.
+D) He is an excellent players.
+Answer: C) He is an excellent player.
+Explanation: "Excellent" begins with a vowel sound.
+
+Q165. Choose the correct sentence.
+A) She speaks English fluently.
+B) She speaks an English fluently.
+C) She speaks a English fluently.
+D) She speaks English a fluently.
+Answer: A) She speaks English fluently.
+Explanation: Names of languages generally do not require articles.
+
+Q166. Correct the sentence: He has an unique idea.
+A) He has unique idea.
+B) He has an unique ideas.
+C) He has a unique ideas.
+D) He has a unique idea.
+Answer: D) He has a unique idea.
+Explanation: "Unique" begins with the consonant sound /y/.
+
+Q167. Choose the correct sentence.
+A) I need a information.
+B) I need some information.
+C) I need an information.
+D) I need some informations.
+Answer: B) I need some information.
+Explanation: "Information" is uncountable and cannot normally take "a" or "an".
+
+Q168. Correct the sentence: He saw a eagle flying in the sky.
+A) He saw eagle flying in the sky.
+B) He saw a eagles flying in the sky.
+C) He saw an eagle flying in the sky.
+D) He saw an eagles flying in the sky.
+Answer: C) He saw an eagle flying in the sky.
+Explanation: "Eagle" begins with a vowel sound.
+
+Q169. Choose the correct sentence.
+A) The earth moves around the sun.
+B) An earth moves around an sun.
+C) A earth moves around a sun.
+D) The earth moves around an sun.
+Answer: A) The earth moves around the sun.
+Explanation: The definite article is used for the earth and the sun in this context.
+
+Q170. Correct the sentence: He is an teacher.
+A) He is teacher.
+B) He is an teachers.
+C) He is a teachers.
+D) He is a teacher.
+Answer: D) He is a teacher.
+Explanation: "Teacher" begins with a consonant sound.
+
+Q171. Choose the correct sentence.
+A) She has a interesting story to tell.
+B) She has an interesting story to tell.
+C) She has interesting story to tell.
+D) She has an interesting stories to tell.
+Answer: B) She has an interesting story to tell.
+Explanation: "Interesting" begins with a vowel sound.
+
+Q172. Correct the sentence: The Mount Everest is in the Himalayas.
+A) A Mount Everest is in the Himalayas.
+B) An Mount Everest is in the Himalayas.
+C) Mount Everest is in the Himalayas.
+D) Mount Everest is in an Himalayas.
+Answer: C) Mount Everest is in the Himalayas.
+Explanation: Individual mountain names generally do not take an article.
+
+Q173. Choose the correct sentence.
+A) He is a European citizen.
+B) He is an European citizen.
+C) He is European citizen.
+D) He is a European citizens.
+Answer: A) He is a European citizen.
+Explanation: "European" begins with a consonant sound /y/.
+
+Q174. Correct the sentence: I have a idea.
+A) I have idea.
+B) I have a ideas.
+C) I have an ideas.
+D) I have an idea.
+Answer: D) I have an idea.
+Explanation: "Idea" begins with a vowel sound.
+
+Q175. Choose the correct sentence.
+A) The gold is an precious metal.
+B) Gold is a precious metal.
+C) A gold is a precious metal.
+D) An gold is a precious metal.
+Answer: B) Gold is a precious metal.
+Explanation: Material nouns used in a general sense normally take no article.
+
+Q176. Correct the sentence: He is a MBA graduate.
+A) He is MBA graduate.
+B) He is a MBA graduates.
+C) He is an MBA graduate.
+D) He is an MBA graduates.
+Answer: C) He is an MBA graduate.
+Explanation: "MBA" begins with the vowel sound /em/.
+
+Q177. Choose the correct sentence.
+A) The Indian Ocean lies south of India.
+B) A Indian Ocean lies south of India.
+C) An Indian Ocean lies south of India.
+D) Indian Ocean lies south of an India.
+Answer: A) The Indian Ocean lies south of India.
+Explanation: Names of oceans require the definite article.
+
+Q178. Correct the sentence: She bought an beautiful dress.
+A) She bought beautiful dress.
+B) She bought an beautiful dresses.
+C) She bought a beautiful dresses.
+D) She bought a beautiful dress.
+Answer: D) She bought a beautiful dress.
+Explanation: "Beautiful" begins with a consonant sound.
+
+Q179. Choose the correct sentence.
+A) It is a honour to meet you.
+B) It is an honour to meet you.
+C) It is honour a to meet you.
+D) It is an honours to meet you.
+Answer: B) It is an honour to meet you.
+Explanation: The h in "honour" is silent, so "an" is used.
+
+Q180. Correct the sentence: He is a first person to arrive.
+A) He is first person to arrive.
+B) He is an first person to arrive.
+C) He is the first person to arrive.
+D) He is a first persons to arrive.
+Answer: C) He is the first person to arrive.
+Explanation: Ordinal numbers such as "first" generally take "the" when indicating a specific position.
+
+Q181. Choose the correct sentence.
+A) Children need love and care.
+B) Children need a love and care.
+C) Children need an love and care.
+D) Children need love and a care.
+Answer: A) Children need love and care.
+Explanation: Abstract nouns used generally do not require articles.
+
+Q182. Correct the sentence: He has an headache.
+A) He has headache a.
+B) He has an headaches.
+C) He has a headaches.
+D) He has a headache.
+Answer: D) He has a headache.
+Explanation: "Headache" begins with a consonant sound and is commonly used with "a".
+
+Q183. Choose the correct sentence.
+A) I saw a aeroplane in the sky.
+B) I saw an aeroplane in the sky.
+C) I saw aeroplane in the sky.
+D) I saw an aeroplanes in the sky.
+Answer: B) I saw an aeroplane in the sky.
+Explanation: "Aeroplane" begins with a vowel sound.
+
+Q184. Correct the sentence: United Kingdom is in Europe.
+A) A United Kingdom is in Europe.
+B) An United Kingdom is in Europe.
+C) The United Kingdom is in Europe.
+D) United Kingdom is in an Europe.
+Answer: C) The United Kingdom is in Europe.
+Explanation: Country names containing words such as "Kingdom" generally take "the".
+
+Q185. Choose the correct sentence.
+A) We play cricket every Sunday.
+B) We play a cricket every Sunday.
+C) We play an cricket every Sunday.
+D) We play cricket an every Sunday.
+Answer: A) We play cricket every Sunday.
+Explanation: Names of sports and games generally do not require articles.
+
+Q186. Correct the sentence: He is a experienced driver.
+A) He is experienced driver.
+B) He is a experienced drivers.
+C) He is an experienced drivers.
+D) He is an experienced driver.
+Answer: D) He is an experienced driver.
+Explanation: "Experienced" begins with a vowel sound.
+
+Q187. Choose the correct sentence.
+A) She wants to become an pilot.
+B) She wants to become a pilot.
+C) She wants to become pilot.
+D) She wants to become a pilots.
+Answer: B) She wants to become a pilot.
+Explanation: "Pilot" begins with a consonant sound and takes "a".
+
+Q188. Correct the sentence: He is reading a English novel.
+A) He is reading English novel.
+B) He is reading a English novels.
+C) He is reading an English novel.
+D) He is reading an English novels.
+Answer: C) He is reading an English novel.
+Explanation: "English" begins with a vowel sound, so "an" is required.
+
+Q189. Choose the correct sentence.
+A) The poor need our support.
+B) A poor need our support.
+C) An poor need our support.
+D) The poor needs our support.
+Answer: A) The poor need our support.
+Explanation: "The" before an adjective such as "poor" can refer to an entire group of people.
+
+Q190. Correct the sentence: It was an wonderful experience.
+A) It was wonderful experience.
+B) It was an wonderful experiences.
+C) It was a wonderful experiences.
+D) It was a wonderful experience.
+Answer: D) It was a wonderful experience.
+Explanation: "Wonderful" begins with a consonant sound and requires "a".
+
+
+TOPIC 4: PREPOSITION ERRORS
+(First 10 MCQs)
+
+Q191. Choose the correct sentence.
+A) He is good in mathematics.
+B) He is good at mathematics.
+C) He is good on mathematics.
+D) He is good for mathematics.
+Answer: B) He is good at mathematics.
+Explanation: The expression "good at" is used to describe ability in a subject or activity.
+
+Q192. Correct the sentence: She is interested on music.
+A) She is interested at music.
+B) She is interested for music.
+C) She is interested in music.
+D) She is interested by music.
+Answer: C) She is interested in music.
+Explanation: The adjective "interested" is generally followed by the preposition "in".
+
+Q193. Choose the correct sentence.
+A) He is afraid of dogs.
+B) He is afraid from dogs.
+C) He is afraid at dogs.
+D) He is afraid on dogs.
+Answer: A) He is afraid of dogs.
+Explanation: The correct expression is "afraid of".
+
+Q194. Correct the sentence: I depend in my parents.
+A) I depend at my parents.
+B) I depend of my parents.
+C) I depend from my parents.
+D) I depend on my parents.
+Answer: D) I depend on my parents.
+Explanation: The verb "depend" is generally followed by "on".
+
+Q195. Choose the correct sentence.
+A) She is fond in reading books.
+B) She is fond of reading books.
+C) She is fond at reading books.
+D) She is fond on reading books.
+Answer: B) She is fond of reading books.
+Explanation: The expression "fond of" indicates liking something.
+
+Q196. Correct the sentence: He is suffering with malaria.
+A) He is suffering at malaria.
+B) He is suffering on malaria.
+C) He is suffering from malaria.
+D) He is suffering by malaria.
+Answer: C) He is suffering from malaria.
+Explanation: The standard expression "suffer from" is used when referring to an illness.
+
+Q197. Choose the correct sentence.
+A) The examination begins at 10 a.m.
+B) The examination begins on 10 a.m.
+C) The examination begins in 10 a.m.
+D) The examination begins of 10 a.m.
+Answer: A) The examination begins at 10 a.m.
+Explanation: The preposition "at" is used before a specific clock time.
+
+Q198. Correct the sentence: My birthday is in Monday.
+A) My birthday is at Monday.
+B) My birthday is of Monday.
+C) My birthday is by Monday.
+D) My birthday is on Monday.
+Answer: D) My birthday is on Monday.
+Explanation: The preposition "on" is used before days of the week.
+
+Q199. Choose the correct sentence.
+A) India became independent on 1947.
+B) India became independent in 1947.
+C) India became independent at 1947.
+D) India became independent of 1947.
+Answer: B) India became independent in 1947.
+Explanation: The preposition "in" is used before years.
+
+Q200. Correct the sentence: Listen me carefully.
+A) Listen at me carefully.
+B) Listen on me carefully.
+C) Listen to me carefully.
+D) Listen of me carefully.
+Answer: C) Listen to me carefully.
+Explanation: The verb "listen" requires the preposition "to" before its object.
+
+
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 13: Sentence Correction
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+SET 3 TOPIC DISTRIBUTION:
+Preposition Errors: 50 MCQs
+Pronoun Errors: 50 MCQs
+
+
+TOPIC 4: PREPOSITION ERRORS
+(Remaining 50 MCQs)
+
+Q201. Correct the sentence: He is absent in school today.
+A) He is absent on school today.
+B) He is absent from school today.
+C) He is absent at school today.
+D) He is absent of school today.
+Answer: B) He is absent from school today.
+Explanation: The adjective "absent" is followed by "from" when referring to a place of absence.
+
+Q202. Choose the correct sentence.
+A) She is proud on her achievements.
+B) She is proud at her achievements.
+C) She is proud of her achievements.
+D) She is proud from her achievements.
+Answer: C) She is proud of her achievements.
+Explanation: The correct expression is "proud of".
+
+Q203. Correct the sentence: He is married with my sister.
+A) He is married to my sister.
+B) He is married at my sister.
+C) He is married from my sister.
+D) He is married on my sister.
+Answer: A) He is married to my sister.
+Explanation: The preposition "to" is used after "married" to identify a spouse.
+
+Q204. Choose the correct sentence.
+A) She arrived to Patna yesterday.
+B) She arrived on Patna yesterday.
+C) She arrived of Patna yesterday.
+D) She arrived in Patna yesterday.
+Answer: D) She arrived in Patna yesterday.
+Explanation: "Arrive in" is generally used before the names of cities and countries.
+
+Q205. Correct the sentence: The train arrived in the railway station.
+A) The train arrived on the railway station.
+B) The train arrived at the railway station.
+C) The train arrived of the railway station.
+D) The train arrived to the railway station.
+Answer: B) The train arrived at the railway station.
+Explanation: "Arrive at" is used for specific locations such as railway stations.
+
+Q206. Choose the correct sentence.
+A) He is junior than me.
+B) He is junior from me.
+C) He is junior to me.
+D) He is junior of me.
+Answer: C) He is junior to me.
+Explanation: Adjectives such as "junior" and "senior" take "to" instead of "than".
+
+Q207. Correct the sentence: This pen belongs with me.
+A) This pen belongs to me.
+B) This pen belongs on me.
+C) This pen belongs at me.
+D) This pen belongs from me.
+Answer: A) This pen belongs to me.
+Explanation: The expression "belong to" indicates ownership.
+
+Q208. Choose the correct sentence.
+A) She is angry on me.
+B) She is angry of me.
+C) She is angry from me.
+D) She is angry with me.
+Answer: D) She is angry with me.
+Explanation: "Angry with" is commonly used when expressing anger towards a person.
+
+Q209. Correct the sentence: He is looking his lost pen.
+A) He is looking at his lost pen.
+B) He is looking for his lost pen.
+C) He is looking of his lost pen.
+D) He is looking from his lost pen.
+Answer: B) He is looking for his lost pen.
+Explanation: "Look for" means to search for something.
+
+Q210. Choose the correct sentence.
+A) I agree to your opinion.
+B) I agree at your opinion.
+C) I agree with your opinion.
+D) I agree from your opinion.
+Answer: C) I agree with your opinion.
+Explanation: "Agree with" is used when sharing someone's opinion.
+
+Q211. Correct the sentence: She is waiting the bus.
+A) She is waiting for the bus.
+B) She is waiting of the bus.
+C) She is waiting on the bus.
+D) She is waiting from the bus.
+Answer: A) She is waiting for the bus.
+Explanation: The verb "wait" requires "for" before the person or thing being awaited.
+
+Q212. Choose the correct sentence.
+A) He is famous of his honesty.
+B) He is famous at his honesty.
+C) He is famous on his honesty.
+D) He is famous for his honesty.
+Answer: D) He is famous for his honesty.
+Explanation: "Famous for" introduces the reason someone is well known.
+
+Q213. Correct the sentence: She is capable to solving this problem.
+A) She is capable at solving this problem.
+B) She is capable of solving this problem.
+C) She is capable on solving this problem.
+D) She is capable from solving this problem.
+Answer: B) She is capable of solving this problem.
+Explanation: The adjective "capable" is followed by "of" and a noun or gerund.
+
+Q214. Choose the correct sentence.
+A) He apologised of his mistake.
+B) He apologised at his mistake.
+C) He apologised for his mistake.
+D) He apologised on his mistake.
+Answer: C) He apologised for his mistake.
+Explanation: "Apologise for" introduces the reason for an apology.
+
+Q215. Correct the sentence: I prefer tea than coffee.
+A) I prefer tea to coffee.
+B) I prefer tea from coffee.
+C) I prefer tea of coffee.
+D) I prefer tea at coffee.
+Answer: A) I prefer tea to coffee.
+Explanation: The verb "prefer" takes "to" when comparing two things.
+
+Q216. Choose the correct sentence.
+A) He insisted at paying the bill.
+B) He insisted of paying the bill.
+C) He insisted from paying the bill.
+D) He insisted on paying the bill.
+Answer: D) He insisted on paying the bill.
+Explanation: The correct construction is "insist on" followed by a noun or gerund.
+
+Q217. Correct the sentence: She is jealous from her friend.
+A) She is jealous on her friend.
+B) She is jealous of her friend.
+C) She is jealous at her friend.
+D) She is jealous to her friend.
+Answer: B) She is jealous of her friend.
+Explanation: The adjective "jealous" is followed by "of".
+
+Q218. Choose the correct sentence.
+A) He congratulated me for my success.
+B) He congratulated me at my success.
+C) He congratulated me on my success.
+D) He congratulated me of my success.
+Answer: C) He congratulated me on my success.
+Explanation: The standard construction in school grammar is "congratulate someone on something".
+
+Q219. Correct the sentence: The teacher prevented him to entering the room.
+A) The teacher prevented him from entering the room.
+B) The teacher prevented him at entering the room.
+C) The teacher prevented him on entering the room.
+D) The teacher prevented him of entering the room.
+Answer: A) The teacher prevented him from entering the room.
+Explanation: The correct structure is prevent + person + from + verb-ing.
+
+Q220. Choose the correct sentence.
+A) She is accustomed with hard work.
+B) She is accustomed of hard work.
+C) She is accustomed from hard work.
+D) She is accustomed to hard work.
+Answer: D) She is accustomed to hard work.
+Explanation: "Accustomed to" means familiar with or used to something.
+
+Q221. Correct the sentence: He was born on January.
+A) He was born at January.
+B) He was born in January.
+C) He was born of January.
+D) He was born to January.
+Answer: B) He was born in January.
+Explanation: The preposition "in" is used before months.
+
+Q222. Choose the correct sentence.
+A) The meeting will take place in 15 August.
+B) The meeting will take place at 15 August.
+C) The meeting will take place on 15 August.
+D) The meeting will take place of 15 August.
+Answer: C) The meeting will take place on 15 August.
+Explanation: "On" is used before specific dates.
+
+Q223. Correct the sentence: He usually studies in night.
+A) He usually studies at night.
+B) He usually studies on night.
+C) He usually studies of night.
+D) He usually studies to night.
+Answer: A) He usually studies at night.
+Explanation: "At night" is the standard expression for activities occurring during the night.
+
+Q224. Choose the correct sentence.
+A) We exercise at the morning.
+B) We exercise on the morning.
+C) We exercise of the morning.
+D) We exercise in the morning.
+Answer: D) We exercise in the morning.
+Explanation: "In" is used in expressions such as "in the morning" and "in the evening".
+
+Q225. Correct the sentence: The teacher divided the class in four groups.
+A) The teacher divided the class at four groups.
+B) The teacher divided the class into four groups.
+C) The teacher divided the class of four groups.
+D) The teacher divided the class on four groups.
+Answer: B) The teacher divided the class into four groups.
+Explanation: "Divide into" is used when separating something into different parts or groups.
+
+Q226. Choose the correct sentence.
+A) He travelled to Delhi with train.
+B) He travelled to Delhi on train.
+C) He travelled to Delhi by train.
+D) He travelled to Delhi at train.
+Answer: C) He travelled to Delhi by train.
+Explanation: "By" is used before a means of transport when no article is present.
+
+Q227. Correct the sentence: She goes to school by foot.
+A) She goes to school on foot.
+B) She goes to school at foot.
+C) She goes to school in foot.
+D) She goes to school with foot.
+Answer: A) She goes to school on foot.
+Explanation: "On foot" is the correct expression for travelling by walking.
+
+Q228. Choose the correct sentence.
+A) The money was divided between all five children.
+B) The money was divided at all five children.
+C) The money was divided of all five children.
+D) The money was divided among all five children.
+Answer: D) The money was divided among all five children.
+Explanation: "Among" is generally preferred when referring to distribution within a group.
+
+Q229. Correct the sentence: The agreement was made among the two brothers.
+A) The agreement was made at the two brothers.
+B) The agreement was made between the two brothers.
+C) The agreement was made of the two brothers.
+D) The agreement was made on the two brothers.
+Answer: B) The agreement was made between the two brothers.
+Explanation: "Between" is used when referring to a relationship involving two individuals.
+
+Q230. Choose the correct sentence.
+A) The picture is hanging at the wall.
+B) The picture is hanging into the wall.
+C) The picture is hanging on the wall.
+D) The picture is hanging of the wall.
+Answer: C) The picture is hanging on the wall.
+Explanation: "On" indicates contact with a surface.
+
+Q231. Correct the sentence: The keys are in the table's surface.
+A) The keys are on the table's surface.
+B) The keys are into the table's surface.
+C) The keys are of the table's surface.
+D) The keys are from the table's surface.
+Answer: A) The keys are on the table's surface.
+Explanation: "On" is used when an object rests on a surface.
+
+Q232. Choose the correct sentence.
+A) The boy jumped at the swimming pool and began swimming.
+B) The boy jumped of the swimming pool and began swimming.
+C) The boy jumped from the swimming pool and began swimming.
+D) The boy jumped into the swimming pool and began swimming.
+Answer: D) The boy jumped into the swimming pool and began swimming.
+Explanation: "Into" indicates movement from outside to inside something.
+
+Q233. Correct the sentence: The cat is hiding at the bed, directly beneath it.
+A) The cat is hiding on the bed, directly beneath it.
+B) The cat is hiding under the bed.
+C) The cat is hiding above the bed.
+D) The cat is hiding over the bed.
+Answer: B) The cat is hiding under the bed.
+Explanation: "Under" indicates a position below something.
+
+Q234. Choose the correct sentence.
+A) He walked at the bridge from one side to the other.
+B) He walked of the bridge from one side to the other.
+C) He walked across the bridge from one side to the other.
+D) He walked into the bridge from one side to the other.
+Answer: C) He walked across the bridge from one side to the other.
+Explanation: "Across" indicates movement from one side to another.
+
+Q235. Correct the sentence: The train passed across the tunnel.
+A) The train passed through the tunnel.
+B) The train passed at the tunnel.
+C) The train passed of the tunnel.
+D) The train passed on the tunnel.
+Answer: A) The train passed through the tunnel.
+Explanation: "Through" indicates movement within an enclosed space from one end to another.
+
+Q236. Choose the correct sentence.
+A) She has been studying for Monday.
+B) She has been studying at Monday.
+C) She has been studying on Monday.
+D) She has been studying since Monday.
+Answer: D) She has been studying since Monday.
+Explanation: "Since" introduces the starting point of an action continuing to the present.
+
+Q237. Correct the sentence: He has lived here since ten years.
+A) He has lived here at ten years.
+B) He has lived here for ten years.
+C) He has lived here on ten years.
+D) He has lived here of ten years.
+Answer: B) He has lived here for ten years.
+Explanation: "For" indicates a duration of time.
+
+Q238. Choose the correct sentence.
+A) She completed the work at two hours.
+B) She completed the work on two hours.
+C) She completed the work in two hours.
+D) She completed the work of two hours.
+Answer: C) She completed the work in two hours.
+Explanation: "In" can indicate the time taken to complete an action.
+
+Q239. Correct the sentence: You must submit the assignment on or before Friday, but no later of Friday.
+A) You must submit the assignment by Friday.
+B) You must submit the assignment at Friday.
+C) You must submit the assignment of Friday.
+D) You must submit the assignment in Friday.
+Answer: A) You must submit the assignment by Friday.
+Explanation: "By" indicates the latest time or deadline for completing an action.
+
+Q240. Choose the correct sentence.
+A) He is responsible of this mistake.
+B) He is responsible at this mistake.
+C) He is responsible on this mistake.
+D) He is responsible for this mistake.
+Answer: D) He is responsible for this mistake.
+Explanation: The adjective "responsible" is followed by "for".
+
+Q241. Correct the sentence: She is satisfied of her examination results.
+A) She is satisfied at her examination results.
+B) She is satisfied with her examination results.
+C) She is satisfied on her examination results.
+D) She is satisfied from her examination results.
+Answer: B) She is satisfied with her examination results.
+Explanation: "Satisfied with" is used to express satisfaction about something.
+
+Q242. Choose the correct sentence.
+A) He is addicted with mobile games.
+B) He is addicted of mobile games.
+C) He is addicted to mobile games.
+D) He is addicted from mobile games.
+Answer: C) He is addicted to mobile games.
+Explanation: The correct expression is "addicted to".
+
+Q243. Correct the sentence: This book consists in ten chapters.
+A) This book consists of ten chapters.
+B) This book consists at ten chapters.
+C) This book consists on ten chapters.
+D) This book consists from ten chapters.
+Answer: A) This book consists of ten chapters.
+Explanation: "Consist of" describes the parts that make up something.
+
+Q244. Choose the correct sentence.
+A) He borrowed a pen to his friend.
+B) He borrowed a pen at his friend.
+C) He borrowed a pen on his friend.
+D) He borrowed a pen from his friend.
+Answer: D) He borrowed a pen from his friend.
+Explanation: "Borrow from" identifies the person who lends something.
+
+Q245. Correct the sentence: She lent her book from me.
+A) She lent her book at me.
+B) She lent her book to me.
+C) She lent her book on me.
+D) She lent her book of me.
+Answer: B) She lent her book to me.
+Explanation: "Lend to" identifies the person receiving something temporarily.
+
+Q246. Choose the correct sentence.
+A) He was accused for stealing the money.
+B) He was accused at stealing the money.
+C) He was accused of stealing the money.
+D) He was accused on stealing the money.
+Answer: C) He was accused of stealing the money.
+Explanation: The verb "accuse" is followed by "of" when introducing an alleged wrongdoing.
+
+Q247. Correct the sentence: She is familiar to this computer software.
+A) She is familiar with this computer software.
+B) She is familiar on this computer software.
+C) She is familiar of this computer software.
+D) She is familiar from this computer software.
+Answer: A) She is familiar with this computer software.
+Explanation: "Familiar with" means having knowledge or experience of something.
+
+Q248. Choose the correct sentence.
+A) He succeeded at passing the examination.
+B) He succeeded of passing the examination.
+C) He succeeded to passing the examination.
+D) He succeeded in passing the examination.
+Answer: D) He succeeded in passing the examination.
+Explanation: The standard construction is "succeed in" followed by a gerund.
+
+Q249. Correct the sentence: The teacher explained the lesson at the students.
+A) The teacher explained the lesson on the students.
+B) The teacher explained the lesson to the students.
+C) The teacher explained the lesson of the students.
+D) The teacher explained the lesson from the students.
+Answer: B) The teacher explained the lesson to the students.
+Explanation: The correct structure is explain + something + to + someone.
+
+Q250. Choose the correct sentence.
+A) We discussed about the problem yesterday.
+B) We discussed on the problem yesterday.
+C) We discussed the problem yesterday.
+D) We discussed of the problem yesterday.
+Answer: C) We discussed the problem yesterday.
+Explanation: The verb "discuss" takes a direct object and does not require the preposition "about".
+
+
+TOPIC 5: PRONOUN ERRORS (50 MCQs)
+
+Q251. Choose the correct sentence.
+A) He and I are good friends.
+B) Him and me are good friends.
+C) He and me are good friends.
+D) Him and I are good friends.
+Answer: A) He and I are good friends.
+Explanation: Subject pronouns such as "he" and "I" are used as the subjects of a sentence.
+
+Q252. Correct the sentence: The teacher praised he.
+A) The teacher praised his.
+B) The teacher praised himself.
+C) The teacher praised he himself.
+D) The teacher praised him.
+Answer: D) The teacher praised him.
+Explanation: "Him" is the object form of the pronoun "he".
+
+Q253. Choose the correct sentence.
+A) Me am going to school.
+B) I am going to school.
+C) Mine am going to school.
+D) Myself am going to school.
+Answer: B) I am going to school.
+Explanation: "I" is a subject pronoun, while "me" is an object pronoun.
+
+Q254. Correct the sentence: This book belongs to she.
+A) This book belongs to hers.
+B) This book belongs to herself.
+C) This book belongs to her.
+D) This book belongs to she herself.
+Answer: C) This book belongs to her.
+Explanation: An object pronoun is required after a preposition.
+
+Q255. Choose the correct sentence.
+A) This pen is mine.
+B) This pen is my.
+C) This pen is me.
+D) This pen is myself.
+Answer: A) This pen is mine.
+Explanation: "Mine" is a possessive pronoun that can stand independently.
+
+Q256. Correct the sentence: That bicycle is your.
+A) That bicycle is you.
+B) That bicycle is yourself.
+C) That bicycle is your's.
+D) That bicycle is yours.
+Answer: D) That bicycle is yours.
+Explanation: "Yours" is the correct possessive pronoun and does not require an apostrophe.
+
+Q257. Choose the correct sentence.
+A) The dog wagged it's tail.
+B) The dog wagged its tail.
+C) The dog wagged it tail.
+D) The dog wagged itself tail.
+Answer: B) The dog wagged its tail.
+Explanation: "Its" indicates possession, while "it's" means "it is" or "it has".
+
+Q258. Correct the sentence: They completed there homework.
+A) They completed them homework.
+B) They completed theirs homework.
+C) They completed their homework.
+D) They completed themselves homework.
+Answer: C) They completed their homework.
+Explanation: "Their" is the possessive determiner used before a noun.
+
+Q259. Choose the correct sentence.
+A) She introduced herself to the class.
+B) She introduced himself to the class.
+C) She introduced themselves to the class.
+D) She introduced yourself to the class.
+Answer: A) She introduced herself to the class.
+Explanation: "Herself" is the reflexive pronoun corresponding to "she".
+
+Q260. Correct the sentence: He hurt hisself while playing.
+A) He hurt herself while playing.
+B) He hurt themselves while playing.
+C) He hurt itself while playing.
+D) He hurt himself while playing.
+Answer: D) He hurt himself while playing.
+Explanation: The correct reflexive pronoun for "he" is "himself".
+
+Q261. Choose the correct sentence.
+A) We enjoyed ourself at the picnic.
+B) We enjoyed ourselves at the picnic.
+C) We enjoyed themselves at the picnic.
+D) We enjoyed myself at the picnic.
+Answer: B) We enjoyed ourselves at the picnic.
+Explanation: "Ourselves" is the reflexive pronoun corresponding to "we".
+
+Q262. Correct the sentence: The children dressed theirselves.
+A) The children dressed himself.
+B) The children dressed ourselves.
+C) The children dressed themselves.
+D) The children dressed itself.
+Answer: C) The children dressed themselves.
+Explanation: The correct reflexive pronoun for a plural third-person subject is "themselves".
+
+Q263. Choose the correct sentence.
+A) I completed the project myself.
+B) I completed the project himself.
+C) I completed the project herself.
+D) I completed the project ourselves.
+Answer: A) I completed the project myself.
+Explanation: "Myself" emphasises that the speaker completed the work personally.
+
+Q264. Correct the sentence: You should take care of yourselves, Rohan.
+A) You should take care of himself, Rohan.
+B) You should take care of myself, Rohan.
+C) You should take care of themselves, Rohan.
+D) You should take care of yourself, Rohan.
+Answer: D) You should take care of yourself, Rohan.
+Explanation: "Yourself" is used when addressing one person.
+
+Q265. Choose the correct sentence.
+A) This house is our.
+B) This house is ours.
+C) This house is us.
+D) This house is ourselves.
+Answer: B) This house is ours.
+Explanation: "Ours" is an independent possessive pronoun.
+
+Q266. Correct the sentence: The red bags are their.
+A) The red bags are them.
+B) The red bags are they.
+C) The red bags are theirs.
+D) The red bags are themselves.
+Answer: C) The red bags are theirs.
+Explanation: "Theirs" indicates possession and stands without a following noun.
+
+Q267. Choose the correct sentence.
+A) This is her notebook.
+B) This is hers notebook.
+C) This is herself notebook.
+D) This is she notebook.
+Answer: A) This is her notebook.
+Explanation: "Her" is the possessive determiner used before the noun "notebook".
+
+Q268. Correct the sentence: Him is my younger brother.
+A) His is my younger brother.
+B) Himself is my younger brother.
+C) Her is my younger brother.
+D) He is my younger brother.
+Answer: D) He is my younger brother.
+Explanation: "He" is the subject form of the pronoun.
+
+Q269. Choose the correct sentence.
+A) The principal called we.
+B) The principal called us.
+C) The principal called our.
+D) The principal called ours.
+Answer: B) The principal called us.
+Explanation: "Us" is the object form of the pronoun "we".
+
+Q270. Correct the sentence: Me and Ravi went to the market.
+A) Ravi and myself went to the market.
+B) Ravi and mine went to the market.
+C) Ravi and I went to the market.
+D) Ravi and me went to the market.
+Answer: C) Ravi and I went to the market.
+Explanation: "I" is required because the pronoun forms part of the subject.
+
+Q271. Choose the correct sentence.
+A) Between you and me, this is a secret.
+B) Between you and I, this is a secret.
+C) Between you and mine, this is a secret.
+D) Between you and my, this is a secret.
+Answer: A) Between you and me, this is a secret.
+Explanation: The object pronoun "me" is used after the preposition "between".
+
+Q272. Correct the sentence: She gave the gift to he and I.
+A) She gave the gift to he and me.
+B) She gave the gift to him and I.
+C) She gave the gift to his and mine.
+D) She gave the gift to him and me.
+Answer: D) She gave the gift to him and me.
+Explanation: Object pronouns are required after the preposition "to".
+
+Q273. Choose the correct sentence.
+A) Whom is standing at the door?
+B) Who is standing at the door?
+C) Whose is standing at the door?
+D) Which's is standing at the door?
+Answer: B) Who is standing at the door?
+Explanation: "Who" is used to ask about the subject of an action.
+
+Q274. Correct the sentence: Whose did you invite to the party?
+A) Which's did you invite to the party?
+B) Who's did you invite to the party?
+C) Whom did you invite to the party?
+D) Whoses did you invite to the party?
+Answer: C) Whom did you invite to the party?
+Explanation: In formal grammar, "whom" is used to ask about the object of a verb.
+
+Q275. Choose the correct sentence.
+A) Whose bag is this?
+B) Who's bag is this?
+C) Whom bag is this?
+D) Who bag is this?
+Answer: A) Whose bag is this?
+Explanation: "Whose" is an interrogative possessive word used to ask about ownership.
+
+Q276. Correct the sentence: The boy which won the prize is my brother.
+A) The boy whom won the prize is my brother.
+B) The boy whose won the prize is my brother.
+C) The boy what won the prize is my brother.
+D) The boy who won the prize is my brother.
+Answer: D) The boy who won the prize is my brother.
+Explanation: "Who" is a relative pronoun used for people when functioning as the subject.
+
+Q277. Choose the correct sentence.
+A) This is the book who I bought yesterday.
+B) This is the book that I bought yesterday.
+C) This is the book whom I bought yesterday.
+D) This is the book whose I bought yesterday.
+Answer: B) This is the book that I bought yesterday.
+Explanation: "That" can be used as a relative pronoun referring to a thing.
+
+Q278. Correct the sentence: The girl who father is a doctor is my friend.
+A) The girl whom father is a doctor is my friend.
+B) The girl which father is a doctor is my friend.
+C) The girl whose father is a doctor is my friend.
+D) The girl what father is a doctor is my friend.
+Answer: C) The girl whose father is a doctor is my friend.
+Explanation: "Whose" is a relative pronoun indicating possession.
+
+Q279. Choose the correct sentence.
+A) The man whom I met yesterday is a teacher.
+B) The man whose I met yesterday is a teacher.
+C) The man which I met yesterday is a teacher.
+D) The man what I met yesterday is a teacher.
+Answer: A) The man whom I met yesterday is a teacher.
+Explanation: In formal grammar, "whom" refers to a person functioning as the object of a verb.
+
+Q280. Correct the sentence: The chair who is broken needs repair.
+A) The chair whom is broken needs repair.
+B) The chair whose is broken needs repair.
+C) The chair what is broken needs repair.
+D) The chair which is broken needs repair.
+Answer: D) The chair which is broken needs repair.
+Explanation: "Which" is a relative pronoun used for things.
+
+Q281. Choose the correct sentence.
+A) This are my books.
+B) These are my books.
+C) That are my books.
+D) It are my books.
+Answer: B) These are my books.
+Explanation: "These" is a plural demonstrative pronoun used for nearby objects.
+
+Q282. Correct the sentence: Those is my house over there.
+A) These is my house over there.
+B) They is my house over there.
+C) That is my house over there.
+D) Those are my house over there.
+Answer: C) That is my house over there.
+Explanation: "That" is used to refer to a singular object at a distance.
+
+Q283. Choose the correct sentence.
+A) This is my favourite book.
+B) These is my favourite book.
+C) Those is my favourite book.
+D) Them is my favourite book.
+Answer: A) This is my favourite book.
+Explanation: "This" is a singular demonstrative pronoun.
+
+Q284. Correct the sentence: Look at that birds flying over there.
+A) Look at this birds flying over there.
+B) Look at it birds flying over there.
+C) Look at them birds flying over there.
+D) Look at those birds flying over there.
+Answer: D) Look at those birds flying over there.
+Explanation: "Those" is used before plural nouns referring to distant objects.
+
+Q285. Choose the correct sentence.
+A) The two brothers help each others.
+B) The two brothers help each other.
+C) The two brothers help one others.
+D) The two brothers help each another.
+Answer: B) The two brothers help each other.
+Explanation: "Each other" is a reciprocal pronoun expressing mutual action.
+
+Q286. Correct the sentence: All the team members respect one other.
+A) All the team members respect one others.
+B) All the team members respect each others.
+C) All the team members respect one another.
+D) All the team members respect another one.
+Answer: C) All the team members respect one another.
+Explanation: "One another" is a reciprocal pronoun expressing mutual relationships.
+
+Q287. Choose the correct sentence.
+A) One should respect one's parents.
+B) One should respect ones parents.
+C) One should respect one parents.
+D) One should respect oneself parents.
+Answer: A) One should respect one's parents.
+Explanation: "One's" is the possessive form of the indefinite pronoun "one".
+
+Q288. Correct the sentence: Everyone should do they best.
+A) Everyone should do them best.
+B) Everyone should do theirs best.
+C) Everyone should do themselves best.
+D) Everyone should do their best.
+Answer: D) Everyone should do their best.
+Explanation: Singular "their" is grammatically acceptable when referring to an indefinite person whose gender is unspecified.
+
+Q289. Choose the correct sentence.
+A) Neither of the two answers are correct ones.
+B) Neither of the two answers is correct.
+C) None of the two answers is correct one.
+D) Neither of the two answer is correct.
+Answer: B) Neither of the two answers is correct.
+Explanation: "Neither" refers to not one and not the other of two alternatives.
+
+Q290. Correct the sentence: Each of the girls brought hers notebook.
+A) Each of the girls brought she notebook.
+B) Each of the girls brought herself notebook.
+C) Each of the girls brought her notebook.
+D) Each of the girls brought him notebook.
+Answer: C) Each of the girls brought her notebook.
+Explanation: "Her" is the possessive determiner required before the noun "notebook".
+
+Q291. Choose the correct sentence.
+A) Somebody has left their umbrella here.
+B) Somebody has left they umbrella here.
+C) Somebody has left them umbrella here.
+D) Somebody has left theirs umbrella here.
+Answer: A) Somebody has left their umbrella here.
+Explanation: Singular "their" can refer to an unidentified person and is used before a noun.
+
+Q292. Correct the sentence: The cat cleaned himself after eating. The cat is female.
+A) The cat cleaned themselves after eating.
+B) The cat cleaned ourselves after eating.
+C) The cat cleaned yourself after eating.
+D) The cat cleaned herself after eating.
+Answer: D) The cat cleaned herself after eating.
+Explanation: "Herself" is the appropriate reflexive pronoun for a female animal.
+
+Q293. Choose the correct sentence.
+A) It is raining. Take you umbrella.
+B) It is raining. Take your umbrella.
+C) It is raining. Take yours umbrella.
+D) It is raining. Take yourself umbrella.
+Answer: B) It is raining. Take your umbrella.
+Explanation: "Your" is the possessive determiner used before a noun.
+
+Q294. Correct the sentence: Myself Ramesh Kumar.
+A) Me is Ramesh Kumar.
+B) Mine is Ramesh Kumar.
+C) I am Ramesh Kumar.
+D) Myself am Ramesh Kumar.
+Answer: C) I am Ramesh Kumar.
+Explanation: "Myself" cannot normally replace the subject pronoun "I" in a self-introduction.
+
+Q295. Choose the correct sentence.
+A) She and her sister are studying.
+B) Her and her sister are studying.
+C) Hers and her sister are studying.
+D) Herself and her sister are studying.
+Answer: A) She and her sister are studying.
+Explanation: The subject pronoun "she" is required as part of the compound subject.
+
+Q296. Correct the sentence: The teacher asked they to remain silent.
+A) The teacher asked their to remain silent.
+B) The teacher asked theirs to remain silent.
+C) The teacher asked themselves to remain silent.
+D) The teacher asked them to remain silent.
+Answer: D) The teacher asked them to remain silent.
+Explanation: "Them" is the object form of the pronoun "they".
+
+Q297. Choose the correct sentence.
+A) The decision was entirely her's.
+B) The decision was entirely hers.
+C) The decision was entirely herself.
+D) The decision was entirely she.
+Answer: B) The decision was entirely hers.
+Explanation: Possessive pronouns such as "hers", "yours" and "theirs" do not take apostrophes.
+
+Q298. Correct the sentence: Who's bicycle is parked outside?
+A) Whom bicycle is parked outside?
+B) Who bicycle is parked outside?
+C) Whose bicycle is parked outside?
+D) Whoses bicycle is parked outside?
+Answer: C) Whose bicycle is parked outside?
+Explanation: "Whose" asks about possession, whereas "who's" means "who is" or "who has".
+
+Q299. Choose the correct sentence.
+A) The students prepared themselves for the examination.
+B) The students prepared theirselves for the examination.
+C) The students prepared himself for the examination.
+D) The students prepared ourselves for the examination.
+Answer: A) The students prepared themselves for the examination.
+Explanation: "Themselves" is the correct reflexive pronoun for the plural subject "students".
+
+Q300. Correct the sentence: The machine switches himself off automatically.
+A) The machine switches herself off automatically.
+B) The machine switches themselves off automatically.
+C) The machine switches yourself off automatically.
+D) The machine switches itself off automatically.
+Answer: D) The machine switches itself off automatically.
+Explanation: "Itself" is the reflexive pronoun used for a singular non-living thing.
+
+
+END OF SET 3
+
+QUESTION BANK PROGRESS
+
+Tense Errors: 70/70
+Subject-Verb Agreement Errors: 60/60
+Article Errors: 60/60
+Preposition Errors: 60/60
+Pronoun Errors: 50/50
+Adjective and Adverb Errors: 0/50
+Conjunction Errors: 0/40
+Word Order Errors: 0/40
+Incorrect Word Usage: 0/40
+Mixed Error Detection: 0/30
+
+Total MCQs Completed: 300/500
+Remaining MCQs: 200
+Progress: 60%
+
+NEXT SET: QUESTIONS 301–400
+
+Adjective and Adverb Errors: 50 MCQs
+Conjunction Errors: 40 MCQs
+Word Order Errors: 10 MCQs
+
+These are original practice MCQs prepared at Bihar Board Class 10 English Grammar level, not official previous-year board questions.
