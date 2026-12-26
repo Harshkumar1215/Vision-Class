@@ -10,9 +10,12 @@ class LocalLearningStore {
 
   Future<String> get _uid async {
     final prefs = await SharedPreferences.getInstance();
-    final value = prefs.getString('offline_uid');
-    if (value == null) throw StateError('Offline user id is required.');
-    return value;
+    return prefs.getString('offline_uid') ?? _defaultOfflineUid;
+  }
+
+  Future<int> loadSelectedClass() async {
+    final prefs = await SharedPreferences.getInstance();
+    return prefs.getInt('selected_class') ?? 10;
   }
 
   Future<Directory> _classDirectory(int classNumber) async {

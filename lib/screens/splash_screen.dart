@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../design_system/theme_controller.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_spacing.dart';
+import '../services/local_learning_store.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -17,18 +19,32 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   void initState() {
     super.initState();
-    _initializeOfflineSession();
-    Future<void>.delayed(_splashDuration, () {
-      if (!mounted) return;
-      Navigator.pushNamedAndRemoveUntil(context, '/home', (_) => false);
-    });
+    _openHome();
+  }
+
+  Future<void> _openHome() async {
+    await Future.wait([
+      Future<void>.delayed(_splashDuration),
+      _initializeOfflineSession(),
+    ]);
+    if (!mounted) return;
+    Navigator.pushNamedAndRemoveUntil(context, '/home', (_) => false);
   }
 
   Future<void> _initializeOfflineSession() async {
-    final preferences = await SharedPreferences.getInstance();
-    await preferences.setInt('selected_class', 10);
-    await preferences.setBool('class_selected', true);
-    await preferences.setString('offline_uid', 'vision_class_offline');
+    try {
+      final preferences = await SharedPreferences.getInstance();
+      if (preferences.getInt('selected_class') != 10) {
+        await preferences.setInt('selected_class', 10);
+      }
+      if (preferences.getBool('class_selected') != true) {
+        await preferences.setBool('class_selected', true);
+      }
+      final settings = await LocalLearningStore().loadSettings();
+      if (mounted) VisionThemeController.instance.applyPreferences(settings);
+    } catch (error) {
+      debugPrint('Could not initialize offline preferences: $error');
+    }
   }
 
   @override
