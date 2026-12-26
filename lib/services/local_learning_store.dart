@@ -139,12 +139,18 @@ class LocalLearningStore {
     {'questionIds': ids.toList()..sort()},
   );
 
-  Future<void> recordMistake(int classNumber, String questionId) async {
+  Future<void> recordMistake(int classNumber, String questionId) =>
+      recordMistakes(classNumber, [questionId]);
+
+  Future<void> recordMistakes(int classNumber, List<String> questionIds) async {
+    if (questionIds.isEmpty) return;
     final data = await readRecord(classNumber, 'mistakes');
     final counts = data['counts'] is Map
         ? Map<String, dynamic>.from(data['counts'] as Map)
         : <String, dynamic>{};
-    counts[questionId] = (counts[questionId] as num? ?? 0).toInt() + 1;
+    for (final questionId in questionIds) {
+      counts[questionId] = (counts[questionId] as num? ?? 0).toInt() + 1;
+    }
     await writeRecord(classNumber, 'mistakes', {'counts': counts});
   }
 
@@ -153,25 +159,40 @@ class LocalLearningStore {
     required String subject,
     required String chapter,
     required bool correct,
+  }) => recordAnswerCounts(
+    classNumber: classNumber,
+    subject: subject,
+    chapter: chapter,
+    correctCount: correct ? 1 : 0,
+    incorrectCount: correct ? 0 : 1,
+  );
+
+  Future<void> recordAnswerCounts({
+    required int classNumber,
+    required String subject,
+    required String chapter,
+    required int correctCount,
+    required int incorrectCount,
   }) async {
+    final attempted = correctCount + incorrectCount;
+    if (attempted == 0) return;
     final data = await readRecord(classNumber, 'statistics');
-    void increment(String key) {
-      data[key] = (data[key] as num? ?? 0).toInt() + 1;
+    void increment(Map<String, dynamic> record, String key, int count) {
+      if (count > 0) record[key] = (record[key] as num? ?? 0).toInt() + count;
     }
 
-    increment('totalAttempted');
-    increment(correct ? 'totalCorrect' : 'totalIncorrect');
+    increment(data, 'totalAttempted', attempted);
+    increment(data, 'totalCorrect', correctCount);
+    increment(data, 'totalIncorrect', incorrectCount);
     final subjects = data['subjects'] is Map
         ? Map<String, dynamic>.from(data['subjects'] as Map)
         : <String, dynamic>{};
     final subjectStats = subjects[subject] is Map
         ? Map<String, dynamic>.from(subjects[subject] as Map)
         : <String, dynamic>{};
-    subjectStats['attempted'] =
-        (subjectStats['attempted'] as num? ?? 0).toInt() + 1;
-    subjectStats[correct ? 'correct' : 'incorrect'] =
-        (subjectStats[correct ? 'correct' : 'incorrect'] as num? ?? 0).toInt() +
-        1;
+    increment(subjectStats, 'attempted', attempted);
+    increment(subjectStats, 'correct', correctCount);
+    increment(subjectStats, 'incorrect', incorrectCount);
     subjects[subject] = subjectStats;
     data['subjects'] = subjects;
     data['lastOpenedChapter'] = chapter;

@@ -1258,6 +1258,8 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
 
     if (persistenceWarning == null) {
       try {
+        var correctCount = 0;
+        final mistakes = <String>[];
         for (final question in widget.questions) {
           final selected = _answers[question.id];
           if (selected == null) continue;
@@ -1266,16 +1268,22 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
               question.correctIndex < question.options.length &&
               selected == question.correctIndex;
           widget.onAnswerSelected?.call(question, selected, correct);
-          await _localStore.recordAnswer(
+          if (correct) {
+            correctCount++;
+          } else {
+            mistakes.add(question.id);
+          }
+        }
+        await Future.wait([
+          _localStore.recordAnswerCounts(
             classNumber: widget.classNumber,
             subject: widget.subject,
             chapter: widget.chapter,
-            correct: correct,
-          );
-          if (!correct) {
-            await _localStore.recordMistake(widget.classNumber, question.id);
-          }
-        }
+            correctCount: correctCount,
+            incorrectCount: mistakes.length,
+          ),
+          _localStore.recordMistakes(widget.classNumber, mistakes),
+        ]);
       } catch (error) {
         persistenceWarning = isHindi
             ? 'कुछ अभ्यास आँकड़े सेव नहीं हो सके।'
