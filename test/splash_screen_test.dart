@@ -15,13 +15,19 @@ void main() {
         LocalLearningStore.defaultSettings,
       ),
     );
+    final firstFrame = Completer<void>();
     await tester.pumpWidget(
-      const MaterialApp(
+      MaterialApp(
         themeMode: ThemeMode.dark,
-        home: SplashScreen(nextScreen: Scaffold(body: Text('Home Ready'))),
+        home: SplashScreen(
+          firstFrameRasterized: firstFrame.future,
+          nextScreen: const Scaffold(body: Text('Home Ready')),
+        ),
       ),
     );
-    tester.binding.platformDispatcher.onReportTimings?.call([]);
+    await tester.pump(const Duration(seconds: 3));
+    expect(find.text('Home Ready'), findsNothing);
+    firstFrame.complete();
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 2799));
 
@@ -46,12 +52,14 @@ void main() {
       () => controller.applyPreferences(LocalLearningStore.defaultSettings),
     );
     await tester.pumpWidget(
-      const MaterialApp(
-        home: SplashScreen(nextScreen: Scaffold(body: Text('Home Ready'))),
+      MaterialApp(
+        home: SplashScreen(
+          firstFrameRasterized: Future<void>.value(),
+          nextScreen: const Scaffold(body: Text('Home Ready')),
+        ),
       ),
     );
 
-    tester.binding.platformDispatcher.onReportTimings?.call([]);
     await tester.pump();
     await tester.pump();
     expect(find.text('VISION CLASS'), findsOneWidget);
@@ -71,3 +79,5 @@ void main() {
     expect(controller.vibrationEnabled, isFalse);
   });
 }
+import 'dart:async';
+

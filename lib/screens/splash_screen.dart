@@ -13,9 +13,14 @@ const _sageText = Color(0xFF45675B);
 const _gold = Color(0xFFD4AF37);
 
 class SplashScreen extends StatefulWidget {
-  const SplashScreen({super.key, required this.nextScreen});
+  const SplashScreen({
+    super.key,
+    required this.nextScreen,
+    this.firstFrameRasterized,
+  });
 
   final Widget nextScreen;
+  final Future<void>? firstFrameRasterized;
 
   @override
   State<SplashScreen> createState() => _SplashScreenState();
@@ -55,7 +60,8 @@ class _SplashScreenState extends State<SplashScreen>
   Future<void> _openHome(Future<void> session) async {
     await Future.wait([
       session,
-      WidgetsBinding.instance.waitUntilFirstFrameRasterized,
+      widget.firstFrameRasterized ??
+          WidgetsBinding.instance.waitUntilFirstFrameRasterized,
     ]);
     if (!mounted) return;
     _startupLog('Flutter splash first frame rasterized');
