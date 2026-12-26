@@ -2438,21 +2438,4 @@ Answer: D) How long had you been waiting when I arrived there?
 Explanation: The past perfect continuous question asks about the duration of an action before another past event.
 
 
-END OF SET 3
-
-Total MCQs Completed: 300/500
-Remaining MCQs: 200
-
-TOPICS COMPLETED:
-
-1. Present Tense Translation: 70/70
-2. Past Tense Translation: 70/70
-3. Future Tense Translation: 60/60
-4. Negative Sentences: 50/50
-5. Interrogative Sentences: 50/50
-
-NEXT SET: QUESTIONS 301–400
-
-Imperative Sentences: 40 MCQs
-Modal-Based Translation: 50 MCQs
-Daily Life Sentences: 10 MCQs
+ 
