@@ -24,10 +24,12 @@ class SplashScreen extends StatefulWidget {
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
   static const _staticBrandingDuration = Duration(milliseconds: 1200);
+  static const _brandingDuration = Duration(milliseconds: 2800);
 
   late final _animation = AnimationController(
     vsync: this,
-    duration: const Duration(milliseconds: 2800),
+    duration: _brandingDuration,
+    animationBehavior: AnimationBehavior.preserve,
   );
   late final _logoScale = Tween<double>(begin: 0.78, end: 1).animate(
     _animation.drive(
@@ -45,14 +47,18 @@ class _SplashScreenState extends State<SplashScreen>
     final session = _initializeOfflineSession();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
-      _startupLog('Flutter splash first frame rendered');
+      _startupLog('Flutter splash first frame built');
       unawaited(_openHome(session));
     });
   }
 
   Future<void> _openHome(Future<void> session) async {
-    await session;
+    await Future.wait([
+      session,
+      WidgetsBinding.instance.waitUntilFirstFrameRasterized,
+    ]);
     if (!mounted) return;
+    _startupLog('Flutter splash first frame rasterized');
     final reduceMotion =
         MediaQuery.disableAnimationsOf(context) ||
         VisionThemeController.instance.reducedMotion.value;
@@ -64,7 +70,10 @@ class _SplashScreenState extends State<SplashScreen>
     } else {
       _startupLog('Starting 2800 ms branding animation');
       try {
-        await _animation.forward().orCancel;
+        await Future.wait([
+          _animation.forward().orCancel,
+          Future<void>.delayed(_brandingDuration),
+        ], eagerError: true);
       } on TickerCanceled {
         return;
       }

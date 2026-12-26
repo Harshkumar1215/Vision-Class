@@ -21,6 +21,7 @@ void main() {
         home: SplashScreen(nextScreen: Scaffold(body: Text('Home Ready'))),
       ),
     );
+    tester.binding.platformDispatcher.onReportTimings?.call([]);
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 2799));
 
@@ -50,6 +51,7 @@ void main() {
       ),
     );
 
+    tester.binding.platformDispatcher.onReportTimings?.call([]);
     await tester.pump();
     await tester.pump();
     expect(find.text('VISION CLASS'), findsOneWidget);
