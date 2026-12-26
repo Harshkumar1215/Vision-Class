@@ -809,4 +809,1647 @@ C) When the examination, ended the students left the hall.
 D) When the examination ended, the students left the hall.
 Answer: D) When the examination ended, the students left the hall.
 Explanation: A comma separates the introductory time clause from the main clause.
- 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 17: Punctuation
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 2: COMMA
+(Remaining 10 MCQs)
+
+Q101. Choose the correctly punctuated sentence.
+A) Whenever you need assistance you, can call me.
+B) Whenever you need assistance, you can call me.
+C) Whenever, you need assistance you can call me.
+D) Whenever you need, assistance you can call me.
+Answer: B) Whenever you need assistance, you can call me.
+Explanation: A comma separates an introductory subordinate clause from the main clause.
+
+Q102. Which sentence uses commas correctly?
+A) My aunt a talented musician, teaches music.
+B) My aunt, a talented musician teaches music.
+C) My aunt a talented, musician teaches music.
+D) My aunt, a talented musician, teaches music.
+Answer: D) My aunt, a talented musician, teaches music.
+Explanation: Commas enclose additional information about the subject.
+
+Q103. Choose the correctly punctuated sentence.
+A) We packed shirts, trousers, socks and jackets.
+B) We packed shirts trousers socks and jackets.
+C) We packed, shirts trousers socks and jackets.
+D) We packed shirts trousers, socks and jackets.
+Answer: A) We packed shirts, trousers, socks and jackets.
+Explanation: Commas separate items in a list.
+
+Q104. Which sentence correctly uses a comma for direct address?
+A) Come here my, little brother.
+B) Come, here my little brother.
+C) Come here, my little brother.
+D) Come here my little, brother.
+Answer: C) Come here, my little brother.
+Explanation: A comma separates the person being addressed from the instruction.
+
+Q105. Choose the correct punctuation.
+A) Nevertheless she, accepted the challenge.
+B) Nevertheless, she accepted the challenge.
+C) Nevertheless she accepted, the challenge.
+D) Nevertheless she accepted the, challenge.
+Answer: B) Nevertheless, she accepted the challenge.
+Explanation: A comma follows an introductory connecting word such as nevertheless.
+
+Q106. Which sentence is correctly punctuated?
+A) The weather was pleasant so, we decided to walk.
+B) The weather, was pleasant so we decided to walk.
+C) The weather was pleasant so we, decided to walk.
+D) The weather was pleasant, so we decided to walk.
+Answer: D) The weather was pleasant, so we decided to walk.
+Explanation: A comma commonly precedes so when it joins two independent clauses.
+
+Q107. Choose the correct punctuation.
+A) In my opinion, education is essential for progress.
+B) In my, opinion education is essential for progress.
+C) In my opinion education is, essential for progress.
+D) In my opinion education, is essential for progress.
+Answer: A) In my opinion, education is essential for progress.
+Explanation: A comma separates the introductory expression from the main statement.
+
+Q108. Which sentence contains an incorrectly placed comma?
+A) No, I cannot attend the function.
+B) Anita, please bring your notebook.
+C) The students, completed their assignments.
+D) Although it was late, we continued studying.
+Answer: C) The students, completed their assignments.
+Explanation: A comma should not unnecessarily separate the subject from its verb.
+
+Q109. Choose the correctly punctuated sentence.
+A) To achieve your goals you, must remain focused.
+B) To achieve your goals, you must remain focused.
+C) To achieve, your goals you must remain focused.
+D) To, achieve your goals you must remain focused.
+Answer: B) To achieve your goals, you must remain focused.
+Explanation: A comma separates an introductory infinitive phrase from the main clause.
+
+Q110. Which sentence uses commas correctly?
+A) The bicycle which was a birthday gift, belongs to Rohan.
+B) The bicycle, which was a birthday gift belongs to Rohan.
+C) The bicycle which was, a birthday gift belongs to Rohan.
+D) The bicycle, which was a birthday gift, belongs to Rohan.
+Answer: D) The bicycle, which was a birthday gift, belongs to Rohan.
+Explanation: A non-defining relative clause is enclosed within two commas.
+
+
+TOPIC 3: QUESTION MARK
+(40 MCQs)
+
+Q111. Which punctuation mark is used at the end of a direct question?
+A) Question mark
+B) Full stop
+C) Comma
+D) Colon
+Answer: A) Question mark
+Explanation: A question mark indicates the end of a direct question.
+
+Q112. Choose the correctly punctuated sentence.
+A) What is your name.
+B) What is your name,
+C) What is your name?
+D) What is your name;
+Answer: C) What is your name?
+Explanation: A direct question beginning with what ends with a question mark.
+
+Q113. Which symbol represents a question mark?
+A) !
+B) ?
+C) ;
+D) :
+Answer: B) ?
+Explanation: The symbol ? is called a question mark.
+
+Q114. Choose the correct punctuation.
+A) Where do you live.
+B) Where do you live,
+C) Where do you live:
+D) Where do you live?
+Answer: D) Where do you live?
+Explanation: A direct question asking about a place ends with a question mark.
+
+Q115. Which sentence requires a question mark?
+A) Who is your English teacher
+B) I know your English teacher
+C) Please meet your English teacher
+D) Your English teacher is kind
+Answer: A) Who is your English teacher
+Explanation: A direct question beginning with who requires a question mark.
+
+Q116. Choose the correctly punctuated sentence.
+A) Are you ready for the examination.
+B) Are you ready for the examination,
+C) Are you ready for the examination?
+D) Are you ready for the examination:
+Answer: C) Are you ready for the examination?
+Explanation: A yes-or-no question ends with a question mark.
+
+Q117. Which sentence correctly uses a question mark?
+A) I wonder why she is absent?
+B) Why is she absent?
+C) She asked why I was absent?
+D) I know why she is absent?
+Answer: B) Why is she absent?
+Explanation: Direct questions take question marks, but ordinary indirect questions do not.
+
+Q118. Choose the correct punctuation.
+A) When will the train arrive.
+B) When will the train arrive,
+C) When will the train arrive:
+D) When will the train arrive?
+Answer: D) When will the train arrive?
+Explanation: A direct question asking about time ends with a question mark.
+
+Q119. Which sentence is correctly punctuated?
+A) How are you feeling today?
+B) How are you feeling today.
+C) How are you feeling today,
+D) How are you feeling today;
+Answer: A) How are you feeling today?
+Explanation: A direct question beginning with how requires a question mark.
+
+Q120. Choose the correctly punctuated sentence.
+A) Can you solve this problem.
+B) Can you solve this problem,
+C) Can you solve this problem?
+D) Can you solve this problem:
+Answer: C) Can you solve this problem?
+Explanation: Questions beginning with the modal verb can end with a question mark.
+
+Q121. Which sentence contains an unnecessary question mark?
+A) Where are my books?
+B) I know where my books are?
+C) Have you seen my books?
+D) Whose books are these?
+Answer: B) I know where my books are?
+Explanation: An indirect question within a statement should end with a full stop.
+
+Q122. Choose the correct punctuation.
+A) Did you complete your homework.
+B) Did you complete your homework,
+C) Did you complete your homework:
+D) Did you complete your homework?
+Answer: D) Did you complete your homework?
+Explanation: A direct question beginning with did ends with a question mark.
+
+Q123. Which sentence correctly uses a question mark?
+A) Whose bag is lying on the table?
+B) Whose bag is lying on the table.
+C) Whose bag is lying on the table,
+D) Whose bag is lying on the table;
+Answer: A) Whose bag is lying on the table?
+Explanation: A question asking about possession ends with a question mark.
+
+Q124. Choose the correctly punctuated sentence.
+A) Which subject do you like most.
+B) Which subject do you like most,
+C) Which subject do you like most?
+D) Which subject do you like most:
+Answer: C) Which subject do you like most?
+Explanation: A direct question beginning with which requires a question mark.
+
+Q125. Which sentence is correctly punctuated?
+A) You are coming tomorrow, aren't you.
+B) You are coming tomorrow, aren't you?
+C) You are coming tomorrow? aren't you.
+D) You are coming tomorrow, aren't you,
+Answer: B) You are coming tomorrow, aren't you?
+Explanation: A sentence containing a question tag ends with a question mark.
+
+Q126. Choose the correct punctuation.
+A) Would you like a cup of tea.
+B) Would you like a cup of tea,
+C) Would you like a cup of tea:
+D) Would you like a cup of tea?
+Answer: D) Would you like a cup of tea?
+Explanation: A polite offer expressed as a question ends with a question mark.
+
+Q127. Which sentence requires a question mark?
+A) How many students are present today
+B) Many students are present today
+C) The students are present today
+D) I counted the students today
+Answer: A) How many students are present today
+Explanation: A direct question asking about quantity requires a question mark.
+
+Q128. Choose the correctly punctuated sentence.
+A) Have you ever visited Patna.
+B) Have you ever visited Patna,
+C) Have you ever visited Patna?
+D) Have you ever visited Patna:
+Answer: C) Have you ever visited Patna?
+Explanation: A direct question in the present perfect tense ends with a question mark.
+
+Q129. Which sentence correctly uses a question mark?
+A) She asked me whether I was ready?
+B) Are you ready?
+C) I wonder whether you are ready?
+D) He wanted to know whether I was ready?
+Answer: B) Are you ready?
+Explanation: A direct question requires a question mark, unlike an ordinary reported question.
+
+Q130. Choose the correct punctuation.
+A) Is your father at home.
+B) Is your father at home,
+C) Is your father at home:
+D) Is your father at home?
+Answer: D) Is your father at home?
+Explanation: A direct question beginning with is ends with a question mark.
+
+Q131. Which sentence is correctly punctuated?
+A) How much does this book cost?
+B) How much does this book cost.
+C) How much does this book cost,
+D) How much does this book cost;
+Answer: A) How much does this book cost?
+Explanation: A question asking about price requires a question mark.
+
+Q132. Choose the correctly punctuated sentence.
+A) Why did you leave early.
+B) Why did you leave early,
+C) Why did you leave early?
+D) Why did you leave early:
+Answer: C) Why did you leave early?
+Explanation: A direct question asking for a reason ends with a question mark.
+
+Q133. Which sentence correctly uses a question mark with a question tag?
+A) She is your sister, isn't she.
+B) She is your sister, isn't she?
+C) She is your sister? isn't she.
+D) She is your sister, isn't she,
+Answer: B) She is your sister, isn't she?
+Explanation: A question mark is placed at the end of the question tag.
+
+Q134. Choose the correct punctuation.
+A) Shall we begin the meeting.
+B) Shall we begin the meeting,
+C) Shall we begin the meeting:
+D) Shall we begin the meeting?
+Answer: D) Shall we begin the meeting?
+Explanation: A suggestion expressed as a direct question requires a question mark.
+
+Q135. Which sentence is correctly punctuated?
+A) What are you looking for?
+B) What are you looking for.
+C) What are you looking for,
+D) What are you looking for;
+Answer: A) What are you looking for?
+Explanation: A direct question seeking information ends with a question mark.
+
+Q136. Choose the correctly punctuated sentence.
+A) Could you lend me your pen.
+B) Could you lend me your pen,
+C) Could you lend me your pen?
+D) Could you lend me your pen:
+Answer: C) Could you lend me your pen?
+Explanation: A polite request in question form ends with a question mark.
+
+Q137. Which sentence should not end with a question mark?
+A) What is your address
+B) He asked me what my address was
+C) Where is your house
+D) Can you tell me your address
+Answer: B) He asked me what my address was
+Explanation: A reported question expressed as a statement ends with a full stop.
+
+Q138. Choose the correct punctuation.
+A) Does your brother play football.
+B) Does your brother play football,
+C) Does your brother play football:
+D) Does your brother play football?
+Answer: D) Does your brother play football?
+Explanation: A direct question beginning with does ends with a question mark.
+
+Q139. Which sentence is correctly punctuated?
+A) Who discovered this island?
+B) Who discovered this island.
+C) Who discovered this island,
+D) Who discovered this island;
+Answer: A) Who discovered this island?
+Explanation: A question asking about a person ends with a question mark.
+
+Q140. Choose the correctly punctuated sentence.
+A) How long have you lived here.
+B) How long have you lived here,
+C) How long have you lived here?
+D) How long have you lived here:
+Answer: C) How long have you lived here?
+Explanation: A direct question asking about duration requires a question mark.
+
+Q141. Which sentence correctly uses a question mark?
+A) He cannot swim, can he.
+B) He cannot swim, can he?
+C) He cannot swim? can he.
+D) He cannot swim, can he,
+Answer: B) He cannot swim, can he?
+Explanation: A negative statement followed by a positive question tag ends with a question mark.
+
+Q142. Choose the correct punctuation.
+A) May I enter the classroom.
+B) May I enter the classroom,
+C) May I enter the classroom:
+D) May I enter the classroom?
+Answer: D) May I enter the classroom?
+Explanation: A question asking for permission ends with a question mark.
+
+Q143. Which sentence is correctly punctuated?
+A) What happened yesterday?
+B) What happened yesterday.
+C) What happened yesterday,
+D) What happened yesterday;
+Answer: A) What happened yesterday?
+Explanation: A direct question about a past event requires a question mark.
+
+Q144. Choose the correctly punctuated sentence.
+A) Will you attend the function.
+B) Will you attend the function,
+C) Will you attend the function?
+D) Will you attend the function:
+Answer: C) Will you attend the function?
+Explanation: A direct question about a future action ends with a question mark.
+
+Q145. Which sentence contains an incorrect question mark?
+A) Can you hear me?
+B) She wondered how I solved the problem?
+C) Where did you find this?
+D) What time is it?
+Answer: B) She wondered how I solved the problem?
+Explanation: A statement containing an indirect question should end with a full stop.
+
+Q146. Choose the correct punctuation.
+A) Should we inform the principal.
+B) Should we inform the principal,
+C) Should we inform the principal:
+D) Should we inform the principal?
+Answer: D) Should we inform the principal?
+Explanation: A direct question seeking advice ends with a question mark.
+
+Q147. Which sentence correctly uses a question mark in a rhetorical question?
+A) Who does not love freedom?
+B) Who does not love freedom.
+C) Who does not love freedom,
+D) Who does not love freedom;
+Answer: A) Who does not love freedom?
+Explanation: A rhetorical question also ends with a question mark, even when no answer is expected.
+
+Q148. Choose the correctly punctuated sentence.
+A) How far is the railway station.
+B) How far is the railway station,
+C) How far is the railway station?
+D) How far is the railway station:
+Answer: C) How far is the railway station?
+Explanation: A question asking about distance ends with a question mark.
+
+Q149. Which sentence correctly uses a question mark?
+A) I wonder whether he will come?
+B) Do you know whether he will come?
+C) She asked whether he would come?
+D) He wanted to know whether she would come?
+Answer: B) Do you know whether he will come?
+Explanation: The entire sentence is a direct question, so a question mark is required.
+
+Q150. Which statement about the question mark is correct?
+A) It is used after every statement.
+B) It separates items in a list.
+C) It shows possession.
+D) It marks the end of a direct question.
+Answer: D) It marks the end of a direct question.
+Explanation: The main function of a question mark is to indicate a direct question.
+
+
+TOPIC 4: EXCLAMATION MARK
+(40 MCQs)
+
+Q151. Which punctuation mark expresses strong emotion?
+A) Exclamation mark
+B) Comma
+C) Apostrophe
+D) Semicolon
+Answer: A) Exclamation mark
+Explanation: An exclamation mark expresses strong feelings such as joy, surprise or sorrow.
+
+Q152. Choose the correctly punctuated exclamatory sentence.
+A) What a beautiful flower.
+B) What a beautiful flower?
+C) What a beautiful flower!
+D) What a beautiful flower,
+Answer: C) What a beautiful flower!
+Explanation: An exclamatory sentence expressing admiration ends with an exclamation mark.
+
+Q153. Which symbol represents an exclamation mark?
+A) ?
+B) !
+C) :
+D) ;
+Answer: B) !
+Explanation: The symbol ! is called an exclamation mark.
+
+Q154. Choose the correct punctuation to express great joy.
+A) Hurrah. We have won the match.
+B) Hurrah? We have won the match.
+C) Hurrah; We have won the match.
+D) Hurrah! We have won the match.
+Answer: D) Hurrah! We have won the match.
+Explanation: An exclamation mark follows the interjection Hurrah to express joy.
+
+Q155. Which sentence correctly expresses sorrow?
+A) Alas! The old man is dead.
+B) Alas? The old man is dead.
+C) Alas; The old man is dead.
+D) Alas: The old man is dead.
+Answer: A) Alas! The old man is dead.
+Explanation: Alas expresses sorrow and can be followed by an exclamation mark.
+
+Q156. Choose the correctly punctuated exclamatory sentence.
+A) How wonderful the scenery is.
+B) How wonderful the scenery is?
+C) How wonderful the scenery is!
+D) How wonderful the scenery is,
+Answer: C) How wonderful the scenery is!
+Explanation: An exclamatory sentence beginning with how expresses admiration and ends with an exclamation mark.
+
+Q157. Which sentence requires an exclamation mark to express admiration?
+A) Where is the painting
+B) What a magnificent painting
+C) The painting is on the wall
+D) Please show me the painting
+Answer: B) What a magnificent painting
+Explanation: The expression What a magnificent painting shows strong admiration.
+
+Q158. Choose the correct punctuation to express appreciation.
+A) Bravo? You performed brilliantly.
+B) Bravo; You performed brilliantly.
+C) Bravo: You performed brilliantly.
+D) Bravo! You performed brilliantly.
+Answer: D) Bravo! You performed brilliantly.
+Explanation: Bravo is an interjection expressing praise and approval.
+
+Q159. Which sentence correctly expresses surprise?
+A) Oh! I did not expect to see you here.
+B) Oh? I did not expect to see you here.
+C) Oh; I did not expect to see you here.
+D) Oh: I did not expect to see you here.
+Answer: A) Oh! I did not expect to see you here.
+Explanation: An exclamation mark after Oh expresses sudden surprise.
+
+Q160. Choose the correctly punctuated exclamatory sentence.
+A) What an exciting adventure it was.
+B) What an exciting adventure it was?
+C) What an exciting adventure it was!
+D) What an exciting adventure it was,
+Answer: C) What an exciting adventure it was!
+Explanation: An exclamation mark completes an exclamatory sentence beginning with what.
+
+Q161. Which sentence correctly expresses an urgent warning?
+A) Watch out,
+B) Watch out!
+C) Watch out;
+D) Watch out:
+Answer: B) Watch out!
+Explanation: An exclamation mark can emphasise an urgent warning.
+
+Q162. Choose the correct punctuation to express amazement.
+A) Wow? That is incredible.
+B) Wow; That is incredible.
+C) Wow: That is incredible.
+D) Wow! That is incredible.
+Answer: D) Wow! That is incredible.
+Explanation: Wow is an interjection expressing amazement or excitement.
+
+Q163. Which sentence is correctly punctuated as an exclamation?
+A) How clever you are!
+B) How clever you are?
+C) How clever you are.
+D) How clever you are,
+Answer: A) How clever you are!
+Explanation: How followed by an adjective can introduce an exclamatory sentence.
+
+Q164. Choose the correctly punctuated expression of celebration.
+A) Congratulations on your success,
+B) Congratulations on your success;
+C) Congratulations on your success!
+D) Congratulations on your success:
+Answer: C) Congratulations on your success!
+Explanation: An exclamation mark emphasises happiness and celebration.
+
+Q165. Which sentence correctly expresses sudden pain?
+A) Ouch? That hurts.
+B) Ouch! That hurts.
+C) Ouch; That hurts.
+D) Ouch: That hurts.
+Answer: B) Ouch! That hurts.
+Explanation: Ouch is an interjection expressing sudden pain.
+
+Q166. Choose the correct punctuation for an exclamatory sentence.
+A) What a terrible mistake you have made.
+B) What a terrible mistake you have made?
+C) What a terrible mistake you have made,
+D) What a terrible mistake you have made!
+Answer: D) What a terrible mistake you have made!
+Explanation: An exclamation mark expresses strong disappointment or shock.
+
+Q167. Which sentence correctly expresses an urgent command?
+A) Stop immediately!
+B) Stop immediately,
+C) Stop immediately;
+D) Stop immediately:
+Answer: A) Stop immediately!
+Explanation: An exclamation mark can emphasise a forceful command.
+
+Q168. Choose the correctly punctuated expression of excitement.
+A) Hurray? Our holidays have begun.
+B) Hurray; Our holidays have begun.
+C) Hurray! Our holidays have begun.
+D) Hurray: Our holidays have begun.
+Answer: C) Hurray! Our holidays have begun.
+Explanation: Hurray expresses happiness and excitement.
+
+Q169. Which sentence correctly uses an exclamation mark?
+A) What a lovely dress you are wearing?
+B) What a lovely dress you are wearing!
+C) What a lovely dress you are wearing,
+D) What a lovely dress you are wearing;
+Answer: B) What a lovely dress you are wearing!
+Explanation: An exclamation mark completes an expression of admiration.
+
+Q170. Choose the correct punctuation to express strong regret.
+A) What a pity,
+B) What a pity?
+C) What a pity;
+D) What a pity!
+Answer: D) What a pity!
+Explanation: What a pity is an exclamatory expression of regret.
+
+Q171. Which sentence is correctly punctuated as an exclamation?
+A) How quickly time passes!
+B) How quickly time passes?
+C) How quickly time passes,
+D) How quickly time passes;
+Answer: A) How quickly time passes!
+Explanation: The sentence expresses amazement at the speed of time.
+
+Q172. Choose the correctly punctuated expression of disgust.
+A) Ugh? This smells awful.
+B) Ugh; This smells awful.
+C) Ugh! This smells awful.
+D) Ugh: This smells awful.
+Answer: C) Ugh! This smells awful.
+Explanation: Ugh is an interjection expressing disgust.
+
+Q173. Which sentence normally requires a full stop rather than an exclamation mark?
+A) What a wonderful surprise
+B) The library opens at nine
+C) How amazing this is
+D) Hurrah, we have won
+Answer: B) The library opens at nine
+Explanation: An ordinary factual statement normally ends with a full stop.
+
+Q174. Choose the correct punctuation to express an urgent call.
+A) Help,
+B) Help;
+C) Help:
+D) Help!
+Answer: D) Help!
+Explanation: An exclamation mark expresses urgency in a call for assistance.
+
+Q175. Which sentence correctly expresses admiration?
+A) What a brilliant idea!
+B) What a brilliant idea?
+C) What a brilliant idea,
+D) What a brilliant idea;
+Answer: A) What a brilliant idea!
+Explanation: An exclamation mark emphasises strong appreciation.
+
+Q176. Choose the correctly punctuated exclamatory sentence.
+A) How foolish I have been.
+B) How foolish I have been?
+C) How foolish I have been!
+D) How foolish I have been,
+Answer: C) How foolish I have been!
+Explanation: The sentence expresses strong regret or disappointment.
+
+Q177. Which sentence correctly expresses relief?
+A) Phew? We reached safely.
+B) Phew! We reached safely.
+C) Phew; We reached safely.
+D) Phew: We reached safely.
+Answer: B) Phew! We reached safely.
+Explanation: Phew is an interjection expressing relief.
+
+Q178. Choose the correct punctuation for an enthusiastic wish.
+A) Long live India,
+B) Long live India?
+C) Long live India;
+D) Long live India!
+Answer: D) Long live India!
+Explanation: An exclamation mark can emphasise an enthusiastic wish.
+
+Q179. Which sentence is correctly punctuated?
+A) What an enormous building!
+B) What an enormous building?
+C) What an enormous building,
+D) What an enormous building;
+Answer: A) What an enormous building!
+Explanation: An exclamation mark expresses amazement at the size of the building.
+
+Q180. Choose the correctly punctuated expression of praise.
+A) Well done,
+B) Well done;
+C) Well done!
+D) Well done:
+Answer: C) Well done!
+Explanation: An exclamation mark emphasises praise and encouragement.
+
+Q181. Which sentence correctly expresses surprise?
+A) What a coincidence?
+B) What a coincidence!
+C) What a coincidence,
+D) What a coincidence;
+Answer: B) What a coincidence!
+Explanation: An exclamation mark expresses surprise at an unexpected event.
+
+Q182. Choose the correct punctuation to express a strong warning.
+A) Be careful,
+B) Be careful;
+C) Be careful:
+D) Be careful!
+Answer: D) Be careful!
+Explanation: An exclamation mark emphasises the urgency of a warning.
+
+Q183. Which sentence is correctly punctuated as an exclamation?
+A) How peacefully the baby sleeps!
+B) How peacefully the baby sleeps?
+C) How peacefully the baby sleeps,
+D) How peacefully the baby sleeps;
+Answer: A) How peacefully the baby sleeps!
+Explanation: The sentence expresses admiration and ends with an exclamation mark.
+
+Q184. Choose the correctly punctuated expression of strong disapproval.
+A) Shame on you,
+B) Shame on you;
+C) Shame on you!
+D) Shame on you:
+Answer: C) Shame on you!
+Explanation: An exclamation mark can emphasise strong disapproval.
+
+Q185. Which sentence uses an exclamation mark appropriately?
+A) What is your name!
+B) What a pleasant evening!
+C) I wonder where she lives!
+D) When will the train arrive!
+Answer: B) What a pleasant evening!
+Explanation: An exclamation mark is appropriate for a sentence expressing strong admiration.
+
+Q186. Choose the correct punctuation to express an enthusiastic greeting.
+A) Happy birthday,
+B) Happy birthday;
+C) Happy birthday:
+D) Happy birthday!
+Answer: D) Happy birthday!
+Explanation: An exclamation mark can express warmth and enthusiasm in a greeting.
+
+Q187. Which sentence correctly expresses amazement?
+A) How beautifully she sings!
+B) How beautifully she sings?
+C) How beautifully she sings,
+D) How beautifully she sings;
+Answer: A) How beautifully she sings!
+Explanation: An exclamation mark completes an expression of strong admiration.
+
+Q188. Choose the correctly punctuated expression of sudden excitement.
+A) Look? A rainbow has appeared.
+B) Look; A rainbow has appeared.
+C) Look! A rainbow has appeared.
+D) Look: A rainbow has appeared.
+Answer: C) Look! A rainbow has appeared.
+Explanation: An exclamation mark emphasises an excited call for attention.
+
+Q189. Which sentence uses an exclamation mark unnecessarily in a neutral factual statement?
+A) What a fantastic performance!
+B) The school has twenty classrooms!
+C) Hurrah! We have won.
+D) How wonderful this is!
+Answer: B) The school has twenty classrooms!
+Explanation: A neutral factual statement normally ends with a full stop.
+
+Q190. Which statement about the exclamation mark is correct?
+A) It is used only after direct questions.
+B) It indicates possession.
+C) It separates items in a list.
+D) It expresses strong feelings or emphasises urgent commands.
+Answer: D) It expresses strong feelings or emphasises urgent commands.
+Explanation: Exclamation marks express emotion, excitement, surprise, warnings and emphasis.
+
+
+TOPIC 5: APOSTROPHE
+(First 10 of 70 MCQs)
+
+Q191. Which punctuation mark is used to indicate possession or omitted letters?
+A) Apostrophe
+B) Comma
+C) Colon
+D) Question mark
+Answer: A) Apostrophe
+Explanation: An apostrophe shows possession or indicates missing letters in contractions.
+
+Q192. Choose the correct possessive form for a book belonging to Ravi.
+A) Ravis book
+B) Ravis' book
+C) Ravi's book
+D) Ravi,s book
+Answer: C) Ravi's book
+Explanation: An apostrophe followed by s indicates possession by a singular noun.
+
+Q193. Which is the correct contraction of do not?
+A) Dont
+B) Don't
+C) Do'nt
+D) Dont'
+Answer: B) Don't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q194. Choose the correct possessive form for a room belonging to one girl.
+A) Girls room
+B) Girls' room
+C) Girl,s room
+D) Girl's room
+Answer: D) Girl's room
+Explanation: A singular noun takes an apostrophe followed by s to indicate possession.
+
+Q195. Which is the correct contraction of I am?
+A) I'm
+B) Im
+C) Iam'
+D) I'am
+Answer: A) I'm
+Explanation: The apostrophe replaces the omitted letter a in am.
+
+Q196. Choose the correct possessive form for books belonging to several students.
+A) Student's books
+B) Students books
+C) Students' books
+D) Student,s books
+Answer: C) Students' books
+Explanation: A regular plural noun ending in s takes an apostrophe after the final s.
+
+Q197. Which is the correct contraction of cannot?
+A) Cant
+B) Can't
+C) Ca'nt
+D) Cant'
+Answer: B) Can't
+Explanation: An apostrophe indicates the omitted letters in the contraction of cannot.
+
+Q198. Choose the correct possessive form for toys belonging to several children.
+A) Childrens toys
+B) Childrens' toys
+C) Children,s toys
+D) Children's toys
+Answer: D) Children's toys
+Explanation: An irregular plural noun that does not end in s takes an apostrophe followed by s.
+
+Q199. Which is the correct contraction of she is?
+A) She's
+B) Shes
+C) Sheis'
+D) She,s
+Answer: A) She's
+Explanation: The apostrophe replaces the omitted letter i in is.
+
+Q200. Choose the correctly punctuated sentence.
+A) The dogs wagged it's tail.
+B) The dog wagged its' tail.
+C) The dog wagged its tail.
+D) The dog wagged it,s tail.
+Answer: C) The dog wagged its tail.
+Explanation: Its is a possessive determiner and does not require an apostrophe. It's means it is or it has.
+
+
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 17: Punctuation
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 5: APOSTROPHE
+(Remaining 60 MCQs)
+
+Q201. Choose the correct possessive form for a bicycle belonging to Mohan.
+A) Mohans bicycle
+B) Mohans' bicycle
+C) Mohan's bicycle
+D) Mohan,s bicycle
+Answer: C) Mohan's bicycle
+Explanation: A singular proper noun takes an apostrophe followed by s to indicate possession.
+
+Q202. Which is the correct contraction of we are?
+A) We're
+B) Were'
+C) Were
+D) We'are
+Answer: A) We're
+Explanation: The apostrophe replaces the omitted letter a in are.
+
+Q203. Choose the correct possessive form for a hostel belonging to several girls.
+A) Girl's hostel
+B) Girls hostel
+C) Girls's hostel
+D) Girls' hostel
+Answer: D) Girls' hostel
+Explanation: A regular plural noun ending in s takes an apostrophe after the final s.
+
+Q204. Which is the correct contraction of is not?
+A) Isnt
+B) Isn't
+C) Is'nt
+D) Isnt'
+Answer: B) Isn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q205. Choose the correctly punctuated sentence.
+A) The cat's tail is long.
+B) The cats tail is long.
+C) The cat,s tail is long.
+D) The cats's tail is long.
+Answer: A) The cat's tail is long.
+Explanation: Cat's indicates that the tail belongs to one cat.
+
+Q206. Which is the correct contraction of they are?
+A) Theyare'
+B) Theyre
+C) They're
+D) They'are
+Answer: C) They're
+Explanation: The apostrophe replaces the omitted letter a in are.
+
+Q207. Choose the correct possessive form for a meeting of several teachers.
+A) Teacher's meeting
+B) Teachers' meeting
+C) Teachers meeting
+D) Teachers's meeting
+Answer: B) Teachers' meeting
+Explanation: The apostrophe follows the final s of the plural noun teachers.
+
+Q208. Which is the correct contraction of was not?
+A) Wasnt
+B) Was'nt
+C) Wasnt'
+D) Wasn't
+Answer: D) Wasn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q209. Choose the correct possessive form for a shop selling clothes for women.
+A) Women's clothing shop
+B) Womens clothing shop
+C) Womens' clothing shop
+D) Women,s clothing shop
+Answer: A) Women's clothing shop
+Explanation: Women is an irregular plural noun, so an apostrophe followed by s is used.
+
+Q210. Which is the correct contraction of you are?
+A) Youre
+B) Your
+C) You're
+D) You'are
+Answer: C) You're
+Explanation: You're is the contracted form of you are.
+
+Q211. Choose the correctly punctuated sentence.
+A) My brothers' bicycle is new. (One brother)
+B) My brother's bicycle is new. (One brother)
+C) My brothers bicycle is new. (One brother)
+D) My brother,s bicycle is new. (One brother)
+Answer: B) My brother's bicycle is new. (One brother)
+Explanation: An apostrophe followed by s shows possession by one brother.
+
+Q212. Which is the correct contraction of have not?
+A) Havent
+B) Have'nt
+C) Havent'
+D) Haven't
+Answer: D) Haven't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q213. Choose the correct possessive form for shoes belonging to several men.
+A) Men's shoes
+B) Mens shoes
+C) Mens' shoes
+D) Men,s shoes
+Answer: A) Men's shoes
+Explanation: Men is an irregular plural noun and takes an apostrophe followed by s.
+
+Q214. Which is the correct contraction of he will?
+A) Hell'
+B) He'will
+C) He'll
+D) Hell
+Answer: C) He'll
+Explanation: The apostrophe represents the omitted letters wi in will.
+
+Q215. Choose the correctly punctuated sentence.
+A) Its raining heavily.
+B) It's raining heavily.
+C) Its' raining heavily.
+D) It,s raining heavily.
+Answer: B) It's raining heavily.
+Explanation: It's is the contracted form of it is.
+
+Q216. Which is the correct contraction of does not?
+A) Doesnt
+B) Does'nt
+C) Doesnt'
+D) Doesn't
+Answer: D) Doesn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q217. Choose the correct possessive form for the nest belonging to one bird.
+A) Bird's nest
+B) Birds nest
+C) Birds' nest
+D) Bird,s nest
+Answer: A) Bird's nest
+Explanation: Bird's shows possession by one bird.
+
+Q218. Which is the correct contraction of I have?
+A) Ive
+B) I'have
+C) I've
+D) Ive'
+Answer: C) I've
+Explanation: The apostrophe represents the omitted letters ha in have.
+
+Q219. Choose the correct possessive form for a playground used by several boys.
+A) Boy's playground
+B) Boys' playground
+C) Boys playground
+D) Boys's playground
+Answer: B) Boys' playground
+Explanation: The apostrophe is placed after the final s of the plural noun boys.
+
+Q220. Which is the correct contraction of will not?
+A) Willn't
+B) Wont
+C) Wo'nt
+D) Won't
+Answer: D) Won't
+Explanation: Won't is the irregular contracted form of will not.
+
+Q221. Choose the correctly punctuated sentence.
+A) The baby's clothes are clean.
+B) The babys clothes are clean.
+C) The babys's clothes are clean.
+D) The baby,s clothes are clean.
+Answer: A) The baby's clothes are clean.
+Explanation: Baby's indicates possession by one baby.
+
+Q222. Which is the correct contraction of she will?
+A) Shell
+B) She'will
+C) She'll
+D) Shell'
+Answer: C) She'll
+Explanation: The apostrophe represents the omitted letters wi in will.
+
+Q223. Choose the correct possessive form for the tails of several horses.
+A) Horse's tails
+B) Horses' tails
+C) Horses tails
+D) Horses's tails
+Answer: B) Horses' tails
+Explanation: A regular plural noun ending in s takes an apostrophe after s.
+
+Q224. Which is the correct contraction of were not?
+A) Werent
+B) Were'nt
+C) Werent'
+D) Weren't
+Answer: D) Weren't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q225. Choose the correctly punctuated sentence.
+A) This is my mother's handbag.
+B) This is my mothers handbag.
+C) This is my mothers's handbag.
+D) This is my mother,s handbag.
+Answer: A) This is my mother's handbag.
+Explanation: Mother's indicates that the handbag belongs to the mother.
+
+Q226. Which is the correct contraction of we have?
+A) Weve
+B) We'have
+C) We've
+D) Weve'
+Answer: C) We've
+Explanation: The apostrophe represents the omitted letters ha in have.
+
+Q227. Choose the correct possessive form for a room shared by several nurses.
+A) Nurse's room
+B) Nurses' room
+C) Nurses room
+D) Nurses's room
+Answer: B) Nurses' room
+Explanation: The apostrophe follows the final s of the plural noun nurses.
+
+Q228. Which is the correct contraction of should not?
+A) Shouldnt
+B) Should'nt
+C) Shouldnt'
+D) Shouldn't
+Answer: D) Shouldn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q229. Choose the correctly punctuated sentence.
+A) The elephant's trunk is long.
+B) The elephants trunk is long.
+C) The elephants's trunk is long.
+D) The elephant,s trunk is long.
+Answer: A) The elephant's trunk is long.
+Explanation: Elephant's indicates possession by one elephant.
+
+Q230. Which is the correct contraction of they have?
+A) Theyve
+B) They'have
+C) They've
+D) Theyve'
+Answer: C) They've
+Explanation: The apostrophe represents the omitted letters ha in have.
+
+Q231. Choose the correct possessive form for a house belonging to several farmers.
+A) Farmer's house
+B) Farmers' house
+C) Farmers house
+D) Farmers's house
+Answer: B) Farmers' house
+Explanation: A plural noun ending in s takes an apostrophe after the final s.
+
+Q232. Which is the correct contraction of could not?
+A) Couldnt
+B) Could'nt
+C) Couldnt'
+D) Couldn't
+Answer: D) Couldn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q233. Choose the correctly punctuated sentence.
+A) My father's watch is expensive.
+B) My fathers watch is expensive.
+C) My fathers's watch is expensive.
+D) My father,s watch is expensive.
+Answer: A) My father's watch is expensive.
+Explanation: Father's indicates that the watch belongs to the father.
+
+Q234. Which is the correct contraction of let us?
+A) Lets
+B) Let'us
+C) Let's
+D) Lets'
+Answer: C) Let's
+Explanation: The apostrophe replaces the omitted letter u in us.
+
+Q235. Choose the correct possessive form for uniforms belonging to several players.
+A) Player's uniforms
+B) Players' uniforms
+C) Players uniforms
+D) Players's uniforms
+Answer: B) Players' uniforms
+Explanation: The apostrophe is placed after the final s of the plural noun players.
+
+Q236. Which is the correct contraction of must not?
+A) Mustnt
+B) Must'nt
+C) Mustnt'
+D) Mustn't
+Answer: D) Mustn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q237. Choose the correctly punctuated sentence.
+A) The tree's branches are strong.
+B) The trees branches are strong.
+C) The trees's branches are strong.
+D) The tree,s branches are strong.
+Answer: A) The tree's branches are strong.
+Explanation: A singular noun takes an apostrophe followed by s to show possession.
+
+Q238. Which is the correct contraction of I will?
+A) Ill
+B) I'will
+C) I'll
+D) Ill'
+Answer: C) I'll
+Explanation: The apostrophe represents the omitted letters wi in will.
+
+Q239. Choose the correct possessive form for bags belonging to several people.
+A) Peoples bags
+B) People's bags
+C) Peoples' bags
+D) People,s bags
+Answer: B) People's bags
+Explanation: People is an irregular plural noun and takes an apostrophe followed by s.
+
+Q240. Which is the correct contraction of has not?
+A) Hasnt
+B) Has'nt
+C) Hasnt'
+D) Hasn't
+Answer: D) Hasn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q241. Choose the correctly punctuated sentence.
+A) The lion's roar frightened everyone.
+B) The lions roar frightened everyone.
+C) The lions's roar frightened everyone.
+D) The lion,s roar frightened everyone.
+Answer: A) The lion's roar frightened everyone.
+Explanation: Lion's indicates that the roar belongs to one lion.
+
+Q242. Which is the correct contraction of who is?
+A) Whos
+B) Whose
+C) Who's
+D) Who,s
+Answer: C) Who's
+Explanation: Who's is the contracted form of who is or who has.
+
+Q243. Choose the correct possessive form for offices belonging to several managers.
+A) Manager's offices
+B) Managers' offices
+C) Managers offices
+D) Managers's offices
+Answer: B) Managers' offices
+Explanation: The apostrophe follows the final s of the plural noun managers.
+
+Q244. Which is the correct contraction of did not?
+A) Didnt
+B) Did'nt
+C) Didnt'
+D) Didn't
+Answer: D) Didn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q245. Choose the correctly punctuated sentence.
+A) Today's newspaper contains important news.
+B) Todays newspaper contains important news.
+C) Todays's newspaper contains important news.
+D) Today,s newspaper contains important news.
+Answer: A) Today's newspaper contains important news.
+Explanation: An apostrophe followed by s can show a relationship involving time.
+
+Q246. Which is the correct contraction of that is?
+A) Thats
+B) That'is
+C) That's
+D) Thats'
+Answer: C) That's
+Explanation: The apostrophe replaces the omitted letter i in is.
+
+Q247. Choose the correct expression for a holiday lasting two weeks.
+A) Two week's holiday
+B) Two weeks' holiday
+C) Two weeks holiday
+D) Two weeks's holiday
+Answer: B) Two weeks' holiday
+Explanation: The apostrophe follows the final s of the plural time expression weeks.
+
+Q248. Which is the correct contraction of had not?
+A) Hadnt
+B) Had'nt
+C) Hadnt'
+D) Hadn't
+Answer: D) Hadn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q249. Choose the correctly punctuated sentence.
+A) Yesterday's weather was pleasant.
+B) Yesterdays weather was pleasant.
+C) Yesterdays's weather was pleasant.
+D) Yesterday,s weather was pleasant.
+Answer: A) Yesterday's weather was pleasant.
+Explanation: Yesterday's shows a relationship between the weather and a particular day.
+
+Q250. Which is the correct contraction of there is?
+A) Theres
+B) There'is
+C) There's
+D) Theres'
+Answer: C) There's
+Explanation: The apostrophe replaces the omitted letter i in is.
+
+Q251. Choose the correct expression for work lasting one day.
+A) One days work
+B) One day's work
+C) One days' work
+D) One day,s work
+Answer: B) One day's work
+Explanation: A singular time expression takes an apostrophe followed by s.
+
+Q252. Which is the correct contraction of would not?
+A) Wouldnt
+B) Would'nt
+C) Wouldnt'
+D) Wouldn't
+Answer: D) Wouldn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q253. Choose the correct expression for a house jointly owned by Ravi and Sita.
+A) Ravi and Sita's house
+B) Ravi's and Sita's house
+C) Ravis and Sitas house
+D) Ravi's and Sita house
+Answer: A) Ravi and Sita's house
+Explanation: When two people jointly own something, the possessive ending is generally added to the last name.
+
+Q254. Which is the correct contraction of what is?
+A) Whats
+B) What'is
+C) What's
+D) Whats'
+Answer: C) What's
+Explanation: The apostrophe replaces the omitted letter i in is.
+
+Q255. Choose the correct expression for separate bicycles belonging to Rohan and Mohan.
+A) Rohan and Mohan's bicycles
+B) Rohan's and Mohan's bicycles
+C) Rohans and Mohans bicycles
+D) Rohan's and Mohan bicycles
+Answer: B) Rohan's and Mohan's bicycles
+Explanation: When two people own separate things, both names take the possessive ending.
+
+Q256. Which is the correct contraction of need not?
+A) Neednt
+B) Need'nt
+C) Neednt'
+D) Needn't
+Answer: D) Needn't
+Explanation: The apostrophe replaces the omitted letter o in not.
+
+Q257. Which sentence correctly uses a possessive pronoun?
+A) This book is yours.
+B) This book is your's.
+C) This book is yours'.
+D) This book is you'rs.
+Answer: A) This book is yours.
+Explanation: Possessive pronouns such as yours, hers, ours and theirs do not take apostrophes.
+
+Q258. Choose the correctly punctuated sentence.
+A) I bought three apple's.
+B) I bought three apples'.
+C) I bought three apples.
+D) I bought three apple,s.
+Answer: C) I bought three apples.
+Explanation: An apostrophe is not used to form the ordinary plural of a noun.
+
+Q259. Which sentence correctly uses an apostrophe in a contraction?
+A) Your my best friend.
+B) You're my best friend.
+C) Yours my best friend.
+D) Youre' my best friend.
+Answer: B) You're my best friend.
+Explanation: You're means you are, whereas your indicates possession.
+
+Q260. Which statement about the apostrophe is correct?
+A) It is used after every plural noun.
+B) It always marks the end of a sentence.
+C) It separates items in a list.
+D) It indicates possession or omitted letters.
+Answer: D) It indicates possession or omitted letters.
+Explanation: Apostrophes are mainly used in possessive forms and contractions.
+
+
+TOPIC 6: QUOTATION MARKS
+(First 40 of 60 MCQs)
+
+Q261. Which punctuation marks are used to enclose the exact words spoken by a person?
+A) Quotation marks
+B) Question marks
+C) Apostrophes
+D) Semicolons
+Answer: A) Quotation marks
+Explanation: Quotation marks enclose the exact words spoken by someone in direct speech.
+
+Q262. Choose the correctly punctuated sentence.
+A) Ravi said, I am happy.
+B) Ravi said "I am happy.
+C) Ravi said, "I am happy."
+D) Ravi said, I am happy."
+Answer: C) Ravi said, "I am happy."
+Explanation: The exact words of the speaker are enclosed within quotation marks.
+
+Q263. Quotation marks are also known as:
+A) Full stops
+B) Inverted commas
+C) Hyphens
+D) Colons
+Answer: B) Inverted commas
+Explanation: Quotation marks are commonly called inverted commas in British English grammar.
+
+Q264. Choose the correctly punctuated direct speech.
+A) She said, "I am tired.
+B) She said, I am tired."
+C) She said I am tired.
+D) She said, "I am tired."
+Answer: D) She said, "I am tired."
+Explanation: Both opening and closing quotation marks are required in direct speech.
+
+Q265. Choose the correct punctuation.
+A) He asked, "Where are you going?"
+B) He asked, "Where are you going."
+C) He asked, Where are you going?
+D) He asked, "Where are you going"?
+Answer: A) He asked, "Where are you going?"
+Explanation: The question mark belongs to the quoted question and is placed inside the quotation marks.
+
+Q266. Which sentence correctly uses quotation marks?
+A) Mother said, "Please sit down.
+B) Mother said, Please sit down."
+C) Mother said, "Please sit down."
+D) Mother said Please sit down.
+Answer: C) Mother said, "Please sit down."
+Explanation: The exact instruction spoken by the mother is enclosed within quotation marks.
+
+Q267. Choose the correctly punctuated sentence.
+A) The boy shouted, "Help"!
+B) The boy shouted, "Help!"
+C) The boy shouted, Help!
+D) The boy shouted, "Help.
+Answer: B) The boy shouted, "Help!"
+Explanation: The exclamation mark is placed inside the quotation marks because it belongs to the quoted words.
+
+Q268. Which sentence does not normally require quotation marks?
+A) He said, I am ready.
+B) She asked, Are you coming?
+C) Ravi shouted, Hurrah!
+D) He said that he was ready.
+Answer: D) He said that he was ready.
+Explanation: Indirect speech reports the meaning rather than the exact words, so quotation marks are unnecessary.
+
+Q269. Choose the correctly punctuated direct speech.
+A) "I love reading," said Anita.
+B) "I love reading" said Anita.
+C) I love reading," said Anita.
+D) "I love reading, said Anita.
+Answer: A) "I love reading," said Anita.
+Explanation: A comma is placed before the closing quotation mark when a reporting clause follows the spoken statement.
+
+Q270. Choose the correct punctuation.
+A) The teacher said, "work hard."
+B) The teacher said Work hard.
+C) The teacher said, "Work hard."
+D) The teacher said, "Work hard.
+Answer: C) The teacher said, "Work hard."
+Explanation: A complete quoted sentence begins with a capital letter and is enclosed within quotation marks.
+
+Q271. Which sentence correctly uses quotation marks with a direct question?
+A) "What is your name," asked the teacher.
+B) "What is your name?" asked the teacher.
+C) "What is your name"? asked the teacher.
+D) What is your name? asked the teacher.
+Answer: B) "What is your name?" asked the teacher.
+Explanation: The question mark is placed inside the quotation marks before the reporting clause.
+
+Q272. Choose the correctly punctuated sentence.
+A) Father said, "Honesty is the best policy.
+B) Father said, Honesty is the best policy."
+C) Father said Honesty is the best policy.
+D) Father said, "Honesty is the best policy."
+Answer: D) Father said, "Honesty is the best policy."
+Explanation: The exact words spoken by the father must be enclosed within quotation marks.
+
+Q273. Choose the correct punctuation.
+A) "What a lovely day!" exclaimed Riya.
+B) "What a lovely day"! exclaimed Riya.
+C) What a lovely day! exclaimed Riya.
+D) "What a lovely day," exclaimed Riya.
+Answer: A) "What a lovely day!" exclaimed Riya.
+Explanation: The exclamation mark belongs to the quoted exclamation and appears inside the quotation marks.
+
+Q274. Which sentence correctly uses quotation marks?
+A) He said, "I will return tomorrow.
+B) He said, I will return tomorrow."
+C) He said, "I will return tomorrow."
+D) He said I will return tomorrow.
+Answer: C) He said, "I will return tomorrow."
+Explanation: Opening and closing quotation marks enclose the complete direct speech.
+
+Q275. Choose the correctly punctuated sentence.
+A) She asked, "Can you help me".
+B) She asked, "Can you help me?"
+C) She asked, Can you help me?
+D) She asked, "Can you help me"?
+Answer: B) She asked, "Can you help me?"
+Explanation: The question mark must appear inside the quotation marks because the quoted sentence is a question.
+
+Q276. Which punctuation mark commonly introduces direct speech after a reporting clause such as he said?
+A) Apostrophe
+B) Question mark
+C) Hyphen
+D) Comma
+Answer: D) Comma
+Explanation: A comma commonly separates a reporting clause from the quoted words that follow it.
+
+Q277. Choose the correctly punctuated sentence.
+A) "We are ready," said the students.
+B) "We are ready" said the students.
+C) We are ready," said the students.
+D) "We are ready, said the students.
+Answer: A) "We are ready," said the students.
+Explanation: A comma separates the quoted statement from the following reporting clause.
+
+Q278. Choose the correct punctuation.
+A) The captain shouted, "Run"!
+B) The captain shouted, Run!
+C) The captain shouted, "Run!"
+D) The captain shouted, "Run.
+Answer: C) The captain shouted, "Run!"
+Explanation: The exclamation mark is placed inside the quotation marks to express the urgency of the command.
+
+Q279. Which sentence correctly uses quotation marks?
+A) "I cannot attend the meeting." said Neha.
+B) "I cannot attend the meeting," said Neha.
+C) I cannot attend the meeting," said Neha.
+D) "I cannot attend the meeting, said Neha.
+Answer: B) "I cannot attend the meeting," said Neha.
+Explanation: A comma replaces the full stop of a quoted statement when a reporting clause follows it.
+
+Q280. Choose the correctly punctuated direct speech.
+A) The doctor said, Take this medicine regularly.
+B) The doctor said, "Take this medicine regularly.
+C) The doctor said, Take this medicine regularly."
+D) The doctor said, "Take this medicine regularly."
+Answer: D) The doctor said, "Take this medicine regularly."
+Explanation: The doctor's exact instruction is enclosed within quotation marks.
+
+Q281. Choose the correct punctuation.
+A) "When will you arrive?" asked my brother.
+B) "When will you arrive," asked my brother.
+C) "When will you arrive"? asked my brother.
+D) When will you arrive? asked my brother.
+Answer: A) "When will you arrive?" asked my brother.
+Explanation: A direct question within quotation marks retains its question mark.
+
+Q282. Which sentence correctly uses quotation marks?
+A) She replied, "yes, I understand."
+B) She replied Yes, I understand.
+C) She replied, "Yes, I understand."
+D) She replied, "Yes, I understand.
+Answer: C) She replied, "Yes, I understand."
+Explanation: The quoted sentence begins with a capital letter and ends inside the quotation marks.
+
+Q283. Choose the correctly punctuated sentence.
+A) "Congratulations"! said my friend.
+B) "Congratulations!" said my friend.
+C) Congratulations! said my friend.
+D) "Congratulations, said my friend.
+Answer: B) "Congratulations!" said my friend.
+Explanation: The exclamation mark belongs to the quoted expression of celebration.
+
+Q284. Which sentence correctly represents indirect speech?
+A) He said, "That he was ill."
+B) He said that "he was ill."
+C) He said, that he was ill.
+D) He said that he was ill.
+Answer: D) He said that he was ill.
+Explanation: Indirect speech does not normally require quotation marks or a comma before that.
+
+Q285. Choose the correctly punctuated sentence.
+A) "Please wait here," said the receptionist.
+B) "Please wait here" said the receptionist.
+C) Please wait here," said the receptionist.
+D) "Please wait here, said the receptionist.
+Answer: A) "Please wait here," said the receptionist.
+Explanation: A comma is placed inside the closing quotation mark before the reporting clause.
+
+Q286. Choose the correct punctuation.
+A) Rohan asked, "How old are you".
+B) Rohan asked, How old are you?
+C) Rohan asked, "How old are you?"
+D) Rohan asked, "How old are you"?
+Answer: C) Rohan asked, "How old are you?"
+Explanation: The question mark appears inside the quotation marks because Rohan's words form a direct question.
+
+Q287. Which sentence correctly uses quotation marks?
+A) The girl exclaimed, "What a surprise"!
+B) The girl exclaimed, "What a surprise!"
+C) The girl exclaimed, What a surprise!
+D) The girl exclaimed, "What a surprise.
+Answer: B) The girl exclaimed, "What a surprise!"
+Explanation: The quoted exclamation ends with an exclamation mark inside the quotation marks.
+
+Q288. Choose the correctly punctuated sentence.
+A) The principal said, "Discipline is important.
+B) The principal said Discipline is important.
+C) The principal said, Discipline is important."
+D) The principal said, "Discipline is important."
+Answer: D) The principal said, "Discipline is important."
+Explanation: Quotation marks enclose the principal's exact words.
+
+Q289. Choose the correct punctuation for interrupted direct speech.
+A) "I think," said Ravi, "we should leave now."
+B) "I think" said Ravi "we should leave now."
+C) "I think," said Ravi "We should leave now."
+D) I think, said Ravi, "we should leave now."
+Answer: A) "I think," said Ravi, "we should leave now."
+Explanation: When a reporting clause interrupts one sentence, commas separate the quoted parts from the reporting clause.
+
+Q290. Which sentence correctly uses quotation marks?
+A) "Are you feeling better," asked the nurse.
+B) "Are you feeling better"? asked the nurse.
+C) "Are you feeling better?" asked the nurse.
+D) Are you feeling better? asked the nurse.
+Answer: C) "Are you feeling better?" asked the nurse.
+Explanation: The quoted question retains its question mark inside the quotation marks.
+
+Q291. Choose the correctly punctuated sentence.
+A) She said, "my brother is a teacher."
+B) She said, "My brother is a teacher."
+C) She said My brother is a teacher.
+D) She said, "My brother is a teacher.
+Answer: B) She said, "My brother is a teacher."
+Explanation: A complete sentence in direct speech begins with a capital letter.
+
+Q292. Which sentence correctly uses nested quotation marks?
+A) He said, "I heard her shout, "Stop!""
+B) He said, I heard her shout, 'Stop!'
+C) He said, "I heard her shout, 'Stop!"
+D) He said, "I heard her shout, 'Stop!'"
+Answer: D) He said, "I heard her shout, 'Stop!'"
+Explanation: Single quotation marks can enclose a quotation within double quotation marks.
+
+Q293. Choose the correctly punctuated sentence.
+A) "I have finished my homework," said Aman.
+B) "I have finished my homework." said Aman.
+C) I have finished my homework," said Aman.
+D) "I have finished my homework, said Aman.
+Answer: A) "I have finished my homework," said Aman.
+Explanation: A comma is used before the closing quotation mark when the reporting clause follows the statement.
+
+Q294. Choose the correct punctuation.
+A) The shopkeeper asked, "What do you want".
+B) The shopkeeper asked, What do you want?
+C) The shopkeeper asked, "What do you want?"
+D) The shopkeeper asked, "What do you want"?
+Answer: C) The shopkeeper asked, "What do you want?"
+Explanation: A question mark is placed inside the quotation marks when the quoted words form a question.
+
+Q295. Which sentence correctly uses quotation marks to identify a word being discussed?
+A) The word honesty" means truthfulness.
+B) The word "honesty" means truthfulness.
+C) The word "honesty means truthfulness.
+D) The word honesty means "truthfulness.
+Answer: B) The word "honesty" means truthfulness.
+Explanation: Quotation marks can identify a particular word being discussed.
+
+Q296. Choose the correctly punctuated direct speech.
+A) He whispered, "Do not make any noise.
+B) He whispered, Do not make any noise."
+C) He whispered Do not make any noise.
+D) He whispered, "Do not make any noise."
+Answer: D) He whispered, "Do not make any noise."
+Explanation: The exact words spoken by the person are enclosed within quotation marks.
+
+Q297. Choose the correct punctuation for a question about a quoted statement.
+A) Did she really say, "I am leaving"?
+B) Did she really say, "I am leaving?"
+C) Did she really say, I am leaving?
+D) Did she really say, "I am leaving".
+Answer: A) Did she really say, "I am leaving"?
+Explanation: The question mark belongs to the entire sentence rather than the quoted statement, so it appears outside the quotation marks.
+
+Q298. Which sentence correctly uses quotation marks?
+A) "How beautiful the garden is"! exclaimed Sita.
+B) How beautiful the garden is! exclaimed Sita.
+C) "How beautiful the garden is!" exclaimed Sita.
+D) "How beautiful the garden is," exclaimed Sita.
+Answer: C) "How beautiful the garden is!" exclaimed Sita.
+Explanation: The exclamation mark belongs to the quoted exclamation and appears inside the quotation marks.
+
+Q299. Choose the correctly punctuated sentence.
+A) The teacher said, "open your books."
+B) The teacher said, "Open your books."
+C) The teacher said Open your books.
+D) The teacher said, "Open your books.
+Answer: B) The teacher said, "Open your books."
+Explanation: Direct speech begins with a capital letter and is enclosed within quotation marks.
+
+Q300. Which statement about quotation marks is correct?
+A) They are used only after questions.
+B) They indicate possession.
+C) They separate every word in a sentence.
+D) They enclose direct speech and exact quotations.
+Answer: D) They enclose direct speech and exact quotations.
+Explanation: Quotation marks identify the exact words spoken or quoted from another source.
+
+
+END OF SET 3
+
+Total MCQs Completed: 300/500
+Remaining MCQs: 200
+
+NEXT SET: QUESTIONS 301–400
+
+Quotation Marks: 20 MCQs
+Colon and Semicolon: 50 MCQs
+Capitalization: 30 MCQs 
