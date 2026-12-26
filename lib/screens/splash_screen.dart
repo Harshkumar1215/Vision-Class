@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:math' as math;
 
 import 'package:material_ui/material_ui.dart';
@@ -22,6 +23,8 @@ class SplashScreen extends StatefulWidget {
 
 class _SplashScreenState extends State<SplashScreen>
     with SingleTickerProviderStateMixin {
+  static const _staticBrandingDuration = Duration(milliseconds: 1200);
+
   late final _animation = AnimationController(
     vsync: this,
     duration: const Duration(milliseconds: 2800),
@@ -38,36 +41,60 @@ class _SplashScreenState extends State<SplashScreen>
   @override
   void initState() {
     super.initState();
-    _openHome();
+    _startupLog('Flutter splash mounted');
+    final session = _initializeOfflineSession();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      _startupLog('Flutter splash first frame rendered');
+      unawaited(_openHome(session));
+    });
   }
 
-  Future<void> _openHome() async {
-    await _initializeOfflineSession();
+  Future<void> _openHome(Future<void> session) async {
+    await session;
     if (!mounted) return;
     final reduceMotion =
         MediaQuery.disableAnimationsOf(context) ||
         VisionThemeController.instance.reducedMotion.value;
-    if (!reduceMotion) {
+    _startupLog('Reduced Motion: $reduceMotion');
+    if (reduceMotion) {
+      _animation.value = 1;
+      _startupLog('Static branding shown');
+      await Future<void>.delayed(_staticBrandingDuration);
+    } else {
+      _startupLog('Starting 2800 ms branding animation');
       try {
         await _animation.forward().orCancel;
       } on TickerCanceled {
         return;
       }
-      if (!mounted) return;
+      _startupLog('Branding animation completed');
     }
+    if (!mounted) return;
 
+    _startupLog('Opening Home after branding');
     Navigator.of(context).pushAndRemoveUntil<void>(
       PageRouteBuilder<void>(
         settings: const RouteSettings(name: '/home'),
         transitionDuration: reduceMotion
             ? Duration.zero
             : const Duration(milliseconds: 600),
-        pageBuilder: (_, _, _) => widget.nextScreen,
+        pageBuilder: (_, _, _) {
+          _startupLog('Home route built');
+          return widget.nextScreen;
+        },
         transitionsBuilder: (_, animation, _, child) =>
             FadeTransition(opacity: animation, child: child),
       ),
       (_) => false,
     );
+  }
+
+  void _startupLog(String message) {
+    assert(() {
+      debugPrint('[VisionStartup] $message');
+      return true;
+    }());
   }
 
   Future<void> _initializeOfflineSession() async {
