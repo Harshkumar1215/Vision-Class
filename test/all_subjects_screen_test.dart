@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:vision_class/data/class_10/english/english_literature_question_bank.dart';
 import 'package:vision_class/data/class_10/sanskrit/sanskrit_question_bank.dart';
 import 'package:vision_class/design_system/practice_sets_gui.dart';
 import 'package:vision_class/data/class_10/english_grammar/english_grammar_question_bank.dart';
@@ -44,7 +45,22 @@ void main() {
     expect(find.text('पाठस्य प्रमुखः विषयः कः?'), findsOneWidget);
   });
 
-  testWidgets('English subject opens literature chapters', (tester) async {
+  test('English literature banks contain 2,000 valid questions', () {
+    expect(class10EnglishLiteratureQuestions, hasLength(20));
+    final ids = <String>{};
+    for (final questions in class10EnglishLiteratureQuestions.values) {
+      expect(questions, hasLength(100));
+      expect(questions.map((question) => question.question).toSet(), hasLength(100));
+      for (final question in questions) {
+        expect(ids.add(question.id), isTrue);
+        expect(question.options.toSet(), hasLength(4));
+        expect(question.correctIndex, inInclusiveRange(0, 3));
+      }
+    }
+    expect(ids, hasLength(2000));
+  });
+
+  testWidgets('English subject opens a chapter and its practice set', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
     );
@@ -59,7 +75,16 @@ void main() {
     await tester.scrollUntilVisible(find.text('God Made the Country'), 250);
     expect(find.text('God Made the Country'), findsOneWidget);
     await tester.scrollUntilVisible(find.text('The Last Leaf'), 250);
-    expect(find.text('The Last Leaf'), findsOneWidget);
+    await tester.tap(find.text('The Last Leaf'));
+    await tester.pumpAndSettle();
+    final sets = tester.widget<PracticeSetsGUI>(find.byType(PracticeSetsGUI));
+    expect(sets.questionCounts, [20, 20, 20, 20, 20]);
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(20));
+    expect(quiz.questions.first.id, 'BSEB-10-ENG-LIT-20-001');
+    expect(quiz.questions.every((question) => question.explanation.isEmpty), isTrue);
   });
 
   testWidgets('English Grammar opens a chapter and its first practice set', (
