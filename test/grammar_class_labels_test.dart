@@ -33,12 +33,13 @@ void main() {
 
     expect(find.text('Study Topics'), findsNothing);
     expect(find.text('Set 1'), findsNothing);
-    final samasChapter = find.widgetWithText(OutlinedButton, 'समास');
+    final samasChapter = find.text('समास');
     await tester.tap(samasChapter);
     await tester.pumpAndSettle();
     expect(find.text('Set 6', skipOffstage: false), findsNothing);
-    final lastSet = find.text('Set 5').hitTestable();
-    expect(lastSet, findsOneWidget);
+    expect(find.text('Practice Sets'), findsOneWidget);
+    final lastSet = find.text('Set 5');
+    await tester.ensureVisible(lastSet);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
 

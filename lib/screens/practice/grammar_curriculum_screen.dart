@@ -1,7 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
+import '../../design_system/practice_sets_gui.dart';
+import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_components.dart';
+import '../../design_system/vision_spacing.dart';
 import 'mcq_practice_page.dart';
 
 enum GrammarCurriculum {
@@ -146,64 +149,107 @@ class GrammarCurriculumScreen extends StatelessWidget {
     const setSize = 100;
     return [
       const VisionSectionTitle('Chapter Practice'),
-      for (final (title, questions) in class10SanskritGrammarChapters)
+      const SizedBox(height: VisionSpacing.item),
+      for (final (index, (title, questions)) in
+          class10SanskritGrammarChapters.indexed)
         if (questions.isNotEmpty)
           Padding(
-            padding: const EdgeInsets.only(bottom: 8),
-            child: OutlinedButton(
-              onPressed: () => Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (context) => Scaffold(
-                    appBar: AppBar(title: Text(title)),
-                    body: VisionScreenBody(
-                      children: [
-                        for (
-                          var start = 0;
-                          start < questions.length;
-                          start += setSize
-                        )
-                          ListTile(
-                            title: Text('Set ${start ~/ setSize + 1}'),
-                            trailing: const Icon(Icons.chevron_right),
-                            onTap: () {
-                              final set = [
-                                for (final question
-                                    in questions.skip(start).take(setSize))
-                                  MCQQuestion(
-                                    id: question.id,
-                                    question: question.question,
-                                    options: question.options,
-                                    correctIndex: question.correctIndex,
-                                    explanation: question.explanation,
-                                  ),
-                              ];
-                              Navigator.of(context).push<void>(
-                                MaterialPageRoute(
-                                  builder: (_) => MCQPracticePage(
-                                    subject: curriculum.title,
-                                    chapter: title,
-                                    classNumber: selectedClass,
-                                    setNumber: start ~/ setSize + 1,
-                                    questions: set,
-                                    showClassLabel: false,
-                                  ),
-                                ),
-                              );
-                            },
+            padding: const EdgeInsets.only(bottom: VisionSpacing.item),
+            child: VisionCard(
+              onTap: () {
+                final sets = [
+                  for (var start = 0; start < questions.length; start += setSize)
+                    questions.skip(start).take(setSize).toList(),
+                ];
+                Navigator.of(context).push<void>(
+                  MaterialPageRoute(
+                    builder: (context) => Scaffold(
+                      appBar: AppBar(title: Text(title)),
+                      body: VisionScreenBody(
+                        children: [
+                          VisionPremiumBanner(
+                            title: title,
+                            description: 'व्याकरण · ${questions.length} MCQs',
+                            icon: Icons.assignment_outlined,
                           ),
+                          const SizedBox(height: VisionSpacing.section),
+                          const VisionSectionTitle('Practice Sets'),
+                          const SizedBox(height: VisionSpacing.item),
+                          PracticeSetsGUI(
+                            questionCounts: [for (final set in sets) set.length],
+                            classNumber: selectedClass,
+                            subject: curriculum.title,
+                            chapter: title,
+                            onSetTap: (setNumber) => Navigator.of(context).push<void>(
+                              MaterialPageRoute(
+                                builder: (_) => MCQPracticePage(
+                                  subject: curriculum.title,
+                                  chapter: title,
+                                  classNumber: selectedClass,
+                                  setNumber: setNumber,
+                                  showClassLabel: false,
+                                  questions: [
+                                    for (final question in sets[setNumber - 1])
+                                      MCQQuestion(
+                                        id: question.id,
+                                        question: question.question,
+                                        options: question.options,
+                                        correctIndex: question.correctIndex,
+                                        explanation: question.explanation,
+                                      ),
+                                  ],
+                                ),
+                              ),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                );
+              },
+              child: Row(
+                children: [
+                  Container(
+                    width: 44,
+                    height: 44,
+                    decoration: BoxDecoration(
+                      color: VisionColors.crimsonRed.withValues(alpha: 0.12),
+                      borderRadius: BorderRadius.circular(12),
+                    ),
+                    alignment: Alignment.center,
+                    child: Text(
+                      '${index + 1}',
+                      style: const TextStyle(
+                        color: VisionColors.crimsonRed,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(width: VisionSpacing.item),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          title,
+                          style: Theme.of(context).textTheme.titleMedium
+                              ?.copyWith(fontWeight: FontWeight.bold),
+                        ),
+                        const SizedBox(height: 2),
+                        Text(
+                          'व्याकरण · ${questions.length} MCQs · ${(questions.length + setSize - 1) ~/ setSize} Sets',
+                          style: Theme.of(context).textTheme.bodySmall
+                              ?.copyWith(color: VisionColors.secondaryText),
+                        ),
                       ],
                     ),
                   ),
-                ),
-              ),
-              child: ListTile(
-                title: Text(title),
-                subtitle: Text('${questions.length} MCQs'),
-                trailing: const Icon(Icons.chevron_right),
+                  const Icon(Icons.chevron_right),
+                ],
               ),
             ),
           ),
-      const SizedBox(height: 16),
     ];
   }
 }
