@@ -4912,34 +4912,4 @@ D) He does not know how to speaking English fluent.
 Answer: C) He does not know how to speak English fluently.
 Explanation: "Does not" requires the base verb "know". The infinitive is "to speak", and "fluently" is the correct adverb.
 
-
-END OF SET 5
-
-CHAPTER 13: SENTENCE CORRECTION
-FINAL QUESTION BANK DISTRIBUTION
-
-1. Tense Errors: 70/70
-2. Subject-Verb Agreement Errors: 60/60
-3. Article Errors: 60/60
-4. Preposition Errors: 60/60
-5. Pronoun Errors: 50/50
-6. Adjective and Adverb Errors: 50/50
-7. Conjunction Errors: 40/40
-8. Word Order Errors: 40/40
-9. Incorrect Word Usage: 40/40
-10. Mixed Error Detection: 30/30
-
-TOTAL MCQs COMPLETED: 500/500
-REMAINING MCQs: 0
-PROGRESS: 100%
-
-CHAPTER 13: SUCCESSFULLY COMPLETED
-
-All questions include:
-- Four multiple-choice options
-- Correct answer
-- Simple English explanation
-- Topic-wise classification
-- Continuous question numbering
-
-These are original practice MCQs prepared at Bihar Board Class 10 English Grammar level, not official previous-year board questions.
+ 
