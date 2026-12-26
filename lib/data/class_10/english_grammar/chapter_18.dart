@@ -1625,3 +1625,834 @@ Explanation: The future perfect tense expresses an action completed before anoth
 
 
  
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 18: Hindi to English Translation
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 4: NEGATIVE SENTENCES
+(50 MCQs)
+
+Q201. Translate into English: मैं झूठ नहीं बोलता हूँ।
+A) I did not tell a lie.
+B) I do not tell lies.
+C) I will not tell lies.
+D) I am not telling a lie.
+Answer: B) I do not tell lies.
+Explanation: Do not + base verb forms a negative sentence in the simple present tense.
+
+Q202. Translate into English: वह स्कूल नहीं जाती है।
+A) She did not go to school.
+B) She will not go to school.
+C) She is not going to school.
+D) She does not go to school.
+Answer: D) She does not go to school.
+Explanation: Does not is used with a third-person singular subject.
+
+Q203. Translate into English: बच्चे मैदान में नहीं खेल रहे हैं।
+A) The children are not playing in the field.
+B) The children do not play in the field.
+C) The children did not play in the field.
+D) The children will not play in the field.
+Answer: A) The children are not playing in the field.
+Explanation: Are not + verb-ing forms a negative present continuous sentence.
+
+Q204. Translate into English: मैंने अभी तक अपना काम पूरा नहीं किया है।
+A) I did not complete my work yesterday.
+B) I do not complete my work.
+C) I have not completed my work yet.
+D) I will not complete my work.
+Answer: C) I have not completed my work yet.
+Explanation: Have not + past participle expresses a negative action in the present perfect tense.
+
+Q205. Translate into English: वह कल बाजार नहीं गया था।
+A) He does not go to the market.
+B) He did not go to the market yesterday.
+C) He will not go to the market tomorrow.
+D) He is not going to the market.
+Answer: B) He did not go to the market yesterday.
+Explanation: Did not + base verb forms a negative sentence in the simple past tense.
+
+Q206. Translate into English: हम कल क्रिकेट नहीं खेलेंगे।
+A) We will not play cricket tomorrow.
+B) We did not play cricket yesterday.
+C) We do not play cricket.
+D) We are not playing cricket now.
+Answer: A) We will not play cricket tomorrow.
+Explanation: Will not + base verb expresses a negative future action.
+
+Q207. Translate into English: वह खाना नहीं बना रही थी।
+A) She does not cook food.
+B) She is not cooking food.
+C) She will not cook food.
+D) She was not cooking food.
+Answer: D) She was not cooking food.
+Explanation: Was not + verb-ing forms a negative past continuous sentence.
+
+Q208. Translate into English: मुझे कॉफी पसंद नहीं है।
+A) I did not like coffee.
+B) I will not like coffee.
+C) I do not like coffee.
+D) I am not drinking coffee.
+Answer: C) I do not like coffee.
+Explanation: Do not like expresses a negative preference in the present.
+
+Q209. Translate into English: उसने अभी तक पत्र नहीं लिखा है।
+A) He has not written the letter yet.
+B) He did not write the letter yesterday.
+C) He does not write letters.
+D) He will not write the letter.
+Answer: A) He has not written the letter yet.
+Explanation: Has not written is the negative present perfect form of write.
+
+Q210. Translate into English: आज मौसम अच्छा नहीं है।
+A) The weather was not good yesterday.
+B) The weather will not be good tomorrow.
+C) The weather has not improved.
+D) The weather is not good today.
+Answer: D) The weather is not good today.
+Explanation: Not is placed after is to make the sentence negative.
+
+Q211. Translate into English: मेरे पास पैसे नहीं हैं।
+A) I did not have any money.
+B) I do not have any money.
+C) I will not have any money.
+D) I had some money.
+Answer: B) I do not have any money.
+Explanation: Do not have expresses a lack of possession in the present.
+
+Q212. Translate into English: वह मेरी बात नहीं सुन रहा है।
+A) He did not listen to me.
+B) He does not listen to me.
+C) He is not listening to me.
+D) He will not listen to me.
+Answer: C) He is not listening to me.
+Explanation: Is not listening expresses a negative action in progress.
+
+Q213. Translate into English: मैंने उसे पहले कभी नहीं देखा है।
+A) I have never seen him before.
+B) I did not see him yesterday.
+C) I do not see him every day.
+D) I will never see him again.
+Answer: A) I have never seen him before.
+Explanation: Never is used with the present perfect tense to express a lack of previous experience.
+
+Q214. Translate into English: वे कल बैठक में उपस्थित नहीं थे।
+A) They are not present at the meeting.
+B) They will not be present at the meeting.
+C) They have not attended the meeting.
+D) They were not present at the meeting yesterday.
+Answer: D) They were not present at the meeting yesterday.
+Explanation: Were not expresses a negative past state with a plural subject.
+
+Q215. Translate into English: वह अगले सप्ताह पटना नहीं जाएगी।
+A) She did not go to Patna last week.
+B) She will not go to Patna next week.
+C) She does not go to Patna.
+D) She has not gone to Patna.
+Answer: B) She will not go to Patna next week.
+Explanation: Will not go expresses a negative future action.
+
+Q216. Translate into English: राम अंग्रेजी नहीं समझता है।
+A) Ram did not understand English.
+B) Ram will not understand English.
+C) Ram does not understand English.
+D) Ram is not speaking English.
+Answer: C) Ram does not understand English.
+Explanation: Does not + base verb is used with a singular third-person subject.
+
+Q217. Translate into English: मैं उस समय नहीं सो रहा था।
+A) I was not sleeping at that time.
+B) I am not sleeping now.
+C) I do not sleep at that time.
+D) I will not sleep at that time.
+Answer: A) I was not sleeping at that time.
+Explanation: Was not sleeping expresses a negative past continuous action.
+
+Q218. Translate into English: उसने परीक्षा पास नहीं की।
+A) He does not pass the examination.
+B) He will not pass the examination.
+C) He is not taking the examination.
+D) He did not pass the examination.
+Answer: D) He did not pass the examination.
+Explanation: The base form pass follows did not in the simple past tense.
+
+Q219. Translate into English: हम अभी तैयार नहीं हैं।
+A) We were not ready yesterday.
+B) We are not ready yet.
+C) We will not be ready tomorrow.
+D) We have never been ready.
+Answer: B) We are not ready yet.
+Explanation: Are not expresses a negative present state.
+
+Q220. Translate into English: वह कभी देर से नहीं आती है।
+A) She did not come late yesterday.
+B) She will not come late tomorrow.
+C) She never comes late.
+D) She is not coming now.
+Answer: C) She never comes late.
+Explanation: Never expresses a negative habit in the simple present tense.
+
+Q221. Translate into English: मैंने नाश्ता नहीं किया है।
+A) I have not had breakfast.
+B) I did not have breakfast yesterday.
+C) I do not eat breakfast.
+D) I will not have breakfast tomorrow.
+Answer: A) I have not had breakfast.
+Explanation: Have not had expresses a negative completed action connected to the present.
+
+Q222. Translate into English: वे हमारी सहायता नहीं करेंगे।
+A) They did not help us.
+B) They do not help us.
+C) They are not helping us.
+D) They will not help us.
+Answer: D) They will not help us.
+Explanation: Will not help expresses a negative future action.
+
+Q223. Translate into English: वह एक अच्छा खिलाड़ी नहीं है।
+A) He was not a good player.
+B) He is not a good player.
+C) He will not be a good player.
+D) He does not play today.
+Answer: B) He is not a good player.
+Explanation: Is not expresses a negative present state.
+
+Q224. Translate into English: छात्र ध्यान से नहीं सुन रहे थे।
+A) The students do not listen carefully.
+B) The students are not listening carefully.
+C) The students were not listening carefully.
+D) The students will not listen carefully.
+Answer: C) The students were not listening carefully.
+Explanation: Were not + verb-ing forms the negative past continuous tense.
+
+Q225. Translate into English: मेरे पहुँचने से पहले उसने काम पूरा नहीं किया था।
+A) He had not completed the work before I arrived.
+B) He has not completed the work yet.
+C) He does not complete the work.
+D) He will not complete the work before I arrive.
+Answer: A) He had not completed the work before I arrived.
+Explanation: Had not + past participle forms the negative past perfect tense.
+
+Q226. Translate into English: मुझे इस प्रश्न का उत्तर नहीं पता है।
+A) I did not know the answer to this question.
+B) I will not answer this question.
+C) I have not answered this question.
+D) I do not know the answer to this question.
+Answer: D) I do not know the answer to this question.
+Explanation: Do not know expresses a lack of knowledge in the present.
+
+Q227. Translate into English: वह आज काम नहीं कर रही है।
+A) She did not work yesterday.
+B) She is not working today.
+C) She does not work at all.
+D) She will not work tomorrow.
+Answer: B) She is not working today.
+Explanation: Is not working expresses a negative present continuous action.
+
+Q228. Translate into English: हमने यह फिल्म नहीं देखी है।
+A) We did not watch this film yesterday.
+B) We do not watch films.
+C) We have not watched this film.
+D) We will not watch this film.
+Answer: C) We have not watched this film.
+Explanation: Have not watched is the negative present perfect form.
+
+Q229. Translate into English: वह कल घर पर नहीं था।
+A) He was not at home yesterday.
+B) He is not at home today.
+C) He will not be at home tomorrow.
+D) He has not reached home.
+Answer: A) He was not at home yesterday.
+Explanation: Was not describes a negative state in the past.
+
+Q230. Translate into English: मैं तुम्हारा समय बर्बाद नहीं करूँगा।
+A) I did not waste your time.
+B) I do not waste your time.
+C) I am not wasting your time.
+D) I will not waste your time.
+Answer: D) I will not waste your time.
+Explanation: Will not expresses a negative future intention.
+
+Q231. Translate into English: वह मांस नहीं खाता है।
+A) He did not eat meat yesterday.
+B) He does not eat meat.
+C) He is not eating meat now.
+D) He will not eat meat tomorrow.
+Answer: B) He does not eat meat.
+Explanation: Does not eat expresses a negative food habit.
+
+Q232. Translate into English: वे इस समय यात्रा नहीं कर रहे हैं।
+A) They did not travel yesterday.
+B) They do not travel regularly.
+C) They are not travelling at the moment.
+D) They will not travel tomorrow.
+Answer: C) They are not travelling at the moment.
+Explanation: Are not travelling expresses a negative ongoing action.
+
+Q233. Translate into English: उसने मेरी पुस्तक वापस नहीं की है।
+A) He has not returned my book.
+B) He did not return my book yesterday.
+C) He does not return my books.
+D) He will not return my book.
+Answer: A) He has not returned my book.
+Explanation: Has not returned expresses an action that has not been completed.
+
+Q234. Translate into English: मैंने कल उसे फोन नहीं किया।
+A) I do not call him.
+B) I am not calling him.
+C) I will not call him tomorrow.
+D) I did not call him yesterday.
+Answer: D) I did not call him yesterday.
+Explanation: Did not call expresses a negative action at a definite past time.
+
+Q235. Translate into English: वह तुम्हारे आने से पहले नहीं सोया था।
+A) He does not sleep before you arrive.
+B) He had not slept before you arrived.
+C) He has not slept yet.
+D) He will not sleep before you arrive.
+Answer: B) He had not slept before you arrived.
+Explanation: Had not slept is the negative past perfect form.
+
+Q236. Translate into English: कल इस समय मैं काम नहीं कर रहा होऊँगा।
+A) I was not working at this time yesterday.
+B) I am not working now.
+C) I will not be working at this time tomorrow.
+D) I do not work at this time.
+Answer: C) I will not be working at this time tomorrow.
+Explanation: Will not be + verb-ing forms a negative future continuous sentence.
+
+Q237. Translate into English: वह किसी से बात नहीं करता है।
+A) He does not talk to anyone.
+B) He did not talk to anyone yesterday.
+C) He is not talking to anyone now.
+D) He will not talk to anyone tomorrow.
+Answer: A) He does not talk to anyone.
+Explanation: Anyone is commonly used in negative sentences.
+
+Q238. Translate into English: कमरे में कोई नहीं था।
+A) There is nobody in the room.
+B) There will be nobody in the room.
+C) There are no people in the room.
+D) There was nobody in the room.
+Answer: D) There was nobody in the room.
+Explanation: Nobody expresses the absence of people, and was indicates past time.
+
+Q239. Translate into English: मुझे कोई समस्या नहीं है।
+A) I had no problems.
+B) I have no problems.
+C) I will have no problems.
+D) I have solved my problems.
+Answer: B) I have no problems.
+Explanation: No before a noun expresses a negative meaning.
+
+Q240. Translate into English: वह सोमवार तक काम पूरा नहीं कर चुका होगा।
+A) He did not complete the work on Monday.
+B) He has not completed the work yet.
+C) He will not have completed the work by Monday.
+D) He does not complete the work on Mondays.
+Answer: C) He will not have completed the work by Monday.
+Explanation: Will not have + past participle forms the negative future perfect tense.
+
+Q241. Translate into English: हम तुम्हें कभी नहीं भूलेंगे।
+A) We will never forget you.
+B) We never forget you.
+C) We did not forget you.
+D) We have forgotten you.
+Answer: A) We will never forget you.
+Explanation: Will never expresses a strong negative future intention.
+
+Q242. Translate into English: वह इस गाँव में नहीं रहता है।
+A) He did not live in this village.
+B) He will not live in this village.
+C) He has left this village.
+D) He does not live in this village.
+Answer: D) He does not live in this village.
+Explanation: Does not live expresses a negative present fact.
+
+Q243. Translate into English: मैंने कुछ भी नहीं खरीदा।
+A) I do not buy anything.
+B) I did not buy anything.
+C) I will not buy anything.
+D) I am not buying anything.
+Answer: B) I did not buy anything.
+Explanation: Did not + buy expresses a negative past action.
+
+Q244. Translate into English: वह अभी तक स्टेशन नहीं पहुँची है।
+A) She did not reach the station yesterday.
+B) She will not reach the station.
+C) She has not reached the station yet.
+D) She does not go to the station.
+Answer: C) She has not reached the station yet.
+Explanation: Has not reached expresses an action that remains incomplete.
+
+Q245. Translate into English: आज बारिश नहीं हो रही है।
+A) It is not raining today.
+B) It did not rain yesterday.
+C) It does not rain here.
+D) It will not rain tomorrow.
+Answer: A) It is not raining today.
+Explanation: Is not raining describes a negative present continuous situation.
+
+Q246. Translate into English: मुझे उसकी बात पर विश्वास नहीं हुआ।
+A) I do not believe what he says.
+B) I will not believe him.
+C) I have not spoken to him.
+D) I did not believe what he said.
+Answer: D) I did not believe what he said.
+Explanation: Did not believe expresses a negative past action.
+
+Q247. Translate into English: मेरे भाई को गणित पसंद नहीं है।
+A) My brother did not like mathematics.
+B) My brother does not like mathematics.
+C) My brother will not study mathematics.
+D) My brother is not studying mathematics.
+Answer: B) My brother does not like mathematics.
+Explanation: Does not like expresses a negative preference.
+
+Q248. Translate into English: हम उस समय टीवी नहीं देख रहे थे।
+A) We do not watch television.
+B) We are not watching television now.
+C) We were not watching television at that time.
+D) We will not watch television.
+Answer: C) We were not watching television at that time.
+Explanation: Were not watching expresses a negative past continuous action.
+
+Q249. Translate into English: वह कभी विदेश नहीं गया है।
+A) He has never been abroad.
+B) He did not go abroad yesterday.
+C) He does not live abroad.
+D) He will never go abroad.
+Answer: A) He has never been abroad.
+Explanation: Has never been expresses the absence of a previous experience.
+
+Q250. Translate into English: अगले वर्ष हम इस शहर में नहीं रहेंगे।
+A) We did not live in this city last year.
+B) We do not live in this city.
+C) We are not living in this city now.
+D) We will not live in this city next year.
+Answer: D) We will not live in this city next year.
+Explanation: Will not live expresses a negative future situation.
+
+
+TOPIC 5: INTERROGATIVE SENTENCES
+(50 MCQs)
+
+Q251. Translate into English: क्या तुम प्रतिदिन स्कूल जाते हो?
+A) Did you go to school yesterday?
+B) Do you go to school every day?
+C) Are you going to school now?
+D) Will you go to school tomorrow?
+Answer: B) Do you go to school every day?
+Explanation: Do + subject + base verb forms a simple present question.
+
+Q252. Translate into English: क्या वह अंग्रेजी बोलती है?
+A) Did she speak English?
+B) Is she speaking English?
+C) Will she speak English?
+D) Does she speak English?
+Answer: D) Does she speak English?
+Explanation: Does is used to form questions with third-person singular subjects.
+
+Q253. Translate into English: तुम क्या कर रहे हो?
+A) What are you doing?
+B) What did you do?
+C) What do you do?
+D) What will you do?
+Answer: A) What are you doing?
+Explanation: What + are + subject + verb-ing forms a present continuous question.
+
+Q254. Translate into English: क्या तुमने अपना गृहकार्य पूरा कर लिया है?
+A) Did you complete your homework yesterday?
+B) Do you complete your homework every day?
+C) Have you completed your homework?
+D) Will you complete your homework?
+Answer: C) Have you completed your homework?
+Explanation: Have + subject + past participle forms a present perfect question.
+
+Q255. Translate into English: तुम कल कहाँ गए थे?
+A) Where do you go every day?
+B) Where did you go yesterday?
+C) Where are you going now?
+D) Where will you go tomorrow?
+Answer: B) Where did you go yesterday?
+Explanation: Where asks about a place, and did indicates the simple past tense.
+
+Q256. Translate into English: क्या वह कल आएगा?
+A) Will he come tomorrow?
+B) Did he come yesterday?
+C) Does he come every day?
+D) Has he come?
+Answer: A) Will he come tomorrow?
+Explanation: Will is placed before the subject to form a future question.
+
+Q257. Translate into English: तुम्हारा नाम क्या है?
+A) What was your name?
+B) Where is your name?
+C) Who are you?
+D) What is your name?
+Answer: D) What is your name?
+Explanation: What is used to ask for information such as a person's name.
+
+Q258. Translate into English: तुम क्यों हँस रहे हो?
+A) Why did you laugh?
+B) Why do you laugh?
+C) Why are you laughing?
+D) Why will you laugh?
+Answer: C) Why are you laughing?
+Explanation: Why asks for a reason, and are laughing indicates an ongoing action.
+
+Q259. Translate into English: क्या उसने तुम्हारी सहायता की?
+A) Did he help you?
+B) Does he help you?
+C) Is he helping you?
+D) Will he help you?
+Answer: A) Did he help you?
+Explanation: Did + subject + base verb forms a simple past question.
+
+Q260. Translate into English: तुम कहाँ रहते हो?
+A) Where did you live?
+B) Where will you live?
+C) Where have you lived?
+D) Where do you live?
+Answer: D) Where do you live?
+Explanation: Where do you live asks about a person's present place of residence.
+
+Q261. Translate into English: क्या बच्चे मैदान में खेल रहे हैं?
+A) Did the children play in the field?
+B) Are the children playing in the field?
+C) Do the children play in the field?
+D) Will the children play in the field?
+Answer: B) Are the children playing in the field?
+Explanation: Are is placed before the subject in a present continuous question.
+
+Q262. Translate into English: तुमने यह पुस्तक कब खरीदी?
+A) When do you buy this book?
+B) When will you buy this book?
+C) When did you buy this book?
+D) Why did you buy this book?
+Answer: C) When did you buy this book?
+Explanation: When asks about time, and did indicates a past action.
+
+Q263. Translate into English: तुम्हारी उम्र कितनी है?
+A) How old are you?
+B) How tall are you?
+C) How old were you?
+D) How are you?
+Answer: A) How old are you?
+Explanation: How old is used to ask about a person's age.
+
+Q264. Translate into English: क्या वह खाना बना रही थी?
+A) Is she cooking food?
+B) Does she cook food?
+C) Will she cook food?
+D) Was she cooking food?
+Answer: D) Was she cooking food?
+Explanation: Was + subject + verb-ing forms a past continuous question.
+
+Q265. Translate into English: तुम अगले सप्ताह क्या करोगे?
+A) What did you do last week?
+B) What will you do next week?
+C) What do you do every week?
+D) What are you doing now?
+Answer: B) What will you do next week?
+Explanation: What will you do asks about a future action.
+
+Q266. Translate into English: क्या तुम्हारे पास एक कलम है?
+A) Did you have a pen?
+B) Will you have a pen?
+C) Do you have a pen?
+D) Are you buying a pen?
+Answer: C) Do you have a pen?
+Explanation: Do you have is used to ask about present possession.
+
+Q267. Translate into English: तुम्हें यह खबर किसने दी?
+A) Who gave you this news?
+B) Who gives you this news?
+C) Who will give you this news?
+D) Why did you receive this news?
+Answer: A) Who gave you this news?
+Explanation: Who is the subject of the question, so did is not required.
+
+Q268. Translate into English: क्या ट्रेन स्टेशन पहुँच चुकी है?
+A) Did the train leave the station?
+B) Is the train reaching the station?
+C) Will the train reach the station?
+D) Has the train reached the station?
+Answer: D) Has the train reached the station?
+Explanation: Has + subject + past participle forms a present perfect question.
+
+Q269. Translate into English: तुम कितने समय से अंग्रेजी सीख रहे हो?
+A) How long did you learn English?
+B) How long have you been learning English?
+C) How often do you learn English?
+D) When will you learn English?
+Answer: B) How long have you been learning English?
+Explanation: How long with the present perfect continuous tense asks about duration.
+
+Q270. Translate into English: तुम कल स्कूल क्यों नहीं गए?
+A) Why do you not go to school?
+B) Why will you not go to school tomorrow?
+C) Why did you not go to school yesterday?
+D) Why are you not going to school now?
+Answer: C) Why did you not go to school yesterday?
+Explanation: Why + did + subject + not + base verb forms a negative past question.
+
+Q271. Translate into English: यह किसकी पुस्तक है?
+A) Whose book is this?
+B) Which book is this?
+C) Who wrote this book?
+D) Where is this book?
+Answer: A) Whose book is this?
+Explanation: Whose is used to ask about ownership.
+
+Q272. Translate into English: क्या तुम्हारे पिता डॉक्टर हैं?
+A) Was your father a doctor?
+B) Will your father become a doctor?
+C) Does your father visit a doctor?
+D) Is your father a doctor?
+Answer: D) Is your father a doctor?
+Explanation: Is comes before the subject in a question about a present state or profession.
+
+Q273. Translate into English: तुम स्कूल कैसे जाते हो?
+A) When do you go to school?
+B) How do you go to school?
+C) Why do you go to school?
+D) Where do you go after school?
+Answer: B) How do you go to school?
+Explanation: How asks about the method or manner of travelling.
+
+Q274. Translate into English: क्या तुमने कभी ताजमहल देखा है?
+A) Did you see the Taj Mahal yesterday?
+B) Do you visit the Taj Mahal regularly?
+C) Have you ever seen the Taj Mahal?
+D) Will you see the Taj Mahal tomorrow?
+Answer: C) Have you ever seen the Taj Mahal?
+Explanation: Have you ever is used to ask about previous experiences.
+
+Q275. Translate into English: कक्षा में कितने छात्र हैं?
+A) How many students are there in the classroom?
+B) How much time is there in the classroom?
+C) How many teachers are there in the classroom?
+D) How many students were there in the classroom?
+Answer: A) How many students are there in the classroom?
+Explanation: How many is used with countable plural nouns.
+
+Q276. Translate into English: क्या वह कल इस समय पढ़ रहा होगा?
+A) Was he studying at this time yesterday?
+B) Is he studying now?
+C) Does he study at this time?
+D) Will he be studying at this time tomorrow?
+Answer: D) Will he be studying at this time tomorrow?
+Explanation: Will + subject + be + verb-ing forms a future continuous question.
+
+Q277. Translate into English: तुम्हें कौन-सा रंग पसंद है?
+A) What colour did you like?
+B) Which colour do you like?
+C) Which colour will you buy?
+D) Whose colour is this?
+Answer: B) Which colour do you like?
+Explanation: Which is used to ask about a choice or preference.
+
+Q278. Translate into English: क्या वे समय पर पहुँचे थे?
+A) Do they arrive on time?
+B) Will they arrive on time?
+C) Did they arrive on time?
+D) Are they arriving on time?
+Answer: C) Did they arrive on time?
+Explanation: Did + subject + base verb forms a question about a completed past action.
+
+Q279. Translate into English: तुम कितनी बार पुस्तकालय जाते हो?
+A) How often do you go to the library?
+B) How long do you stay in the library?
+C) When did you go to the library?
+D) Why do you go to the library?
+Answer: A) How often do you go to the library?
+Explanation: How often is used to ask about the frequency of an action.
+
+Q280. Translate into English: क्या तुम्हें चाय पसंद नहीं है?
+A) Did you not like tea?
+B) Will you not drink tea?
+C) Are you not drinking tea?
+D) Do you not like tea?
+Answer: D) Do you not like tea?
+Explanation: Do + subject + not + base verb forms a negative simple present question.
+
+Q281. Translate into English: तुम किससे बात कर रहे हो?
+A) Who did you talk to?
+B) Who are you talking to?
+C) Who do you talk to every day?
+D) Who will you talk to?
+Answer: B) Who are you talking to?
+Explanation: Who asks about a person, and are talking expresses an ongoing action.
+
+Q282. Translate into English: इस पुस्तक की कीमत कितनी है?
+A) How many books are there?
+B) How much did this book cost?
+C) How much does this book cost?
+D) How old is this book?
+Answer: C) How much does this book cost?
+Explanation: How much is used to ask about the price of something.
+
+Q283. Translate into English: क्या तुम शाम तक अपना काम पूरा कर चुके होगे?
+A) Will you have completed your work by evening?
+B) Have you completed your work?
+C) Did you complete your work yesterday evening?
+D) Are you completing your work now?
+Answer: A) Will you have completed your work by evening?
+Explanation: Will + subject + have + past participle forms a future perfect question.
+
+Q284. Translate into English: दरवाजे पर कौन है?
+A) Who was at the door?
+B) Where is the door?
+C) Who opened the door?
+D) Who is at the door?
+Answer: D) Who is at the door?
+Explanation: Who is used to ask about the identity of a person.
+
+Q285. Translate into English: तुम इतने उदास क्यों हो?
+A) Why were you so sad?
+B) Why are you so sad?
+C) Why will you be sad?
+D) When were you sad?
+Answer: B) Why are you so sad?
+Explanation: Why asks for the reason behind a present feeling.
+
+Q286. Translate into English: क्या बारिश हो रही है?
+A) Did it rain yesterday?
+B) Does it rain here?
+C) Is it raining?
+D) Will it rain tomorrow?
+Answer: C) Is it raining?
+Explanation: Is + subject + verb-ing forms a present continuous question.
+
+Q287. Translate into English: तुमने कितनी पुस्तकें खरीदीं?
+A) How many books did you buy?
+B) How much did the book cost?
+C) How many books do you buy?
+D) How many books will you buy?
+Answer: A) How many books did you buy?
+Explanation: How many asks about quantity, and did indicates past time.
+
+Q288. Translate into English: क्या उसने तुम्हारे आने से पहले खाना खा लिया था?
+A) Has he eaten before you arrive?
+B) Does he eat before you arrive?
+C) Will he eat before you arrive?
+D) Had he eaten before you arrived?
+Answer: D) Had he eaten before you arrived?
+Explanation: Had + subject + past participle forms a past perfect question.
+
+Q289. Translate into English: तुम्हारा जन्म कहाँ हुआ था?
+A) Where do you live?
+B) Where were you born?
+C) When were you born?
+D) Where will you live?
+Answer: B) Where were you born?
+Explanation: Were born is used to ask about the place of someone's birth.
+
+Q290. Translate into English: क्या तुम मेरी बात समझते हो?
+A) Did you understand me yesterday?
+B) Will you understand me?
+C) Do you understand what I am saying?
+D) Are you listening to me?
+Answer: C) Do you understand what I am saying?
+Explanation: Do you understand asks about present understanding.
+
+Q291. Translate into English: तुमने यह काम कैसे किया?
+A) How did you do this work?
+B) Why did you do this work?
+C) How do you do this work every day?
+D) How will you do this work?
+Answer: A) How did you do this work?
+Explanation: How asks about the method, and did indicates a past action.
+
+Q292. Translate into English: क्या वे अगले महीने नया घर खरीदेंगे?
+A) Did they buy a new house last month?
+B) Have they bought a new house?
+C) Are they buying a new house now?
+D) Will they buy a new house next month?
+Answer: D) Will they buy a new house next month?
+Explanation: Will before the subject forms a simple future question.
+
+Q293. Translate into English: तुम किस कक्षा में पढ़ते हो?
+A) Which school did you attend?
+B) Which class are you in?
+C) Which subject do you like?
+D) Which class were you in last year?
+Answer: B) Which class are you in?
+Explanation: This is a natural English expression for asking about someone's current school class.
+
+Q294. Translate into English: क्या तुम कल बीमार थे?
+A) Are you ill today?
+B) Will you be ill tomorrow?
+C) Were you ill yesterday?
+D) Have you recovered from your illness?
+Answer: C) Were you ill yesterday?
+Explanation: Were is placed before you to form a question about a past state.
+
+Q295. Translate into English: इस कमरे में कितनी कुर्सियाँ हैं?
+A) How many chairs are there in this room?
+B) How many tables are there in this room?
+C) How much space is there in this room?
+D) How many chairs were there in this room?
+Answer: A) How many chairs are there in this room?
+Explanation: How many is used to ask about the number of countable objects.
+
+Q296. Translate into English: क्या वह सुबह से काम कर रहा है?
+A) Did he work in the morning?
+B) Does he work every morning?
+C) Will he work tomorrow morning?
+D) Has he been working since morning?
+Answer: D) Has he been working since morning?
+Explanation: Has + subject + been + verb-ing forms a present perfect continuous question.
+
+Q297. Translate into English: तुम्हारा पसंदीदा विषय कौन-सा है?
+A) Which subject did you study?
+B) What is your favourite subject?
+C) Which subject will you study tomorrow?
+D) Who is your favourite teacher?
+Answer: B) What is your favourite subject?
+Explanation: What is used to ask about a person's favourite subject.
+
+Q298. Translate into English: क्या तुमने अभी तक भोजन नहीं किया है?
+A) Did you not eat yesterday?
+B) Do you not eat regularly?
+C) Have you not eaten yet?
+D) Will you not eat tomorrow?
+Answer: C) Have you not eaten yet?
+Explanation: Have + subject + not + past participle forms a negative present perfect question.
+
+Q299. Translate into English: तुम कितने बजे उठते हो?
+A) What time do you get up?
+B) What time did you get up yesterday?
+C) What time will you go to bed?
+D) How long do you sleep?
+Answer: A) What time do you get up?
+Explanation: What time asks about the specific time of a habitual action.
+
+Q300. Translate into English: जब मैं वहाँ पहुँचा, तुम कितने समय से प्रतीक्षा कर रहे थे?
+A) How long have you been waiting?
+B) How often do you wait there?
+C) How long will you wait there?
+D) How long had you been waiting when I arrived there?
+Answer: D) How long had you been waiting when I arrived there?
+Explanation: The past perfect continuous question asks about the duration of an action before another past event.
+
+
+END OF SET 3
+
+Total MCQs Completed: 300/500
+Remaining MCQs: 200
+
+TOPICS COMPLETED:
+
+1. Present Tense Translation: 70/70
+2. Past Tense Translation: 70/70
+3. Future Tense Translation: 60/60
+4. Negative Sentences: 50/50
+5. Interrogative Sentences: 50/50
+
+NEXT SET: QUESTIONS 301–400
+
+Imperative Sentences: 40 MCQs
+Modal-Based Translation: 50 MCQs
+Daily Life Sentences: 10 MCQs
