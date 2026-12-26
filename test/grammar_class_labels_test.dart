@@ -47,10 +47,9 @@ void main() {
     expect(quiz.chapter, 'समास');
     expect(quiz.setNumber, 5);
     expect(quiz.showClassLabel, isFalse);
-    expect(
-      quiz.questions.map((question) => question.id),
-      [for (var number = 401; number <= 500; number++) 'BSEB-10-SKG-02-$number'],
-    );
+    expect(quiz.questions.map((question) => question.id), [
+      for (var number = 401; number <= 500; number++) 'BSEB-10-SKG-02-$number',
+    ]);
     expect(find.textContaining('Class'), findsNothing);
   });
 

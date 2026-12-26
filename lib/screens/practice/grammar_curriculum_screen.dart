@@ -124,18 +124,18 @@ class GrammarCurriculumScreen extends StatelessWidget {
             const VisionSectionTitle('Study Topics'),
             const SizedBox(height: 8),
             for (final topic in curriculum.topics)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 8),
-              child: VisionCard(
-                child: ListTile(
-                  leading: const Icon(Icons.menu_book_outlined),
-                  title: Text(topic.split(' · ').first),
-                  subtitle: topic.contains(' · ')
-                      ? Text(topic.split(' · ').last)
-                      : null,
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: VisionCard(
+                  child: ListTile(
+                    leading: const Icon(Icons.menu_book_outlined),
+                    title: Text(topic.split(' · ').first),
+                    subtitle: topic.contains(' · ')
+                        ? Text(topic.split(' · ').last)
+                        : null,
+                  ),
                 ),
               ),
-            ),
           ],
         ],
       ),
@@ -155,38 +155,44 @@ class GrammarCurriculumScreen extends StatelessWidget {
                 MaterialPageRoute(
                   builder: (context) => Scaffold(
                     appBar: AppBar(title: Text(title)),
-                    body: VisionScreenBody(children: [
-              for (var start = 0; start < questions.length; start += setSize)
-                ListTile(
-                  title: Text('Set ${start ~/ setSize + 1}'),
-                  trailing: const Icon(Icons.chevron_right),
-                  onTap: () {
-                    final set = [
-                      for (final question
-                          in questions.skip(start).take(setSize))
-                        MCQQuestion(
-                          id: question.id,
-                          question: question.question,
-                          options: question.options,
-                          correctIndex: question.correctIndex,
-                          explanation: question.explanation,
-                        ),
-                    ];
-                    Navigator.of(context).push<void>(
-                      MaterialPageRoute(
-                        builder: (_) => MCQPracticePage(
-                          subject: curriculum.title,
-                          chapter: title,
-                          classNumber: selectedClass,
-                          setNumber: start ~/ setSize + 1,
-                          questions: set,
-                          showClassLabel: false,
-                        ),
-                      ),
-                    );
-                  },
-                ),
-                    ]),
+                    body: VisionScreenBody(
+                      children: [
+                        for (
+                          var start = 0;
+                          start < questions.length;
+                          start += setSize
+                        )
+                          ListTile(
+                            title: Text('Set ${start ~/ setSize + 1}'),
+                            trailing: const Icon(Icons.chevron_right),
+                            onTap: () {
+                              final set = [
+                                for (final question
+                                    in questions.skip(start).take(setSize))
+                                  MCQQuestion(
+                                    id: question.id,
+                                    question: question.question,
+                                    options: question.options,
+                                    correctIndex: question.correctIndex,
+                                    explanation: question.explanation,
+                                  ),
+                              ];
+                              Navigator.of(context).push<void>(
+                                MaterialPageRoute(
+                                  builder: (_) => MCQPracticePage(
+                                    subject: curriculum.title,
+                                    chapter: title,
+                                    classNumber: selectedClass,
+                                    setNumber: start ~/ setSize + 1,
+                                    questions: set,
+                                    showClassLabel: false,
+                                  ),
+                                ),
+                              );
+                            },
+                          ),
+                      ],
+                    ),
                   ),
                 ),
               ),
