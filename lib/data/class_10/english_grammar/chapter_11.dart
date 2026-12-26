@@ -3806,45 +3806,4 @@ D) Adjective, noun, preposition
 Answer: C) Noun, verb, adverb
 Explanation: "Ravi" is a proper noun, "writes" is a verb, and "neatly" is an adverb describing how Ravi writes.
 
-
-END OF SET 5
-
-CHAPTER 11: PARTS OF SPEECH
-FINAL QUESTION BANK SUMMARY
-
-Nouns:                 70/70
-Pronouns:              60/60
-Adjectives:            70/70
-Verbs:                 70/70
-Adverbs:               60/60
-Prepositions:          50/50
-Conjunctions:          50/50
-Interjections:         30/30
-Mixed Identification:  40/40
---------------------------------
-Total MCQs:           500/500
-Remaining MCQs:         0
-Completion:           100%
-Status:               COMPLETED
-
-QUESTION BANK FEATURES
-
-- 500 Multiple Choice Questions
-- 2,000 Answer Options
-- 500 Correct Answers
-- 500 Simple English Explanations
-- All 8 Traditional Parts of Speech Covered
-- Topic-wise Classification
-- Continuous Question Numbering
-- Basic to Advanced Practice Questions
-- Bihar Board Class 10 Level
-- Copyable Plain-Text Format
-
-Note: These are original practice MCQs prepared
-according to Bihar Board Class 10 English Grammar
-level, not official previous-year board questions.
-Traditional school grammar classifications are used.
-Modern grammar may classify some traditional
-adjectives separately as determiners.
-
-CHAPTER 11 COMPLETED SUCCESSFULLY.
+ 
