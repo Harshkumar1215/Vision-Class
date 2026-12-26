@@ -169,8 +169,10 @@ class VisionClassApp extends StatelessWidget {
           '/profile': (_) => ProfileScreen(),
           '/edit-profile': (_) => const EditProfileScreen(),
           '/settings': (_) => const SettingsScreen(),
-          '/student/subject-sets': (_) =>
-              const PracticeCollectionsScreen(title: 'Subject Practice Sets'),
+          '/student/subject-sets': (_) => const PracticeCollectionsScreen(
+            title: 'Daily Challenge',
+            questionsPerSet: 20,
+          ),
           '/student/bookmarks': (_) => const PracticeCollectionsScreen(
             title: 'Bookmarked Questions',
             record: 'bookmarks',

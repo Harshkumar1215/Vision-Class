@@ -160,7 +160,7 @@ class _DailyChallengeScreenState extends State<DailyChallengeScreen>
           const SizedBox(height: VisionSpacing.section),
           _SectionHeading(
             title: 'इस सप्ताह की चुनौतियाँ',
-            subtitle: 'हर दिन $_dailyQuestionTarget मिश्रित प्रश्न',
+            subtitle: 'अपना विषय चुनें और हर दिन $_dailyQuestionTarget प्रश्नों का अभ्यास करें',
             isDark: isDark,
           ),
           const SizedBox(height: 12),

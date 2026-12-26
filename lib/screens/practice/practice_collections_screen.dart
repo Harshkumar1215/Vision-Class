@@ -1,6 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../data/class_10/english/english_chapters.dart';
+import '../../data/class_10/english/english_literature_question_bank.dart';
+import '../../data/class_10/english_grammar/english_grammar_question_bank.dart';
+import '../../data/class_10/sanskrit/sanskrit_question_bank.dart';
 import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
 import '../../design_system/practice_sets_gui.dart';
 import '../../design_system/vision_components.dart';
@@ -8,6 +12,7 @@ import '../../services/hindi_question_service.dart';
 import '../../services/local_learning_store.dart';
 import '../../services/math_question_service.dart';
 import '../../services/science_question_service.dart';
+import '../../services/social_studies_question_bank.dart';
 import 'grammar_curriculum_screen.dart';
 import 'mcq_practice_page.dart';
 
@@ -17,11 +22,13 @@ class PracticeCollectionsScreen extends StatefulWidget {
     required this.title,
     this.record,
     this.subjectFilter,
+    this.questionsPerSet = 100,
   });
 
   final String title;
   final String? record;
   final String? subjectFilter;
+  final int questionsPerSet;
 
   @override
   State<PracticeCollectionsScreen> createState() =>
@@ -41,7 +48,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   }
 
   Map<String, Iterable<MCQQuestion> Function()> _banks(int grade) => {
-    if (grade == 10 && widget.record != null)
+    if (grade == 10)
       GrammarCurriculum.sanskrit.title: () sync* {
         for (final (_, questions) in class10SanskritGrammarChapters) {
           for (final question in questions) {
@@ -55,6 +62,56 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
           }
         }
       },
+    if (grade == 10) ...{
+      class10EnglishLiteratureSubject: () sync* {
+        for (final questions in class10EnglishLiteratureQuestions.values) {
+          for (final q in questions) {
+            yield MCQQuestion(
+              id: q.id,
+              question: q.question,
+              options: q.options,
+              correctIndex: q.correctIndex,
+              explanation: '',
+            );
+          }
+        }
+      },
+      GrammarCurriculum.english.title: () sync* {
+        for (final (_, questions) in class10EnglishGrammarChapters) {
+          for (final q in questions) {
+            yield MCQQuestion(
+              id: q.id,
+              question: q.question,
+              options: q.options,
+              correctIndex: q.correctIndex,
+              explanation: q.explanation,
+            );
+          }
+        }
+      },
+      'Sanskrit (संस्कृत)': () sync* {
+        for (final chapter in class10SanskritChapters) {
+          for (final q in chapter.questions) {
+            yield MCQQuestion(
+              id: q.id,
+              question: q.question,
+              options: q.options,
+              correctIndex: q.correctIndex,
+              explanation: '',
+            );
+          }
+        }
+      },
+      for (final (title, hindiTitle) in const [
+        ('History', 'इतिहास'),
+        ('Geography', 'भूगोल'),
+        ('Civics', 'राजनीति विज्ञान'),
+        ('Economics', 'अर्थशास्त्र'),
+        ('Disaster Management', 'आपदा प्रबंधन'),
+      ])
+        '$title ($hindiTitle)': () =>
+            SocialStudiesQuestionBank.questionsForSubject(hindiTitle),
+    },
     'Mathematics (गणित)': () sync* {
       for (final chapter in MathQuestionService.getMathChapters(grade)) {
         for (final q in MathQuestionService.getQuestionsForChapter(
@@ -87,8 +144,13 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
         }
       }
     },
-    'Hindi (हिन्दी)': () sync* {
-      for (final chapter in HindiQuestionService.getChapters(grade)) {
+    'Hindi (हिन्दी)': () => _hindiQuestions(grade, grammar: false),
+    'Hindi Grammar': () => _hindiQuestions(grade, grammar: true),
+  };
+
+  Iterable<MCQQuestion> _hindiQuestions(int grade, {required bool grammar}) sync* {
+    for (final chapter in HindiQuestionService.getChapters(grade)) {
+      if ((chapter['section'] == 'व्याकरण') == grammar) {
         for (final q in HindiQuestionService.getQuestionsForChapter(
           grade,
           chapter['chapterNumber'] as int,
@@ -102,8 +164,8 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
           );
         }
       }
-    },
-  };
+    }
+  }
 
   Future<void> _open(
     int grade,
@@ -120,8 +182,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
           classNumber: grade,
           setNumber: set,
           questions: questions,
-          showClassLabel:
-              _showClassLabel && subject != GrammarCurriculum.sanskrit.title,
+          showClassLabel: _showClassLabel && !subject.endsWith(' Grammar'),
         ),
       ),
     );
@@ -138,8 +199,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
     if (record == null) {
       return [
         for (final entry in banks.entries)
-          if (entry.value().toList() case final questions
-              when questions.isNotEmpty)
+          if (entry.value().isNotEmpty)
             Padding(
               padding: const EdgeInsets.only(bottom: 12),
               child: VisionCard(
@@ -147,10 +207,10 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
                   leading: const Icon(Icons.library_books_outlined),
                   title: Text(entry.key),
                   subtitle: Text(
-                    '${(questions.length + 99) ~/ 100} sets · ${questions.length} MCQs',
+                    '${widget.questionsPerSet} questions per set',
                   ),
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: () => _showSubject(grade, entry.key, questions),
+                  onTap: () => _showSubject(grade, entry.key, entry.value().toList()),
                 ),
               ),
             ),
@@ -165,6 +225,7 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
       final Map values => values.keys.whereType<String>().toSet(),
       _ => <String>{},
     };
+    if (ids.isEmpty) return const [];
     return [
       for (final entry in banks.entries)
         if (entry.value().where((q) => ids.contains(q.id)).toList()
@@ -254,9 +315,10 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   }
 
   void _showSubject(int grade, String subject, List<MCQQuestion> questions) {
+    final setSize = widget.questionsPerSet;
     final sets = [
-      for (var start = 0; start < questions.length; start += 100)
-        questions.skip(start).take(100).toList(),
+      for (var start = 0; start < questions.length; start += setSize)
+        questions.skip(start).take(setSize).toList(),
     ];
     Navigator.of(context).push<void>(
       MaterialPageRoute(
