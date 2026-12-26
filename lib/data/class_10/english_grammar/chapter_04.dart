@@ -1606,3 +1606,803 @@ D) Will commonly expresses futurity, while would can express politeness, past ha
 Answer: D) Will commonly expresses futurity, while would can express politeness, past habits and hypothetical situations.
 Explanation: "Will" and "would" are modal auxiliaries with several grammatical functions.
 
+Q201. If it rains tomorrow, we ___ stay at home.
+A) Will
+B) Would stayed
+C) Will to
+D) Would staying
+Answer: A) Will
+Explanation: "Will" expresses the likely result of a real future condition.
+
+Q202. If I knew his address, I ___ visit him.
+A) Will visited
+B) Would to
+C) Would
+D) Will visiting
+Answer: C) Would
+Explanation: "Would" expresses the result of an imaginary present condition.
+
+Q203. Which sentence expresses willingness?
+A) I would have helped yesterday.
+B) I will help you with your homework.
+C) I used to help my brother.
+D) I might have helped him.
+Answer: B) I will help you with your homework.
+Explanation: "Will" can express willingness to perform an action.
+
+Q204. She would rather ___ at home.
+A) Stayed
+B) Staying
+C) To stay
+D) Stay
+Answer: D) Stay
+Explanation: "Would rather" is followed by the base form of the verb.
+
+Q205. I ___ never forget your kindness.
+A) Will
+B) Wills
+C) Will to
+D) Am will
+Answer: A) Will
+Explanation: "Will" expresses a promise or determination.
+
+Q206. Which sentence is grammatically correct?
+A) He would goes there.
+B) He would to go there.
+C) He would go there.
+D) He would going there.
+Answer: C) He would go there.
+Explanation: "Would" is followed by the bare infinitive.
+
+Q207. She ___ have finished her assignment by tomorrow evening.
+A) Will has
+B) Will
+C) Will had
+D) Will having
+Answer: B) Will
+Explanation: Will have + past participle forms the Future Perfect Tense.
+
+Q208. Which sentence expresses a polite invitation?
+A) You must attend the party.
+B) You should attend the party.
+C) You attended the party.
+D) Would you like to attend the party?
+Answer: D) Would you like to attend the party?
+Explanation: "Would you like" is commonly used for polite invitations.
+
+Q209. Whenever we visited our grandmother, she ___ tell us interesting stories.
+A) Would
+B) Will
+C) Would to
+D) Woulds
+Answer: A) Would
+Explanation: "Would" expresses repeated actions in the past.
+
+Q210. Choose the correct question.
+A) Do you will come tomorrow?
+B) Will you comes tomorrow?
+C) Will you come tomorrow?
+D) Will you to come tomorrow?
+Answer: C) Will you come tomorrow?
+Explanation: Modal questions follow modal + subject + base verb.
+
+Q211. I would like ___ a glass of water.
+A) Have
+B) To have
+C) Having
+D) Had
+Answer: B) To have
+Explanation: The expression "would like" can be followed by a to-infinitive.
+
+Q212. Which sentence expresses an unreal past result?
+A) I will help him tomorrow.
+B) I would help him if I had time.
+C) I help him regularly.
+D) I would have helped him if I had known.
+Answer: D) I would have helped him if I had known.
+Explanation: Would have + past participle expresses an unreal past result.
+
+Q213. The sun ___ rise tomorrow morning.
+A) Will
+B) Wills
+C) Will to
+D) Is will
+Answer: A) Will
+Explanation: "Will" expresses a confident future prediction.
+
+Q214. He would have ___ the competition if he had practised more.
+A) Win
+B) Won
+C) Winning
+D) Wins
+Answer: B) Won
+Explanation: "Would have" is followed by the past participle.
+
+Q215. Which sentence uses "will" to express a promise?
+A) Will you open the door?
+B) It will probably rain.
+C) I will always support you.
+D) She would visit us regularly.
+Answer: C) I will always support you.
+Explanation: "Will" expresses the speaker's commitment.
+
+Q216. She said that she ___ return soon.
+A) Will returned
+B) Would returned
+C) Would to return
+D) Would
+Answer: D) Would
+Explanation: "Would" commonly represents "will" in reported speech after a past reporting verb.
+
+Q217. Choose the correct short answer: "Will you attend the meeting?"
+A) Yes, I will.
+B) Yes, I do will.
+C) Yes, I am will.
+D) Yes, I will to.
+Answer: A) Yes, I will.
+Explanation: The short answer repeats the modal auxiliary.
+
+Q218. Which sentence correctly expresses a preference?
+A) I would rather to read.
+B) I would rather read.
+C) I would rather reading.
+D) I would rather reads.
+Answer: B) I would rather read.
+Explanation: "Would rather" is followed by the bare infinitive.
+
+Q219. This time next week, we ___ be travelling to Mumbai.
+A) Will to
+B) Wills
+C) Will
+D) Will been
+Answer: C) Will
+Explanation: Will be + verb-ing expresses an ongoing future action.
+
+Q220. If she had worked harder, she ___ have passed the examination.
+A) Will
+B) Would has
+C) Would had
+D) Would
+Answer: D) Would
+Explanation: "Would have passed" expresses an unreal past result.
+
+Q221. Which sentence expresses refusal in the past?
+A) He would not listen to my advice yesterday.
+B) He will listen tomorrow.
+C) He should listen carefully.
+D) He may listen to me.
+Answer: A) He would not listen to my advice yesterday.
+Explanation: "Would not" can express unwillingness or refusal in the past.
+
+Q222. I think India ___ win the match tomorrow.
+A) Will winning
+B) Will
+C) Will to
+D) Wills
+Answer: B) Will
+Explanation: "Will" expresses a prediction about a future event.
+
+Q223. Choose the correct sentence.
+A) She would have went there.
+B) She would has gone there.
+C) She would have gone there.
+D) She would had gone there.
+Answer: C) She would have gone there.
+Explanation: Would have + past participle is the correct structure.
+
+Q224. ___ you mind opening the window?
+A) Must
+B) Shall to
+C) Ought
+D) Would
+Answer: D) Would
+Explanation: "Would you mind" introduces a polite request.
+
+Q225. What is the correct structure after "will"?
+A) Will + base verb
+B) Will + to-infinitive
+C) Will + past tense verb
+D) Will + verb-ing alone
+Answer: A) Will + base verb
+Explanation: "Will" is followed by the bare infinitive.
+
+Q226. Which sentence correctly expresses a future passive action?
+A) The letter will sent tomorrow.
+B) The letter will be sent tomorrow.
+C) The letter will be send tomorrow.
+D) The letter will sending tomorrow.
+Answer: B) The letter will be sent tomorrow.
+Explanation: Will + be + past participle forms the future passive voice.
+
+Q227. I ___ prefer to travel by train rather than by bus.
+A) Woulds
+B) Would to
+C) Would
+D) Am would
+Answer: C) Would
+Explanation: "Would prefer" expresses a preference politely.
+
+Q228. He ___ not attend tomorrow's meeting because he has another appointment.
+A) Would had
+B) Will to
+C) Wills
+D) Will
+Answer: D) Will
+Explanation: "Will not" expresses a future negative action.
+
+Q229. Which sentence uses "would" to express politeness?
+A) Would you pass me the newspaper, please?
+B) He would walk every evening as a child.
+C) I would travel if I had money.
+D) She said that she would return.
+Answer: A) Would you pass me the newspaper, please?
+Explanation: "Would you" makes a request polite.
+
+Q230. Choose the correct sentence.
+A) I will have finish the work.
+B) I will have finished the work.
+C) I will has finished the work.
+D) I will had finished the work.
+Answer: B) I will have finished the work.
+Explanation: Future Perfect uses will have + past participle.
+
+Q231. If I were you, I ___ accept the offer.
+A) Will accepted
+B) Would accepted
+C) Would
+D) Would to
+Answer: C) Would
+Explanation: "Would" expresses an imagined decision in a hypothetical situation.
+
+Q232. Which sentence expresses a spontaneous decision?
+A) I used to answer the phone.
+B) I answered the phone yesterday.
+C) I might have answered the phone.
+D) The phone is ringing. I will answer it.
+Answer: D) The phone is ringing. I will answer it.
+Explanation: "Will" can express a decision made at the moment of speaking.
+
+Q233. When we lived in the village, we ___ often visit the nearby river.
+A) Would
+B) Will
+C) Would to
+D) Woulds
+Answer: A) Would
+Explanation: "Would" describes a repeated past activity.
+
+Q234. Choose the correct negative question.
+A) Will not you to come?
+B) Won't you come?
+C) Won't you comes?
+D) Do you won't come?
+Answer: B) Won't you come?
+Explanation: "Won't" is followed by the subject and base verb in a negative question.
+
+Q235. What does "would" express in "I would buy a house if I had enough money"?
+A) Present ability
+B) Formal permission
+C) Hypothetical result
+D) Past obligation
+Answer: C) Hypothetical result
+Explanation: "Would" indicates the result of an imaginary condition.
+
+Q236. Choose the correct sentence.
+A) Would you mind to waiting?
+B) Would you mind wait?
+C) Would you mind waited?
+D) Would you mind waiting?
+Answer: D) Would you mind waiting?
+Explanation: "Would you mind" is normally followed by a gerund.
+
+Q237. She promised that she ___ help me.
+A) Would
+B) Woulds
+C) Would to
+D) Was would
+Answer: A) Would
+Explanation: "Would" expresses future action viewed from a past reporting time.
+
+Q238. Which sentence expresses determination?
+A) I might finish the work.
+B) I will finish the work despite all difficulties.
+C) I used to finish my work early.
+D) I could have finished the work.
+Answer: B) I will finish the work despite all difficulties.
+Explanation: "Will" can express strong determination.
+
+Q239. Which sentence is incorrect?
+A) He will come tomorrow.
+B) She would like some tea.
+C) They would to attend the function.
+D) We will help you.
+Answer: C) They would to attend the function.
+Explanation: "Would" is directly followed by the base verb without "to".
+
+Q240. Which pair correctly represents the contractions?
+A) Will not = Wouldn't; Would not = Won't
+B) Will not = Can't; Would not = Shan't
+C) Will not = Shouldn't; Would not = Couldn't
+D) Will not = Won't; Would not = Wouldn't
+Answer: D) Will not = Won't; Would not = Wouldn't
+Explanation: "Won't" and "wouldn't" are the correct contractions.
+
+Q241. You ___ obey traffic rules.
+A) Must
+B) Musts
+C) Must to
+D) Are must
+Answer: A) Must
+Explanation: "Must" expresses strong obligation.
+
+Q242. She ___ wear a uniform at her school.
+A) Have to
+B) Has to
+C) Having to
+D) Have
+Answer: B) Has to
+Explanation: "Has to" is used with a third-person singular subject in the present tense.
+
+Q243. Which modal expresses strong necessity?
+A) Might
+B) Could
+C) Must
+D) May
+Answer: C) Must
+Explanation: "Must" expresses necessity or strong obligation.
+
+Q244. Yesterday, I ___ finish my assignment before dinner.
+A) Have to
+B) Has to
+C) Must to
+D) Had to
+Answer: D) Had to
+Explanation: "Had to" expresses past obligation.
+
+Q245. You ___ not smoke inside the hospital.
+A) Must
+B) Musts
+C) Must to
+D) Are must
+Answer: A) Must
+Explanation: "Must not" expresses strict prohibition.
+
+Q246. We ___ submit our examination forms before the deadline.
+A) Has to
+B) Have to
+C) Having to
+D) Have
+Answer: B) Have to
+Explanation: "Have to" expresses obligation with a plural subject.
+
+Q247. Which sentence expresses prohibition?
+A) You do not have to attend.
+B) You may attend the meeting.
+C) You must not enter this room.
+D) You could attend the meeting.
+Answer: C) You must not enter this room.
+Explanation: "Must not" indicates that an action is forbidden.
+
+Q248. He ___ complete the registration before tomorrow.
+A) Musts
+B) Must to
+C) Is must
+D) Must
+Answer: D) Must
+Explanation: "Must" expresses a strong requirement.
+
+Q249. Which sentence is grammatically correct?
+A) She must study regularly.
+B) She must studies regularly.
+C) She must to study regularly.
+D) She must studying regularly.
+Answer: A) She must study regularly.
+Explanation: "Must" is followed by the base form of the verb.
+
+Q250. My father ___ travel frequently because of his job.
+A) Have to
+B) Has to
+C) Having to
+D) Had
+Answer: B) Has to
+Explanation: "Has to" expresses a present obligation with a singular subject.
+
+Q251. What does "do not have to" express?
+A) Strict prohibition
+B) Past ability
+C) Absence of necessity
+D) Strong certainty
+Answer: C) Absence of necessity
+Explanation: "Do not have to" means that an action is not compulsory.
+
+Q252. Tomorrow is a holiday. We ___ go to school.
+A) Must not to
+B) Has not to
+C) Does not have to
+D) Do not have to
+Answer: D) Do not have to
+Explanation: "Do not have to" expresses a lack of obligation.
+
+Q253. Which expression commonly indicates an obligation imposed by circumstances or rules?
+A) Have to
+B) Might
+C) Could
+D) Would
+Answer: A) Have to
+Explanation: "Have to" commonly expresses external necessity or obligation.
+
+Q254. She ___ complete the work yesterday.
+A) Has to
+B) Had to
+C) Have to
+D) Must to
+Answer: B) Had to
+Explanation: "Had to" expresses an obligation in the past.
+
+Q255. He has been working all day. He ___ be tired.
+A) Musts
+B) Must to
+C) Must
+D) Is must
+Answer: C) Must
+Explanation: "Must" can express a strong logical deduction.
+
+Q256. Choose the correct question.
+A) Do she has to attend?
+B) Does she has to attend?
+C) Does she have attend?
+D) Does she have to attend?
+Answer: D) Does she have to attend?
+Explanation: After "does", the base form "have" is used.
+
+Q257. You ___ be careful while crossing the road.
+A) Must
+B) Musts
+C) Must to
+D) Are must
+Answer: A) Must
+Explanation: "Must" expresses strong necessity.
+
+Q258. I ___ wake up early every day to catch the school bus.
+A) Has to
+B) Have to
+C) Having to
+D) Have
+Answer: B) Have to
+Explanation: "Have to" expresses a regular necessity.
+
+Q259. Which sentence expresses a logical deduction?
+A) You must submit the application.
+B) You must follow the instructions.
+C) She must be at home because her car is outside.
+D) Students must wear uniforms.
+Answer: C) She must be at home because her car is outside.
+Explanation: "Must" indicates a strong conclusion based on available evidence.
+
+Q260. We ___ attend the meeting next Monday because it is compulsory.
+A) Will has to
+B) Will had to
+C) Will have
+D) Will have to
+Answer: D) Will have to
+Explanation: "Will have to" expresses future obligation.
+
+Q261. Which is the correct negative form of "must"?
+A) Must not
+B) Does not must
+C) Do not must
+D) Must not to
+Answer: A) Must not
+Explanation: The negative is formed by placing "not" after "must".
+
+Q262. Which is the contracted form of "must not"?
+A) Mightn't
+B) Mustn't
+C) Shouldn't
+D) Couldn't
+Answer: B) Mustn't
+Explanation: "Mustn't" is the contraction of "must not".
+
+Q263. Students ___ bring their identity cards to the examination hall.
+A) Must bringing
+B) Must to bring
+C) Must bring
+D) Must brings
+Answer: C) Must bring
+Explanation: "Must" expresses a compulsory requirement.
+
+Q264. Choose the correct sentence.
+A) He have to work hard.
+B) He has work hard.
+C) He has to works hard.
+D) He has to work hard.
+Answer: D) He has to work hard.
+Explanation: "Has to" is followed by the base form of the main verb.
+
+Q265. You ___ touch the exhibits in the museum. It is strictly forbidden.
+A) Must not
+B) Do not have to
+C) Might
+D) Could
+Answer: A) Must not
+Explanation: "Must not" expresses strict prohibition.
+
+Q266. She ___ cook dinner tonight because we are eating at a restaurant.
+A) Must not to
+B) Does not have to
+C) Do not have to
+D) Does not has to
+Answer: B) Does not have to
+Explanation: "Does not have to" indicates that cooking is unnecessary.
+
+Q267. Which sentence expresses past necessity?
+A) I must finish my homework.
+B) I have to finish my homework.
+C) I had to finish my homework yesterday.
+D) I will have to finish my homework tomorrow.
+Answer: C) I had to finish my homework yesterday.
+Explanation: "Had to" expresses past obligation or necessity.
+
+Q268. He must have ___ his keys somewhere.
+A) Lose
+B) Loses
+C) Losing
+D) Lost
+Answer: D) Lost
+Explanation: Must have + past participle expresses a strong deduction about the past.
+
+Q269. The ground is wet. It ___ have rained last night.
+A) Must
+B) Musts
+C) Must to
+D) Is must
+Answer: A) Must
+Explanation: "Must have rained" expresses a strong logical conclusion about the past.
+
+Q270. Which sentence correctly expresses future necessity?
+A) She will has to attend the meeting.
+B) She will have to attend the meeting.
+C) She will had to attend the meeting.
+D) She will have attend the meeting.
+Answer: B) She will have to attend the meeting.
+Explanation: Future obligation is expressed using "will have to".
+
+Q271. You ___ respect the privacy of others.
+A) Must respects
+B) Must to respect
+C) Must respect
+D) Must respecting
+Answer: C) Must respect
+Explanation: "Must" expresses strong moral responsibility.
+
+Q272. Which sentence expresses absence of past obligation?
+A) I must not go yesterday.
+B) I do not have to go yesterday.
+C) I had not to went yesterday.
+D) I did not have to go yesterday.
+Answer: D) I did not have to go yesterday.
+Explanation: "Did not have to" expresses a lack of necessity in the past.
+
+Q273. ___ I submit the form today?
+A) Must
+B) Do must
+C) Am must
+D) Must to
+Answer: A) Must
+Explanation: "Must I" asks whether an action is compulsory.
+
+Q274. Choose the correct short answer: "Must I attend the optional session?"
+A) No, you must not to.
+B) No, you need not.
+C) No, you does not must.
+D) No, you have not attend.
+Answer: B) No, you need not.
+Explanation: "Need not" indicates that attendance is not necessary.
+
+Q275. He ___ pay the electricity bill every month.
+A) Have to
+B) Having to
+C) Has to
+D) Has
+Answer: C) Has to
+Explanation: "Has to" expresses a recurring obligation with a singular subject.
+
+Q276. Which sentence is incorrect?
+A) We must follow the rules.
+B) She has to attend the class.
+C) They had to leave early.
+D) He must to finish his work.
+Answer: D) He must to finish his work.
+Explanation: "Must" does not take "to" before the main verb.
+
+Q277. The doctor told him that he ___ take complete rest.
+A) Had to
+B) Have to
+C) Must to
+D) Having to
+Answer: A) Had to
+Explanation: "Had to" expresses necessity in a past reporting context.
+
+Q278. Which sentence expresses a strong deduction about a past event?
+A) She must complete her homework.
+B) She must have forgotten the appointment.
+C) She has to complete her homework.
+D) She will have to attend the meeting.
+Answer: B) She must have forgotten the appointment.
+Explanation: Must have + past participle expresses a strong conclusion about the past.
+
+Q279. Choose the correct passive construction.
+A) The application must submitted today.
+B) The application must be submit today.
+C) The application must be submitted today.
+D) The application must been submitted today.
+Answer: C) The application must be submitted today.
+Explanation: Must + be + past participle forms the modal passive voice.
+
+Q280. You ___ share your password with anyone. It is strictly prohibited.
+A) Do not have to
+B) Might
+C) Could
+D) Must not
+Answer: D) Must not
+Explanation: "Must not" expresses a strict prohibition.
+
+Q281. What is the correct structure of "must"?
+A) Must + base verb
+B) Must + to-infinitive
+C) Must + past tense verb
+D) Must + verb-ing alone
+Answer: A) Must + base verb
+Explanation: "Must" is followed by the bare infinitive.
+
+Q282. They ___ wait for two hours yesterday because the train was late.
+A) Have to
+B) Had to
+C) Has to
+D) Must to
+Answer: B) Had to
+Explanation: "Had to" expresses necessity caused by past circumstances.
+
+Q283. Which sentence uses "have to" correctly?
+A) She have to study.
+B) He have to study.
+C) They have to study.
+D) Ravi have to study.
+Answer: C) They have to study.
+Explanation: "Have to" is used with plural subjects in the present tense.
+
+Q284. She does not ___ attend the extra class.
+A) Has to
+B) Had to
+C) Having to
+D) Have to
+Answer: D) Have to
+Explanation: The auxiliary "does" requires the base form "have".
+
+Q285. All passengers ___ show their tickets before boarding.
+A) Must
+B) Musts
+C) Must to
+D) Are must
+Answer: A) Must
+Explanation: "Must" expresses a compulsory rule.
+
+Q286. Choose the correct question about past obligation.
+A) Did you had to leave early?
+B) Did you have to leave early?
+C) Do you had to leave early?
+D) Did you have leave early?
+Answer: B) Did you have to leave early?
+Explanation: After "did", the base form "have" is used.
+
+Q287. Which expression means that an action is compulsory?
+A) Might do
+B) Could do
+C) Have to do
+D) Need not do
+Answer: C) Have to do
+Explanation: "Have to" expresses necessity or obligation.
+
+Q288. I ___ buy a new notebook because my old one is full.
+A) Has to
+B) Having to
+C) Have
+D) Have to
+Answer: D) Have to
+Explanation: "Have to" expresses necessity arising from circumstances.
+
+Q289. You must have ___ the wrong answer.
+A) Written
+B) Wrote
+C) Write
+D) Writing
+Answer: A) Written
+Explanation: "Must have" is followed by the past participle.
+
+Q290. Which sentence expresses an optional action?
+A) You must attend the programme.
+B) You do not have to attend the programme.
+C) You have to attend the programme.
+D) You must not attend the programme.
+Answer: B) You do not have to attend the programme.
+Explanation: "Do not have to" means attendance is not compulsory.
+
+Q291. He ___ work late tomorrow because of an important deadline.
+A) Will has to
+B) Will had to
+C) Will have to
+D) Will having to
+Answer: C) Will have to
+Explanation: "Will have to" expresses future necessity.
+
+Q292. Which sentence correctly expresses a negative obligation with a singular subject?
+A) She do not have to work today.
+B) She does not has to work today.
+C) She does not have work today.
+D) She does not have to work today.
+Answer: D) She does not have to work today.
+Explanation: "Does not have to" expresses absence of necessity with a singular subject.
+
+Q293. The students ___ maintain discipline during the examination.
+A) Must
+B) Musts
+C) Must to
+D) Are must
+Answer: A) Must
+Explanation: "Must" expresses a strict requirement.
+
+Q294. Which sentence expresses necessity caused by an external rule?
+A) I might wear a helmet.
+B) I have to wear a helmet because the law requires it.
+C) I could wear a helmet.
+D) I would wear a helmet if I had one.
+Answer: B) I have to wear a helmet because the law requires it.
+Explanation: "Have to" commonly expresses an obligation imposed by external rules.
+
+Q295. What is the conventional past equivalent of "must" when expressing obligation?
+A) Musted
+B) Has to
+C) Had to
+D) Would must
+Answer: C) Had to
+Explanation: "Had to" is generally used to express past obligation.
+
+Q296. Which sentence correctly uses "must have"?
+A) He must have went home.
+B) He must has gone home.
+C) He must had gone home.
+D) He must have gone home.
+Answer: D) He must have gone home.
+Explanation: "Gone" is the correct past participle after "must have".
+
+Q297. What does "must" express in "You must be exhausted after such a long journey"?
+A) Strong logical deduction
+B) Formal permission
+C) Past habit
+D) Polite request
+Answer: A) Strong logical deduction
+Explanation: The speaker draws a strong conclusion from the circumstances.
+
+Q298. What is the main difference between "must not" and "do not have to"?
+A) Both express strict prohibition.
+B) Must not expresses prohibition, while do not have to expresses absence of necessity.
+C) Both express past ability.
+D) Must not expresses permission, while do not have to expresses obligation.
+Answer: B) Must not expresses prohibition, while do not have to expresses absence of necessity.
+Explanation: A prohibited action is forbidden, whereas an unnecessary action is optional.
+
+Q299. Which sentence correctly expresses a present obligation?
+A) They has to complete the work.
+B) They having to complete the work.
+C) They have to complete the work.
+D) They have complete the work.
+Answer: C) They have to complete the work.
+Explanation: "Have to" is the correct present form with the subject "they".
+
+Q300. Which statement about "must" and "have to" is correct?
+A) Both express only permission.
+B) Both express only past habits.
+C) Must always requires "to" before the main verb.
+D) Both can express obligation, but have to has different forms for tense and subject.
+Answer: D) Both can express obligation, but have to has different forms for tense and subject.
+Explanation: "Must" has a fixed form, whereas "have to" changes into forms such as "has to", "had to" and "will have to".
+
