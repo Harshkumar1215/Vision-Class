@@ -1606,4 +1606,804 @@ D) Towards
 Answer: D) Towards
 Explanation: "Towards" indicates movement in a particular direction without necessarily reaching the destination.
 
+Q201. The helicopter was flying ___ the airport but had not reached it.
+A) At
+B) Towards
+C) In
+D) On
+Answer: B) Towards
+Explanation: "Towards" indicates movement in a particular direction.
+
+Q202. The workers carried the furniture ___ the building from the street.
+A) Into
+B) Above
+C) At
+D) Under
+Answer: A) Into
+Explanation: "Into" indicates movement from outside to inside.
+
+Q203. The passengers travelled from Patna ___ Kolkata.
+A) At
+B) In
+C) On
+D) To
+Answer: D) To
+Explanation: "To" indicates the destination of a journey.
+
+Q204. The little boy stepped ___ the classroom and entered the corridor.
+A) Into
+B) Onto
+C) Out of
+D) Above
+Answer: C) Out of
+Explanation: "Out of" indicates movement from an interior space to the outside.
+
+Q205. The monkey jumped ___ the roof and landed on its surface.
+A) Onto
+B) At
+C) In
+D) Through
+Answer: A) Onto
+Explanation: "Onto" indicates movement to a surface.
+
+Q206. The cyclist moved ___ the approaching vehicle to avoid a collision.
+A) Towards
+B) Into
+C) Onto
+D) Away from
+Answer: D) Away from
+Explanation: "Away from" indicates movement that increases distance.
+
+Q207. The water flowed ___ the hillside towards the valley.
+A) Up
+B) Down
+C) Above
+D) At
+Answer: B) Down
+Explanation: "Down" indicates movement towards a lower position.
+
+Q208. The climbers continued walking ___ the slope towards the summit.
+A) Under
+B) Down
+C) Up
+D) At
+Answer: C) Up
+Explanation: "Up" indicates movement towards a higher position.
+
+Q209. The letter was sent ___ Chennai to Hyderabad.
+A) From
+B) At
+C) On
+D) Into
+Answer: A) From
+Explanation: "From" indicates the starting point or origin.
+
+Q210. The glass slipped ___ the tray and fell to the floor.
+A) Into
+B) Towards
+C) Above
+D) Off
+Answer: D) Off
+Explanation: "Off" indicates movement away from a supporting surface.
+
+Q211. Which preposition indicates the destination of a journey?
+A) From
+B) To
+C) Under
+D) At
+Answer: B) To
+Explanation: "To" indicates the destination towards which someone or something moves.
+
+Q212. Which preposition indicates movement towards the interior of a place?
+A) On
+B) At
+C) Into
+D) Above
+Answer: C) Into
+Explanation: "Into" expresses movement from outside to inside.
+
+Q213. Which expression indicates movement away from an interior space?
+A) Out of
+B) Into
+C) Towards
+D) Onto
+Answer: A) Out of
+Explanation: "Out of" indicates movement from inside to outside.
+
+Q214. Which sentence correctly expresses direction?
+A) He went at the market.
+B) He went on the market.
+C) He went under the market.
+D) He went to the market.
+Answer: D) He went to the market.
+Explanation: "To" identifies the destination of the movement.
+
+Q215. Which preposition indicates the origin of movement?
+A) To
+B) From
+C) Into
+D) Onto
+Answer: B) From
+Explanation: "From" identifies the starting point of movement.
+
+Q216. Which sentence correctly uses "towards"?
+A) She is towards the room yesterday.
+B) She walked towards at the station.
+C) She walked towards the station.
+D) She walked towards of the station.
+Answer: C) She walked towards the station.
+Explanation: "Towards" directly precedes the noun indicating the direction of movement.
+
+Q217. Which preposition indicates movement to the surface of an object?
+A) Onto
+B) Into
+C) Under
+D) At
+Answer: A) Onto
+Explanation: "Onto" expresses movement resulting in contact with a surface.
+
+Q218. Which sentence correctly expresses upward movement?
+A) He climbed at the ladder.
+B) He climbed into the ladder.
+C) He climbed under the ladder to reach the roof.
+D) He climbed up the ladder to reach the roof.
+Answer: D) He climbed up the ladder to reach the roof.
+Explanation: "Up" indicates movement towards a higher position.
+
+Q219. Identify the preposition of direction: "The boat sailed towards the island."
+A) Boat
+B) Towards
+C) Sailed
+D) Island
+Answer: B) Towards
+Explanation: "Towards" indicates the direction in which the boat sailed.
+
+Q220. Which statement about prepositions of direction is correct?
+A) They indicate only time.
+B) They indicate only possession.
+C) They express the direction, origin or destination of movement.
+D) They describe only stationary positions.
+Answer: C) They express the direction, origin or destination of movement.
+Explanation: Prepositions of direction describe where movement begins or where it is directed.
+
+Q221. The train passed ___ a long tunnel.
+A) Through
+B) Above
+C) At
+D) Onto
+Answer: A) Through
+Explanation: "Through" indicates movement within a passage from one end to another.
+
+Q222. The children walked ___ the road to reach the opposite side.
+A) Along
+B) Into
+C) Across
+D) Above
+Answer: C) Across
+Explanation: "Across" indicates movement from one side to another.
+
+Q223. The tourists walked ___ the riverbank, following its course.
+A) Into
+B) Along
+C) Across
+D) Above
+Answer: B) Along
+Explanation: "Along" indicates movement following the length of something.
+
+Q224. The athlete jumped ___ the hurdle without touching it.
+A) Into
+B) At
+C) Through
+D) Over
+Answer: D) Over
+Explanation: "Over" indicates movement above an obstacle from one side to another.
+
+Q225. The dog ran ___ the gate without entering the property.
+A) Past
+B) Into
+C) Onto
+D) Under
+Answer: A) Past
+Explanation: "Past" indicates movement beyond a particular point.
+
+Q226. The children ran ___ the playground in a circular path.
+A) Into
+B) Above
+C) Around
+D) At
+Answer: C) Around
+Explanation: "Around" indicates movement following a circular or surrounding path.
+
+Q227. The swimmer moved ___ the river from one bank to the other.
+A) Along
+B) Across
+C) At
+D) Onto
+Answer: B) Across
+Explanation: "Across" indicates movement between opposite sides.
+
+Q228. The mouse crawled ___ the narrow opening and emerged on the other side.
+A) Above
+B) Onto
+C) At
+D) Through
+Answer: D) Through
+Explanation: "Through" indicates movement within and beyond an opening.
+
+Q229. The boy walked ___ the pavement, following the street.
+A) Along
+B) Into
+C) Above
+D) Across
+Answer: A) Along
+Explanation: "Along" indicates movement following a linear path.
+
+Q230. The bird flew ___ the wall and landed on the other side.
+A) Into
+B) At
+C) Over
+D) Along
+Answer: C) Over
+Explanation: "Over" indicates movement above and beyond an obstacle.
+
+Q231. The bus drove ___ the hospital without stopping.
+A) Into
+B) Past
+C) Onto
+D) Under
+Answer: B) Past
+Explanation: "Past" indicates movement beyond a particular location.
+
+Q232. The Earth revolves ___ the Sun.
+A) Through
+B) Across
+C) Into
+D) Around
+Answer: D) Around
+Explanation: "Around" indicates orbital or circular movement.
+
+Q233. The hikers walked ___ the forest from one end to the other.
+A) Through
+B) Onto
+C) At
+D) Above
+Answer: A) Through
+Explanation: "Through" indicates movement within and across an area.
+
+Q234. The pedestrians walked ___ the bridge from one end to the other.
+A) Into
+B) At
+C) Across
+D) Under
+Answer: C) Across
+Explanation: "Across" indicates movement from one side or end to another.
+
+Q235. The runners continued ___ the marked track, following its length.
+A) Into
+B) Along
+C) At
+D) Above
+Answer: B) Along
+Explanation: "Along" indicates movement following the course of a path.
+
+Q236. The boat passed ___ the bridge without touching it.
+A) Onto
+B) Into
+C) At
+D) Under
+Answer: D) Under
+Explanation: "Under" indicates movement beneath an object.
+
+Q237. The horse jumped ___ the fence and landed on the opposite side.
+A) Over
+B) Into
+C) At
+D) Along
+Answer: A) Over
+Explanation: "Over" indicates movement above and beyond an obstacle.
+
+Q238. The procession moved ___ the main street, following its route.
+A) Into
+B) Above
+C) Along
+D) At
+Answer: C) Along
+Explanation: "Along" indicates movement following the length of a street.
+
+Q239. The cyclist rode ___ the school without stopping.
+A) Into
+B) Past
+C) Onto
+D) At
+Answer: B) Past
+Explanation: "Past" indicates movement beyond a particular place.
+
+Q240. The dancers moved ___ the stage in a circular formation.
+A) Into
+B) Above
+C) At
+D) Around
+Answer: D) Around
+Explanation: "Around" indicates movement following a circular path.
+
+Q241. The water passed ___ a narrow pipe.
+A) Through
+B) Onto
+C) At
+D) Above
+Answer: A) Through
+Explanation: "Through" indicates movement within a channel or passage.
+
+Q242. The soldiers marched ___ the field from its western side to its eastern side.
+A) Along
+B) Into
+C) Across
+D) At
+Answer: C) Across
+Explanation: "Across" indicates movement from one side of an area to another.
+
+Q243. The puppy crawled ___ the sofa to reach the toy beneath it.
+A) Above
+B) Under
+C) Onto
+D) Over
+Answer: B) Under
+Explanation: "Under" indicates movement into or through a position beneath something.
+
+Q244. The airplane flew ___ the mountains at a higher altitude.
+A) Into
+B) Under
+C) At
+D) Over
+Answer: D) Over
+Explanation: "Over" indicates movement above an area or object.
+
+Q245. The tourists strolled ___ the beach, following the coastline.
+A) Along
+B) Into
+C) Above
+D) At
+Answer: A) Along
+Explanation: "Along" indicates movement following the length of a place.
+
+Q246. The ball rolled ___ the open doorway and entered the next room.
+A) Above
+B) At
+C) Through
+D) Onto
+Answer: C) Through
+Explanation: "Through" indicates movement from one side of an opening to the other.
+
+Q247. The children ran ___ the tree several times in circles.
+A) Into
+B) Around
+C) Above
+D) At
+Answer: B) Around
+Explanation: "Around" indicates movement surrounding a central object.
+
+Q248. The taxi went ___ our house without stopping.
+A) Into
+B) Onto
+C) Under
+D) Past
+Answer: D) Past
+Explanation: "Past" indicates movement beyond a particular location.
+
+Q249. The woman stepped ___ the puddle without getting her feet wet.
+A) Over
+B) Into
+C) At
+D) Under
+Answer: A) Over
+Explanation: "Over" indicates movement above and beyond something.
+
+Q250. The railway line passes ___ several tunnels.
+A) Onto
+B) At
+C) Through
+D) Above
+Answer: C) Through
+Explanation: "Through" indicates movement or passage within enclosed spaces.
+
+Q251. The boy ran ___ the courtyard from one corner to the opposite corner.
+A) Into
+B) Across
+C) At
+D) Above
+Answer: B) Across
+Explanation: "Across" indicates movement from one side of an area to another.
+
+Q252. The river flows ___ the bridge.
+A) Onto
+B) Above
+C) At
+D) Under
+Answer: D) Under
+Explanation: "Under" indicates movement beneath the bridge.
+
+Q253. The travellers followed a path ___ the edge of the lake.
+A) Along
+B) Into
+C) Above
+D) At
+Answer: A) Along
+Explanation: "Along" indicates movement following the course of a boundary.
+
+Q254. The bus passed ___ several villages without stopping in them.
+A) Into
+B) Onto
+C) Past
+D) At
+Answer: C) Past
+Explanation: "Past" indicates movement beyond particular places.
+
+Q255. The moon travels ___ the Earth.
+A) Through
+B) Around
+C) Into
+D) Across
+Answer: B) Around
+Explanation: "Around" indicates orbital movement.
+
+Q256. The cat leapt ___ the small barrier and landed beyond it.
+A) Into
+B) Under
+C) At
+D) Over
+Answer: D) Over
+Explanation: "Over" indicates movement above and beyond a barrier.
+
+Q257. The rescue team walked ___ the shallow stream from one bank to the other.
+A) Across
+B) Along
+C) At
+D) Onto
+Answer: A) Across
+Explanation: "Across" indicates movement between opposite sides.
+
+Q258. The light passed ___ the transparent glass.
+A) Onto
+B) At
+C) Through
+D) Along
+Answer: C) Through
+Explanation: "Through" indicates passage from one side of a medium to another.
+
+Q259. The child crawled ___ the table to retrieve the ball beneath it.
+A) Above
+B) Under
+C) Over
+D) Onto
+Answer: B) Under
+Explanation: "Under" indicates movement beneath an object.
+
+Q260. The marathon runners moved ___ the coastal road, following its entire length.
+A) Into
+B) Above
+C) At
+D) Along
+Answer: D) Along
+Explanation: "Along" indicates movement following a particular route.
+
+Q261. Which preposition indicates movement from one side to the other?
+A) Across
+B) At
+C) Beside
+D) Near
+Answer: A) Across
+Explanation: "Across" expresses movement between opposite sides.
+
+Q262. Which preposition indicates movement within a passage or enclosed space?
+A) Above
+B) Beside
+C) Through
+D) At
+Answer: C) Through
+Explanation: "Through" indicates passage within and beyond a space.
+
+Q263. Which preposition indicates movement following the length of a road?
+A) Into
+B) Along
+C) Above
+D) At
+Answer: B) Along
+Explanation: "Along" expresses movement following a linear route.
+
+Q264. Which sentence correctly uses a preposition of movement?
+A) The train passed at the tunnel.
+B) The train passed onto the tunnel.
+C) The train passed in the tunnel from one end to the other.
+D) The train passed through the tunnel.
+Answer: D) The train passed through the tunnel.
+Explanation: "Through" expresses movement within a tunnel from one end to another.
+
+Q265. Which preposition indicates movement beyond a particular point?
+A) Past
+B) Inside
+C) Beside
+D) Between
+Answer: A) Past
+Explanation: "Past" indicates movement beyond a person, object or place.
+
+Q266. Identify the preposition of movement: "The children ran across the field."
+A) Children
+B) Ran
+C) Across
+D) Field
+Answer: C) Across
+Explanation: "Across" indicates movement from one side of the field to another.
+
+Q267. Which expression indicates circular movement?
+A) At the park
+B) Around the park
+C) Inside the park
+D) Beside the park
+Answer: B) Around the park
+Explanation: "Around" can describe movement following a circular route.
+
+Q268. Which sentence correctly expresses movement above an obstacle?
+A) The horse jumped at the fence.
+B) The horse jumped into the fence.
+C) The horse jumped beside the fence.
+D) The horse jumped over the fence.
+Answer: D) The horse jumped over the fence.
+Explanation: "Over" indicates movement above and beyond an obstacle.
+
+Q269. Which pair contains prepositions commonly used to describe movement?
+A) Across and through
+B) At and beside
+C) Near and inside
+D) Between and behind
+Answer: A) Across and through
+Explanation: Both "across" and "through" describe paths of movement.
+
+Q270. What is the main function of prepositions of movement?
+A) To indicate ownership
+B) To indicate verb tense
+C) To describe the path followed by a moving person or object
+D) To indicate only a specific time
+Answer: C) To describe the path followed by a moving person or object
+Explanation: Prepositions of movement describe how someone or something moves through space.
+
+Q271. The novel was written ___ a famous author.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" identifies the agent who performed the action in a passive sentence.
+
+Q272. She cut the vegetables ___ a sharp knife.
+A) With
+B) By
+C) At
+D) From
+Answer: A) With
+Explanation: "With" identifies the instrument used to perform an action.
+
+Q273. The classroom was decorated ___ the students.
+A) With
+B) At
+C) From
+D) By
+Answer: D) By
+Explanation: "By" identifies the people who performed the action.
+
+Q274. The carpenter drove the nail into the wood ___ a hammer.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the tool used to perform the action.
+
+Q275. The poem was composed ___ William Wordsworth.
+A) By
+B) With
+C) At
+D) In
+Answer: A) By
+Explanation: "By" identifies the person responsible for composing the poem.
+
+Q276. The farmer dug the soil ___ a spade.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" introduces the instrument used for digging.
+
+Q277. The patient was examined ___ the doctor.
+A) With
+B) By
+C) From
+D) At
+Answer: B) By
+Explanation: "By" identifies the agent performing the examination.
+
+Q278. The artist painted the picture ___ a brush.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the instrument used for painting.
+
+Q279. The school building was designed ___ an architect.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the person who designed the building.
+
+Q280. The mechanic tightened the bolt ___ a spanner.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the tool used to tighten the bolt.
+
+Q281. The song was sung ___ a talented musician.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" identifies the performer in a passive construction.
+
+Q282. The tailor measured the cloth ___ a measuring tape.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the instrument used for measurement.
+
+Q283. The homework was checked ___ the teacher.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the person responsible for checking the homework.
+
+Q284. The student drew a circle ___ a compass.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the instrument used for drawing.
+
+Q285. The bridge was constructed ___ experienced engineers.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" identifies the people who performed the construction.
+
+Q286. She opened the locked door ___ a key.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the instrument used to open the door.
+
+Q287. The cake was prepared ___ my mother.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the person who prepared the cake.
+
+Q288. The gardener trimmed the plants ___ a pair of garden shears.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the instrument used for trimming.
+
+Q289. The competition was organised ___ the school authorities.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" introduces the agents responsible for organising the competition.
+
+Q290. The student wrote the answer ___ a blue pen.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the instrument used for writing.
+
+Q291. The window was cleaned ___ the caretaker.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the person who performed the cleaning.
+
+Q292. The photographer took the picture ___ a digital camera.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the instrument used to take the photograph.
+
+Q293. The prizes were distributed ___ the principal.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" identifies the person who distributed the prizes.
+
+Q294. The scientist observed the specimen ___ a microscope.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the instrument used for observation.
+
+Q295. The report was prepared ___ a team of researchers.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the agents responsible for preparing the report.
+
+Q296. The electrician checked the voltage ___ a multimeter.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the measuring instrument used.
+
+Q297. The national anthem was performed ___ the school choir.
+A) With
+B) By
+C) At
+D) From
+Answer: B) By
+Explanation: "By" identifies the group responsible for the performance.
+
+Q298. The chef stirred the soup ___ a wooden spoon.
+A) By
+B) At
+C) With
+D) From
+Answer: C) With
+Explanation: "With" identifies the utensil used for stirring.
+
+Q299. The invitation cards were printed ___ a local printing company.
+A) By
+B) With
+C) At
+D) From
+Answer: A) By
+Explanation: "By" identifies the organisation responsible for performing the action.
+
+Q300. The student measured the length of the notebook ___ a ruler.
+A) By
+B) At
+C) From
+D) With
+Answer: D) With
+Explanation: "With" identifies the instrument used to measure length.
+
 
