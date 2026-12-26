@@ -1,10 +1,44 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vision_class/design_system/theme_controller.dart';
 import 'package:vision_class/navigation/student_navigation_shell.dart';
 import 'package:vision_class/screens/settings_screen.dart';
+import 'package:vision_class/services/local_learning_store.dart';
 
 void main() {
+  testWidgets('settings apply and save without a cached account', (tester) async {
+    SharedPreferences.setMockInitialValues({'selected_class': 10});
+    final controller = VisionThemeController.instance;
+    addTearDown(() => controller.applyPreferences(LocalLearningStore.defaultSettings));
+    await tester.pumpWidget(const MaterialApp(home: SettingsScreen()));
+    await tester.pumpAndSettle();
+
+    await tester.tap(find.text('System Default'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Dark Theme').last);
+    await tester.pumpAndSettle();
+    expect(controller.value, ThemeMode.dark);
+
+    await tester.ensureVisible(find.text('Haptic Vibration'));
+    await tester.tap(find.text('Haptic Vibration'));
+    await tester.ensureVisible(find.text('Reduced Motion'));
+    await tester.tap(find.text('Reduced Motion'));
+    await tester.pumpAndSettle();
+
+    expect(controller.vibrationEnabled, isFalse);
+    expect(controller.reducedMotion.value, isTrue);
+    final settings = await LocalLearningStore().loadSettings();
+    expect(settings['theme'], 'dark');
+    expect(settings['vibration'], isFalse);
+    expect(settings['reducedMotion'], isTrue);
+
+    await tester.scrollUntilVisible(find.text('Clear Bookmarks'), 250);
+    await tester.tap(find.text('Clear Bookmarks'));
+    await tester.pumpAndSettle();
+    expect(find.text('Clear bookmarks?'), findsOneWidget);
+  });
+
   testWidgets(
     'Settings tab places banners and native ad below its settings card',
     (tester) async {
