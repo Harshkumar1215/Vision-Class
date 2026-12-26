@@ -3207,3 +3207,803 @@ D) Every
 Answer: C) A little
 Explanation: "A little" expresses a small amount of help, which is an uncountable noun.  
 
+Q401. He has very ___ patience with careless behaviour.
+A) Few
+B) Little
+C) A little
+D) Many
+Answer: B) Little
+Explanation: "Very little" indicates an extremely small amount of patience.
+
+Q402. Please add ___ salt to the soup.
+A) A little
+B) A few
+C) Many
+D) Every
+Answer: A) A little
+Explanation: "A little" expresses a small quantity of an uncountable noun.
+
+Q403. She lost ___ courage she had and gave up completely.
+A) Few
+B) Many
+C) Every
+D) The little
+Answer: D) The little
+Explanation: "The little" refers to the entire small amount of courage she possessed.
+
+Q404. There is ___ evidence to support the claim, making it difficult to prove.
+A) Many
+B) Few
+C) Little
+D) Every
+Answer: C) Little
+Explanation: "Little" indicates an insufficient quantity of evidence.
+
+Q405. We have ___ fuel left, enough to reach the nearest petrol station.
+A) A little
+B) A few
+C) Many
+D) Every
+Answer: A) A little
+Explanation: "A little" indicates a small but sufficient quantity.
+
+Q406. He invested ___ capital he possessed in his business, keeping none in reserve.
+A) Few
+B) The little
+C) Many
+D) Every
+Answer: B) The little
+Explanation: "The little" refers to the entire limited amount of capital.
+
+Q407. Which determiner means "hardly any" with uncountable nouns?
+A) A few
+B) The little
+C) A little
+D) Little
+Answer: D) Little
+Explanation: "Little" expresses a very small quantity with a negative meaning.
+
+Q408. Which sentence expresses a positive sense of quantity?
+A) There is hardly any water.
+B) There is very little water.
+C) There is a little water.
+D) There is no water.
+Answer: C) There is a little water.
+Explanation: "A little" emphasises that some water is available.
+
+Q409. Which expression refers to an entire specific small quantity?
+A) The little
+B) Little
+C) A little
+D) Many
+Answer: A) The little
+Explanation: "The little" refers to the whole of an identified small quantity.
+
+Q410. Which sentence correctly uses "a little"?
+A) She bought a little pencils.
+B) She added a little butter.
+C) She collected a little stamps.
+D) She invited a little friends.
+Answer: B) She added a little butter.
+Explanation: "Butter" is uncountable and can be modified by "a little".
+
+Q411. Which sentence contains an incorrect determiner?
+A) He has little experience.
+B) She needs a little rest.
+C) There is little hope.
+D) He bought a little chairs.
+Answer: D) He bought a little chairs.
+Explanation: "Chairs" is a plural countable noun and requires "a few".
+
+Q412. The farmer used ___ land he owned for cultivation, leaving none unused.
+A) Many
+B) Few
+C) The little
+D) Every
+Answer: C) The little
+Explanation: "The little" refers to the entire small area of land.
+
+Q413. There is ___ demand for this product, so the company may stop producing it.
+A) Little
+B) Many
+C) Few
+D) Every
+Answer: A) Little
+Explanation: "Little" indicates an insufficient level of demand.
+
+Q414. She speaks ___ English, enough to communicate with tourists.
+A) Many
+B) A few
+C) Every
+D) A little
+Answer: D) A little
+Explanation: "A little" indicates some knowledge of the language.
+
+Q415. Which noun can correctly follow "a little"?
+A) Books
+B) Furniture
+C) Students
+D) Houses
+Answer: B) Furniture
+Explanation: "Furniture" is an uncountable noun.
+
+Q416. Identify the incorrect expression.
+A) Little knowledge
+B) A little milk
+C) A little apples
+D) The little money available
+Answer: C) A little apples
+Explanation: The plural countable noun "apples" requires "a few".
+
+Q417. What does "little progress" suggest?
+A) Hardly any progress
+B) A large amount of progress
+C) Complete success
+D) Several achievements
+Answer: A) Hardly any progress
+Explanation: "Little" emphasises the inadequacy of the amount.
+
+Q418. What does "the little information available" mean?
+A) No information is available.
+B) Unlimited information is available.
+C) Several documents are available.
+D) All of the small amount of information available.
+Answer: D) All of the small amount of information available.
+Explanation: "The little" identifies an entire limited quantity.
+
+Q419. Which type of noun normally follows "little", "a little" and "the little" when they express quantity?
+A) Plural countable nouns
+B) Uncountable nouns
+C) Proper nouns
+D) Singular countable nouns
+Answer: B) Uncountable nouns
+Explanation: These determiners express amounts rather than numbers of individual objects.
+
+Q420. Which statement correctly distinguishes "little", "a little" and "the little"?
+A) All three indicate a large quantity.
+B) All three have exactly the same meaning.
+C) "Little" means hardly any, "a little" means some, and "the little" means the entire specific small amount.
+D) All three are used exclusively with plural countable nouns.
+Answer: C) "Little" means hardly any, "a little" means some, and "the little" means the entire specific small amount.
+Explanation: These determiners differ in their meaning and definiteness.
+
+Q421. ___ student must bring an identity card to the examination hall.
+A) Every
+B) Many
+C) Much
+D) Those
+Answer: A) Every
+Explanation: "Every" refers to all members of a group individually.
+
+Q422. ___ of the five players received a medal.
+A) Every
+B) Much
+C) Each
+D) Any
+Answer: C) Each
+Explanation: "Each of" refers individually to members of a specified group.
+
+Q423. You may choose ___ of the two available routes; both lead to the station.
+A) Every
+B) Either
+C) Neither
+D) Much
+Answer: B) Either
+Explanation: "Either" indicates one or the other of two alternatives.
+
+Q424. ___ of the two answers is correct; both are wrong.
+A) Either
+B) Every
+C) Both
+D) Neither
+Answer: D) Neither
+Explanation: "Neither" means not one and not the other of two alternatives.
+
+Q425. ___ child in the school received a free textbook.
+A) Many
+B) Every
+C) Much
+D) Those
+Answer: B) Every
+Explanation: "Every" includes all children individually and modifies a singular noun.
+
+Q426. The teacher gave a separate worksheet to ___ of the students.
+A) Each
+B) Every
+C) Much
+D) Little
+Answer: A) Each
+Explanation: "Each of" emphasises individual members of a group.
+
+Q427. There are two doors, and you may enter through ___ door.
+A) Neither
+B) Both
+C) Every
+D) Either
+Answer: D) Either
+Explanation: "Either" allows a choice between two doors.
+
+Q428. ___ candidate was selected because both failed the interview.
+A) Either
+B) Both
+C) Neither
+D) Many
+Answer: C) Neither
+Explanation: "Neither" indicates that both candidates were unsuccessful.
+
+Q429. Which determiner emphasises individual members of a group?
+A) Each
+B) Much
+C) Many
+D) Little
+Answer: A) Each
+Explanation: "Each" considers members separately.
+
+Q430. ___ of the ten questions carries equal marks.
+A) Every
+B) Many
+C) Much
+D) Each
+Answer: D) Each
+Explanation: "Each of" refers to every question individually.
+
+Q431. ___ side of the road has a footpath; there is one on both sides.
+A) Neither
+B) Either
+C) Many
+D) Much
+Answer: B) Either
+Explanation: "Either side" can mean each of the two sides.
+
+Q432. ___ of these two pens works; both are broken.
+A) Either
+B) Every
+C) Neither
+D) Both
+Answer: C) Neither
+Explanation: "Neither" indicates that not one of the two pens works.
+
+Q433. Which sentence correctly uses "every"?
+A) Every student is present.
+B) Every students are present.
+C) Every student are present.
+D) Every of students is present.
+Answer: A) Every student is present.
+Explanation: "Every" is followed by a singular countable noun and a singular verb.
+
+Q434. Which sentence correctly uses "each"?
+A) Each of student is ready.
+B) Each of the student are ready.
+C) Each of students is ready.
+D) Each of the students is ready.
+Answer: D) Each of the students is ready.
+Explanation: "Each of" can be followed by "the" and a plural countable noun.
+
+Q435. ___ of the two brothers received a separate certificate.
+A) Every
+B) Each
+C) Much
+D) Many
+Answer: B) Each
+Explanation: "Each" can refer individually to the members of a group of two.
+
+Q436. You can select ___ colour from these two options.
+A) Neither
+B) Both
+C) Either
+D) Much
+Answer: C) Either
+Explanation: "Either" indicates a choice between two alternatives.
+
+Q437. ___ of the two roads is safe during the flood; both are closed.
+A) Neither
+B) Either
+C) Both
+D) Every
+Answer: A) Neither
+Explanation: "Neither" indicates that both roads are unsuitable.
+
+Q438. The school organises a sports competition ___ year.
+A) Many
+B) Much
+C) Those
+D) Every
+Answer: D) Every
+Explanation: "Every year" indicates regular annual repetition.
+
+Q439. The examiner checked ___ of the answer sheets individually.
+A) Every
+B) Each
+C) Much
+D) Little
+Answer: B) Each
+Explanation: "Each of" emphasises separate consideration of individual items.
+
+Q440. Which determiner means "one or the other of two"?
+A) Neither
+B) Every
+C) Either
+D) Much
+Answer: C) Either
+Explanation: "Either" refers to one of two possible choices.
+
+Q441. Which determiner means "not one and not the other of two"?
+A) Neither
+B) Each
+C) Either
+D) Every
+Answer: A) Neither
+Explanation: "Neither" excludes both alternatives.
+
+Q442. Which expression is grammatically incorrect?
+A) Every child
+B) Each student
+C) Either answer
+D) Every children
+Answer: D) Every children
+Explanation: "Every" normally modifies a singular countable noun.
+
+Q443. The medicine must be taken ___ four hours.
+A) Much
+B) Every
+C) Many
+D) Neither
+Answer: B) Every
+Explanation: "Every" can be used before a numerical time interval to indicate frequency.
+
+Q444. ___ of the six participants was given a different topic.
+A) Every
+B) Much
+C) Each
+D) Little
+Answer: C) Each
+Explanation: "Each of" refers to individual participants separately.
+
+Q445. Which sentence correctly uses "either"?
+A) You may take either book.
+B) You may take either books.
+C) You may take either a book.
+D) You may take either of book.
+Answer: A) You may take either book.
+Explanation: "Either" directly modifies a singular countable noun when referring to two alternatives.
+
+Q446. Which sentence correctly uses "neither"?
+A) Neither answers is correct.
+B) Neither of answer is correct.
+C) Neither of the answer are correct.
+D) Neither answer is correct.
+Answer: D) Neither answer is correct.
+Explanation: "Neither" directly modifies a singular countable noun.
+
+Q447. The teacher spoke to ___ of the parents separately.
+A) Every
+B) Each
+C) Much
+D) Little
+Answer: B) Each
+Explanation: "Each of" emphasises individual members of a group.
+
+Q448. ___ member of the committee must attend the meeting.
+A) Many
+B) Much
+C) Every
+D) Those
+Answer: C) Every
+Explanation: "Every" includes all members individually.
+
+Q449. There are two available seats. You may occupy ___ seat.
+A) Either
+B) Neither
+C) Both
+D) Many
+Answer: A) Either
+Explanation: "Either" permits a choice between two seats.
+
+Q450. ___ of the two shops sells medicines; both sell clothes.
+A) Either
+B) Every
+C) Both
+D) Neither
+Answer: D) Neither
+Explanation: "Neither" indicates that both shops fail to satisfy the stated condition.
+
+Q451. Which group contains only distributive determiners?
+A) My, your, his, her
+B) Each, every, either, neither
+C) This, that, these, those
+D) A, an, the
+Answer: B) Each, every, either, neither
+Explanation: Distributive determiners refer to members or alternatives individually.
+
+Q452. Which determiner cannot directly precede "of the students" in standard English?
+A) Each
+B) Some
+C) Every
+D) Many
+Answer: C) Every
+Explanation: "Every one of the students" is correct, but "every of the students" is not.
+
+Q453. Which expression is correct?
+A) Every one of the children
+B) Every of the children
+C) Every children
+D) Every of children
+Answer: A) Every one of the children
+Explanation: "Every one of" is used before a specified plural group.
+
+Q454. Which sentence contains an incorrect distributive determiner?
+A) Each player received a prize.
+B) Every student has a notebook.
+C) Either answer is acceptable.
+D) Neither answers is correct.
+Answer: D) Neither answers is correct.
+Explanation: "Neither" directly modifies the singular noun "answer".
+
+Q455. The two sisters received one gift ___.
+A) Every
+B) Each
+C) Much
+D) Neither
+Answer: B) Each
+Explanation: "Each" indicates that both sisters received individual gifts.
+
+Q456. Which expression correctly indicates a recurring interval?
+A) Each of two day
+B) Much two days
+C) Every two days
+D) Many two days
+Answer: C) Every two days
+Explanation: "Every" can modify numerical expressions to indicate regular intervals.
+
+Q457. Which determiner can refer to individual members of a group of two or more?
+A) Each
+B) Much
+C) Little
+D) An
+Answer: A) Each
+Explanation: "Each" considers the members of a group separately.
+
+Q458. Which sentence correctly uses a distributive determiner?
+A) Every boys has a bicycle.
+B) Each students has a pen.
+C) Neither books is useful.
+D) Each student has a pen.
+Answer: D) Each student has a pen.
+Explanation: "Each" directly modifies a singular countable noun.
+
+Q459. What is the main function of distributive determiners?
+A) To indicate ownership
+B) To refer to members or alternatives individually
+C) To indicate distance from the speaker
+D) To describe the tense of a verb
+Answer: B) To refer to members or alternatives individually
+Explanation: Distributive determiners consider individuals or alternatives separately.
+
+Q460. Which statement about distributive determiners is correct?
+A) They are used exclusively with uncountable nouns.
+B) They always require plural verbs.
+C) "Each" and "every" refer to individuals, while "either" and "neither" commonly refer to two alternatives.
+D) They always indicate possession.
+Answer: C) "Each" and "every" refer to individuals, while "either" and "neither" commonly refer to two alternatives.
+Explanation: Distributive determiners express individual reference and selection or exclusion.
+
+Q461. He is ___ honest employee.
+A) An
+B) A
+C) Many
+D) Few
+Answer: A) An
+Explanation: "Honest" begins with a vowel sound because its initial "h" is silent.
+
+Q462. How ___ passengers were travelling on the train?
+A) Much
+B) Little
+C) Many
+D) Every
+Answer: C) Many
+Explanation: "Passengers" is a plural countable noun.
+
+Q463. The children have packed ___ schoolbags.
+A) They
+B) Their
+C) Theirs
+D) Them
+Answer: B) Their
+Explanation: "Their" is the possessive determiner corresponding to "they".
+
+Q464. There isn't ___ juice left in the bottle.
+A) Many
+B) Few
+C) Every
+D) Any
+Answer: D) Any
+Explanation: "Any" is commonly used in negative sentences.
+
+Q465. ___ books here on my desk belong to the library.
+A) These
+B) This
+C) That
+D) Much
+Answer: A) These
+Explanation: "These" refers to nearby plural objects.
+
+Q466. He has very ___ experience in managing a business.
+A) Few
+B) A little
+C) Little
+D) Many
+Answer: C) Little
+Explanation: "Very little" indicates a small amount of uncountable experience.
+
+Q467. ___ student must follow the examination instructions.
+A) Many
+B) Every
+C) Much
+D) Those
+Answer: B) Every
+Explanation: "Every" refers to all students individually.
+
+Q468. She wants to become ___ architect.
+A) A
+B) Many
+C) Few
+D) An
+Answer: D) An
+Explanation: "Architect" begins with a vowel sound.
+
+Q469. Would you like ___ refreshments?
+A) Some
+B) Much
+C) Little
+D) Every
+Answer: A) Some
+Explanation: "Some" is commonly used in polite offers.
+
+Q470. The company has introduced ___ new policy.
+A) It's
+B) It
+C) Its
+D) Itself
+Answer: C) Its
+Explanation: "Its" is the possessive determiner corresponding to "it".
+
+Q471. There are very ___ seats available in the auditorium.
+A) Little
+B) Few
+C) A few
+D) Much
+Answer: B) Few
+Explanation: "Very few" indicates an extremely small number of countable objects.
+
+Q472. ___ Ganga flows through several Indian states.
+A) A
+B) An
+C) No article
+D) The
+Answer: D) The
+Explanation: Names of rivers generally take the definite article.
+
+Q473. Which sentence correctly uses a determiner?
+A) She has a few notebooks.
+B) She has much notebooks.
+C) She has a little notebooks.
+D) She has every notebooks.
+Answer: A) She has a few notebooks.
+Explanation: "A few" modifies plural countable nouns.
+
+Q474. How ___ time do you need to complete the work?
+A) Many
+B) Few
+C) Much
+D) Every
+Answer: C) Much
+Explanation: "Time" is uncountable in this context.
+
+Q475. You can choose ___ of these two subjects.
+A) Every
+B) Either
+C) Much
+D) Little
+Answer: B) Either
+Explanation: "Either" indicates a choice between two alternatives.
+
+Q476. We are proud of ___ achievements.
+A) Ours
+B) Us
+C) We
+D) Our
+Answer: D) Our
+Explanation: "Our" is the possessive determiner corresponding to "we".
+
+Q477. ___ mountain visible far away is covered with snow.
+A) That
+B) These
+C) Those
+D) Many
+Answer: A) That
+Explanation: "That" refers to a distant singular object.
+
+Q478. She bought ___ umbrella for the rainy season.
+A) A
+B) Many
+C) An
+D) Few
+Answer: C) An
+Explanation: "Umbrella" begins with a vowel sound.
+
+Q479. ___ of the two solutions works; both are ineffective.
+A) Either
+B) Neither
+C) Every
+D) Both
+Answer: B) Neither
+Explanation: "Neither" excludes both alternatives.
+
+Q480. Which sentence contains an incorrect determiner?
+A) He has many friends.
+B) She needs some help.
+C) Every student is ready.
+D) I have much books.
+Answer: D) I have much books.
+Explanation: "Books" is a plural countable noun and requires "many".
+
+Q481. She travelled to Mumbai by ___ train.
+A) No article
+B) A
+C) An
+D) The
+Answer: A) No article
+Explanation: Articles are omitted in expressions such as "by train".
+
+Q482. Please give me ___ advice about my career.
+A) Many
+B) Few
+C) Some
+D) Every
+Answer: C) Some
+Explanation: "Some" can modify the uncountable noun "advice".
+
+Q483. ___ of the eight students received a separate assignment.
+A) Every
+B) Each
+C) Much
+D) Little
+Answer: B) Each
+Explanation: "Each of" refers individually to members of a group.
+
+Q484. He is ___ European businessman.
+A) An
+B) Many
+C) Few
+D) A
+Answer: D) A
+Explanation: "European" begins with the consonant sound /y/.
+
+Q485. Which sentence correctly uses a possessive determiner?
+A) She has completed her homework.
+B) She has completed hers homework.
+C) She has completed herself homework.
+D) She has completed she homework.
+Answer: A) She has completed her homework.
+Explanation: "Her" is the possessive determiner used before "homework".
+
+Q486. There is very ___ water in the tank.
+A) Few
+B) Many
+C) Little
+D) A few
+Answer: C) Little
+Explanation: "Very little" indicates a small quantity of an uncountable noun.
+
+Q487. Do you have ___ information about the admission process?
+A) Many
+B) Any
+C) Few
+D) Every
+Answer: B) Any
+Explanation: "Any" is commonly used in neutral questions involving uncountable nouns.
+
+Q488. ___ Himalayas attract tourists from around the world.
+A) A
+B) An
+C) No article
+D) The
+Answer: D) The
+Explanation: Mountain ranges generally take the definite article.
+
+Q489. I have ___ minutes to spare, so I can help you.
+A) A few
+B) Much
+C) A little
+D) Every
+Answer: A) A few
+Explanation: "A few" indicates a small but sufficient number of minutes.
+
+Q490. Identify the determiner in the sentence: "Those children are playing outside."
+A) Children
+B) Playing
+C) Those
+D) Outside
+Answer: C) Those
+Explanation: "Those" is a demonstrative determiner modifying "children".
+
+Q491. Which sentence correctly omits an article?
+A) She speaks the English fluently.
+B) She speaks English fluently.
+C) She speaks an English fluently.
+D) She speaks a English fluently.
+Answer: B) She speaks English fluently.
+Explanation: Names of languages generally do not require articles.
+
+Q492. He spent ___ money he had, leaving none for the journey home.
+A) Few
+B) Many
+C) Every
+D) The little
+Answer: D) The little
+Explanation: "The little" refers to the entire limited amount of money.
+
+Q493. Which determiner is used before an indefinite singular countable noun beginning with a consonant sound?
+A) A
+B) An
+C) Many
+D) Much
+Answer: A) A
+Explanation: The indefinite article "a" is used before consonant sounds.
+
+Q494. Which sentence correctly uses a demonstrative determiner?
+A) This flowers are beautiful.
+B) Those flower is beautiful.
+C) These flowers are beautiful.
+D) That flowers are beautiful.
+Answer: C) These flowers are beautiful.
+Explanation: "These" agrees with the plural noun "flowers".
+
+Q495. Which determiner expresses possession?
+A) Every
+B) Their
+C) Much
+D) Neither
+Answer: B) Their
+Explanation: "Their" is a possessive determiner.
+
+Q496. Which sentence correctly uses an indefinite article?
+A) He is an university student.
+B) She is a engineer.
+C) He is a honest man.
+D) She is an intelligent student.
+Answer: D) She is an intelligent student.
+Explanation: "Intelligent" begins with a vowel sound and requires "an".
+
+Q497. Which expression is grammatically correct?
+A) Much information
+B) Many information
+C) A few information
+D) Every information
+Answer: A) Much information
+Explanation: "Information" is uncountable and can be modified by "much".
+
+Q498. Which group contains only demonstrative determiners?
+A) Some, any, much, many
+B) My, your, his, her
+C) This, that, these, those
+D) Each, every, either, neither
+Answer: C) This, that, these, those
+Explanation: Demonstrative determiners identify nouns according to number and relative distance.
+
+Q499. Which sentence contains no determiner error?
+A) Every students has a notebook.
+B) Each student has a notebook.
+C) She bought an useful book.
+D) He has many money.
+Answer: B) Each student has a notebook.
+Explanation: "Each" correctly modifies the singular countable noun "student".
+
+Q500. Which statement correctly defines determiners?
+A) Determiners are words that describe actions.
+B) Determiners are words that connect independent clauses.
+C) Determiners are words that always replace nouns.
+D) Determiners are words that introduce nouns or noun phrases and indicate reference, possession, quantity or distribution.
+Answer: D) Determiners are words that introduce nouns or noun phrases and indicate reference, possession, quantity or distribution.
+Explanation: Articles, demonstratives, possessives, quantifiers and distributives are common types of determiners.
+
