@@ -1675,36 +1675,4 @@ C) They arrived yesterday.
 D) He bought a red shirt.
 Answer: D) He bought a red shirt.
 Explanation: "Red" is an adjective describing the colour of the shirt.
-
-
-END OF SET 2
-
-QUESTION BANK PROGRESS
-
-Nouns: 70/70
-Pronouns: 60/60
-Adjectives: 70/70
-Verbs: 0/70
-Adverbs: 0/60
-Prepositions: 0/50
-Conjunctions: 0/50
-Interjections: 0/30
-Mixed Identification: 0/40
-
-Total MCQs Completed: 200/500
-Remaining MCQs: 300
-Progress: 40%
-
-NEXT SET: QUESTIONS 201–300
-
-Topic 4: Verbs – 70 MCQs
-Topic 5: Adverbs – 30 MCQs
-
-Note: These are original practice MCQs prepared
-according to Bihar Board Class 10 English Grammar
-level, not official previous-year board questions.
-
-Traditional school grammar classifications are used
-for possessive, demonstrative, interrogative,
-numeral and distributive adjectives.
-
+ 
