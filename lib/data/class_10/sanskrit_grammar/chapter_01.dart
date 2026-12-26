@@ -2079,7 +2079,7 @@ class Class10SanskritGrammarCh01 {
     MCQQuestion(
       id: "BSEB-10-SKG-01-296",
       question: "निः + नय का संधि रूप क्या है?",
-      options: ["निस्नय", "निष्नय", "निश्नय", "निर्णय़"],
+      options: ["निस्नय", "निष्नय", "निश्नय", "निर्णय"],
       correctIndex: 3,
       explanation: "विसर्ग का र् तथा णत्व के कारण न् का ण् होने से निर्णय बनता है।",
     ),
