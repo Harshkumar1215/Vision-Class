@@ -1603,3 +1603,802 @@ D) The house had been cleaned by her before the guests arrive.
 Answer: A) The house will have been cleaned by her before the guests arrive.
 Explanation: Will have been + cleaned preserves the Future Perfect Tense and the original time clause.
 
+Q201. Change into Passive Voice: He will have repaired the bicycle by evening.
+A) The bicycle will be repaired by him by evening.
+B) The bicycle will have been repaired by him by evening.
+C) The bicycle has been repaired by him by evening.
+D) The bicycle had been repaired by him by evening.
+Answer: B) The bicycle will have been repaired by him by evening.
+Explanation: Future Perfect Passive Voice uses will have been + V3.
+
+Q202. Change into Passive Voice: The committee will have selected the candidates by Monday.
+A) The candidates will be selected by the committee by Monday.
+B) The candidates have been selected by the committee by Monday.
+C) The candidates will have been selected by the committee by Monday.
+D) The candidates had been selected by the committee by Monday.
+Answer: C) The candidates will have been selected by the committee by Monday.
+Explanation: Will have been + selected preserves the Future Perfect Tense.
+
+Q203. Change into Passive Voice: I will have read the novel by tomorrow.
+A) The novel will have been read by me by tomorrow.
+B) The novel will be read by me by tomorrow.
+C) The novel has been read by me by tomorrow.
+D) The novel had been read by me by tomorrow.
+Answer: A) The novel will have been read by me by tomorrow.
+Explanation: The Future Perfect Passive structure is will have been + read.
+
+Q204. Change into Passive Voice: The principal will have signed the documents by noon.
+A) The documents will be signed by the principal by noon.
+B) The documents have been signed by the principal by noon.
+C) The documents had been signed by the principal by noon.
+D) The documents will have been signed by the principal by noon.
+Answer: D) The documents will have been signed by the principal by noon.
+Explanation: Future Perfect Passive Voice requires will have been + signed.
+
+Q205. Change into Passive Voice: They will have painted the building by Sunday.
+A) The building will have been painted by them by Sunday.
+B) The building will be painted by them by Sunday.
+C) The building has been painted by them by Sunday.
+D) The building had been painted by them by Sunday.
+Answer: A) The building will have been painted by them by Sunday.
+Explanation: The active object becomes the passive subject, followed by will have been + V3.
+
+Q206. Change into Passive Voice: She will have arranged the books by evening.
+A) The books will be arranged by her by evening.
+B) The books will have been arranged by her by evening.
+C) The books have been arranged by her by evening.
+D) The books had been arranged by her by evening.
+Answer: B) The books will have been arranged by her by evening.
+Explanation: Will have been is used with both singular and plural subjects.
+
+Q207. Change into Passive Voice: The doctor will have examined all the patients by noon.
+A) All the patients will be examined by the doctor by noon.
+B) All the patients have been examined by the doctor by noon.
+C) All the patients had been examined by the doctor by noon.
+D) All the patients will have been examined by the doctor by noon.
+Answer: D) All the patients will have been examined by the doctor by noon.
+Explanation: Future Perfect Passive Voice uses will have been + examined.
+
+Q208. Change into Passive Voice: We will have planted fifty trees by July.
+A) Fifty trees will be planted by us by July.
+B) Fifty trees have been planted by us by July.
+C) Fifty trees will have been planted by us by July.
+D) Fifty trees had been planted by us by July.
+Answer: C) Fifty trees will have been planted by us by July.
+Explanation: Will have been + planted preserves the Future Perfect Tense.
+
+Q209. Change into Passive Voice: The mechanic will have fixed the machine by tomorrow.
+A) The machine will have been fixed by the mechanic by tomorrow.
+B) The machine will be fixed by the mechanic by tomorrow.
+C) The machine has been fixed by the mechanic by tomorrow.
+D) The machine had been fixed by the mechanic by tomorrow.
+Answer: A) The machine will have been fixed by the mechanic by tomorrow.
+Explanation: The correct Future Perfect Passive structure is will have been + fixed.
+
+Q210. Change into Passive Voice: He will have paid the fees by Friday.
+A) The fees will be paid by him by Friday.
+B) The fees will have been paid by him by Friday.
+C) The fees have been paid by him by Friday.
+D) The fees had been paid by him by Friday.
+Answer: B) The fees will have been paid by him by Friday.
+Explanation: The past participle of "pay" is "paid".
+
+Q211. Change into Active Voice: The letter will be written by Ravi.
+A) Ravi writes the letter.
+B) Ravi wrote the letter.
+C) Ravi will have written the letter.
+D) Ravi will write the letter.
+Answer: D) Ravi will write the letter.
+Explanation: Simple Future Passive Voice changes to subject + will + V1.
+
+Q212. Change into Active Voice: The prizes will be distributed by the principal.
+A) The principal distributes the prizes.
+B) The principal distributed the prizes.
+C) The principal will distribute the prizes.
+D) The principal will have distributed the prizes.
+Answer: C) The principal will distribute the prizes.
+Explanation: Will be + V3 changes to will + V1 in Active Voice.
+
+Q213. Change into Active Voice: The bridge will be constructed by the workers.
+A) The workers will construct the bridge.
+B) The workers constructed the bridge.
+C) The workers construct the bridge.
+D) The workers will have constructed the bridge.
+Answer: A) The workers will construct the bridge.
+Explanation: Simple Future Active Voice requires will + base form of the verb.
+
+Q214. Change into Active Voice: The work will have been completed by Sita by Monday.
+A) Sita will complete the work by Monday.
+B) Sita will have completed the work by Monday.
+C) Sita has completed the work by Monday.
+D) Sita had completed the work by Monday.
+Answer: B) Sita will have completed the work by Monday.
+Explanation: Future Perfect Passive Voice changes to will have + V3.
+
+Q215. Change into Active Voice: The report will have been prepared by the manager by Friday.
+A) The manager prepares the report by Friday.
+B) The manager will prepare the report by Friday.
+C) The manager has prepared the report by Friday.
+D) The manager will have prepared the report by Friday.
+Answer: D) The manager will have prepared the report by Friday.
+Explanation: Will have been + V3 changes to will have + V3 in Active Voice.
+
+Q216. Change into Active Voice: The results will be announced by the board tomorrow.
+A) The board announced the results tomorrow.
+B) The board has announced the results tomorrow.
+C) The board will announce the results tomorrow.
+D) The board will have announced the results tomorrow.
+Answer: C) The board will announce the results tomorrow.
+Explanation: Simple Future Active Voice uses will + announce.
+
+Q217. Which is the correct passive structure of the Simple Future Tense?
+A) Subject + will be + V3
+B) Subject + will + V3
+C) Subject + will have + V3
+D) Subject + will being + V3
+Answer: A) Subject + will be + V3
+Explanation: Simple Future Passive Voice requires will be followed by the past participle.
+
+Q218. Which is the correct passive structure of the Future Perfect Tense?
+A) Subject + will be + V3
+B) Subject + will have been + V3
+C) Subject + will have + V3
+D) Subject + will been + V3
+Answer: B) Subject + will have been + V3
+Explanation: The Future Perfect Passive structure is will have been + past participle.
+
+Q219. Which future tense is generally not converted into Passive Voice in school grammar?
+A) Simple Future Tense
+B) Future Perfect Tense
+C) Both Simple Future and Future Perfect
+D) Future Perfect Continuous Tense
+Answer: D) Future Perfect Continuous Tense
+Explanation: Future Perfect Continuous passive constructions are extremely uncommon and generally avoided in school grammar.
+
+Q220. Change into Passive Voice: The school is going to organise a competition.
+A) A competition will have been organised by the school.
+B) A competition was going to be organised by the school.
+C) A competition is going to be organised by the school.
+D) A competition has been organised by the school.
+Answer: C) A competition is going to be organised by the school.
+Explanation: The passive form of "is going to organise" is "is going to be organised".
+
+Q221. Change into Passive Voice: He can solve this problem.
+A) This problem can be solved by him.
+B) This problem could be solved by him.
+C) This problem can solved by him.
+D) This problem is solved by him.
+Answer: A) This problem can be solved by him.
+Explanation: Modal Passive Voice uses modal verb + be + V3.
+
+Q222. Change into Passive Voice: She can speak English.
+A) English could be spoken by her.
+B) English can be spoken by her.
+C) English can spoken by her.
+D) English is spoken by her.
+Answer: B) English can be spoken by her.
+Explanation: The modal "can" remains unchanged and is followed by be + spoken.
+
+Q223. Change into Passive Voice: They can complete the task.
+A) The task can completed by them.
+B) The task is completed by them.
+C) The task could be completed by them.
+D) The task can be completed by them.
+Answer: D) The task can be completed by them.
+Explanation: Can + be + completed is the correct passive structure.
+
+Q224. Change into Passive Voice: You can answer this question.
+A) This question can answered by you.
+B) This question is answered by you.
+C) This question can be answered by you.
+D) This question could be answered by you.
+Answer: C) This question can be answered by you.
+Explanation: The active object becomes the passive subject, followed by can be + V3.
+
+Q225. Change into Passive Voice: We can finish the work today.
+A) The work can be finished by us today.
+B) The work could be finished by us today.
+C) The work can finished by us today.
+D) The work is finished by us today.
+Answer: A) The work can be finished by us today.
+Explanation: The modal "can" is retained in Passive Voice.
+
+Q226. Change into Passive Voice: He could lift the box.
+A) The box can be lifted by him.
+B) The box could be lifted by him.
+C) The box could lifted by him.
+D) The box was lifted by him.
+Answer: B) The box could be lifted by him.
+Explanation: The correct passive structure is could + be + lifted.
+
+Q227. Change into Passive Voice: She could solve the puzzle.
+A) The puzzle can be solved by her.
+B) The puzzle was solved by her.
+C) The puzzle could solved by her.
+D) The puzzle could be solved by her.
+Answer: D) The puzzle could be solved by her.
+Explanation: The modal "could" remains unchanged during voice transformation.
+
+Q228. Change into Passive Voice: They could repair the machine.
+A) The machine can be repaired by them.
+B) The machine could repaired by them.
+C) The machine could be repaired by them.
+D) The machine was repaired by them.
+Answer: C) The machine could be repaired by them.
+Explanation: Modal Passive Voice requires could be + repaired.
+
+Q229. Change into Passive Voice: You may leave the room.
+A) The room may be left by you.
+B) The room might be left by you.
+C) The room may left by you.
+D) The room is left by you.
+Answer: A) The room may be left by you.
+Explanation: May + be + past participle is the correct passive structure.
+
+Q230. Change into Passive Voice: He may buy a new car.
+A) A new car might be bought by him.
+B) A new car may be bought by him.
+C) A new car may bought by him.
+D) A new car is bought by him.
+Answer: B) A new car may be bought by him.
+Explanation: The modal "may" remains unchanged, followed by be + bought.
+
+Q231. Change into Passive Voice: She may accept the offer.
+A) The offer may accepted by her.
+B) The offer might be accepted by her.
+C) The offer is accepted by her.
+D) The offer may be accepted by her.
+Answer: D) The offer may be accepted by her.
+Explanation: The correct modal passive form is may be + accepted.
+
+Q232. Change into Passive Voice: They may postpone the meeting.
+A) The meeting might be postponed by them.
+B) The meeting may postponed by them.
+C) The meeting may be postponed by them.
+D) The meeting is postponed by them.
+Answer: C) The meeting may be postponed by them.
+Explanation: May be + postponed preserves the original modal meaning.
+
+Q233. Change into Passive Voice: He might win the competition.
+A) The competition might be won by him.
+B) The competition may be won by him.
+C) The competition might won by him.
+D) The competition was won by him.
+Answer: A) The competition might be won by him.
+Explanation: The modal "might" is followed by be + past participle.
+
+Q234. Change into Passive Voice: She might forget the address.
+A) The address may be forgotten by her.
+B) The address might be forgotten by her.
+C) The address might forgotten by her.
+D) The address was forgotten by her.
+Answer: B) The address might be forgotten by her.
+Explanation: The past participle of "forget" is "forgotten".
+
+Q235. Change into Passive Voice: They might cancel the programme.
+A) The programme may be cancelled by them.
+B) The programme might cancelled by them.
+C) The programme is cancelled by them.
+D) The programme might be cancelled by them.
+Answer: D) The programme might be cancelled by them.
+Explanation: Might + be + cancelled is the correct passive form.
+
+Q236. Change into Passive Voice: You must obey the rules.
+A) The rules should be obeyed by you.
+B) The rules must obeyed by you.
+C) The rules must be obeyed by you.
+D) The rules are obeyed by you.
+Answer: C) The rules must be obeyed by you.
+Explanation: The modal "must" remains unchanged and takes be + V3.
+
+Q237. Change into Passive Voice: We must protect the environment.
+A) The environment must be protected by us.
+B) The environment should be protected by us.
+C) The environment must protected by us.
+D) The environment is protected by us.
+Answer: A) The environment must be protected by us.
+Explanation: Must be + protected expresses the original obligation in Passive Voice.
+
+Q238. Change into Passive Voice: Students must follow the instructions.
+A) The instructions should be followed by students.
+B) The instructions must be followed by students.
+C) The instructions must followed by students.
+D) The instructions are followed by students.
+Answer: B) The instructions must be followed by students.
+Explanation: Modal Passive Voice requires must + be + followed.
+
+Q239. Change into Passive Voice: He must pay the bill.
+A) The bill should be paid by him.
+B) The bill must paid by him.
+C) The bill is paid by him.
+D) The bill must be paid by him.
+Answer: D) The bill must be paid by him.
+Explanation: The past participle of "pay" is "paid".
+
+Q240. Change into Passive Voice: They must complete the assignment.
+A) The assignment should be completed by them.
+B) The assignment must completed by them.
+C) The assignment must be completed by them.
+D) The assignment is completed by them.
+Answer: C) The assignment must be completed by them.
+Explanation: Must be + completed preserves the meaning of necessity.
+
+Q241. Change into Passive Voice: You should respect your elders.
+A) Your elders should be respected by you.
+B) Your elders must be respected by you.
+C) Your elders should respected by you.
+D) Your elders are respected by you.
+Answer: A) Your elders should be respected by you.
+Explanation: The modal "should" is followed by be + past participle.
+
+Q242. Change into Passive Voice: We should help the needy.
+A) The needy must be helped by us.
+B) The needy should be helped by us.
+C) The needy should helped by us.
+D) The needy are helped by us.
+Answer: B) The needy should be helped by us.
+Explanation: Should be + helped preserves the original advice.
+
+Q243. Change into Passive Voice: He should complete his homework.
+A) His homework must be completed by him.
+B) His homework should completed by him.
+C) His homework is completed by him.
+D) His homework should be completed by him.
+Answer: D) His homework should be completed by him.
+Explanation: The correct modal passive structure is should be + completed.
+
+Q244. Change into Passive Voice: People should save water.
+A) Water must be saved.
+B) Water should saved.
+C) Water should be saved.
+D) Water is saved.
+Answer: C) Water should be saved.
+Explanation: The general agent "people" may be omitted in Passive Voice.
+
+Q245. Change into Passive Voice: You should follow the traffic rules.
+A) The traffic rules should be followed by you.
+B) The traffic rules must be followed by you.
+C) The traffic rules should followed by you.
+D) The traffic rules are followed by you.
+Answer: A) The traffic rules should be followed by you.
+Explanation: Should + be + V3 is used to form the passive of advice.
+
+Q246. Change into Passive Voice: We ought to respect our parents.
+A) Our parents ought respected by us.
+B) Our parents ought to be respected by us.
+C) Our parents should respected by us.
+D) Our parents are respected by us.
+Answer: B) Our parents ought to be respected by us.
+Explanation: The passive structure of "ought to" is ought to be + V3.
+
+Q247. Change into Passive Voice: You ought to keep your promises.
+A) Your promises ought kept by you.
+B) Your promises ought to keep by you.
+C) Your promises are kept by you.
+D) Your promises ought to be kept by you.
+Answer: D) Your promises ought to be kept by you.
+Explanation: Ought to be + kept is the correct passive structure.
+
+Q248. Change into Passive Voice: They ought to support the poor.
+A) The poor ought supported by them.
+B) The poor ought to support by them.
+C) The poor ought to be supported by them.
+D) The poor are supported by them.
+Answer: C) The poor ought to be supported by them.
+Explanation: The expression "ought to" is retained, followed by be + supported.
+
+Q249. Change into Passive Voice: He would accept the invitation.
+A) The invitation would be accepted by him.
+B) The invitation will be accepted by him.
+C) The invitation would accepted by him.
+D) The invitation was accepted by him.
+Answer: A) The invitation would be accepted by him.
+Explanation: Would + be + V3 forms the corresponding Passive Voice.
+
+Q250. Change into Passive Voice: She would prepare the meal.
+A) The meal will be prepared by her.
+B) The meal would be prepared by her.
+C) The meal would prepared by her.
+D) The meal was prepared by her.
+Answer: B) The meal would be prepared by her.
+Explanation: The modal "would" remains unchanged in Passive Voice.
+
+Q251. Change into Passive Voice: They would help the villagers.
+A) The villagers will be helped by them.
+B) The villagers would helped by them.
+C) The villagers were helped by them.
+D) The villagers would be helped by them.
+Answer: D) The villagers would be helped by them.
+Explanation: Would be + helped is the correct modal passive form.
+
+Q252. Change into Passive Voice: I shall complete the work.
+A) The work shall completed by me.
+B) The work is completed by me.
+C) The work shall be completed by me.
+D) The work shall have completed by me.
+Answer: C) The work shall be completed by me.
+Explanation: The passive structure is shall + be + completed.
+
+Q253. Change into Passive Voice: We shall organise the event.
+A) The event shall be organised by us.
+B) The event shall organised by us.
+C) The event is organised by us.
+D) The event was organised by us.
+Answer: A) The event shall be organised by us.
+Explanation: Shall be + organised preserves the original modal construction.
+
+Q254. Change into Passive Voice: You have to submit the form.
+A) The form have to be submitted by you.
+B) The form has to be submitted by you.
+C) The form has to submit by you.
+D) The form had to be submitted by you.
+Answer: B) The form has to be submitted by you.
+Explanation: The singular passive subject requires has to be + submitted.
+
+Q255. Change into Passive Voice: He has to finish the assignments.
+A) The assignments has to be finished by him.
+B) The assignments have to finish by him.
+C) The assignments had to be finished by him.
+D) The assignments have to be finished by him.
+Answer: D) The assignments have to be finished by him.
+Explanation: The plural subject "the assignments" requires have to be + V3.
+
+Q256. Change into Passive Voice: They had to repair the bridge.
+A) The bridge has to be repaired by them.
+B) The bridge had to repair by them.
+C) The bridge had to be repaired by them.
+D) The bridge have to be repaired by them.
+Answer: C) The bridge had to be repaired by them.
+Explanation: The past obligation "had to" changes to had to be + repaired.
+
+Q257. Change into Passive Voice: You need to clean the room.
+A) The room needs to be cleaned by you.
+B) The room need to be cleaned by you.
+C) The room needs to clean by you.
+D) The room needed to be cleaned by you.
+Answer: A) The room needs to be cleaned by you.
+Explanation: The singular passive subject requires needs to be + cleaned.
+
+Q258. Change into Passive Voice: He can have completed the work.
+A) The work can have completed by him.
+B) The work can have been completed by him.
+C) The work can be completed by him.
+D) The work could have completed by him.
+Answer: B) The work can have been completed by him.
+Explanation: A perfect modal passive uses modal + have been + V3.
+
+Q259. Change into Passive Voice: She could have solved the problem.
+A) The problem could have solved by her.
+B) The problem could be solved by her.
+C) The problem can have been solved by her.
+D) The problem could have been solved by her.
+Answer: D) The problem could have been solved by her.
+Explanation: The correct perfect modal passive structure is could have been + solved.
+
+Q260. Change into Passive Voice: They might have lost the documents.
+A) The documents might have lost by them.
+B) The documents might be lost by them.
+C) The documents might have been lost by them.
+D) The documents may have lost by them.
+Answer: C) The documents might have been lost by them.
+Explanation: Might have + V3 changes to might have been + V3.
+
+Q261. Change into Passive Voice: He must have finished the work.
+A) The work must have been finished by him.
+B) The work must have finished by him.
+C) The work must be finished by him.
+D) The work should have been finished by him.
+Answer: A) The work must have been finished by him.
+Explanation: Must have been + finished preserves the perfect modal construction.
+
+Q262. Change into Passive Voice: You should have informed the teacher.
+A) The teacher should have informed by you.
+B) The teacher should have been informed by you.
+C) The teacher should be informed by you.
+D) The teacher must have been informed by you.
+Answer: B) The teacher should have been informed by you.
+Explanation: Should have + V3 changes to should have been + V3.
+
+Q263. Change into Passive Voice: She may have written the letter.
+A) The letter may have written by her.
+B) The letter may be written by her.
+C) The letter might have written by her.
+D) The letter may have been written by her.
+Answer: D) The letter may have been written by her.
+Explanation: The perfect modal passive structure is may have been + written.
+
+Q264. Change into Active Voice: This problem can be solved by Ravi.
+A) Ravi could solve this problem.
+B) Ravi solves this problem.
+C) Ravi can solve this problem.
+D) Ravi can solved this problem.
+Answer: C) Ravi can solve this problem.
+Explanation: Can be + V3 changes to can + V1 in Active Voice.
+
+Q265. Change into Active Voice: The rules must be followed by everyone.
+A) Everyone must follow the rules.
+B) Everyone should follow the rules.
+C) Everyone must followed the rules.
+D) Everyone follows the rules.
+Answer: A) Everyone must follow the rules.
+Explanation: Must be + followed changes to must + follow.
+
+Q266. Change into Active Voice: The poor should be helped by us.
+A) We must help the poor.
+B) We should help the poor.
+C) We should helped the poor.
+D) We help the poor.
+Answer: B) We should help the poor.
+Explanation: The agent "us" becomes the subject "we", followed by should + V1.
+
+Q267. Change into Active Voice: The match might be won by our team.
+A) Our team may win the match.
+B) Our team might won the match.
+C) Our team wins the match.
+D) Our team might win the match.
+Answer: D) Our team might win the match.
+Explanation: Might be + won changes to might + win.
+
+Q268. Change into Active Voice: The letter could have been written by Sita.
+A) Sita could write the letter.
+B) Sita could have wrote the letter.
+C) Sita could have written the letter.
+D) Sita can have written the letter.
+Answer: C) Sita could have written the letter.
+Explanation: Perfect modal passive changes to modal + have + V3 in Active Voice.
+
+Q269. Which is the correct passive structure of a simple modal verb?
+A) Subject + modal + be + V3
+B) Subject + modal + V2
+C) Subject + modal + being + V1
+D) Subject + modal + been + V1
+Answer: A) Subject + modal + be + V3
+Explanation: A simple modal passive requires be followed by the past participle.
+
+Q270. Which is the correct passive structure of a perfect modal verb?
+A) Subject + modal + have + V3
+B) Subject + modal + have been + V3
+C) Subject + modal + has been + V3
+D) Subject + modal + had been + V3
+Answer: B) Subject + modal + have been + V3
+Explanation: Perfect modal passive constructions require modal + have been + past participle.
+
+Q271. Change into Passive Voice: Does he write a letter?
+A) Was a letter written by him?
+B) Has a letter been written by him?
+C) Is a letter being written by him?
+D) Is a letter written by him?
+Answer: D) Is a letter written by him?
+Explanation: Simple Present interrogative passive uses Is/Am/Are + subject + V3?
+
+Q272. Change into Passive Voice: Does she sing songs?
+A) Were songs sung by her?
+B) Have songs been sung by her?
+C) Are songs sung by her?
+D) Are songs being sung by her?
+Answer: C) Are songs sung by her?
+Explanation: The plural passive subject "songs" requires "are".
+
+Q273. Change into Passive Voice: Do they play cricket?
+A) Is cricket played by them?
+B) Was cricket played by them?
+C) Has cricket been played by them?
+D) Is cricket being played by them?
+Answer: A) Is cricket played by them?
+Explanation: The singular passive subject "cricket" requires Is + subject + V3?
+
+Q274. Change into Passive Voice: Do you know him?
+A) Is he known by you?
+B) Is he known to you?
+C) Was he known to you?
+D) Has he been known to you?
+Answer: B) Is he known to you?
+Explanation: In this sense, the conventional passive expression of "know" is "known to".
+
+Q275. Change into Passive Voice: Does the teacher teach English?
+A) Was English taught by the teacher?
+B) Has English been taught by the teacher?
+C) Is English being taught by the teacher?
+D) Is English taught by the teacher?
+Answer: D) Is English taught by the teacher?
+Explanation: Simple Present interrogative passive uses Is + subject + V3?
+
+Q276. Change into Passive Voice: Do the students respect their teachers?
+A) Were their teachers respected by the students?
+B) Have their teachers been respected by the students?
+C) Are their teachers respected by the students?
+D) Are their teachers being respected by the students?
+Answer: C) Are their teachers respected by the students?
+Explanation: The plural passive subject requires Are + subject + respected?
+
+Q277. Change into Passive Voice: Is she writing a letter?
+A) Is a letter being written by her?
+B) Is a letter written by her?
+C) Was a letter being written by her?
+D) Has a letter been written by her?
+Answer: A) Is a letter being written by her?
+Explanation: Present Continuous interrogative passive uses Is/Am/Are + subject + being + V3?
+
+Q278. Change into Passive Voice: Are they building a house?
+A) Is a house built by them?
+B) Is a house being built by them?
+C) Was a house being built by them?
+D) Has a house been built by them?
+Answer: B) Is a house being built by them?
+Explanation: The singular passive subject "a house" requires "is being".
+
+Q279. Change into Passive Voice: Is he reading the newspaper?
+A) Is the newspaper read by him?
+B) Was the newspaper being read by him?
+C) Has the newspaper been read by him?
+D) Is the newspaper being read by him?
+Answer: D) Is the newspaper being read by him?
+Explanation: The Present Continuous interrogative passive structure is Is + subject + being + V3?
+
+Q280. Change into Passive Voice: Are the workers repairing the roads?
+A) Were the roads being repaired by the workers?
+B) Are the roads repaired by the workers?
+C) Are the roads being repaired by the workers?
+D) Have the roads been repaired by the workers?
+Answer: C) Are the roads being repaired by the workers?
+Explanation: The plural passive subject takes Are + subject + being + repaired?
+
+Q281. Change into Passive Voice: Am I disturbing you?
+A) Are you being disturbed by me?
+B) Are you disturbed by me?
+C) Were you being disturbed by me?
+D) Have you been disturbed by me?
+Answer: A) Are you being disturbed by me?
+Explanation: The object "you" becomes the passive subject and requires "are being".
+
+Q282. Change into Passive Voice: Is the gardener watering the plants?
+A) Are the plants watered by the gardener?
+B) Are the plants being watered by the gardener?
+C) Were the plants being watered by the gardener?
+D) Have the plants been watered by the gardener?
+Answer: B) Are the plants being watered by the gardener?
+Explanation: The plural passive subject "the plants" requires "are being".
+
+Q283. Change into Passive Voice: Has he completed the work?
+A) Is the work completed by him?
+B) Was the work completed by him?
+C) Had the work been completed by him?
+D) Has the work been completed by him?
+Answer: D) Has the work been completed by him?
+Explanation: Present Perfect interrogative passive uses Has/Have + subject + been + V3?
+
+Q284. Change into Passive Voice: Have they finished the project?
+A) Is the project finished by them?
+B) Was the project finished by them?
+C) Has the project been finished by them?
+D) Had the project been finished by them?
+Answer: C) Has the project been finished by them?
+Explanation: The singular passive subject "the project" requires "has been".
+
+Q285. Change into Passive Voice: Has she washed the clothes?
+A) Have the clothes been washed by her?
+B) Has the clothes been washed by her?
+C) Were the clothes washed by her?
+D) Are the clothes being washed by her?
+Answer: A) Have the clothes been washed by her?
+Explanation: The plural passive subject "the clothes" requires "have been".
+
+Q286. Change into Passive Voice: Have you read the book?
+A) Is the book read by you?
+B) Has the book been read by you?
+C) Was the book read by you?
+D) Had the book been read by you?
+Answer: B) Has the book been read by you?
+Explanation: The singular passive subject requires Has + subject + been + V3?
+
+Q287. Change into Passive Voice: Has the police officer arrested the thief?
+A) Was the thief arrested by the police officer?
+B) Is the thief arrested by the police officer?
+C) Had the thief been arrested by the police officer?
+D) Has the thief been arrested by the police officer?
+Answer: D) Has the thief been arrested by the police officer?
+Explanation: Present Perfect interrogative passive requires has been + arrested.
+
+Q288. Change into Passive Voice: Have the students submitted their assignments?
+A) Were their assignments submitted by the students?
+B) Are their assignments submitted by the students?
+C) Have their assignments been submitted by the students?
+D) Had their assignments been submitted by the students?
+Answer: C) Have their assignments been submitted by the students?
+Explanation: The plural passive subject requires Have + subject + been + V3?
+
+Q289. Change into Passive Voice: Did he write a letter?
+A) Was a letter written by him?
+B) Is a letter written by him?
+C) Has a letter been written by him?
+D) Had a letter been written by him?
+Answer: A) Was a letter written by him?
+Explanation: Simple Past interrogative passive uses Was/Were + subject + V3?
+
+Q290. Change into Passive Voice: Did she buy a new dress?
+A) Is a new dress bought by her?
+B) Was a new dress bought by her?
+C) Has a new dress been bought by her?
+D) Had a new dress been bought by her?
+Answer: B) Was a new dress bought by her?
+Explanation: The singular passive subject requires "was", and the V3 of "buy" is "bought".
+
+Q291. Change into Passive Voice: Did they win the match?
+A) Is the match won by them?
+B) Has the match been won by them?
+C) Had the match been won by them?
+D) Was the match won by them?
+Answer: D) Was the match won by them?
+Explanation: The auxiliary "did" changes to "was" with the singular passive subject.
+
+Q292. Change into Passive Voice: Did the teacher punish the boys?
+A) Are the boys punished by the teacher?
+B) Have the boys been punished by the teacher?
+C) Were the boys punished by the teacher?
+D) Had the boys been punished by the teacher?
+Answer: C) Were the boys punished by the teacher?
+Explanation: The plural passive subject requires Were + subject + V3?
+
+Q293. Change into Passive Voice: Did you complete the homework?
+A) Was the homework completed by you?
+B) Is the homework completed by you?
+C) Has the homework been completed by you?
+D) Had the homework been completed by you?
+Answer: A) Was the homework completed by you?
+Explanation: Simple Past interrogative passive requires Was + subject + completed?
+
+Q294. Change into Passive Voice: Did the children break the windows?
+A) Are the windows broken by the children?
+B) Were the windows broken by the children?
+C) Have the windows been broken by the children?
+D) Had the windows been broken by the children?
+Answer: B) Were the windows broken by the children?
+Explanation: The plural passive subject "the windows" takes "were".
+
+Q295. Change into Passive Voice: Was he writing a letter?
+A) Was a letter written by him?
+B) Is a letter being written by him?
+C) Had a letter been written by him?
+D) Was a letter being written by him?
+Answer: D) Was a letter being written by him?
+Explanation: Past Continuous interrogative passive uses Was/Were + subject + being + V3?
+
+Q296. Change into Passive Voice: Were they playing football?
+A) Was football played by them?
+B) Is football being played by them?
+C) Was football being played by them?
+D) Had football been played by them?
+Answer: C) Was football being played by them?
+Explanation: The singular passive subject "football" requires "was being".
+
+Q297. Change into Passive Voice: Was she washing the clothes?
+A) Were the clothes being washed by her?
+B) Were the clothes washed by her?
+C) Are the clothes being washed by her?
+D) Had the clothes been washed by her?
+Answer: A) Were the clothes being washed by her?
+Explanation: The plural passive subject requires Were + subject + being + V3?
+
+Q298. Change into Passive Voice: Were the workers constructing the bridge?
+A) Was the bridge constructed by the workers?
+B) Was the bridge being constructed by the workers?
+C) Is the bridge being constructed by the workers?
+D) Had the bridge been constructed by the workers?
+Answer: B) Was the bridge being constructed by the workers?
+Explanation: Past Continuous interrogative passive uses was being + constructed.
+
+Q299. Change into Passive Voice: Had he finished the work?
+A) Was the work finished by him?
+B) Has the work been finished by him?
+C) Was the work being finished by him?
+D) Had the work been finished by him?
+Answer: D) Had the work been finished by him?
+Explanation: Past Perfect interrogative passive uses Had + subject + been + V3?
+
+Q300. Change into Passive Voice: Had they completed the project?
+A) Was the project completed by them?
+B) Has the project been completed by them?
+C) Had the project been completed by them?
+D) Was the project being completed by them?
+Answer: C) Had the project been completed by them?
+Explanation: Had + subject + been + completed preserves the Past Perfect interrogative structure.
