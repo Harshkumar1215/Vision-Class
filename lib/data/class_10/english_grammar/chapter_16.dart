@@ -3481,4 +3481,823 @@ Answer: A) T
 Explanation: The letter t in "fasten" is not pronounced.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 16: Spelling Correction
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 5: SILENT LETTER WORDS
+(REMAINING 10 MCQs)
+
+Q401. Identify the silent letter in the word "Island".
+A) L
+B) N
+C) S
+D) D
+Answer: C) S
+Explanation: The letter s in "island" is silent.
+
+Q402. Identify the silent letter in the word "Autumn".
+A) N
+B) T
+C) M
+D) A
+Answer: A) N
+Explanation: The final n in "autumn" is not pronounced.
+
+Q403. Identify the silent letter in the word "Column".
+A) C
+B) L
+C) M
+D) N
+Answer: D) N
+Explanation: The final n in "column" is silent.
+
+Q404. Identify the silent letter in the word "Sign".
+A) S
+B) G
+C) I
+D) N
+Answer: B) G
+Explanation: The letter g in "sign" is silent.
+
+Q405. Identify the silent letter in the word "Gnome".
+A) G
+B) N
+C) O
+D) M
+Answer: A) G
+Explanation: The initial g in "gnome" is not pronounced.
+
+Q406. Identify the silent letter in the word "Psychology".
+A) S
+B) Y
+C) P
+D) L
+Answer: C) P
+Explanation: The initial p in "psychology" is silent.
+
+Q407. Identify the silent letter in the word "Pneumonia".
+A) N
+B) M
+C) I
+D) P
+Answer: D) P
+Explanation: The initial p in "pneumonia" is not pronounced.
+
+Q408. Identify the silent letter in the word "Receipt".
+A) R
+B) P
+C) C
+D) T
+Answer: B) P
+Explanation: The letter p in "receipt" is silent.
+
+Q409. Identify the silent letters in the word "Night".
+A) GH
+B) NI
+C) HT
+D) IG
+Answer: A) GH
+Explanation: The letters gh in "night" are not pronounced.
+
+Q410. Identify the silent letter in the word "Handkerchief" in its usual British pronunciation.
+A) H
+B) N
+C) D
+D) K
+Answer: C) D
+Explanation: The letter d is normally silent in "handkerchief".
+
+
+TOPIC 6: DOUBLE LETTER WORDS (40 MCQs)
+
+Q411. Choose the correctly spelt word.
+A) Acurate
+B) Accurrate
+C) Accuratte
+D) Accurate
+Answer: D) Accurate
+Explanation: "Accurate" contains double c and one r.
+
+Q412. Choose the correctly spelt word.
+A) Account
+B) Acount
+C) Acccount
+D) Accounnt
+Answer: A) Account
+Explanation: "Account" contains double c.
+
+Q413. Choose the correctly spelt word.
+A) Acompany
+B) Accompany
+C) Accompanny
+D) Accomm pany
+Answer: B) Accompany
+Explanation: "Accompany" contains double c and one m.
+
+Q414. Choose the correctly spelt word.
+A) Afraid
+B) Affraid
+C) Affraiddd
+D) Afraidd
+Answer: A) Afraid
+Explanation: "Afraid" contains only one f.
+
+Q415. Choose the correctly spelt word.
+A) Afection
+B) Affecction
+C) Affection
+D) Affecttion
+Answer: C) Affection
+Explanation: "Affection" contains double f and one c.
+
+Q416. Choose the correctly spelt word.
+A) Agressive
+B) Aggresive
+C) Aggresssive
+D) Aggressive
+Answer: D) Aggressive
+Explanation: "Aggressive" contains double g and double s.
+
+Q417. Choose the correctly spelt word.
+A) Alow
+B) Allow
+C) Alllow
+D) Alloww
+Answer: B) Allow
+Explanation: "Allow" contains double l.
+
+Q418. Choose the correctly spelt word.
+A) Announcement
+B) Anouncement
+C) Announcemment
+D) Announcment
+Answer: A) Announcement
+Explanation: "Announcement" contains double n and retains the e of "announce".
+
+Q419. Choose the correctly spelt word.
+A) Apointment
+B) Appointmant
+C) Appointment
+D) Apppointment
+Answer: C) Appointment
+Explanation: "Appointment" contains double p.
+
+Q420. Choose the correctly spelt word.
+A) Apreciate
+B) Apppreciate
+C) Apprecciate
+D) Appreciate
+Answer: D) Appreciate
+Explanation: "Appreciate" contains double p and one c.
+
+Q421. Choose the correctly spelt word.
+A) Arrive
+B) Arive
+C) Arrrive
+D) Arrivve
+Answer: A) Arrive
+Explanation: "Arrive" contains double r.
+
+Q422. Choose the correctly spelt word.
+A) Arangement
+B) Arrangemment
+C) Arrangement
+D) Arrangment
+Answer: C) Arrangement
+Explanation: "Arrangement" contains double r and retains the e of "arrange".
+
+Q423. Choose the correctly spelt word.
+A) Asistance
+B) Assistance
+C) Assisttance
+D) Assisstance
+Answer: B) Assistance
+Explanation: "Assistance" contains double s near the beginning.
+
+Q424. Choose the correctly spelt word.
+A) Atempt
+B) Attemmpt
+C) Atttempt
+D) Attempt
+Answer: D) Attempt
+Explanation: "Attempt" contains double t near the beginning.
+
+Q425. Choose the correctly spelt word.
+A) Attraction
+B) Atraction
+C) Attrraction
+D) Attracction
+Answer: A) Attraction
+Explanation: "Attraction" contains double t and one c.
+
+Q426. Choose the correctly spelt word.
+A) Bater y
+B) Battery
+C) Batterry
+D) Batttery
+Answer: B) Battery
+Explanation: "Battery" contains double t.
+
+Q427. Choose the correctly spelt word.
+A) Beter
+B) Bettter
+C) Better
+D) Betterr
+Answer: C) Better
+Explanation: "Better" contains double t.
+
+Q428. Choose the correctly spelt word.
+A) Biter
+B) Bitterr
+C) Bittter
+D) Bitter
+Answer: D) Bitter
+Explanation: "Bitter" contains double t.
+
+Q429. Choose the correctly spelt word.
+A) Butter
+B) Buter
+C) Butt er r
+D) Buttter
+Answer: A) Butter
+Explanation: "Butter" contains double t.
+
+Q430. Choose the correctly spelt word.
+A) Carrot t
+B) Carot
+C) Carrot
+D) Carrrot
+Answer: C) Carrot
+Explanation: "Carrot" contains double r.
+
+Q431. Choose the correctly spelt word.
+A) Chalenge
+B) Challenge
+C) Challlenge
+D) Challengge
+Answer: B) Challenge
+Explanation: "Challenge" contains double l.
+
+Q432. Choose the correctly spelt word.
+A) Colection
+B) Colllection
+C) Collecction
+D) Collection
+Answer: D) Collection
+Explanation: "Collection" contains double l and one c after e.
+
+Q433. Choose the correctly spelt word.
+A) Common
+B) Comon
+C) Commmon
+D) Commonn
+Answer: A) Common
+Explanation: "Common" contains double m.
+
+Q434. Choose the correctly spelt word.
+A) Conect
+B) Connectt
+C) Connect
+D) Connnect
+Answer: C) Connect
+Explanation: "Connect" contains double n.
+
+Q435. Choose the correctly spelt word.
+A) Corect
+B) Correct
+C) Corrrect
+D) Correctt
+Answer: B) Correct
+Explanation: "Correct" contains double r.
+
+Q436. Choose the correctly spelt word.
+A) Cot on
+B) Coton
+C) Cottton
+D) Cotton
+Answer: D) Cotton
+Explanation: "Cotton" contains double t.
+
+Q437. Choose the correctly spelt word.
+A) Dinner
+B) Diner r
+C) Dinnner
+D) Dinnerr
+Answer: A) Dinner
+Explanation: "Dinner" contains double n.
+
+Q438. Choose the correctly spelt word.
+A) Dolar
+B) Dollar
+C) Dolllar
+D) Dollarr
+Answer: B) Dollar
+Explanation: "Dollar" contains double l.
+
+Q439. Choose the correctly spelt word.
+A) Efect
+B) Effecct
+C) Effect
+D) Effectt
+Answer: C) Effect
+Explanation: "Effect" contains double f.
+
+Q440. Choose the correctly spelt word.
+A) Efort
+B) Efffort
+C) Efforrt
+D) Effort
+Answer: D) Effort
+Explanation: "Effort" contains double f.
+
+Q441. Choose the correctly spelt word.
+A) Error
+B) Eror
+C) Errror
+D) Errorr
+Answer: A) Error
+Explanation: "Error" contains double r near the beginning.
+
+Q442. Choose the correctly spelt word.
+A) Falloww
+B) Folow
+C) Follow
+D) Folllow
+Answer: C) Follow
+Explanation: "Follow" contains double l.
+
+Q443. Choose the correctly spelt word.
+A) Hamer
+B) Hammer
+C) Hammmer
+D) Hammerr
+Answer: B) Hammer
+Explanation: "Hammer" contains double m.
+
+Q444. Choose the correctly spelt word.
+A) Hiden
+B) Hiddden
+C) Hiddenn
+D) Hidden
+Answer: D) Hidden
+Explanation: "Hidden" contains double d.
+
+Q445. Choose the correctly spelt word.
+A) Lesson
+B) Leson
+C) Lessson
+D) Lessonn
+Answer: A) Lesson
+Explanation: "Lesson" contains double s.
+
+Q446. Choose the correctly spelt word.
+A) Miror
+B) Mirror
+C) Mirrror
+D) Mirrorr
+Answer: B) Mirror
+Explanation: "Mirror" contains double r in the middle.
+
+Q447. Choose the correctly spelt word.
+A) Ofice
+B) Offfice
+C) Office
+D) Officce
+Answer: C) Office
+Explanation: "Office" contains double f.
+
+Q448. Choose the correctly spelt word.
+A) Patern
+B) Patttern
+C) Patternn
+D) Pattern
+Answer: D) Pattern
+Explanation: "Pattern" contains double t.
+
+Q449. Choose the correctly spelt word.
+A) Rabbit
+B) Rabit
+C) Rabbbit
+D) Rabbitt
+Answer: A) Rabbit
+Explanation: "Rabbit" contains double b.
+
+Q450. Choose the correctly spelt word.
+A) Vilain
+B) Villlain
+C) Villain
+D) Villainn
+Answer: C) Villain
+Explanation: "Villain" contains double l.
+
+
+TOPIC 7: PREFIX AND SUFFIX SPELLING (50 MCQs)
+
+SECTION A: PREFIX SPELLING
+
+Q451. Choose the correct spelling formed by adding the prefix "un-" to "happy".
+A) Unhapy
+B) Unhappy
+C) Unnhappy
+D) Unhappey
+Answer: B) Unhappy
+Explanation: Un + happy = unhappy. The original spelling of "happy" remains unchanged.
+
+Q452. Choose the correct spelling formed by adding "un-" to "fair".
+A) Unfaire
+B) Unnfaire
+C) Unfa ir
+D) Unfair
+Answer: D) Unfair
+Explanation: Un + fair = unfair, meaning not fair.
+
+Q453. Choose the correct spelling formed by adding "un-" to "known".
+A) Unknown
+B) Unkown
+C) Unknowen
+D) Unnknown
+Answer: A) Unknown
+Explanation: Un + known = unknown, meaning not known.
+
+Q454. Choose the correct spelling formed by adding "un-" to "usual".
+A) Unussual
+B) Unusuel
+C) Unusual
+D) Unnusual
+Answer: C) Unusual
+Explanation: Un + usual = unusual, meaning not usual.
+
+Q455. Choose the correct spelling formed by adding "un-" to "necessary".
+A) Unecessary
+B) Unnecessary
+C) Unneccessary
+D) Unnecesary
+Answer: B) Unnecessary
+Explanation: Un + necessary = unnecessary. It contains double n at the prefix boundary.
+
+Q456. Choose the correct spelling formed by adding "dis-" to "agree".
+A) Dissagree
+B) Disagre
+C) Disag ree
+D) Disagree
+Answer: D) Disagree
+Explanation: Dis + agree = disagree, meaning to have a different opinion.
+
+Q457. Choose the correct spelling formed by adding "dis-" to "honest".
+A) Dishonest
+B) Disshonest
+C) Dishonnest
+D) Dishonast
+Answer: A) Dishonest
+Explanation: Dis + honest = dishonest, meaning not honest.
+
+Q458. Choose the correct spelling formed by adding "dis-" to "like".
+A) Disslike
+B) Dislikke
+C) Dislike
+D) Disl ike
+Answer: C) Dislike
+Explanation: Dis + like = dislike, meaning not to like something.
+
+Q459. Choose the correct spelling formed by adding "dis-" to "obey".
+A) Dissobey
+B) Disobey
+C) Disobaye
+D) Disobeyy
+Answer: B) Disobey
+Explanation: Dis + obey = disobey, meaning to refuse to follow an instruction.
+
+Q460. Choose the correct spelling formed by adding "dis-" to "satisfy".
+A) Disatisfy
+B) Dissattisfy
+C) Dissatisfey
+D) Dissatisfy
+Answer: D) Dissatisfy
+Explanation: Dis + satisfy = dissatisfy. The two s letters meet at the prefix boundary.
+
+Q461. Choose the correct spelling formed by adding "im-" to "possible".
+A) Impossible
+B) Imposible
+C) Immpossible
+D) Impossibel
+Answer: A) Impossible
+Explanation: Im + possible = impossible, meaning not possible.
+
+Q462. Choose the correct spelling formed by adding "im-" to "patient".
+A) Impatiant
+B) Impattient
+C) Impatient
+D) Imm patient
+Answer: C) Impatient
+Explanation: Im + patient = impatient, meaning unable to wait calmly.
+
+Q463. Choose the correct spelling formed by adding "im-" to "perfect".
+A) Imperf ect
+B) Imperfect
+C) Immperfect
+D) Imperffect
+Answer: B) Imperfect
+Explanation: Im + perfect = imperfect, meaning not perfect.
+
+Q464. Choose the correct spelling formed by adding "im-" to "mature".
+A) Imature
+B) Immat ure
+C) Immmature
+D) Immature
+Answer: D) Immature
+Explanation: Im + mature = immature. It contains double m.
+
+Q465. Choose the correct spelling formed by adding "in-" to "correct".
+A) Incorrect
+B) Incor rect
+C) Inncorrect
+D) Incorret
+Answer: A) Incorrect
+Explanation: In + correct = incorrect, meaning not correct.
+
+Q466. Choose the correct spelling formed by adding "in-" to "complete".
+A) Incompleat
+B) Incomplete
+C) Inncomplete
+D) Incomplette
+Answer: B) Incomplete
+Explanation: In + complete = incomplete, meaning not complete.
+
+Q467. Choose the correct spelling formed by adding "il-" to "legal".
+A) Ilegal
+B) Illlegal
+C) Illegal
+D) Illegall
+Answer: C) Illegal
+Explanation: Il + legal = illegal. It contains double l.
+
+Q468. Choose the correct spelling formed by adding "il-" to "logical".
+A) Ilogical
+B) Illlogical
+C) Illogicall
+D) Illogical
+Answer: D) Illogical
+Explanation: Il + logical = illogical, meaning not logical.
+
+Q469. Choose the correct spelling formed by adding "ir-" to "regular".
+A) Irregular
+B) Iregular
+C) Irrregular
+D) Irreguler
+Answer: A) Irregular
+Explanation: Ir + regular = irregular. It contains double r.
+
+Q470. Choose the correct spelling formed by adding "ir-" to "responsible".
+A) Iresponsible
+B) Irrresponsible
+C) Irresponsible
+D) Irresponsable
+Answer: C) Irresponsible
+Explanation: Ir + responsible = irresponsible, meaning not responsible.
+
+Q471. Choose the correct spelling formed by adding "re-" to "write".
+A) Rewritte
+B) Rewrite
+C) Rewrit
+D) Rewrit e
+Answer: B) Rewrite
+Explanation: Re + write = rewrite, meaning to write again.
+
+Q472. Choose the correct spelling formed by adding "re-" to "build".
+A) Rebuld
+B) Rebild
+C) Rebuildd
+D) Rebuild
+Answer: D) Rebuild
+Explanation: Re + build = rebuild, meaning to build again.
+
+Q473. Choose the correct spelling formed by adding "mis-" to "understand".
+A) Misunderstand
+B) Missunderstand
+C) Misunderstend
+D) Misundarstand
+Answer: A) Misunderstand
+Explanation: Mis + understand = misunderstand, meaning to understand incorrectly.
+
+Q474. Choose the correct spelling formed by adding "mis-" to "spell".
+A) Mispell
+B) Misspell
+C) Missspel
+D) Missspell
+Answer: B) Misspell
+Explanation: Mis + spell = misspell. It contains double s and double l.
+
+Q475. Choose the correct spelling formed by adding "over-" to "come".
+A) Overcomme
+B) Overcom
+C) Overcome
+D) Overco me
+Answer: C) Overcome
+Explanation: Over + come = overcome, meaning to deal successfully with a difficulty.
+
+
+SECTION B: SUFFIX SPELLING
+
+Q476. Choose the correct spelling formed by adding "-ness" to "kind".
+A) Kindnes
+B) Kindnness
+C) Kindn ess
+D) Kindness
+Answer: D) Kindness
+Explanation: Kind + ness = kindness. The base word remains unchanged.
+
+Q477. Choose the correct spelling formed by adding "-ness" to "lazy".
+A) Laziness
+B) Lazyness
+C) Lazines
+D) Lazziness
+Answer: A) Laziness
+Explanation: The final y of "lazy" changes to i before adding ness.
+
+Q478. Choose the correct spelling formed by adding "-ness" to "weak".
+A) Weaknes
+B) Weekness
+C) Weakness
+D) Weaknness
+Answer: C) Weakness
+Explanation: Weak + ness = weakness.
+
+Q479. Choose the correct spelling formed by adding "-ness" to "dark".
+A) Darknes
+B) Darkness
+C) Darknness
+D) Darknesse
+Answer: B) Darkness
+Explanation: Dark + ness = darkness. The suffix contains double s.
+
+Q480. Choose the correct spelling formed by adding "-ness" to "lonely".
+A) Lonelyness
+B) Lonelines
+C) Lonneliness
+D) Loneliness
+Answer: D) Loneliness
+Explanation: The final y of "lonely" changes to i before adding ness.
+
+Q481. Choose the correct spelling formed by adding "-ful" to "hope".
+A) Hopeful
+B) Hopefull
+C) Hopful
+D) Hopefful
+Answer: A) Hopeful
+Explanation: Hope + ful = hopeful. The suffix ful contains one l.
+
+Q482. Choose the correct spelling formed by adding "-ful" to "care".
+A) Carefull
+B) Careful
+C) Carful
+D) Carefful
+Answer: B) Careful
+Explanation: Care + ful = careful. The final e of "care" is retained.
+
+Q483. Choose the correct spelling formed by adding "-ful" to "use".
+A) Usefull
+B) Usful
+C) Useful
+D) Usefful
+Answer: C) Useful
+Explanation: Use + ful = useful. The suffix ful contains one l.
+
+Q484. Choose the correct spelling formed by adding "-ful" to "peace".
+A) Peacefull
+B) Peacful
+C) Peacefful
+D) Peaceful
+Answer: D) Peaceful
+Explanation: Peace + ful = peaceful. The final e of "peace" is retained.
+
+Q485. Choose the correct spelling formed by adding "-ful" to "beauty".
+A) Beautiful
+B) Beautyful
+C) Beautifull
+D) Beauteful
+Answer: A) Beautiful
+Explanation: The final y of "beauty" changes to i before adding ful.
+
+Q486. Choose the correct spelling formed by adding "-less" to "hope".
+A) Hopless
+B) Hopeles
+C) Hopeless
+D) Hopelless
+Answer: C) Hopeless
+Explanation: Hope + less = hopeless, meaning without hope.
+
+Q487. Choose the correct spelling formed by adding "-less" to "care".
+A) Careles
+B) Careless
+C) Carless
+D) Carelless
+Answer: B) Careless
+Explanation: Care + less = careless, meaning not giving enough attention.
+
+Q488. Choose the correct spelling formed by adding "-less" to "help".
+A) Helples
+B) Hellpless
+C) Helppless
+D) Helpless
+Answer: D) Helpless
+Explanation: Help + less = helpless, meaning unable to help oneself.
+
+Q489. Choose the correct spelling formed by adding "-ly" to "happy".
+A) Happily
+B) Happyly
+C) Happilly
+D) Hapily
+Answer: A) Happily
+Explanation: The final y of "happy" changes to i before adding ly.
+
+Q490. Choose the correct spelling formed by adding "-ly" to "easy".
+A) Easyly
+B) Eas ily
+C) Easily
+D) Easlly
+Answer: C) Easily
+Explanation: The final y of "easy" changes to i before adding ly.
+
+Q491. Choose the correct spelling formed by adding "-ly" to "true".
+A) Truely
+B) Truly
+C) Trully
+D) Truelyy
+Answer: B) Truly
+Explanation: The final e of "true" is removed before adding ly.
+
+Q492. Choose the correct spelling formed by adding "-ly" to "gentle".
+A) Gentlely
+B) Gentlly
+C) Gentely
+D) Gently
+Answer: D) Gently
+Explanation: The final le of "gentle" changes to ly.
+
+Q493. Choose the correct spelling formed by adding "-ment" to "enjoy".
+A) Enjoyment
+B) Enjoymant
+C) Enjoiment
+D) Enjoymment
+Answer: A) Enjoyment
+Explanation: Enjoy + ment = enjoyment. The final y remains unchanged.
+
+Q494. Choose the correct spelling formed by adding "-ment" to "move".
+A) Movment
+B) Movement
+C) Movemant
+D) Movemment
+Answer: B) Movement
+Explanation: Move + ment = movement. The final e is retained.
+
+Q495. Choose the correct spelling formed by adding "-ment" to "agree".
+A) Agrement
+B) Agreemant
+C) Agreement
+D) Agreemment
+Answer: C) Agreement
+Explanation: Agree + ment = agreement. Both e letters are retained.
+
+Q496. Choose the correct spelling formed by adding "-ing" to "run".
+A) Runing
+B) Runnning
+C) Runningg
+D) Running
+Answer: D) Running
+Explanation: The final n of "run" is doubled before adding ing.
+
+Q497. Choose the correct spelling formed by adding "-ing" to "make".
+A) Making
+B) Makeing
+C) Makking
+D) Mak ing
+Answer: A) Making
+Explanation: The final silent e of "make" is removed before adding ing.
+
+Q498. Choose the correct spelling formed by adding "-ing" to "lie".
+A) Lieing
+B) Liying
+C) Lying
+D) Lyying
+Answer: C) Lying
+Explanation: The final ie of "lie" changes to y before adding ing.
+
+Q499. Choose the correct spelling formed by adding "-ed" to "stop".
+A) Stoped
+B) Stopped
+C) Stoppped
+D) Stopp ed
+Answer: B) Stopped
+Explanation: The final p of "stop" is doubled before adding ed.
+
+Q500. Choose the correct spelling formed by adding "-ed" to "study".
+A) Studyed
+B) Studdied
+C) Studiedd
+D) Studied
+Answer: D) Studied
+Explanation: The final y of "study" changes to i before adding ed.
+
  
