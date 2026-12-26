@@ -141,6 +141,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
     return [
       const VisionSectionTitle('Chapter Practice'),
       for (final (title, questions) in class10SanskritGrammarChapters)
+        if (questions.isNotEmpty)
         ExpansionTile(
           title: Text(title),
           subtitle: Text('${questions.length} MCQs'),
