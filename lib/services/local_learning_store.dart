@@ -5,6 +5,9 @@ import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class LocalLearningStore {
+  static const _defaultOfflineUid = 'vision_class_offline';
+  static const _legacyPreferenceSuffix = "Instance of 'Future<String>'";
+
   Future<String> get _uid async {
     final prefs = await SharedPreferences.getInstance();
     final value = prefs.getString('offline_uid');
@@ -191,36 +194,46 @@ class LocalLearningStore {
 
   Future<Map<String, dynamic>> loadSettings() async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString('settings.$_uid');
-    if (raw == null) return {...defaultSettings};
-    try {
-      return {
-        ...defaultSettings,
-        ...Map<String, dynamic>.from(jsonDecode(raw) as Map),
-      };
-    } on FormatException {
-      return {...defaultSettings};
-    }
+    return {
+      ...defaultSettings,
+      ...?_readProfilePreferences(prefs, 'settings'),
+    };
   }
 
   Future<void> saveSettings(Map<String, dynamic> values) async {
     final prefs = await SharedPreferences.getInstance();
-    if (!await prefs.setString('settings.$_uid', jsonEncode(values))) {
+    final uid = prefs.getString('offline_uid') ?? _defaultOfflineUid;
+    if (!await prefs.setString('settings.$uid', jsonEncode(values))) {
       throw StateError('Could not save settings.');
     }
   }
 
   Future<void> cacheAccountProfile(Map<String, dynamic> profile) async {
     final prefs = await SharedPreferences.getInstance();
-    await prefs.setString('account.$_uid', jsonEncode(profile));
+    final uid = prefs.getString('offline_uid') ?? _defaultOfflineUid;
+    if (!await prefs.setString('account.$uid', jsonEncode(profile))) {
+      throw StateError('Could not save account profile.');
+    }
   }
 
   Future<Map<String, dynamic>?> loadCachedAccountProfile() async {
     final prefs = await SharedPreferences.getInstance();
-    final raw = prefs.getString('account.$_uid');
+    return _readProfilePreferences(prefs, 'account');
+  }
+
+  Map<String, dynamic>? _readProfilePreferences(
+    SharedPreferences prefs,
+    String prefix,
+  ) {
+    final uid = prefs.getString('offline_uid') ?? _defaultOfflineUid;
+    final raw = prefs.getString('$prefix.$uid') ??
+        (uid == _defaultOfflineUid
+            ? prefs.getString('$prefix.$_legacyPreferenceSuffix')
+            : null);
     if (raw == null) return null;
     try {
-      return Map<String, dynamic>.from(jsonDecode(raw) as Map);
+      final value = jsonDecode(raw);
+      return value is Map<String, dynamic> ? value : null;
     } on FormatException {
       return null;
     }
