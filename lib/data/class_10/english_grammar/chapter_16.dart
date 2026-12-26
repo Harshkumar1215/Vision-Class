@@ -2582,4 +2582,903 @@ Answer: C) P
 Explanation: Adding p completes the word "Transport".
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 16: Spelling Correction
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 4: COMMONLY MISSPELLED WORDS (70 MCQs)
+
+Q301. Choose the correct spelling to complete the sentence.
+We booked our _____ before travelling.
+A) Accomodation
+B) Accommodation
+C) Acommodation
+D) Accommadation
+Answer: B) Accommodation
+Explanation: "Accommodation" contains double c and double m.
+
+Q302. Choose the correct spelling to complete the sentence.
+She received an award for her outstanding _____.
+A) Acheivement
+B) Achievment
+C) Acheivment
+D) Achievement
+Answer: D) Achievement
+Explanation: "Achievement" contains ie after h.
+
+Q303. Choose the correct spelling to complete the sentence.
+Please _____ my sincere apology.
+A) Accept
+B) Acept
+C) Acccept
+D) Accepet
+Answer: A) Accept
+Explanation: "Accept" contains double c.
+
+Q304. Choose the correct spelling to complete the sentence.
+His _____ from school worried his parents.
+A) Absance
+B) Abscence
+C) Absence
+D) Absense
+Answer: C) Absence
+Explanation: "Absence" ends in ence.
+
+Q305. Choose the correct spelling to complete the sentence.
+We should _____ the contributions of our teachers.
+A) Acknowlege
+B) Acknowledge
+C) Acknowladge
+D) Acknoledge
+Answer: B) Acknowledge
+Explanation: "Acknowledge" contains dge at the end.
+
+Q306. Choose the correct spelling to complete the sentence.
+The company published an _____ in the newspaper.
+A) Advertisement
+B) Advertisment
+C) Advertiesment
+D) Advertisament
+Answer: A) Advertisement
+Explanation: "Advertisement" is formed from advertise + ment.
+
+Q307. Choose the correct spelling to complete the sentence.
+The couple celebrated their wedding _____.
+A) Aniversary
+B) Anniversery
+C) Annivarsary
+D) Anniversary
+Answer: D) Anniversary
+Explanation: "Anniversary" contains double n and ends in ary.
+
+Q308. Choose the correct spelling to complete the sentence.
+His sudden _____ surprised everyone.
+A) Appearence
+B) Apearance
+C) Appearance
+D) Apperance
+Answer: C) Appearance
+Explanation: "Appearance" contains double p and ends in ance.
+
+Q309. Choose the correct spelling to complete the sentence.
+They had an _____ about the matter.
+A) Arguement
+B) Argument
+C) Argumant
+D) Argement
+Answer: B) Argument
+Explanation: The final e of "argue" is dropped before adding ment.
+
+Q310. Choose the correct spelling to complete the sentence.
+Regular _____ is compulsory for students.
+A) Attendance
+B) Attendence
+C) Atendance
+D) Attendanse
+Answer: A) Attendance
+Explanation: "Attendance" contains double t and ends in ance.
+
+Q311. Choose the correct spelling to complete the sentence.
+The _____ of the story was interesting.
+A) Begining
+B) Beggining
+C) Begginning
+D) Beginning
+Answer: D) Beginning
+Explanation: The final n of "begin" is doubled before adding ing.
+
+Q312. Choose the correct spelling to complete the sentence.
+I _____ that hard work leads to success.
+A) Beleive
+B) Believe
+C) Belive
+D) Beleev
+Answer: B) Believe
+Explanation: "Believe" contains ie after l.
+
+Q313. Choose the correct spelling to complete the sentence.
+My father runs a small _____.
+A) Buisness
+B) Bussiness
+C) Business
+D) Busines
+Answer: C) Business
+Explanation: The correct spelling is B-U-S-I-N-E-S-S.
+
+Q314. Choose the correct spelling to complete the sentence.
+Mark the examination date on your _____.
+A) Calendar
+B) Calender
+C) Calandar
+D) Callendar
+Answer: A) Calendar
+Explanation: "Calendar" ends in ar, not er.
+
+Q315. Choose the correct spelling to complete the sentence.
+The _____ decided to organise a meeting.
+A) Commitee
+B) Committe
+C) Commettee
+D) Committee
+Answer: D) Committee
+Explanation: "Committee" contains double m, double t and double e.
+
+Q316. Choose the correct spelling to complete the sentence.
+Our school organised a singing _____.
+A) Competetion
+B) Competition
+C) Compitition
+D) Competision
+Answer: B) Competition
+Explanation: The correct spelling is C-O-M-P-E-T-I-T-I-O-N.
+
+Q317. Choose the correct spelling to complete the sentence.
+The patient remained _____ after the operation.
+A) Conscious
+B) Concious
+C) Consious
+D) Conscous
+Answer: A) Conscious
+Explanation: "Conscious" contains sc and ends in ious.
+
+Q318. Choose the correct spelling to complete the sentence.
+Children have a natural _____ about the world.
+A) Curiousity
+B) Curiosety
+C) Curiosity
+D) Curriosity
+Answer: C) Curiosity
+Explanation: "Curiosity" is written without an extra u before s.
+
+Q319. Choose the correct spelling to complete the sentence.
+You should make a wise _____.
+A) Decission
+B) Desicion
+C) Decison
+D) Decision
+Answer: D) Decision
+Explanation: "Decision" contains one s and ends in sion.
+
+Q320. Choose the correct spelling to complete the sentence.
+I will _____ attend the function.
+A) Definately
+B) Definitely
+C) Definetely
+D) Definatly
+Answer: B) Definitely
+Explanation: "Definitely" is formed from definite + ly.
+
+Q321. Choose the correct spelling to complete the sentence.
+Education plays an important role in national _____.
+A) Development
+B) Developement
+C) Devlopment
+D) Developmant
+Answer: A) Development
+Explanation: "Development" is formed from develop + ment.
+
+Q322. Choose the correct spelling to complete the sentence.
+There is a major _____ between the two methods.
+A) Diffrence
+B) Differance
+C) Difference
+D) Diference
+Answer: C) Difference
+Explanation: "Difference" contains double f and ends in ence.
+
+Q323. Choose the correct spelling to complete the sentence.
+Students must maintain _____ in the classroom.
+A) Disipline
+B) Decipline
+C) Disciplene
+D) Discipline
+Answer: D) Discipline
+Explanation: "Discipline" contains the letter sequence sci.
+
+Q324. Choose the correct spelling to complete the sentence.
+Do not _____ your classmates.
+A) Embarass
+B) Embarrass
+C) Embarras
+D) Embaras
+Answer: B) Embarrass
+Explanation: "Embarrass" contains double r and double s.
+
+Q325. Choose the correct spelling to complete the sentence.
+We must protect our _____.
+A) Environment
+B) Enviroment
+C) Environmant
+D) Envirenment
+Answer: A) Environment
+Explanation: "Environment" contains n before ment.
+
+Q326. Choose the correct spelling to complete the sentence.
+The laboratory has modern _____.
+A) Equiptment
+B) Equipmant
+C) Equipment
+D) Equepment
+Answer: C) Equipment
+Explanation: "Equipment" is formed from equip + ment.
+
+Q327. Choose the correct spelling to complete the sentence.
+She gave an _____ performance.
+A) Exelent
+B) Excelent
+C) Excellant
+D) Excellent
+Answer: D) Excellent
+Explanation: "Excellent" contains double l and ends in ent.
+
+Q328. Choose the correct spelling to complete the sentence.
+Regular _____ keeps us healthy.
+A) Exercise
+B) Excercise
+C) Exersise
+D) Excersise
+Answer: A) Exercise
+Explanation: The correct spelling is E-X-E-R-C-I-S-E.
+
+Q329. Choose the correct spelling to complete the sentence.
+He has ten years of teaching _____.
+A) Experiance
+B) Experience
+C) Experiense
+D) Expereince
+Answer: B) Experience
+Explanation: "Experience" ends in ience.
+
+Q330. Choose the correct spelling to complete the sentence.
+The teacher gave a clear _____ of the topic.
+A) Explaination
+B) Explenation
+C) Explanation
+D) Explanasion
+Answer: C) Explanation
+Explanation: "Explanation" does not contain ai after pl.
+
+Q331. Choose the correct spelling to complete the sentence.
+This place looks _____ to me.
+A) Familliar
+B) Familier
+C) Familar
+D) Familiar
+Answer: D) Familiar
+Explanation: "Familiar" contains one l and ends in iar.
+
+Q332. Choose the correct spelling to complete the sentence.
+The shortest month of the year is _____.
+A) February
+B) Febuary
+C) Februry
+D) Februery
+Answer: A) February
+Explanation: "February" contains an r immediately after b.
+
+Q333. Choose the correct spelling to complete the sentence.
+He wants to learn a _____ language.
+A) Foriegn
+B) Foreign
+C) Foregin
+D) Forein
+Answer: B) Foreign
+Explanation: "Foreign" contains ei followed by gn.
+
+Q334. Choose the correct spelling to complete the sentence.
+There are _____ students in the classroom.
+A) Fourty
+B) Fortey
+C) Forty
+D) Fortty
+Answer: C) Forty
+Explanation: "Forty" is written without u.
+
+Q335. Choose the correct spelling to complete the sentence.
+A true _____ always supports you.
+A) Freind
+B) Frend
+C) Friand
+D) Friend
+Answer: D) Friend
+Explanation: "Friend" contains ie after r.
+
+Q336. Choose the correct spelling to complete the sentence.
+The _____ introduced a new policy.
+A) Government
+B) Goverment
+C) Governmant
+D) Govarnment
+Answer: A) Government
+Explanation: "Government" is formed from govern + ment.
+
+Q337. Choose the correct spelling to complete the sentence.
+I am _____ for your help.
+A) Greatful
+B) Grateful
+C) Gratfull
+D) Gratefull
+Answer: B) Grateful
+Explanation: "Grateful" begins with grate and ends in ful.
+
+Q338. Choose the correct spelling to complete the sentence.
+The company offers a one-year _____.
+A) Gaurantee
+B) Guarentee
+C) Guarantee
+D) Guarrantee
+Answer: C) Guarantee
+Explanation: "Guarantee" begins with guar and ends in antee.
+
+Q339. Choose the correct spelling to complete the sentence.
+Money cannot always buy _____.
+A) Happyness
+B) Hapiness
+C) Happines
+D) Happiness
+Answer: D) Happiness
+Explanation: The y of "happy" changes to i before adding ness.
+
+Q340. Choose the correct spelling to complete the sentence.
+You must report the problem _____.
+A) Immediately
+B) Immediatly
+C) Imediately
+D) Immedietely
+Answer: A) Immediately
+Explanation: "Immediately" contains double m and retains the e of "immediate".
+
+Q341. Choose the correct spelling to complete the sentence.
+India became _____ in 1947.
+A) Independant
+B) Independent
+C) Independet
+D) Indepandent
+Answer: B) Independent
+Explanation: "Independent" ends in ent.
+
+Q342. Choose the correct spelling to complete the sentence.
+She is an _____ student.
+A) Inteligent
+B) Intelligant
+C) Intelligent
+D) Inteligant
+Answer: C) Intelligent
+Explanation: "Intelligent" contains double l and ends in ent.
+
+Q343. Choose the correct spelling to complete the sentence.
+Reading increases our _____.
+A) Knowlege
+B) Knowladge
+C) Knowlidge
+D) Knowledge
+Answer: D) Knowledge
+Explanation: "Knowledge" ends in dge.
+
+Q344. Choose the correct spelling to complete the sentence.
+I borrowed a book from the _____.
+A) Library
+B) Libary
+C) Librery
+D) Librrary
+Answer: A) Library
+Explanation: "Library" contains an r after b and ends in ary.
+
+Q345. Choose the correct spelling to complete the sentence.
+Regular _____ is necessary for machines.
+A) Maintainance
+B) Maintenance
+C) Maintanance
+D) Maintenence
+Answer: B) Maintenance
+Explanation: "Maintenance" ends in enance.
+
+Q346. Choose the correct spelling to complete the sentence.
+Their _____ ceremony was beautiful.
+A) Mariage
+B) Marrige
+C) Marriage
+D) Marraige
+Answer: C) Marriage
+Explanation: "Marriage" contains double r and ends in iage.
+
+Q347. Choose the correct spelling to complete the sentence.
+The doctor prescribed some _____.
+A) Medecine
+B) Medisine
+C) Medcine
+D) Medicine
+Answer: D) Medicine
+Explanation: "Medicine" contains the ending icine.
+
+Q348. Choose the correct spelling to complete the sentence.
+Water is _____ for survival.
+A) Necessary
+B) Neccessary
+C) Necesary
+D) Neccesary
+Answer: A) Necessary
+Explanation: "Necessary" contains one c and double s.
+
+Q349. Choose the correct spelling to complete the sentence.
+My brother's daughter is my _____.
+A) Neice
+B) Niece
+C) Niecee
+D) Neese
+Answer: B) Niece
+Explanation: "Niece" contains ie after n.
+
+Q350. Choose the correct spelling to complete the sentence.
+Diwali is a special _____ for many families.
+A) Occassion
+B) Ocassion
+C) Occasion
+D) Occation
+Answer: C) Occasion
+Explanation: "Occasion" contains double c and one s.
+
+Q351. Choose the correct spelling to complete the sentence.
+Do not miss this golden _____.
+A) Oportunity
+B) Oppertunity
+C) Opportunety
+D) Opportunity
+Answer: D) Opportunity
+Explanation: "Opportunity" contains double p.
+
+Q352. Choose the correct spelling to complete the sentence.
+The bill was discussed in _____.
+A) Parliament
+B) Parliment
+C) Parliamant
+D) Parleament
+Answer: A) Parliament
+Explanation: "Parliament" contains ia after l.
+
+Q353. Choose the correct spelling to complete the sentence.
+A good teacher must have _____.
+A) Patiance
+B) Patience
+C) Pateince
+D) Patiense
+Answer: B) Patience
+Explanation: "Patience" ends in ience.
+
+Q354. Choose the correct spelling to complete the sentence.
+Give me a _____ of paper.
+A) Peice
+B) Peicee
+C) Piece
+D) Pieece
+Answer: C) Piece
+Explanation: "Piece" contains ie after p.
+
+Q355. Choose the correct spelling to complete the sentence.
+Air _____ is harmful to human health.
+A) Polution
+B) Pollusion
+C) Polluttion
+D) Pollution
+Answer: D) Pollution
+Explanation: "Pollution" contains double l and one t.
+
+Q356. Choose the correct spelling to complete the sentence.
+The documents are in his _____.
+A) Possession
+B) Posession
+C) Possesion
+D) Possetion
+Answer: A) Possession
+Explanation: "Possession" contains two pairs of double s.
+
+Q357. Choose the correct spelling to complete the sentence.
+It is a great _____ to meet you.
+A) Privilage
+B) Privilege
+C) Priviledge
+D) Privelege
+Answer: B) Privilege
+Explanation: "Privilege" ends in lege without d.
+
+Q358. Choose the correct spelling to complete the sentence.
+Practise your English _____ every day.
+A) Pronounciation
+B) Pronunciasion
+C) Pronunciation
+D) Pronounciasion
+Answer: C) Pronunciation
+Explanation: "Pronunciation" contains nunc, not nounc.
+
+Q359. Choose the correct spelling to complete the sentence.
+Did you _____ my letter?
+A) Recieve
+B) Receeve
+C) Receve
+D) Receive
+Answer: D) Receive
+Explanation: "Receive" contains ei after c.
+
+Q360. Choose the correct spelling to complete the sentence.
+I _____ this book to all students.
+A) Recommend
+B) Recomend
+C) Reccommend
+D) Recommmend
+Answer: A) Recommend
+Explanation: "Recommend" contains one c and double m.
+
+Q361. Choose the correct spelling to complete the sentence.
+We had dinner at a nearby _____.
+A) Resturant
+B) Restaurant
+C) Restaurent
+D) Restorant
+Answer: B) Restaurant
+Explanation: "Restaurant" contains au and ends in ant.
+
+Q362. Choose the correct spelling to complete the sentence.
+The dancers followed the _____ of the music.
+A) Rythym
+B) Rythm
+C) Rhythm
+D) Rhytham
+Answer: C) Rhythm
+Explanation: The correct spelling is R-H-Y-T-H-M.
+
+Q363. Choose the correct spelling to complete the sentence.
+Keep your personal documents in a _____ folder.
+A) Seperate
+B) Separete
+C) Seperete
+D) Separate
+Answer: D) Separate
+Explanation: "Separate" contains a immediately after p.
+
+Q364. Choose the correct spelling to complete the sentence.
+The principal delivered an inspiring _____.
+A) Speech
+B) Speach
+C) Speeche
+D) Speetch
+Answer: A) Speech
+Explanation: "Speech" contains double e.
+
+Q365. Choose the correct spelling to complete the sentence.
+Hard work is the key to _____.
+A) Sucess
+B) Success
+C) Succes
+D) Sucsess
+Answer: B) Success
+Explanation: "Success" contains double c and double s.
+
+Q366. Choose the correct spelling to complete the sentence.
+The birthday party was a wonderful _____.
+A) Suprise
+B) Surprice
+C) Surprise
+D) Surprizee
+Answer: C) Surprise
+Explanation: "Surprise" contains r before p.
+
+Q367. Choose the correct spelling to complete the sentence.
+We will visit the museum _____.
+A) Tommorow
+B) Tommorrow
+C) Tomorow
+D) Tomorrow
+Answer: D) Tomorrow
+Explanation: "Tomorrow" contains one m and double r.
+
+Q368. Choose the correct spelling to complete the sentence.
+Carrot is a healthy _____.
+A) Vegetable
+B) Vegitable
+C) Vegtable
+D) Vegetabel
+Answer: A) Vegetable
+Explanation: The correct spelling is V-E-G-E-T-A-B-L-E.
+
+Q369. Choose the correct spelling to complete the sentence.
+The examination will begin on _____.
+A) Wensday
+B) Wednesday
+C) Wednsday
+D) Wednesdey
+Answer: B) Wednesday
+Explanation: "Wednesday" retains the first d even though it is usually silent.
+
+Q370. Choose the correct spelling to complete the sentence.
+She is _____ a letter to her friend.
+A) Writting
+B) Writeing
+C) Writing
+D) Writtingg
+Answer: C) Writing
+Explanation: The final e of "write" is removed before adding ing.
+
+
+TOPIC 5: SILENT LETTER WORDS
+(FIRST 30 OUT OF 40 MCQs)
+
+SILENT K
+
+Q371. Identify the silent letter in the word "Knife".
+A) N
+B) I
+C) F
+D) K
+Answer: D) K
+Explanation: The initial k in "knife" is silent.
+
+Q372. Identify the silent letter in the word "Knee".
+A) K
+B) N
+C) First E
+D) Second E
+Answer: A) K
+Explanation: The letter k is not pronounced before n in "knee".
+
+Q373. Identify the silent letter in the word "Know".
+A) N
+B) K
+C) O
+D) W
+Answer: B) K
+Explanation: The initial k in "know" is silent.
+
+Q374. Identify the silent letter in the word "Knock".
+A) N
+B) O
+C) First K
+D) C
+Answer: C) First K
+Explanation: The initial k in "knock" is silent.
+
+Q375. Choose the correctly spelt word meaning a tied loop in a rope.
+A) Knett
+B) Nott
+C) Knott
+D) Knot
+Answer: D) Knot
+Explanation: "Knot" begins with a silent k.
+
+
+SILENT W
+
+Q376. Identify the silent letter in the word "Write".
+A) W
+B) R
+C) I
+D) T
+Answer: A) W
+Explanation: The initial w in "write" is silent.
+
+Q377. Identify the silent letter in the word "Wrong".
+A) R
+B) W
+C) N
+D) O
+Answer: B) W
+Explanation: The letter w is silent before r in "wrong".
+
+Q378. Identify the silent letter in the word "Wrist".
+A) R
+B) S
+C) W
+D) T
+Answer: C) W
+Explanation: The initial w in "wrist" is not pronounced.
+
+Q379. Identify the silent letter in the word "Wrap".
+A) R
+B) A
+C) P
+D) W
+Answer: D) W
+Explanation: "Wrap" begins with a silent w.
+
+Q380. Choose the correctly spelt word meaning to twist and squeeze something.
+A) Wring
+B) Wrinng
+C) Wreng
+D) Wrinngg
+Answer: A) Wring
+Explanation: "Wring" contains a silent initial w.
+
+
+SILENT B
+
+Q381. Identify the silent letter in the word "Lamb".
+A) L
+B) B
+C) A
+D) M
+Answer: B) B
+Explanation: The final b in "lamb" is silent.
+
+Q382. Identify the silent letter in the word "Comb".
+A) C
+B) O
+C) B
+D) M
+Answer: C) B
+Explanation: The final b in "comb" is not pronounced.
+
+Q383. Identify the silent letter in the word "Thumb".
+A) T
+B) U
+C) M
+D) B
+Answer: D) B
+Explanation: The final b in "thumb" is silent.
+
+Q384. Identify the silent letter in the word "Debt".
+A) B
+B) D
+C) E
+D) T
+Answer: A) B
+Explanation: The letter b in "debt" is silent.
+
+Q385. Identify the silent letter in the word "Doubt".
+A) D
+B) B
+C) U
+D) T
+Answer: B) B
+Explanation: The letter b in "doubt" is not pronounced.
+
+Q386. Identify the silent letter in the word "Climb".
+A) C
+B) L
+C) B
+D) M
+Answer: C) B
+Explanation: The final b in "climb" is silent.
+
+
+SILENT H
+
+Q387. Identify the silent letter in the word "Honest".
+A) N
+B) S
+C) T
+D) H
+Answer: D) H
+Explanation: The initial h in "honest" is silent.
+
+Q388. Identify the silent letter in the word "Hour".
+A) H
+B) O
+C) U
+D) R
+Answer: A) H
+Explanation: The letter h is not pronounced in "hour".
+
+Q389. Identify the silent letter in the word "Honour".
+A) N
+B) H
+C) O
+D) R
+Answer: B) H
+Explanation: "Honour" begins with a silent h.
+
+Q390. Identify the silent letter in the word "Heir".
+A) E
+B) I
+C) H
+D) R
+Answer: C) H
+Explanation: The initial h in "heir" is silent.
+
+
+SILENT L
+
+Q391. Identify the silent letter in the word "Walk".
+A) W
+B) A
+C) K
+D) L
+Answer: D) L
+Explanation: The letter l in "walk" is silent.
+
+Q392. Identify the silent letter in the word "Talk".
+A) L
+B) T
+C) A
+D) K
+Answer: A) L
+Explanation: The letter l in "talk" is not pronounced.
+
+Q393. Identify the silent letter in the word "Calm".
+A) C
+B) L
+C) A
+D) M
+Answer: B) L
+Explanation: The letter l in "calm" is silent in standard British pronunciation.
+
+Q394. Identify the silent letter in the word "Half".
+A) H
+B) A
+C) L
+D) F
+Answer: C) L
+Explanation: The letter l in "half" is silent.
+
+Q395. Identify the silent letter in the word "Would".
+A) W
+B) O
+C) D
+D) L
+Answer: D) L
+Explanation: The letter l in "would" is not pronounced.
+
+
+SILENT T
+
+Q396. Identify the silent letter in the word "Listen".
+A) T
+B) L
+C) S
+D) N
+Answer: A) T
+Explanation: The letter t in "listen" is silent.
+
+Q397. Identify the silent letter in the word "Castle".
+A) C
+B) T
+C) S
+D) L
+Answer: B) T
+Explanation: The letter t in "castle" is not pronounced.
+
+Q398. Identify the silent letter in the word "Whistle".
+A) W
+B) S
+C) T
+D) L
+Answer: C) T
+Explanation: The letter t in "whistle" is silent.
+
+Q399. Identify the silent letter in the word "Christmas".
+A) R
+B) M
+C) Final S
+D) T
+Answer: D) T
+Explanation: The letter t in "Christmas" is silent.
+
+Q400. Identify the silent letter in the word "Fasten".
+A) T
+B) F
+C) S
+D) N
+Answer: A) T
+Explanation: The letter t in "fasten" is not pronounced.
+
+
  
