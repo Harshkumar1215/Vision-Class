@@ -1,0 +1,807 @@
+Board: Bihar School Examination Board (BSEB)
+Class: 10th
+Subject: English Grammar
+Chapter 4: Modals
+Total MCQs: 500
+Set 1: Q1–Q100
+
+Q1. I ___ swim very well.
+A) Must to
+B) Can
+C) Ought
+D) Am can
+Answer: B) Can
+Explanation: "Can" expresses present ability.
+
+Q2. When Ravi was five years old, he ___ read simple English books.
+A) Can
+B) May
+C) Could
+D) Shall
+Answer: C) Could
+Explanation: "Could" expresses general ability in the past.
+
+Q3. Which modal expresses present ability?
+A) Can
+B) Shall
+C) Might
+D) Must
+Answer: A) Can
+Explanation: "Can" indicates the ability to perform an action.
+
+Q4. She ___ speak three languages fluently.
+A) Can to
+B) Cans
+C) Is can
+D) Can
+Answer: D) Can
+Explanation: "Can" is used to express present ability.
+
+Q5. My grandfather ___ run very fast when he was young.
+A) Will
+B) Could
+C) Can
+D) Shall
+Answer: B) Could
+Explanation: "Could" expresses an ability possessed in the past.
+
+Q6. Which sentence is grammatically correct?
+A) He can sings well.
+B) He cans sing well.
+C) He can sing well.
+D) He can to sing well.
+Answer: C) He can sing well.
+Explanation: The modal "can" is followed by the base form of the verb.
+
+Q7. ___ you help me with this difficult question, please?
+A) Could
+B) Must to
+C) Ought
+D) Need to
+Answer: A) Could
+Explanation: "Could" is commonly used to make polite requests.
+
+Q8. A fish ___ swim in water.
+A) Can swimming
+B) Can swims
+C) Can to swim
+D) Can swim
+Answer: D) Can swim
+Explanation: "Can" expresses natural ability and takes the base verb.
+
+Q9. I ___ lift this heavy box because it is too heavy for me.
+A) Can
+B) Cannot
+C) Could have
+D) Can to
+Answer: B) Cannot
+Explanation: "Cannot" expresses inability.
+
+Q10. Which is the correct negative form of "can"?
+A) Can not to
+B) Does not can
+C) Cannot
+D) Do not can
+Answer: C) Cannot
+Explanation: "Cannot" is the standard negative form of "can".
+
+Q11. When she was younger, she ___ dance for hours.
+A) Could
+B) Can
+C) Will
+D) Shall
+Answer: A) Could
+Explanation: "Could" expresses general past ability.
+
+Q12. Which sentence expresses a polite request?
+A) You must leave.
+B) He can swim.
+C) She could dance when she was young.
+D) Could you open the window, please?
+Answer: D) Could you open the window, please?
+Explanation: "Could you" is a polite way of making a request.
+
+Q13. Birds ___ fly, but penguins cannot.
+A) Could to
+B) Can
+C) Must to
+D) Are can
+Answer: B) Can
+Explanation: "Can" expresses natural ability.
+
+Q14. He ___ not attend yesterday's meeting because he was ill.
+A) Can
+B) Shall
+C) Could
+D) Will
+Answer: C) Could
+Explanation: "Could not" expresses inability in the past.
+
+Q15. Which sentence expresses past ability?
+A) She could swim when she was six.
+B) She can swim now.
+C) She will swim tomorrow.
+D) She must swim daily.
+Answer: A) She could swim when she was six.
+Explanation: "Could" describes an ability in the past.
+
+Q16. ___ I borrow your pencil for a minute?
+A) Must
+B) Ought
+C) Need to
+D) Can
+Answer: D) Can
+Explanation: "Can" is commonly used to ask for informal permission.
+
+Q17. My little brother is only two years old. He ___ read yet.
+A) Could have
+B) Cannot
+C) Can
+D) Will have
+Answer: B) Cannot
+Explanation: "Cannot" indicates a lack of present ability.
+
+Q18. Choose the correct interrogative sentence.
+A) Do you can speak English?
+B) Can you speaks English?
+C) Can you speak English?
+D) You can to speak English?
+Answer: C) Can you speak English?
+Explanation: A modal question begins with the modal followed by the subject and base verb.
+
+Q19. She ___ solve difficult mathematical problems when she was in Class 5.
+A) Could
+B) Can
+C) Shall
+D) Will
+Answer: A) Could
+Explanation: "Could" expresses general ability during a past period.
+
+Q20. Which sentence is incorrect?
+A) I can help you.
+B) She can read.
+C) They can play football.
+D) He can to drive a car.
+Answer: D) He can to drive a car.
+Explanation: "Can" must be followed by the base verb without "to".
+
+Q21. You ___ use my computer if you need it.
+A) Can to
+B) Can
+C) Cans
+D) Are can
+Answer: B) Can
+Explanation: "Can" is used to grant permission.
+
+Q22. Yesterday, I ___ not understand the teacher's explanation.
+A) Can
+B) Shall
+C) Could
+D) Will
+Answer: C) Could
+Explanation: "Could not" expresses past inability.
+
+Q23. Which modal is generally more polite when making a request?
+A) Could
+B) Must
+C) Shall
+D) Need
+Answer: A) Could
+Explanation: "Could" makes a request sound more polite and less direct.
+
+Q24. He ___ repair bicycles because he has the necessary skills.
+A) Can repairs
+B) Can to repair
+C) Cans repair
+D) Can repair
+Answer: D) Can repair
+Explanation: "Can" expresses ability and is followed by the base verb.
+
+Q25. The road ___ become slippery during heavy rain.
+A) Can to
+B) Can
+C) Cans
+D) Is can
+Answer: B) Can
+Explanation: "Can" expresses general possibility.
+
+Q26. Which sentence expresses general possibility?
+A) You must finish your work.
+B) She should study harder.
+C) Accidents can happen anywhere.
+D) He will arrive tomorrow.
+Answer: C) Accidents can happen anywhere.
+Explanation: "Can" indicates that something is generally possible.
+
+Q27. ___ you please repeat your question?
+A) Could
+B) Must to
+C) Ought
+D) Had
+Answer: A) Could
+Explanation: "Could" introduces a polite request.
+
+Q28. When I lived near the beach, I ___ hear the sound of the waves every night.
+A) Can
+B) Will
+C) Shall
+D) Could
+Answer: D) Could
+Explanation: "Could" expresses a past sensory ability.
+
+Q29. Which is the contracted form of "cannot"?
+A) Couldn't
+B) Can't
+C) Won't
+D) Shouldn't
+Answer: B) Can't
+Explanation: "Can't" is the contraction of "cannot".
+
+Q30. Which is the contracted form of "could not"?
+A) Can't
+B) Wouldn't
+C) Couldn't
+D) Mightn't
+Answer: C) Couldn't
+Explanation: "Couldn't" is the contraction of "could not".
+
+Q31. Choose the correct sentence.
+A) She could solve the puzzle.
+B) She could solved the puzzle.
+C) She could solving the puzzle.
+D) She could to solve the puzzle.
+Answer: A) She could solve the puzzle.
+Explanation: "Could" is followed by the base form of the verb.
+
+Q32. I looked everywhere yesterday, but I ___ find my keys.
+A) Can
+B) Could
+C) Cannot
+D) Couldn't
+Answer: D) Couldn't
+Explanation: "Couldn't" expresses inability to find the keys in the past.
+
+Q33. An elephant ___ carry heavy loads.
+A) Cans
+B) Can
+C) Can to
+D) Is can
+Answer: B) Can
+Explanation: "Can" expresses physical ability.
+
+Q34. She ___ have forgotten about the meeting.
+A) Could has
+B) Could having
+C) Could have
+D) Could had
+Answer: C) Could have
+Explanation: "Could have + past participle" expresses a possibility concerning the past.
+
+Q35. Which sentence expresses a past possibility?
+A) He could have missed the train.
+B) He can drive a car.
+C) He must study daily.
+D) He shall return tomorrow.
+Answer: A) He could have missed the train.
+Explanation: "Could have missed" indicates that missing the train was possible.
+
+Q36. If I had enough money, I ___ buy a new laptop.
+A) Can bought
+B) Could bought
+C) Can to buy
+D) Could buy
+Answer: D) Could buy
+Explanation: "Could" expresses conditional ability or possibility.
+
+Q37. You ___ not enter this room without permission.
+A) Could have
+B) Can
+C) Can to
+D) Could had
+Answer: B) Can
+Explanation: "Cannot" can express a prohibition or lack of permission.
+
+Q38. Which sentence grants permission?
+A) He could run fast.
+B) She cannot sing.
+C) You can leave now.
+D) They could have arrived earlier.
+Answer: C) You can leave now.
+Explanation: "Can" is used to allow someone to perform an action.
+
+Q39. My sister ___ draw beautiful pictures.
+A) Can
+B) Cans
+C) Can to
+D) Is can
+Answer: A) Can
+Explanation: "Can" expresses a person's skill or ability.
+
+Q40. Which sentence correctly expresses inability?
+A) I do not can swim.
+B) I can not to swim.
+C) I am cannot swim.
+D) I cannot swim.
+Answer: D) I cannot swim.
+Explanation: The correct negative structure is subject + cannot + base verb.
+
+Q41. ___ you hear me clearly?
+A) Do can
+B) Can
+C) Are can
+D) Does can
+Answer: B) Can
+Explanation: "Can" is used to ask about present sensory ability.
+
+Q42. He ___ hear properly before he received his hearing aid.
+A) Cannot
+B) Will not
+C) Could not
+D) Shall not
+Answer: C) Could not
+Explanation: "Could not" expresses inability during a past period.
+
+Q43. Which modal completes the sentence correctly?
+"She ___ be at home, but I am not certain."
+A) Could
+B) Must to
+C) Cans
+D) Is can
+Answer: A) Could
+Explanation: "Could" expresses an uncertain possibility.
+
+Q44. Choose the correct question.
+A) Does she can cook?
+B) Can she cooks?
+C) Can she to cook?
+D) Can she cook?
+Answer: D) Can she cook?
+Explanation: Questions with "can" use modal + subject + base verb.
+
+Q45. You ___ improve your English through regular practice.
+A) Can improved
+B) Can improve
+C) Can improving
+D) Can to improve
+Answer: B) Can improve
+Explanation: "Can" expresses the possibility of improvement.
+
+Q46. When Mohan was a child, he ___ climb tall trees easily.
+A) Can
+B) Will
+C) Could
+D) Shall
+Answer: C) Could
+Explanation: "Could" expresses an ability in the past.
+
+Q47. Which sentence expresses an informal request?
+A) Can you pass me the salt?
+B) You must pass the salt.
+C) He can lift the table.
+D) She could read at five.
+Answer: A) Can you pass me the salt?
+Explanation: "Can you" is commonly used to make informal requests.
+
+Q48. He ___ have completed the work without your assistance.
+A) Could not has
+B) Could not had
+C) Could not having
+D) Could not have
+Answer: D) Could not have
+Explanation: "Could not have + past participle" expresses past impossibility or inability.
+
+Q49. What is the correct structure after "can"?
+A) Can + to-infinitive
+B) Can + base verb
+C) Can + past participle
+D) Can + verb-ing only
+Answer: B) Can + base verb
+Explanation: A modal auxiliary is normally followed by the bare infinitive.
+
+Q50. Which sentence is grammatically correct?
+A) They could plays cricket.
+B) They could to play cricket.
+C) They could play cricket.
+D) They could played cricket.
+Answer: C) They could play cricket.
+Explanation: "Could" is followed by the base form "play".
+
+Q51. ___ I use your phone, please?
+A) Could
+B) Must to
+C) Ought
+D) Had
+Answer: A) Could
+Explanation: "Could I" is a polite expression used to ask for permission.
+
+Q52. A person who knows several languages ___ communicate with more people.
+A) Can communicates
+B) Can communicating
+C) Can to communicate
+D) Can communicate
+Answer: D) Can communicate
+Explanation: "Can" expresses ability and takes the base verb.
+
+Q53. Choose the correct short answer: "Can you drive a car?"
+A) Yes, I do can.
+B) Yes, I can.
+C) Yes, I am can.
+D) Yes, I does.
+Answer: B) Yes, I can.
+Explanation: A short answer repeats the modal auxiliary.
+
+Q54. Choose the correct short answer: "Could you read when you were four?"
+A) No, I don't could.
+B) No, I wasn't could.
+C) No, I couldn't.
+D) No, I didn't could.
+Answer: C) No, I couldn't.
+Explanation: The negative short answer uses "couldn't".
+
+Q55. Which sentence correctly expresses conditional possibility?
+A) We could go for a picnic if the weather improved.
+B) We could went for a picnic.
+C) We could to go for a picnic.
+D) We could going for a picnic.
+Answer: A) We could go for a picnic if the weather improved.
+Explanation: "Could" expresses a possible action depending on a condition.
+
+Q56. I ___ see the mountains clearly from my window yesterday.
+A) Can
+B) Will
+C) Shall
+D) Could
+Answer: D) Could
+Explanation: "Could" expresses past sensory ability.
+
+Q57. Which sentence uses "can" to express prohibition?
+A) She can dance.
+B) You cannot park your car here.
+C) He can solve the problem.
+D) Can you help me?
+Answer: B) You cannot park your car here.
+Explanation: "Cannot" indicates that parking is not permitted.
+
+Q58. Choose the correct transformation into past ability: "He can run fast."
+A) He can ran fast.
+B) He could ran fast.
+C) He could run fast.
+D) He could running fast.
+Answer: C) He could run fast.
+Explanation: "Could" is used for general past ability, followed by the base verb.
+
+Q59. Which modal can express both past ability and polite requests?
+A) Could
+B) Must
+C) Shall
+D) Ought to
+Answer: A) Could
+Explanation: "Could" has several functions, including past ability and polite requests.
+
+Q60. What is the main difference between "can" and "could" when expressing general ability?
+A) Both express only future ability.
+B) Can expresses past ability, while could expresses present ability.
+C) Neither expresses ability.
+D) Can generally expresses present ability, while could generally expresses past ability.
+Answer: D) Can generally expresses present ability, while could generally expresses past ability.
+Explanation: "Can" refers to present ability, whereas "could" commonly refers to general past ability.
+
+Q61. ___ I come in, Sir?
+A) Must
+B) May
+C) Ought
+D) Need
+Answer: B) May
+Explanation: "May" is commonly used to ask for formal permission.
+
+Q62. It ___ rain later because the sky is cloudy.
+A) May rains
+B) May raining
+C) May rain
+D) May to rain
+Answer: C) May rain
+Explanation: "May" expresses possibility and is followed by the base verb.
+
+Q63. Which modal is commonly used to express formal permission?
+A) May
+B) Must
+C) Should
+D) Would have
+Answer: A) May
+Explanation: "May" is traditionally used to ask for or grant formal permission.
+
+Q64. She ___ attend the meeting, but she is not certain.
+A) Might attends
+B) Might to attend
+C) Might attending
+D) Might attend
+Answer: D) Might attend
+Explanation: "Might" expresses an uncertain possibility.
+
+Q65. ___ God bless you!
+A) Must
+B) May
+C) Should
+D) Need
+Answer: B) May
+Explanation: "May" is used to express prayers, wishes and blessings.
+
+Q66. Which sentence is grammatically correct?
+A) He may comes tomorrow.
+B) He may to come tomorrow.
+C) He may come tomorrow.
+D) He mays come tomorrow.
+Answer: C) He may come tomorrow.
+Explanation: "May" is followed by the base form of the verb.
+
+Q67. There is a slight chance that he ___ arrive before noon.
+A) Might
+B) Must
+C) Shall
+D) Ought to
+Answer: A) Might
+Explanation: "Might" commonly expresses tentative or uncertain possibility.
+
+Q68. Which sentence expresses a wish?
+A) You must study hard.
+B) He can swim.
+C) She should arrive soon.
+D) May you live long!
+Answer: D) May you live long!
+Explanation: "May" introduces a wish for someone's long life.
+
+Q69. The teacher said, "You ___ leave the classroom now."
+A) May to
+B) May
+C) Mays
+D) Are may
+Answer: B) May
+Explanation: "May" is used to grant permission.
+
+Q70. Which is the correct negative form of "may"?
+A) Does not may
+B) May not to
+C) May not
+D) Do not may
+Answer: C) May not
+Explanation: The negative form is created by placing "not" after "may".
+
+Q71. He said that he ___ visit us the following day.
+A) Might
+B) Mights
+C) Might to
+D) Was might
+Answer: A) Might
+Explanation: "Might" expresses possibility and can represent "may" in reported speech.
+
+Q72. Which sentence correctly expresses an uncertain past possibility?
+A) She might has missed the bus.
+B) She might had missed the bus.
+C) She might have miss the bus.
+D) She might have missed the bus.
+Answer: D) She might have missed the bus.
+Explanation: "Might have + past participle" expresses a possibility concerning the past.
+
+Q73. You ___ use the library during school hours.
+A) May uses
+B) May use
+C) May using
+D) May to use
+Answer: B) May use
+Explanation: "May" grants permission to use the library.
+
+Q74. Which sentence asks for formal permission?
+A) Must I finish this work?
+B) Should I study now?
+C) May I leave the room?
+D) Will I pass the examination?
+Answer: C) May I leave the room?
+Explanation: "May I" is a polite and formal way of asking permission.
+
+Q75. The weather forecast is uncertain. It ___ snow tonight.
+A) Might
+B) Must
+C) Shall
+D) Has to
+Answer: A) Might
+Explanation: "Might" expresses an uncertain future possibility.
+
+Q76. Which sentence is incorrect?
+A) She may visit us.
+B) He might be tired.
+C) They may arrive late.
+D) Ravi might to join the team.
+Answer: D) Ravi might to join the team.
+Explanation: "Might" is followed by the base verb without "to".
+
+Q77. ___ all your dreams come true!
+A) Must
+B) May
+C) Need
+D) Ought
+Answer: B) May
+Explanation: "May" expresses a good wish.
+
+Q78. She ___ not attend the function because she is feeling unwell.
+A) Might to
+B) Mights
+C) Might
+D) Is might
+Answer: C) Might
+Explanation: "Might not" expresses the possibility that she will not attend.
+
+Q79. Which sentence expresses possibility rather than permission?
+A) It may rain this evening.
+B) May I borrow your book?
+C) You may leave the classroom.
+D) May I sit here?
+Answer: A) It may rain this evening.
+Explanation: "May" indicates that rain is possible.
+
+Q80. Choose the correct sentence.
+A) May I to ask a question?
+B) Do I may ask a question?
+C) May I asking a question?
+D) May I ask a question?
+Answer: D) May I ask a question?
+Explanation: Questions with "may" use modal + subject + base verb.
+
+Q81. He ___ be waiting for us at the railway station.
+A) Might is
+B) Might be
+C) Might been
+D) Might being
+Answer: B) Might be
+Explanation: "Might be + verb-ing" expresses a possible ongoing action.
+
+Q82. Which modal commonly expresses a more tentative possibility than "may"?
+A) Must
+B) Shall
+C) Might
+D) Ought to
+Answer: C) Might
+Explanation: "Might" often sounds more tentative, although both modals express possibility.
+
+Q83. ___ you be blessed with good health!
+A) May
+B) Must
+C) Need
+D) Should
+Answer: A) May
+Explanation: "May" introduces a blessing or good wish.
+
+Q84. She ___ have left her notebook at school.
+A) May has
+B) May had
+C) May having
+D) May have
+Answer: D) May have
+Explanation: "May have + past participle" expresses a possible past event.
+
+Q85. Visitors ___ not enter the laboratory without permission.
+A) May to
+B) May
+C) Mays
+D) Are may
+Answer: B) May
+Explanation: "May not" can express prohibition in formal rules.
+
+Q86. Which sentence expresses a possible ongoing action?
+A) He might sleeping.
+B) He might is sleeping.
+C) He might be sleeping.
+D) He might to sleep.
+Answer: C) He might be sleeping.
+Explanation: The correct structure is might + be + verb-ing.
+
+Q87. Change into Indirect Speech: He said, "I may come tomorrow."
+A) He said that he might come the following day.
+B) He said that he must come the following day.
+C) He said that he might came the following day.
+D) He said that he may to come tomorrow.
+Answer: A) He said that he might come the following day.
+Explanation: "May" generally changes to "might" after a past reporting verb.
+
+Q88. If we leave early, we ___ reach the station before the train arrives.
+A) May reached
+B) May reaching
+C) May to reach
+D) May reach
+Answer: D) May reach
+Explanation: "May" expresses a possible result of a condition.
+
+Q89. Which sentence uses "may" to express a prayer?
+A) You may sit here.
+B) May God help us!
+C) It may rain tomorrow.
+D) He may be busy.
+Answer: B) May God help us!
+Explanation: "May" is used to introduce prayers.
+
+Q90. Choose the correct expression of past possibility.
+A) They might have went home.
+B) They might has gone home.
+C) They might have gone home.
+D) They might had gone home.
+Answer: C) They might have gone home.
+Explanation: "Might have" must be followed by the past participle "gone".
+
+Q91. ___ I speak to the principal, please?
+A) May
+B) Must to
+C) Ought
+D) Need to
+Answer: A) May
+Explanation: "May I" expresses a formal and polite request for permission.
+
+Q92. There is a possibility that the shop ___ closed today.
+A) Might is
+B) Might been
+C) Might being
+D) Might be
+Answer: D) Might be
+Explanation: "Might be" expresses uncertainty about a present situation.
+
+Q93. Which sentence correctly uses "may not" to express possibility?
+A) She may not comes tomorrow.
+B) She may not come tomorrow.
+C) She may not to come tomorrow.
+D) She may not coming tomorrow.
+Answer: B) She may not come tomorrow.
+Explanation: "May not + base verb" can express the possibility of something not happening.
+
+Q94. Which sentence expresses permission?
+A) He may be tired.
+B) It might rain.
+C) You may take my umbrella.
+D) She might have forgotten.
+Answer: C) You may take my umbrella.
+Explanation: "May" is used to grant permission.
+
+Q95. If I had more free time, I ___ learn another language.
+A) Might
+B) Must to
+C) Mights
+D) Am might
+Answer: A) Might
+Explanation: "Might" expresses a hypothetical possibility.
+
+Q96. Choose the correct sentence.
+A) He may has finished his homework.
+B) He may have finish his homework.
+C) He may had finished his homework.
+D) He may have finished his homework.
+Answer: D) He may have finished his homework.
+Explanation: "May have + past participle" expresses a possible completed action.
+
+Q97. What is the correct grammatical structure after "might"?
+A) Might + to-infinitive
+B) Might + base verb
+C) Might + past tense verb
+D) Might + verb-ing without an auxiliary
+Answer: B) Might + base verb
+Explanation: "Might" is a modal auxiliary followed by the bare infinitive.
+
+Q98. Which sentence expresses uncertainty about the future?
+A) He must obey the rules.
+B) She can speak French.
+C) We might travel to Delhi next week.
+D) You should respect your parents.
+Answer: C) We might travel to Delhi next week.
+Explanation: "Might" expresses an uncertain future plan.
+
+Q99. ___ our country continue to prosper!
+A) May
+B) Must
+C) Need
+D) Ought
+Answer: A) May
+Explanation: "May" expresses a wish for the country's prosperity.
+
+Q100. Which statement about "may" and "might" is correct?
+A) Both are used only to express commands.
+B) Both must be followed by "to".
+C) Neither can express possibility.
+D) Both can express possibility, while "might" often sounds more tentative.
+Answer: D) Both can express possibility, while "might" often sounds more tentative.
+Explanation: "May" and "might" express possibility, but "might" frequently indicates greater uncertainty.
