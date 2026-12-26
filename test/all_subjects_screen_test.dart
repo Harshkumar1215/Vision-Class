@@ -50,7 +50,10 @@ void main() {
     final ids = <String>{};
     for (final questions in class10EnglishLiteratureQuestions.values) {
       expect(questions, hasLength(100));
-      expect(questions.map((question) => question.question).toSet(), hasLength(100));
+      expect(
+        questions.map((question) => question.question).toSet(),
+        hasLength(100),
+      );
       for (final question in questions) {
         expect(ids.add(question.id), isTrue);
         expect(question.options.toSet(), hasLength(4));
@@ -60,7 +63,9 @@ void main() {
     expect(ids, hasLength(2000));
   });
 
-  testWidgets('English subject opens a chapter and its practice set', (tester) async {
+  testWidgets('English subject opens a chapter and its practice set', (
+    tester,
+  ) async {
     await tester.pumpWidget(
       const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
     );
@@ -84,7 +89,10 @@ void main() {
     final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
     expect(quiz.questions, hasLength(20));
     expect(quiz.questions.first.id, 'BSEB-10-ENG-LIT-20-001');
-    expect(quiz.questions.every((question) => question.explanation.isEmpty), isTrue);
+    expect(
+      quiz.questions.every((question) => question.explanation.isEmpty),
+      isTrue,
+    );
   });
 
   testWidgets('English Grammar opens a chapter and its first practice set', (
