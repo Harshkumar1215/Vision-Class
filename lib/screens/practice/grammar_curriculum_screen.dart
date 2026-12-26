@@ -142,41 +142,42 @@ class GrammarCurriculumScreen extends StatelessWidget {
       const VisionSectionTitle('Chapter Practice'),
       for (final (title, questions) in class10SanskritGrammarChapters)
         if (questions.isNotEmpty)
-        ExpansionTile(
-          title: Text(title),
-          subtitle: Text('${questions.length} MCQs'),
-          children: [
-            for (var start = 0; start < questions.length; start += setSize)
-              ListTile(
-                title: Text('Set ${start ~/ setSize + 1}'),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () {
-                  final set = [
-                    for (final question in questions.skip(start).take(setSize))
-                      MCQQuestion(
-                        id: question.id,
-                        question: question.question,
-                        options: question.options,
-                        correctIndex: question.correctIndex,
-                        explanation: question.explanation,
+          ExpansionTile(
+            title: Text(title),
+            subtitle: Text('${questions.length} MCQs'),
+            children: [
+              for (var start = 0; start < questions.length; start += setSize)
+                ListTile(
+                  title: Text('Set ${start ~/ setSize + 1}'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () {
+                    final set = [
+                      for (final question
+                          in questions.skip(start).take(setSize))
+                        MCQQuestion(
+                          id: question.id,
+                          question: question.question,
+                          options: question.options,
+                          correctIndex: question.correctIndex,
+                          explanation: question.explanation,
+                        ),
+                    ];
+                    Navigator.of(context).push<void>(
+                      MaterialPageRoute(
+                        builder: (_) => MCQPracticePage(
+                          subject: curriculum.title,
+                          chapter: title,
+                          classNumber: selectedClass,
+                          setNumber: start ~/ setSize + 1,
+                          questions: set,
+                          showClassLabel: false,
+                        ),
                       ),
-                  ];
-                  Navigator.of(context).push<void>(
-                    MaterialPageRoute(
-                      builder: (_) => MCQPracticePage(
-                        subject: curriculum.title,
-                        chapter: title,
-                        classNumber: selectedClass,
-                        setNumber: start ~/ setSize + 1,
-                        questions: set,
-                        showClassLabel: false,
-                      ),
-                    ),
-                  );
-                },
-              ),
-          ],
-        ),
+                    );
+                  },
+                ),
+            ],
+          ),
       const SizedBox(height: 16),
     ];
   }
