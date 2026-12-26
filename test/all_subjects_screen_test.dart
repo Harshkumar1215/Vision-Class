@@ -7,6 +7,24 @@ import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
+  testWidgets('English subject opens literature chapters', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
+    );
+    final english = find.text('English (अंग्रेज़ी)');
+    await tester.scrollUntilVisible(english, 250);
+    await tester.tap(english);
+    await tester.pumpAndSettle();
+
+    expect(find.text('English Literature'), findsOneWidget);
+    expect(find.text('English Grammar'), findsNothing);
+    expect(find.text('The Pace for Living'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('God Made the Country'), 250);
+    expect(find.text('God Made the Country'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('The Last Leaf'), 250);
+    expect(find.text('The Last Leaf'), findsOneWidget);
+  });
+
   testWidgets('English Grammar opens a chapter and its first practice set', (
     tester,
   ) async {

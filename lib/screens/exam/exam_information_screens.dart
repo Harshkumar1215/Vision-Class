@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../../data/class_10/english/english_chapters.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_components.dart';
 import '../../design_system/vision_spacing.dart';
@@ -760,19 +761,9 @@ class SubjectExamDetailScreen extends StatelessWidget {
       ),
       ('MCQ वितरण', 'गद्य 30 • पद्य 25 • वर्णिका 15 • व्याकरण 30'),
     ],
-    'अंग्रेजी' => const [
-      (
-        'Prose',
-        'The Pace for Living • Me and the Ecology Bit • Gillu • Indian Films • Acceptance Speech • Once Upon a Time • Unity • Little Girls',
-      ),
-      (
-        'Poetry',
-        'God Made the Country • Ode on Solitude • Polythene Bag • Crescent • Empty Heart • Koel • Sleeping Porter',
-      ),
-      (
-        'Supplementary',
-        'January Night • Allergy • The Bet • Quality • The Last Leaf',
-      ),
+    'अंग्रेजी' => [
+      for (final section in class10EnglishChapters.entries)
+        (section.key, section.value.join(' • ')),
       (
         'Grammar & Writing',
         'Tenses • Voice • Narration • Articles • Prepositions • Modals • Agreement • Vocabulary • Unseen Passage • Letter • Essay • Translation',
