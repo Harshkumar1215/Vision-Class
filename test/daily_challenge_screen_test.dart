@@ -10,7 +10,7 @@ void main() {
     'Daily subject list includes all banks and uses 20-question sets',
     (tester) async {
       SharedPreferences.setMockInitialValues({'selected_class': 10});
-      await tester.binding.setSurfaceSize(const Size(900, 1600));
+      await tester.binding.setSurfaceSize(const Size(900, 2200));
       addTearDown(() => tester.binding.setSurfaceSize(null));
       await tester.pumpWidget(
         const MaterialApp(
