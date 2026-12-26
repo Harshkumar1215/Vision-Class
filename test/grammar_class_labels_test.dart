@@ -36,9 +36,9 @@ void main() {
     final samasChapter = find.text('समास');
     await tester.tap(samasChapter);
     await tester.pumpAndSettle();
-    expect(find.text('Set 6', skipOffstage: false), findsNothing);
+    expect(find.text('06', skipOffstage: false), findsNothing);
     expect(find.text('Practice Sets'), findsOneWidget);
-    final lastSet = find.text('Set 5');
+    final lastSet = find.text('05');
     await tester.ensureVisible(lastSet);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
