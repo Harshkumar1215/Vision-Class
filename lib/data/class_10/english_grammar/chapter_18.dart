@@ -2438,4 +2438,821 @@ Answer: D) How long had you been waiting when I arrived there?
 Explanation: The past perfect continuous question asks about the duration of an action before another past event.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 18: Hindi to English Translation
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 6: IMPERATIVE SENTENCES
+(40 MCQs)
+
+Q301. Translate into English: दरवाजा खोलो।
+A) Open the door.
+B) Close the door.
+C) The door is open.
+D) You opened the door.
+Answer: A) Open the door.
+Explanation: An imperative sentence begins with the base form of the verb.
+
+Q302. Translate into English: कृपया यहाँ बैठिए।
+A) Please stand here.
+B) You are sitting here.
+C) Please sit here.
+D) Please go there.
+Answer: C) Please sit here.
+Explanation: Please is used to make an imperative sentence polite.
+
+Q303. Translate into English: शोर मत करो।
+A) Make a noise.
+B) Do not make a noise.
+C) You are making a noise.
+D) You made a noise.
+Answer: B) Do not make a noise.
+Explanation: Do not + base verb forms a negative imperative sentence.
+
+Q304. Translate into English: हमेशा सच बोलो।
+A) You always spoke the truth.
+B) Never speak the truth.
+C) You will speak the truth.
+D) Always speak the truth.
+Answer: D) Always speak the truth.
+Explanation: An imperative sentence can express advice or instruction.
+
+Q305. Translate into English: अपनी पुस्तक खोलो।
+A) Close your book.
+B) Open your book.
+C) Read my book.
+D) Bring your book.
+Answer: B) Open your book.
+Explanation: Open is the base form of the verb used to give an instruction.
+
+Q306. Translate into English: चलो बाजार चलें।
+A) We went to the market.
+B) Go to the market alone.
+C) We are going to the market.
+D) Let us go to the market.
+Answer: D) Let us go to the market.
+Explanation: Let us + base verb expresses a suggestion involving the speaker.
+
+Q307. Translate into English: अपने माता-पिता का सम्मान करो।
+A) Respect your parents.
+B) Your parents respect you.
+C) You respected your parents.
+D) Help your friends.
+Answer: A) Respect your parents.
+Explanation: The base verb respect expresses advice in an imperative sentence.
+
+Q308. Translate into English: अपना समय बर्बाद मत करो।
+A) Waste your time.
+B) You wasted your time.
+C) Do not waste your time.
+D) Do not save your time.
+Answer: C) Do not waste your time.
+Explanation: Do not waste expresses a negative command or advice.
+
+Q309. Translate into English: कृपया मेरी सहायता कीजिए।
+A) Please help me.
+B) Please help him.
+C) You helped me.
+D) I will help you.
+Answer: A) Please help me.
+Explanation: Please + base verb expresses a polite request.
+
+Q310. Translate into English: ध्यान से सुनो।
+A) Speak carefully.
+B) Listen carefully.
+C) Read carefully.
+D) Write carefully.
+Answer: B) Listen carefully.
+Explanation: Listen is an imperative verb, and carefully describes the manner of listening.
+
+Q311. Translate into English: सड़क पर मत दौड़ो।
+A) Run on the road.
+B) Walk on the road.
+C) You are running on the road.
+D) Do not run on the road.
+Answer: D) Do not run on the road.
+Explanation: Do not run expresses a negative instruction.
+
+Q312. Translate into English: मुझे जाने दो।
+A) Let him go.
+B) Let us go.
+C) Let me go.
+D) Do not go.
+Answer: C) Let me go.
+Explanation: Let + object + base verb expresses permission.
+
+Q313. Translate into English: अपनी लिखावट सुधारो।
+A) Improve your handwriting.
+B) Read your handwriting.
+C) Your handwriting is good.
+D) Improve your reading.
+Answer: A) Improve your handwriting.
+Explanation: Improve expresses an instruction to make something better.
+
+Q314. Translate into English: कृपया खिड़की बंद कर दीजिए।
+A) Please open the window.
+B) Please clean the window.
+C) The window is closed.
+D) Please close the window.
+Answer: D) Please close the window.
+Explanation: Please close expresses a polite request.
+
+Q315. Translate into English: गरीबों की मदद करो।
+A) The poor help you.
+B) Help the poor.
+C) You helped the poor.
+D) Do not help the poor.
+Answer: B) Help the poor.
+Explanation: The poor refers collectively to poor people.
+
+Q316. Translate into English: देर मत करो।
+A) Come late.
+B) You are late.
+C) Do not be late.
+D) You were late.
+Answer: C) Do not be late.
+Explanation: Do not be expresses a negative instruction about a state.
+
+Q317. Translate into English: चलो क्रिकेट खेलें।
+A) Let us play cricket.
+B) We played cricket.
+C) We are playing cricket.
+D) Let him play football.
+Answer: A) Let us play cricket.
+Explanation: Let us expresses a suggestion for a shared activity.
+
+Q318. Translate into English: अपने हाथ धो लो।
+A) Wash my hands.
+B) Wash your clothes.
+C) Your hands are clean.
+D) Wash your hands.
+Answer: D) Wash your hands.
+Explanation: Wash is used in its base form to give an instruction.
+
+Q319. Translate into English: कृपया मुझे एक गिलास पानी दीजिए।
+A) Please bring me a cup of tea.
+B) Please give me a glass of water.
+C) Give him a glass of water.
+D) I need a glass of milk.
+Answer: B) Please give me a glass of water.
+Explanation: Please give me expresses a polite request for something.
+
+Q320. Translate into English: किसी का अपमान मत करो।
+A) Respect only your friends.
+B) Insult everyone.
+C) Do not insult anyone.
+D) You insulted someone.
+Answer: C) Do not insult anyone.
+Explanation: Anyone is commonly used in negative imperative sentences.
+
+Q321. Translate into English: मेहनत करो।
+A) Work hard.
+B) You worked hard.
+C) Do not work hard.
+D) You are working hard.
+Answer: A) Work hard.
+Explanation: Work hard is an imperative sentence expressing advice.
+
+Q322. Translate into English: उसे अंदर आने दो।
+A) Let me come in.
+B) Let us go inside.
+C) Do not let him come in.
+D) Let him come in.
+Answer: D) Let him come in.
+Explanation: Let him + base verb expresses permission.
+
+Q323. Translate into English: अपनी गलतियों से सीखो।
+A) Forget your mistakes.
+B) Learn from your mistakes.
+C) You learnt from your mistakes.
+D) Make more mistakes.
+Answer: B) Learn from your mistakes.
+Explanation: Learn from expresses advice about gaining knowledge through experience.
+
+Q324. Translate into English: यहाँ कूड़ा मत फेंको।
+A) Throw rubbish here.
+B) Clean this place.
+C) Do not throw rubbish here.
+D) There is rubbish here.
+Answer: C) Do not throw rubbish here.
+Explanation: Do not throw expresses a prohibition.
+
+Q325. Translate into English: कृपया धीरे बोलिए।
+A) Please speak slowly.
+B) Please speak loudly.
+C) Please walk slowly.
+D) Please listen carefully.
+Answer: A) Please speak slowly.
+Explanation: Slowly describes the manner of speaking.
+
+Q326. Translate into English: अपनी बारी की प्रतीक्षा करो।
+A) Wait for your friend.
+B) Your turn is over.
+C) Do not wait here.
+D) Wait for your turn.
+Answer: D) Wait for your turn.
+Explanation: Wait for is the correct expression for awaiting something.
+
+Q327. Translate into English: इस प्रश्न का उत्तर दो।
+A) Ask this question.
+B) Answer this question.
+C) Read this question.
+D) Forget this question.
+Answer: B) Answer this question.
+Explanation: Answer is used as an imperative verb.
+
+Q328. Translate into English: निराश मत हो।
+A) Be disappointed.
+B) You are disappointed.
+C) Do not be disappointed.
+D) You were disappointed.
+Answer: C) Do not be disappointed.
+Explanation: Do not be forms a negative imperative with an adjective.
+
+Q329. Translate into English: चलो कुछ नया सीखें।
+A) Let us learn something new.
+B) We learnt something new.
+C) Learn something old.
+D) Let him teach something new.
+Answer: A) Let us learn something new.
+Explanation: Let us learn expresses a collective suggestion.
+
+Q330. Translate into English: कृपया मुझे क्षमा कर दीजिए।
+A) Please forgive him.
+B) I forgive you.
+C) You forgave me.
+D) Please forgive me.
+Answer: D) Please forgive me.
+Explanation: Please forgive me is a polite request for forgiveness.
+
+Q331. Translate into English: अपना कमरा साफ रखो।
+A) Clean my room.
+B) Keep your room clean.
+C) Your room is clean.
+D) Keep your room dirty.
+Answer: B) Keep your room clean.
+Explanation: Keep + object + adjective expresses an instruction to maintain a condition.
+
+Q332. Translate into English: बिना अनुमति के अंदर मत आओ।
+A) Come in without permission.
+B) Ask for permission.
+C) Do not come in without permission.
+D) You came in with permission.
+Answer: C) Do not come in without permission.
+Explanation: Do not come in expresses a negative command.
+
+Q333. Translate into English: अपने स्वास्थ्य का ध्यान रखो।
+A) Take care of your health.
+B) Take care of your books.
+C) Your health is good.
+D) You took care of your health.
+Answer: A) Take care of your health.
+Explanation: Take care of means to look after something or someone.
+
+Q334. Translate into English: उसे अपना काम करने दो।
+A) Do his work.
+B) Let me do my work.
+C) Do not let him work.
+D) Let him do his work.
+Answer: D) Let him do his work.
+Explanation: Let him do expresses permission to perform an action.
+
+Q335. Translate into English: कृपया शांत रहिए।
+A) Please make a noise.
+B) Please remain quiet.
+C) Please speak loudly.
+D) You were quiet.
+Answer: B) Please remain quiet.
+Explanation: Remain quiet means to continue being silent.
+
+Q336. Translate into English: बिजली बर्बाद मत करो।
+A) Save your money.
+B) Waste electricity.
+C) Do not waste electricity.
+D) Electricity is expensive.
+Answer: C) Do not waste electricity.
+Explanation: Do not waste expresses advice against unnecessary use.
+
+Q337. Translate into English: अपने शिक्षक की बात मानो।
+A) Obey your teacher.
+B) Teach your students.
+C) Your teacher obeys you.
+D) Do not listen to your teacher.
+Answer: A) Obey your teacher.
+Explanation: Obey means to follow someone's instructions.
+
+Q338. Translate into English: चलो इस समस्या को हल करें।
+A) We solved this problem.
+B) Do not solve this problem.
+C) He will solve this problem.
+D) Let us solve this problem.
+Answer: D) Let us solve this problem.
+Explanation: Let us solve expresses a suggestion to work together.
+
+Q339. Translate into English: कभी हार मत मानो।
+A) Always give up.
+B) Never give up.
+C) You gave up.
+D) Never work hard.
+Answer: B) Never give up.
+Explanation: Never + base verb expresses strong negative advice.
+
+Q340. Translate into English: कृपया अपना नाम यहाँ लिखिए।
+A) Please read your name here.
+B) Please write my name here.
+C) Please write your name here.
+D) Your name is written here.
+Answer: C) Please write your name here.
+Explanation: Please write expresses a polite instruction.
+
+
+TOPIC 7: MODAL-BASED TRANSLATION
+(50 MCQs)
+
+Q341. Translate into English: मैं तैर सकता हूँ।
+A) I could swim in the past.
+B) I must swim.
+C) I can swim.
+D) I should swim.
+Answer: C) I can swim.
+Explanation: Can expresses present ability.
+
+Q342. Translate into English: तुम्हें मेहनत करनी चाहिए।
+A) You should work hard.
+B) You can work hard.
+C) You may work hard.
+D) You worked hard.
+Answer: A) You should work hard.
+Explanation: Should expresses advice or recommendation.
+
+Q343. Translate into English: आज बारिश हो सकती है।
+A) It must rain today.
+B) It rained today.
+C) It should rain today.
+D) It may rain today.
+Answer: D) It may rain today.
+Explanation: May expresses possibility.
+
+Q344. Translate into English: क्या मैं अंदर आ सकता हूँ?
+A) Must I come in?
+B) May I come in?
+C) Should I come in?
+D) Did I come in?
+Answer: B) May I come in?
+Explanation: May is used to ask for permission politely.
+
+Q345. Translate into English: हमें नियमों का पालन अवश्य करना चाहिए।
+A) We must follow the rules.
+B) We may follow the rules.
+C) We followed the rules.
+D) We could follow the rules.
+Answer: A) We must follow the rules.
+Explanation: Must expresses strong obligation or necessity.
+
+Q346. Translate into English: वह बचपन में तेज दौड़ सकता था।
+A) He can run fast now.
+B) He must run fast.
+C) He could run fast in his childhood.
+D) He should run fast.
+Answer: C) He could run fast in his childhood.
+Explanation: Could expresses general ability in the past.
+
+Q347. Translate into English: तुम्हें झूठ नहीं बोलना चाहिए।
+A) You may not tell lies.
+B) You should not tell lies.
+C) You could not tell lies.
+D) You did not tell lies.
+Answer: B) You should not tell lies.
+Explanation: Should not expresses advice against an action.
+
+Q348. Translate into English: शायद वह आज आए।
+A) He must come today.
+B) He came today.
+C) He should come today.
+D) He might come today.
+Answer: D) He might come today.
+Explanation: Might expresses an uncertain possibility.
+
+Q349. Translate into English: क्या तुम मेरी मदद कर सकते हो?
+A) Can you help me?
+B) Must you help me?
+C) Should you help me?
+D) Did you help me?
+Answer: A) Can you help me?
+Explanation: Can is used to ask whether someone is able or willing to help.
+
+Q350. Translate into English: तुम्हें समय पर पहुँचना होगा।
+A) You may arrive on time.
+B) You could arrive on time.
+C) You will have to arrive on time.
+D) You arrived on time.
+Answer: C) You will have to arrive on time.
+Explanation: Will have to expresses future necessity.
+
+Q351. Translate into English: हमें अपने देश की सेवा करनी चाहिए।
+A) We may serve our country.
+B) We should serve our country.
+C) We served our country.
+D) We could serve our country.
+Answer: B) We should serve our country.
+Explanation: Should expresses moral duty or advice.
+
+Q352. Translate into English: वह यह प्रश्न हल नहीं कर सकता है।
+A) He should not solve this question.
+B) He did not solve this question.
+C) He may not solve this question.
+D) He cannot solve this question.
+Answer: D) He cannot solve this question.
+Explanation: Cannot expresses inability in the present.
+
+Q353. Translate into English: क्या आप कृपया दरवाजा खोलेंगे?
+A) Would you please open the door?
+B) Must you open the door?
+C) Did you open the door?
+D) Should you open the door?
+Answer: A) Would you please open the door?
+Explanation: Would is commonly used to make polite requests.
+
+Q354. Translate into English: तुम्हें डॉक्टर से मिलना चाहिए।
+A) You can see a doctor.
+B) You saw a doctor.
+C) You should see a doctor.
+D) You may become a doctor.
+Answer: C) You should see a doctor.
+Explanation: Should is used to give advice.
+
+Q355. Translate into English: संभव है कि वह घर पर हो।
+A) He must be at home.
+B) He may be at home.
+C) He was at home.
+D) He should go home.
+Answer: B) He may be at home.
+Explanation: May be expresses a possible situation.
+
+Q356. Translate into English: तुम्हें यहाँ धूम्रपान नहीं करना चाहिए; यह सख्त मना है।
+A) You may smoke here.
+B) You can smoke here.
+C) You should smoke here.
+D) You must not smoke here; it is strictly prohibited.
+Answer: D) You must not smoke here; it is strictly prohibited.
+Explanation: Must not expresses a strict prohibition.
+
+Q357. Translate into English: मैं तुम्हारी सहायता कर सकता हूँ।
+A) I should help you.
+B) I can help you.
+C) I helped you.
+D) I must help you.
+Answer: B) I can help you.
+Explanation: Can expresses ability or an offer of assistance.
+
+Q358. Translate into English: हमें गरीबों की सहायता करनी चाहिए।
+A) We should help the poor.
+B) We may help the poor.
+C) We helped the poor.
+D) We cannot help the poor.
+Answer: A) We should help the poor.
+Explanation: Should expresses moral responsibility.
+
+Q359. Translate into English: क्या मैं आपका फोन इस्तेमाल कर सकता हूँ?
+A) Must I use your phone?
+B) Did I use your phone?
+C) Should I use your phone?
+D) May I use your phone?
+Answer: D) May I use your phone?
+Explanation: May I is a polite way of asking permission.
+
+Q360. Translate into English: वह पहले बहुत अच्छा गा सकती थी।
+A) She can sing very well now.
+B) She must sing very well.
+C) She could sing very well before.
+D) She should sing very well.
+Answer: C) She could sing very well before.
+Explanation: Could expresses ability in the past.
+
+Q361. Translate into English: तुम्हें अपनी गलती स्वीकार करनी चाहिए।
+A) You should admit your mistake.
+B) You may admit your mistake.
+C) You admitted your mistake.
+D) You cannot admit your mistake.
+Answer: A) You should admit your mistake.
+Explanation: Should expresses advice about the right course of action.
+
+Q362. Translate into English: शायद वह परीक्षा में सफल हो जाए।
+A) He must pass the examination.
+B) He passed the examination.
+C) He should pass the examination.
+D) He might pass the examination.
+Answer: D) He might pass the examination.
+Explanation: Might expresses an uncertain future possibility.
+
+Q363. Translate into English: मुझे आज यह काम करना ही होगा।
+A) I may do this work today.
+B) I must do this work today.
+C) I did this work yesterday.
+D) I could do this work today.
+Answer: B) I must do this work today.
+Explanation: Must expresses strong personal necessity.
+
+Q364. Translate into English: क्या आप मुझे रास्ता बता सकते हैं?
+A) Must you show me the way?
+B) Did you show me the way?
+C) Could you tell me the way?
+D) Should you tell me the way?
+Answer: C) Could you tell me the way?
+Explanation: Could is used to make a polite request.
+
+Q365. Translate into English: तुम्हें चिंता करने की आवश्यकता नहीं है।
+A) You need not worry.
+B) You must worry.
+C) You should worry.
+D) You could not worry.
+Answer: A) You need not worry.
+Explanation: Need not expresses the absence of necessity.
+
+Q366. Translate into English: हमें पर्यावरण की रक्षा करनी चाहिए।
+A) We protected the environment.
+B) We may protect the environment.
+C) We cannot protect the environment.
+D) We should protect the environment.
+Answer: D) We should protect the environment.
+Explanation: Should expresses responsibility and advice.
+
+Q367. Translate into English: वह इतनी भारी मेज नहीं उठा सकता है।
+A) He should not lift such a heavy table.
+B) He cannot lift such a heavy table.
+C) He did not lift such a heavy table.
+D) He may lift such a heavy table.
+Answer: B) He cannot lift such a heavy table.
+Explanation: Cannot expresses a lack of physical ability.
+
+Q368. Translate into English: तुम्हें कल जल्दी उठना पड़ेगा।
+A) You got up early yesterday.
+B) You may get up early tomorrow.
+C) You will have to get up early tomorrow.
+D) You could get up early tomorrow.
+Answer: C) You will have to get up early tomorrow.
+Explanation: Will have to expresses a future obligation.
+
+Q369. Translate into English: क्या हम अब जा सकते हैं?
+A) May we go now?
+B) Must we go now?
+C) Did we go now?
+D) Should we go yesterday?
+Answer: A) May we go now?
+Explanation: May we asks for permission on behalf of a group.
+
+Q370. Translate into English: तुम्हें अपने वादे का पालन करना चाहिए।
+A) You may keep your promise.
+B) You kept your promise.
+C) You cannot keep your promise.
+D) You should keep your promise.
+Answer: D) You should keep your promise.
+Explanation: Should expresses moral advice, and keep a promise is the correct expression.
+
+Q371. Translate into English: शायद कल मौसम अच्छा हो।
+A) The weather was good yesterday.
+B) The weather may be good tomorrow.
+C) The weather must be good tomorrow.
+D) The weather is always good.
+Answer: B) The weather may be good tomorrow.
+Explanation: May be expresses a possible future condition.
+
+Q372. Translate into English: मैं पाँच वर्ष की उम्र में साइकिल चला सकता था।
+A) I can ride a bicycle now.
+B) I should ride a bicycle at five.
+C) I could ride a bicycle at the age of five.
+D) I must ride a bicycle.
+Answer: C) I could ride a bicycle at the age of five.
+Explanation: Could expresses a past ability.
+
+Q373. Translate into English: तुम्हें अपने बड़ों का आदर करना चाहिए।
+A) You should respect your elders.
+B) You may respect your elders.
+C) You respected your elders.
+D) You cannot respect your elders.
+Answer: A) You should respect your elders.
+Explanation: Should expresses advice about proper behaviour.
+
+Q374. Translate into English: तुम्हें यहाँ आने की आवश्यकता नहीं है।
+A) You must come here.
+B) You should come here.
+C) You cannot come here.
+D) You need not come here.
+Answer: D) You need not come here.
+Explanation: Need not means that an action is unnecessary.
+
+Q375. Translate into English: क्या आप मेरे लिए एक कप चाय बना देंगे?
+A) Must you make me a cup of tea?
+B) Would you make me a cup of tea?
+C) Did you make me a cup of tea?
+D) Should you drink a cup of tea?
+Answer: B) Would you make me a cup of tea?
+Explanation: Would is used for polite requests.
+
+Q376. Translate into English: हमें यातायात के नियमों का पालन अवश्य करना चाहिए।
+A) We may follow traffic rules.
+B) We followed traffic rules.
+C) We must follow traffic rules.
+D) We could follow traffic rules.
+Answer: C) We must follow traffic rules.
+Explanation: Must expresses a strong obligation to follow rules.
+
+Q377. Translate into English: वह एक साथ दो भाषाएँ बोल सकता है।
+A) He can speak two languages.
+B) He should speak two languages.
+C) He spoke two languages yesterday.
+D) He must speak two languages.
+Answer: A) He can speak two languages.
+Explanation: Can expresses the ability to speak languages.
+
+Q378. Translate into English: तुम्हें इतना अधिक नहीं खाना चाहिए।
+A) You may eat so much.
+B) You must eat so much.
+C) You did not eat so much.
+D) You should not eat so much.
+Answer: D) You should not eat so much.
+Explanation: Should not expresses advice against excessive eating.
+
+Q379. Translate into English: संभव है कि ट्रेन देर से आए।
+A) The train arrived late.
+B) The train may arrive late.
+C) The train must arrive late.
+D) The train always arrives late.
+Answer: B) The train may arrive late.
+Explanation: May expresses the possibility of a future event.
+
+Q380. Translate into English: मुझे कल परीक्षा देनी होगी।
+A) I took the examination yesterday.
+B) I may take the examination tomorrow.
+C) I will have to take the examination tomorrow.
+D) I could take the examination tomorrow.
+Answer: C) I will have to take the examination tomorrow.
+Explanation: Will have to expresses a future necessity.
+
+Q381. Translate into English: तुम्हें अपने मित्रों के प्रति ईमानदार होना चाहिए।
+A) You should be honest with your friends.
+B) You may be honest with your friends.
+C) You were honest with your friends.
+D) You cannot be honest with your friends.
+Answer: A) You should be honest with your friends.
+Explanation: Should be + adjective expresses advice about behaviour.
+
+Q382. Translate into English: क्या आप थोड़ी देर प्रतीक्षा कर सकते हैं?
+A) Must you wait for a while?
+B) Did you wait for a while?
+C) Should you wait for a while?
+D) Could you wait for a while?
+Answer: D) Could you wait for a while?
+Explanation: Could you is a polite way to request an action.
+
+Q383. Translate into English: हमें पानी बर्बाद नहीं करना चाहिए।
+A) We may waste water.
+B) We should not waste water.
+C) We wasted water.
+D) We must waste water.
+Answer: B) We should not waste water.
+Explanation: Should not expresses advice against an undesirable action.
+
+Q384. Translate into English: वह बिना चश्मे के पढ़ नहीं सकता है।
+A) He should not read without glasses.
+B) He did not read without glasses.
+C) He cannot read without glasses.
+D) He may read without glasses.
+Answer: C) He cannot read without glasses.
+Explanation: Cannot expresses inability to perform an action.
+
+Q385. Translate into English: क्या मैं आपकी पुस्तक ले सकता हूँ?
+A) May I take your book?
+B) Must I take your book?
+C) Did I take your book?
+D) Should I take your book?
+Answer: A) May I take your book?
+Explanation: May I expresses a polite request for permission.
+
+Q386. Translate into English: तुम्हें यह काम कल तक पूरा करना ही होगा।
+A) You may finish this work by tomorrow.
+B) You finished this work yesterday.
+C) You could finish this work by tomorrow.
+D) You must finish this work by tomorrow.
+Answer: D) You must finish this work by tomorrow.
+Explanation: Must expresses strong necessity or obligation.
+
+Q387. Translate into English: शायद वह हमें पहचान न पाए।
+A) He must recognise us.
+B) He might not recognise us.
+C) He recognised us yesterday.
+D) He should recognise us.
+Answer: B) He might not recognise us.
+Explanation: Might not expresses an uncertain negative possibility.
+
+Q388. Translate into English: हमें नियमित रूप से व्यायाम करना चाहिए।
+A) We exercised regularly.
+B) We may exercise regularly.
+C) We should exercise regularly.
+D) We cannot exercise regularly.
+Answer: C) We should exercise regularly.
+Explanation: Should is used to give advice about healthy habits.
+
+Q389. Translate into English: वह बचपन में पेड़ों पर चढ़ सकता था।
+A) He could climb trees in his childhood.
+B) He can climb trees now.
+C) He must climb trees.
+D) He should climb trees.
+Answer: A) He could climb trees in his childhood.
+Explanation: Could expresses general ability during a past period.
+
+Q390. Translate into English: तुम्हें इतना पैसा खर्च करने की आवश्यकता नहीं है।
+A) You must spend so much money.
+B) You should spend so much money.
+C) You spent so much money.
+D) You need not spend so much money.
+Answer: D) You need not spend so much money.
+Explanation: Need not expresses the absence of necessity.
+
+
+TOPIC 8: DAILY LIFE SENTENCES
+(First 10 of 50 MCQs)
+
+Q391. Translate into English: आप कैसे हैं?
+A) Where are you?
+B) How are you?
+C) Who are you?
+D) What are you doing?
+Answer: B) How are you?
+Explanation: How are you is a common expression used to ask about someone's well-being.
+
+Q392. Translate into English: मैं ठीक हूँ।
+A) I am tired.
+B) I am busy.
+C) I am hungry.
+D) I am fine.
+Answer: D) I am fine.
+Explanation: I am fine is a common response to a greeting.
+
+Q393. Translate into English: आपसे मिलकर खुशी हुई।
+A) Nice to meet you.
+B) Sorry to meet you.
+C) I will meet you tomorrow.
+D) Where did we meet?
+Answer: A) Nice to meet you.
+Explanation: Nice to meet you is a polite expression used when meeting someone.
+
+Q394. Translate into English: मुझे भूख लगी है।
+A) I am thirsty.
+B) I am sleepy.
+C) I am hungry.
+D) I am angry.
+Answer: C) I am hungry.
+Explanation: Hungry describes the feeling of needing food.
+
+Q395. Translate into English: मुझे प्यास लगी है।
+A) I am hungry.
+B) I am thirsty.
+C) I am tired.
+D) I am ill.
+Answer: B) I am thirsty.
+Explanation: Thirsty describes the feeling of needing something to drink.
+
+Q396. Translate into English: आपका बहुत-बहुत धन्यवाद।
+A) Thank you very much.
+B) I am very sorry.
+C) You are welcome.
+D) Good morning.
+Answer: A) Thank you very much.
+Explanation: This expression is used to show strong gratitude.
+
+Q397. Translate into English: फिर मिलेंगे।
+A) Meet me now.
+B) Good morning.
+C) Welcome home.
+D) See you again.
+Answer: D) See you again.
+Explanation: See you again is a common expression used when saying goodbye.
+
+Q398. Translate into English: कोई बात नहीं।
+A) What happened?
+B) I do not know.
+C) Never mind.
+D) Tell me something.
+Answer: C) Never mind.
+Explanation: Never mind is commonly used to reassure someone after a minor mistake or apology.
+
+Q399. Translate into English: मुझे देर हो रही है।
+A) I am running late.
+B) I am getting ready.
+C) I am feeling sleepy.
+D) I am waiting for you.
+Answer: A) I am running late.
+Explanation: Running late means being behind schedule.
+
+Q400. Translate into English: आपका दिन शुभ हो।
+A) Have a good night.
+B) Have a nice day.
+C) Happy birthday.
+D) Welcome to my home.
+Answer: B) Have a nice day.
+Explanation: Have a nice day is a polite expression used to wish someone a pleasant day.
+
+
  
