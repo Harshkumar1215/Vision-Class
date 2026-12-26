@@ -1602,3 +1602,4 @@ C) The house has been cleaned by her before the guests arrive.
 D) The house had been cleaned by her before the guests arrive.
 Answer: A) The house will have been cleaned by her before the guests arrive.
 Explanation: Will have been + cleaned preserves the Future Perfect Tense and the original time clause.
+
