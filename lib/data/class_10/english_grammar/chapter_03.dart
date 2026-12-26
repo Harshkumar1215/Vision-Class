@@ -1604,3 +1604,805 @@ C) He suggested that they should visit the museum the following day.
 D) He suggested that they had visited the museum the previous day.
 Answer: C) He suggested that they should visit the museum the following day.
 Explanation: "Let us" expresses a suggestion, and "tomorrow" generally changes to "the following day".
+
+
+Q201. Change into Indirect Speech: The officer said to the clerk, "Submit the report immediately."
+A) The officer ordered the clerk to submit the report immediately.
+B) The officer said that the clerk submitted the report immediately.
+C) The officer asked the clerk if he submitted the report.
+D) The officer ordered the clerk submitting the report.
+Answer: A) The officer ordered the clerk to submit the report immediately.
+Explanation: An imperative command is reported using ordered + object + to-infinitive.
+
+Q202. Change into Indirect Speech: The teacher said to me, "Please read the next paragraph."
+A) The teacher ordered me reading the next paragraph.
+B) The teacher said that I read the next paragraph.
+C) The teacher requested me to read the next paragraph.
+D) The teacher asked me if I read the next paragraph.
+Answer: C) The teacher requested me to read the next paragraph.
+Explanation: A polite request is reported using requested + object + to-infinitive.
+
+Q203. Change into Indirect Speech: Mother said to the children, "Do not play in the rain."
+A) Mother advised the children to play in the rain.
+B) Mother advised the children not to play in the rain.
+C) Mother said that the children played in the rain.
+D) Mother advised the children not playing in the rain.
+Answer: B) Mother advised the children not to play in the rain.
+Explanation: A negative imperative uses not to + base verb.
+
+Q204. Change into Indirect Speech: The teacher said to the boys, "Keep quiet."
+A) The teacher said that the boys kept quiet.
+B) The teacher asked the boys if they kept quiet.
+C) The teacher instructed the boys keeping quiet.
+D) The teacher instructed the boys to keep quiet.
+Answer: D) The teacher instructed the boys to keep quiet.
+Explanation: An instruction is reported using instructed + object + to-infinitive.
+
+Q205. Change into Indirect Speech: He said to his friend, "Let us study together."
+A) He suggested that they should study together.
+B) He said that they studied together.
+C) He ordered his friend studying together.
+D) He suggested that they had studied together.
+Answer: A) He suggested that they should study together.
+Explanation: "Let us" expressing a suggestion is reported using suggested that.
+
+Q206. Change into Direct Speech: The teacher ordered the students to sit down.
+A) The teacher said to the students, "Are you sitting down?"
+B) The teacher said to the students, "You sat down."
+C) The teacher said to the students, "Sit down."
+D) The teacher said to the students, "You will sit down."
+Answer: C) The teacher said to the students, "Sit down."
+Explanation: An indirect command changes into a direct imperative beginning with the base verb.
+
+Q207. Change into Direct Speech: She requested me to help her.
+A) She said to me, "Help yourself."
+B) She said to me, "Please help me."
+C) She said to me, "I helped you."
+D) She said to me, "You helped me."
+Answer: B) She said to me, "Please help me."
+Explanation: A reported request can be expressed using "please" in direct speech.
+
+Q208. Change into Direct Speech: Father advised me not to waste money.
+A) Father said to me, "You waste money."
+B) Father said to me, "Waste your money."
+C) Father said to me, "Did you waste money?"
+D) Father said to me, "Do not waste money."
+Answer: D) Father said to me, "Do not waste money."
+Explanation: "Not to waste" changes to "Do not waste" in a direct negative imperative.
+
+Q209. Which structure is used to report an affirmative imperative sentence?
+A) Reporting verb + object + to + V1
+B) Reporting verb + object + that + V2
+C) Reporting verb + if + subject + V1
+D) Reporting verb + object + V3
+Answer: A) Reporting verb + object + to + V1
+Explanation: Commands, requests and advice generally use an object followed by a to-infinitive.
+
+Q210. Which reporting verb is most suitable for a polite imperative request?
+A) Exclaimed
+B) Declared
+C) Requested
+D) Wished
+Answer: C) Requested
+Explanation: "Requested" is commonly used to report polite imperative sentences.
+
+Q211. Change into Indirect Speech: He said, "Hurrah! We have won the match."
+A) He exclaimed with sorrow that they had won the match.
+B) He exclaimed with joy that they had won the match.
+C) He asked whether they had won the match.
+D) He exclaimed with joy that we had won the match.
+Answer: B) He exclaimed with joy that they had won the match.
+Explanation: "Hurrah" expresses joy, and Present Perfect changes to Past Perfect.
+
+Q212. Change into Indirect Speech: She said, "Alas! I have lost my purse."
+A) She exclaimed with joy that she had lost her purse.
+B) She asked whether she had lost her purse.
+C) She exclaimed with sorrow that I had lost my purse.
+D) She exclaimed with sorrow that she had lost her purse.
+Answer: D) She exclaimed with sorrow that she had lost her purse.
+Explanation: "Alas" expresses sorrow, and "have lost" changes to "had lost".
+
+Q213. Change into Indirect Speech: The boys said, "Hurrah! Our team has won."
+A) The boys exclaimed with joy that their team had won.
+B) The boys exclaimed with sorrow that their team had won.
+C) The boys exclaimed with joy that our team had won.
+D) The boys asked whether their team had won.
+Answer: A) The boys exclaimed with joy that their team had won.
+Explanation: "Hurrah" indicates happiness, and "our" changes to "their".
+
+Q214. Change into Indirect Speech: He said, "Alas! My friend is dead."
+A) He exclaimed with joy that his friend was dead.
+B) He asked whether his friend was dead.
+C) He exclaimed with sorrow that his friend was dead.
+D) He exclaimed with sorrow that my friend was dead.
+Answer: C) He exclaimed with sorrow that his friend was dead.
+Explanation: "Alas" expresses grief, and "is" changes to "was".
+
+Q215. Change into Indirect Speech: She said, "What a beautiful flower it is!"
+A) She asked what a beautiful flower it was.
+B) She exclaimed with admiration that it was a very beautiful flower.
+C) She exclaimed with sorrow that it was a beautiful flower.
+D) She exclaimed that was it a beautiful flower.
+Answer: B) She exclaimed with admiration that it was a very beautiful flower.
+Explanation: An exclamatory expression of admiration is converted into a statement using "that".
+
+Q216. Change into Indirect Speech: He said, "How clever the boy is!"
+A) He asked how clever the boy was.
+B) He exclaimed with sorrow that the boy was clever.
+C) He exclaimed that how clever was the boy.
+D) He exclaimed with admiration that the boy was very clever.
+Answer: D) He exclaimed with admiration that the boy was very clever.
+Explanation: "How clever" becomes "very clever" in reported speech.
+
+Q217. Change into Indirect Speech: She said, "What a lovely garden it is!"
+A) She exclaimed with admiration that it was a very lovely garden.
+B) She asked whether it was a lovely garden.
+C) She exclaimed with sorrow that it was a lovely garden.
+D) She exclaimed that was it a lovely garden.
+Answer: A) She exclaimed with admiration that it was a very lovely garden.
+Explanation: The exclamatory sentence changes into an assertive clause introduced by "that".
+
+Q218. Change into Indirect Speech: Ravi said, "Hurrah! I have passed the examination."
+A) Ravi exclaimed with sorrow that he had passed the examination.
+B) Ravi exclaimed with joy that I had passed the examination.
+C) Ravi exclaimed with joy that he had passed the examination.
+D) Ravi asked whether he had passed the examination.
+Answer: C) Ravi exclaimed with joy that he had passed the examination.
+Explanation: "Hurrah" expresses joy, and "I have passed" becomes "he had passed".
+
+Q219. Change into Indirect Speech: The woman said, "Alas! I am ruined."
+A) The woman exclaimed with joy that she was ruined.
+B) The woman exclaimed with sorrow that she was ruined.
+C) The woman asked whether she was ruined.
+D) The woman exclaimed with sorrow that I was ruined.
+Answer: B) The woman exclaimed with sorrow that she was ruined.
+Explanation: "Alas" expresses sorrow, and "I am" changes to "she was".
+
+Q220. Change into Indirect Speech: He said, "What a wonderful idea it is!"
+A) He asked whether it was a wonderful idea.
+B) He exclaimed with sorrow that it was a wonderful idea.
+C) He exclaimed that what a wonderful idea was it.
+D) He exclaimed with admiration that it was a wonderful idea.
+Answer: D) He exclaimed with admiration that it was a wonderful idea.
+Explanation: The exclamation expresses admiration and is reported using a declarative clause.
+
+Q221. Change into Indirect Speech: She said, "How beautiful the moon is!"
+A) She exclaimed with admiration that the moon was very beautiful.
+B) She asked how beautiful the moon was.
+C) She exclaimed with sorrow that the moon was beautiful.
+D) She exclaimed that how beautiful was the moon.
+Answer: A) She exclaimed with admiration that the moon was very beautiful.
+Explanation: "How beautiful" changes to "very beautiful", and "is" changes to "was".
+
+Q222. Change into Indirect Speech: He said, "Oh! I have forgotten my keys."
+A) He exclaimed with joy that he had forgotten his keys.
+B) He asked whether he had forgotten his keys.
+C) He exclaimed with regret that he had forgotten his keys.
+D) He exclaimed with regret that I had forgotten my keys.
+Answer: C) He exclaimed with regret that he had forgotten his keys.
+Explanation: In this context, "Oh" expresses regret, and Present Perfect becomes Past Perfect.
+
+Q223. Change into Indirect Speech: The teacher said to Ravi, "Bravo! You have done well."
+A) The teacher blamed Ravi for doing well.
+B) The teacher applauded Ravi, saying that he had done well.
+C) The teacher asked Ravi whether he had done well.
+D) The teacher ordered Ravi to do well.
+Answer: B) The teacher applauded Ravi, saying that he had done well.
+Explanation: "Bravo" expresses praise or approval.
+
+Q224. Change into Indirect Speech: She said, "What a pleasant surprise!"
+A) She asked whether it was a pleasant surprise.
+B) She exclaimed with sorrow that it was a pleasant surprise.
+C) She ordered everyone to be surprised.
+D) She exclaimed with delight that it was a very pleasant surprise.
+Answer: D) She exclaimed with delight that it was a very pleasant surprise.
+Explanation: The expression indicates delight and is reported as an exclamatory statement.
+
+Q225. Change into Indirect Speech: He said, "How foolish I have been!"
+A) He exclaimed with regret that he had been very foolish.
+B) He asked how foolish he had been.
+C) He exclaimed with joy that he had been foolish.
+D) He exclaimed with regret that I had been foolish.
+Answer: A) He exclaimed with regret that he had been very foolish.
+Explanation: "Have been" changes to "had been", and the expression conveys regret.
+
+Q226. Change into Indirect Speech: The children said, "Hurrah! We are going on a picnic."
+A) The children exclaimed with sorrow that they were going on a picnic.
+B) The children asked whether they were going on a picnic.
+C) The children exclaimed with joy that they were going on a picnic.
+D) The children exclaimed with joy that we were going on a picnic.
+Answer: C) The children exclaimed with joy that they were going on a picnic.
+Explanation: "Hurrah" expresses joy, and Present Continuous changes to Past Continuous.
+
+Q227. Change into Indirect Speech: She said, "Alas! My pet has died."
+A) She exclaimed with joy that her pet had died.
+B) She exclaimed with sorrow that her pet had died.
+C) She asked whether her pet had died.
+D) She exclaimed with sorrow that my pet had died.
+Answer: B) She exclaimed with sorrow that her pet had died.
+Explanation: "Alas" expresses grief, and "my" changes to "her".
+
+Q228. Change into Indirect Speech: He said, "What a terrible mistake I have made!"
+A) He exclaimed with joy that he had made a terrible mistake.
+B) He asked what mistake he had made.
+C) He exclaimed with regret that I had made a terrible mistake.
+D) He exclaimed with regret that he had made a terrible mistake.
+Answer: D) He exclaimed with regret that he had made a terrible mistake.
+Explanation: The sentence expresses regret, and Present Perfect changes to Past Perfect.
+
+Q229. Change into Indirect Speech: She said, "How sweetly the bird sings!"
+A) She exclaimed with admiration that the bird sang very sweetly.
+B) She asked how sweetly the bird sang.
+C) She exclaimed with sorrow that the bird sang sweetly.
+D) She exclaimed that how sweetly did the bird sing.
+Answer: A) She exclaimed with admiration that the bird sang very sweetly.
+Explanation: The exclamatory adverb is intensified using "very", and "sings" becomes "sang".
+
+Q230. Change into Indirect Speech: He said, "What a tall building it is!"
+A) He asked whether it was a tall building.
+B) He exclaimed that was it a tall building.
+C) He exclaimed with wonder that it was a very tall building.
+D) He exclaimed with sorrow that it was a tall building.
+Answer: C) He exclaimed with wonder that it was a very tall building.
+Explanation: The exclamation expresses wonder and changes into a statement.
+
+Q231. Change into Indirect Speech: She said, "How cold it is today!"
+A) She asked how cold it was that day.
+B) She exclaimed that it was very cold that day.
+C) She exclaimed that how cold was it today.
+D) She exclaimed that it would be cold tomorrow.
+Answer: B) She exclaimed that it was very cold that day.
+Explanation: "How cold" becomes "very cold", and "today" generally becomes "that day".
+
+Q232. Change into Indirect Speech: He said, "Hurrah! I have received a scholarship."
+A) He exclaimed with sorrow that he had received a scholarship.
+B) He asked whether he had received a scholarship.
+C) He exclaimed with joy that I had received a scholarship.
+D) He exclaimed with joy that he had received a scholarship.
+Answer: D) He exclaimed with joy that he had received a scholarship.
+Explanation: "Hurrah" expresses happiness, and "have received" becomes "had received".
+
+Q233. Change into Indirect Speech: The girl said, "Alas! I have missed the bus."
+A) The girl exclaimed with sorrow that she had missed the bus.
+B) The girl exclaimed with joy that she had missed the bus.
+C) The girl asked whether she had missed the bus.
+D) The girl exclaimed with sorrow that I had missed the bus.
+Answer: A) The girl exclaimed with sorrow that she had missed the bus.
+Explanation: The interjection "Alas" indicates sadness or disappointment.
+
+Q234. Change into Indirect Speech: He said, "What a difficult question it is!"
+A) He asked what a difficult question it was.
+B) He exclaimed that was it a difficult question.
+C) He exclaimed that it was a very difficult question.
+D) He exclaimed that it had been an easy question.
+Answer: C) He exclaimed that it was a very difficult question.
+Explanation: "What a difficult question" becomes "a very difficult question".
+
+Q235. Change into Indirect Speech: She said, "How fortunate I am!"
+A) She asked how fortunate she was.
+B) She exclaimed with joy that she was very fortunate.
+C) She exclaimed with sorrow that she was fortunate.
+D) She exclaimed with joy that I was fortunate.
+Answer: B) She exclaimed with joy that she was very fortunate.
+Explanation: The exclamation expresses happiness, and "I am" changes to "she was".
+
+Q236. Change into Indirect Speech: The spectators said, "Bravo! The players have performed brilliantly."
+A) The spectators criticised the players for their performance.
+B) The spectators asked whether the players had performed brilliantly.
+C) The spectators ordered the players to perform brilliantly.
+D) The spectators applauded the players, saying that they had performed brilliantly.
+Answer: D) The spectators applauded the players, saying that they had performed brilliantly.
+Explanation: "Bravo" expresses appreciation and approval.
+
+Q237. Change into Indirect Speech: He said, "What an exciting match it was!"
+A) He exclaimed with excitement that it had been a very exciting match.
+B) He asked whether it had been an exciting match.
+C) He exclaimed with sorrow that it had been an exciting match.
+D) He exclaimed that it would be an exciting match.
+Answer: A) He exclaimed with excitement that it had been a very exciting match.
+Explanation: The exclamation expresses excitement, and Simple Past generally changes to Past Perfect.
+
+Q238. Change into Indirect Speech: She said, "How quickly time passes!"
+A) She asked how quickly time passed.
+B) She exclaimed that how quickly did time pass.
+C) She exclaimed with wonder that time passed very quickly.
+D) She ordered time to pass quickly.
+Answer: C) She exclaimed with wonder that time passed very quickly.
+Explanation: The exclamatory structure changes into a declarative clause.
+
+Q239. Change into Indirect Speech: The boy said, "Oh! I have broken my favourite toy."
+A) The boy exclaimed with joy that he had broken his favourite toy.
+B) The boy exclaimed with regret that he had broken his favourite toy.
+C) The boy asked whether he had broken his favourite toy.
+D) The boy exclaimed with regret that I had broken my favourite toy.
+Answer: B) The boy exclaimed with regret that he had broken his favourite toy.
+Explanation: The expression conveys regret, and "my" changes to "his".
+
+Q240. Change into Indirect Speech: He said, "What a brave man he is!"
+A) He asked whether the man was brave.
+B) He exclaimed with sorrow that the man was brave.
+C) He exclaimed that what a brave man was he.
+D) He exclaimed with admiration that the man was very brave.
+Answer: D) He exclaimed with admiration that the man was very brave.
+Explanation: The exclamation expresses admiration for the man's bravery.
+
+Q241. Change into Indirect Speech: She said, "How delicious the food is!"
+A) She exclaimed with delight that the food was very delicious.
+B) She asked how delicious the food was.
+C) She exclaimed with sorrow that the food was delicious.
+D) She exclaimed that how delicious was the food.
+Answer: A) She exclaimed with delight that the food was very delicious.
+Explanation: The expression conveys delight, and "is" changes to "was".
+
+Q242. Change into Indirect Speech: They said, "Hurrah! Our holidays have begun."
+A) They exclaimed with sorrow that their holidays had begun.
+B) They asked whether their holidays had begun.
+C) They exclaimed with joy that their holidays had begun.
+D) They exclaimed with joy that our holidays had begun.
+Answer: C) They exclaimed with joy that their holidays had begun.
+Explanation: "Hurrah" expresses joy, and "our" changes to "their".
+
+Q243. Change into Indirect Speech: He said, "Alas! All my efforts have failed."
+A) He exclaimed with joy that all his efforts had failed.
+B) He exclaimed with sorrow that all his efforts had failed.
+C) He asked whether all his efforts had failed.
+D) He exclaimed with sorrow that all my efforts had failed.
+Answer: B) He exclaimed with sorrow that all his efforts had failed.
+Explanation: "Alas" expresses disappointment, and Present Perfect changes to Past Perfect.
+
+Q244. Change into Indirect Speech: She said, "What a magnificent palace it is!"
+A) She asked whether it was a magnificent palace.
+B) She exclaimed with sorrow that it was a magnificent palace.
+C) She exclaimed that was it a magnificent palace.
+D) She exclaimed with admiration that it was a magnificent palace.
+Answer: D) She exclaimed with admiration that it was a magnificent palace.
+Explanation: The exclamatory sentence expresses admiration and uses "that" in indirect speech.
+
+Q245. Change into Indirect Speech: He said, "How strange this story is!"
+A) He exclaimed with wonder that the story was very strange.
+B) He asked how strange the story was.
+C) He exclaimed with joy that the story was ordinary.
+D) He exclaimed that how strange was the story.
+Answer: A) He exclaimed with wonder that the story was very strange.
+Explanation: "How strange" changes to "very strange" in reported speech.
+
+Q246. Change into Indirect Speech: The students said, "Hurrah! We have completed our project."
+A) The students exclaimed with sorrow that they had completed their project.
+B) The students asked whether they had completed their project.
+C) The students exclaimed with joy that they had completed their project.
+D) The students exclaimed with joy that we had completed our project.
+Answer: C) The students exclaimed with joy that they had completed their project.
+Explanation: "We" becomes "they", "our" becomes "their", and "have" becomes "had".
+
+Q247. Change into Indirect Speech: She said, "Alas! My grandmother is seriously ill."
+A) She exclaimed with joy that her grandmother was seriously ill.
+B) She exclaimed with sorrow that her grandmother was seriously ill.
+C) She asked whether her grandmother was seriously ill.
+D) She exclaimed with sorrow that my grandmother was seriously ill.
+Answer: B) She exclaimed with sorrow that her grandmother was seriously ill.
+Explanation: "Alas" expresses sadness, and "is" changes to "was".
+
+Q248. Change into Indirect Speech: He said, "What a wonderful performance!"
+A) He asked whether it was a wonderful performance.
+B) He exclaimed with sorrow that it was a wonderful performance.
+C) He ordered everyone to perform wonderfully.
+D) He exclaimed with admiration that it was a wonderful performance.
+Answer: D) He exclaimed with admiration that it was a wonderful performance.
+Explanation: The expression conveys appreciation and admiration.
+
+Q249. Change into Indirect Speech: She said, "How kind you are, Ravi!"
+A) She exclaimed with admiration that Ravi was very kind.
+B) She asked Ravi whether he was kind.
+C) She exclaimed with sorrow that Ravi was kind.
+D) She exclaimed that how kind was Ravi.
+Answer: A) She exclaimed with admiration that Ravi was very kind.
+Explanation: The exclamation expresses appreciation, and the person addressed becomes the subject.
+
+Q250. Change into Indirect Speech: He said, "Oh! I have made another mistake."
+A) He exclaimed with joy that he had made another mistake.
+B) He asked whether he had made another mistake.
+C) He exclaimed with regret that he had made another mistake.
+D) He exclaimed with regret that I had made another mistake.
+Answer: C) He exclaimed with regret that he had made another mistake.
+Explanation: The expression conveys regret, and Present Perfect changes to Past Perfect.
+
+Q251. Change into Direct Speech: He exclaimed with joy that he had won the race.
+A) He said, "Alas! I have won the race."
+B) He said, "Hurrah! I have won the race."
+C) He said, "Have I won the race?"
+D) He said, "May I win the race!"
+Answer: B) He said, "Hurrah! I have won the race."
+Explanation: "Hurrah" is an interjection expressing joy.
+
+Q252. Change into Direct Speech: She exclaimed with sorrow that she had lost her ring.
+A) She said, "Hurrah! I have lost my ring."
+B) She said, "Have I lost my ring?"
+C) She said, "May I lose my ring!"
+D) She said, "Alas! I have lost my ring."
+Answer: D) She said, "Alas! I have lost my ring."
+Explanation: "Alas" expresses sorrow in direct speech.
+
+Q253. Change into Direct Speech: He exclaimed with admiration that it was a very beautiful painting.
+A) He said, "What a beautiful painting it is!"
+B) He said, "Is it a beautiful painting?"
+C) He said, "Paint a beautiful picture."
+D) He said, "Alas! It is a beautiful painting."
+Answer: A) He said, "What a beautiful painting it is!"
+Explanation: "What a" introduces an exclamation expressing admiration.
+
+Q254. Change into Direct Speech: She exclaimed with joy that she had secured first position.
+A) She said, "Alas! I have secured first position."
+B) She said, "Have I secured first position?"
+C) She said, "Hurrah! I have secured first position."
+D) She said, "May I secure first position!"
+Answer: C) She said, "Hurrah! I have secured first position."
+Explanation: The interjection "Hurrah" expresses happiness about an achievement.
+
+Q255. Change into Direct Speech: He exclaimed with wonder that the mountain was very high.
+A) He said, "Is the mountain high?"
+B) He said, "How high the mountain is!"
+C) He said, "The mountain will be high."
+D) He said, "May the mountain be high!"
+Answer: B) He said, "How high the mountain is!"
+Explanation: "How" introduces an exclamatory expression of wonder.
+
+Q256. Which reporting expression is most suitable for a sentence beginning with "Alas"?
+A) Exclaimed with joy
+B) Requested politely
+C) Asked with curiosity
+D) Exclaimed with sorrow
+Answer: D) Exclaimed with sorrow
+Explanation: "Alas" expresses grief, sadness or disappointment.
+
+Q257. Which reporting expression is most suitable for a sentence beginning with "Hurrah"?
+A) Exclaimed with joy
+B) Exclaimed with sorrow
+C) Ordered
+D) Warned
+Answer: A) Exclaimed with joy
+Explanation: "Hurrah" expresses happiness or excitement.
+
+Q258. Which interjection generally expresses praise or approval?
+A) Alas
+B) Oh no
+C) Bravo
+D) Ouch
+Answer: C) Bravo
+Explanation: "Bravo" is used to praise someone's achievement or performance.
+
+Q259. Which conjunction commonly introduces an exclamatory sentence in indirect speech?
+A) If
+B) That
+C) Whether
+D) Unless
+Answer: B) That
+Explanation: Exclamatory sentences generally become declarative clauses introduced by "that".
+
+Q260. What happens to the exclamation mark when an exclamatory sentence is changed into indirect speech?
+A) It always remains unchanged.
+B) It becomes a question mark.
+C) It is placed before the reporting verb.
+D) It is generally replaced by a full stop.
+Answer: D) It is generally replaced by a full stop.
+Explanation: A reported exclamation normally takes the punctuation of a declarative sentence.
+
+Q261. Change into Indirect Speech: Mother said to me, "May you live long!"
+A) Mother wished that I might live long.
+B) Mother ordered me to live long.
+C) Mother asked whether I might live long.
+D) Mother exclaimed with sorrow that I lived long.
+Answer: A) Mother wished that I might live long.
+Explanation: An optative sentence expresses a wish or blessing, and "may" generally changes to "might".
+
+Q262. Change into Indirect Speech: He said to me, "May God bless you!"
+A) He asked whether God would bless me.
+B) He ordered God to bless me.
+C) He prayed that God might bless me.
+D) He exclaimed that God had blessed me.
+Answer: C) He prayed that God might bless me.
+Explanation: A prayer is reported using "prayed that", and "you" changes to "me".
+
+Q263. Change into Indirect Speech: Father said to his son, "May you succeed in life!"
+A) Father asked his son whether he would succeed in life.
+B) Father wished that his son might succeed in life.
+C) Father ordered his son to succeed in life.
+D) Father said that his son had succeeded in life.
+Answer: B) Father wished that his son might succeed in life.
+Explanation: The sentence expresses a blessing or good wish.
+
+Q264. Change into Indirect Speech: She said to Ravi, "May you achieve your dreams!"
+A) She asked Ravi whether he would achieve his dreams.
+B) She ordered Ravi to achieve his dreams.
+C) She said that Ravi had achieved his dreams.
+D) She wished that Ravi might achieve his dreams.
+Answer: D) She wished that Ravi might achieve his dreams.
+Explanation: "May" expressing a wish changes to "might", and "your" becomes "his".
+
+Q265. Change into Indirect Speech: The old man said to me, "May you be happy!"
+A) The old man wished that I might be happy.
+B) The old man asked whether I was happy.
+C) The old man ordered me to be happy.
+D) The old man exclaimed that I was happy.
+Answer: A) The old man wished that I might be happy.
+Explanation: An optative blessing is reported using "wished that".
+
+Q266. Change into Indirect Speech: She said, "May God protect us!"
+A) She ordered God to protect them.
+B) She asked whether God protected them.
+C) She prayed that God might protect them.
+D) She said that God had protected them.
+Answer: C) She prayed that God might protect them.
+Explanation: A prayer uses "prayed that", and "us" changes to "them".
+
+Q267. Change into Indirect Speech: He said, "May peace prevail everywhere!"
+A) He asked whether peace prevailed everywhere.
+B) He wished that peace might prevail everywhere.
+C) He ordered peace to prevail everywhere.
+D) He exclaimed that peace had prevailed everywhere.
+Answer: B) He wished that peace might prevail everywhere.
+Explanation: The sentence expresses a wish for peace.
+
+Q268. Change into Indirect Speech: The teacher said to the students, "May you all pass the examination!"
+A) The teacher ordered the students to pass the examination.
+B) The teacher asked whether the students had passed the examination.
+C) The teacher said that the students had passed the examination.
+D) The teacher wished that they might all pass the examination.
+Answer: D) The teacher wished that they might all pass the examination.
+Explanation: "You" refers to the students and changes to "they".
+
+Q269. Change into Indirect Speech: Mother said to her daughter, "May you always remain healthy!"
+A) Mother wished that her daughter might always remain healthy.
+B) Mother asked whether her daughter remained healthy.
+C) Mother ordered her daughter to remain healthy.
+D) Mother said that her daughter had remained healthy.
+Answer: A) Mother wished that her daughter might always remain healthy.
+Explanation: A blessing is reported using wished that + subject + might.
+
+Q270. Change into Indirect Speech: He said, "May our country prosper!"
+A) He asked whether their country prospered.
+B) He ordered their country to prosper.
+C) He wished that their country might prosper.
+D) He said that their country had prospered.
+Answer: C) He wished that their country might prosper.
+Explanation: The optative sentence expresses a wish for national prosperity.
+
+Q271. Change into Indirect Speech: She said to me, "May all your wishes come true!"
+A) She asked whether all my wishes had come true.
+B) She wished that all my wishes might come true.
+C) She ordered all my wishes to come true.
+D) She said that all my wishes had come true.
+Answer: B) She wished that all my wishes might come true.
+Explanation: "Your" changes to "my", and "may" changes to "might".
+
+Q272. Change into Indirect Speech: The priest said, "May God forgive us!"
+A) The priest asked whether God had forgiven them.
+B) The priest ordered God to forgive them.
+C) The priest said that God had forgiven them.
+D) The priest prayed that God might forgive them.
+Answer: D) The priest prayed that God might forgive them.
+Explanation: The sentence expresses a prayer for forgiveness.
+
+Q273. Change into Indirect Speech: He said to his friend, "May you recover soon!"
+A) He wished that his friend might recover soon.
+B) He asked whether his friend had recovered.
+C) He ordered his friend to recover soon.
+D) He said that his friend had recovered.
+Answer: A) He wished that his friend might recover soon.
+Explanation: A wish for someone's recovery is reported using "wished that".
+
+Q274. Change into Indirect Speech: She said, "May everyone find happiness!"
+A) She asked whether everyone had found happiness.
+B) She ordered everyone to find happiness.
+C) She wished that everyone might find happiness.
+D) She said that everyone had found happiness.
+Answer: C) She wished that everyone might find happiness.
+Explanation: "May" expresses a wish and generally changes to "might".
+
+Q275. Change into Indirect Speech: Father said to me, "May you become a great person!"
+A) Father ordered me to become a great person.
+B) Father wished that I might become a great person.
+C) Father asked whether I had become a great person.
+D) Father said that I had become a great person.
+Answer: B) Father wished that I might become a great person.
+Explanation: The sentence expresses a father's blessing.
+
+Q276. Change into Indirect Speech: He said, "May God grant me strength!"
+A) He asked whether God had granted him strength.
+B) He ordered God to grant him strength.
+C) He said that God had granted him strength.
+D) He prayed that God might grant him strength.
+Answer: D) He prayed that God might grant him strength.
+Explanation: A prayer is reported using "prayed", and "me" changes to "him".
+
+Q277. Change into Indirect Speech: She said to the children, "May you have a bright future!"
+A) She wished that the children might have a bright future.
+B) She asked whether the children had a bright future.
+C) She ordered the children to have a bright future.
+D) She said that the children had a bright future.
+Answer: A) She wished that the children might have a bright future.
+Explanation: The sentence expresses a good wish for the children.
+
+Q278. Change into Indirect Speech: The villagers said, "May God send us rain!"
+A) The villagers asked whether God had sent them rain.
+B) The villagers ordered God to send them rain.
+C) The villagers prayed that God might send them rain.
+D) The villagers said that God had sent them rain.
+Answer: C) The villagers prayed that God might send them rain.
+Explanation: The optative sentence expresses a prayer, and "us" becomes "them".
+
+Q279. Change into Indirect Speech: He said, "May truth always triumph!"
+A) He asked whether truth always triumphed.
+B) He wished that truth might always triumph.
+C) He ordered truth to triumph.
+D) He said that truth had triumphed.
+Answer: B) He wished that truth might always triumph.
+Explanation: The sentence expresses a wish rather than a statement of fact.
+
+Q280. Change into Indirect Speech: She said to her brother, "May you return safely!"
+A) She ordered her brother to return safely.
+B) She asked whether her brother had returned safely.
+C) She said that her brother had returned safely.
+D) She wished that her brother might return safely.
+Answer: D) She wished that her brother might return safely.
+Explanation: A wish for someone's safety is reported using "wished that".
+
+Q281. Change into Indirect Speech: The people said, "Long live our nation!"
+A) The people wished that their nation might live long.
+B) The people asked whether their nation lived long.
+C) The people ordered their nation to live long.
+D) The people said that their nation had lived long.
+Answer: A) The people wished that their nation might live long.
+Explanation: "Long live" is an optative expression of a wish.
+
+Q282. Change into Indirect Speech: The crowd said, "Long live the king!"
+A) The crowd asked whether the king lived long.
+B) The crowd ordered the king to live long.
+C) The crowd wished that the king might live long.
+D) The crowd said that the king had lived long.
+Answer: C) The crowd wished that the king might live long.
+Explanation: "Long live" expresses a wish for longevity.
+
+Q283. Change into Indirect Speech: He said, "Would that I were rich!"
+A) He said that he was rich.
+B) He wished that he were rich.
+C) He asked whether he was rich.
+D) He ordered himself to become rich.
+Answer: B) He wished that he were rich.
+Explanation: "Would that" expresses an unreal or unfulfilled wish.
+
+Q284. Change into Indirect Speech: She said, "Would that I could fly!"
+A) She said that she could fly.
+B) She asked whether she could fly.
+C) She ordered herself to fly.
+D) She wished that she could fly.
+Answer: D) She wished that she could fly.
+Explanation: "Would that" expresses a strong wish, and "could" remains unchanged.
+
+Q285. Change into Indirect Speech: He said, "Would that I were young again!"
+A) He wished that he were young again.
+B) He said that he was young again.
+C) He asked whether he was young again.
+D) He ordered himself to become young again.
+Answer: A) He wished that he were young again.
+Explanation: The expression conveys an unreal wish, and the subjunctive "were" is retained.
+
+Q286. Change into Indirect Speech: She said, "If only I had more time!"
+A) She said that she had more time.
+B) She asked whether she had more time.
+C) She wished that she had more time.
+D) She ordered herself to have more time.
+Answer: C) She wished that she had more time.
+Explanation: "If only" expresses a strong wish about an unreal present situation.
+
+Q287. Change into Indirect Speech: He said, "May you never face difficulties, Rohan!"
+A) He ordered Rohan never to face difficulties.
+B) He wished that Rohan might never face difficulties.
+C) He asked whether Rohan had faced difficulties.
+D) He said that Rohan never faced difficulties.
+Answer: B) He wished that Rohan might never face difficulties.
+Explanation: The sentence expresses a negative wish, and "never" is retained.
+
+Q288. Change into Indirect Speech: She said to me, "May God reward your kindness!"
+A) She asked whether God had rewarded my kindness.
+B) She ordered God to reward my kindness.
+C) She said that God had rewarded my kindness.
+D) She prayed that God might reward my kindness.
+Answer: D) She prayed that God might reward my kindness.
+Explanation: The prayer is reported using "prayed that", and "your" becomes "my".
+
+Q289. Change into Indirect Speech: The teacher said, "May knowledge spread everywhere!"
+A) The teacher wished that knowledge might spread everywhere.
+B) The teacher asked whether knowledge spread everywhere.
+C) The teacher ordered knowledge to spread everywhere.
+D) The teacher said that knowledge had spread everywhere.
+Answer: A) The teacher wished that knowledge might spread everywhere.
+Explanation: The optative sentence expresses a wish for the spread of knowledge.
+
+Q290. Change into Indirect Speech: He said to his sister, "May you enjoy your journey!"
+A) He asked whether his sister enjoyed her journey.
+B) He ordered his sister to enjoy her journey.
+C) He wished that his sister might enjoy her journey.
+D) He said that his sister had enjoyed her journey.
+Answer: C) He wished that his sister might enjoy her journey.
+Explanation: The expression conveys a good wish, and "your" changes to "her".
+
+Q291. Change into Direct Speech: Mother wished that I might live long.
+A) Mother said to me, "Do you live long?"
+B) Mother said to me, "May you live long!"
+C) Mother said to me, "You lived long."
+D) Mother said to me, "Live long yesterday."
+Answer: B) Mother said to me, "May you live long!"
+Explanation: "May" introduces a blessing in direct speech.
+
+Q292. Change into Direct Speech: He prayed that God might help him.
+A) He said, "Has God helped me?"
+B) He said, "God helped me."
+C) He said, "Hurrah! God has helped me."
+D) He said, "May God help me!"
+Answer: D) He said, "May God help me!"
+Explanation: A reported prayer can be expressed using "May God" in direct speech.
+
+Q293. Change into Direct Speech: She wished that Ravi might succeed.
+A) She said to Ravi, "May you succeed!"
+B) She said to Ravi, "Have you succeeded?"
+C) She said to Ravi, "You have succeeded."
+D) She said to Ravi, "Alas! You failed."
+Answer: A) She said to Ravi, "May you succeed!"
+Explanation: The reported wish changes into a direct optative sentence beginning with "May".
+
+Q294. Change into Direct Speech: The people wished that their leader might live long.
+A) The people said, "Did our leader live long?"
+B) The people said, "Our leader has lived long."
+C) The people said, "Long live our leader!"
+D) The people said, "Alas! Our leader is dead."
+Answer: C) The people said, "Long live our leader!"
+Explanation: "Long live" is a conventional optative expression.
+
+Q295. Change into Direct Speech: He wished that he were a bird.
+A) He said, "I am a bird."
+B) He said, "Would that I were a bird!"
+C) He said, "Am I a bird?"
+D) He said, "I have become a bird."
+Answer: B) He said, "Would that I were a bird!"
+Explanation: "Would that" introduces an unreal wish.
+
+Q296. What does an optative sentence generally express?
+A) A question
+B) A command
+C) A factual statement
+D) A wish, prayer or blessing
+Answer: D) A wish, prayer or blessing
+Explanation: Optative sentences express hopes, desires, prayers or blessings.
+
+Q297. Which reporting verb is most suitable for a sentence expressing a prayer?
+A) Prayed
+B) Asked
+C) Ordered
+D) Exclaimed
+Answer: A) Prayed
+Explanation: "Prayed" is commonly used when reporting a prayer.
+
+Q298. Which modal generally replaces "may" in reported optative sentences after a past reporting verb?
+A) Must
+B) Can
+C) Might
+D) Shall
+Answer: C) Might
+Explanation: Under standard narration rules, "may" generally changes to "might".
+
+Q299. Which of the following is an optative sentence?
+A) Where are you going?
+B) May you achieve success!
+C) Open the window.
+D) He goes to school daily.
+Answer: B) May you achieve success!
+Explanation: The sentence expresses a wish for someone's success.
+
+Q300. Which is the correct indirect form of "He said to me, 'May you be blessed with happiness!'"?
+A) He asked me whether I was blessed with happiness.
+B) He ordered me to be blessed with happiness.
+C) He exclaimed that I had been blessed with happiness.
+D) He wished that I might be blessed with happiness.
+Answer: D) He wished that I might be blessed with happiness.
+Explanation: An optative blessing is reported using "wished that", with appropriate pronoun and modal changes.
+
