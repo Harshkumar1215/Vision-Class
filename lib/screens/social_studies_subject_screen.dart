@@ -90,8 +90,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
             if ((i + 1) % 5 == 0)
               InlineNativeAd(
                 key: ValueKey('social-studies-native-ad-${i + 1}'),
-                adUnitId:
-                    AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
+                adUnitId: AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
               ),
           ],
         ],

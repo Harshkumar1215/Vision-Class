@@ -17,7 +17,9 @@ class EnglishChapterListScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final titles = class10EnglishChapters.values.expand((titles) => titles).toList();
+    final titles = class10EnglishChapters.values
+        .expand((titles) => titles)
+        .toList();
     return Scaffold(
       appBar: AppBar(title: const Text('English Literature')),
       body: VisionScreenBody(

@@ -100,8 +100,7 @@ class ScienceChapterListScreen extends StatelessWidget {
             if ((index + 1) % 5 == 0)
               InlineNativeAd(
                 key: ValueKey('science-chapter-native-ad-${index + 1}'),
-                adUnitId:
-                    AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
+                adUnitId: AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
               ),
           ],
         ],
