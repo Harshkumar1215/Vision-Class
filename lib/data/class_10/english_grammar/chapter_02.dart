@@ -803,3 +803,802 @@ C) The parcel had been delivered by the postman.
 D) The parcel was delivered by the postman.
 Answer: D) The parcel was delivered by the postman.
 Explanation: The Simple Past Passive structure is was + past participle.
+Q101. Change into Passive Voice: The carpenter made a table.
+A) A table was made by the carpenter.
+B) A table is made by the carpenter.
+C) A table has been made by the carpenter.
+D) A table had been made by the carpenter.
+Answer: A) A table was made by the carpenter.
+Explanation: Simple Past Passive Voice uses was/were + past participle (V3).
+
+Q102. Change into Passive Voice: The boy threw a stone.
+A) A stone is thrown by the boy.
+B) A stone has been thrown by the boy.
+C) A stone was thrown by the boy.
+D) A stone had been thrown by the boy.
+Answer: C) A stone was thrown by the boy.
+Explanation: The past participle of "throw" is "thrown".
+
+Q103. Change into Passive Voice: She taught us English.
+A) We are taught English by her.
+B) We were taught English by her.
+C) We have been taught English by her.
+D) We had been taught English by her.
+Answer: B) We were taught English by her.
+Explanation: The object pronoun "us" becomes "we" and takes were + taught.
+
+Q104. Change into Passive Voice: He gave me a gift.
+A) I am given a gift by him.
+B) I have been given a gift by him.
+C) I had been given a gift by him.
+D) I was given a gift by him.
+Answer: D) I was given a gift by him.
+Explanation: The indirect object "me" becomes "I", followed by was + given.
+
+Q105. Change into Passive Voice: The storm damaged several houses.
+A) Several houses were damaged by the storm.
+B) Several houses are damaged by the storm.
+C) Several houses have been damaged by the storm.
+D) Several houses had been damaged by the storm.
+Answer: A) Several houses were damaged by the storm.
+Explanation: The plural subject requires were + damaged.
+
+Q106. Change into Passive Voice: The king rewarded the soldier.
+A) The soldier is rewarded by the king.
+B) The soldier was rewarded by the king.
+C) The soldier has been rewarded by the king.
+D) The soldier had been rewarded by the king.
+Answer: B) The soldier was rewarded by the king.
+Explanation: The singular subject takes was + rewarded in the Simple Past Passive.
+
+Q107. Change into Passive Voice: The company employed fifty workers.
+A) Fifty workers are employed by the company.
+B) Fifty workers have been employed by the company.
+C) Fifty workers were employed by the company.
+D) Fifty workers had been employed by the company.
+Answer: C) Fifty workers were employed by the company.
+Explanation: The plural subject requires were + employed.
+
+Q108. Change into Passive Voice: She lost her purse.
+A) Her purse is lost by her.
+B) Her purse has been lost by her.
+C) Her purse had been lost by her.
+D) Her purse was lost by her.
+Answer: D) Her purse was lost by her.
+Explanation: The past participle of "lose" is "lost".
+
+Q109. Change into Passive Voice: The audience appreciated the performance.
+A) The performance was appreciated by the audience.
+B) The performance is appreciated by the audience.
+C) The performance has been appreciated by the audience.
+D) The performance had been appreciated by the audience.
+Answer: A) The performance was appreciated by the audience.
+Explanation: Simple Past Passive Voice uses was + appreciated.
+
+Q110. Change into Passive Voice: The librarian issued five books.
+A) Five books are issued by the librarian.
+B) Five books were issued by the librarian.
+C) Five books have been issued by the librarian.
+D) Five books had been issued by the librarian.
+Answer: B) Five books were issued by the librarian.
+Explanation: The plural subject "five books" takes were + issued.
+
+Q111. Change into Passive Voice: He was writing a letter.
+A) A letter was written by him.
+B) A letter is being written by him.
+C) A letter was being written by him.
+D) A letter had been written by him.
+Answer: C) A letter was being written by him.
+Explanation: Past Continuous Passive Voice uses was/were + being + V3.
+
+Q112. Change into Passive Voice: They were playing cricket.
+A) Cricket was being played by them.
+B) Cricket was played by them.
+C) Cricket is being played by them.
+D) Cricket had been played by them.
+Answer: A) Cricket was being played by them.
+Explanation: The singular subject "cricket" requires was being + played.
+
+Q113. Change into Passive Voice: She was preparing breakfast.
+A) Breakfast was prepared by her.
+B) Breakfast is being prepared by her.
+C) Breakfast had been prepared by her.
+D) Breakfast was being prepared by her.
+Answer: D) Breakfast was being prepared by her.
+Explanation: An ongoing past action is expressed using was being + V3 in Passive Voice.
+
+Q114. Change into Passive Voice: The workers were repairing the road.
+A) The road was repaired by the workers.
+B) The road was being repaired by the workers.
+C) The road is being repaired by the workers.
+D) The road had been repaired by the workers.
+Answer: B) The road was being repaired by the workers.
+Explanation: Past Continuous Passive Voice requires was being + repaired.
+
+Q115. Change into Passive Voice: The teacher was checking the answer sheets.
+A) The answer sheets were checked by the teacher.
+B) The answer sheets are being checked by the teacher.
+C) The answer sheets were being checked by the teacher.
+D) The answer sheets had been checked by the teacher.
+Answer: C) The answer sheets were being checked by the teacher.
+Explanation: The plural subject requires were being + checked.
+
+Q116. Change into Passive Voice: I was reading a novel.
+A) A novel was being read by me.
+B) A novel was read by me.
+C) A novel is being read by me.
+D) A novel had been read by me.
+Answer: A) A novel was being read by me.
+Explanation: The singular subject "a novel" takes was being + read.
+
+Q117. Change into Passive Voice: The boys were flying kites.
+A) Kites were flown by the boys.
+B) Kites are being flown by the boys.
+C) Kites had been flown by the boys.
+D) Kites were being flown by the boys.
+Answer: D) Kites were being flown by the boys.
+Explanation: The Past Continuous Passive structure is were being + flown.
+
+Q118. Change into Passive Voice: My mother was washing the clothes.
+A) The clothes were washed by my mother.
+B) The clothes were being washed by my mother.
+C) The clothes are being washed by my mother.
+D) The clothes had been washed by my mother.
+Answer: B) The clothes were being washed by my mother.
+Explanation: The plural subject "the clothes" requires were being + washed.
+
+Q119. Change into Passive Voice: The police were investigating the case.
+A) The case was investigated by the police.
+B) The case is being investigated by the police.
+C) The case was being investigated by the police.
+D) The case had been investigated by the police.
+Answer: C) The case was being investigated by the police.
+Explanation: Past Continuous Passive Voice uses was being + investigated.
+
+Q120. Change into Passive Voice: She was decorating the classroom.
+A) The classroom was being decorated by her.
+B) The classroom was decorated by her.
+C) The classroom is being decorated by her.
+D) The classroom had been decorated by her.
+Answer: A) The classroom was being decorated by her.
+Explanation: The singular subject requires was being + decorated.
+
+Q121. Change into Passive Voice: The children were collecting flowers.
+A) Flowers were collected by the children.
+B) Flowers are being collected by the children.
+C) Flowers had been collected by the children.
+D) Flowers were being collected by the children.
+Answer: D) Flowers were being collected by the children.
+Explanation: The plural subject "flowers" requires were being + collected.
+
+Q122. Change into Passive Voice: The mechanic was fixing the engine.
+A) The engine was fixed by the mechanic.
+B) The engine was being fixed by the mechanic.
+C) The engine is being fixed by the mechanic.
+D) The engine had been fixed by the mechanic.
+Answer: B) The engine was being fixed by the mechanic.
+Explanation: Was being + V3 preserves the Past Continuous Tense.
+
+Q123. Change into Passive Voice: We were discussing the problem.
+A) The problem was discussed by us.
+B) The problem is being discussed by us.
+C) The problem was being discussed by us.
+D) The problem had been discussed by us.
+Answer: C) The problem was being discussed by us.
+Explanation: The singular subject "the problem" takes was being + discussed.
+
+Q124. Change into Passive Voice: The farmer was watering the crops.
+A) The crops were being watered by the farmer.
+B) The crops were watered by the farmer.
+C) The crops are being watered by the farmer.
+D) The crops had been watered by the farmer.
+Answer: A) The crops were being watered by the farmer.
+Explanation: Past Continuous Passive Voice requires were being + watered.
+
+Q125. Change into Passive Voice: The nurse was giving medicine to the patient.
+A) Medicine was given to the patient by the nurse.
+B) Medicine is being given to the patient by the nurse.
+C) Medicine had been given to the patient by the nurse.
+D) Medicine was being given to the patient by the nurse.
+Answer: D) Medicine was being given to the patient by the nurse.
+Explanation: The past participle of "give" is "given", preceded by was being.
+
+Q126. Change into Passive Voice: He was painting a portrait.
+A) A portrait was painted by him.
+B) A portrait was being painted by him.
+C) A portrait is being painted by him.
+D) A portrait had been painted by him.
+Answer: B) A portrait was being painted by him.
+Explanation: The Past Continuous Passive structure is was being + painted.
+
+Q127. Change into Passive Voice: They were carrying heavy boxes.
+A) Heavy boxes were carried by them.
+B) Heavy boxes are being carried by them.
+C) Heavy boxes were being carried by them.
+D) Heavy boxes had been carried by them.
+Answer: C) Heavy boxes were being carried by them.
+Explanation: The plural subject requires were being + carried.
+
+Q128. Change into Passive Voice: The chef was preparing a special dish.
+A) A special dish was being prepared by the chef.
+B) A special dish was prepared by the chef.
+C) A special dish is being prepared by the chef.
+D) A special dish had been prepared by the chef.
+Answer: A) A special dish was being prepared by the chef.
+Explanation: Past Continuous Passive Voice uses was being + prepared.
+
+Q129. Change into Passive Voice: The students were solving mathematical problems.
+A) Mathematical problems were solved by the students.
+B) Mathematical problems are being solved by the students.
+C) Mathematical problems had been solved by the students.
+D) Mathematical problems were being solved by the students.
+Answer: D) Mathematical problems were being solved by the students.
+Explanation: The plural subject takes were being + solved.
+
+Q130. Change into Passive Voice: The gardener was cutting the grass.
+A) The grass was cut by the gardener.
+B) The grass was being cut by the gardener.
+C) The grass is being cut by the gardener.
+D) The grass had been cut by the gardener.
+Answer: B) The grass was being cut by the gardener.
+Explanation: The past participle of "cut" is "cut".
+
+Q131. Change into Passive Voice: He had completed the work.
+A) The work was completed by him.
+B) The work has been completed by him.
+C) The work had been completed by him.
+D) The work was being completed by him.
+Answer: C) The work had been completed by him.
+Explanation: Past Perfect Passive Voice uses had been + V3.
+
+Q132. Change into Passive Voice: She had written a letter.
+A) A letter had been written by her.
+B) A letter was written by her.
+C) A letter has been written by her.
+D) A letter was being written by her.
+Answer: A) A letter had been written by her.
+Explanation: Had been + written preserves the Past Perfect Tense.
+
+Q133. Change into Passive Voice: They had finished the project.
+A) The project was finished by them.
+B) The project has been finished by them.
+C) The project was being finished by them.
+D) The project had been finished by them.
+Answer: D) The project had been finished by them.
+Explanation: Past Perfect Passive Voice requires had been + finished.
+
+Q134. Change into Passive Voice: The police had arrested the criminal.
+A) The criminal was arrested by the police.
+B) The criminal had been arrested by the police.
+C) The criminal has been arrested by the police.
+D) The criminal was being arrested by the police.
+Answer: B) The criminal had been arrested by the police.
+Explanation: The auxiliary "had" is followed by been + V3 in Passive Voice.
+
+Q135. Change into Passive Voice: My mother had cooked dinner.
+A) Dinner was cooked by my mother.
+B) Dinner has been cooked by my mother.
+C) Dinner had been cooked by my mother.
+D) Dinner was being cooked by my mother.
+Answer: C) Dinner had been cooked by my mother.
+Explanation: The Past Perfect Passive structure is had been + cooked.
+
+Q136. Change into Passive Voice: The students had submitted their assignments.
+A) Their assignments had been submitted by the students.
+B) Their assignments were submitted by the students.
+C) Their assignments have been submitted by the students.
+D) Their assignments were being submitted by the students.
+Answer: A) Their assignments had been submitted by the students.
+Explanation: Had been is used with both singular and plural subjects.
+
+Q137. Change into Passive Voice: He had broken the glass.
+A) The glass was broken by him.
+B) The glass has been broken by him.
+C) The glass was being broken by him.
+D) The glass had been broken by him.
+Answer: D) The glass had been broken by him.
+Explanation: The past participle of "break" is "broken".
+
+Q138. Change into Passive Voice: The workers had constructed the bridge.
+A) The bridge was constructed by the workers.
+B) The bridge had been constructed by the workers.
+C) The bridge has been constructed by the workers.
+D) The bridge was being constructed by the workers.
+Answer: B) The bridge had been constructed by the workers.
+Explanation: Past Perfect Passive Voice uses had been + constructed.
+
+Q139. Change into Passive Voice: She had bought a new bag.
+A) A new bag was bought by her.
+B) A new bag has been bought by her.
+C) A new bag had been bought by her.
+D) A new bag was being bought by her.
+Answer: C) A new bag had been bought by her.
+Explanation: The past participle of "buy" is "bought".
+
+Q140. Change into Passive Voice: The teacher had explained the chapter.
+A) The chapter had been explained by the teacher.
+B) The chapter was explained by the teacher.
+C) The chapter has been explained by the teacher.
+D) The chapter was being explained by the teacher.
+Answer: A) The chapter had been explained by the teacher.
+Explanation: The correct passive structure is had been + explained.
+
+Q141. Change into Passive Voice: I had sent the message.
+A) The message was sent by me.
+B) The message has been sent by me.
+C) The message was being sent by me.
+D) The message had been sent by me.
+Answer: D) The message had been sent by me.
+Explanation: Past Perfect Passive Voice requires had been + sent.
+
+Q142. Change into Passive Voice: The farmer had harvested the crops.
+A) The crops were harvested by the farmer.
+B) The crops had been harvested by the farmer.
+C) The crops have been harvested by the farmer.
+D) The crops were being harvested by the farmer.
+Answer: B) The crops had been harvested by the farmer.
+Explanation: Had been + harvested preserves the original tense.
+
+Q143. Change into Passive Voice: They had invited all the relatives.
+A) All the relatives were invited by them.
+B) All the relatives have been invited by them.
+C) All the relatives had been invited by them.
+D) All the relatives were being invited by them.
+Answer: C) All the relatives had been invited by them.
+Explanation: Past Perfect Passive Voice uses had been + invited.
+
+Q144. Change into Passive Voice: She had washed the dishes.
+A) The dishes had been washed by her.
+B) The dishes were washed by her.
+C) The dishes have been washed by her.
+D) The dishes were being washed by her.
+Answer: A) The dishes had been washed by her.
+Explanation: The plural subject also takes had been + V3.
+
+Q145. Change into Passive Voice: The doctor had examined the patient.
+A) The patient was examined by the doctor.
+B) The patient has been examined by the doctor.
+C) The patient was being examined by the doctor.
+D) The patient had been examined by the doctor.
+Answer: D) The patient had been examined by the doctor.
+Explanation: The Past Perfect Passive structure is had been + examined.
+
+Q146. Change into Passive Voice: The principal had signed the certificates.
+A) The certificates were signed by the principal.
+B) The certificates had been signed by the principal.
+C) The certificates have been signed by the principal.
+D) The certificates were being signed by the principal.
+Answer: B) The certificates had been signed by the principal.
+Explanation: The active object becomes the passive subject, followed by had been + V3.
+
+Q147. Change into Passive Voice: He had locked the door.
+A) The door was locked by him.
+B) The door has been locked by him.
+C) The door had been locked by him.
+D) The door was being locked by him.
+Answer: C) The door had been locked by him.
+Explanation: Had been + locked is the correct Past Perfect Passive form.
+
+Q148. Change into Passive Voice: We had arranged the furniture.
+A) The furniture had been arranged by us.
+B) The furniture was arranged by us.
+C) The furniture has been arranged by us.
+D) The furniture was being arranged by us.
+Answer: A) The furniture had been arranged by us.
+Explanation: The subject pronoun "we" changes to "us" after "by".
+
+Q149. Change into Passive Voice: The company had delivered the goods.
+A) The goods were delivered by the company.
+B) The goods have been delivered by the company.
+C) The goods were being delivered by the company.
+D) The goods had been delivered by the company.
+Answer: D) The goods had been delivered by the company.
+Explanation: Past Perfect Passive Voice requires had been + delivered.
+
+Q150. Change into Passive Voice: The children had decorated the hall.
+A) The hall was decorated by the children.
+B) The hall had been decorated by the children.
+C) The hall has been decorated by the children.
+D) The hall was being decorated by the children.
+Answer: B) The hall had been decorated by the children.
+Explanation: The correct passive structure is had been + decorated.
+
+Q151. Change into Active Voice: The letter was written by Sita.
+A) Sita writes the letter.
+B) Sita has written the letter.
+C) Sita wrote the letter.
+D) Sita had written the letter.
+Answer: C) Sita wrote the letter.
+Explanation: Simple Past Passive Voice changes to subject + V2 in Active Voice.
+
+Q152. Change into Active Voice: The match was won by our team.
+A) Our team won the match.
+B) Our team wins the match.
+C) Our team has won the match.
+D) Our team had won the match.
+Answer: A) Our team won the match.
+Explanation: Was + won changes to the Simple Past active verb "won".
+
+Q153. Change into Active Voice: The room was being cleaned by Ravi.
+A) Ravi cleaned the room.
+B) Ravi is cleaning the room.
+C) Ravi had cleaned the room.
+D) Ravi was cleaning the room.
+Answer: D) Ravi was cleaning the room.
+Explanation: Past Continuous Passive Voice changes to was/were + verb-ing.
+
+Q154. Change into Active Voice: The books were being arranged by the librarian.
+A) The librarian arranged the books.
+B) The librarian was arranging the books.
+C) The librarian is arranging the books.
+D) The librarian had arranged the books.
+Answer: B) The librarian was arranging the books.
+Explanation: The singular active subject requires was + arranging.
+
+Q155. Change into Active Voice: The project had been completed by the students.
+A) The students completed the project.
+B) The students have completed the project.
+C) The students had completed the project.
+D) The students were completing the project.
+Answer: C) The students had completed the project.
+Explanation: Past Perfect Passive Voice changes to had + V3 in Active Voice.
+
+Q156. Change into Active Voice: The meal had been prepared by the cook.
+A) The cook had prepared the meal.
+B) The cook prepared the meal.
+C) The cook has prepared the meal.
+D) The cook was preparing the meal.
+Answer: A) The cook had prepared the meal.
+Explanation: Had been + V3 changes to had + V3.
+
+Q157. Change into Active Voice: The thief was caught by the policeman.
+A) The policeman catches the thief.
+B) The policeman has caught the thief.
+C) The policeman had caught the thief.
+D) The policeman caught the thief.
+Answer: D) The policeman caught the thief.
+Explanation: The Simple Past active form of "catch" is "caught".
+
+Q158. Which is the correct passive structure of the Simple Past Tense?
+A) Subject + is/am/are + V3
+B) Subject + was/were + V3
+C) Subject + had been + V3
+D) Subject + was/were + being + V3
+Answer: B) Subject + was/were + V3
+Explanation: Simple Past Passive Voice requires was/were followed by the past participle.
+
+Q159. Which is the correct passive structure of the Past Continuous Tense?
+A) Subject + was/were + V3
+B) Subject + had been + V3
+C) Subject + was/were + being + V3
+D) Subject + is/am/are + being + V3
+Answer: C) Subject + was/were + being + V3
+Explanation: The word "being" is used to preserve the continuous aspect in Passive Voice.
+
+Q160. Which is the correct passive structure of the Past Perfect Tense?
+A) Subject + had been + V3
+B) Subject + has been + V3
+C) Subject + was being + V3
+D) Subject + had + V3
+Answer: A) Subject + had been + V3
+Explanation: Past Perfect Passive Voice requires had been followed by the past participle.
+
+Q161. Change into Passive Voice: He will write a letter.
+A) A letter is written by him.
+B) A letter was written by him.
+C) A letter will have been written by him.
+D) A letter will be written by him.
+Answer: D) A letter will be written by him.
+Explanation: Simple Future Passive Voice uses will be + V3.
+
+Q162. Change into Passive Voice: She will sing a song.
+A) A song will have been sung by her.
+B) A song will be sung by her.
+C) A song is sung by her.
+D) A song was sung by her.
+Answer: B) A song will be sung by her.
+Explanation: The past participle of "sing" is "sung".
+
+Q163. Change into Passive Voice: They will complete the project.
+A) The project is completed by them.
+B) The project has been completed by them.
+C) The project will be completed by them.
+D) The project will have been completed by them.
+Answer: C) The project will be completed by them.
+Explanation: Simple Future Passive Voice requires will be + completed.
+
+Q164. Change into Passive Voice: The teacher will explain the lesson.
+A) The lesson will be explained by the teacher.
+B) The lesson is explained by the teacher.
+C) The lesson was explained by the teacher.
+D) The lesson will have been explained by the teacher.
+Answer: A) The lesson will be explained by the teacher.
+Explanation: The active object becomes the passive subject, followed by will be + V3.
+
+Q165. Change into Passive Voice: We will plant trees.
+A) Trees are planted by us.
+B) Trees were planted by us.
+C) Trees will have been planted by us.
+D) Trees will be planted by us.
+Answer: D) Trees will be planted by us.
+Explanation: Will be is used with both singular and plural subjects.
+
+Q166. Change into Passive Voice: My mother will prepare dinner.
+A) Dinner is prepared by my mother.
+B) Dinner will be prepared by my mother.
+C) Dinner was prepared by my mother.
+D) Dinner will have been prepared by my mother.
+Answer: B) Dinner will be prepared by my mother.
+Explanation: The Simple Future Passive structure is will be + prepared.
+
+Q167. Change into Passive Voice: The police will investigate the matter.
+A) The matter is investigated by the police.
+B) The matter has been investigated by the police.
+C) The matter will be investigated by the police.
+D) The matter will have been investigated by the police.
+Answer: C) The matter will be investigated by the police.
+Explanation: Simple Future Passive Voice uses will be + investigated.
+
+Q168. Change into Passive Voice: She will buy a new dress.
+A) A new dress will be bought by her.
+B) A new dress is bought by her.
+C) A new dress was bought by her.
+D) A new dress will have been bought by her.
+Answer: A) A new dress will be bought by her.
+Explanation: The past participle of "buy" is "bought".
+
+Q169. Change into Passive Voice: The workers will repair the road.
+A) The road is repaired by the workers.
+B) The road was repaired by the workers.
+C) The road will have been repaired by the workers.
+D) The road will be repaired by the workers.
+Answer: D) The road will be repaired by the workers.
+Explanation: Will be + repaired preserves the Simple Future Tense.
+
+Q170. Change into Passive Voice: I will send an email.
+A) An email is sent by me.
+B) An email will be sent by me.
+C) An email was sent by me.
+D) An email will have been sent by me.
+Answer: B) An email will be sent by me.
+Explanation: The past participle of "send" is "sent".
+
+Q171. Change into Passive Voice: The principal will distribute the prizes.
+A) The prizes are distributed by the principal.
+B) The prizes were distributed by the principal.
+C) The prizes will be distributed by the principal.
+D) The prizes will have been distributed by the principal.
+Answer: C) The prizes will be distributed by the principal.
+Explanation: The Simple Future Passive structure is will be + distributed.
+
+Q172. Change into Passive Voice: The farmer will harvest the crops.
+A) The crops will be harvested by the farmer.
+B) The crops are harvested by the farmer.
+C) The crops were harvested by the farmer.
+D) The crops will have been harvested by the farmer.
+Answer: A) The crops will be harvested by the farmer.
+Explanation: The plural subject takes will be + harvested.
+
+Q173. Change into Passive Voice: He will open the shop tomorrow.
+A) The shop is opened by him tomorrow.
+B) The shop was opened by him tomorrow.
+C) The shop will have been opened by him tomorrow.
+D) The shop will be opened by him tomorrow.
+Answer: D) The shop will be opened by him tomorrow.
+Explanation: Simple Future Passive Voice requires will be + opened.
+
+Q174. Change into Passive Voice: They will organise a cultural programme.
+A) A cultural programme is organised by them.
+B) A cultural programme will be organised by them.
+C) A cultural programme was organised by them.
+D) A cultural programme will have been organised by them.
+Answer: B) A cultural programme will be organised by them.
+Explanation: The object becomes the subject, followed by will be + organised.
+
+Q175. Change into Passive Voice: The doctor will examine the patients.
+A) The patients are examined by the doctor.
+B) The patients were examined by the doctor.
+C) The patients will be examined by the doctor.
+D) The patients will have been examined by the doctor.
+Answer: C) The patients will be examined by the doctor.
+Explanation: Simple Future Passive Voice uses will be + examined.
+
+Q176. Change into Passive Voice: She will decorate the room.
+A) The room will be decorated by her.
+B) The room is decorated by her.
+C) The room was decorated by her.
+D) The room will have been decorated by her.
+Answer: A) The room will be decorated by her.
+Explanation: Will be + decorated is the correct Simple Future Passive form.
+
+Q177. Change into Passive Voice: The company will launch a new product.
+A) A new product is launched by the company.
+B) A new product was launched by the company.
+C) A new product will have been launched by the company.
+D) A new product will be launched by the company.
+Answer: D) A new product will be launched by the company.
+Explanation: Simple Future Passive Voice requires will be + launched.
+
+Q178. Change into Passive Voice: The students will answer the questions.
+A) The questions are answered by the students.
+B) The questions will be answered by the students.
+C) The questions were answered by the students.
+D) The questions will have been answered by the students.
+Answer: B) The questions will be answered by the students.
+Explanation: The plural subject requires will be + answered.
+
+Q179. Change into Passive Voice: My father will pay the bill.
+A) The bill is paid by my father.
+B) The bill was paid by my father.
+C) The bill will be paid by my father.
+D) The bill will have been paid by my father.
+Answer: C) The bill will be paid by my father.
+Explanation: The past participle of "pay" is "paid".
+
+Q180. Change into Passive Voice: The government will build a new hospital.
+A) A new hospital will be built by the government.
+B) A new hospital is built by the government.
+C) A new hospital was built by the government.
+D) A new hospital will have been built by the government.
+Answer: A) A new hospital will be built by the government.
+Explanation: The past participle of "build" is "built".
+
+Q181. Change into Passive Voice: He will help the poor.
+A) The poor are helped by him.
+B) The poor were helped by him.
+C) The poor will have been helped by him.
+D) The poor will be helped by him.
+Answer: D) The poor will be helped by him.
+Explanation: Simple Future Passive Voice requires will be + helped.
+
+Q182. Change into Passive Voice: The librarian will issue the books.
+A) The books are issued by the librarian.
+B) The books will be issued by the librarian.
+C) The books were issued by the librarian.
+D) The books will have been issued by the librarian.
+Answer: B) The books will be issued by the librarian.
+Explanation: The Simple Future Passive structure is will be + issued.
+
+Q183. Change into Passive Voice: She will wash the clothes.
+A) The clothes are washed by her.
+B) The clothes were washed by her.
+C) The clothes will be washed by her.
+D) The clothes will have been washed by her.
+Answer: C) The clothes will be washed by her.
+Explanation: The active object becomes the passive subject, followed by will be + V3.
+
+Q184. Change into Passive Voice: They will invite the guests.
+A) The guests will be invited by them.
+B) The guests are invited by them.
+C) The guests were invited by them.
+D) The guests will have been invited by them.
+Answer: A) The guests will be invited by them.
+Explanation: Will be + invited preserves the Simple Future Tense.
+
+Q185. Change into Passive Voice: The mechanic will fix the machine.
+A) The machine is fixed by the mechanic.
+B) The machine was fixed by the mechanic.
+C) The machine will have been fixed by the mechanic.
+D) The machine will be fixed by the mechanic.
+Answer: D) The machine will be fixed by the mechanic.
+Explanation: Simple Future Passive Voice uses will be + fixed.
+
+Q186. Change into Passive Voice: The committee will select the candidates.
+A) The candidates are selected by the committee.
+B) The candidates will be selected by the committee.
+C) The candidates were selected by the committee.
+D) The candidates will have been selected by the committee.
+Answer: B) The candidates will be selected by the committee.
+Explanation: The plural subject takes will be + selected.
+
+Q187. Change into Passive Voice: He will solve the problem.
+A) The problem is solved by him.
+B) The problem was solved by him.
+C) The problem will be solved by him.
+D) The problem will have been solved by him.
+Answer: C) The problem will be solved by him.
+Explanation: The correct Simple Future Passive structure is will be + solved.
+
+Q188. Change into Passive Voice: The postman will deliver the parcel.
+A) The parcel will be delivered by the postman.
+B) The parcel is delivered by the postman.
+C) The parcel was delivered by the postman.
+D) The parcel will have been delivered by the postman.
+Answer: A) The parcel will be delivered by the postman.
+Explanation: Simple Future Passive Voice requires will be + delivered.
+
+Q189. Change into Passive Voice: The gardener will water the plants.
+A) The plants are watered by the gardener.
+B) The plants were watered by the gardener.
+C) The plants will have been watered by the gardener.
+D) The plants will be watered by the gardener.
+Answer: D) The plants will be watered by the gardener.
+Explanation: Will be + watered is the correct passive form.
+
+Q190. Change into Passive Voice: The school will announce the results.
+A) The results are announced by the school.
+B) The results will be announced by the school.
+C) The results were announced by the school.
+D) The results will have been announced by the school.
+Answer: B) The results will be announced by the school.
+Explanation: Simple Future Passive Voice uses will be + announced.
+
+Q191. Change into Passive Voice: He will have completed the work by Monday.
+A) The work will be completed by him by Monday.
+B) The work has been completed by him by Monday.
+C) The work will have been completed by him by Monday.
+D) The work had been completed by him by Monday.
+Answer: C) The work will have been completed by him by Monday.
+Explanation: Future Perfect Passive Voice uses will have been + V3.
+
+Q192. Change into Passive Voice: She will have written the report by tomorrow.
+A) The report will have been written by her by tomorrow.
+B) The report will be written by her by tomorrow.
+C) The report has been written by her by tomorrow.
+D) The report had been written by her by tomorrow.
+Answer: A) The report will have been written by her by tomorrow.
+Explanation: Will have been + written preserves the Future Perfect Tense.
+
+Q193. Change into Passive Voice: They will have finished the project by next week.
+A) The project will be finished by them by next week.
+B) The project has been finished by them by next week.
+C) The project had been finished by them by next week.
+D) The project will have been finished by them by next week.
+Answer: D) The project will have been finished by them by next week.
+Explanation: Future Perfect Passive Voice requires will have been + finished.
+
+Q194. Change into Passive Voice: The workers will have constructed the bridge by December.
+A) The bridge will be constructed by the workers by December.
+B) The bridge will have been constructed by the workers by December.
+C) The bridge has been constructed by the workers by December.
+D) The bridge had been constructed by the workers by December.
+Answer: B) The bridge will have been constructed by the workers by December.
+Explanation: The Future Perfect Passive structure is will have been + constructed.
+
+Q195. Change into Passive Voice: The students will have submitted their assignments by Friday.
+A) Their assignments will be submitted by the students by Friday.
+B) Their assignments have been submitted by the students by Friday.
+C) Their assignments will have been submitted by the students by Friday.
+D) Their assignments had been submitted by the students by Friday.
+Answer: C) Their assignments will have been submitted by the students by Friday.
+Explanation: Will have been is used with both singular and plural subjects.
+
+Q196. Change into Passive Voice: My mother will have prepared lunch by noon.
+A) Lunch will have been prepared by my mother by noon.
+B) Lunch will be prepared by my mother by noon.
+C) Lunch has been prepared by my mother by noon.
+D) Lunch had been prepared by my mother by noon.
+Answer: A) Lunch will have been prepared by my mother by noon.
+Explanation: Future Perfect Passive Voice requires will have been + prepared.
+
+Q197. Change into Passive Voice: The teacher will have checked the notebooks by evening.
+A) The notebooks will be checked by the teacher by evening.
+B) The notebooks have been checked by the teacher by evening.
+C) The notebooks had been checked by the teacher by evening.
+D) The notebooks will have been checked by the teacher by evening.
+Answer: D) The notebooks will have been checked by the teacher by evening.
+Explanation: Will have been + checked preserves the Future Perfect Tense.
+
+Q198. Change into Passive Voice: The farmer will have harvested the crops by next month.
+A) The crops will be harvested by the farmer by next month.
+B) The crops will have been harvested by the farmer by next month.
+C) The crops have been harvested by the farmer by next month.
+D) The crops had been harvested by the farmer by next month.
+Answer: B) The crops will have been harvested by the farmer by next month.
+Explanation: The Future Perfect Passive structure is will have been + harvested.
+
+Q199. Change into Passive Voice: The company will have delivered the goods by Saturday.
+A) The goods will be delivered by the company by Saturday.
+B) The goods have been delivered by the company by Saturday.
+C) The goods will have been delivered by the company by Saturday.
+D) The goods had been delivered by the company by Saturday.
+Answer: C) The goods will have been delivered by the company by Saturday.
+Explanation: Future Perfect Passive Voice uses will have been + delivered.
+
+Q200. Change into Passive Voice: She will have cleaned the house before the guests arrive.
+A) The house will have been cleaned by her before the guests arrive.
+B) The house will be cleaned by her before the guests arrive.
+C) The house has been cleaned by her before the guests arrive.
+D) The house had been cleaned by her before the guests arrive.
+Answer: A) The house will have been cleaned by her before the guests arrive.
+Explanation: Will have been + cleaned preserves the Future Perfect Tense and the original time clause.
