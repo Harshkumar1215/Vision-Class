@@ -1620,4 +1620,966 @@ Answer: D) Probablity
 Explanation: The correct spelling is "Probability", containing the ending bility.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 16: Spelling Correction
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 2: IDENTIFY THE INCORRECT SPELLING
+(REMAINING 50 MCQs)
+
+Q201. Identify the incorrectly spelt word.
+A) Confidence
+B) Inteligence
+C) Courage
+D) Wisdom
+Answer: B) Inteligence
+Explanation: The correct spelling is "Intelligence", with double l.
+
+Q202. Identify the incorrectly spelt word.
+A) Honesty
+B) Loyalty
+C) Kindness
+D) Generocity
+Answer: D) Generocity
+Explanation: The correct spelling is "Generosity", ending in sity.
+
+Q203. Identify the incorrectly spelt word.
+A) Symphathy
+B) Empathy
+C) Respect
+D) Affection
+Answer: A) Symphathy
+Explanation: The correct spelling is "Sympathy", without an h after p.
+
+Q204. Identify the incorrectly spelt word.
+A) Beautiful
+B) Attractive
+C) Magnificient
+D) Wonderful
+Answer: C) Magnificient
+Explanation: The correct spelling is "Magnificent", ending in ficent.
+
+Q205. Identify the incorrectly spelt word.
+A) Comfortable
+B) Conveniant
+C) Suitable
+D) Reliable
+Answer: B) Conveniant
+Explanation: The correct spelling is "Convenient", ending in nient.
+
+Q206. Identify the incorrectly spelt word.
+A) Neccessary
+B) Important
+C) Essential
+D) Valuable
+Answer: A) Neccessary
+Explanation: The correct spelling is "Necessary", with one c and double s.
+
+Q207. Identify the incorrectly spelt word.
+A) Excellent
+B) Perfect
+C) Outstanding
+D) Remarkabel
+Answer: D) Remarkabel
+Explanation: The correct spelling is "Remarkable", ending in able.
+
+Q208. Identify the incorrectly spelt word.
+A) Dangerous
+B) Harmful
+C) Poisonus
+D) Risky
+Answer: C) Poisonus
+Explanation: The correct spelling is "Poisonous", ending in ous.
+
+Q209. Identify the incorrectly spelt word.
+A) Healthy
+B) Energitic
+C) Active
+D) Strong
+Answer: B) Energitic
+Explanation: The correct spelling is "Energetic".
+
+Q210. Identify the incorrectly spelt word.
+A) Curious
+B) Serious
+C) Famous
+D) Mysterous
+Answer: D) Mysterous
+Explanation: The correct spelling is "Mysterious", ending in ious.
+
+Q211. Identify the incorrectly spelt word.
+A) Sucessful
+B) Powerful
+C) Peaceful
+D) Helpful
+Answer: A) Sucessful
+Explanation: The correct spelling is "Successful", with double c and double s.
+
+Q212. Identify the incorrectly spelt word.
+A) Wonderful
+B) Cheerful
+C) Beautifull
+D) Colourful
+Answer: C) Beautifull
+Explanation: The correct spelling is "Beautiful", with one l at the end.
+
+Q213. Identify the incorrectly spelt word.
+A) Carefully
+B) Honestly
+C) Politely
+D) Sincerly
+Answer: D) Sincerly
+Explanation: The correct spelling is "Sincerely", formed from sincere + ly.
+
+Q214. Identify the incorrectly spelt word.
+A) Immediately
+B) Sudenly
+C) Gradually
+D) Finally
+Answer: B) Sudenly
+Explanation: The correct spelling is "Suddenly", with double d.
+
+Q215. Identify the incorrectly spelt word.
+A) Probabely
+B) Certainly
+C) Definitely
+D) Possibly
+Answer: A) Probabely
+Explanation: The correct spelling is "Probably", ending in ably.
+
+Q216. Identify the incorrectly spelt word.
+A) Accept
+B) Receive
+C) Acknowlege
+D) Collect
+Answer: C) Acknowlege
+Explanation: The correct spelling is "Acknowledge", containing dge.
+
+Q217. Identify the incorrectly spelt word.
+A) Explain
+B) Describbe
+C) Discuss
+D) Express
+Answer: B) Describbe
+Explanation: The correct spelling is "Describe", with one b.
+
+Q218. Identify the incorrectly spelt word.
+A) Remember
+B) Understand
+C) Recognise
+D) Reallise
+Answer: D) Reallise
+Explanation: The correct British English spelling is "Realise", with one l.
+
+Q219. Identify the incorrectly spelt word.
+A) Recomend
+B) Suggest
+C) Advise
+D) Encourage
+Answer: A) Recomend
+Explanation: The correct spelling is "Recommend", with double m.
+
+Q220. Identify the incorrectly spelt word.
+A) Develop
+B) Improve
+C) Acheive
+D) Progress
+Answer: C) Acheive
+Explanation: The correct spelling is "Achieve", with ie after h.
+
+Q221. Identify the incorrectly spelt word.
+A) Create
+B) Invent
+C) Discover
+D) Establissh
+Answer: D) Establissh
+Explanation: The correct spelling is "Establish", with one s before h.
+
+Q222. Identify the incorrectly spelt word.
+A) Prepare
+B) Organisse
+C) Arrange
+D) Manage
+Answer: B) Organisse
+Explanation: The correct British English spelling is "Organise", with one s.
+
+Q223. Identify the incorrectly spelt word.
+A) Complette
+B) Finish
+C) Continue
+D) Begin
+Answer: A) Complette
+Explanation: The correct spelling is "Complete", with one t.
+
+Q224. Identify the incorrectly spelt word.
+A) Protect
+B) Prevent
+C) Presarve
+D) Defend
+Answer: C) Presarve
+Explanation: The correct spelling is "Preserve".
+
+Q225. Identify the incorrectly spelt word.
+A) Movement
+B) Improvment
+C) Development
+D) Achievement
+Answer: B) Improvment
+Explanation: The correct spelling is "Improvement", retaining the final e of "improve".
+
+Q226. Identify the incorrectly spelt word.
+A) Agreement
+B) Employment
+C) Treatment
+D) Managment
+Answer: D) Managment
+Explanation: The correct spelling is "Management", retaining the e in "manage".
+
+Q227. Identify the incorrectly spelt word.
+A) Governence
+B) Administration
+C) Leadership
+D) Authority
+Answer: A) Governence
+Explanation: The correct spelling is "Governance", ending in ance.
+
+Q228. Identify the incorrectly spelt word.
+A) Application
+B) Information
+C) Declarasion
+D) Notification
+Answer: C) Declarasion
+Explanation: The correct spelling is "Declaration", ending in tion.
+
+Q229. Identify the incorrectly spelt word.
+A) Population
+B) Pollution
+C) Environment
+D) Conservasion
+Answer: D) Conservasion
+Explanation: The correct spelling is "Conservation", ending in tion.
+
+Q230. Identify the incorrectly spelt word.
+A) Electricity
+B) Magnectism
+C) Energy
+D) Gravity
+Answer: B) Magnectism
+Explanation: The correct spelling is "Magnetism", without c after e.
+
+Q231. Identify the incorrectly spelt word.
+A) Molecullar
+B) Chemical
+C) Physical
+D) Biological
+Answer: A) Molecullar
+Explanation: The correct spelling is "Molecular", with one l after u.
+
+Q232. Identify the incorrectly spelt word.
+A) Oxygen
+B) Hydrogen
+C) Nitrogenn
+D) Carbon
+Answer: C) Nitrogenn
+Explanation: The correct spelling is "Nitrogen", with one n at the end.
+
+Q233. Identify the incorrectly spelt word.
+A) Universe
+B) Atmosphare
+C) Planet
+D) Satellite
+Answer: B) Atmosphare
+Explanation: The correct spelling is "Atmosphere", ending in sphere.
+
+Q234. Identify the incorrectly spelt word.
+A) Ocean
+B) Island
+C) Continent
+D) Penninsula
+Answer: D) Penninsula
+Explanation: The correct spelling is "Peninsula", with one n after pe.
+
+Q235. Identify the incorrectly spelt word.
+A) Earthquacke
+B) Cyclone
+C) Flood
+D) Drought
+Answer: A) Earthquacke
+Explanation: The correct spelling is "Earthquake".
+
+Q236. Identify the incorrectly spelt word.
+A) Agriculture
+B) Irrigation
+C) Fertilliser
+D) Cultivation
+Answer: C) Fertilliser
+Explanation: The correct British English spelling is "Fertiliser", with one l.
+
+Q237. Identify the incorrectly spelt word.
+A) Industry
+B) Factory
+C) Machinery
+D) Manufactoring
+Answer: D) Manufactoring
+Explanation: The correct spelling is "Manufacturing".
+
+Q238. Identify the incorrectly spelt word.
+A) Business
+B) Commerse
+C) Trade
+D) Finance
+Answer: B) Commerse
+Explanation: The correct spelling is "Commerce", ending in merce.
+
+Q239. Identify the incorrectly spelt word.
+A) Investmant
+B) Income
+C) Profit
+D) Savings
+Answer: A) Investmant
+Explanation: The correct spelling is "Investment", ending in ment.
+
+Q240. Identify the incorrectly spelt word.
+A) Customer
+B) Consumer
+C) Purchasser
+D) Seller
+Answer: C) Purchasser
+Explanation: The correct spelling is "Purchaser", with one s.
+
+Q241. Identify the incorrectly spelt word.
+A) Lawyer
+B) Judgement
+C) Witness
+D) Evidance
+Answer: D) Evidance
+Explanation: The correct spelling is "Evidence", ending in ence.
+
+Q242. Identify the incorrectly spelt word.
+A) Police
+B) Crimminal
+C) Court
+D) Prison
+Answer: B) Crimminal
+Explanation: The correct spelling is "Criminal", with one m.
+
+Q243. Identify the incorrectly spelt word.
+A) Architecht
+B) Engineer
+C) Designer
+D) Carpenter
+Answer: A) Architecht
+Explanation: The correct spelling is "Architect", ending in tect.
+
+Q244. Identify the incorrectly spelt word.
+A) Physician
+B) Surgeon
+C) Pharmacisst
+D) Dentist
+Answer: C) Pharmacisst
+Explanation: The correct spelling is "Pharmacist", with one s.
+
+Q245. Identify the incorrectly spelt word.
+A) Medicine
+B) Prescripsion
+C) Treatment
+D) Diagnosis
+Answer: B) Prescripsion
+Explanation: The correct spelling is "Prescription", ending in ption.
+
+Q246. Identify the incorrectly spelt word.
+A) Exercise
+B) Nutrition
+C) Hygiene
+D) Immunnity
+Answer: D) Immunnity
+Explanation: The correct spelling is "Immunity", with double m and one n.
+
+Q247. Identify the incorrectly spelt word.
+A) Vacination
+B) Prevention
+C) Protection
+D) Recovery
+Answer: A) Vacination
+Explanation: The correct spelling is "Vaccination", with double c.
+
+Q248. Identify the incorrectly spelt word.
+A) Poetry
+B) Drama
+C) Novellist
+D) Fiction
+Answer: C) Novellist
+Explanation: The correct spelling is "Novelist", with one l.
+
+Q249. Identify the incorrectly spelt word.
+A) Author
+B) Poet
+C) Writer
+D) Editorr
+Answer: D) Editorr
+Explanation: The correct spelling is "Editor", with one r at the end.
+
+Q250. Identify the incorrectly spelt word.
+A) Newspaper
+B) Magzine
+C) Journal
+D) Article
+Answer: B) Magzine
+Explanation: The correct spelling is "Magazine", with a between g and z.
+
+
+TOPIC 3: MISSING LETTERS (50 MCQs)
+
+Q251. Choose the missing letter to complete the word meaning a person who teaches.
+
+TE_CHER
+
+A) A
+B) E
+C) I
+D) O
+Answer: A) A
+Explanation: Adding a completes the word "Teacher".
+
+Q252. Choose the missing letter to complete the word meaning a person receiving education.
+
+ST_DENT
+
+A) A
+B) E
+C) U
+D) O
+Answer: C) U
+Explanation: Adding u completes the word "Student".
+
+Q253. Choose the missing letter to complete the word meaning a place for learning.
+
+SCH_OL
+
+A) A
+B) O
+C) E
+D) U
+Answer: B) O
+Explanation: "School" contains double o.
+
+Q254. Choose the missing letter to complete the word meaning a place where books are kept.
+
+LIB_ARY
+
+A) L
+B) N
+C) T
+D) R
+Answer: D) R
+Explanation: Adding r completes the word "Library".
+
+Q255. Choose the missing letter to complete the word meaning the process of learning.
+
+ED_CATION
+
+A) U
+B) A
+C) I
+D) E
+Answer: A) U
+Explanation: The correct spelling is "Education".
+
+Q256. Choose the missing letter to complete the word meaning a formal test.
+
+EXAM_NATION
+
+A) A
+B) E
+C) I
+D) O
+Answer: C) I
+Explanation: Adding i completes the word "Examination".
+
+Q257. Choose the missing letter to complete the word meaning information and understanding.
+
+KNOW_EDGE
+
+A) R
+B) N
+C) T
+D) L
+Answer: D) L
+Explanation: The correct spelling is "Knowledge".
+
+Q258. Choose the missing letter to complete the word meaning a system of communication.
+
+LANG_AGE
+
+A) A
+B) U
+C) E
+D) O
+Answer: B) U
+Explanation: Adding u completes the word "Language".
+
+Q259. Choose the missing letter to complete the word meaning the study of past events.
+
+H_STORY
+
+A) I
+B) E
+C) A
+D) U
+Answer: A) I
+Explanation: The correct spelling is "History".
+
+Q260. Choose the missing letter to complete the word meaning the systematic study of the natural world.
+
+SC_ENCE
+
+A) A
+B) O
+C) I
+D) U
+Answer: C) I
+Explanation: Adding i completes the word "Science".
+
+Q261. Choose the missing letter to complete the word meaning the study of numbers and quantities.
+
+MATH_MATICS
+
+A) A
+B) E
+C) I
+D) O
+Answer: B) E
+Explanation: The correct spelling is "Mathematics".
+
+Q262. Choose the missing letter to complete the word meaning written artistic works.
+
+LITER_TURE
+
+A) O
+B) I
+C) E
+D) A
+Answer: D) A
+Explanation: Adding a completes the word "Literature".
+
+Q263. Choose the missing letter to complete the word meaning a book containing word meanings.
+
+DICT_ONARY
+
+A) I
+B) E
+C) A
+D) U
+Answer: A) I
+Explanation: The correct spelling is "Dictionary".
+
+Q264. Choose the missing letter to complete the word meaning the rules of a language.
+
+GRAM_AR
+
+A) N
+B) L
+C) M
+D) R
+Answer: C) M
+Explanation: "Grammar" contains double m.
+
+Q265. Choose the missing letter to complete the word meaning the way a word is spoken.
+
+PRON_NCIATION
+
+A) A
+B) E
+C) O
+D) U
+Answer: D) U
+Explanation: Adding u completes the word "Pronunciation".
+
+Q266. Choose the missing letter to complete the word meaning very attractive.
+
+BEA_TIFUL
+
+A) O
+B) U
+C) E
+D) I
+Answer: B) U
+Explanation: The correct spelling is "Beautiful".
+
+Q267. Choose the missing letter to complete the word meaning a feeling of joy.
+
+HAP_INESS
+
+A) P
+B) N
+C) T
+D) L
+Answer: A) P
+Explanation: "Happiness" contains double p.
+
+Q268. Choose the missing letter to complete the word meaning the quality of being truthful.
+
+HON_STY
+
+A) A
+B) I
+C) E
+D) O
+Answer: C) E
+Explanation: Adding e completes the word "Honesty".
+
+Q269. Choose the missing letter to complete the word meaning the ability to face fear.
+
+CO_RAGE
+
+A) A
+B) U
+C) I
+D) E
+Answer: B) U
+Explanation: The correct spelling is "Courage".
+
+Q270. Choose the missing letter to complete the word meaning the ability to wait calmly.
+
+PATI_NCE
+
+A) A
+B) O
+C) U
+D) E
+Answer: D) E
+Explanation: Adding e completes the word "Patience".
+
+Q271. Choose the missing letter to complete the word meaning belief in one's abilities.
+
+CONF_DENCE
+
+A) I
+B) A
+C) E
+D) O
+Answer: A) I
+Explanation: The correct spelling is "Confidence".
+
+Q272. Choose the missing letter to complete the word meaning the achievement of a desired result.
+
+SUC_ESS
+
+A) S
+B) T
+C) C
+D) P
+Answer: C) C
+Explanation: "Success" contains double c and double s.
+
+Q273. Choose the missing letter to complete the word meaning something accomplished through effort.
+
+ACH_EVEMENT
+
+A) A
+B) O
+C) U
+D) I
+Answer: D) I
+Explanation: Adding i completes the word "Achievement".
+
+Q274. Choose the missing letter to complete the word meaning a favourable chance.
+
+OP_ORTUNITY
+
+A) T
+B) P
+C) R
+D) L
+Answer: B) P
+Explanation: "Opportunity" contains double p.
+
+Q275. Choose the missing letter to complete the word meaning absolutely needed.
+
+NECES_ARY
+
+A) S
+B) C
+C) T
+D) R
+Answer: A) S
+Explanation: "Necessary" contains one c and double s.
+
+Q276. Choose the missing letter to complete the word meaning not easy.
+
+DIF_ICULT
+
+A) C
+B) T
+C) F
+D) L
+Answer: C) F
+Explanation: "Difficult" contains double f.
+
+Q277. Choose the missing letter to complete the word meaning extremely good.
+
+EXCEL_ENT
+
+A) R
+B) L
+C) N
+D) T
+Answer: B) L
+Explanation: "Excellent" contains double l.
+
+Q278. Choose the missing letter to complete the word meaning able to learn and understand quickly.
+
+INTEL_IGENT
+
+A) R
+B) T
+C) N
+D) L
+Answer: D) L
+Explanation: "Intelligent" contains double l.
+
+Q279. Choose the missing letter to complete the word meaning free from outside control.
+
+INDEP_NDENT
+
+A) E
+B) A
+C) I
+D) U
+Answer: A) E
+Explanation: The correct spelling is "Independent".
+
+Q280. Choose the missing letter to complete the word meaning accountable for something.
+
+RESP_NSIBLE
+
+A) A
+B) E
+C) O
+D) I
+Answer: C) O
+Explanation: Adding o completes the word "Responsible".
+
+Q281. Choose the missing letter to complete the word meaning the surroundings in which we live.
+
+ENVIRON_ENT
+
+A) N
+B) T
+C) R
+D) M
+Answer: D) M
+Explanation: The correct spelling is "Environment".
+
+Q282. Choose the missing letter to complete the word meaning contamination of the environment.
+
+POL_UTION
+
+A) R
+B) L
+C) T
+D) N
+Answer: B) L
+Explanation: "Pollution" contains double l.
+
+Q283. Choose the missing letter to complete the word meaning the degree of heat or cold.
+
+TEMP_RATURE
+
+A) E
+B) A
+C) I
+D) O
+Answer: A) E
+Explanation: Adding e completes the word "Temperature".
+
+Q284. Choose the missing letter to complete the word meaning the condition of the atmosphere.
+
+WEA_HER
+
+A) D
+B) S
+C) T
+D) C
+Answer: C) T
+Explanation: The correct spelling is "Weather".
+
+Q285. Choose the missing letter to complete the word meaning a large natural elevation of land.
+
+MOUN_AIN
+
+A) D
+B) T
+C) L
+D) R
+Answer: B) T
+Explanation: Adding t completes the word "Mountain".
+
+Q286. Choose the missing letter to complete the word meaning land surrounded by water.
+
+IS_AND
+
+A) T
+B) R
+C) N
+D) L
+Answer: D) L
+Explanation: "Island" contains a silent s and the letter l after it.
+
+Q287. Choose the missing letter to complete the word meaning a very large body of salt water.
+
+O_EAN
+
+A) C
+B) S
+C) T
+D) K
+Answer: A) C
+Explanation: Adding c completes the word "Ocean".
+
+Q288. Choose the missing letter to complete the word meaning a large area covered with trees.
+
+FOR_ST
+
+A) A
+B) I
+C) E
+D) U
+Answer: C) E
+Explanation: The correct spelling is "Forest".
+
+Q289. Choose the missing letter to complete the word meaning a small rural settlement.
+
+VIL_AGE
+
+A) R
+B) N
+C) T
+D) L
+Answer: D) L
+Explanation: "Village" contains double l.
+
+Q290. Choose the missing letter to complete the word meaning a person who lives in a country and has its citizenship.
+
+CIT_ZEN
+
+A) A
+B) I
+C) E
+D) O
+Answer: B) I
+Explanation: The correct spelling is "Citizen".
+
+Q291. Choose the missing letter to complete the word meaning the body that governs a country.
+
+GOVER_MENT
+
+A) N
+B) R
+C) T
+D) L
+Answer: A) N
+Explanation: "Government" contains n before ment.
+
+Q292. Choose the missing letter to complete the word meaning a system of government by the people.
+
+DEM_CRACY
+
+A) A
+B) E
+C) O
+D) I
+Answer: C) O
+Explanation: Adding o completes the word "Democracy".
+
+Q293. Choose the missing letter to complete the word meaning the state of being free.
+
+FRE_DOM
+
+A) A
+B) E
+C) I
+D) U
+Answer: B) E
+Explanation: "Freedom" contains double e.
+
+Q294. Choose the missing letter to complete the word meaning fair treatment.
+
+J_STICE
+
+A) A
+B) E
+C) O
+D) U
+Answer: D) U
+Explanation: Adding u completes the word "Justice".
+
+Q295. Choose the missing letter to complete the word meaning a substance used to treat illness.
+
+MED_CINE
+
+A) I
+B) A
+C) E
+D) U
+Answer: A) I
+Explanation: The correct spelling is "Medicine".
+
+Q296. Choose the missing letter to complete the word meaning a place where sick people receive treatment.
+
+HOSP_TAL
+
+A) A
+B) E
+C) I
+D) O
+Answer: C) I
+Explanation: Adding i completes the word "Hospital".
+
+Q297. Choose the missing letter to complete the word meaning the condition of being physically or mentally well.
+
+HE_LTH
+
+A) E
+B) O
+C) I
+D) A
+Answer: D) A
+Explanation: The correct spelling is "Health", containing ea.
+
+Q298. Choose the missing letter to complete the word meaning physical activity that improves fitness.
+
+EX_RC ISE
+
+A) A
+B) E
+C) O
+D) U
+Answer: B) E
+Explanation: Ignoring the display space, adding e completes the word "Exercise".
+
+Q299. Choose the missing letter to complete the word meaning the process of sharing information.
+
+COM_UNICATION
+
+A) M
+B) N
+C) T
+D) L
+Answer: A) M
+Explanation: "Communication" contains double m.
+
+Q300. Choose the missing letter to complete the word meaning a system for moving people or goods.
+
+TRANS_ORT
+
+A) B
+B) T
+C) P
+D) F
+Answer: C) P
+Explanation: Adding p completes the word "Transport".
+
+
  
