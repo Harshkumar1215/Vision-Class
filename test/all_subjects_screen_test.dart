@@ -30,7 +30,9 @@ void main() {
     await tester.scrollUntilVisible(subject, 250);
     await tester.tap(subject);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('शुचिपर्यावरणम्'));
+    final chapter = find.text('भूकम्पविभीषिका');
+    await tester.scrollUntilVisible(chapter, 250);
+    await tester.tap(chapter);
     await tester.pumpAndSettle();
 
     final sets = tester.widget<PracticeSetsGUI>(find.byType(PracticeSetsGUI));
@@ -39,7 +41,7 @@ void main() {
     await tester.pumpAndSettle();
     final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
     expect(quiz.questions, hasLength(20));
-    expect(find.text('कविता का केंद्रीय विषय क्या है?'), findsOneWidget);
+    expect(find.text('पाठस्य प्रमुखः विषयः कः?'), findsOneWidget);
   });
 
   testWidgets('English subject opens literature chapters', (tester) async {
