@@ -6,6 +6,13 @@ import '../data/class_10/disaster_management/chapter_03.dart' as disaster03;
 import '../data/class_10/disaster_management/chapter_04.dart' as disaster04;
 import '../data/class_10/disaster_management/chapter_05.dart' as disaster05;
 import '../data/class_10/disaster_management/chapter_06.dart' as disaster06;
+import '../data/class_10/economics/chapter_01.dart' as economics01;
+import '../data/class_10/economics/chapter_02.dart' as economics02;
+import '../data/class_10/economics/chapter_03.dart' as economics03;
+import '../data/class_10/economics/chapter_04.dart' as economics04;
+import '../data/class_10/economics/chapter_05.dart' as economics05;
+import '../data/class_10/economics/chapter_06.dart' as economics06;
+import '../data/class_10/economics/chapter_07.dart' as economics07;
 import '../data/class_10/geography/chapter_01.dart' as geography01;
 import '../data/class_10/geography/chapter_02.dart' as geography02;
 import '../data/class_10/geography/chapter_03.dart' as geography03;
@@ -47,6 +54,16 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     disaster06.chapter06Questions,
   ];
 
+  static const _economicsQuestions = [
+    economics01.chapter01Questions,
+    economics02.chapter02Questions,
+    economics03.chapter03Questions,
+    economics04.chapter04Questions,
+    economics05.chapter05Questions,
+    economics06.chapter06Questions,
+    economics07.chapter07Questions,
+  ];
+
   List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
     'इतिहास' => [
       for (final question in HistoryQuestionService.getQuestionsForChapter(
@@ -73,6 +90,16 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     ],
     'आपदा प्रबंधन' => [
       for (final question in _disasterQuestions[index])
+        MCQQuestion(
+          id: question.id,
+          question: question.question,
+          options: question.options,
+          correctIndex: question.correctIndex,
+          explanation: question.explanation,
+        ),
+    ],
+    'अर्थशास्त्र' => [
+      for (final question in _economicsQuestions[index])
         MCQQuestion(
           id: question.id,
           question: question.question,
