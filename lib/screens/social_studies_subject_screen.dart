@@ -34,7 +34,10 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
 
   List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
     'इतिहास' => [
-      for (final question in HistoryQuestionService.getQuestionsForChapter(10, index + 1))
+      for (final question in HistoryQuestionService.getQuestionsForChapter(
+        10,
+        index + 1,
+      ))
         MCQQuestion(
           id: question.id,
           question: question.question,

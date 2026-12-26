@@ -70,4 +70,3 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
     );
   }
 }
-
