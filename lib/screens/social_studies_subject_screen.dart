@@ -1,10 +1,17 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/class_10/geography/chapter_01.dart' as geography01;
+import '../data/class_10/geography/chapter_02.dart' as geography02;
+import '../data/class_10/geography/chapter_03.dart' as geography03;
+import '../data/class_10/geography/chapter_04.dart' as geography04;
+import '../data/class_10/geography/chapter_05.dart' as geography05;
+import '../data/class_10/geography/chapter_06.dart' as geography06;
 import '../services/history_question_service.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
 import 'history_chapter_list_screen.dart';
+import 'practice/mcq_practice_page.dart';
 
 class SocialStudiesSubjectScreen extends StatelessWidget {
   const SocialStudiesSubjectScreen({
@@ -15,6 +22,39 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
 
   final String title;
   final String hindiTitle;
+
+  static const _geographyQuestions = [
+    geography01.chapter01Questions,
+    geography02.chapter02Questions,
+    geography03.chapter03Questions,
+    geography04.chapter04Questions,
+    geography05.chapter05Questions,
+    geography06.chapter06Questions,
+  ];
+
+  List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
+    'इतिहास' => [
+      for (final question in HistoryQuestionService.getQuestionsForChapter(10, index + 1))
+        MCQQuestion(
+          id: question.id,
+          question: question.question,
+          options: question.options,
+          correctIndex: question.correctIndex,
+          explanation: question.explanation,
+        ),
+    ],
+    'भूगोल' => [
+      for (final question in _geographyQuestions[index])
+        MCQQuestion(
+          id: question.id,
+          question: question.question,
+          options: question.options,
+          correctIndex: question.correctIndex,
+          explanation: question.explanation,
+        ),
+    ],
+    _ => const [],
+  };
 
   static const _chapters = <String, List<String>>{
     'इतिहास': [
@@ -64,6 +104,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final chapters = _chapters[hindiTitle] ?? const <String>[];
+    final practice = List.generate(chapters.length, _practiceQuestions);
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return Scaffold(
       appBar: AppBar(title: Text('$title ($hindiTitle)')),
@@ -92,21 +133,24 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
                   title: Text(chapters[i]),
-                  subtitle: hindiTitle == 'इतिहास'
+                  subtitle: practice[i].isNotEmpty
                       ? Text(
-                          '${HistoryQuestionService.getQuestionsForChapter(10, i + 1).length} MCQs · '
-                          '${HistoryQuestionService.getPracticeSetsForChapter(10, i + 1).length} Sets',
+                          '${practice[i].length} MCQs · '
+                          '${(practice[i].length / SocialStudiesPracticeSetListScreen.questionsPerSet).ceil()} Sets',
                         )
+                      : hindiTitle == 'भूगोल'
+                      ? const Text('अभ्यास प्रश्न उपलब्ध नहीं हैं')
                       : null,
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: hindiTitle == 'इतिहास'
+                  onTap: practice[i].isNotEmpty
                       ? () => Navigator.push(
                           context,
                           MaterialPageRoute(
-                            builder: (_) => HistoryPracticeSetListScreen(
+                            builder: (_) => SocialStudiesPracticeSetListScreen(
                               classNumber: 10,
-                              chapterNumber: i + 1,
                               chapterName: chapters[i],
+                              subject: '$title ($hindiTitle)',
+                              questions: practice[i],
                             ),
                           ),
                         )

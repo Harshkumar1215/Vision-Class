@@ -1,30 +1,32 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../data/class_10/history/history_mcq.dart';
 import '../design_system/practice_sets_gui.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
-import '../services/history_question_service.dart';
 import 'practice/mcq_practice_page.dart';
 
-class HistoryPracticeSetListScreen extends StatelessWidget {
-  const HistoryPracticeSetListScreen({
+class SocialStudiesPracticeSetListScreen extends StatelessWidget {
+  const SocialStudiesPracticeSetListScreen({
     super.key,
     required this.classNumber,
-    required this.chapterNumber,
     required this.chapterName,
+    required this.subject,
+    required this.questions,
   });
 
+  static const questionsPerSet = 50;
+
   final int classNumber;
-  final int chapterNumber;
   final String chapterName;
+  final String subject;
+  final List<MCQQuestion> questions;
 
   @override
   Widget build(BuildContext context) {
-    final sets = HistoryQuestionService.getPracticeSetsForChapter(
-      classNumber,
-      chapterNumber,
-    );
+    final sets = [
+      for (var start = 0; start < questions.length; start += questionsPerSet)
+        questions.skip(start).take(questionsPerSet).toList(growable: false),
+    ];
     return Scaffold(
       appBar: AppBar(title: Text(chapterName)),
       body: VisionScreenBody(
@@ -40,7 +42,7 @@ class HistoryPracticeSetListScreen extends StatelessWidget {
           PracticeSetsGUI(
             questionCounts: sets.map((set) => set.length).toList(),
             classNumber: classNumber,
-            subject: 'History (इतिहास)',
+            subject: subject,
             chapter: chapterName,
             onSetTap: (setNumber) async {
               final index = setNumber - 1;
@@ -52,10 +54,11 @@ class HistoryPracticeSetListScreen extends StatelessWidget {
                 PageRouteBuilder<void>(
                   transitionDuration: Duration.zero,
                   reverseTransitionDuration: Duration.zero,
-                  pageBuilder: (_, _, _) => HistoryPracticeInterfaceScreen(
+                  pageBuilder: (_, _, _) => MCQPracticePage(
+                    subject: subject,
                     classNumber: classNumber,
                     setNumber: setNumber,
-                    chapterName: chapterName,
+                    chapter: chapterName,
                     questions: sets[index],
                   ),
                 ),
@@ -68,36 +71,3 @@ class HistoryPracticeSetListScreen extends StatelessWidget {
   }
 }
 
-class HistoryPracticeInterfaceScreen extends StatelessWidget {
-  const HistoryPracticeInterfaceScreen({
-    super.key,
-    required this.classNumber,
-    required this.setNumber,
-    required this.chapterName,
-    required this.questions,
-  });
-
-  final int classNumber;
-  final int setNumber;
-  final String chapterName;
-  final List<HistoryMcq> questions;
-
-  @override
-  Widget build(BuildContext context) => MCQPracticePage(
-    subject: 'History (इतिहास)',
-    chapter: chapterName,
-    classNumber: classNumber,
-    setNumber: setNumber,
-    questions: questions
-        .map(
-          (question) => MCQQuestion(
-            id: question.id,
-            question: question.question,
-            options: question.options,
-            correctIndex: question.correctIndex,
-            explanation: question.explanation,
-          ),
-        )
-        .toList(growable: false),
-  );
-}
