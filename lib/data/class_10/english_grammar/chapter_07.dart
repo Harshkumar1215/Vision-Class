@@ -806,4 +806,804 @@ D) The books are on the shelf.
 Answer: D) The books are on the shelf.
 Explanation: "On" indicates the stationary position of the books on the surface of the shelf.
 
+Q101. The milk is stored ___ the refrigerator.
+A) Onto
+B) In
+C) Through
+D) Towards
+Answer: B) In
+Explanation: "In" indicates a position inside an enclosed space.
+
+Q102. The notice is displayed ___ the noticeboard.
+A) On
+B) Into
+C) Towards
+D) Through
+Answer: A) On
+Explanation: "On" indicates attachment to a surface.
+
+Q103. The receptionist is waiting ___ the entrance.
+A) Onto
+B) Into
+C) Through
+D) At
+Answer: D) At
+Explanation: "At" indicates a specific location or point.
+
+Q104. The temperature is five degrees ___ zero.
+A) Underneath
+B) Into
+C) Below
+D) Through
+Answer: C) Below
+Explanation: "Below" indicates a level lower than a reference point.
+
+Q105. The dog is hiding ___ the curtain, where nobody can see it.
+A) Behind
+B) Above
+C) Onto
+D) Towards
+Answer: A) Behind
+Explanation: "Behind" indicates a position at the back of something.
+
+Q106. The pharmacy is immediately ___ the grocery store.
+A) Through
+B) Into
+C) Across
+D) Next to
+Answer: D) Next to
+Explanation: "Next to" indicates an adjacent position.
+
+Q107. The teacher is standing ___ the blackboard, facing the students.
+A) Into
+B) In front of
+C) Through
+D) Onto
+Answer: B) In front of
+Explanation: "In front of" indicates a position ahead of an object.
+
+Q108. The helicopter remained stationary ___ the building.
+A) Beneath
+B) Into
+C) Above
+D) Through
+Answer: C) Above
+Explanation: "Above" indicates a position higher than another object.
+
+Q109. The money is kept ___ a locked cupboard.
+A) Inside
+B) Onto
+C) Towards
+D) Across
+Answer: A) Inside
+Explanation: "Inside" indicates a position within an enclosed space.
+
+Q110. The visitors are waiting ___ the building because its doors are locked.
+A) Inside
+B) Into
+C) Onto
+D) Outside
+Answer: D) Outside
+Explanation: "Outside" indicates a position beyond the boundaries of a building.
+
+Q111. The photograph is hanging ___ the two windows.
+A) Among
+B) Between
+C) Into
+D) Through
+Answer: B) Between
+Explanation: "Between" indicates a position separating two identified objects.
+
+Q112. The cottage is surrounded by trees. It stands ___ them.
+A) Into
+B) Onto
+C) Among
+D) Towards
+Answer: C) Among
+Explanation: "Among" indicates a position within a surrounding group.
+
+Q113. The village is situated ___ the river, only a few metres away.
+A) Near
+B) Into
+C) Through
+D) Onto
+Answer: A) Near
+Explanation: "Near" indicates a short distance from a place or object.
+
+Q114. The carpet is spread ___ the floor.
+A) Into
+B) At
+C) Through
+D) On
+Answer: D) On
+Explanation: "On" indicates contact with a surface.
+
+Q115. The museum is located ___ the city centre.
+A) Onto
+B) In
+C) Towards
+D) Through
+Answer: B) In
+Explanation: "In" indicates a position within a geographical area.
+
+Q116. The security guard is standing ___ the main gate.
+A) Into
+B) Onto
+C) At
+D) Through
+Answer: C) At
+Explanation: "At" identifies a particular location.
+
+Q117. The blanket is spread ___ the sleeping child, covering her completely.
+A) Over
+B) Into
+C) Towards
+D) Across from
+Answer: A) Over
+Explanation: "Over" can indicate that something covers another person or object.
+
+Q118. The treasure was buried ___ the ground.
+A) Above
+B) Over
+C) Onto
+D) Beneath
+Answer: D) Beneath
+Explanation: "Beneath" indicates a position below a surface.
+
+Q119. The calendar is hanging ___ the door.
+A) Into
+B) On
+C) Through
+D) Towards
+Answer: B) On
+Explanation: "On" indicates attachment to the surface of the door.
+
+Q120. The hospital is directly facing the railway station. It is ___ the station.
+A) Into
+B) Through
+C) Opposite
+D) Onto
+Answer: C) Opposite
+Explanation: "Opposite" indicates a position facing another place.
+
+Q121. The students are seated ___ the examination hall.
+A) In
+B) Onto
+C) Towards
+D) Through
+Answer: A) In
+Explanation: "In" indicates a position within an enclosed area.
+
+Q122. The passengers are waiting ___ platform number three.
+A) Into
+B) Through
+C) Towards
+D) On
+Answer: D) On
+Explanation: "On" is commonly used for a position on a railway platform.
+
+Q123. The old man is sitting ___ the shade of a tree.
+A) Onto
+B) In
+C) Through
+D) Towards
+Answer: B) In
+Explanation: "In the shade" indicates a position within a shaded area.
+
+Q124. The office is located ___ the second floor.
+A) Into
+B) Through
+C) On
+D) Towards
+Answer: C) On
+Explanation: "On" is used before the floor number of a building.
+
+Q125. The principal is sitting ___ his desk, working on some documents.
+A) At
+B) Into
+C) Through
+D) Onto
+Answer: A) At
+Explanation: "At" indicates a person's position in relation to a workstation.
+
+Q126. The fish are swimming ___ the aquarium.
+A) Onto
+B) Towards
+C) Across from
+D) In
+Answer: D) In
+Explanation: "In" indicates that the fish are within the aquarium.
+
+Q127. The satellite is positioned high ___ the Earth's surface.
+A) Beneath
+B) Above
+C) Into
+D) Under
+Answer: B) Above
+Explanation: "Above" indicates a higher position relative to a surface.
+
+Q128. The village lies ___ the two hills.
+A) Among
+B) Into
+C) Between
+D) Through
+Answer: C) Between
+Explanation: "Between" identifies a position separating two hills.
+
+Q129. The baby is sleeping ___ its mother's arms.
+A) In
+B) Onto
+C) Through
+D) Towards
+Answer: A) In
+Explanation: "In someone's arms" indicates being held by that person.
+
+Q130. The name of the author is printed ___ the cover of the book.
+A) Into
+B) Through
+C) Towards
+D) On
+Answer: D) On
+Explanation: "On" indicates that something appears on a surface.
+
+Q131. The village is located ___ the border of Bihar and Uttar Pradesh.
+A) Into
+B) On
+C) Through
+D) Towards
+Answer: B) On
+Explanation: "On the border" indicates a position along a geographical boundary.
+
+Q132. The students gathered ___ the flagpole, forming a circle.
+A) Into
+B) Onto
+C) Around
+D) Above
+Answer: C) Around
+Explanation: "Around" indicates a position surrounding an object.
+
+Q133. The shop is located ___ the corner of the street.
+A) At
+B) Into
+C) Through
+D) Towards
+Answer: A) At
+Explanation: "At the corner" identifies a particular geographical point.
+
+Q134. The vegetables are kept ___ a large basket.
+A) Onto
+B) Across
+C) Through
+D) In
+Answer: D) In
+Explanation: "In" indicates a position inside a container.
+
+Q135. The basement is situated ___ ground level.
+A) Above
+B) Below
+C) Onto
+D) Through
+Answer: B) Below
+Explanation: "Below" indicates a position lower than a reference level.
+
+Q136. The teacher's chair is placed ___ the table, at its rear.
+A) Above
+B) Into
+C) Behind
+D) Through
+Answer: C) Behind
+Explanation: "Behind" indicates a position at the back of an object.
+
+Q137. The hotel is situated ___ the airport, within walking distance.
+A) Near
+B) Into
+C) Onto
+D) Through
+Answer: A) Near
+Explanation: "Near" indicates geographical proximity.
+
+Q138. The dictionary is lying ___ the other books on the shelf.
+A) Into
+B) Onto
+C) Towards
+D) Among
+Answer: D) Among
+Explanation: "Among" indicates a position within a group of objects.
+
+Q139. The telephone is placed ___ the computer, immediately to its right.
+A) Above
+B) Beside
+C) Into
+D) Through
+Answer: B) Beside
+Explanation: "Beside" means next to or at the side of something.
+
+Q140. The passengers are sitting ___ the waiting room.
+A) Onto
+B) Through
+C) In
+D) Towards
+Answer: C) In
+Explanation: "In" indicates a position within an enclosed room.
+
+Q141. Which preposition indicates contact with a surface?
+A) On
+B) Into
+C) Towards
+D) Through
+Answer: A) On
+Explanation: "On" indicates that something rests on or is attached to a surface.
+
+Q142. Which preposition indicates a position within an enclosed space?
+A) Onto
+B) Towards
+C) Across
+D) In
+Answer: D) In
+Explanation: "In" indicates that something is inside a space or area.
+
+Q143. Which preposition means "at the side of"?
+A) Above
+B) Beside
+C) Through
+D) Into
+Answer: B) Beside
+Explanation: "Beside" indicates an adjacent position.
+
+Q144. Which preposition indicates a position higher than another object?
+A) Under
+B) Beneath
+C) Above
+D) Below
+Answer: C) Above
+Explanation: "Above" indicates a higher relative position.
+
+Q145. Which sentence correctly uses a preposition of place?
+A) The keys are in the drawer.
+B) The keys are into the drawer.
+C) The keys are towards the drawer.
+D) The keys are through the drawer.
+Answer: A) The keys are in the drawer.
+Explanation: "In" describes the stationary position of the keys inside the drawer.
+
+Q146. Which preposition means "at the back of"?
+A) Above
+B) Between
+C) Beside
+D) Behind
+Answer: D) Behind
+Explanation: "Behind" indicates a position at the rear of something.
+
+Q147. Which sentence correctly describes the location of a picture?
+A) The picture is into the wall.
+B) The picture is on the wall.
+C) The picture is onto the wall.
+D) The picture is towards the wall.
+Answer: B) The picture is on the wall.
+Explanation: "On" indicates attachment to the wall's surface.
+
+Q148. Which preposition indicates a position lower than another object?
+A) Above
+B) Over
+C) Below
+D) Onto
+Answer: C) Below
+Explanation: "Below" indicates a lower relative position.
+
+Q149. Which sentence correctly uses "between"?
+A) The bank is between the school and the hospital.
+B) The bank is between to the school.
+C) The bank is between of the hospital.
+D) The bank is between at the school.
+Answer: A) The bank is between the school and the hospital.
+Explanation: "Between" indicates a position separating two identified places.
+
+Q150. Which sentence correctly uses "among"?
+A) The child is among to the trees.
+B) The child is among of the trees.
+C) The child is among at the trees.
+D) The child is among the trees.
+Answer: D) The child is among the trees.
+Explanation: "Among" indicates a position within a surrounding group.
+
+Q151. Identify the preposition of place: "The cat is under the chair."
+A) Cat
+B) Under
+C) Chair
+D) Is
+Answer: B) Under
+Explanation: "Under" indicates the cat's position relative to the chair.
+
+Q152. Identify the preposition of place: "The school is near the temple."
+A) School
+B) Temple
+C) Near
+D) Is
+Answer: C) Near
+Explanation: "Near" indicates the proximity of two places.
+
+Q153. Which expression correctly identifies a particular location?
+A) At the entrance
+B) Into the entrance
+C) Towards the entrance
+D) Through the entrance
+Answer: A) At the entrance
+Explanation: "At" indicates a stationary position at a particular point.
+
+Q154. Which sentence correctly uses "opposite"?
+A) The bank is opposite into the market.
+B) The bank is opposite at the market.
+C) The bank is opposite of to the market.
+D) The bank is opposite the market.
+Answer: D) The bank is opposite the market.
+Explanation: "Opposite" can directly precede a noun identifying a facing location.
+
+Q155. Which expression indicates a position within a geographical area?
+A) Onto Bihar
+B) In Bihar
+C) Into Bihar
+D) Towards Bihar
+Answer: B) In Bihar
+Explanation: "In" indicates location within a state or geographical region.
+
+Q156. The village is situated ___ sea level, at an altitude of 500 metres.
+A) Under
+B) Below
+C) Above
+D) Into
+Answer: C) Above
+Explanation: "Above sea level" indicates elevation higher than the sea's reference level.
+
+Q157. The books are arranged ___ the top shelf.
+A) On
+B) Into
+C) Through
+D) Towards
+Answer: A) On
+Explanation: "On" indicates the position of objects resting on a shelf.
+
+Q158. The playground is located ___ the school building, at its rear.
+A) In front of
+B) Above
+C) Into
+D) Behind
+Answer: D) Behind
+Explanation: "Behind" indicates a position at the back of the building.
+
+Q159. Which pair contains only prepositions commonly used to describe stationary positions?
+A) Into and onto
+B) Under and beside
+C) Towards and into
+D) From and towards
+Answer: B) Under and beside
+Explanation: Both "under" and "beside" describe spatial positions.
+
+Q160. Which statement about prepositions of place is correct?
+A) They indicate only the duration of an action.
+B) They express only ownership.
+C) They describe the location or position of someone or something.
+D) They indicate the tense of a verb.
+Answer: C) They describe the location or position of someone or something.
+Explanation: Prepositions of place establish spatial relationships.
+
+Q161. The students are going ___ school.
+A) To
+B) At
+C) On
+D) Above
+Answer: A) To
+Explanation: "To" indicates movement towards a destination.
+
+Q162. The boy walked ___ the playground without reaching it.
+A) At
+B) In
+C) Towards
+D) On
+Answer: C) Towards
+Explanation: "Towards" indicates direction without necessarily reaching the destination.
+
+Q163. The train is travelling ___ Patna to Delhi.
+A) At
+B) From
+C) On
+D) Into
+Answer: B) From
+Explanation: "From" indicates the starting point of a journey.
+
+Q164. She stepped ___ the classroom from the corridor.
+A) At
+B) On
+C) Above
+D) Into
+Answer: D) Into
+Explanation: "Into" indicates movement from outside to inside a space.
+
+Q165. The child came ___ the room and stood in the corridor.
+A) Out of
+B) Into
+C) Above
+D) Towards
+Answer: A) Out of
+Explanation: "Out of" indicates movement from inside to outside.
+
+Q166. The cat jumped ___ the table and landed on its surface.
+A) At
+B) In
+C) Onto
+D) Under
+Answer: C) Onto
+Explanation: "Onto" indicates movement to the surface of an object.
+
+Q167. The books fell ___ the shelf onto the floor.
+A) Into
+B) Off
+C) Towards
+D) Above
+Answer: B) Off
+Explanation: "Off" indicates movement away from a supporting surface.
+
+Q168. The children ran ___ their mother as she approached.
+A) At
+B) In
+C) Under
+D) Towards
+Answer: D) Towards
+Explanation: "Towards" indicates movement in the direction of someone.
+
+Q169. The teacher returned ___ the staffroom after the class.
+A) To
+B) At
+C) On
+D) Above
+Answer: A) To
+Explanation: "To" indicates the destination of the teacher's movement.
+
+Q170. The tourists arrived ___ Nepal after leaving Kathmandu.
+A) At
+B) On
+C) From
+D) Under
+Answer: C) From
+Explanation: "From" indicates the geographical origin of a journey.
+
+Q171. The boy climbed ___ the ladder to reach the roof.
+A) Down
+B) Up
+C) Under
+D) At
+Answer: B) Up
+Explanation: "Up" indicates movement towards a higher position.
+
+Q172. The girl walked ___ the stairs from the first floor to the ground floor.
+A) Up
+B) Above
+C) At
+D) Down
+Answer: D) Down
+Explanation: "Down" indicates movement towards a lower position.
+
+Q173. The bus is heading ___ the railway station.
+A) Towards
+B) At
+C) On
+D) Under
+Answer: A) Towards
+Explanation: "Towards" indicates the direction in which the bus is travelling.
+
+Q174. She moved the chair ___ the corner of the room.
+A) At
+B) On
+C) To
+D) Above
+Answer: C) To
+Explanation: "To" indicates the destination of the chair's movement.
+
+Q175. The bird flew ___ its cage through the open door and escaped.
+A) Into
+B) Out of
+C) At
+D) Onto
+Answer: B) Out of
+Explanation: "Out of" indicates movement from the interior to the exterior.
+
+Q176. The farmer drove the cattle ___ the field from the road.
+A) At
+B) Above
+C) On
+D) Into
+Answer: D) Into
+Explanation: "Into" indicates movement towards the interior of an area.
+
+Q177. The bus travelled ___ the village to the city.
+A) From
+B) At
+C) On
+D) Above
+Answer: A) From
+Explanation: "From" indicates the starting location of the journey.
+
+Q178. The puppy moved ___ its owner when called.
+A) At
+B) In
+C) Towards
+D) Above
+Answer: C) Towards
+Explanation: "Towards" indicates movement in the direction of the owner.
+
+Q179. The athlete stepped ___ the platform and stood on it.
+A) At
+B) Onto
+C) In
+D) Under
+Answer: B) Onto
+Explanation: "Onto" indicates movement to a surface.
+
+Q180. The child climbed ___ the chair and stood on the floor.
+A) Into
+B) Onto
+C) Above
+D) Off
+Answer: D) Off
+Explanation: "Off" indicates movement away from a surface.
+
+Q181. The passengers proceeded ___ the departure gate.
+A) To
+B) At
+C) On
+D) Above
+Answer: A) To
+Explanation: "To" indicates the destination of movement.
+
+Q182. The river flows ___ the sea.
+A) At
+B) On
+C) Into
+D) Above
+Answer: C) Into
+Explanation: "Into" indicates movement from one area into another.
+
+Q183. The boy moved ___ the window to get some fresh air.
+A) At
+B) Towards
+C) In
+D) Under
+Answer: B) Towards
+Explanation: "Towards" indicates movement in the direction of the window.
+
+Q184. The train departed ___ the railway station at six o'clock.
+A) Into
+B) Onto
+C) Above
+D) From
+Answer: D) From
+Explanation: "From" indicates the point of departure.
+
+Q185. The ball rolled ___ the slope and reached the bottom.
+A) Down
+B) Up
+C) Above
+D) At
+Answer: A) Down
+Explanation: "Down" indicates movement from a higher to a lower position.
+
+Q186. The mountaineers climbed ___ the mountain towards its summit.
+A) Down
+B) Under
+C) Up
+D) At
+Answer: C) Up
+Explanation: "Up" indicates movement towards a higher position.
+
+Q187. The students walked ___ the library to borrow books.
+A) At
+B) To
+C) On
+D) Above
+Answer: B) To
+Explanation: "To" indicates the destination of the students' movement.
+
+Q188. The mouse ran ___ its hole to escape from the cat.
+A) At
+B) On
+C) Above
+D) Into
+Answer: D) Into
+Explanation: "Into" indicates movement towards the interior of the hole.
+
+Q189. The children rushed ___ the house when the rain stopped.
+A) Out of
+B) Above
+C) At
+D) Onto
+Answer: A) Out of
+Explanation: "Out of" indicates movement from inside to outside.
+
+Q190. The boat was moving ___ the shore but had not reached it.
+A) At
+B) In
+C) Towards
+D) On
+Answer: C) Towards
+Explanation: "Towards" indicates direction without necessarily reaching the destination.
+
+Q191. The man stepped ___ the bus onto the pavement.
+A) Into
+B) Off
+C) Above
+D) Towards
+Answer: B) Off
+Explanation: "Off" indicates movement away from a vehicle or supporting surface.
+
+Q192. The child climbed ___ the bed and sat on its mattress.
+A) At
+B) Under
+C) Through
+D) Onto
+Answer: D) Onto
+Explanation: "Onto" indicates movement to the surface of the bed.
+
+Q193. The parcel was sent ___ Mumbai to Patna.
+A) From
+B) At
+C) On
+D) Above
+Answer: A) From
+Explanation: "From" identifies the origin of the parcel's journey.
+
+Q194. The family travelled ___ their ancestral village for the festival.
+A) At
+B) On
+C) To
+D) Above
+Answer: C) To
+Explanation: "To" indicates the destination of travel.
+
+Q195. The rainwater flowed ___ the drain.
+A) At
+B) Into
+C) Above
+D) On
+Answer: B) Into
+Explanation: "Into" indicates movement towards the interior of the drain.
+
+Q196. The girl walked ___ the hill to reach the valley.
+A) Up
+B) Above
+C) At
+D) Down
+Answer: D) Down
+Explanation: "Down" indicates movement towards a lower geographical position.
+
+Q197. The cyclist rode ___ the steep road towards the hilltop.
+A) Up
+B) Down
+C) At
+D) Under
+Answer: A) Up
+Explanation: "Up" indicates movement towards a higher elevation.
+
+Q198. The children waved as their father walked ___ them, increasing the distance between them.
+A) Into
+B) Towards
+C) Away from
+D) Onto
+Answer: C) Away from
+Explanation: "Away from" indicates movement that increases distance from a person or place.
+
+Q199. The visitors were directed ___ the reception desk.
+A) At
+B) To
+C) On
+D) Above
+Answer: B) To
+Explanation: "To" indicates the destination towards which the visitors were directed.
+
+Q200. The dog ran ___ the open gate in the direction of the garden but stopped before reaching it.
+A) At
+B) In
+C) On
+D) Towards
+Answer: D) Towards
+Explanation: "Towards" indicates movement in a particular direction without necessarily reaching the destination.
+
 
