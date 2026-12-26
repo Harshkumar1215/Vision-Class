@@ -1607,3 +1607,804 @@ Explanation: "Everybody" takes the third-person singular verb "knows".
 
 
 
+Q201. Each of the houses ___ a beautiful garden.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Each of" takes a singular verb even when followed by a plural noun.
+
+Q202. Every flower in the garden ___ beautiful.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Every flower" is a singular subject.
+
+Q203. Everybody ___ to participate in the competition.
+A) Want
+B) Wanting
+C) Have wanted
+D) Wants
+Answer: D) Wants
+Explanation: "Everybody" takes a third-person singular verb.
+
+Q204. Each of the workers ___ paid yesterday.
+A) Were
+B) Are
+C) Was
+D) Have
+Answer: C) Was
+Explanation: The singular subject "each" requires "was".
+
+Q205. Everyone ___ a different opinion.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "Everyone" is grammatically singular.
+
+Q206. Every village in this district ___ a primary school.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Every village" takes a singular verb.
+
+Q207. Each of the participants ___ a unique identification number.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The verb agrees with the singular subject "each".
+
+Q208. Everybody ___ the rules of the game.
+A) Understand
+B) Understanding
+C) Understands
+D) Have understood
+Answer: C) Understands
+Explanation: "Everybody" requires a singular present-tense verb.
+
+Q209. Every pen and every pencil ___ counted yesterday.
+A) Was
+B) Were
+C) Are
+D) Have
+Answer: A) Was
+Explanation: Repeated "every" treats the objects individually and takes a singular verb.
+
+Q210. Each of the girls ___ wearing a blue dress.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Each" is singular and agrees with "is".
+
+Q211. Everyone in the audience ___ the performance.
+A) Enjoy
+B) Enjoys
+C) Enjoying
+D) Have enjoyed
+Answer: B) Enjoys
+Explanation: The singular pronoun "everyone" takes "enjoys".
+
+Q212. Every page of this book ___ useful information.
+A) Contain
+B) Containing
+C) Contains
+D) Have contained
+Answer: C) Contains
+Explanation: The subject "every page" is singular.
+
+Q213. The students each ___ a separate notebook.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: When "each" follows a plural subject, the verb agrees with that plural subject.
+
+Q214. Each of the students ___ submitted the application.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: When "each" is the subject, it requires a singular verb.
+
+Q215. Everybody ___ present at the meeting yesterday.
+A) Were
+B) Was
+C) Are
+D) Am
+Answer: B) Was
+Explanation: "Everybody" takes a singular past-tense verb.
+
+Q216. Every passenger ___ to carry a valid ticket.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Every passenger" requires the singular auxiliary "has".
+
+Q217. Choose the correct sentence.
+A) Each of the boys is intelligent.
+B) Each of the boys are intelligent.
+C) Each of the boys am intelligent.
+D) Each of the boys have intelligent.
+Answer: A) Each of the boys is intelligent.
+Explanation: The singular subject "each" takes "is".
+
+Q218. Which sentence contains incorrect subject-verb agreement?
+A) Everyone is ready.
+B) Each student has a book.
+C) Everybody knows the answer.
+D) Every child are happy.
+Answer: D) Every child are happy.
+Explanation: "Every child" requires the singular verb "is".
+
+Q219. Every one of these machines ___ properly.
+A) Work
+B) Works
+C) Working
+D) Have worked
+Answer: B) Works
+Explanation: "Every one" is singular despite the plural noun "machines".
+
+Q220. Each of the answers ___ correct.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Each" takes a singular verb.
+
+Q221. Everybody ___ been informed about the new schedule.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "Everybody" agrees with the singular auxiliary "has".
+
+Q222. Every citizen ___ certain responsibilities.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Every citizen" is grammatically singular.
+
+Q223. Each of these roads ___ to the railway station.
+A) Lead
+B) Leads
+C) Leading
+D) Have led
+Answer: B) Leads
+Explanation: The singular subject "each" requires "leads".
+
+Q224. Everyone ___ treated equally under the rules.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Everyone" takes a singular verb.
+
+Q225. Every tree in the park ___ regularly watered.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The subject "every tree" is singular.
+
+Q226. Each of the candidates ___ passed the interview.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Each of the candidates" takes a singular verb.
+
+Q227. Everybody ___ that honesty is important.
+A) Believe
+B) Believes
+C) Believing
+D) Have believed
+Answer: B) Believes
+Explanation: "Everybody" requires the singular verb "believes".
+
+Q228. Which sentence correctly uses "each" after a plural subject?
+A) The players each has a uniform.
+B) The players each is ready.
+C) The players each have a uniform.
+D) The players each was ready.
+Answer: C) The players each have a uniform.
+Explanation: The verb agrees with the plural subject "players".
+
+Q229. Every boy and every girl ___ expected to follow the instructions.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: Repeated "every" before singular nouns generally requires a singular verb.
+
+Q230. Which statement about "each", "every", "everyone" and "everybody" is correct?
+A) They always require plural verbs.
+B) They are used only with past-tense verbs.
+C) They never affect subject-verb agreement.
+D) When they function as singular subjects or determine singular subjects, they require singular verbs.
+Answer: D) When they function as singular subjects or determine singular subjects, they require singular verbs.
+Explanation: These expressions generally refer to individuals and require singular agreement.
+
+Q231. The committee ___ submitted its final report.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The committee is acting as a single unit and takes a singular verb.
+
+Q232. The team ___ won its first match of the season.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The team is considered one unit.
+
+Q233. The members of the jury ___ expressing different opinions.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The plural subject "members" requires a plural verb.
+
+Q234. The audience ___ remained silent throughout the performance.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The audience is treated as a single collective unit.
+
+Q235. The police ___ investigating the case.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: "Police" normally takes a plural verb.
+
+Q236. The family ___ celebrating its annual reunion.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The family is considered one collective unit.
+
+Q237. The cattle ___ grazing in the field.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Cattle" is a plural collective noun and takes a plural verb.
+
+Q238. The class ___ completed its project successfully.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The class is acting as one group.
+
+Q239. The army ___ established its headquarters.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The army is considered a single organisation.
+
+Q240. The members of the committee ___ discussing their individual proposals.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The plural subject "members" requires "are".
+
+Q241. A flock of birds ___ flying over the lake.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The head noun "flock" is singular.
+
+Q242. The government ___ announced its new policy.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The government is acting as a single authority.
+
+Q243. A herd of elephants ___ moving towards the river.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular collective noun "herd" takes "is".
+
+Q244. The police ___ arrested the suspect.
+A) Has
+B) Having
+C) Is
+D) Have
+Answer: D) Have
+Explanation: "Police" takes a plural verb.
+
+Q245. The jury ___ delivered its unanimous verdict.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The jury is acting as a single unit.
+
+Q246. The staff members ___ attending a training programme.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: The subject "staff members" is plural.
+
+Q247. A bunch of grapes ___ lying on the table.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular head noun "bunch" determines the verb.
+
+Q248. The orchestra ___ performed its final composition.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The orchestra is treated as one performing group.
+
+Q249. The crew members ___ preparing for their individual duties.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: The plural noun "members" takes "are".
+
+Q250. A pack of wolves ___ moving through the forest.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The collective noun "pack" is singular.
+
+Q251. The public ___ been informed through an official notice.
+A) Has
+B) Having
+C) Is
+D) Am
+Answer: A) Has
+Explanation: The public is treated as a collective unit in this sentence.
+
+Q252. Several groups of students ___ participating in the exhibition.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The head noun "groups" is plural.
+
+Q253. The board of directors ___ approved its annual budget.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The board is acting as a single decision-making body.
+
+Q254. The crowd ___ gathered near the entrance.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The crowd is considered a single collective group.
+
+Q255. The committee members ___ signed their individual declarations.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: The subject "committee members" is plural.
+
+Q256. A collection of rare books ___ displayed in the museum.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The singular head noun "collection" takes "is".
+
+Q257. The choir ___ performing its opening song.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The choir is performing as a single group.
+
+Q258. The cattle ___ been moved to another field.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: "Cattle" requires a plural verb.
+
+Q259. A swarm of bees ___ approaching the garden.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular collective noun "swarm" determines the verb.
+
+Q260. The company ___ expanded its operations.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The company is considered a single organisation.
+
+Q261. The police officers ___ questioning the witnesses.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Police officers" is a plural subject.
+
+Q262. The panel ___ reached its final decision.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The panel is acting as one decision-making unit.
+
+Q263. A fleet of ships ___ approaching the harbour.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular collective noun "fleet" takes "is".
+
+Q264. The teams ___ preparing for the tournament.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Teams" is the plural form of the collective noun "team".
+
+Q265. The association ___ published its annual report.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: The association is considered a single organisation.
+
+Q266. The audience members ___ returning to their seats.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: The subject "audience members" is plural.
+
+Q267. A bundle of sticks ___ lying near the door.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular head noun "bundle" requires "is".
+
+Q268. The organisation ___ revised its membership rules.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The organisation is acting as one entity.
+
+Q269. The families ___ living in different parts of the city.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Families" is plural and takes "are".
+
+Q270. The delegation ___ completed its official visit.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The delegation is considered a single group.
+
+Q271. Which sentence correctly uses a collective noun as a single unit?
+A) The team has achieved its goal.
+B) The team have achieved its goal.
+C) The team are achieved its goal.
+D) The team having achieved its goal.
+Answer: A) The team has achieved its goal.
+Explanation: The team is acting collectively and takes "has".
+
+Q272. Which sentence contains incorrect subject-verb agreement?
+A) The police are investigating.
+B) The cattle are grazing.
+C) The committee has issued its report.
+D) The police is investigating.
+Answer: D) The police is investigating.
+Explanation: "Police" normally requires a plural verb.
+
+Q273. A group of tourists ___ visiting the museum.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The singular head noun "group" takes "is".
+
+Q274. The club ___ organised its annual sports event.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The club is treated as a single organisation.
+
+Q275. The crew ___ completed its assigned mission.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The crew is acting as one collective unit.
+
+Q276. Which of the following collective nouns normally takes a plural verb?
+A) Committee
+B) Orchestra
+C) Jury
+D) Cattle
+Answer: D) Cattle
+Explanation: "Cattle" is grammatically plural.
+
+Q277. The jury members ___ unable to agree with one another.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: The plural subject "jury members" requires "are".
+
+Q278. A troop of monkeys ___ crossing the road.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The singular collective noun "troop" takes "is".
+
+Q279. Which sentence uses a plural collective noun correctly?
+A) The police have received the complaint.
+B) The police has received the complaint.
+C) The police is receiving the complaint.
+D) The police was receiving the complaint.
+Answer: A) The police have received the complaint.
+Explanation: "Police" takes the plural auxiliary "have".
+
+Q280. Which statement about collective nouns is correct?
+A) Collective nouns always take plural verbs.
+B) Collective nouns never take singular verbs.
+C) All collective nouns follow exactly the same agreement rule.
+D) Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members.
+Answer: D) Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members.
+Explanation: Collective noun agreement depends on meaning and language variety, particularly in British English.
+
+Q281. Someone ___ knocking at the door.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Someone" is a singular indefinite pronoun.
+
+Q282. Nobody ___ the correct answer.
+A) Knows
+B) Know
+C) Knowing
+D) Have known
+Answer: A) Knows
+Explanation: "Nobody" requires a singular verb.
+
+Q283. Several of the students ___ absent yesterday.
+A) Was
+B) Is
+C) Am
+D) Were
+Answer: D) Were
+Explanation: The indefinite pronoun "several" takes a plural verb.
+
+Q284. Something ___ wrong with this machine.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Something" is grammatically singular.
+
+Q285. Both of the answers ___ correct.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: "Both" refers to two things and requires a plural verb.
+
+Q286. Anybody who ___ interested may join the club.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Who" refers to the singular indefinite pronoun "anybody".
+
+Q287. Many of the workers ___ completed their assignments.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: "Many" refers to multiple individuals and takes a plural verb.
+
+Q288. Nothing ___ impossible with determination.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Nothing" is a singular indefinite pronoun.
+
+Q289. Somebody ___ left a bag in the classroom.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "Somebody" requires a singular auxiliary verb.
+
+Q290. Few of the participants ___ qualified for the final round.
+A) Has
+B) Having
+C) Is
+D) Have
+Answer: D) Have
+Explanation: "Few" refers to a plural number of people.
+
+Q291. Everything ___ ready for the celebration.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Everything" takes a singular verb.
+
+Q292. All of the books ___ arranged neatly.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: "All" refers to the plural noun "books" and takes a plural verb.
+
+Q293. All of the water ___ been used.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "All" refers to the uncountable noun "water" and takes a singular verb.
+
+Q294. Most of the students ___ preparing for the examination.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Most" refers to the plural noun "students".
+
+Q295. Most of the food ___ already been eaten.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Most" refers to the uncountable noun "food" and takes a singular verb.
+
+Q296. Anyone who ___ the answer should raise a hand.
+A) Know
+B) Knowing
+C) Knows
+D) Have known
+Answer: C) Knows
+Explanation: "Anyone" is singular, so the relative clause requires "knows".
+
+Q297. None of the milk ___ fresh.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "None" refers to the uncountable noun "milk" and takes a singular verb.
+
+Q298. Some of the apples ___ rotten.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Some" refers to the plural noun "apples".
+
+Q299. Some of the sugar ___ dissolved in the water.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Some" refers to the uncountable noun "sugar" and takes a singular verb.
+
+Q300. Which sentence correctly uses an indefinite pronoun?
+A) Someone have called you.
+B) Nobody know the answer.
+C) Several of the students are absent.
+D) Everything are ready.
+Answer: C) Several of the students are absent.
+Explanation: The indefinite pronoun "several" takes a plural verb.
+
+
