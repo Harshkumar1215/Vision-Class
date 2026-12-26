@@ -77,6 +77,15 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     politics05.chapter05Questions,
   ];
 
+  int _questionCount(int index) => switch (hindiTitle) {
+    'इतिहास' => HistoryQuestionService.getQuestionsForChapter(10, index + 1).length,
+    'भूगोल' => _geographyQuestions[index].length,
+    'आपदा प्रबंधन' => _disasterQuestions[index].length,
+    'अर्थशास्त्र' => _economicsQuestions[index].length,
+    'राजनीति विज्ञान' => _politicalScienceQuestions[index].length,
+    _ => 0,
+  };
+
   List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
     'इतिहास' => [
       for (final question in HistoryQuestionService.getQuestionsForChapter(
@@ -182,7 +191,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final chapters = _chapters[hindiTitle] ?? const <String>[];
-    final practice = List.generate(chapters.length, _practiceQuestions);
+    final questionCounts = List.generate(chapters.length, _questionCount);
     final isDark = Theme.of(context).brightness == Brightness.dark;
     return Scaffold(
       appBar: AppBar(title: Text('$title ($hindiTitle)')),
@@ -211,16 +220,16 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
                   title: Text(chapters[i]),
-                  subtitle: practice[i].isNotEmpty
+                  subtitle: questionCounts[i] > 0
                       ? Text(
-                          '${practice[i].length} MCQs · '
-                          '${(practice[i].length / SocialStudiesPracticeSetListScreen.questionsPerSet).ceil()} Sets',
+                          '${questionCounts[i]} MCQs · '
+                          '${(questionCounts[i] / SocialStudiesPracticeSetListScreen.questionsPerSet).ceil()} Sets',
                         )
                       : hindiTitle == 'भूगोल'
                       ? const Text('अभ्यास प्रश्न उपलब्ध नहीं हैं')
                       : null,
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: practice[i].isNotEmpty
+                  onTap: questionCounts[i] > 0
                       ? () => Navigator.push(
                           context,
                           MaterialPageRoute(
@@ -228,7 +237,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                               classNumber: 10,
                               chapterName: chapters[i],
                               subject: '$title ($hindiTitle)',
-                              questions: practice[i],
+                              questions: _practiceQuestions(i),
                             ),
                           ),
                         )
