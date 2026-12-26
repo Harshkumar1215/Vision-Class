@@ -26,7 +26,12 @@ const sanskritChapter05 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-05-004',
       question: "गुणों की सही पहचान कौन करता है?",
-      options: ["निर्गुण व्यक्ति", "आलसी व्यक्ति", "गुणी व्यक्ति", "क्रोधी व्यक्ति"],
+      options: [
+        "निर्गुण व्यक्ति",
+        "आलसी व्यक्ति",
+        "गुणी व्यक्ति",
+        "क्रोधी व्यक्ति",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -62,7 +67,12 @@ const sanskritChapter05 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-05-010',
       question: "बुद्धि का फल किस क्षमता में दिखाई देता है?",
-      options: ["दूसरे का आशय समझना", "उच्च आवाज", "शारीरिक आकार", "धन की गिनती"],
+      options: [
+        "दूसरे का आशय समझना",
+        "उच्च आवाज",
+        "शारीरिक आकार",
+        "धन की गिनती",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -74,7 +84,12 @@ const sanskritChapter05 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-05-012',
       question: "समान स्वभाव वाले जीव किसके साथ रहते हैं?",
-      options: ["किसी के नहीं", "केवल शत्रुओं के", "केवल राजाओं के", "अपने जैसे जीवों के"],
+      options: [
+        "किसी के नहीं",
+        "केवल शत्रुओं के",
+        "केवल राजाओं के",
+        "अपने जैसे जीवों के",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -92,7 +107,12 @@ const sanskritChapter05 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-05-015',
       question: "अयोग्य मनुष्य के विषय में पाठ का संदेश क्या है?",
-      options: ["सभी में कुछ योग्यता होती है", "योग्यता असंभव है", "केवल राजा योग्य है", "हर मनुष्य अयोग्य है"],
+      options: [
+        "सभी में कुछ योग्यता होती है",
+        "योग्यता असंभव है",
+        "केवल राजा योग्य है",
+        "हर मनुष्य अयोग्य है",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -548,7 +568,12 @@ const sanskritChapter05 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-05-091',
       question: "“योजकः” का प्रसंगानुकूल अर्थ क्या है?",
-      options: ["विद्वान", "प्रसन्न होता है", "उचित उपयोग करने वाला", "दूर होना"],
+      options: [
+        "विद्वान",
+        "प्रसन्न होता है",
+        "उचित उपयोग करने वाला",
+        "दूर होना",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(

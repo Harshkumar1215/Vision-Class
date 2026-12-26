@@ -86,7 +86,12 @@ const sanskritChapter06 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-06-014',
       question: "प्रकृति माता के अनुसार जीव आपस में कैसे हैं?",
-      options: ["परस्पर आश्रित", "सदा प्रतिस्पर्धी", "सदा शत्रु", "पूर्णतः असंबंधित"],
+      options: [
+        "परस्पर आश्रित",
+        "सदा प्रतिस्पर्धी",
+        "सदा शत्रु",
+        "पूर्णतः असंबंधित",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -110,7 +115,12 @@ const sanskritChapter06 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-06-018',
       question: "इस पाठ से प्रेरित आचरण कौन-सा है?",
-      options: ["झगड़ा बढ़ाना", "दूसरों को नीचा दिखाना", "केवल अपनी प्रशंसा", "सभी की विशेषता का सम्मान"],
+      options: [
+        "झगड़ा बढ़ाना",
+        "दूसरों को नीचा दिखाना",
+        "केवल अपनी प्रशंसा",
+        "सभी की विशेषता का सम्मान",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(

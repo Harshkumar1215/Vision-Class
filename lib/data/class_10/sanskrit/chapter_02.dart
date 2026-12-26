@@ -80,7 +80,12 @@ const sanskritChapter02 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-02-013',
       question: "सियार ने बाघ का उपहास क्यों किया?",
-      options: ["मनुष्य से डरने पर", "वन में रहने पर", "दौड़ने पर", "भूखा होने पर"],
+      options: [
+        "मनुष्य से डरने पर",
+        "वन में रहने पर",
+        "दौड़ने पर",
+        "भूखा होने पर",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -104,7 +109,12 @@ const sanskritChapter02 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-02-017',
       question: "सियार ने बाघ को क्या करने को कहा था?",
-      options: ["फिर उस स्त्री के पास जाने को", "नदी पार करने को", "घर बनाने को", "गाँव छोड़ने को"],
+      options: [
+        "फिर उस स्त्री के पास जाने को",
+        "नदी पार करने को",
+        "घर बनाने को",
+        "गाँव छोड़ने को",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -122,7 +132,12 @@ const sanskritChapter02 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-02-020',
       question: "कथा की प्रमुख शिक्षा क्या है?",
-      options: ["भय का प्रचार करना चाहिए", "बल ही सब कुछ है", "विवेक शारीरिक बल से अधिक प्रभावी है", "छल में फँसना चाहिए"],
+      options: [
+        "भय का प्रचार करना चाहिए",
+        "बल ही सब कुछ है",
+        "विवेक शारीरिक बल से अधिक प्रभावी है",
+        "छल में फँसना चाहिए",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -601,7 +616,8 @@ const sanskritChapter02 = SanskritChapter(
     ),
     SanskritMcq(
       id: 'BSEB-10-SAN-02-100',
-      question: "“तुरंत उपाय सोचने वाली” के लिए पाठ-संबंधित संस्कृत शब्द चुनिए।",
+      question:
+          "“तुरंत उपाय सोचने वाली” के लिए पाठ-संबंधित संस्कृत शब्द चुनिए।",
       options: ["भक्षणम्", "प्रत्युत्पन्नमतिः", "गहनम्", "कौतुकम्"],
       correctIndex: 1,
     ),

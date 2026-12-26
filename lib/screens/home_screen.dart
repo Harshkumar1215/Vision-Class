@@ -57,7 +57,9 @@ class StudentHomeScreen extends StatelessWidget {
         } else if (subject.id == 'sanskrit' && classNum == 10) {
           Navigator.push(
             context,
-            MaterialPageRoute(builder: (_) => const SanskritChapterListScreen()),
+            MaterialPageRoute(
+              builder: (_) => const SanskritChapterListScreen(),
+            ),
           );
         } else if ({
           'history',

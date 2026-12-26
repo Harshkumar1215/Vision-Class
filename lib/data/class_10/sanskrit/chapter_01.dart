@@ -44,7 +44,12 @@ const sanskritChapter01 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-01-007',
       question: "कवि को कहाँ जाना प्रिय है?",
-      options: ["धुएँ के बीच", "कारखाने में", "वनप्रदेश में", "भीड़भाड़ वाले मार्ग पर"],
+      options: [
+        "धुएँ के बीच",
+        "कारखाने में",
+        "वनप्रदेश में",
+        "भीड़भाड़ वाले मार्ग पर",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -62,7 +67,12 @@ const sanskritChapter01 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-01-010',
       question: "कविता किस समस्या पर चिंता व्यक्त करती है?",
-      options: ["पुस्तकों की कमी", "अध्ययन का समय", "वायु और ध्वनि प्रदूषण", "वस्त्रों की कमी"],
+      options: [
+        "पुस्तकों की कमी",
+        "अध्ययन का समय",
+        "वायु और ध्वनि प्रदूषण",
+        "वस्त्रों की कमी",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -74,7 +84,12 @@ const sanskritChapter01 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-01-012',
       question: "कवि का उद्देश्य किसके स्वस्थ जीवन की कामना करना है?",
-      options: ["मानवमात्र के", "केवल राजाओं के", "केवल अपने परिवार के", "केवल व्यापारियों के"],
+      options: [
+        "मानवमात्र के",
+        "केवल राजाओं के",
+        "केवल अपने परिवार के",
+        "केवल व्यापारियों के",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -104,7 +119,12 @@ const sanskritChapter01 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-01-017',
       question: "इस कविता से कौन-सा व्यवहार प्रेरित होता है?",
-      options: ["वृक्ष काटना", "प्रकृति की रक्षा", "अनावश्यक शोर करना", "अधिक धुआँ फैलाना"],
+      options: [
+        "वृक्ष काटना",
+        "प्रकृति की रक्षा",
+        "अनावश्यक शोर करना",
+        "अधिक धुआँ फैलाना",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(

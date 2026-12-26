@@ -17,10 +17,13 @@ class SanskritChapterListScreen extends StatelessWidget {
     appBar: AppBar(title: const Text(_subject)),
     body: VisionScreenBody(
       children: [
-        for (final book in class10SanskritChapters.map((c) => c.book).toSet()) ...[
+        for (final book
+            in class10SanskritChapters.map((c) => c.book).toSet()) ...[
           VisionSectionTitle(book),
           const SizedBox(height: VisionSpacing.item),
-          for (final chapter in class10SanskritChapters.where((c) => c.book == book))
+          for (final chapter in class10SanskritChapters.where(
+            (c) => c.book == book,
+          ))
             Padding(
               padding: const EdgeInsets.only(bottom: VisionSpacing.item),
               child: VisionCard(

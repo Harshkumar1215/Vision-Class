@@ -14,7 +14,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-002',
       question: "प्रत्यय: “कर्तव्यम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["कृ + तव्यत्", "लिख् + तव्यत्", "रक्ष् + अनीयर्", "बुद्धि + मतुप्"],
+      options: [
+        "कृ + तव्यत्",
+        "लिख् + तव्यत्",
+        "रक्ष् + अनीयर्",
+        "बुद्धि + मतुप्",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -122,7 +127,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-020',
       question: "प्रत्यय: “खादितव्यम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["भू + तव्यत्", "लिख् + तव्यत्", "खाद् + तव्यत्", "वन्द् + अनीयर्"],
+      options: [
+        "भू + तव्यत्",
+        "लिख् + तव्यत्",
+        "खाद् + तव्यत्",
+        "वन्द् + अनीयर्",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -146,7 +156,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-024',
       question: "प्रत्यय: “पठनीयम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["श्रु + अनीयर्", "बुद्धि + मतुप्", "पठ् + अनीयर्", "लिख् + तव्यत्"],
+      options: [
+        "श्रु + अनीयर्",
+        "बुद्धि + मतुप्",
+        "पठ् + अनीयर्",
+        "लिख् + तव्यत्",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -182,7 +197,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-030',
       question: "प्रत्यय: “दर्शनीयम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["श्रु + अनीयर्", "दृश् + अनीयर्", "श्रु + क्तवतु", "लिख् + अनीयर्"],
+      options: [
+        "श्रु + अनीयर्",
+        "दृश् + अनीयर्",
+        "श्रु + क्तवतु",
+        "लिख् + अनीयर्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -194,7 +214,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-032',
       question: "प्रत्यय: “वन्दनीयम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["लिख् + क्त", "लिख् + तव्यत्", "दृश् + तव्यत्", "वन्द् + अनीयर्"],
+      options: [
+        "लिख् + क्त",
+        "लिख् + तव्यत्",
+        "दृश् + तव्यत्",
+        "वन्द् + अनीयर्",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -410,7 +435,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-068',
       question: "प्रत्यय: “लिखितवान्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["दृश् + क्त", "लिख् + क्तवतु", "स्मृ + अनीयर्", "श्रु + अनीयर्"],
+      options: [
+        "दृश् + क्त",
+        "लिख् + क्तवतु",
+        "स्मृ + अनीयर्",
+        "श्रु + अनीयर्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -518,7 +548,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-086',
       question: "प्रत्यय: “मित्रत्वम्” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["मित्र + त्व", "दृश् + अनीयर्", "लिख् + तव्यत्", "लिख् + क्तवतु"],
+      options: [
+        "मित्र + त्व",
+        "दृश् + अनीयर्",
+        "लिख् + तव्यत्",
+        "लिख् + क्तवतु",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -566,7 +601,12 @@ const sanskritChapter18 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-18-094',
       question: "प्रत्यय: “सुन्दरता” का सही मूल रूप/विग्रह चुनिए।",
-      options: ["सुन्दर + तल्", "पठ् + अनीयर्", "लिख् + अनीयर्", "गम् + क्तवतु"],
+      options: [
+        "सुन्दर + तल्",
+        "पठ् + अनीयर्",
+        "लिख् + अनीयर्",
+        "गम् + क्तवतु",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
