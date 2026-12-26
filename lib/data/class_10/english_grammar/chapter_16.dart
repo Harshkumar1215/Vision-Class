@@ -1,4303 +1,3506 @@
-BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
-Chapter 16: Spelling Correction
-Set 1: Questions 1–100
-Total Question Bank: 500 MCQs
-
-TOPIC 1: CHOOSE THE CORRECT SPELLING
-(FIRST 100 OUT OF 150 MCQs)
-
-Q1. Choose the correctly spelt word.
-A) Accomodation
-B) Accommodation
-C) Acommodation
-D) Accommadation
-Answer: B) Accommodation
-Explanation: "Accommodation" is correctly spelt with double c and double m.
-
-Q2. Choose the correctly spelt word.
-A) Acheivement
-B) Achievment
-C) Achievement
-D) Acheivment
-Answer: C) Achievement
-Explanation: "Achievement" means something accomplished through effort.
-
-Q3. Choose the correctly spelt word.
-A) Beautiful
-B) Beautifull
-C) Beutiful
-D) Beauteful
-Answer: A) Beautiful
-Explanation: "Beautiful" is formed from "beauty" and the suffix "ful".
-
-Q4. Choose the correctly spelt word.
-A) Begining
-B) Beggining
-C) Begginning
-D) Beginning
-Answer: D) Beginning
-Explanation: The final n in "begin" is doubled before adding ing.
-
-Q5. Choose the correctly spelt word.
-A) Beleive
-B) Believe
-C) Belive
-D) Beleev
-Answer: B) Believe
-Explanation: "Believe" is correctly spelt with ie after l.
-
-Q6. Choose the correctly spelt word.
-A) Buisness
-B) Bussiness
-C) Business
-D) Busines
-Answer: C) Business
-Explanation: The correct spelling is B-U-S-I-N-E-S-S.
-
-Q7. Choose the correctly spelt word.
-A) Calendar
-B) Calender
-C) Calandar
-D) Callendar
-Answer: A) Calendar
-Explanation: "Calendar" is correctly spelt with ar at the end.
-
-Q8. Choose the correctly spelt word.
-A) Catagory
-B) Categary
-C) Cattegory
-D) Category
-Answer: D) Category
-Explanation: "Category" means a class or group of similar things.
-
-Q9. Choose the correctly spelt word.
-A) Cemetry
-B) Cemetery
-C) Cemetary
-D) Cemmetery
-Answer: B) Cemetery
-Explanation: "Cemetery" contains three instances of the letter e.
-
-Q10. Choose the correctly spelt word.
-A) Collegue
-B) Coleague
-C) Colleague
-D) Collague
-Answer: C) Colleague
-Explanation: "Colleague" is correctly spelt with double l and the ending eague.
-
-Q11. Choose the correctly spelt word.
-A) Committee
-B) Commitee
-C) Committe
-D) Commettee
-Answer: A) Committee
-Explanation: "Committee" contains double m, double t and double e.
-
-Q12. Choose the correctly spelt word.
-A) Comunication
-B) Communicetion
-C) Communicashion
-D) Communication
-Answer: D) Communication
-Explanation: "Communication" is correctly spelt with double m.
-
-Q13. Choose the correctly spelt word.
-A) Competetion
-B) Competition
-C) Compitition
-D) Competision
-Answer: B) Competition
-Explanation: The correct spelling is C-O-M-P-E-T-I-T-I-O-N.
-
-Q14. Choose the correctly spelt word.
-A) Concious
-B) Consious
-C) Conscious
-D) Conscous
-Answer: C) Conscious
-Explanation: "Conscious" contains the letter sequence sc and ends in ious.
-
-Q15. Choose the correctly spelt word.
-A) Courage
-B) Courrage
-C) Curage
-D) Courag
-Answer: A) Courage
-Explanation: "Courage" means bravery or the ability to face fear.
-
-Q16. Choose the correctly spelt word.
-A) Curiosityy
-B) Curiousity
-C) Curiosety
-D) Curiosity
-Answer: D) Curiosity
-Explanation: "Curiosity" means a strong desire to know or learn something.
-
-Q17. Choose the correctly spelt word.
-A) Decission
-B) Decision
-C) Desicion
-D) Decison
-Answer: B) Decision
-Explanation: "Decision" is correctly spelt with the ending sion.
-
-Q18. Choose the correctly spelt word.
-A) Definately
-B) Definetely
-C) Definitely
-D) Definatly
-Answer: C) Definitely
-Explanation: "Definitely" is formed by adding ly to "definite".
-
-Q19. Choose the correctly spelt word.
-A) Description
-B) Discription
-C) Descripsion
-D) Descreption
-Answer: A) Description
-Explanation: "Description" is correctly spelt with the ending ption.
-
-Q20. Choose the correctly spelt word.
-A) Developement
-B) Develpment
-C) Devlopment
-D) Development
-Answer: D) Development
-Explanation: "Development" is formed by adding ment to "develop".
-
-Q21. Choose the correctly spelt word.
-A) Dictionery
-B) Dictionary
-C) Dictonary
-D) Dictinary
-Answer: B) Dictionary
-Explanation: "Dictionary" is correctly spelt with the ending ary.
-
-Q22. Choose the correctly spelt word.
-A) Diffrence
-B) Differance
-C) Difference
-D) Diference
-Answer: C) Difference
-Explanation: "Difference" contains double f and ends in ence.
-
-Q23. Choose the correctly spelt word.
-A) Difficult
-B) Dificult
-C) Diffecult
-D) Difficultt
-Answer: A) Difficult
-Explanation: "Difficult" is correctly spelt with double f.
-
-Q24. Choose the correctly spelt word.
-A) Disipline
-B) Decipline
-C) Disciplene
-D) Discipline
-Answer: D) Discipline
-Explanation: The correct spelling contains the letter sequence sci.
-
-Q25. Choose the correctly spelt word.
-A) Dissapear
-B) Disappear
-C) Disapear
-D) Dissappear
-Answer: B) Disappear
-Explanation: "Disappear" contains one s and double p.
-
-Q26. Choose the correctly spelt word.
-A) Edukation
-B) Educasion
-C) Education
-D) Educetion
-Answer: C) Education
-Explanation: "Education" is correctly spelt with the ending ation.
-
-Q27. Choose the correctly spelt word.
-A) Embarrass
-B) Embarass
-C) Embarras
-D) Embaras
-Answer: A) Embarrass
-Explanation: "Embarrass" contains double r and double s.
-
-Q28. Choose the correctly spelt word.
-A) Enviroment
-B) Envirenment
-C) Environmant
-D) Environment
-Answer: D) Environment
-Explanation: "Environment" is correctly spelt with n before ment.
-
-Q29. Choose the correctly spelt word.
-A) Equiptment
-B) Equipment
-C) Equipmant
-D) Equepment
-Answer: B) Equipment
-Explanation: "Equipment" is formed by adding ment to "equip".
-
-Q30. Choose the correctly spelt word.
-A) Exelent
-B) Excelent
-C) Excellent
-D) Excellant
-Answer: C) Excellent
-Explanation: "Excellent" contains double l and ends in ent.
-
-Q31. Choose the correctly spelt word.
-A) Exercise
-B) Excercise
-C) Exersise
-D) Exercice
-Answer: A) Exercise
-Explanation: The correct spelling is E-X-E-R-C-I-S-E.
-
-Q32. Choose the correctly spelt word.
-A) Experiance
-B) Experiense
-C) Expereince
-D) Experience
-Answer: D) Experience
-Explanation: "Experience" is correctly spelt with the ending ience.
-
-Q33. Choose the correctly spelt word.
-A) Explaination
-B) Explanation
-C) Explenation
-D) Explanasion
-Answer: B) Explanation
-Explanation: "Explanation" does not contain an i after a.
-
-Q34. Choose the correctly spelt word.
-A) Familliar
-B) Familier
-C) Familiar
-D) Familar
-Answer: C) Familiar
-Explanation: "Familiar" contains one l and ends in iar.
-
-Q35. Choose the correctly spelt word.
-A) February
-B) Febuary
-C) Februry
-D) Februery
-Answer: A) February
-Explanation: "February" contains an r immediately after b.
-
-Q36. Choose the correctly spelt word.
-A) Foriegn
-B) Foregin
-C) Forein
-D) Foreign
-Answer: D) Foreign
-Explanation: "Foreign" contains the letter sequence eign.
-
-Q37. Choose the correctly spelt word.
-A) Fourty
-B) Forty
-C) Fortey
-D) Fortty
-Answer: B) Forty
-Explanation: "Forty" is written without the letter u.
-
-Q38. Choose the correctly spelt word.
-A) Freind
-B) Frend
-C) Friend
-D) Friand
-Answer: C) Friend
-Explanation: "Friend" contains ie after r.
-
-Q39. Choose the correctly spelt word.
-A) Government
-B) Goverment
-C) Governmant
-D) Govarnment
-Answer: A) Government
-Explanation: "Government" is formed by adding ment to "govern".
-
-Q40. Choose the correctly spelt word.
-A) Grammer
-B) Gramar
-C) Grammaar
-D) Grammar
-Answer: D) Grammar
-Explanation: "Grammar" contains double m and ends in ar.
-
-Q41. Choose the correctly spelt word.
-A) Greatful
-B) Grateful
-C) Gratfull
-D) Gratefull
-Answer: B) Grateful
-Explanation: "Grateful" means thankful and is spelt with one l at the end.
-
-Q42. Choose the correctly spelt word.
-A) Gaurantee
-B) Guarentee
-C) Guarantee
-D) Guarrantee
-Answer: C) Guarantee
-Explanation: "Guarantee" begins with guar and ends in antee.
-
-Q43. Choose the correctly spelt word.
-A) Happiness
-B) Happyness
-C) Hapiness
-D) Happines
-Answer: A) Happiness
-Explanation: The final y of "happy" changes to i before adding ness.
-
-Q44. Choose the correctly spelt word.
-A) Helth
-B) Healthe
-C) Haelth
-D) Health
-Answer: D) Health
-Explanation: "Health" contains the vowel combination ea.
-
-Q45. Choose the correctly spelt word.
-A) Hiestory
-B) History
-C) Histary
-D) Histroy
-Answer: B) History
-Explanation: The correct spelling is H-I-S-T-O-R-Y.
-
-Q46. Choose the correctly spelt word.
-A) Immediatly
-B) Imediately
-C) Immediately
-D) Immedietely
-Answer: C) Immediately
-Explanation: "Immediately" contains double m and ends in ately.
-
-Q47. Choose the correctly spelt word.
-A) Independent
-B) Independant
-C) Independet
-D) Indepandent
-Answer: A) Independent
-Explanation: "Independent" is correctly spelt with the ending ent.
-
-Q48. Choose the correctly spelt word.
-A) Inteligent
-B) Intelligant
-C) Inteligant
-D) Intelligent
-Answer: D) Intelligent
-Explanation: "Intelligent" contains double l and ends in ent.
-
-Q49. Choose the correctly spelt word.
-A) Intresting
-B) Interesting
-C) Intersting
-D) Intaresting
-Answer: B) Interesting
-Explanation: "Interesting" is formed by adding ing to "interest".
-
-Q50. Choose the correctly spelt word.
-A) Knowlege
-B) Knowladge
-C) Knowledge
-D) Knowlidge
-Answer: C) Knowledge
-Explanation: "Knowledge" contains the letter sequence dge at the end.
-
-Q51. Choose the correctly spelt word.
-A) Language
-B) Langauge
-C) Languge
-D) Languaje
-Answer: A) Language
-Explanation: The correct spelling is L-A-N-G-U-A-G-E.
-
-Q52. Choose the correctly spelt word.
-A) Libary
-B) Librery
-C) Librrary
-D) Library
-Answer: D) Library
-Explanation: "Library" contains an r after b and ends in ary.
-
-Q53. Choose the correctly spelt word.
-A) Litrature
-B) Literature
-C) Litereture
-D) Litreture
-Answer: B) Literature
-Explanation: "Literature" is correctly spelt with the ending ature.
-
-Q54. Choose the correctly spelt word.
-A) Maintainance
-B) Maintanance
-C) Maintenance
-D) Maintenence
-Answer: C) Maintenance
-Explanation: "Maintenance" is correctly spelt with the ending enance.
-
-Q55. Choose the correctly spelt word.
-A) Marriage
-B) Mariage
-C) Marrige
-D) Marraige
-Answer: A) Marriage
-Explanation: "Marriage" contains double r and ends in iage.
-
-Q56. Choose the correctly spelt word.
-A) Mathamatics
-B) Mathemetics
-C) Matematics
-D) Mathematics
-Answer: D) Mathematics
-Explanation: The correct spelling is M-A-T-H-E-M-A-T-I-C-S.
-
-Q57. Choose the correctly spelt word.
-A) Medecine
-B) Medicine
-C) Medisine
-D) Medcine
-Answer: B) Medicine
-Explanation: "Medicine" is correctly spelt with the ending icine.
-
-Q58. Choose the correctly spelt word.
-A) Messanger
-B) Mesenger
-C) Messenger
-D) Messengar
-Answer: C) Messenger
-Explanation: "Messenger" contains double s and ends in enger.
-
-Q59. Choose the correctly spelt word.
-A) Necessary
-B) Neccessary
-C) Necesary
-D) Neccesary
-Answer: A) Necessary
-Explanation: "Necessary" contains one c and double s.
-
-Q60. Choose the correctly spelt word.
-A) Neice
-B) Niecee
-C) Neese
-D) Niece
-Answer: D) Niece
-Explanation: "Niece" is correctly spelt with ie after n.
-
-Q61. Choose the correctly spelt word.
-A) Occassion
-B) Occasion
-C) Ocassion
-D) Occation
-Answer: B) Occasion
-Explanation: "Occasion" contains double c and one s.
-
-Q62. Choose the correctly spelt word.
-A) Oportunity
-B) Oppertunity
-C) Opportunity
-D) Opportunety
-Answer: C) Opportunity
-Explanation: "Opportunity" contains double p and ends in unity.
-
-Q63. Choose the correctly spelt word.
-A) Original
-B) Orignal
-C) Origenal
-D) Orriginal
-Answer: A) Original
-Explanation: The correct spelling is O-R-I-G-I-N-A-L.
-
-Q64. Choose the correctly spelt word.
-A) Parliment
-B) Parliamant
-C) Parleament
-D) Parliament
-Answer: D) Parliament
-Explanation: "Parliament" contains the letter sequence lia.
-
-Q65. Choose the correctly spelt word.
-A) Patiance
-B) Patience
-C) Pateince
-D) Patiense
-Answer: B) Patience
-Explanation: "Patience" is correctly spelt with the ending ience.
-
-Q66. Choose the correctly spelt word.
-A) Peice
-B) Pease
-C) Piece
-D) Peicee
-Answer: C) Piece
-Explanation: "Piece" contains ie after p.
-
-Q67. Choose the correctly spelt word.
-A) Pleasant
-B) Pleasent
-C) Plesant
-D) Pleasunt
-Answer: A) Pleasant
-Explanation: "Pleasant" is correctly spelt with the ending ant.
-
-Q68. Choose the correctly spelt word.
-A) Polution
-B) Pollusion
-C) Polluttion
-D) Pollution
-Answer: D) Pollution
-Explanation: "Pollution" contains double l and ends in tion.
-
-Q69. Choose the correctly spelt word.
-A) Posession
-B) Possession
-C) Possesion
-D) Possetion
-Answer: B) Possession
-Explanation: "Possession" contains two pairs of double s.
-
-Q70. Choose the correctly spelt word.
-A) Privilage
-B) Priviledge
-C) Privilege
-D) Privelege
-Answer: C) Privilege
-Explanation: "Privilege" ends in lege and does not contain d.
-
-Q71. Choose the correctly spelt word.
-A) Pronunciation
-B) Pronounciation
-C) Pronunciasion
-D) Pronounciasion
-Answer: A) Pronunciation
-Explanation: "Pronunciation" is correctly spelt with nunc rather than nounc.
-
-Q72. Choose the correctly spelt word.
-A) Publicasion
-B) Publikation
-C) Publicetion
-D) Publication
-Answer: D) Publication
-Explanation: "Publication" is correctly spelt with the ending ation.
-
-Q73. Choose the correctly spelt word.
-A) Quetion
-B) Question
-C) Quesstion
-D) Questian
-Answer: B) Question
-Explanation: The correct spelling is Q-U-E-S-T-I-O-N.
-
-Q74. Choose the correctly spelt word.
-A) Recieve
-B) Receeve
-C) Receive
-D) Receve
-Answer: C) Receive
-Explanation: "Receive" contains ei after c.
-
-Q75. Choose the correctly spelt word.
-A) Recommend
-B) Recomend
-C) Reccommend
-D) Recommmend
-Answer: A) Recommend
-Explanation: "Recommend" contains one c and double m.
-
-Q76. Choose the correctly spelt word.
-A) Referance
-B) Refference
-C) Referense
-D) Reference
-Answer: D) Reference
-Explanation: "Reference" contains one f and ends in ence.
-
-Q77. Choose the correctly spelt word.
-A) Religeous
-B) Religious
-C) Religous
-D) Relijious
-Answer: B) Religious
-Explanation: "Religious" is correctly spelt with the ending gious.
-
-Q78. Choose the correctly spelt word.
-A) Remembar
-B) Remeber
-C) Remember
-D) Remmember
-Answer: C) Remember
-Explanation: The correct spelling is R-E-M-E-M-B-E-R.
-
-Q79. Choose the correctly spelt word.
-A) Restaurant
-B) Resturant
-C) Restaurent
-D) Restorant
-Answer: A) Restaurant
-Explanation: "Restaurant" contains the vowel combination au and ends in ant.
-
-Q80. Choose the correctly spelt word.
-A) Rythym
-B) Rhytham
-C) Rythm
-D) Rhythm
-Answer: D) Rhythm
-Explanation: The correct spelling is R-H-Y-T-H-M.
-
-Q81. Choose the correctly spelt word.
-A) Sacrifise
-B) Sacrifice
-C) Sacrefice
-D) Sacrifiece
-Answer: B) Sacrifice
-Explanation: "Sacrifice" is correctly spelt with the ending fice.
-
-Q82. Choose the correctly spelt word.
-A) Scince
-B) Sceince
-C) Science
-D) Sciance
-Answer: C) Science
-Explanation: "Science" contains the letter sequence sci.
-
-Q83. Choose the correctly spelt word.
-A) Secretary
-B) Secratary
-C) Secretoryy
-D) Secretery
-Answer: A) Secretary
-Explanation: "Secretary" is correctly spelt with the ending ary.
-
-Q84. Choose the correctly spelt word.
-A) Seperate
-B) Seperete
-C) Separete
-D) Separate
-Answer: D) Separate
-Explanation: "Separate" contains a after p, not e.
-
-Q85. Choose the correctly spelt word.
-A) Similer
-B) Similar
-C) Simillar
-D) Simmilar
-Answer: B) Similar
-Explanation: "Similar" contains one m and one l and ends in ar.
-
-Q86. Choose the correctly spelt word.
-A) Sincerly
-B) Sincerelly
-C) Sincerely
-D) Sincierely
-Answer: C) Sincerely
-Explanation: "Sincerely" is formed by adding ly to "sincere".
-
-Q87. Choose the correctly spelt word.
-A) Soldier
-B) Soldeir
-C) Soldiar
-D) Souldier
-Answer: A) Soldier
-Explanation: "Soldier" is correctly spelt with the ending dier.
-
-Q88. Choose the correctly spelt word.
-A) Speach
-B) Speeche
-C) Speetch
-D) Speech
-Answer: D) Speech
-Explanation: "Speech" contains double e followed by ch.
-
-Q89. Choose the correctly spelt word.
-A) Sucess
-B) Success
-C) Succes
-D) Sucsess
-Answer: B) Success
-Explanation: "Success" contains double c and double s.
-
-Q90. Choose the correctly spelt word.
-A) Suprise
-B) Surprizee
-C) Surprise
-D) Surprice
-Answer: C) Surprise
-Explanation: "Surprise" contains an r before p and ends in rise.
-
-Q91. Choose the correctly spelt word.
-A) Temperature
-B) Temprature
-C) Tempereture
-D) Temparature
-Answer: A) Temperature
-Explanation: "Temperature" is correctly spelt with the ending ature.
-
-Q92. Choose the correctly spelt word.
-A) Tommorow
-B) Tommorrow
-C) Tomorow
-D) Tomorrow
-Answer: D) Tomorrow
-Explanation: "Tomorrow" contains one m and double r.
-
-Q93. Choose the correctly spelt word.
-A) Tounge
-B) Tongue
-C) Tong
-D) Tongoue
-Answer: B) Tongue
-Explanation: The correct spelling is T-O-N-G-U-E.
-
-Q94. Choose the correctly spelt word.
-A) Twelth
-B) Twelvth
-C) Twelfth
-D) Twelfeth
-Answer: C) Twelfth
-Explanation: The ordinal form of twelve is "twelfth", containing f before th.
-
-Q95. Choose the correctly spelt word.
-A) Understand
-B) Understend
-C) Undarstand
-D) Understant
-Answer: A) Understand
-Explanation: "Understand" is formed from the words "under" and "stand".
-
-Q96. Choose the correctly spelt word.
-A) Univercity
-B) Universety
-C) Universty
-D) University
-Answer: D) University
-Explanation: "University" is correctly spelt with the ending sity.
-
-Q97. Choose the correctly spelt word.
-A) Vegitable
-B) Vegetable
-C) Vegetabel
-D) Vegtable
-Answer: B) Vegetable
-Explanation: The correct spelling is V-E-G-E-T-A-B-L-E.
-
-Q98. Choose the correctly spelt word.
-A) Villiage
-B) Vilage
-C) Village
-D) Villaje
-Answer: C) Village
-Explanation: "Village" contains double l and ends in age.
-
-Q99. Choose the correctly spelt word.
-A) Wednesday
-B) Wensday
-C) Wednsday
-D) Wednesdey
-Answer: A) Wednesday
-Explanation: "Wednesday" contains a silent first d in standard pronunciation.
-
-Q100. Choose the correctly spelt word.
-A) Writting
-B) Writtingg
-C) Writeing
-D) Writing
-Answer: D) Writing
-Explanation: The final silent e of "write" is removed before adding ing.
-
-
- BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
-Chapter 16: Spelling Correction
-Set 2: Questions 101–200
-Total Question Bank: 500 MCQs
-
-TOPIC 1: CHOOSE THE CORRECT SPELLING
-(REMAINING 50 MCQs)
-
-Q101. Choose the correctly spelt word.
-A) Abscence
-B) Absance
-C) Absence
-D) Absense
-Answer: C) Absence
-Explanation: "Absence" is correctly spelt with the ending ence.
-
-Q102. Choose the correctly spelt word.
-A) Accident
-B) Acident
-C) Accidant
-D) Accedent
-Answer: A) Accident
-Explanation: "Accident" contains double c and ends in ent.
-
-Q103. Choose the correctly spelt word.
-A) Adress
-B) Addres
-C) Adddress
-D) Address
-Answer: D) Address
-Explanation: "Address" contains double d and double s.
-
-Q104. Choose the correctly spelt word.
-A) Advertisment
-B) Advertisement
-C) Advertiesment
-D) Advertisament
-Answer: B) Advertisement
-Explanation: "Advertisement" is formed by adding ment to "advertise".
-
-Q105. Choose the correctly spelt word.
-A) Agriculture
-B) Agricultur
-C) Agricalture
-D) Agricultare
-Answer: A) Agriculture
-Explanation: The correct spelling is A-G-R-I-C-U-L-T-U-R-E.
-
-Q106. Choose the correctly spelt word.
-A) Amature
-B) Amatuer
-C) Amatere
-D) Amateur
-Answer: D) Amateur
-Explanation: "Amateur" is correctly spelt with the ending teur.
-
-Q107. Choose the correctly spelt word.
-A) Ancester
-B) Ancesstor
-C) Ancestor
-D) Ancistar
-Answer: C) Ancestor
-Explanation: "Ancestor" is correctly spelt with the ending stor.
-
-Q108. Choose the correctly spelt word.
-A) Aniversary
-B) Anniversary
-C) Anniversery
-D) Annivarsary
-Answer: B) Anniversary
-Explanation: "Anniversary" contains double n and ends in ary.
-
-Q109. Choose the correctly spelt word.
-A) Appearence
-B) Apearance
-C) Apperance
-D) Appearance
-Answer: D) Appearance
-Explanation: "Appearance" contains double p and ends in ance.
-
-Q110. Choose the correctly spelt word.
-A) Argument
-B) Arguement
-C) Argumant
-D) Argement
-Answer: A) Argument
-Explanation: The final e of "argue" is removed before adding ment.
-
-Q111. Choose the correctly spelt word.
-A) Artifical
-B) Artifficial
-C) Artificial
-D) Artifisial
-Answer: C) Artificial
-Explanation: "Artificial" is correctly spelt with the ending ficial.
-
-Q112. Choose the correctly spelt word.
-A) Athalete
-B) Athlete
-C) Athelete
-D) Athleet
-Answer: B) Athlete
-Explanation: The correct spelling is A-T-H-L-E-T-E.
-
-Q113. Choose the correctly spelt word.
-A) Attendance
-B) Attendence
-C) Atendance
-D) Attandance
-Answer: A) Attendance
-Explanation: "Attendance" contains double t and ends in ance.
-
-Q114. Choose the correctly spelt word.
-A) Autharity
-B) Authoraty
-C) Authoritty
-D) Authority
-Answer: D) Authority
-Explanation: "Authority" is correctly spelt with the ending ority.
-
-Q115. Choose the correctly spelt word.
-A) Awfull
-B) Awful
-C) Aweful
-D) Awfell
-Answer: B) Awful
-Explanation: "Awful" contains one l at the end and no e after w.
-
-Q116. Choose the correctly spelt word.
-A) Balence
-B) Ballance
-C) Balance
-D) Balancce
-Answer: C) Balance
-Explanation: "Balance" contains one l and ends in ance.
-
-Q117. Choose the correctly spelt word.
-A) Boundary
-B) Boundry
-C) Boundery
-D) Boundarry
-Answer: A) Boundary
-Explanation: "Boundary" is correctly spelt with the ending dary.
-
-Q118. Choose the correctly spelt word.
-A) Breth
-B) Breaath
-C) Breathh
-D) Breath
-Answer: D) Breath
-Explanation: "Breath" is a noun containing the vowel combination ea.
-
-Q119. Choose the correctly spelt word.
-A) Bulding
-B) Buidling
-C) Building
-D) Buildding
-Answer: C) Building
-Explanation: "Building" is formed by adding ing to "build".
-
-Q120. Choose the correctly spelt word.
-A) Canditate
-B) Candidate
-C) Candidete
-D) Candidatte
-Answer: B) Candidate
-Explanation: The correct spelling is C-A-N-D-I-D-A-T-E.
-
-Q121. Choose the correctly spelt word.
-A) Certificate
-B) Certificete
-C) Certifikate
-D) Certifficate
-Answer: A) Certificate
-Explanation: "Certificate" is correctly spelt with the ending ficate.
-
-Q122. Choose the correctly spelt word.
-A) Charecter
-B) Charactor
-C) Charracter
-D) Character
-Answer: D) Character
-Explanation: "Character" begins with ch and ends in acter.
-
-Q123. Choose the correctly spelt word.
-A) Choclate
-B) Chocolate
-C) Chocollate
-D) Chocolatte
-Answer: B) Chocolate
-Explanation: The correct spelling is C-H-O-C-O-L-A-T-E.
-
-Q124. Choose the correctly spelt word.
-A) Circumstence
-B) Circumstanc
-C) Circumstance
-D) Circumstancee
-Answer: C) Circumstance
-Explanation: "Circumstance" is correctly spelt with the ending stance.
-
-Q125. Choose the correctly spelt word.
-A) Comfortable
-B) Comforteble
-C) Comfertable
-D) Comfortabel
-Answer: A) Comfortable
-Explanation: "Comfortable" is formed by adding able to "comfort".
-
-Q126. Choose the correctly spelt word.
-A) Comersial
-B) Commerciall
-C) Commerical
-D) Commercial
-Answer: D) Commercial
-Explanation: "Commercial" contains double m and ends in cial.
-
-Q127. Choose the correctly spelt word.
-A) Confidance
-B) Confidense
-C) Confidence
-D) Confiddence
-Answer: C) Confidence
-Explanation: "Confidence" is correctly spelt with the ending ence.
-
-Q128. Choose the correctly spelt word.
-A) Congratulationn
-B) Congratulation
-C) Congratulasion
-D) Congretulation
-Answer: B) Congratulation
-Explanation: "Congratulation" is correctly spelt with the ending lation.
-
-Q129. Choose the correctly spelt word.
-A) Conveniance
-B) Convinience
-C) Conveniense
-D) Convenience
-Answer: D) Convenience
-Explanation: "Convenience" contains the ending nience.
-
-Q130. Choose the correctly spelt word.
-A) Conversation
-B) Conversasion
-C) Conversetion
-D) Convarsation
-Answer: A) Conversation
-Explanation: "Conversation" is correctly spelt with the ending sation.
-
-Q131. Choose the correctly spelt word.
-A) Cretaive
-B) Creative
-C) Creativ
-D) Creattive
-Answer: B) Creative
-Explanation: "Creative" is correctly spelt with the ending tive.
-
-Q132. Choose the correctly spelt word.
-A) Delisious
-B) Deliceous
-C) Delicious
-D) Delicius
-Answer: C) Delicious
-Explanation: "Delicious" is correctly spelt with the ending cious.
-
-Q133. Choose the correctly spelt word.
-A) Democracy
-B) Democrasy
-C) Democrecy
-D) Demmocracy
-Answer: A) Democracy
-Explanation: "Democracy" is correctly spelt with the ending cracy.
-
-Q134. Choose the correctly spelt word.
-A) Disapointment
-B) Dissappointment
-C) Disappointmant
-D) Disappointment
-Answer: D) Disappointment
-Explanation: "Disappointment" contains one s and double p.
-
-Q135. Choose the correctly spelt word.
-A) Diseese
-B) Disese
-C) Disease
-D) Disaese
-Answer: C) Disease
-Explanation: The correct spelling is D-I-S-E-A-S-E.
-
-Q136. Choose the correctly spelt word.
-A) Distence
-B) Distance
-C) Distanse
-D) Distannce
-Answer: B) Distance
-Explanation: "Distance" is correctly spelt with the ending ance.
-
-Q137. Choose the correctly spelt word.
-A) Economy
-B) Econommy
-C) Econamy
-D) Econnomy
-Answer: A) Economy
-Explanation: The correct spelling is E-C-O-N-O-M-Y.
-
-Q138. Choose the correctly spelt word.
-A) Efficiant
-B) Eficient
-C) Effisient
-D) Efficient
-Answer: D) Efficient
-Explanation: "Efficient" contains double f and ends in cient.
-
-Q139. Choose the correctly spelt word.
-A) Eligable
-B) Eligible
-C) Ellegible
-D) Eligibel
-Answer: B) Eligible
-Explanation: "Eligible" is correctly spelt with the ending ible.
-
-Q140. Choose the correctly spelt word.
-A) Encorage
-B) Encourege
-C) Encourage
-D) Encourrage
-Answer: C) Encourage
-Explanation: "Encourage" is correctly spelt with the vowel combination ou.
-
-Q141. Choose the correctly spelt word.
-A) Entertainment
-B) Entertainmant
-C) Entertenment
-D) Entertainnment
-Answer: A) Entertainment
-Explanation: "Entertainment" is formed by adding ment to "entertain".
-
-Q142. Choose the correctly spelt word.
-A) Enthusiam
-B) Enthusiasum
-C) Enthuseasm
-D) Enthusiasm
-Answer: D) Enthusiasm
-Explanation: "Enthusiasm" is correctly spelt with the ending siasm.
-
-Q143. Choose the correctly spelt word.
-A) Essensial
-B) Esential
-C) Essential
-D) Essentail
-Answer: C) Essential
-Explanation: "Essential" contains double s and ends in tial.
-
-Q144. Choose the correctly spelt word.
-A) Exagerate
-B) Exaggerate
-C) Exagerrate
-D) Exaggerete
-Answer: B) Exaggerate
-Explanation: "Exaggerate" contains double g and one r.
-
-Q145. Choose the correctly spelt word.
-A) Existense
-B) Existance
-C) Exsistence
-D) Existence
-Answer: D) Existence
-Explanation: "Existence" is correctly spelt with the ending ence.
-
-Q146. Choose the correctly spelt word.
-A) Extraordinary
-B) Extraordinery
-C) Extraordenary
-D) Extrordinary
-Answer: A) Extraordinary
-Explanation: "Extraordinary" combines "extra" and "ordinary".
-
-Q147. Choose the correctly spelt word.
-A) Fascinate
-B) Fashinate
-C) Facinate
-D) Fascinnate
-Answer: A) Fascinate
-Explanation: "Fascinate" contains the letter sequence sci.
-
-Q148. Choose the correctly spelt word.
-A) Faverite
-B) Favouritte
-C) Favourite
-D) Favourate
-Answer: C) Favourite
-Explanation: "Favourite" is the standard British English spelling.
-
-Q149. Choose the correctly spelt word.
-A) Finantial
-B) Financial
-C) Financiel
-D) Finencial
-Answer: B) Financial
-Explanation: "Financial" is correctly spelt with the ending cial.
-
-Q150. Choose the correctly spelt word.
-A) Fundamantal
-B) Fundemental
-C) Fundamentel
-D) Fundamental
-Answer: D) Fundamental
-Explanation: "Fundamental" is correctly spelt with the ending mental.
-
-
-TOPIC 2: IDENTIFY THE INCORRECT SPELLING
-(FIRST 50 OUT OF 100 MCQs)
-
-Q151. Identify the incorrectly spelt word.
-A) Teacher
-B) Student
-C) Principel
-D) Classroom
-Answer: C) Principel
-Explanation: The correct spelling is "Principal", referring to the head of a school.
-
-Q152. Identify the incorrectly spelt word.
-A) Hospitel
-B) Doctor
-C) Nurse
-D) Patient
-Answer: A) Hospitel
-Explanation: The correct spelling is "Hospital".
-
-Q153. Identify the incorrectly spelt word.
-A) Mountain
-B) Valley
-C) Forest
-D) Rivver
-Answer: D) Rivver
-Explanation: The correct spelling is "River", with one v.
-
-Q154. Identify the incorrectly spelt word.
-A) January
-B) Febuary
-C) March
-D) April
-Answer: B) Febuary
-Explanation: The correct spelling is "February", with an r after b.
-
-Q155. Identify the incorrectly spelt word.
-A) Octobar
-B) September
-C) November
-D) December
-Answer: A) Octobar
-Explanation: The correct spelling is "October".
-
-Q156. Identify the incorrectly spelt word.
-A) Monday
-B) Tuesday
-C) Thursday
-D) Wensday
-Answer: D) Wensday
-Explanation: The correct spelling is "Wednesday".
-
-Q157. Identify the incorrectly spelt word.
-A) English
-B) Hindi
-C) Mathamatics
-D) Science
-Answer: C) Mathamatics
-Explanation: The correct spelling is "Mathematics".
-
-Q158. Identify the incorrectly spelt word.
-A) History
-B) Geograpy
-C) Physics
-D) Chemistry
-Answer: B) Geograpy
-Explanation: The correct spelling is "Geography", ending in graphy.
-
-Q159. Identify the incorrectly spelt word.
-A) Mother
-B) Father
-C) Brother
-D) Sistter
-Answer: D) Sistter
-Explanation: The correct spelling is "Sister", with one t.
-
-Q160. Identify the incorrectly spelt word.
-A) Familey
-B) Parents
-C) Children
-D) Relatives
-Answer: A) Familey
-Explanation: The correct spelling is "Family".
-
-Q161. Identify the incorrectly spelt word.
-A) Elephant
-B) Lion
-C) Girrafe
-D) Tiger
-Answer: C) Girrafe
-Explanation: The correct spelling is "Giraffe", with one r and double f.
-
-Q162. Identify the incorrectly spelt word.
-A) Peacock
-B) Piegon
-C) Parrot
-D) Sparrow
-Answer: B) Piegon
-Explanation: The correct spelling is "Pigeon".
-
-Q163. Identify the incorrectly spelt word.
-A) Pineappel
-B) Mango
-C) Banana
-D) Orange
-Answer: A) Pineappel
-Explanation: The correct spelling is "Pineapple".
-
-Q164. Identify the incorrectly spelt word.
-A) Potato
-B) Tomato
-C) Carrot
-D) Cabage
-Answer: D) Cabage
-Explanation: The correct spelling is "Cabbage", with double b.
-
-Q165. Identify the incorrectly spelt word.
-A) Cricket
-B) Badmintton
-C) Football
-D) Hockey
-Answer: B) Badmintton
-Explanation: The correct spelling is "Badminton", with one t.
-
-Q166. Identify the incorrectly spelt word.
-A) Swimming
-B) Running
-C) Jumpimg
-D) Walking
-Answer: C) Jumpimg
-Explanation: The correct spelling is "Jumping".
-
-Q167. Identify the incorrectly spelt word.
-A) Honnest
-B) Brave
-C) Clever
-D) Polite
-Answer: A) Honnest
-Explanation: The correct spelling is "Honest", with one n.
-
-Q168. Identify the incorrectly spelt word.
-A) Kindness
-B) Goodness
-C) Sadness
-D) Happyness
-Answer: D) Happyness
-Explanation: The correct spelling is "Happiness". The y changes to i before adding ness.
-
-Q169. Identify the incorrectly spelt word.
-A) Quickly
-B) Slowly
-C) Carefuly
-D) Politely
-Answer: C) Carefuly
-Explanation: The correct spelling is "Carefully", with double l.
-
-Q170. Identify the incorrectly spelt word.
-A) Yesterday
-B) Tommorow
-C) Today
-D) Tonight
-Answer: B) Tommorow
-Explanation: The correct spelling is "Tomorrow", with one m and double r.
-
-Q171. Identify the incorrectly spelt word.
-A) Alwayes
-B) Often
-C) Sometimes
-D) Never
-Answer: A) Alwayes
-Explanation: The correct spelling is "Always".
-
-Q172. Identify the incorrectly spelt word.
-A) Morning
-B) Afternoon
-C) Evening
-D) Midnite
-Answer: D) Midnite
-Explanation: The standard spelling is "Midnight".
-
-Q173. Identify the incorrectly spelt word.
-A) Summer
-B) Wintter
-C) Spring
-D) Autumn
-Answer: B) Wintter
-Explanation: The correct spelling is "Winter", with one t.
-
-Q174. Identify the incorrectly spelt word.
-A) Sunshine
-B) Rainfall
-C) Thundar
-D) Rainbow
-Answer: C) Thundar
-Explanation: The correct spelling is "Thunder".
-
-Q175. Identify the incorrectly spelt word.
-A) Wether
-B) Climate
-C) Season
-D) Temperature
-Answer: A) Wether
-Explanation: In the context of atmospheric conditions, the correct spelling is "Weather". "Wether" has a different meaning.
-
-Q176. Identify the incorrectly spelt word.
-A) Nation
-B) Country
-C) Capital
-D) Citizan
-Answer: D) Citizan
-Explanation: The correct spelling is "Citizen".
-
-Q177. Identify the incorrectly spelt word.
-A) Freedom
-B) Justice
-C) Equalitty
-D) Liberty
-Answer: C) Equalitty
-Explanation: The correct spelling is "Equality", with one t.
-
-Q178. Identify the incorrectly spelt word.
-A) President
-B) Ministor
-C) Governor
-D) Officer
-Answer: B) Ministor
-Explanation: The correct spelling is "Minister".
-
-Q179. Identify the incorrectly spelt word.
-A) Constitutionn
-B) Democracy
-C) Parliament
-D) Government
-Answer: A) Constitutionn
-Explanation: The correct spelling is "Constitution", with one n at the end.
-
-Q180. Identify the incorrectly spelt word.
-A) Education
-B) Examination
-C) Admission
-D) Registrasion
-Answer: D) Registrasion
-Explanation: The correct spelling is "Registration".
-
-Q181. Identify the incorrectly spelt word.
-A) Notebook
-B) Textboook
-C) Pencil
-D) Eraser
-Answer: B) Textboook
-Explanation: The correct spelling is "Textbook", with double o.
-
-Q182. Identify the incorrectly spelt word.
-A) Blackboard
-B) Classroom
-C) Librery
-D) Laboratory
-Answer: C) Librery
-Explanation: The correct spelling is "Library", ending in ary.
-
-Q183. Identify the incorrectly spelt word.
-A) Scholarship
-B) Attendance
-C) Certificate
-D) Syllabuss
-Answer: D) Syllabuss
-Explanation: The correct spelling is "Syllabus", with one s at the end.
-
-Q184. Identify the incorrectly spelt word.
-A) Assigment
-B) Homework
-C) Project
-D) Practical
-Answer: A) Assigment
-Explanation: The correct spelling is "Assignment", with n before ment.
-
-Q185. Identify the incorrectly spelt word.
-A) Computer
-B) Keyboard
-C) Moniter
-D) Printer
-Answer: C) Moniter
-Explanation: The correct spelling is "Monitor".
-
-Q186. Identify the incorrectly spelt word.
-A) Internet
-B) Softwere
-C) Website
-D) Hardware
-Answer: B) Softwere
-Explanation: The correct spelling is "Software".
-
-Q187. Identify the incorrectly spelt word.
-A) Technolagy
-B) Information
-C) Communication
-D) Innovation
-Answer: A) Technolagy
-Explanation: The correct spelling is "Technology", ending in ology.
-
-Q188. Identify the incorrectly spelt word.
-A) Mobile
-B) Telephone
-C) Television
-D) Cammera
-Answer: D) Cammera
-Explanation: The correct spelling is "Camera", with one m.
-
-Q189. Identify the incorrectly spelt word.
-A) Railway
-B) Airplain
-C) Bicycle
-D) Motorcycle
-Answer: B) Airplain
-Explanation: The correct spelling is "Aeroplane" in British English or "Airplane" in American English.
-
-Q190. Identify the incorrectly spelt word.
-A) Journey
-B) Passenger
-C) Luggagge
-D) Station
-Answer: C) Luggagge
-Explanation: The correct spelling is "Luggage", with double g after u.
-
-Q191. Identify the incorrectly spelt word.
-A) Vechicle
-B) Transport
-C) Traffic
-D) Highway
-Answer: A) Vechicle
-Explanation: The correct spelling is "Vehicle".
-
-Q192. Identify the incorrectly spelt word.
-A) Breakfast
-B) Lunch
-C) Dinner
-D) Snakcs
-Answer: D) Snakcs
-Explanation: The correct spelling is "Snacks".
-
-Q193. Identify the incorrectly spelt word.
-A) Kitchen
-B) Bedroom
-C) Bathrom
-D) Balcony
-Answer: C) Bathrom
-Explanation: The correct spelling is "Bathroom", with double o.
-
-Q194. Identify the incorrectly spelt word.
-A) Furniture
-B) Cupbord
-C) Window
-D) Curtain
-Answer: B) Cupbord
-Explanation: The correct spelling is "Cupboard".
-
-Q195. Identify the incorrectly spelt word.
-A) Blankett
-B) Pillow
-C) Mattress
-D) Bedsheet
-Answer: A) Blankett
-Explanation: The correct spelling is "Blanket", with one t at the end.
-
-Q196. Identify the incorrectly spelt word.
-A) Festival
-B) Celebration
-C) Decoration
-D) Ceremoney
-Answer: D) Ceremoney
-Explanation: The correct spelling is "Ceremony".
-
-Q197. Identify the incorrectly spelt word.
-A) Birthday
-B) Aniversary
-C) Marriage
-D) Wedding
-Answer: B) Aniversary
-Explanation: The correct spelling is "Anniversary", with double n.
-
-Q198. Identify the incorrectly spelt word.
-A) Invitation
-B) Reception
-C) Congratulasion
-D) Function
-Answer: C) Congratulasion
-Explanation: The correct spelling is "Congratulation", ending in tion.
-
-Q199. Identify the incorrectly spelt word.
-A) Acheivement
-B) Success
-C) Progress
-D) Victory
-Answer: A) Acheivement
-Explanation: The correct spelling is "Achievement", with ie after h.
-
-Q200. Identify the incorrectly spelt word.
-A) Responsibility
-B) Opportunity
-C) Possibility
-D) Probablity
-Answer: D) Probablity
-Explanation: The correct spelling is "Probability", containing the ending bility.
-
-
- BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
-Chapter 16: Spelling Correction
-Set 3: Questions 201–300
-Total Question Bank: 500 MCQs
-
-TOPIC 2: IDENTIFY THE INCORRECT SPELLING
-(REMAINING 50 MCQs)
-
-Q201. Identify the incorrectly spelt word.
-A) Confidence
-B) Inteligence
-C) Courage
-D) Wisdom
-Answer: B) Inteligence
-Explanation: The correct spelling is "Intelligence", with double l.
-
-Q202. Identify the incorrectly spelt word.
-A) Honesty
-B) Loyalty
-C) Kindness
-D) Generocity
-Answer: D) Generocity
-Explanation: The correct spelling is "Generosity", ending in sity.
-
-Q203. Identify the incorrectly spelt word.
-A) Symphathy
-B) Empathy
-C) Respect
-D) Affection
-Answer: A) Symphathy
-Explanation: The correct spelling is "Sympathy", without an h after p.
-
-Q204. Identify the incorrectly spelt word.
-A) Beautiful
-B) Attractive
-C) Magnificient
-D) Wonderful
-Answer: C) Magnificient
-Explanation: The correct spelling is "Magnificent", ending in ficent.
-
-Q205. Identify the incorrectly spelt word.
-A) Comfortable
-B) Conveniant
-C) Suitable
-D) Reliable
-Answer: B) Conveniant
-Explanation: The correct spelling is "Convenient", ending in nient.
-
-Q206. Identify the incorrectly spelt word.
-A) Neccessary
-B) Important
-C) Essential
-D) Valuable
-Answer: A) Neccessary
-Explanation: The correct spelling is "Necessary", with one c and double s.
-
-Q207. Identify the incorrectly spelt word.
-A) Excellent
-B) Perfect
-C) Outstanding
-D) Remarkabel
-Answer: D) Remarkabel
-Explanation: The correct spelling is "Remarkable", ending in able.
-
-Q208. Identify the incorrectly spelt word.
-A) Dangerous
-B) Harmful
-C) Poisonus
-D) Risky
-Answer: C) Poisonus
-Explanation: The correct spelling is "Poisonous", ending in ous.
-
-Q209. Identify the incorrectly spelt word.
-A) Healthy
-B) Energitic
-C) Active
-D) Strong
-Answer: B) Energitic
-Explanation: The correct spelling is "Energetic".
-
-Q210. Identify the incorrectly spelt word.
-A) Curious
-B) Serious
-C) Famous
-D) Mysterous
-Answer: D) Mysterous
-Explanation: The correct spelling is "Mysterious", ending in ious.
-
-Q211. Identify the incorrectly spelt word.
-A) Sucessful
-B) Powerful
-C) Peaceful
-D) Helpful
-Answer: A) Sucessful
-Explanation: The correct spelling is "Successful", with double c and double s.
-
-Q212. Identify the incorrectly spelt word.
-A) Wonderful
-B) Cheerful
-C) Beautifull
-D) Colourful
-Answer: C) Beautifull
-Explanation: The correct spelling is "Beautiful", with one l at the end.
-
-Q213. Identify the incorrectly spelt word.
-A) Carefully
-B) Honestly
-C) Politely
-D) Sincerly
-Answer: D) Sincerly
-Explanation: The correct spelling is "Sincerely", formed from sincere + ly.
-
-Q214. Identify the incorrectly spelt word.
-A) Immediately
-B) Sudenly
-C) Gradually
-D) Finally
-Answer: B) Sudenly
-Explanation: The correct spelling is "Suddenly", with double d.
-
-Q215. Identify the incorrectly spelt word.
-A) Probabely
-B) Certainly
-C) Definitely
-D) Possibly
-Answer: A) Probabely
-Explanation: The correct spelling is "Probably", ending in ably.
-
-Q216. Identify the incorrectly spelt word.
-A) Accept
-B) Receive
-C) Acknowlege
-D) Collect
-Answer: C) Acknowlege
-Explanation: The correct spelling is "Acknowledge", containing dge.
-
-Q217. Identify the incorrectly spelt word.
-A) Explain
-B) Describbe
-C) Discuss
-D) Express
-Answer: B) Describbe
-Explanation: The correct spelling is "Describe", with one b.
-
-Q218. Identify the incorrectly spelt word.
-A) Remember
-B) Understand
-C) Recognise
-D) Reallise
-Answer: D) Reallise
-Explanation: The correct British English spelling is "Realise", with one l.
-
-Q219. Identify the incorrectly spelt word.
-A) Recomend
-B) Suggest
-C) Advise
-D) Encourage
-Answer: A) Recomend
-Explanation: The correct spelling is "Recommend", with double m.
-
-Q220. Identify the incorrectly spelt word.
-A) Develop
-B) Improve
-C) Acheive
-D) Progress
-Answer: C) Acheive
-Explanation: The correct spelling is "Achieve", with ie after h.
-
-Q221. Identify the incorrectly spelt word.
-A) Create
-B) Invent
-C) Discover
-D) Establissh
-Answer: D) Establissh
-Explanation: The correct spelling is "Establish", with one s before h.
-
-Q222. Identify the incorrectly spelt word.
-A) Prepare
-B) Organisse
-C) Arrange
-D) Manage
-Answer: B) Organisse
-Explanation: The correct British English spelling is "Organise", with one s.
-
-Q223. Identify the incorrectly spelt word.
-A) Complette
-B) Finish
-C) Continue
-D) Begin
-Answer: A) Complette
-Explanation: The correct spelling is "Complete", with one t.
-
-Q224. Identify the incorrectly spelt word.
-A) Protect
-B) Prevent
-C) Presarve
-D) Defend
-Answer: C) Presarve
-Explanation: The correct spelling is "Preserve".
-
-Q225. Identify the incorrectly spelt word.
-A) Movement
-B) Improvment
-C) Development
-D) Achievement
-Answer: B) Improvment
-Explanation: The correct spelling is "Improvement", retaining the final e of "improve".
-
-Q226. Identify the incorrectly spelt word.
-A) Agreement
-B) Employment
-C) Treatment
-D) Managment
-Answer: D) Managment
-Explanation: The correct spelling is "Management", retaining the e in "manage".
-
-Q227. Identify the incorrectly spelt word.
-A) Governence
-B) Administration
-C) Leadership
-D) Authority
-Answer: A) Governence
-Explanation: The correct spelling is "Governance", ending in ance.
-
-Q228. Identify the incorrectly spelt word.
-A) Application
-B) Information
-C) Declarasion
-D) Notification
-Answer: C) Declarasion
-Explanation: The correct spelling is "Declaration", ending in tion.
-
-Q229. Identify the incorrectly spelt word.
-A) Population
-B) Pollution
-C) Environment
-D) Conservasion
-Answer: D) Conservasion
-Explanation: The correct spelling is "Conservation", ending in tion.
-
-Q230. Identify the incorrectly spelt word.
-A) Electricity
-B) Magnectism
-C) Energy
-D) Gravity
-Answer: B) Magnectism
-Explanation: The correct spelling is "Magnetism", without c after e.
-
-Q231. Identify the incorrectly spelt word.
-A) Molecullar
-B) Chemical
-C) Physical
-D) Biological
-Answer: A) Molecullar
-Explanation: The correct spelling is "Molecular", with one l after u.
-
-Q232. Identify the incorrectly spelt word.
-A) Oxygen
-B) Hydrogen
-C) Nitrogenn
-D) Carbon
-Answer: C) Nitrogenn
-Explanation: The correct spelling is "Nitrogen", with one n at the end.
-
-Q233. Identify the incorrectly spelt word.
-A) Universe
-B) Atmosphare
-C) Planet
-D) Satellite
-Answer: B) Atmosphare
-Explanation: The correct spelling is "Atmosphere", ending in sphere.
-
-Q234. Identify the incorrectly spelt word.
-A) Ocean
-B) Island
-C) Continent
-D) Penninsula
-Answer: D) Penninsula
-Explanation: The correct spelling is "Peninsula", with one n after pe.
-
-Q235. Identify the incorrectly spelt word.
-A) Earthquacke
-B) Cyclone
-C) Flood
-D) Drought
-Answer: A) Earthquacke
-Explanation: The correct spelling is "Earthquake".
-
-Q236. Identify the incorrectly spelt word.
-A) Agriculture
-B) Irrigation
-C) Fertilliser
-D) Cultivation
-Answer: C) Fertilliser
-Explanation: The correct British English spelling is "Fertiliser", with one l.
-
-Q237. Identify the incorrectly spelt word.
-A) Industry
-B) Factory
-C) Machinery
-D) Manufactoring
-Answer: D) Manufactoring
-Explanation: The correct spelling is "Manufacturing".
-
-Q238. Identify the incorrectly spelt word.
-A) Business
-B) Commerse
-C) Trade
-D) Finance
-Answer: B) Commerse
-Explanation: The correct spelling is "Commerce", ending in merce.
-
-Q239. Identify the incorrectly spelt word.
-A) Investmant
-B) Income
-C) Profit
-D) Savings
-Answer: A) Investmant
-Explanation: The correct spelling is "Investment", ending in ment.
-
-Q240. Identify the incorrectly spelt word.
-A) Customer
-B) Consumer
-C) Purchasser
-D) Seller
-Answer: C) Purchasser
-Explanation: The correct spelling is "Purchaser", with one s.
-
-Q241. Identify the incorrectly spelt word.
-A) Lawyer
-B) Judgement
-C) Witness
-D) Evidance
-Answer: D) Evidance
-Explanation: The correct spelling is "Evidence", ending in ence.
-
-Q242. Identify the incorrectly spelt word.
-A) Police
-B) Crimminal
-C) Court
-D) Prison
-Answer: B) Crimminal
-Explanation: The correct spelling is "Criminal", with one m.
-
-Q243. Identify the incorrectly spelt word.
-A) Architecht
-B) Engineer
-C) Designer
-D) Carpenter
-Answer: A) Architecht
-Explanation: The correct spelling is "Architect", ending in tect.
-
-Q244. Identify the incorrectly spelt word.
-A) Physician
-B) Surgeon
-C) Pharmacisst
-D) Dentist
-Answer: C) Pharmacisst
-Explanation: The correct spelling is "Pharmacist", with one s.
-
-Q245. Identify the incorrectly spelt word.
-A) Medicine
-B) Prescripsion
-C) Treatment
-D) Diagnosis
-Answer: B) Prescripsion
-Explanation: The correct spelling is "Prescription", ending in ption.
-
-Q246. Identify the incorrectly spelt word.
-A) Exercise
-B) Nutrition
-C) Hygiene
-D) Immunnity
-Answer: D) Immunnity
-Explanation: The correct spelling is "Immunity", with double m and one n.
-
-Q247. Identify the incorrectly spelt word.
-A) Vacination
-B) Prevention
-C) Protection
-D) Recovery
-Answer: A) Vacination
-Explanation: The correct spelling is "Vaccination", with double c.
-
-Q248. Identify the incorrectly spelt word.
-A) Poetry
-B) Drama
-C) Novellist
-D) Fiction
-Answer: C) Novellist
-Explanation: The correct spelling is "Novelist", with one l.
-
-Q249. Identify the incorrectly spelt word.
-A) Author
-B) Poet
-C) Writer
-D) Editorr
-Answer: D) Editorr
-Explanation: The correct spelling is "Editor", with one r at the end.
-
-Q250. Identify the incorrectly spelt word.
-A) Newspaper
-B) Magzine
-C) Journal
-D) Article
-Answer: B) Magzine
-Explanation: The correct spelling is "Magazine", with a between g and z.
-
-
-TOPIC 3: MISSING LETTERS (50 MCQs)
-
-Q251. Choose the missing letter to complete the word meaning a person who teaches.
-
-TE_CHER
-
-A) A
-B) E
-C) I
-D) O
-Answer: A) A
-Explanation: Adding a completes the word "Teacher".
-
-Q252. Choose the missing letter to complete the word meaning a person receiving education.
-
-ST_DENT
-
-A) A
-B) E
-C) U
-D) O
-Answer: C) U
-Explanation: Adding u completes the word "Student".
-
-Q253. Choose the missing letter to complete the word meaning a place for learning.
-
-SCH_OL
-
-A) A
-B) O
-C) E
-D) U
-Answer: B) O
-Explanation: "School" contains double o.
-
-Q254. Choose the missing letter to complete the word meaning a place where books are kept.
-
-LIB_ARY
-
-A) L
-B) N
-C) T
-D) R
-Answer: D) R
-Explanation: Adding r completes the word "Library".
-
-Q255. Choose the missing letter to complete the word meaning the process of learning.
-
-ED_CATION
-
-A) U
-B) A
-C) I
-D) E
-Answer: A) U
-Explanation: The correct spelling is "Education".
-
-Q256. Choose the missing letter to complete the word meaning a formal test.
-
-EXAM_NATION
-
-A) A
-B) E
-C) I
-D) O
-Answer: C) I
-Explanation: Adding i completes the word "Examination".
-
-Q257. Choose the missing letter to complete the word meaning information and understanding.
-
-KNOW_EDGE
-
-A) R
-B) N
-C) T
-D) L
-Answer: D) L
-Explanation: The correct spelling is "Knowledge".
-
-Q258. Choose the missing letter to complete the word meaning a system of communication.
-
-LANG_AGE
-
-A) A
-B) U
-C) E
-D) O
-Answer: B) U
-Explanation: Adding u completes the word "Language".
-
-Q259. Choose the missing letter to complete the word meaning the study of past events.
-
-H_STORY
-
-A) I
-B) E
-C) A
-D) U
-Answer: A) I
-Explanation: The correct spelling is "History".
-
-Q260. Choose the missing letter to complete the word meaning the systematic study of the natural world.
-
-SC_ENCE
-
-A) A
-B) O
-C) I
-D) U
-Answer: C) I
-Explanation: Adding i completes the word "Science".
-
-Q261. Choose the missing letter to complete the word meaning the study of numbers and quantities.
-
-MATH_MATICS
-
-A) A
-B) E
-C) I
-D) O
-Answer: B) E
-Explanation: The correct spelling is "Mathematics".
-
-Q262. Choose the missing letter to complete the word meaning written artistic works.
-
-LITER_TURE
-
-A) O
-B) I
-C) E
-D) A
-Answer: D) A
-Explanation: Adding a completes the word "Literature".
-
-Q263. Choose the missing letter to complete the word meaning a book containing word meanings.
-
-DICT_ONARY
-
-A) I
-B) E
-C) A
-D) U
-Answer: A) I
-Explanation: The correct spelling is "Dictionary".
-
-Q264. Choose the missing letter to complete the word meaning the rules of a language.
-
-GRAM_AR
-
-A) N
-B) L
-C) M
-D) R
-Answer: C) M
-Explanation: "Grammar" contains double m.
-
-Q265. Choose the missing letter to complete the word meaning the way a word is spoken.
-
-PRON_NCIATION
-
-A) A
-B) E
-C) O
-D) U
-Answer: D) U
-Explanation: Adding u completes the word "Pronunciation".
-
-Q266. Choose the missing letter to complete the word meaning very attractive.
-
-BEA_TIFUL
-
-A) O
-B) U
-C) E
-D) I
-Answer: B) U
-Explanation: The correct spelling is "Beautiful".
-
-Q267. Choose the missing letter to complete the word meaning a feeling of joy.
-
-HAP_INESS
-
-A) P
-B) N
-C) T
-D) L
-Answer: A) P
-Explanation: "Happiness" contains double p.
-
-Q268. Choose the missing letter to complete the word meaning the quality of being truthful.
-
-HON_STY
-
-A) A
-B) I
-C) E
-D) O
-Answer: C) E
-Explanation: Adding e completes the word "Honesty".
-
-Q269. Choose the missing letter to complete the word meaning the ability to face fear.
-
-CO_RAGE
-
-A) A
-B) U
-C) I
-D) E
-Answer: B) U
-Explanation: The correct spelling is "Courage".
-
-Q270. Choose the missing letter to complete the word meaning the ability to wait calmly.
-
-PATI_NCE
-
-A) A
-B) O
-C) U
-D) E
-Answer: D) E
-Explanation: Adding e completes the word "Patience".
-
-Q271. Choose the missing letter to complete the word meaning belief in one's abilities.
-
-CONF_DENCE
-
-A) I
-B) A
-C) E
-D) O
-Answer: A) I
-Explanation: The correct spelling is "Confidence".
-
-Q272. Choose the missing letter to complete the word meaning the achievement of a desired result.
-
-SUC_ESS
-
-A) S
-B) T
-C) C
-D) P
-Answer: C) C
-Explanation: "Success" contains double c and double s.
-
-Q273. Choose the missing letter to complete the word meaning something accomplished through effort.
-
-ACH_EVEMENT
-
-A) A
-B) O
-C) U
-D) I
-Answer: D) I
-Explanation: Adding i completes the word "Achievement".
-
-Q274. Choose the missing letter to complete the word meaning a favourable chance.
-
-OP_ORTUNITY
-
-A) T
-B) P
-C) R
-D) L
-Answer: B) P
-Explanation: "Opportunity" contains double p.
-
-Q275. Choose the missing letter to complete the word meaning absolutely needed.
-
-NECES_ARY
-
-A) S
-B) C
-C) T
-D) R
-Answer: A) S
-Explanation: "Necessary" contains one c and double s.
-
-Q276. Choose the missing letter to complete the word meaning not easy.
-
-DIF_ICULT
-
-A) C
-B) T
-C) F
-D) L
-Answer: C) F
-Explanation: "Difficult" contains double f.
-
-Q277. Choose the missing letter to complete the word meaning extremely good.
-
-EXCEL_ENT
-
-A) R
-B) L
-C) N
-D) T
-Answer: B) L
-Explanation: "Excellent" contains double l.
-
-Q278. Choose the missing letter to complete the word meaning able to learn and understand quickly.
-
-INTEL_IGENT
-
-A) R
-B) T
-C) N
-D) L
-Answer: D) L
-Explanation: "Intelligent" contains double l.
-
-Q279. Choose the missing letter to complete the word meaning free from outside control.
-
-INDEP_NDENT
-
-A) E
-B) A
-C) I
-D) U
-Answer: A) E
-Explanation: The correct spelling is "Independent".
-
-Q280. Choose the missing letter to complete the word meaning accountable for something.
-
-RESP_NSIBLE
-
-A) A
-B) E
-C) O
-D) I
-Answer: C) O
-Explanation: Adding o completes the word "Responsible".
-
-Q281. Choose the missing letter to complete the word meaning the surroundings in which we live.
-
-ENVIRON_ENT
-
-A) N
-B) T
-C) R
-D) M
-Answer: D) M
-Explanation: The correct spelling is "Environment".
-
-Q282. Choose the missing letter to complete the word meaning contamination of the environment.
-
-POL_UTION
-
-A) R
-B) L
-C) T
-D) N
-Answer: B) L
-Explanation: "Pollution" contains double l.
-
-Q283. Choose the missing letter to complete the word meaning the degree of heat or cold.
-
-TEMP_RATURE
-
-A) E
-B) A
-C) I
-D) O
-Answer: A) E
-Explanation: Adding e completes the word "Temperature".
-
-Q284. Choose the missing letter to complete the word meaning the condition of the atmosphere.
-
-WEA_HER
-
-A) D
-B) S
-C) T
-D) C
-Answer: C) T
-Explanation: The correct spelling is "Weather".
-
-Q285. Choose the missing letter to complete the word meaning a large natural elevation of land.
-
-MOUN_AIN
-
-A) D
-B) T
-C) L
-D) R
-Answer: B) T
-Explanation: Adding t completes the word "Mountain".
-
-Q286. Choose the missing letter to complete the word meaning land surrounded by water.
-
-IS_AND
-
-A) T
-B) R
-C) N
-D) L
-Answer: D) L
-Explanation: "Island" contains a silent s and the letter l after it.
-
-Q287. Choose the missing letter to complete the word meaning a very large body of salt water.
-
-O_EAN
-
-A) C
-B) S
-C) T
-D) K
-Answer: A) C
-Explanation: Adding c completes the word "Ocean".
-
-Q288. Choose the missing letter to complete the word meaning a large area covered with trees.
-
-FOR_ST
-
-A) A
-B) I
-C) E
-D) U
-Answer: C) E
-Explanation: The correct spelling is "Forest".
-
-Q289. Choose the missing letter to complete the word meaning a small rural settlement.
-
-VIL_AGE
-
-A) R
-B) N
-C) T
-D) L
-Answer: D) L
-Explanation: "Village" contains double l.
-
-Q290. Choose the missing letter to complete the word meaning a person who lives in a country and has its citizenship.
-
-CIT_ZEN
-
-A) A
-B) I
-C) E
-D) O
-Answer: B) I
-Explanation: The correct spelling is "Citizen".
-
-Q291. Choose the missing letter to complete the word meaning the body that governs a country.
-
-GOVER_MENT
-
-A) N
-B) R
-C) T
-D) L
-Answer: A) N
-Explanation: "Government" contains n before ment.
-
-Q292. Choose the missing letter to complete the word meaning a system of government by the people.
-
-DEM_CRACY
-
-A) A
-B) E
-C) O
-D) I
-Answer: C) O
-Explanation: Adding o completes the word "Democracy".
-
-Q293. Choose the missing letter to complete the word meaning the state of being free.
-
-FRE_DOM
-
-A) A
-B) E
-C) I
-D) U
-Answer: B) E
-Explanation: "Freedom" contains double e.
-
-Q294. Choose the missing letter to complete the word meaning fair treatment.
-
-J_STICE
-
-A) A
-B) E
-C) O
-D) U
-Answer: D) U
-Explanation: Adding u completes the word "Justice".
-
-Q295. Choose the missing letter to complete the word meaning a substance used to treat illness.
-
-MED_CINE
-
-A) I
-B) A
-C) E
-D) U
-Answer: A) I
-Explanation: The correct spelling is "Medicine".
-
-Q296. Choose the missing letter to complete the word meaning a place where sick people receive treatment.
-
-HOSP_TAL
-
-A) A
-B) E
-C) I
-D) O
-Answer: C) I
-Explanation: Adding i completes the word "Hospital".
-
-Q297. Choose the missing letter to complete the word meaning the condition of being physically or mentally well.
-
-HE_LTH
-
-A) E
-B) O
-C) I
-D) A
-Answer: D) A
-Explanation: The correct spelling is "Health", containing ea.
-
-Q298. Choose the missing letter to complete the word meaning physical activity that improves fitness.
-
-EX_RC ISE
-
-A) A
-B) E
-C) O
-D) U
-Answer: B) E
-Explanation: Ignoring the display space, adding e completes the word "Exercise".
-
-Q299. Choose the missing letter to complete the word meaning the process of sharing information.
-
-COM_UNICATION
-
-A) M
-B) N
-C) T
-D) L
-Answer: A) M
-Explanation: "Communication" contains double m.
-
-Q300. Choose the missing letter to complete the word meaning a system for moving people or goods.
-
-TRANS_ORT
-
-A) B
-B) T
-C) P
-D) F
-Answer: C) P
-Explanation: Adding p completes the word "Transport".
-
-
- BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
-Chapter 16: Spelling Correction
-Set 4: Questions 301–400
-Total Question Bank: 500 MCQs
-
-TOPIC 4: COMMONLY MISSPELLED WORDS (70 MCQs)
-
-Q301. Choose the correct spelling to complete the sentence.
-We booked our _____ before travelling.
-A) Accomodation
-B) Accommodation
-C) Acommodation
-D) Accommadation
-Answer: B) Accommodation
-Explanation: "Accommodation" contains double c and double m.
-
-Q302. Choose the correct spelling to complete the sentence.
-She received an award for her outstanding _____.
-A) Acheivement
-B) Achievment
-C) Acheivment
-D) Achievement
-Answer: D) Achievement
-Explanation: "Achievement" contains ie after h.
-
-Q303. Choose the correct spelling to complete the sentence.
-Please _____ my sincere apology.
-A) Accept
-B) Acept
-C) Acccept
-D) Accepet
-Answer: A) Accept
-Explanation: "Accept" contains double c.
-
-Q304. Choose the correct spelling to complete the sentence.
-His _____ from school worried his parents.
-A) Absance
-B) Abscence
-C) Absence
-D) Absense
-Answer: C) Absence
-Explanation: "Absence" ends in ence.
-
-Q305. Choose the correct spelling to complete the sentence.
-We should _____ the contributions of our teachers.
-A) Acknowlege
-B) Acknowledge
-C) Acknowladge
-D) Acknoledge
-Answer: B) Acknowledge
-Explanation: "Acknowledge" contains dge at the end.
-
-Q306. Choose the correct spelling to complete the sentence.
-The company published an _____ in the newspaper.
-A) Advertisement
-B) Advertisment
-C) Advertiesment
-D) Advertisament
-Answer: A) Advertisement
-Explanation: "Advertisement" is formed from advertise + ment.
-
-Q307. Choose the correct spelling to complete the sentence.
-The couple celebrated their wedding _____.
-A) Aniversary
-B) Anniversery
-C) Annivarsary
-D) Anniversary
-Answer: D) Anniversary
-Explanation: "Anniversary" contains double n and ends in ary.
-
-Q308. Choose the correct spelling to complete the sentence.
-His sudden _____ surprised everyone.
-A) Appearence
-B) Apearance
-C) Appearance
-D) Apperance
-Answer: C) Appearance
-Explanation: "Appearance" contains double p and ends in ance.
-
-Q309. Choose the correct spelling to complete the sentence.
-They had an _____ about the matter.
-A) Arguement
-B) Argument
-C) Argumant
-D) Argement
-Answer: B) Argument
-Explanation: The final e of "argue" is dropped before adding ment.
-
-Q310. Choose the correct spelling to complete the sentence.
-Regular _____ is compulsory for students.
-A) Attendance
-B) Attendence
-C) Atendance
-D) Attendanse
-Answer: A) Attendance
-Explanation: "Attendance" contains double t and ends in ance.
-
-Q311. Choose the correct spelling to complete the sentence.
-The _____ of the story was interesting.
-A) Begining
-B) Beggining
-C) Begginning
-D) Beginning
-Answer: D) Beginning
-Explanation: The final n of "begin" is doubled before adding ing.
-
-Q312. Choose the correct spelling to complete the sentence.
-I _____ that hard work leads to success.
-A) Beleive
-B) Believe
-C) Belive
-D) Beleev
-Answer: B) Believe
-Explanation: "Believe" contains ie after l.
-
-Q313. Choose the correct spelling to complete the sentence.
-My father runs a small _____.
-A) Buisness
-B) Bussiness
-C) Business
-D) Busines
-Answer: C) Business
-Explanation: The correct spelling is B-U-S-I-N-E-S-S.
-
-Q314. Choose the correct spelling to complete the sentence.
-Mark the examination date on your _____.
-A) Calendar
-B) Calender
-C) Calandar
-D) Callendar
-Answer: A) Calendar
-Explanation: "Calendar" ends in ar, not er.
-
-Q315. Choose the correct spelling to complete the sentence.
-The _____ decided to organise a meeting.
-A) Commitee
-B) Committe
-C) Commettee
-D) Committee
-Answer: D) Committee
-Explanation: "Committee" contains double m, double t and double e.
-
-Q316. Choose the correct spelling to complete the sentence.
-Our school organised a singing _____.
-A) Competetion
-B) Competition
-C) Compitition
-D) Competision
-Answer: B) Competition
-Explanation: The correct spelling is C-O-M-P-E-T-I-T-I-O-N.
-
-Q317. Choose the correct spelling to complete the sentence.
-The patient remained _____ after the operation.
-A) Conscious
-B) Concious
-C) Consious
-D) Conscous
-Answer: A) Conscious
-Explanation: "Conscious" contains sc and ends in ious.
-
-Q318. Choose the correct spelling to complete the sentence.
-Children have a natural _____ about the world.
-A) Curiousity
-B) Curiosety
-C) Curiosity
-D) Curriosity
-Answer: C) Curiosity
-Explanation: "Curiosity" is written without an extra u before s.
-
-Q319. Choose the correct spelling to complete the sentence.
-You should make a wise _____.
-A) Decission
-B) Desicion
-C) Decison
-D) Decision
-Answer: D) Decision
-Explanation: "Decision" contains one s and ends in sion.
-
-Q320. Choose the correct spelling to complete the sentence.
-I will _____ attend the function.
-A) Definately
-B) Definitely
-C) Definetely
-D) Definatly
-Answer: B) Definitely
-Explanation: "Definitely" is formed from definite + ly.
-
-Q321. Choose the correct spelling to complete the sentence.
-Education plays an important role in national _____.
-A) Development
-B) Developement
-C) Devlopment
-D) Developmant
-Answer: A) Development
-Explanation: "Development" is formed from develop + ment.
-
-Q322. Choose the correct spelling to complete the sentence.
-There is a major _____ between the two methods.
-A) Diffrence
-B) Differance
-C) Difference
-D) Diference
-Answer: C) Difference
-Explanation: "Difference" contains double f and ends in ence.
-
-Q323. Choose the correct spelling to complete the sentence.
-Students must maintain _____ in the classroom.
-A) Disipline
-B) Decipline
-C) Disciplene
-D) Discipline
-Answer: D) Discipline
-Explanation: "Discipline" contains the letter sequence sci.
-
-Q324. Choose the correct spelling to complete the sentence.
-Do not _____ your classmates.
-A) Embarass
-B) Embarrass
-C) Embarras
-D) Embaras
-Answer: B) Embarrass
-Explanation: "Embarrass" contains double r and double s.
-
-Q325. Choose the correct spelling to complete the sentence.
-We must protect our _____.
-A) Environment
-B) Enviroment
-C) Environmant
-D) Envirenment
-Answer: A) Environment
-Explanation: "Environment" contains n before ment.
-
-Q326. Choose the correct spelling to complete the sentence.
-The laboratory has modern _____.
-A) Equiptment
-B) Equipmant
-C) Equipment
-D) Equepment
-Answer: C) Equipment
-Explanation: "Equipment" is formed from equip + ment.
-
-Q327. Choose the correct spelling to complete the sentence.
-She gave an _____ performance.
-A) Exelent
-B) Excelent
-C) Excellant
-D) Excellent
-Answer: D) Excellent
-Explanation: "Excellent" contains double l and ends in ent.
-
-Q328. Choose the correct spelling to complete the sentence.
-Regular _____ keeps us healthy.
-A) Exercise
-B) Excercise
-C) Exersise
-D) Excersise
-Answer: A) Exercise
-Explanation: The correct spelling is E-X-E-R-C-I-S-E.
-
-Q329. Choose the correct spelling to complete the sentence.
-He has ten years of teaching _____.
-A) Experiance
-B) Experience
-C) Experiense
-D) Expereince
-Answer: B) Experience
-Explanation: "Experience" ends in ience.
-
-Q330. Choose the correct spelling to complete the sentence.
-The teacher gave a clear _____ of the topic.
-A) Explaination
-B) Explenation
-C) Explanation
-D) Explanasion
-Answer: C) Explanation
-Explanation: "Explanation" does not contain ai after pl.
-
-Q331. Choose the correct spelling to complete the sentence.
-This place looks _____ to me.
-A) Familliar
-B) Familier
-C) Familar
-D) Familiar
-Answer: D) Familiar
-Explanation: "Familiar" contains one l and ends in iar.
-
-Q332. Choose the correct spelling to complete the sentence.
-The shortest month of the year is _____.
-A) February
-B) Febuary
-C) Februry
-D) Februery
-Answer: A) February
-Explanation: "February" contains an r immediately after b.
-
-Q333. Choose the correct spelling to complete the sentence.
-He wants to learn a _____ language.
-A) Foriegn
-B) Foreign
-C) Foregin
-D) Forein
-Answer: B) Foreign
-Explanation: "Foreign" contains ei followed by gn.
-
-Q334. Choose the correct spelling to complete the sentence.
-There are _____ students in the classroom.
-A) Fourty
-B) Fortey
-C) Forty
-D) Fortty
-Answer: C) Forty
-Explanation: "Forty" is written without u.
-
-Q335. Choose the correct spelling to complete the sentence.
-A true _____ always supports you.
-A) Freind
-B) Frend
-C) Friand
-D) Friend
-Answer: D) Friend
-Explanation: "Friend" contains ie after r.
-
-Q336. Choose the correct spelling to complete the sentence.
-The _____ introduced a new policy.
-A) Government
-B) Goverment
-C) Governmant
-D) Govarnment
-Answer: A) Government
-Explanation: "Government" is formed from govern + ment.
-
-Q337. Choose the correct spelling to complete the sentence.
-I am _____ for your help.
-A) Greatful
-B) Grateful
-C) Gratfull
-D) Gratefull
-Answer: B) Grateful
-Explanation: "Grateful" begins with grate and ends in ful.
-
-Q338. Choose the correct spelling to complete the sentence.
-The company offers a one-year _____.
-A) Gaurantee
-B) Guarentee
-C) Guarantee
-D) Guarrantee
-Answer: C) Guarantee
-Explanation: "Guarantee" begins with guar and ends in antee.
-
-Q339. Choose the correct spelling to complete the sentence.
-Money cannot always buy _____.
-A) Happyness
-B) Hapiness
-C) Happines
-D) Happiness
-Answer: D) Happiness
-Explanation: The y of "happy" changes to i before adding ness.
-
-Q340. Choose the correct spelling to complete the sentence.
-You must report the problem _____.
-A) Immediately
-B) Immediatly
-C) Imediately
-D) Immedietely
-Answer: A) Immediately
-Explanation: "Immediately" contains double m and retains the e of "immediate".
-
-Q341. Choose the correct spelling to complete the sentence.
-India became _____ in 1947.
-A) Independant
-B) Independent
-C) Independet
-D) Indepandent
-Answer: B) Independent
-Explanation: "Independent" ends in ent.
-
-Q342. Choose the correct spelling to complete the sentence.
-She is an _____ student.
-A) Inteligent
-B) Intelligant
-C) Intelligent
-D) Inteligant
-Answer: C) Intelligent
-Explanation: "Intelligent" contains double l and ends in ent.
-
-Q343. Choose the correct spelling to complete the sentence.
-Reading increases our _____.
-A) Knowlege
-B) Knowladge
-C) Knowlidge
-D) Knowledge
-Answer: D) Knowledge
-Explanation: "Knowledge" ends in dge.
-
-Q344. Choose the correct spelling to complete the sentence.
-I borrowed a book from the _____.
-A) Library
-B) Libary
-C) Librery
-D) Librrary
-Answer: A) Library
-Explanation: "Library" contains an r after b and ends in ary.
-
-Q345. Choose the correct spelling to complete the sentence.
-Regular _____ is necessary for machines.
-A) Maintainance
-B) Maintenance
-C) Maintanance
-D) Maintenence
-Answer: B) Maintenance
-Explanation: "Maintenance" ends in enance.
-
-Q346. Choose the correct spelling to complete the sentence.
-Their _____ ceremony was beautiful.
-A) Mariage
-B) Marrige
-C) Marriage
-D) Marraige
-Answer: C) Marriage
-Explanation: "Marriage" contains double r and ends in iage.
-
-Q347. Choose the correct spelling to complete the sentence.
-The doctor prescribed some _____.
-A) Medecine
-B) Medisine
-C) Medcine
-D) Medicine
-Answer: D) Medicine
-Explanation: "Medicine" contains the ending icine.
-
-Q348. Choose the correct spelling to complete the sentence.
-Water is _____ for survival.
-A) Necessary
-B) Neccessary
-C) Necesary
-D) Neccesary
-Answer: A) Necessary
-Explanation: "Necessary" contains one c and double s.
-
-Q349. Choose the correct spelling to complete the sentence.
-My brother's daughter is my _____.
-A) Neice
-B) Niece
-C) Niecee
-D) Neese
-Answer: B) Niece
-Explanation: "Niece" contains ie after n.
-
-Q350. Choose the correct spelling to complete the sentence.
-Diwali is a special _____ for many families.
-A) Occassion
-B) Ocassion
-C) Occasion
-D) Occation
-Answer: C) Occasion
-Explanation: "Occasion" contains double c and one s.
-
-Q351. Choose the correct spelling to complete the sentence.
-Do not miss this golden _____.
-A) Oportunity
-B) Oppertunity
-C) Opportunety
-D) Opportunity
-Answer: D) Opportunity
-Explanation: "Opportunity" contains double p.
-
-Q352. Choose the correct spelling to complete the sentence.
-The bill was discussed in _____.
-A) Parliament
-B) Parliment
-C) Parliamant
-D) Parleament
-Answer: A) Parliament
-Explanation: "Parliament" contains ia after l.
-
-Q353. Choose the correct spelling to complete the sentence.
-A good teacher must have _____.
-A) Patiance
-B) Patience
-C) Pateince
-D) Patiense
-Answer: B) Patience
-Explanation: "Patience" ends in ience.
-
-Q354. Choose the correct spelling to complete the sentence.
-Give me a _____ of paper.
-A) Peice
-B) Peicee
-C) Piece
-D) Pieece
-Answer: C) Piece
-Explanation: "Piece" contains ie after p.
-
-Q355. Choose the correct spelling to complete the sentence.
-Air _____ is harmful to human health.
-A) Polution
-B) Pollusion
-C) Polluttion
-D) Pollution
-Answer: D) Pollution
-Explanation: "Pollution" contains double l and one t.
-
-Q356. Choose the correct spelling to complete the sentence.
-The documents are in his _____.
-A) Possession
-B) Posession
-C) Possesion
-D) Possetion
-Answer: A) Possession
-Explanation: "Possession" contains two pairs of double s.
-
-Q357. Choose the correct spelling to complete the sentence.
-It is a great _____ to meet you.
-A) Privilage
-B) Privilege
-C) Priviledge
-D) Privelege
-Answer: B) Privilege
-Explanation: "Privilege" ends in lege without d.
-
-Q358. Choose the correct spelling to complete the sentence.
-Practise your English _____ every day.
-A) Pronounciation
-B) Pronunciasion
-C) Pronunciation
-D) Pronounciasion
-Answer: C) Pronunciation
-Explanation: "Pronunciation" contains nunc, not nounc.
-
-Q359. Choose the correct spelling to complete the sentence.
-Did you _____ my letter?
-A) Recieve
-B) Receeve
-C) Receve
-D) Receive
-Answer: D) Receive
-Explanation: "Receive" contains ei after c.
-
-Q360. Choose the correct spelling to complete the sentence.
-I _____ this book to all students.
-A) Recommend
-B) Recomend
-C) Reccommend
-D) Recommmend
-Answer: A) Recommend
-Explanation: "Recommend" contains one c and double m.
-
-Q361. Choose the correct spelling to complete the sentence.
-We had dinner at a nearby _____.
-A) Resturant
-B) Restaurant
-C) Restaurent
-D) Restorant
-Answer: B) Restaurant
-Explanation: "Restaurant" contains au and ends in ant.
-
-Q362. Choose the correct spelling to complete the sentence.
-The dancers followed the _____ of the music.
-A) Rythym
-B) Rythm
-C) Rhythm
-D) Rhytham
-Answer: C) Rhythm
-Explanation: The correct spelling is R-H-Y-T-H-M.
-
-Q363. Choose the correct spelling to complete the sentence.
-Keep your personal documents in a _____ folder.
-A) Seperate
-B) Separete
-C) Seperete
-D) Separate
-Answer: D) Separate
-Explanation: "Separate" contains a immediately after p.
-
-Q364. Choose the correct spelling to complete the sentence.
-The principal delivered an inspiring _____.
-A) Speech
-B) Speach
-C) Speeche
-D) Speetch
-Answer: A) Speech
-Explanation: "Speech" contains double e.
-
-Q365. Choose the correct spelling to complete the sentence.
-Hard work is the key to _____.
-A) Sucess
-B) Success
-C) Succes
-D) Sucsess
-Answer: B) Success
-Explanation: "Success" contains double c and double s.
-
-Q366. Choose the correct spelling to complete the sentence.
-The birthday party was a wonderful _____.
-A) Suprise
-B) Surprice
-C) Surprise
-D) Surprizee
-Answer: C) Surprise
-Explanation: "Surprise" contains r before p.
-
-Q367. Choose the correct spelling to complete the sentence.
-We will visit the museum _____.
-A) Tommorow
-B) Tommorrow
-C) Tomorow
-D) Tomorrow
-Answer: D) Tomorrow
-Explanation: "Tomorrow" contains one m and double r.
-
-Q368. Choose the correct spelling to complete the sentence.
-Carrot is a healthy _____.
-A) Vegetable
-B) Vegitable
-C) Vegtable
-D) Vegetabel
-Answer: A) Vegetable
-Explanation: The correct spelling is V-E-G-E-T-A-B-L-E.
-
-Q369. Choose the correct spelling to complete the sentence.
-The examination will begin on _____.
-A) Wensday
-B) Wednesday
-C) Wednsday
-D) Wednesdey
-Answer: B) Wednesday
-Explanation: "Wednesday" retains the first d even though it is usually silent.
-
-Q370. Choose the correct spelling to complete the sentence.
-She is _____ a letter to her friend.
-A) Writting
-B) Writeing
-C) Writing
-D) Writtingg
-Answer: C) Writing
-Explanation: The final e of "write" is removed before adding ing.
-
-
-TOPIC 5: SILENT LETTER WORDS
-(FIRST 30 OUT OF 40 MCQs)
-
-SILENT K
-
-Q371. Identify the silent letter in the word "Knife".
-A) N
-B) I
-C) F
-D) K
-Answer: D) K
-Explanation: The initial k in "knife" is silent.
-
-Q372. Identify the silent letter in the word "Knee".
-A) K
-B) N
-C) First E
-D) Second E
-Answer: A) K
-Explanation: The letter k is not pronounced before n in "knee".
-
-Q373. Identify the silent letter in the word "Know".
-A) N
-B) K
-C) O
-D) W
-Answer: B) K
-Explanation: The initial k in "know" is silent.
-
-Q374. Identify the silent letter in the word "Knock".
-A) N
-B) O
-C) First K
-D) C
-Answer: C) First K
-Explanation: The initial k in "knock" is silent.
-
-Q375. Choose the correctly spelt word meaning a tied loop in a rope.
-A) Knett
-B) Nott
-C) Knott
-D) Knot
-Answer: D) Knot
-Explanation: "Knot" begins with a silent k.
-
-
-SILENT W
-
-Q376. Identify the silent letter in the word "Write".
-A) W
-B) R
-C) I
-D) T
-Answer: A) W
-Explanation: The initial w in "write" is silent.
-
-Q377. Identify the silent letter in the word "Wrong".
-A) R
-B) W
-C) N
-D) O
-Answer: B) W
-Explanation: The letter w is silent before r in "wrong".
-
-Q378. Identify the silent letter in the word "Wrist".
-A) R
-B) S
-C) W
-D) T
-Answer: C) W
-Explanation: The initial w in "wrist" is not pronounced.
-
-Q379. Identify the silent letter in the word "Wrap".
-A) R
-B) A
-C) P
-D) W
-Answer: D) W
-Explanation: "Wrap" begins with a silent w.
-
-Q380. Choose the correctly spelt word meaning to twist and squeeze something.
-A) Wring
-B) Wrinng
-C) Wreng
-D) Wrinngg
-Answer: A) Wring
-Explanation: "Wring" contains a silent initial w.
-
-
-SILENT B
-
-Q381. Identify the silent letter in the word "Lamb".
-A) L
-B) B
-C) A
-D) M
-Answer: B) B
-Explanation: The final b in "lamb" is silent.
-
-Q382. Identify the silent letter in the word "Comb".
-A) C
-B) O
-C) B
-D) M
-Answer: C) B
-Explanation: The final b in "comb" is not pronounced.
-
-Q383. Identify the silent letter in the word "Thumb".
-A) T
-B) U
-C) M
-D) B
-Answer: D) B
-Explanation: The final b in "thumb" is silent.
-
-Q384. Identify the silent letter in the word "Debt".
-A) B
-B) D
-C) E
-D) T
-Answer: A) B
-Explanation: The letter b in "debt" is silent.
-
-Q385. Identify the silent letter in the word "Doubt".
-A) D
-B) B
-C) U
-D) T
-Answer: B) B
-Explanation: The letter b in "doubt" is not pronounced.
-
-Q386. Identify the silent letter in the word "Climb".
-A) C
-B) L
-C) B
-D) M
-Answer: C) B
-Explanation: The final b in "climb" is silent.
-
-
-SILENT H
-
-Q387. Identify the silent letter in the word "Honest".
-A) N
-B) S
-C) T
-D) H
-Answer: D) H
-Explanation: The initial h in "honest" is silent.
-
-Q388. Identify the silent letter in the word "Hour".
-A) H
-B) O
-C) U
-D) R
-Answer: A) H
-Explanation: The letter h is not pronounced in "hour".
-
-Q389. Identify the silent letter in the word "Honour".
-A) N
-B) H
-C) O
-D) R
-Answer: B) H
-Explanation: "Honour" begins with a silent h.
-
-Q390. Identify the silent letter in the word "Heir".
-A) E
-B) I
-C) H
-D) R
-Answer: C) H
-Explanation: The initial h in "heir" is silent.
-
-
-SILENT L
-
-Q391. Identify the silent letter in the word "Walk".
-A) W
-B) A
-C) K
-D) L
-Answer: D) L
-Explanation: The letter l in "walk" is silent.
-
-Q392. Identify the silent letter in the word "Talk".
-A) L
-B) T
-C) A
-D) K
-Answer: A) L
-Explanation: The letter l in "talk" is not pronounced.
-
-Q393. Identify the silent letter in the word "Calm".
-A) C
-B) L
-C) A
-D) M
-Answer: B) L
-Explanation: The letter l in "calm" is silent in standard British pronunciation.
-
-Q394. Identify the silent letter in the word "Half".
-A) H
-B) A
-C) L
-D) F
-Answer: C) L
-Explanation: The letter l in "half" is silent.
-
-Q395. Identify the silent letter in the word "Would".
-A) W
-B) O
-C) D
-D) L
-Answer: D) L
-Explanation: The letter l in "would" is not pronounced.
-
-
-SILENT T
-
-Q396. Identify the silent letter in the word "Listen".
-A) T
-B) L
-C) S
-D) N
-Answer: A) T
-Explanation: The letter t in "listen" is silent.
-
-Q397. Identify the silent letter in the word "Castle".
-A) C
-B) T
-C) S
-D) L
-Answer: B) T
-Explanation: The letter t in "castle" is not pronounced.
-
-Q398. Identify the silent letter in the word "Whistle".
-A) W
-B) S
-C) T
-D) L
-Answer: C) T
-Explanation: The letter t in "whistle" is silent.
-
-Q399. Identify the silent letter in the word "Christmas".
-A) R
-B) M
-C) Final S
-D) T
-Answer: D) T
-Explanation: The letter t in "Christmas" is silent.
-
-Q400. Identify the silent letter in the word "Fasten".
-A) T
-B) F
-C) S
-D) N
-Answer: A) T
-Explanation: The letter t in "fasten" is not pronounced.
-
-
- BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
-Chapter 16: Spelling Correction
-Set 5: Questions 401–500
-Total Question Bank: 500 MCQs
-
-TOPIC 5: SILENT LETTER WORDS
-(REMAINING 10 MCQs)
-
-Q401. Identify the silent letter in the word "Island".
-A) L
-B) N
-C) S
-D) D
-Answer: C) S
-Explanation: The letter s in "island" is silent.
-
-Q402. Identify the silent letter in the word "Autumn".
-A) N
-B) T
-C) M
-D) A
-Answer: A) N
-Explanation: The final n in "autumn" is not pronounced.
-
-Q403. Identify the silent letter in the word "Column".
-A) C
-B) L
-C) M
-D) N
-Answer: D) N
-Explanation: The final n in "column" is silent.
-
-Q404. Identify the silent letter in the word "Sign".
-A) S
-B) G
-C) I
-D) N
-Answer: B) G
-Explanation: The letter g in "sign" is silent.
-
-Q405. Identify the silent letter in the word "Gnome".
-A) G
-B) N
-C) O
-D) M
-Answer: A) G
-Explanation: The initial g in "gnome" is not pronounced.
-
-Q406. Identify the silent letter in the word "Psychology".
-A) S
-B) Y
-C) P
-D) L
-Answer: C) P
-Explanation: The initial p in "psychology" is silent.
-
-Q407. Identify the silent letter in the word "Pneumonia".
-A) N
-B) M
-C) I
-D) P
-Answer: D) P
-Explanation: The initial p in "pneumonia" is not pronounced.
-
-Q408. Identify the silent letter in the word "Receipt".
-A) R
-B) P
-C) C
-D) T
-Answer: B) P
-Explanation: The letter p in "receipt" is silent.
-
-Q409. Identify the silent letters in the word "Night".
-A) GH
-B) NI
-C) HT
-D) IG
-Answer: A) GH
-Explanation: The letters gh in "night" are not pronounced.
-
-Q410. Identify the silent letter in the word "Handkerchief" in its usual British pronunciation.
-A) H
-B) N
-C) D
-D) K
-Answer: C) D
-Explanation: The letter d is normally silent in "handkerchief".
-
-
-TOPIC 6: DOUBLE LETTER WORDS (40 MCQs)
-
-Q411. Choose the correctly spelt word.
-A) Acurate
-B) Accurrate
-C) Accuratte
-D) Accurate
-Answer: D) Accurate
-Explanation: "Accurate" contains double c and one r.
-
-Q412. Choose the correctly spelt word.
-A) Account
-B) Acount
-C) Acccount
-D) Accounnt
-Answer: A) Account
-Explanation: "Account" contains double c.
-
-Q413. Choose the correctly spelt word.
-A) Acompany
-B) Accompany
-C) Accompanny
-D) Accomm pany
-Answer: B) Accompany
-Explanation: "Accompany" contains double c and one m.
-
-Q414. Choose the correctly spelt word.
-A) Afraid
-B) Affraid
-C) Affraiddd
-D) Afraidd
-Answer: A) Afraid
-Explanation: "Afraid" contains only one f.
-
-Q415. Choose the correctly spelt word.
-A) Afection
-B) Affecction
-C) Affection
-D) Affecttion
-Answer: C) Affection
-Explanation: "Affection" contains double f and one c.
-
-Q416. Choose the correctly spelt word.
-A) Agressive
-B) Aggresive
-C) Aggresssive
-D) Aggressive
-Answer: D) Aggressive
-Explanation: "Aggressive" contains double g and double s.
-
-Q417. Choose the correctly spelt word.
-A) Alow
-B) Allow
-C) Alllow
-D) Alloww
-Answer: B) Allow
-Explanation: "Allow" contains double l.
-
-Q418. Choose the correctly spelt word.
-A) Announcement
-B) Anouncement
-C) Announcemment
-D) Announcment
-Answer: A) Announcement
-Explanation: "Announcement" contains double n and retains the e of "announce".
-
-Q419. Choose the correctly spelt word.
-A) Apointment
-B) Appointmant
-C) Appointment
-D) Apppointment
-Answer: C) Appointment
-Explanation: "Appointment" contains double p.
-
-Q420. Choose the correctly spelt word.
-A) Apreciate
-B) Apppreciate
-C) Apprecciate
-D) Appreciate
-Answer: D) Appreciate
-Explanation: "Appreciate" contains double p and one c.
-
-Q421. Choose the correctly spelt word.
-A) Arrive
-B) Arive
-C) Arrrive
-D) Arrivve
-Answer: A) Arrive
-Explanation: "Arrive" contains double r.
-
-Q422. Choose the correctly spelt word.
-A) Arangement
-B) Arrangemment
-C) Arrangement
-D) Arrangment
-Answer: C) Arrangement
-Explanation: "Arrangement" contains double r and retains the e of "arrange".
-
-Q423. Choose the correctly spelt word.
-A) Asistance
-B) Assistance
-C) Assisttance
-D) Assisstance
-Answer: B) Assistance
-Explanation: "Assistance" contains double s near the beginning.
-
-Q424. Choose the correctly spelt word.
-A) Atempt
-B) Attemmpt
-C) Atttempt
-D) Attempt
-Answer: D) Attempt
-Explanation: "Attempt" contains double t near the beginning.
-
-Q425. Choose the correctly spelt word.
-A) Attraction
-B) Atraction
-C) Attrraction
-D) Attracction
-Answer: A) Attraction
-Explanation: "Attraction" contains double t and one c.
-
-Q426. Choose the correctly spelt word.
-A) Bater y
-B) Battery
-C) Batterry
-D) Batttery
-Answer: B) Battery
-Explanation: "Battery" contains double t.
-
-Q427. Choose the correctly spelt word.
-A) Beter
-B) Bettter
-C) Better
-D) Betterr
-Answer: C) Better
-Explanation: "Better" contains double t.
-
-Q428. Choose the correctly spelt word.
-A) Biter
-B) Bitterr
-C) Bittter
-D) Bitter
-Answer: D) Bitter
-Explanation: "Bitter" contains double t.
-
-Q429. Choose the correctly spelt word.
-A) Butter
-B) Buter
-C) Butt er r
-D) Buttter
-Answer: A) Butter
-Explanation: "Butter" contains double t.
-
-Q430. Choose the correctly spelt word.
-A) Carrot t
-B) Carot
-C) Carrot
-D) Carrrot
-Answer: C) Carrot
-Explanation: "Carrot" contains double r.
-
-Q431. Choose the correctly spelt word.
-A) Chalenge
-B) Challenge
-C) Challlenge
-D) Challengge
-Answer: B) Challenge
-Explanation: "Challenge" contains double l.
-
-Q432. Choose the correctly spelt word.
-A) Colection
-B) Colllection
-C) Collecction
-D) Collection
-Answer: D) Collection
-Explanation: "Collection" contains double l and one c after e.
-
-Q433. Choose the correctly spelt word.
-A) Common
-B) Comon
-C) Commmon
-D) Commonn
-Answer: A) Common
-Explanation: "Common" contains double m.
-
-Q434. Choose the correctly spelt word.
-A) Conect
-B) Connectt
-C) Connect
-D) Connnect
-Answer: C) Connect
-Explanation: "Connect" contains double n.
-
-Q435. Choose the correctly spelt word.
-A) Corect
-B) Correct
-C) Corrrect
-D) Correctt
-Answer: B) Correct
-Explanation: "Correct" contains double r.
-
-Q436. Choose the correctly spelt word.
-A) Cot on
-B) Coton
-C) Cottton
-D) Cotton
-Answer: D) Cotton
-Explanation: "Cotton" contains double t.
-
-Q437. Choose the correctly spelt word.
-A) Dinner
-B) Diner r
-C) Dinnner
-D) Dinnerr
-Answer: A) Dinner
-Explanation: "Dinner" contains double n.
-
-Q438. Choose the correctly spelt word.
-A) Dolar
-B) Dollar
-C) Dolllar
-D) Dollarr
-Answer: B) Dollar
-Explanation: "Dollar" contains double l.
-
-Q439. Choose the correctly spelt word.
-A) Efect
-B) Effecct
-C) Effect
-D) Effectt
-Answer: C) Effect
-Explanation: "Effect" contains double f.
-
-Q440. Choose the correctly spelt word.
-A) Efort
-B) Efffort
-C) Efforrt
-D) Effort
-Answer: D) Effort
-Explanation: "Effort" contains double f.
-
-Q441. Choose the correctly spelt word.
-A) Error
-B) Eror
-C) Errror
-D) Errorr
-Answer: A) Error
-Explanation: "Error" contains double r near the beginning.
-
-Q442. Choose the correctly spelt word.
-A) Falloww
-B) Folow
-C) Follow
-D) Folllow
-Answer: C) Follow
-Explanation: "Follow" contains double l.
-
-Q443. Choose the correctly spelt word.
-A) Hamer
-B) Hammer
-C) Hammmer
-D) Hammerr
-Answer: B) Hammer
-Explanation: "Hammer" contains double m.
-
-Q444. Choose the correctly spelt word.
-A) Hiden
-B) Hiddden
-C) Hiddenn
-D) Hidden
-Answer: D) Hidden
-Explanation: "Hidden" contains double d.
-
-Q445. Choose the correctly spelt word.
-A) Lesson
-B) Leson
-C) Lessson
-D) Lessonn
-Answer: A) Lesson
-Explanation: "Lesson" contains double s.
-
-Q446. Choose the correctly spelt word.
-A) Miror
-B) Mirror
-C) Mirrror
-D) Mirrorr
-Answer: B) Mirror
-Explanation: "Mirror" contains double r in the middle.
-
-Q447. Choose the correctly spelt word.
-A) Ofice
-B) Offfice
-C) Office
-D) Officce
-Answer: C) Office
-Explanation: "Office" contains double f.
-
-Q448. Choose the correctly spelt word.
-A) Patern
-B) Patttern
-C) Patternn
-D) Pattern
-Answer: D) Pattern
-Explanation: "Pattern" contains double t.
-
-Q449. Choose the correctly spelt word.
-A) Rabbit
-B) Rabit
-C) Rabbbit
-D) Rabbitt
-Answer: A) Rabbit
-Explanation: "Rabbit" contains double b.
-
-Q450. Choose the correctly spelt word.
-A) Vilain
-B) Villlain
-C) Villain
-D) Villainn
-Answer: C) Villain
-Explanation: "Villain" contains double l.
-
-
-TOPIC 7: PREFIX AND SUFFIX SPELLING (50 MCQs)
-
-SECTION A: PREFIX SPELLING
-
-Q451. Choose the correct spelling formed by adding the prefix "un-" to "happy".
-A) Unhapy
-B) Unhappy
-C) Unnhappy
-D) Unhappey
-Answer: B) Unhappy
-Explanation: Un + happy = unhappy. The original spelling of "happy" remains unchanged.
-
-Q452. Choose the correct spelling formed by adding "un-" to "fair".
-A) Unfaire
-B) Unnfaire
-C) Unfa ir
-D) Unfair
-Answer: D) Unfair
-Explanation: Un + fair = unfair, meaning not fair.
-
-Q453. Choose the correct spelling formed by adding "un-" to "known".
-A) Unknown
-B) Unkown
-C) Unknowen
-D) Unnknown
-Answer: A) Unknown
-Explanation: Un + known = unknown, meaning not known.
-
-Q454. Choose the correct spelling formed by adding "un-" to "usual".
-A) Unussual
-B) Unusuel
-C) Unusual
-D) Unnusual
-Answer: C) Unusual
-Explanation: Un + usual = unusual, meaning not usual.
-
-Q455. Choose the correct spelling formed by adding "un-" to "necessary".
-A) Unecessary
-B) Unnecessary
-C) Unneccessary
-D) Unnecesary
-Answer: B) Unnecessary
-Explanation: Un + necessary = unnecessary. It contains double n at the prefix boundary.
-
-Q456. Choose the correct spelling formed by adding "dis-" to "agree".
-A) Dissagree
-B) Disagre
-C) Disag ree
-D) Disagree
-Answer: D) Disagree
-Explanation: Dis + agree = disagree, meaning to have a different opinion.
-
-Q457. Choose the correct spelling formed by adding "dis-" to "honest".
-A) Dishonest
-B) Disshonest
-C) Dishonnest
-D) Dishonast
-Answer: A) Dishonest
-Explanation: Dis + honest = dishonest, meaning not honest.
-
-Q458. Choose the correct spelling formed by adding "dis-" to "like".
-A) Disslike
-B) Dislikke
-C) Dislike
-D) Disl ike
-Answer: C) Dislike
-Explanation: Dis + like = dislike, meaning not to like something.
-
-Q459. Choose the correct spelling formed by adding "dis-" to "obey".
-A) Dissobey
-B) Disobey
-C) Disobaye
-D) Disobeyy
-Answer: B) Disobey
-Explanation: Dis + obey = disobey, meaning to refuse to follow an instruction.
-
-Q460. Choose the correct spelling formed by adding "dis-" to "satisfy".
-A) Disatisfy
-B) Dissattisfy
-C) Dissatisfey
-D) Dissatisfy
-Answer: D) Dissatisfy
-Explanation: Dis + satisfy = dissatisfy. The two s letters meet at the prefix boundary.
-
-Q461. Choose the correct spelling formed by adding "im-" to "possible".
-A) Impossible
-B) Imposible
-C) Immpossible
-D) Impossibel
-Answer: A) Impossible
-Explanation: Im + possible = impossible, meaning not possible.
-
-Q462. Choose the correct spelling formed by adding "im-" to "patient".
-A) Impatiant
-B) Impattient
-C) Impatient
-D) Imm patient
-Answer: C) Impatient
-Explanation: Im + patient = impatient, meaning unable to wait calmly.
-
-Q463. Choose the correct spelling formed by adding "im-" to "perfect".
-A) Imperf ect
-B) Imperfect
-C) Immperfect
-D) Imperffect
-Answer: B) Imperfect
-Explanation: Im + perfect = imperfect, meaning not perfect.
-
-Q464. Choose the correct spelling formed by adding "im-" to "mature".
-A) Imature
-B) Immat ure
-C) Immmature
-D) Immature
-Answer: D) Immature
-Explanation: Im + mature = immature. It contains double m.
-
-Q465. Choose the correct spelling formed by adding "in-" to "correct".
-A) Incorrect
-B) Incor rect
-C) Inncorrect
-D) Incorret
-Answer: A) Incorrect
-Explanation: In + correct = incorrect, meaning not correct.
-
-Q466. Choose the correct spelling formed by adding "in-" to "complete".
-A) Incompleat
-B) Incomplete
-C) Inncomplete
-D) Incomplette
-Answer: B) Incomplete
-Explanation: In + complete = incomplete, meaning not complete.
-
-Q467. Choose the correct spelling formed by adding "il-" to "legal".
-A) Ilegal
-B) Illlegal
-C) Illegal
-D) Illegall
-Answer: C) Illegal
-Explanation: Il + legal = illegal. It contains double l.
-
-Q468. Choose the correct spelling formed by adding "il-" to "logical".
-A) Ilogical
-B) Illlogical
-C) Illogicall
-D) Illogical
-Answer: D) Illogical
-Explanation: Il + logical = illogical, meaning not logical.
-
-Q469. Choose the correct spelling formed by adding "ir-" to "regular".
-A) Irregular
-B) Iregular
-C) Irrregular
-D) Irreguler
-Answer: A) Irregular
-Explanation: Ir + regular = irregular. It contains double r.
-
-Q470. Choose the correct spelling formed by adding "ir-" to "responsible".
-A) Iresponsible
-B) Irrresponsible
-C) Irresponsible
-D) Irresponsable
-Answer: C) Irresponsible
-Explanation: Ir + responsible = irresponsible, meaning not responsible.
-
-Q471. Choose the correct spelling formed by adding "re-" to "write".
-A) Rewritte
-B) Rewrite
-C) Rewrit
-D) Rewrit e
-Answer: B) Rewrite
-Explanation: Re + write = rewrite, meaning to write again.
-
-Q472. Choose the correct spelling formed by adding "re-" to "build".
-A) Rebuld
-B) Rebild
-C) Rebuildd
-D) Rebuild
-Answer: D) Rebuild
-Explanation: Re + build = rebuild, meaning to build again.
-
-Q473. Choose the correct spelling formed by adding "mis-" to "understand".
-A) Misunderstand
-B) Missunderstand
-C) Misunderstend
-D) Misundarstand
-Answer: A) Misunderstand
-Explanation: Mis + understand = misunderstand, meaning to understand incorrectly.
-
-Q474. Choose the correct spelling formed by adding "mis-" to "spell".
-A) Mispell
-B) Misspell
-C) Missspel
-D) Missspell
-Answer: B) Misspell
-Explanation: Mis + spell = misspell. It contains double s and double l.
-
-Q475. Choose the correct spelling formed by adding "over-" to "come".
-A) Overcomme
-B) Overcom
-C) Overcome
-D) Overco me
-Answer: C) Overcome
-Explanation: Over + come = overcome, meaning to deal successfully with a difficulty.
-
-
-SECTION B: SUFFIX SPELLING
-
-Q476. Choose the correct spelling formed by adding "-ness" to "kind".
-A) Kindnes
-B) Kindnness
-C) Kindn ess
-D) Kindness
-Answer: D) Kindness
-Explanation: Kind + ness = kindness. The base word remains unchanged.
-
-Q477. Choose the correct spelling formed by adding "-ness" to "lazy".
-A) Laziness
-B) Lazyness
-C) Lazines
-D) Lazziness
-Answer: A) Laziness
-Explanation: The final y of "lazy" changes to i before adding ness.
-
-Q478. Choose the correct spelling formed by adding "-ness" to "weak".
-A) Weaknes
-B) Weekness
-C) Weakness
-D) Weaknness
-Answer: C) Weakness
-Explanation: Weak + ness = weakness.
-
-Q479. Choose the correct spelling formed by adding "-ness" to "dark".
-A) Darknes
-B) Darkness
-C) Darknness
-D) Darknesse
-Answer: B) Darkness
-Explanation: Dark + ness = darkness. The suffix contains double s.
-
-Q480. Choose the correct spelling formed by adding "-ness" to "lonely".
-A) Lonelyness
-B) Lonelines
-C) Lonneliness
-D) Loneliness
-Answer: D) Loneliness
-Explanation: The final y of "lonely" changes to i before adding ness.
-
-Q481. Choose the correct spelling formed by adding "-ful" to "hope".
-A) Hopeful
-B) Hopefull
-C) Hopful
-D) Hopefful
-Answer: A) Hopeful
-Explanation: Hope + ful = hopeful. The suffix ful contains one l.
-
-Q482. Choose the correct spelling formed by adding "-ful" to "care".
-A) Carefull
-B) Careful
-C) Carful
-D) Carefful
-Answer: B) Careful
-Explanation: Care + ful = careful. The final e of "care" is retained.
-
-Q483. Choose the correct spelling formed by adding "-ful" to "use".
-A) Usefull
-B) Usful
-C) Useful
-D) Usefful
-Answer: C) Useful
-Explanation: Use + ful = useful. The suffix ful contains one l.
-
-Q484. Choose the correct spelling formed by adding "-ful" to "peace".
-A) Peacefull
-B) Peacful
-C) Peacefful
-D) Peaceful
-Answer: D) Peaceful
-Explanation: Peace + ful = peaceful. The final e of "peace" is retained.
-
-Q485. Choose the correct spelling formed by adding "-ful" to "beauty".
-A) Beautiful
-B) Beautyful
-C) Beautifull
-D) Beauteful
-Answer: A) Beautiful
-Explanation: The final y of "beauty" changes to i before adding ful.
-
-Q486. Choose the correct spelling formed by adding "-less" to "hope".
-A) Hopless
-B) Hopeles
-C) Hopeless
-D) Hopelless
-Answer: C) Hopeless
-Explanation: Hope + less = hopeless, meaning without hope.
-
-Q487. Choose the correct spelling formed by adding "-less" to "care".
-A) Careles
-B) Careless
-C) Carless
-D) Carelless
-Answer: B) Careless
-Explanation: Care + less = careless, meaning not giving enough attention.
-
-Q488. Choose the correct spelling formed by adding "-less" to "help".
-A) Helples
-B) Hellpless
-C) Helppless
-D) Helpless
-Answer: D) Helpless
-Explanation: Help + less = helpless, meaning unable to help oneself.
-
-Q489. Choose the correct spelling formed by adding "-ly" to "happy".
-A) Happily
-B) Happyly
-C) Happilly
-D) Hapily
-Answer: A) Happily
-Explanation: The final y of "happy" changes to i before adding ly.
-
-Q490. Choose the correct spelling formed by adding "-ly" to "easy".
-A) Easyly
-B) Eas ily
-C) Easily
-D) Easlly
-Answer: C) Easily
-Explanation: The final y of "easy" changes to i before adding ly.
-
-Q491. Choose the correct spelling formed by adding "-ly" to "true".
-A) Truely
-B) Truly
-C) Trully
-D) Truelyy
-Answer: B) Truly
-Explanation: The final e of "true" is removed before adding ly.
-
-Q492. Choose the correct spelling formed by adding "-ly" to "gentle".
-A) Gentlely
-B) Gentlly
-C) Gentely
-D) Gently
-Answer: D) Gently
-Explanation: The final le of "gentle" changes to ly.
-
-Q493. Choose the correct spelling formed by adding "-ment" to "enjoy".
-A) Enjoyment
-B) Enjoymant
-C) Enjoiment
-D) Enjoymment
-Answer: A) Enjoyment
-Explanation: Enjoy + ment = enjoyment. The final y remains unchanged.
-
-Q494. Choose the correct spelling formed by adding "-ment" to "move".
-A) Movment
-B) Movement
-C) Movemant
-D) Movemment
-Answer: B) Movement
-Explanation: Move + ment = movement. The final e is retained.
-
-Q495. Choose the correct spelling formed by adding "-ment" to "agree".
-A) Agrement
-B) Agreemant
-C) Agreement
-D) Agreemment
-Answer: C) Agreement
-Explanation: Agree + ment = agreement. Both e letters are retained.
-
-Q496. Choose the correct spelling formed by adding "-ing" to "run".
-A) Runing
-B) Runnning
-C) Runningg
-D) Running
-Answer: D) Running
-Explanation: The final n of "run" is doubled before adding ing.
-
-Q497. Choose the correct spelling formed by adding "-ing" to "make".
-A) Making
-B) Makeing
-C) Makking
-D) Mak ing
-Answer: A) Making
-Explanation: The final silent e of "make" is removed before adding ing.
-
-Q498. Choose the correct spelling formed by adding "-ing" to "lie".
-A) Lieing
-B) Liying
-C) Lying
-D) Lyying
-Answer: C) Lying
-Explanation: The final ie of "lie" changes to y before adding ing.
-
-Q499. Choose the correct spelling formed by adding "-ed" to "stop".
-A) Stoped
-B) Stopped
-C) Stoppped
-D) Stopp ed
-Answer: B) Stopped
-Explanation: The final p of "stop" is doubled before adding ed.
-
-Q500. Choose the correct spelling formed by adding "-ed" to "study".
-A) Studyed
-B) Studdied
-C) Studiedd
-D) Studied
-Answer: D) Studied
-Explanation: The final y of "study" changes to i before adding ed.
-
- 
+import 'english_grammar_mcq.dart';
+
+const String chapter16Title = "Spelling Correction";
+
+const List<EnglishGrammarMcq> chapter16Questions = [
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-001",
+    question: "Choose the correctly spelt word.",
+    options: ["Accomodation", "Accommodation", "Acommodation", "Accommadation"],
+    correctIndex: 1,
+    explanation: "\"Accommodation\" is correctly spelt with double c and double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-002",
+    question: "Choose the correctly spelt word.",
+    options: ["Acheivement", "Achievment", "Achievement", "Acheivment"],
+    correctIndex: 2,
+    explanation: "\"Achievement\" means something accomplished through effort.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-003",
+    question: "Choose the correctly spelt word.",
+    options: ["Beautiful", "Beautifull", "Beutiful", "Beauteful"],
+    correctIndex: 0,
+    explanation: "\"Beautiful\" is formed from \"beauty\" and the suffix \"ful\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-004",
+    question: "Choose the correctly spelt word.",
+    options: ["Begining", "Beggining", "Begginning", "Beginning"],
+    correctIndex: 3,
+    explanation: "The final n in \"begin\" is doubled before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-005",
+    question: "Choose the correctly spelt word.",
+    options: ["Beleive", "Believe", "Belive", "Beleev"],
+    correctIndex: 1,
+    explanation: "\"Believe\" is correctly spelt with ie after l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-006",
+    question: "Choose the correctly spelt word.",
+    options: ["Buisness", "Bussiness", "Business", "Busines"],
+    correctIndex: 2,
+    explanation: "The correct spelling is B-U-S-I-N-E-S-S.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-007",
+    question: "Choose the correctly spelt word.",
+    options: ["Calendar", "Calender", "Calandar", "Callendar"],
+    correctIndex: 0,
+    explanation: "\"Calendar\" is correctly spelt with ar at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-008",
+    question: "Choose the correctly spelt word.",
+    options: ["Catagory", "Categary", "Cattegory", "Category"],
+    correctIndex: 3,
+    explanation: "\"Category\" means a class or group of similar things.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-009",
+    question: "Choose the correctly spelt word.",
+    options: ["Cemetry", "Cemetery", "Cemetary", "Cemmetery"],
+    correctIndex: 1,
+    explanation: "\"Cemetery\" contains three instances of the letter e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-010",
+    question: "Choose the correctly spelt word.",
+    options: ["Collegue", "Coleague", "Colleague", "Collague"],
+    correctIndex: 2,
+    explanation: "\"Colleague\" is correctly spelt with double l and the ending eague.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-011",
+    question: "Choose the correctly spelt word.",
+    options: ["Committee", "Commitee", "Committe", "Commettee"],
+    correctIndex: 0,
+    explanation: "\"Committee\" contains double m, double t and double e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-012",
+    question: "Choose the correctly spelt word.",
+    options: ["Comunication", "Communicetion", "Communicashion", "Communication"],
+    correctIndex: 3,
+    explanation: "\"Communication\" is correctly spelt with double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-013",
+    question: "Choose the correctly spelt word.",
+    options: ["Competetion", "Competition", "Compitition", "Competision"],
+    correctIndex: 1,
+    explanation: "The correct spelling is C-O-M-P-E-T-I-T-I-O-N.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-014",
+    question: "Choose the correctly spelt word.",
+    options: ["Concious", "Consious", "Conscious", "Conscous"],
+    correctIndex: 2,
+    explanation: "\"Conscious\" contains the letter sequence sc and ends in ious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-015",
+    question: "Choose the correctly spelt word.",
+    options: ["Courage", "Courrage", "Curage", "Courag"],
+    correctIndex: 0,
+    explanation: "\"Courage\" means bravery or the ability to face fear.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-016",
+    question: "Choose the correctly spelt word.",
+    options: ["Curiosityy", "Curiousity", "Curiosety", "Curiosity"],
+    correctIndex: 3,
+    explanation: "\"Curiosity\" means a strong desire to know or learn something.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-017",
+    question: "Choose the correctly spelt word.",
+    options: ["Decission", "Decision", "Desicion", "Decison"],
+    correctIndex: 1,
+    explanation: "\"Decision\" is correctly spelt with the ending sion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-018",
+    question: "Choose the correctly spelt word.",
+    options: ["Definately", "Definetely", "Definitely", "Definatly"],
+    correctIndex: 2,
+    explanation: "\"Definitely\" is formed by adding ly to \"definite\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-019",
+    question: "Choose the correctly spelt word.",
+    options: ["Description", "Discription", "Descripsion", "Descreption"],
+    correctIndex: 0,
+    explanation: "\"Description\" is correctly spelt with the ending ption.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-020",
+    question: "Choose the correctly spelt word.",
+    options: ["Developement", "Develpment", "Devlopment", "Development"],
+    correctIndex: 3,
+    explanation: "\"Development\" is formed by adding ment to \"develop\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-021",
+    question: "Choose the correctly spelt word.",
+    options: ["Dictionery", "Dictionary", "Dictonary", "Dictinary"],
+    correctIndex: 1,
+    explanation: "\"Dictionary\" is correctly spelt with the ending ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-022",
+    question: "Choose the correctly spelt word.",
+    options: ["Diffrence", "Differance", "Difference", "Diference"],
+    correctIndex: 2,
+    explanation: "\"Difference\" contains double f and ends in ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-023",
+    question: "Choose the correctly spelt word.",
+    options: ["Difficult", "Dificult", "Diffecult", "Difficultt"],
+    correctIndex: 0,
+    explanation: "\"Difficult\" is correctly spelt with double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-024",
+    question: "Choose the correctly spelt word.",
+    options: ["Disipline", "Decipline", "Disciplene", "Discipline"],
+    correctIndex: 3,
+    explanation: "The correct spelling contains the letter sequence sci.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-025",
+    question: "Choose the correctly spelt word.",
+    options: ["Dissapear", "Disappear", "Disapear", "Dissappear"],
+    correctIndex: 1,
+    explanation: "\"Disappear\" contains one s and double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-026",
+    question: "Choose the correctly spelt word.",
+    options: ["Edukation", "Educasion", "Education", "Educetion"],
+    correctIndex: 2,
+    explanation: "\"Education\" is correctly spelt with the ending ation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-027",
+    question: "Choose the correctly spelt word.",
+    options: ["Embarrass", "Embarass", "Embarras", "Embaras"],
+    correctIndex: 0,
+    explanation: "\"Embarrass\" contains double r and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-028",
+    question: "Choose the correctly spelt word.",
+    options: ["Enviroment", "Envirenment", "Environmant", "Environment"],
+    correctIndex: 3,
+    explanation: "\"Environment\" is correctly spelt with n before ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-029",
+    question: "Choose the correctly spelt word.",
+    options: ["Equiptment", "Equipment", "Equipmant", "Equepment"],
+    correctIndex: 1,
+    explanation: "\"Equipment\" is formed by adding ment to \"equip\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-030",
+    question: "Choose the correctly spelt word.",
+    options: ["Exelent", "Excelent", "Excellent", "Excellant"],
+    correctIndex: 2,
+    explanation: "\"Excellent\" contains double l and ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-031",
+    question: "Choose the correctly spelt word.",
+    options: ["Exercise", "Excercise", "Exersise", "Exercice"],
+    correctIndex: 0,
+    explanation: "The correct spelling is E-X-E-R-C-I-S-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-032",
+    question: "Choose the correctly spelt word.",
+    options: ["Experiance", "Experiense", "Expereince", "Experience"],
+    correctIndex: 3,
+    explanation: "\"Experience\" is correctly spelt with the ending ience.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-033",
+    question: "Choose the correctly spelt word.",
+    options: ["Explaination", "Explanation", "Explenation", "Explanasion"],
+    correctIndex: 1,
+    explanation: "\"Explanation\" does not contain an i after a.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-034",
+    question: "Choose the correctly spelt word.",
+    options: ["Familliar", "Familier", "Familiar", "Familar"],
+    correctIndex: 2,
+    explanation: "\"Familiar\" contains one l and ends in iar.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-035",
+    question: "Choose the correctly spelt word.",
+    options: ["February", "Febuary", "Februry", "Februery"],
+    correctIndex: 0,
+    explanation: "\"February\" contains an r immediately after b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-036",
+    question: "Choose the correctly spelt word.",
+    options: ["Foriegn", "Foregin", "Forein", "Foreign"],
+    correctIndex: 3,
+    explanation: "\"Foreign\" contains the letter sequence eign.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-037",
+    question: "Choose the correctly spelt word.",
+    options: ["Fourty", "Forty", "Fortey", "Fortty"],
+    correctIndex: 1,
+    explanation: "\"Forty\" is written without the letter u.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-038",
+    question: "Choose the correctly spelt word.",
+    options: ["Freind", "Frend", "Friend", "Friand"],
+    correctIndex: 2,
+    explanation: "\"Friend\" contains ie after r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-039",
+    question: "Choose the correctly spelt word.",
+    options: ["Government", "Goverment", "Governmant", "Govarnment"],
+    correctIndex: 0,
+    explanation: "\"Government\" is formed by adding ment to \"govern\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-040",
+    question: "Choose the correctly spelt word.",
+    options: ["Grammer", "Gramar", "Grammaar", "Grammar"],
+    correctIndex: 3,
+    explanation: "\"Grammar\" contains double m and ends in ar.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-041",
+    question: "Choose the correctly spelt word.",
+    options: ["Greatful", "Grateful", "Gratfull", "Gratefull"],
+    correctIndex: 1,
+    explanation: "\"Grateful\" means thankful and is spelt with one l at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-042",
+    question: "Choose the correctly spelt word.",
+    options: ["Gaurantee", "Guarentee", "Guarantee", "Guarrantee"],
+    correctIndex: 2,
+    explanation: "\"Guarantee\" begins with guar and ends in antee.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-043",
+    question: "Choose the correctly spelt word.",
+    options: ["Happiness", "Happyness", "Hapiness", "Happines"],
+    correctIndex: 0,
+    explanation: "The final y of \"happy\" changes to i before adding ness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-044",
+    question: "Choose the correctly spelt word.",
+    options: ["Helth", "Healthe", "Haelth", "Health"],
+    correctIndex: 3,
+    explanation: "\"Health\" contains the vowel combination ea.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-045",
+    question: "Choose the correctly spelt word.",
+    options: ["Hiestory", "History", "Histary", "Histroy"],
+    correctIndex: 1,
+    explanation: "The correct spelling is H-I-S-T-O-R-Y.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-046",
+    question: "Choose the correctly spelt word.",
+    options: ["Immediatly", "Imediately", "Immediately", "Immedietely"],
+    correctIndex: 2,
+    explanation: "\"Immediately\" contains double m and ends in ately.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-047",
+    question: "Choose the correctly spelt word.",
+    options: ["Independent", "Independant", "Independet", "Indepandent"],
+    correctIndex: 0,
+    explanation: "\"Independent\" is correctly spelt with the ending ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-048",
+    question: "Choose the correctly spelt word.",
+    options: ["Inteligent", "Intelligant", "Inteligant", "Intelligent"],
+    correctIndex: 3,
+    explanation: "\"Intelligent\" contains double l and ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-049",
+    question: "Choose the correctly spelt word.",
+    options: ["Intresting", "Interesting", "Intersting", "Intaresting"],
+    correctIndex: 1,
+    explanation: "\"Interesting\" is formed by adding ing to \"interest\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-050",
+    question: "Choose the correctly spelt word.",
+    options: ["Knowlege", "Knowladge", "Knowledge", "Knowlidge"],
+    correctIndex: 2,
+    explanation: "\"Knowledge\" contains the letter sequence dge at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-051",
+    question: "Choose the correctly spelt word.",
+    options: ["Language", "Langauge", "Languge", "Languaje"],
+    correctIndex: 0,
+    explanation: "The correct spelling is L-A-N-G-U-A-G-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-052",
+    question: "Choose the correctly spelt word.",
+    options: ["Libary", "Librery", "Librrary", "Library"],
+    correctIndex: 3,
+    explanation: "\"Library\" contains an r after b and ends in ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-053",
+    question: "Choose the correctly spelt word.",
+    options: ["Litrature", "Literature", "Litereture", "Litreture"],
+    correctIndex: 1,
+    explanation: "\"Literature\" is correctly spelt with the ending ature.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-054",
+    question: "Choose the correctly spelt word.",
+    options: ["Maintainance", "Maintanance", "Maintenance", "Maintenence"],
+    correctIndex: 2,
+    explanation: "\"Maintenance\" is correctly spelt with the ending enance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-055",
+    question: "Choose the correctly spelt word.",
+    options: ["Marriage", "Mariage", "Marrige", "Marraige"],
+    correctIndex: 0,
+    explanation: "\"Marriage\" contains double r and ends in iage.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-056",
+    question: "Choose the correctly spelt word.",
+    options: ["Mathamatics", "Mathemetics", "Matematics", "Mathematics"],
+    correctIndex: 3,
+    explanation: "The correct spelling is M-A-T-H-E-M-A-T-I-C-S.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-057",
+    question: "Choose the correctly spelt word.",
+    options: ["Medecine", "Medicine", "Medisine", "Medcine"],
+    correctIndex: 1,
+    explanation: "\"Medicine\" is correctly spelt with the ending icine.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-058",
+    question: "Choose the correctly spelt word.",
+    options: ["Messanger", "Mesenger", "Messenger", "Messengar"],
+    correctIndex: 2,
+    explanation: "\"Messenger\" contains double s and ends in enger.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-059",
+    question: "Choose the correctly spelt word.",
+    options: ["Necessary", "Neccessary", "Necesary", "Neccesary"],
+    correctIndex: 0,
+    explanation: "\"Necessary\" contains one c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-060",
+    question: "Choose the correctly spelt word.",
+    options: ["Neice", "Niecee", "Neese", "Niece"],
+    correctIndex: 3,
+    explanation: "\"Niece\" is correctly spelt with ie after n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-061",
+    question: "Choose the correctly spelt word.",
+    options: ["Occassion", "Occasion", "Ocassion", "Occation"],
+    correctIndex: 1,
+    explanation: "\"Occasion\" contains double c and one s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-062",
+    question: "Choose the correctly spelt word.",
+    options: ["Oportunity", "Oppertunity", "Opportunity", "Opportunety"],
+    correctIndex: 2,
+    explanation: "\"Opportunity\" contains double p and ends in unity.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-063",
+    question: "Choose the correctly spelt word.",
+    options: ["Original", "Orignal", "Origenal", "Orriginal"],
+    correctIndex: 0,
+    explanation: "The correct spelling is O-R-I-G-I-N-A-L.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-064",
+    question: "Choose the correctly spelt word.",
+    options: ["Parliment", "Parliamant", "Parleament", "Parliament"],
+    correctIndex: 3,
+    explanation: "\"Parliament\" contains the letter sequence lia.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-065",
+    question: "Choose the correctly spelt word.",
+    options: ["Patiance", "Patience", "Pateince", "Patiense"],
+    correctIndex: 1,
+    explanation: "\"Patience\" is correctly spelt with the ending ience.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-066",
+    question: "Choose the correctly spelt word.",
+    options: ["Peice", "Pease", "Piece", "Peicee"],
+    correctIndex: 2,
+    explanation: "\"Piece\" contains ie after p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-067",
+    question: "Choose the correctly spelt word.",
+    options: ["Pleasant", "Pleasent", "Plesant", "Pleasunt"],
+    correctIndex: 0,
+    explanation: "\"Pleasant\" is correctly spelt with the ending ant.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-068",
+    question: "Choose the correctly spelt word.",
+    options: ["Polution", "Pollusion", "Polluttion", "Pollution"],
+    correctIndex: 3,
+    explanation: "\"Pollution\" contains double l and ends in tion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-069",
+    question: "Choose the correctly spelt word.",
+    options: ["Posession", "Possession", "Possesion", "Possetion"],
+    correctIndex: 1,
+    explanation: "\"Possession\" contains two pairs of double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-070",
+    question: "Choose the correctly spelt word.",
+    options: ["Privilage", "Priviledge", "Privilege", "Privelege"],
+    correctIndex: 2,
+    explanation: "\"Privilege\" ends in lege and does not contain d.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-071",
+    question: "Choose the correctly spelt word.",
+    options: ["Pronunciation", "Pronounciation", "Pronunciasion", "Pronounciasion"],
+    correctIndex: 0,
+    explanation: "\"Pronunciation\" is correctly spelt with nunc rather than nounc.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-072",
+    question: "Choose the correctly spelt word.",
+    options: ["Publicasion", "Publikation", "Publicetion", "Publication"],
+    correctIndex: 3,
+    explanation: "\"Publication\" is correctly spelt with the ending ation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-073",
+    question: "Choose the correctly spelt word.",
+    options: ["Quetion", "Question", "Quesstion", "Questian"],
+    correctIndex: 1,
+    explanation: "The correct spelling is Q-U-E-S-T-I-O-N.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-074",
+    question: "Choose the correctly spelt word.",
+    options: ["Recieve", "Receeve", "Receive", "Receve"],
+    correctIndex: 2,
+    explanation: "\"Receive\" contains ei after c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-075",
+    question: "Choose the correctly spelt word.",
+    options: ["Recommend", "Recomend", "Reccommend", "Recommmend"],
+    correctIndex: 0,
+    explanation: "\"Recommend\" contains one c and double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-076",
+    question: "Choose the correctly spelt word.",
+    options: ["Referance", "Refference", "Referense", "Reference"],
+    correctIndex: 3,
+    explanation: "\"Reference\" contains one f and ends in ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-077",
+    question: "Choose the correctly spelt word.",
+    options: ["Religeous", "Religious", "Religous", "Relijious"],
+    correctIndex: 1,
+    explanation: "\"Religious\" is correctly spelt with the ending gious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-078",
+    question: "Choose the correctly spelt word.",
+    options: ["Remembar", "Remeber", "Remember", "Remmember"],
+    correctIndex: 2,
+    explanation: "The correct spelling is R-E-M-E-M-B-E-R.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-079",
+    question: "Choose the correctly spelt word.",
+    options: ["Restaurant", "Resturant", "Restaurent", "Restorant"],
+    correctIndex: 0,
+    explanation: "\"Restaurant\" contains the vowel combination au and ends in ant.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-080",
+    question: "Choose the correctly spelt word.",
+    options: ["Rythym", "Rhytham", "Rythm", "Rhythm"],
+    correctIndex: 3,
+    explanation: "The correct spelling is R-H-Y-T-H-M.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-081",
+    question: "Choose the correctly spelt word.",
+    options: ["Sacrifise", "Sacrifice", "Sacrefice", "Sacrifiece"],
+    correctIndex: 1,
+    explanation: "\"Sacrifice\" is correctly spelt with the ending fice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-082",
+    question: "Choose the correctly spelt word.",
+    options: ["Scince", "Sceince", "Science", "Sciance"],
+    correctIndex: 2,
+    explanation: "\"Science\" contains the letter sequence sci.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-083",
+    question: "Choose the correctly spelt word.",
+    options: ["Secretary", "Secratary", "Secretoryy", "Secretery"],
+    correctIndex: 0,
+    explanation: "\"Secretary\" is correctly spelt with the ending ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-084",
+    question: "Choose the correctly spelt word.",
+    options: ["Seperate", "Seperete", "Separete", "Separate"],
+    correctIndex: 3,
+    explanation: "\"Separate\" contains a after p, not e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-085",
+    question: "Choose the correctly spelt word.",
+    options: ["Similer", "Similar", "Simillar", "Simmilar"],
+    correctIndex: 1,
+    explanation: "\"Similar\" contains one m and one l and ends in ar.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-086",
+    question: "Choose the correctly spelt word.",
+    options: ["Sincerly", "Sincerelly", "Sincerely", "Sincierely"],
+    correctIndex: 2,
+    explanation: "\"Sincerely\" is formed by adding ly to \"sincere\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-087",
+    question: "Choose the correctly spelt word.",
+    options: ["Soldier", "Soldeir", "Soldiar", "Souldier"],
+    correctIndex: 0,
+    explanation: "\"Soldier\" is correctly spelt with the ending dier.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-088",
+    question: "Choose the correctly spelt word.",
+    options: ["Speach", "Speeche", "Speetch", "Speech"],
+    correctIndex: 3,
+    explanation: "\"Speech\" contains double e followed by ch.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-089",
+    question: "Choose the correctly spelt word.",
+    options: ["Sucess", "Success", "Succes", "Sucsess"],
+    correctIndex: 1,
+    explanation: "\"Success\" contains double c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-090",
+    question: "Choose the correctly spelt word.",
+    options: ["Suprise", "Surprizee", "Surprise", "Surprice"],
+    correctIndex: 2,
+    explanation: "\"Surprise\" contains an r before p and ends in rise.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-091",
+    question: "Choose the correctly spelt word.",
+    options: ["Temperature", "Temprature", "Tempereture", "Temparature"],
+    correctIndex: 0,
+    explanation: "\"Temperature\" is correctly spelt with the ending ature.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-092",
+    question: "Choose the correctly spelt word.",
+    options: ["Tommorow", "Tommorrow", "Tomorow", "Tomorrow"],
+    correctIndex: 3,
+    explanation: "\"Tomorrow\" contains one m and double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-093",
+    question: "Choose the correctly spelt word.",
+    options: ["Tounge", "Tongue", "Tong", "Tongoue"],
+    correctIndex: 1,
+    explanation: "The correct spelling is T-O-N-G-U-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-094",
+    question: "Choose the correctly spelt word.",
+    options: ["Twelth", "Twelvth", "Twelfth", "Twelfeth"],
+    correctIndex: 2,
+    explanation: "The ordinal form of twelve is \"twelfth\", containing f before th.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-095",
+    question: "Choose the correctly spelt word.",
+    options: ["Understand", "Understend", "Undarstand", "Understant"],
+    correctIndex: 0,
+    explanation: "\"Understand\" is formed from the words \"under\" and \"stand\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-096",
+    question: "Choose the correctly spelt word.",
+    options: ["Univercity", "Universety", "Universty", "University"],
+    correctIndex: 3,
+    explanation: "\"University\" is correctly spelt with the ending sity.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-097",
+    question: "Choose the correctly spelt word.",
+    options: ["Vegitable", "Vegetable", "Vegetabel", "Vegtable"],
+    correctIndex: 1,
+    explanation: "The correct spelling is V-E-G-E-T-A-B-L-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-098",
+    question: "Choose the correctly spelt word.",
+    options: ["Villiage", "Vilage", "Village", "Villaje"],
+    correctIndex: 2,
+    explanation: "\"Village\" contains double l and ends in age.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-099",
+    question: "Choose the correctly spelt word.",
+    options: ["Wednesday", "Wensday", "Wednsday", "Wednesdey"],
+    correctIndex: 0,
+    explanation: "\"Wednesday\" contains a silent first d in standard pronunciation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-100",
+    question: "Choose the correctly spelt word.",
+    options: ["Writting", "Writtingg", "Writeing", "Writing"],
+    correctIndex: 3,
+    explanation: "The final silent e of \"write\" is removed before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-101",
+    question: "Choose the correctly spelt word.",
+    options: ["Abscence", "Absance", "Absence", "Absense"],
+    correctIndex: 2,
+    explanation: "\"Absence\" is correctly spelt with the ending ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-102",
+    question: "Choose the correctly spelt word.",
+    options: ["Accident", "Acident", "Accidant", "Accedent"],
+    correctIndex: 0,
+    explanation: "\"Accident\" contains double c and ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-103",
+    question: "Choose the correctly spelt word.",
+    options: ["Adress", "Addres", "Adddress", "Address"],
+    correctIndex: 3,
+    explanation: "\"Address\" contains double d and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-104",
+    question: "Choose the correctly spelt word.",
+    options: ["Advertisment", "Advertisement", "Advertiesment", "Advertisament"],
+    correctIndex: 1,
+    explanation: "\"Advertisement\" is formed by adding ment to \"advertise\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-105",
+    question: "Choose the correctly spelt word.",
+    options: ["Agriculture", "Agricultur", "Agricalture", "Agricultare"],
+    correctIndex: 0,
+    explanation: "The correct spelling is A-G-R-I-C-U-L-T-U-R-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-106",
+    question: "Choose the correctly spelt word.",
+    options: ["Amature", "Amatuer", "Amatere", "Amateur"],
+    correctIndex: 3,
+    explanation: "\"Amateur\" is correctly spelt with the ending teur.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-107",
+    question: "Choose the correctly spelt word.",
+    options: ["Ancester", "Ancesstor", "Ancestor", "Ancistar"],
+    correctIndex: 2,
+    explanation: "\"Ancestor\" is correctly spelt with the ending stor.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-108",
+    question: "Choose the correctly spelt word.",
+    options: ["Aniversary", "Anniversary", "Anniversery", "Annivarsary"],
+    correctIndex: 1,
+    explanation: "\"Anniversary\" contains double n and ends in ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-109",
+    question: "Choose the correctly spelt word.",
+    options: ["Appearence", "Apearance", "Apperance", "Appearance"],
+    correctIndex: 3,
+    explanation: "\"Appearance\" contains double p and ends in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-110",
+    question: "Choose the correctly spelt word.",
+    options: ["Argument", "Arguement", "Argumant", "Argement"],
+    correctIndex: 0,
+    explanation: "The final e of \"argue\" is removed before adding ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-111",
+    question: "Choose the correctly spelt word.",
+    options: ["Artifical", "Artifficial", "Artificial", "Artifisial"],
+    correctIndex: 2,
+    explanation: "\"Artificial\" is correctly spelt with the ending ficial.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-112",
+    question: "Choose the correctly spelt word.",
+    options: ["Athalete", "Athlete", "Athelete", "Athleet"],
+    correctIndex: 1,
+    explanation: "The correct spelling is A-T-H-L-E-T-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-113",
+    question: "Choose the correctly spelt word.",
+    options: ["Attendance", "Attendence", "Atendance", "Attandance"],
+    correctIndex: 0,
+    explanation: "\"Attendance\" contains double t and ends in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-114",
+    question: "Choose the correctly spelt word.",
+    options: ["Autharity", "Authoraty", "Authoritty", "Authority"],
+    correctIndex: 3,
+    explanation: "\"Authority\" is correctly spelt with the ending ority.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-115",
+    question: "Choose the correctly spelt word.",
+    options: ["Awfull", "Awful", "Aweful", "Awfell"],
+    correctIndex: 1,
+    explanation: "\"Awful\" contains one l at the end and no e after w.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-116",
+    question: "Choose the correctly spelt word.",
+    options: ["Balence", "Ballance", "Balance", "Balancce"],
+    correctIndex: 2,
+    explanation: "\"Balance\" contains one l and ends in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-117",
+    question: "Choose the correctly spelt word.",
+    options: ["Boundary", "Boundry", "Boundery", "Boundarry"],
+    correctIndex: 0,
+    explanation: "\"Boundary\" is correctly spelt with the ending dary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-118",
+    question: "Choose the correctly spelt word.",
+    options: ["Breth", "Breaath", "Breathh", "Breath"],
+    correctIndex: 3,
+    explanation: "\"Breath\" is a noun containing the vowel combination ea.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-119",
+    question: "Choose the correctly spelt word.",
+    options: ["Bulding", "Buidling", "Building", "Buildding"],
+    correctIndex: 2,
+    explanation: "\"Building\" is formed by adding ing to \"build\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-120",
+    question: "Choose the correctly spelt word.",
+    options: ["Canditate", "Candidate", "Candidete", "Candidatte"],
+    correctIndex: 1,
+    explanation: "The correct spelling is C-A-N-D-I-D-A-T-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-121",
+    question: "Choose the correctly spelt word.",
+    options: ["Certificate", "Certificete", "Certifikate", "Certifficate"],
+    correctIndex: 0,
+    explanation: "\"Certificate\" is correctly spelt with the ending ficate.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-122",
+    question: "Choose the correctly spelt word.",
+    options: ["Charecter", "Charactor", "Charracter", "Character"],
+    correctIndex: 3,
+    explanation: "\"Character\" begins with ch and ends in acter.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-123",
+    question: "Choose the correctly spelt word.",
+    options: ["Choclate", "Chocolate", "Chocollate", "Chocolatte"],
+    correctIndex: 1,
+    explanation: "The correct spelling is C-H-O-C-O-L-A-T-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-124",
+    question: "Choose the correctly spelt word.",
+    options: ["Circumstence", "Circumstanc", "Circumstance", "Circumstancee"],
+    correctIndex: 2,
+    explanation: "\"Circumstance\" is correctly spelt with the ending stance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-125",
+    question: "Choose the correctly spelt word.",
+    options: ["Comfortable", "Comforteble", "Comfertable", "Comfortabel"],
+    correctIndex: 0,
+    explanation: "\"Comfortable\" is formed by adding able to \"comfort\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-126",
+    question: "Choose the correctly spelt word.",
+    options: ["Comersial", "Commerciall", "Commerical", "Commercial"],
+    correctIndex: 3,
+    explanation: "\"Commercial\" contains double m and ends in cial.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-127",
+    question: "Choose the correctly spelt word.",
+    options: ["Confidance", "Confidense", "Confidence", "Confiddence"],
+    correctIndex: 2,
+    explanation: "\"Confidence\" is correctly spelt with the ending ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-128",
+    question: "Choose the correctly spelt word.",
+    options: ["Congratulationn", "Congratulation", "Congratulasion", "Congretulation"],
+    correctIndex: 1,
+    explanation: "\"Congratulation\" is correctly spelt with the ending lation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-129",
+    question: "Choose the correctly spelt word.",
+    options: ["Conveniance", "Convinience", "Conveniense", "Convenience"],
+    correctIndex: 3,
+    explanation: "\"Convenience\" contains the ending nience.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-130",
+    question: "Choose the correctly spelt word.",
+    options: ["Conversation", "Conversasion", "Conversetion", "Convarsation"],
+    correctIndex: 0,
+    explanation: "\"Conversation\" is correctly spelt with the ending sation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-131",
+    question: "Choose the correctly spelt word.",
+    options: ["Cretaive", "Creative", "Creativ", "Creattive"],
+    correctIndex: 1,
+    explanation: "\"Creative\" is correctly spelt with the ending tive.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-132",
+    question: "Choose the correctly spelt word.",
+    options: ["Delisious", "Deliceous", "Delicious", "Delicius"],
+    correctIndex: 2,
+    explanation: "\"Delicious\" is correctly spelt with the ending cious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-133",
+    question: "Choose the correctly spelt word.",
+    options: ["Democracy", "Democrasy", "Democrecy", "Demmocracy"],
+    correctIndex: 0,
+    explanation: "\"Democracy\" is correctly spelt with the ending cracy.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-134",
+    question: "Choose the correctly spelt word.",
+    options: ["Disapointment", "Dissappointment", "Disappointmant", "Disappointment"],
+    correctIndex: 3,
+    explanation: "\"Disappointment\" contains one s and double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-135",
+    question: "Choose the correctly spelt word.",
+    options: ["Diseese", "Disese", "Disease", "Disaese"],
+    correctIndex: 2,
+    explanation: "The correct spelling is D-I-S-E-A-S-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-136",
+    question: "Choose the correctly spelt word.",
+    options: ["Distence", "Distance", "Distanse", "Distannce"],
+    correctIndex: 1,
+    explanation: "\"Distance\" is correctly spelt with the ending ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-137",
+    question: "Choose the correctly spelt word.",
+    options: ["Economy", "Econommy", "Econamy", "Econnomy"],
+    correctIndex: 0,
+    explanation: "The correct spelling is E-C-O-N-O-M-Y.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-138",
+    question: "Choose the correctly spelt word.",
+    options: ["Efficiant", "Eficient", "Effisient", "Efficient"],
+    correctIndex: 3,
+    explanation: "\"Efficient\" contains double f and ends in cient.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-139",
+    question: "Choose the correctly spelt word.",
+    options: ["Eligable", "Eligible", "Ellegible", "Eligibel"],
+    correctIndex: 1,
+    explanation: "\"Eligible\" is correctly spelt with the ending ible.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-140",
+    question: "Choose the correctly spelt word.",
+    options: ["Encorage", "Encourege", "Encourage", "Encourrage"],
+    correctIndex: 2,
+    explanation: "\"Encourage\" is correctly spelt with the vowel combination ou.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-141",
+    question: "Choose the correctly spelt word.",
+    options: ["Entertainment", "Entertainmant", "Entertenment", "Entertainnment"],
+    correctIndex: 0,
+    explanation: "\"Entertainment\" is formed by adding ment to \"entertain\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-142",
+    question: "Choose the correctly spelt word.",
+    options: ["Enthusiam", "Enthusiasum", "Enthuseasm", "Enthusiasm"],
+    correctIndex: 3,
+    explanation: "\"Enthusiasm\" is correctly spelt with the ending siasm.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-143",
+    question: "Choose the correctly spelt word.",
+    options: ["Essensial", "Esential", "Essential", "Essentail"],
+    correctIndex: 2,
+    explanation: "\"Essential\" contains double s and ends in tial.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-144",
+    question: "Choose the correctly spelt word.",
+    options: ["Exagerate", "Exaggerate", "Exagerrate", "Exaggerete"],
+    correctIndex: 1,
+    explanation: "\"Exaggerate\" contains double g and one r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-145",
+    question: "Choose the correctly spelt word.",
+    options: ["Existense", "Existance", "Exsistence", "Existence"],
+    correctIndex: 3,
+    explanation: "\"Existence\" is correctly spelt with the ending ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-146",
+    question: "Choose the correctly spelt word.",
+    options: ["Extraordinary", "Extraordinery", "Extraordenary", "Extrordinary"],
+    correctIndex: 0,
+    explanation: "\"Extraordinary\" combines \"extra\" and \"ordinary\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-147",
+    question: "Choose the correctly spelt word.",
+    options: ["Fascinate", "Fashinate", "Facinate", "Fascinnate"],
+    correctIndex: 0,
+    explanation: "\"Fascinate\" contains the letter sequence sci.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-148",
+    question: "Choose the correctly spelt word.",
+    options: ["Faverite", "Favouritte", "Favourite", "Favourate"],
+    correctIndex: 2,
+    explanation: "\"Favourite\" is the standard British English spelling.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-149",
+    question: "Choose the correctly spelt word.",
+    options: ["Finantial", "Financial", "Financiel", "Finencial"],
+    correctIndex: 1,
+    explanation: "\"Financial\" is correctly spelt with the ending cial.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-150",
+    question: "Choose the correctly spelt word.",
+    options: ["Fundamantal", "Fundemental", "Fundamentel", "Fundamental"],
+    correctIndex: 3,
+    explanation: "\"Fundamental\" is correctly spelt with the ending mental.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-151",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Teacher", "Student", "Principel", "Classroom"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Principal\", referring to the head of a school.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-152",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Hospitel", "Doctor", "Nurse", "Patient"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Hospital\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-153",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Mountain", "Valley", "Forest", "Rivver"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"River\", with one v.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-154",
+    question: "Identify the incorrectly spelt word.",
+    options: ["January", "Febuary", "March", "April"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"February\", with an r after b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-155",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Octobar", "September", "November", "December"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"October\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-156",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Monday", "Tuesday", "Thursday", "Wensday"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Wednesday\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-157",
+    question: "Identify the incorrectly spelt word.",
+    options: ["English", "Hindi", "Mathamatics", "Science"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Mathematics\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-158",
+    question: "Identify the incorrectly spelt word.",
+    options: ["History", "Geograpy", "Physics", "Chemistry"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Geography\", ending in graphy.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-159",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Mother", "Father", "Brother", "Sistter"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Sister\", with one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-160",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Familey", "Parents", "Children", "Relatives"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Family\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-161",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Elephant", "Lion", "Girrafe", "Tiger"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Giraffe\", with one r and double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-162",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Peacock", "Piegon", "Parrot", "Sparrow"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Pigeon\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-163",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Pineappel", "Mango", "Banana", "Orange"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Pineapple\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-164",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Potato", "Tomato", "Carrot", "Cabage"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Cabbage\", with double b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-165",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Cricket", "Badmintton", "Football", "Hockey"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Badminton\", with one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-166",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Swimming", "Running", "Jumpimg", "Walking"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Jumping\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-167",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Honnest", "Brave", "Clever", "Polite"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Honest\", with one n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-168",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Kindness", "Goodness", "Sadness", "Happyness"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Happiness\". The y changes to i before adding ness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-169",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Quickly", "Slowly", "Carefuly", "Politely"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Carefully\", with double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-170",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Yesterday", "Tommorow", "Today", "Tonight"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Tomorrow\", with one m and double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-171",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Alwayes", "Often", "Sometimes", "Never"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Always\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-172",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Morning", "Afternoon", "Evening", "Midnite"],
+    correctIndex: 3,
+    explanation: "The standard spelling is \"Midnight\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-173",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Summer", "Wintter", "Spring", "Autumn"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Winter\", with one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-174",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Sunshine", "Rainfall", "Thundar", "Rainbow"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Thunder\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-175",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Wether", "Climate", "Season", "Temperature"],
+    correctIndex: 0,
+    explanation: "In the context of atmospheric conditions, the correct spelling is \"Weather\". \"Wether\" has a different meaning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-176",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Nation", "Country", "Capital", "Citizan"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Citizen\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-177",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Freedom", "Justice", "Equalitty", "Liberty"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Equality\", with one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-178",
+    question: "Identify the incorrectly spelt word.",
+    options: ["President", "Ministor", "Governor", "Officer"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Minister\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-179",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Constitutionn", "Democracy", "Parliament", "Government"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Constitution\", with one n at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-180",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Education", "Examination", "Admission", "Registrasion"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Registration\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-181",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Notebook", "Textboook", "Pencil", "Eraser"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Textbook\", with double o.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-182",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Blackboard", "Classroom", "Librery", "Laboratory"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Library\", ending in ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-183",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Scholarship", "Attendance", "Certificate", "Syllabuss"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Syllabus\", with one s at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-184",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Assigment", "Homework", "Project", "Practical"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Assignment\", with n before ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-185",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Computer", "Keyboard", "Moniter", "Printer"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Monitor\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-186",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Internet", "Softwere", "Website", "Hardware"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Software\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-187",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Technolagy", "Information", "Communication", "Innovation"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Technology\", ending in ology.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-188",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Mobile", "Telephone", "Television", "Cammera"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Camera\", with one m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-189",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Railway", "Airplain", "Bicycle", "Motorcycle"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Aeroplane\" in British English or \"Airplane\" in American English.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-190",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Journey", "Passenger", "Luggagge", "Station"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Luggage\", with double g after u.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-191",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Vechicle", "Transport", "Traffic", "Highway"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Vehicle\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-192",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Breakfast", "Lunch", "Dinner", "Snakcs"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Snacks\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-193",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Kitchen", "Bedroom", "Bathrom", "Balcony"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Bathroom\", with double o.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-194",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Furniture", "Cupbord", "Window", "Curtain"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Cupboard\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-195",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Blankett", "Pillow", "Mattress", "Bedsheet"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Blanket\", with one t at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-196",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Festival", "Celebration", "Decoration", "Ceremoney"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Ceremony\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-197",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Birthday", "Aniversary", "Marriage", "Wedding"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Anniversary\", with double n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-198",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Invitation", "Reception", "Congratulasion", "Function"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Congratulation\", ending in tion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-199",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Acheivement", "Success", "Progress", "Victory"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Achievement\", with ie after h.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-200",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Responsibility", "Opportunity", "Possibility", "Probablity"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Probability\", containing the ending bility.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-201",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Confidence", "Inteligence", "Courage", "Wisdom"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Intelligence\", with double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-202",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Honesty", "Loyalty", "Kindness", "Generocity"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Generosity\", ending in sity.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-203",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Symphathy", "Empathy", "Respect", "Affection"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Sympathy\", without an h after p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-204",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Beautiful", "Attractive", "Magnificient", "Wonderful"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Magnificent\", ending in ficent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-205",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Comfortable", "Conveniant", "Suitable", "Reliable"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Convenient\", ending in nient.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-206",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Neccessary", "Important", "Essential", "Valuable"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Necessary\", with one c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-207",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Excellent", "Perfect", "Outstanding", "Remarkabel"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Remarkable\", ending in able.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-208",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Dangerous", "Harmful", "Poisonus", "Risky"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Poisonous\", ending in ous.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-209",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Healthy", "Energitic", "Active", "Strong"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Energetic\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-210",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Curious", "Serious", "Famous", "Mysterous"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Mysterious\", ending in ious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-211",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Sucessful", "Powerful", "Peaceful", "Helpful"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Successful\", with double c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-212",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Wonderful", "Cheerful", "Beautifull", "Colourful"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Beautiful\", with one l at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-213",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Carefully", "Honestly", "Politely", "Sincerly"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Sincerely\", formed from sincere + ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-214",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Immediately", "Sudenly", "Gradually", "Finally"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Suddenly\", with double d.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-215",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Probabely", "Certainly", "Definitely", "Possibly"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Probably\", ending in ably.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-216",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Accept", "Receive", "Acknowlege", "Collect"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Acknowledge\", containing dge.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-217",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Explain", "Describbe", "Discuss", "Express"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Describe\", with one b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-218",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Remember", "Understand", "Recognise", "Reallise"],
+    correctIndex: 3,
+    explanation: "The correct British English spelling is \"Realise\", with one l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-219",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Recomend", "Suggest", "Advise", "Encourage"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Recommend\", with double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-220",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Develop", "Improve", "Acheive", "Progress"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Achieve\", with ie after h.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-221",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Create", "Invent", "Discover", "Establissh"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Establish\", with one s before h.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-222",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Prepare", "Organisse", "Arrange", "Manage"],
+    correctIndex: 1,
+    explanation: "The correct British English spelling is \"Organise\", with one s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-223",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Complette", "Finish", "Continue", "Begin"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Complete\", with one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-224",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Protect", "Prevent", "Presarve", "Defend"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Preserve\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-225",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Movement", "Improvment", "Development", "Achievement"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Improvement\", retaining the final e of \"improve\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-226",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Agreement", "Employment", "Treatment", "Managment"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Management\", retaining the e in \"manage\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-227",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Governence", "Administration", "Leadership", "Authority"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Governance\", ending in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-228",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Application", "Information", "Declarasion", "Notification"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Declaration\", ending in tion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-229",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Population", "Pollution", "Environment", "Conservasion"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Conservation\", ending in tion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-230",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Electricity", "Magnectism", "Energy", "Gravity"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Magnetism\", without c after e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-231",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Molecullar", "Chemical", "Physical", "Biological"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Molecular\", with one l after u.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-232",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Oxygen", "Hydrogen", "Nitrogenn", "Carbon"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Nitrogen\", with one n at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-233",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Universe", "Atmosphare", "Planet", "Satellite"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Atmosphere\", ending in sphere.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-234",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Ocean", "Island", "Continent", "Penninsula"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Peninsula\", with one n after pe.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-235",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Earthquacke", "Cyclone", "Flood", "Drought"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Earthquake\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-236",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Agriculture", "Irrigation", "Fertilliser", "Cultivation"],
+    correctIndex: 2,
+    explanation: "The correct British English spelling is \"Fertiliser\", with one l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-237",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Industry", "Factory", "Machinery", "Manufactoring"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Manufacturing\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-238",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Business", "Commerse", "Trade", "Finance"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Commerce\", ending in merce.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-239",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Investmant", "Income", "Profit", "Savings"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Investment\", ending in ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-240",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Customer", "Consumer", "Purchasser", "Seller"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Purchaser\", with one s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-241",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Lawyer", "Judgement", "Witness", "Evidance"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Evidence\", ending in ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-242",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Police", "Crimminal", "Court", "Prison"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Criminal\", with one m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-243",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Architecht", "Engineer", "Designer", "Carpenter"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Architect\", ending in tect.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-244",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Physician", "Surgeon", "Pharmacisst", "Dentist"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Pharmacist\", with one s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-245",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Medicine", "Prescripsion", "Treatment", "Diagnosis"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Prescription\", ending in ption.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-246",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Exercise", "Nutrition", "Hygiene", "Immunnity"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Immunity\", with double m and one n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-247",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Vacination", "Prevention", "Protection", "Recovery"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Vaccination\", with double c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-248",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Poetry", "Drama", "Novellist", "Fiction"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Novelist\", with one l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-249",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Author", "Poet", "Writer", "Editorr"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Editor\", with one r at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-250",
+    question: "Identify the incorrectly spelt word.",
+    options: ["Newspaper", "Magzine", "Journal", "Article"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Magazine\", with a between g and z.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-251",
+    question: "Choose the missing letter to complete the word meaning a person who teaches.\n\nTE_CHER",
+    options: ["A", "E", "I", "O"],
+    correctIndex: 0,
+    explanation: "Adding a completes the word \"Teacher\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-252",
+    question: "Choose the missing letter to complete the word meaning a person receiving education.\n\nST_DENT",
+    options: ["A", "E", "U", "O"],
+    correctIndex: 2,
+    explanation: "Adding u completes the word \"Student\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-253",
+    question: "Choose the missing letter to complete the word meaning a place for learning.\n\nSCH_OL",
+    options: ["A", "O", "E", "U"],
+    correctIndex: 1,
+    explanation: "\"School\" contains double o.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-254",
+    question: "Choose the missing letter to complete the word meaning a place where books are kept.\n\nLIB_ARY",
+    options: ["L", "N", "T", "R"],
+    correctIndex: 3,
+    explanation: "Adding r completes the word \"Library\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-255",
+    question: "Choose the missing letter to complete the word meaning the process of learning.\n\nED_CATION",
+    options: ["U", "A", "I", "E"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Education\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-256",
+    question: "Choose the missing letter to complete the word meaning a formal test.\n\nEXAM_NATION",
+    options: ["A", "E", "I", "O"],
+    correctIndex: 2,
+    explanation: "Adding i completes the word \"Examination\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-257",
+    question: "Choose the missing letter to complete the word meaning information and understanding.\n\nKNOW_EDGE",
+    options: ["R", "N", "T", "L"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Knowledge\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-258",
+    question: "Choose the missing letter to complete the word meaning a system of communication.\n\nLANG_AGE",
+    options: ["A", "U", "E", "O"],
+    correctIndex: 1,
+    explanation: "Adding u completes the word \"Language\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-259",
+    question: "Choose the missing letter to complete the word meaning the study of past events.\n\nH_STORY",
+    options: ["I", "E", "A", "U"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"History\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-260",
+    question: "Choose the missing letter to complete the word meaning the systematic study of the natural world.\n\nSC_ENCE",
+    options: ["A", "O", "I", "U"],
+    correctIndex: 2,
+    explanation: "Adding i completes the word \"Science\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-261",
+    question: "Choose the missing letter to complete the word meaning the study of numbers and quantities.\n\nMATH_MATICS",
+    options: ["A", "E", "I", "O"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Mathematics\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-262",
+    question: "Choose the missing letter to complete the word meaning written artistic works.\n\nLITER_TURE",
+    options: ["O", "I", "E", "A"],
+    correctIndex: 3,
+    explanation: "Adding a completes the word \"Literature\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-263",
+    question: "Choose the missing letter to complete the word meaning a book containing word meanings.\n\nDICT_ONARY",
+    options: ["I", "E", "A", "U"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Dictionary\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-264",
+    question: "Choose the missing letter to complete the word meaning the rules of a language.\n\nGRAM_AR",
+    options: ["N", "L", "M", "R"],
+    correctIndex: 2,
+    explanation: "\"Grammar\" contains double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-265",
+    question: "Choose the missing letter to complete the word meaning the way a word is spoken.\n\nPRON_NCIATION",
+    options: ["A", "E", "O", "U"],
+    correctIndex: 3,
+    explanation: "Adding u completes the word \"Pronunciation\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-266",
+    question: "Choose the missing letter to complete the word meaning very attractive.\n\nBEA_TIFUL",
+    options: ["O", "U", "E", "I"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Beautiful\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-267",
+    question: "Choose the missing letter to complete the word meaning a feeling of joy.\n\nHAP_INESS",
+    options: ["P", "N", "T", "L"],
+    correctIndex: 0,
+    explanation: "\"Happiness\" contains double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-268",
+    question: "Choose the missing letter to complete the word meaning the quality of being truthful.\n\nHON_STY",
+    options: ["A", "I", "E", "O"],
+    correctIndex: 2,
+    explanation: "Adding e completes the word \"Honesty\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-269",
+    question: "Choose the missing letter to complete the word meaning the ability to face fear.\n\nCO_RAGE",
+    options: ["A", "U", "I", "E"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Courage\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-270",
+    question: "Choose the missing letter to complete the word meaning the ability to wait calmly.\n\nPATI_NCE",
+    options: ["A", "O", "U", "E"],
+    correctIndex: 3,
+    explanation: "Adding e completes the word \"Patience\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-271",
+    question: "Choose the missing letter to complete the word meaning belief in one's abilities.\n\nCONF_DENCE",
+    options: ["I", "A", "E", "O"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Confidence\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-272",
+    question: "Choose the missing letter to complete the word meaning the achievement of a desired result.\n\nSUC_ESS",
+    options: ["S", "T", "C", "P"],
+    correctIndex: 2,
+    explanation: "\"Success\" contains double c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-273",
+    question: "Choose the missing letter to complete the word meaning something accomplished through effort.\n\nACH_EVEMENT",
+    options: ["A", "O", "U", "I"],
+    correctIndex: 3,
+    explanation: "Adding i completes the word \"Achievement\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-274",
+    question: "Choose the missing letter to complete the word meaning a favourable chance.\n\nOP_ORTUNITY",
+    options: ["T", "P", "R", "L"],
+    correctIndex: 1,
+    explanation: "\"Opportunity\" contains double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-275",
+    question: "Choose the missing letter to complete the word meaning absolutely needed.\n\nNECES_ARY",
+    options: ["S", "C", "T", "R"],
+    correctIndex: 0,
+    explanation: "\"Necessary\" contains one c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-276",
+    question: "Choose the missing letter to complete the word meaning not easy.\n\nDIF_ICULT",
+    options: ["C", "T", "F", "L"],
+    correctIndex: 2,
+    explanation: "\"Difficult\" contains double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-277",
+    question: "Choose the missing letter to complete the word meaning extremely good.\n\nEXCEL_ENT",
+    options: ["R", "L", "N", "T"],
+    correctIndex: 1,
+    explanation: "\"Excellent\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-278",
+    question: "Choose the missing letter to complete the word meaning able to learn and understand quickly.\n\nINTEL_IGENT",
+    options: ["R", "T", "N", "L"],
+    correctIndex: 3,
+    explanation: "\"Intelligent\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-279",
+    question: "Choose the missing letter to complete the word meaning free from outside control.\n\nINDEP_NDENT",
+    options: ["E", "A", "I", "U"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Independent\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-280",
+    question: "Choose the missing letter to complete the word meaning accountable for something.\n\nRESP_NSIBLE",
+    options: ["A", "E", "O", "I"],
+    correctIndex: 2,
+    explanation: "Adding o completes the word \"Responsible\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-281",
+    question: "Choose the missing letter to complete the word meaning the surroundings in which we live.\n\nENVIRON_ENT",
+    options: ["N", "T", "R", "M"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Environment\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-282",
+    question: "Choose the missing letter to complete the word meaning contamination of the environment.\n\nPOL_UTION",
+    options: ["R", "L", "T", "N"],
+    correctIndex: 1,
+    explanation: "\"Pollution\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-283",
+    question: "Choose the missing letter to complete the word meaning the degree of heat or cold.\n\nTEMP_RATURE",
+    options: ["E", "A", "I", "O"],
+    correctIndex: 0,
+    explanation: "Adding e completes the word \"Temperature\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-284",
+    question: "Choose the missing letter to complete the word meaning the condition of the atmosphere.\n\nWEA_HER",
+    options: ["D", "S", "T", "C"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Weather\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-285",
+    question: "Choose the missing letter to complete the word meaning a large natural elevation of land.\n\nMOUN_AIN",
+    options: ["D", "T", "L", "R"],
+    correctIndex: 1,
+    explanation: "Adding t completes the word \"Mountain\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-286",
+    question: "Choose the missing letter to complete the word meaning land surrounded by water.\n\nIS_AND",
+    options: ["T", "R", "N", "L"],
+    correctIndex: 3,
+    explanation: "\"Island\" contains a silent s and the letter l after it.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-287",
+    question: "Choose the missing letter to complete the word meaning a very large body of salt water.\n\nO_EAN",
+    options: ["C", "S", "T", "K"],
+    correctIndex: 0,
+    explanation: "Adding c completes the word \"Ocean\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-288",
+    question: "Choose the missing letter to complete the word meaning a large area covered with trees.\n\nFOR_ST",
+    options: ["A", "I", "E", "U"],
+    correctIndex: 2,
+    explanation: "The correct spelling is \"Forest\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-289",
+    question: "Choose the missing letter to complete the word meaning a small rural settlement.\n\nVIL_AGE",
+    options: ["R", "N", "T", "L"],
+    correctIndex: 3,
+    explanation: "\"Village\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-290",
+    question: "Choose the missing letter to complete the word meaning a person who lives in a country and has its citizenship.\n\nCIT_ZEN",
+    options: ["A", "I", "E", "O"],
+    correctIndex: 1,
+    explanation: "The correct spelling is \"Citizen\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-291",
+    question: "Choose the missing letter to complete the word meaning the body that governs a country.\n\nGOVER_MENT",
+    options: ["N", "R", "T", "L"],
+    correctIndex: 0,
+    explanation: "\"Government\" contains n before ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-292",
+    question: "Choose the missing letter to complete the word meaning a system of government by the people.\n\nDEM_CRACY",
+    options: ["A", "E", "O", "I"],
+    correctIndex: 2,
+    explanation: "Adding o completes the word \"Democracy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-293",
+    question: "Choose the missing letter to complete the word meaning the state of being free.\n\nFRE_DOM",
+    options: ["A", "E", "I", "U"],
+    correctIndex: 1,
+    explanation: "\"Freedom\" contains double e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-294",
+    question: "Choose the missing letter to complete the word meaning fair treatment.\n\nJ_STICE",
+    options: ["A", "E", "O", "U"],
+    correctIndex: 3,
+    explanation: "Adding u completes the word \"Justice\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-295",
+    question: "Choose the missing letter to complete the word meaning a substance used to treat illness.\n\nMED_CINE",
+    options: ["I", "A", "E", "U"],
+    correctIndex: 0,
+    explanation: "The correct spelling is \"Medicine\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-296",
+    question: "Choose the missing letter to complete the word meaning a place where sick people receive treatment.\n\nHOSP_TAL",
+    options: ["A", "E", "I", "O"],
+    correctIndex: 2,
+    explanation: "Adding i completes the word \"Hospital\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-297",
+    question: "Choose the missing letter to complete the word meaning the condition of being physically or mentally well.\n\nHE_LTH",
+    options: ["E", "O", "I", "A"],
+    correctIndex: 3,
+    explanation: "The correct spelling is \"Health\", containing ea.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-298",
+    question: "Choose the missing letter to complete the word meaning physical activity that improves fitness.\n\nEX_RC ISE",
+    options: ["A", "E", "O", "U"],
+    correctIndex: 1,
+    explanation: "Ignoring the display space, adding e completes the word \"Exercise\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-299",
+    question: "Choose the missing letter to complete the word meaning the process of sharing information.\n\nCOM_UNICATION",
+    options: ["M", "N", "T", "L"],
+    correctIndex: 0,
+    explanation: "\"Communication\" contains double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-300",
+    question: "Choose the missing letter to complete the word meaning a system for moving people or goods.\n\nTRANS_ORT",
+    options: ["B", "T", "P", "F"],
+    correctIndex: 2,
+    explanation: "Adding p completes the word \"Transport\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-301",
+    question: "Choose the correct spelling to complete the sentence.\nWe booked our _____ before travelling.",
+    options: ["Accomodation", "Accommodation", "Acommodation", "Accommadation"],
+    correctIndex: 1,
+    explanation: "\"Accommodation\" contains double c and double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-302",
+    question: "Choose the correct spelling to complete the sentence.\nShe received an award for her outstanding _____.",
+    options: ["Acheivement", "Achievment", "Acheivment", "Achievement"],
+    correctIndex: 3,
+    explanation: "\"Achievement\" contains ie after h.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-303",
+    question: "Choose the correct spelling to complete the sentence.\nPlease _____ my sincere apology.",
+    options: ["Accept", "Acept", "Acccept", "Accepet"],
+    correctIndex: 0,
+    explanation: "\"Accept\" contains double c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-304",
+    question: "Choose the correct spelling to complete the sentence.\nHis _____ from school worried his parents.",
+    options: ["Absance", "Abscence", "Absence", "Absense"],
+    correctIndex: 2,
+    explanation: "\"Absence\" ends in ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-305",
+    question: "Choose the correct spelling to complete the sentence.\nWe should _____ the contributions of our teachers.",
+    options: ["Acknowlege", "Acknowledge", "Acknowladge", "Acknoledge"],
+    correctIndex: 1,
+    explanation: "\"Acknowledge\" contains dge at the end.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-306",
+    question: "Choose the correct spelling to complete the sentence.\nThe company published an _____ in the newspaper.",
+    options: ["Advertisement", "Advertisment", "Advertiesment", "Advertisament"],
+    correctIndex: 0,
+    explanation: "\"Advertisement\" is formed from advertise + ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-307",
+    question: "Choose the correct spelling to complete the sentence.\nThe couple celebrated their wedding _____.",
+    options: ["Aniversary", "Anniversery", "Annivarsary", "Anniversary"],
+    correctIndex: 3,
+    explanation: "\"Anniversary\" contains double n and ends in ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-308",
+    question: "Choose the correct spelling to complete the sentence.\nHis sudden _____ surprised everyone.",
+    options: ["Appearence", "Apearance", "Appearance", "Apperance"],
+    correctIndex: 2,
+    explanation: "\"Appearance\" contains double p and ends in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-309",
+    question: "Choose the correct spelling to complete the sentence.\nThey had an _____ about the matter.",
+    options: ["Arguement", "Argument", "Argumant", "Argement"],
+    correctIndex: 1,
+    explanation: "The final e of \"argue\" is dropped before adding ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-310",
+    question: "Choose the correct spelling to complete the sentence.\nRegular _____ is compulsory for students.",
+    options: ["Attendance", "Attendence", "Atendance", "Attendanse"],
+    correctIndex: 0,
+    explanation: "\"Attendance\" contains double t and ends in ance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-311",
+    question: "Choose the correct spelling to complete the sentence.\nThe _____ of the story was interesting.",
+    options: ["Begining", "Beggining", "Begginning", "Beginning"],
+    correctIndex: 3,
+    explanation: "The final n of \"begin\" is doubled before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-312",
+    question: "Choose the correct spelling to complete the sentence.\nI _____ that hard work leads to success.",
+    options: ["Beleive", "Believe", "Belive", "Beleev"],
+    correctIndex: 1,
+    explanation: "\"Believe\" contains ie after l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-313",
+    question: "Choose the correct spelling to complete the sentence.\nMy father runs a small _____.",
+    options: ["Buisness", "Bussiness", "Business", "Busines"],
+    correctIndex: 2,
+    explanation: "The correct spelling is B-U-S-I-N-E-S-S.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-314",
+    question: "Choose the correct spelling to complete the sentence.\nMark the examination date on your _____.",
+    options: ["Calendar", "Calender", "Calandar", "Callendar"],
+    correctIndex: 0,
+    explanation: "\"Calendar\" ends in ar, not er.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-315",
+    question: "Choose the correct spelling to complete the sentence.\nThe _____ decided to organise a meeting.",
+    options: ["Commitee", "Committe", "Commettee", "Committee"],
+    correctIndex: 3,
+    explanation: "\"Committee\" contains double m, double t and double e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-316",
+    question: "Choose the correct spelling to complete the sentence.\nOur school organised a singing _____.",
+    options: ["Competetion", "Competition", "Compitition", "Competision"],
+    correctIndex: 1,
+    explanation: "The correct spelling is C-O-M-P-E-T-I-T-I-O-N.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-317",
+    question: "Choose the correct spelling to complete the sentence.\nThe patient remained _____ after the operation.",
+    options: ["Conscious", "Concious", "Consious", "Conscous"],
+    correctIndex: 0,
+    explanation: "\"Conscious\" contains sc and ends in ious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-318",
+    question: "Choose the correct spelling to complete the sentence.\nChildren have a natural _____ about the world.",
+    options: ["Curiousity", "Curiosety", "Curiosity", "Curriosity"],
+    correctIndex: 2,
+    explanation: "\"Curiosity\" is written without an extra u before s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-319",
+    question: "Choose the correct spelling to complete the sentence.\nYou should make a wise _____.",
+    options: ["Decission", "Desicion", "Decison", "Decision"],
+    correctIndex: 3,
+    explanation: "\"Decision\" contains one s and ends in sion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-320",
+    question: "Choose the correct spelling to complete the sentence.\nI will _____ attend the function.",
+    options: ["Definately", "Definitely", "Definetely", "Definatly"],
+    correctIndex: 1,
+    explanation: "\"Definitely\" is formed from definite + ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-321",
+    question: "Choose the correct spelling to complete the sentence.\nEducation plays an important role in national _____.",
+    options: ["Development", "Developement", "Devlopment", "Developmant"],
+    correctIndex: 0,
+    explanation: "\"Development\" is formed from develop + ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-322",
+    question: "Choose the correct spelling to complete the sentence.\nThere is a major _____ between the two methods.",
+    options: ["Diffrence", "Differance", "Difference", "Diference"],
+    correctIndex: 2,
+    explanation: "\"Difference\" contains double f and ends in ence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-323",
+    question: "Choose the correct spelling to complete the sentence.\nStudents must maintain _____ in the classroom.",
+    options: ["Disipline", "Decipline", "Disciplene", "Discipline"],
+    correctIndex: 3,
+    explanation: "\"Discipline\" contains the letter sequence sci.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-324",
+    question: "Choose the correct spelling to complete the sentence.\nDo not _____ your classmates.",
+    options: ["Embarass", "Embarrass", "Embarras", "Embaras"],
+    correctIndex: 1,
+    explanation: "\"Embarrass\" contains double r and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-325",
+    question: "Choose the correct spelling to complete the sentence.\nWe must protect our _____.",
+    options: ["Environment", "Enviroment", "Environmant", "Envirenment"],
+    correctIndex: 0,
+    explanation: "\"Environment\" contains n before ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-326",
+    question: "Choose the correct spelling to complete the sentence.\nThe laboratory has modern _____.",
+    options: ["Equiptment", "Equipmant", "Equipment", "Equepment"],
+    correctIndex: 2,
+    explanation: "\"Equipment\" is formed from equip + ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-327",
+    question: "Choose the correct spelling to complete the sentence.\nShe gave an _____ performance.",
+    options: ["Exelent", "Excelent", "Excellant", "Excellent"],
+    correctIndex: 3,
+    explanation: "\"Excellent\" contains double l and ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-328",
+    question: "Choose the correct spelling to complete the sentence.\nRegular _____ keeps us healthy.",
+    options: ["Exercise", "Excercise", "Exersise", "Excersise"],
+    correctIndex: 0,
+    explanation: "The correct spelling is E-X-E-R-C-I-S-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-329",
+    question: "Choose the correct spelling to complete the sentence.\nHe has ten years of teaching _____.",
+    options: ["Experiance", "Experience", "Experiense", "Expereince"],
+    correctIndex: 1,
+    explanation: "\"Experience\" ends in ience.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-330",
+    question: "Choose the correct spelling to complete the sentence.\nThe teacher gave a clear _____ of the topic.",
+    options: ["Explaination", "Explenation", "Explanation", "Explanasion"],
+    correctIndex: 2,
+    explanation: "\"Explanation\" does not contain ai after pl.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-331",
+    question: "Choose the correct spelling to complete the sentence.\nThis place looks _____ to me.",
+    options: ["Familliar", "Familier", "Familar", "Familiar"],
+    correctIndex: 3,
+    explanation: "\"Familiar\" contains one l and ends in iar.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-332",
+    question: "Choose the correct spelling to complete the sentence.\nThe shortest month of the year is _____.",
+    options: ["February", "Febuary", "Februry", "Februery"],
+    correctIndex: 0,
+    explanation: "\"February\" contains an r immediately after b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-333",
+    question: "Choose the correct spelling to complete the sentence.\nHe wants to learn a _____ language.",
+    options: ["Foriegn", "Foreign", "Foregin", "Forein"],
+    correctIndex: 1,
+    explanation: "\"Foreign\" contains ei followed by gn.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-334",
+    question: "Choose the correct spelling to complete the sentence.\nThere are _____ students in the classroom.",
+    options: ["Fourty", "Fortey", "Forty", "Fortty"],
+    correctIndex: 2,
+    explanation: "\"Forty\" is written without u.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-335",
+    question: "Choose the correct spelling to complete the sentence.\nA true _____ always supports you.",
+    options: ["Freind", "Frend", "Friand", "Friend"],
+    correctIndex: 3,
+    explanation: "\"Friend\" contains ie after r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-336",
+    question: "Choose the correct spelling to complete the sentence.\nThe _____ introduced a new policy.",
+    options: ["Government", "Goverment", "Governmant", "Govarnment"],
+    correctIndex: 0,
+    explanation: "\"Government\" is formed from govern + ment.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-337",
+    question: "Choose the correct spelling to complete the sentence.\nI am _____ for your help.",
+    options: ["Greatful", "Grateful", "Gratfull", "Gratefull"],
+    correctIndex: 1,
+    explanation: "\"Grateful\" begins with grate and ends in ful.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-338",
+    question: "Choose the correct spelling to complete the sentence.\nThe company offers a one-year _____.",
+    options: ["Gaurantee", "Guarentee", "Guarantee", "Guarrantee"],
+    correctIndex: 2,
+    explanation: "\"Guarantee\" begins with guar and ends in antee.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-339",
+    question: "Choose the correct spelling to complete the sentence.\nMoney cannot always buy _____.",
+    options: ["Happyness", "Hapiness", "Happines", "Happiness"],
+    correctIndex: 3,
+    explanation: "The y of \"happy\" changes to i before adding ness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-340",
+    question: "Choose the correct spelling to complete the sentence.\nYou must report the problem _____.",
+    options: ["Immediately", "Immediatly", "Imediately", "Immedietely"],
+    correctIndex: 0,
+    explanation: "\"Immediately\" contains double m and retains the e of \"immediate\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-341",
+    question: "Choose the correct spelling to complete the sentence.\nIndia became _____ in 1947.",
+    options: ["Independant", "Independent", "Independet", "Indepandent"],
+    correctIndex: 1,
+    explanation: "\"Independent\" ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-342",
+    question: "Choose the correct spelling to complete the sentence.\nShe is an _____ student.",
+    options: ["Inteligent", "Intelligant", "Intelligent", "Inteligant"],
+    correctIndex: 2,
+    explanation: "\"Intelligent\" contains double l and ends in ent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-343",
+    question: "Choose the correct spelling to complete the sentence.\nReading increases our _____.",
+    options: ["Knowlege", "Knowladge", "Knowlidge", "Knowledge"],
+    correctIndex: 3,
+    explanation: "\"Knowledge\" ends in dge.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-344",
+    question: "Choose the correct spelling to complete the sentence.\nI borrowed a book from the _____.",
+    options: ["Library", "Libary", "Librery", "Librrary"],
+    correctIndex: 0,
+    explanation: "\"Library\" contains an r after b and ends in ary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-345",
+    question: "Choose the correct spelling to complete the sentence.\nRegular _____ is necessary for machines.",
+    options: ["Maintainance", "Maintenance", "Maintanance", "Maintenence"],
+    correctIndex: 1,
+    explanation: "\"Maintenance\" ends in enance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-346",
+    question: "Choose the correct spelling to complete the sentence.\nTheir _____ ceremony was beautiful.",
+    options: ["Mariage", "Marrige", "Marriage", "Marraige"],
+    correctIndex: 2,
+    explanation: "\"Marriage\" contains double r and ends in iage.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-347",
+    question: "Choose the correct spelling to complete the sentence.\nThe doctor prescribed some _____.",
+    options: ["Medecine", "Medisine", "Medcine", "Medicine"],
+    correctIndex: 3,
+    explanation: "\"Medicine\" contains the ending icine.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-348",
+    question: "Choose the correct spelling to complete the sentence.\nWater is _____ for survival.",
+    options: ["Necessary", "Neccessary", "Necesary", "Neccesary"],
+    correctIndex: 0,
+    explanation: "\"Necessary\" contains one c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-349",
+    question: "Choose the correct spelling to complete the sentence.\nMy brother's daughter is my _____.",
+    options: ["Neice", "Niece", "Niecee", "Neese"],
+    correctIndex: 1,
+    explanation: "\"Niece\" contains ie after n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-350",
+    question: "Choose the correct spelling to complete the sentence.\nDiwali is a special _____ for many families.",
+    options: ["Occassion", "Ocassion", "Occasion", "Occation"],
+    correctIndex: 2,
+    explanation: "\"Occasion\" contains double c and one s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-351",
+    question: "Choose the correct spelling to complete the sentence.\nDo not miss this golden _____.",
+    options: ["Oportunity", "Oppertunity", "Opportunety", "Opportunity"],
+    correctIndex: 3,
+    explanation: "\"Opportunity\" contains double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-352",
+    question: "Choose the correct spelling to complete the sentence.\nThe bill was discussed in _____.",
+    options: ["Parliament", "Parliment", "Parliamant", "Parleament"],
+    correctIndex: 0,
+    explanation: "\"Parliament\" contains ia after l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-353",
+    question: "Choose the correct spelling to complete the sentence.\nA good teacher must have _____.",
+    options: ["Patiance", "Patience", "Pateince", "Patiense"],
+    correctIndex: 1,
+    explanation: "\"Patience\" ends in ience.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-354",
+    question: "Choose the correct spelling to complete the sentence.\nGive me a _____ of paper.",
+    options: ["Peice", "Peicee", "Piece", "Pieece"],
+    correctIndex: 2,
+    explanation: "\"Piece\" contains ie after p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-355",
+    question: "Choose the correct spelling to complete the sentence.\nAir _____ is harmful to human health.",
+    options: ["Polution", "Pollusion", "Polluttion", "Pollution"],
+    correctIndex: 3,
+    explanation: "\"Pollution\" contains double l and one t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-356",
+    question: "Choose the correct spelling to complete the sentence.\nThe documents are in his _____.",
+    options: ["Possession", "Posession", "Possesion", "Possetion"],
+    correctIndex: 0,
+    explanation: "\"Possession\" contains two pairs of double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-357",
+    question: "Choose the correct spelling to complete the sentence.\nIt is a great _____ to meet you.",
+    options: ["Privilage", "Privilege", "Priviledge", "Privelege"],
+    correctIndex: 1,
+    explanation: "\"Privilege\" ends in lege without d.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-358",
+    question: "Choose the correct spelling to complete the sentence.\nPractise your English _____ every day.",
+    options: ["Pronounciation", "Pronunciasion", "Pronunciation", "Pronounciasion"],
+    correctIndex: 2,
+    explanation: "\"Pronunciation\" contains nunc, not nounc.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-359",
+    question: "Choose the correct spelling to complete the sentence.\nDid you _____ my letter?",
+    options: ["Recieve", "Receeve", "Receve", "Receive"],
+    correctIndex: 3,
+    explanation: "\"Receive\" contains ei after c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-360",
+    question: "Choose the correct spelling to complete the sentence.\nI _____ this book to all students.",
+    options: ["Recommend", "Recomend", "Reccommend", "Recommmend"],
+    correctIndex: 0,
+    explanation: "\"Recommend\" contains one c and double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-361",
+    question: "Choose the correct spelling to complete the sentence.\nWe had dinner at a nearby _____.",
+    options: ["Resturant", "Restaurant", "Restaurent", "Restorant"],
+    correctIndex: 1,
+    explanation: "\"Restaurant\" contains au and ends in ant.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-362",
+    question: "Choose the correct spelling to complete the sentence.\nThe dancers followed the _____ of the music.",
+    options: ["Rythym", "Rythm", "Rhythm", "Rhytham"],
+    correctIndex: 2,
+    explanation: "The correct spelling is R-H-Y-T-H-M.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-363",
+    question: "Choose the correct spelling to complete the sentence.\nKeep your personal documents in a _____ folder.",
+    options: ["Seperate", "Separete", "Seperete", "Separate"],
+    correctIndex: 3,
+    explanation: "\"Separate\" contains a immediately after p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-364",
+    question: "Choose the correct spelling to complete the sentence.\nThe principal delivered an inspiring _____.",
+    options: ["Speech", "Speach", "Speeche", "Speetch"],
+    correctIndex: 0,
+    explanation: "\"Speech\" contains double e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-365",
+    question: "Choose the correct spelling to complete the sentence.\nHard work is the key to _____.",
+    options: ["Sucess", "Success", "Succes", "Sucsess"],
+    correctIndex: 1,
+    explanation: "\"Success\" contains double c and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-366",
+    question: "Choose the correct spelling to complete the sentence.\nThe birthday party was a wonderful _____.",
+    options: ["Suprise", "Surprice", "Surprise", "Surprizee"],
+    correctIndex: 2,
+    explanation: "\"Surprise\" contains r before p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-367",
+    question: "Choose the correct spelling to complete the sentence.\nWe will visit the museum _____.",
+    options: ["Tommorow", "Tommorrow", "Tomorow", "Tomorrow"],
+    correctIndex: 3,
+    explanation: "\"Tomorrow\" contains one m and double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-368",
+    question: "Choose the correct spelling to complete the sentence.\nCarrot is a healthy _____.",
+    options: ["Vegetable", "Vegitable", "Vegtable", "Vegetabel"],
+    correctIndex: 0,
+    explanation: "The correct spelling is V-E-G-E-T-A-B-L-E.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-369",
+    question: "Choose the correct spelling to complete the sentence.\nThe examination will begin on _____.",
+    options: ["Wensday", "Wednesday", "Wednsday", "Wednesdey"],
+    correctIndex: 1,
+    explanation: "\"Wednesday\" retains the first d even though it is usually silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-370",
+    question: "Choose the correct spelling to complete the sentence.\nShe is _____ a letter to her friend.",
+    options: ["Writting", "Writeing", "Writing", "Writtingg"],
+    correctIndex: 2,
+    explanation: "The final e of \"write\" is removed before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-371",
+    question: "Identify the silent letter in the word \"Knife\".",
+    options: ["N", "I", "F", "K"],
+    correctIndex: 3,
+    explanation: "The initial k in \"knife\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-372",
+    question: "Identify the silent letter in the word \"Knee\".",
+    options: ["K", "N", "First E", "Second E"],
+    correctIndex: 0,
+    explanation: "The letter k is not pronounced before n in \"knee\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-373",
+    question: "Identify the silent letter in the word \"Know\".",
+    options: ["N", "K", "O", "W"],
+    correctIndex: 1,
+    explanation: "The initial k in \"know\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-374",
+    question: "Identify the silent letter in the word \"Knock\".",
+    options: ["N", "O", "First K", "C"],
+    correctIndex: 2,
+    explanation: "The initial k in \"knock\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-375",
+    question: "Choose the correctly spelt word meaning a tied loop in a rope.",
+    options: ["Knett", "Nott", "Knott", "Knot"],
+    correctIndex: 3,
+    explanation: "\"Knot\" begins with a silent k.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-376",
+    question: "Identify the silent letter in the word \"Write\".",
+    options: ["W", "R", "I", "T"],
+    correctIndex: 0,
+    explanation: "The initial w in \"write\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-377",
+    question: "Identify the silent letter in the word \"Wrong\".",
+    options: ["R", "W", "N", "O"],
+    correctIndex: 1,
+    explanation: "The letter w is silent before r in \"wrong\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-378",
+    question: "Identify the silent letter in the word \"Wrist\".",
+    options: ["R", "S", "W", "T"],
+    correctIndex: 2,
+    explanation: "The initial w in \"wrist\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-379",
+    question: "Identify the silent letter in the word \"Wrap\".",
+    options: ["R", "A", "P", "W"],
+    correctIndex: 3,
+    explanation: "\"Wrap\" begins with a silent w.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-380",
+    question: "Choose the correctly spelt word meaning to twist and squeeze something.",
+    options: ["Wring", "Wrinng", "Wreng", "Wrinngg"],
+    correctIndex: 0,
+    explanation: "\"Wring\" contains a silent initial w.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-381",
+    question: "Identify the silent letter in the word \"Lamb\".",
+    options: ["L", "B", "A", "M"],
+    correctIndex: 1,
+    explanation: "The final b in \"lamb\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-382",
+    question: "Identify the silent letter in the word \"Comb\".",
+    options: ["C", "O", "B", "M"],
+    correctIndex: 2,
+    explanation: "The final b in \"comb\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-383",
+    question: "Identify the silent letter in the word \"Thumb\".",
+    options: ["T", "U", "M", "B"],
+    correctIndex: 3,
+    explanation: "The final b in \"thumb\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-384",
+    question: "Identify the silent letter in the word \"Debt\".",
+    options: ["B", "D", "E", "T"],
+    correctIndex: 0,
+    explanation: "The letter b in \"debt\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-385",
+    question: "Identify the silent letter in the word \"Doubt\".",
+    options: ["D", "B", "U", "T"],
+    correctIndex: 1,
+    explanation: "The letter b in \"doubt\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-386",
+    question: "Identify the silent letter in the word \"Climb\".",
+    options: ["C", "L", "B", "M"],
+    correctIndex: 2,
+    explanation: "The final b in \"climb\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-387",
+    question: "Identify the silent letter in the word \"Honest\".",
+    options: ["N", "S", "T", "H"],
+    correctIndex: 3,
+    explanation: "The initial h in \"honest\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-388",
+    question: "Identify the silent letter in the word \"Hour\".",
+    options: ["H", "O", "U", "R"],
+    correctIndex: 0,
+    explanation: "The letter h is not pronounced in \"hour\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-389",
+    question: "Identify the silent letter in the word \"Honour\".",
+    options: ["N", "H", "O", "R"],
+    correctIndex: 1,
+    explanation: "\"Honour\" begins with a silent h.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-390",
+    question: "Identify the silent letter in the word \"Heir\".",
+    options: ["E", "I", "H", "R"],
+    correctIndex: 2,
+    explanation: "The initial h in \"heir\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-391",
+    question: "Identify the silent letter in the word \"Walk\".",
+    options: ["W", "A", "K", "L"],
+    correctIndex: 3,
+    explanation: "The letter l in \"walk\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-392",
+    question: "Identify the silent letter in the word \"Talk\".",
+    options: ["L", "T", "A", "K"],
+    correctIndex: 0,
+    explanation: "The letter l in \"talk\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-393",
+    question: "Identify the silent letter in the word \"Calm\".",
+    options: ["C", "L", "A", "M"],
+    correctIndex: 1,
+    explanation: "The letter l in \"calm\" is silent in standard British pronunciation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-394",
+    question: "Identify the silent letter in the word \"Half\".",
+    options: ["H", "A", "L", "F"],
+    correctIndex: 2,
+    explanation: "The letter l in \"half\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-395",
+    question: "Identify the silent letter in the word \"Would\".",
+    options: ["W", "O", "D", "L"],
+    correctIndex: 3,
+    explanation: "The letter l in \"would\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-396",
+    question: "Identify the silent letter in the word \"Listen\".",
+    options: ["T", "L", "S", "N"],
+    correctIndex: 0,
+    explanation: "The letter t in \"listen\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-397",
+    question: "Identify the silent letter in the word \"Castle\".",
+    options: ["C", "T", "S", "L"],
+    correctIndex: 1,
+    explanation: "The letter t in \"castle\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-398",
+    question: "Identify the silent letter in the word \"Whistle\".",
+    options: ["W", "S", "T", "L"],
+    correctIndex: 2,
+    explanation: "The letter t in \"whistle\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-399",
+    question: "Identify the silent letter in the word \"Christmas\".",
+    options: ["R", "M", "Final S", "T"],
+    correctIndex: 3,
+    explanation: "The letter t in \"Christmas\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-400",
+    question: "Identify the silent letter in the word \"Fasten\".",
+    options: ["T", "F", "S", "N"],
+    correctIndex: 0,
+    explanation: "The letter t in \"fasten\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-401",
+    question: "Identify the silent letter in the word \"Island\".",
+    options: ["L", "N", "S", "D"],
+    correctIndex: 2,
+    explanation: "The letter s in \"island\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-402",
+    question: "Identify the silent letter in the word \"Autumn\".",
+    options: ["N", "T", "M", "A"],
+    correctIndex: 0,
+    explanation: "The final n in \"autumn\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-403",
+    question: "Identify the silent letter in the word \"Column\".",
+    options: ["C", "L", "M", "N"],
+    correctIndex: 3,
+    explanation: "The final n in \"column\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-404",
+    question: "Identify the silent letter in the word \"Sign\".",
+    options: ["S", "G", "I", "N"],
+    correctIndex: 1,
+    explanation: "The letter g in \"sign\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-405",
+    question: "Identify the silent letter in the word \"Gnome\".",
+    options: ["G", "N", "O", "M"],
+    correctIndex: 0,
+    explanation: "The initial g in \"gnome\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-406",
+    question: "Identify the silent letter in the word \"Psychology\".",
+    options: ["S", "Y", "P", "L"],
+    correctIndex: 2,
+    explanation: "The initial p in \"psychology\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-407",
+    question: "Identify the silent letter in the word \"Pneumonia\".",
+    options: ["N", "M", "I", "P"],
+    correctIndex: 3,
+    explanation: "The initial p in \"pneumonia\" is not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-408",
+    question: "Identify the silent letter in the word \"Receipt\".",
+    options: ["R", "P", "C", "T"],
+    correctIndex: 1,
+    explanation: "The letter p in \"receipt\" is silent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-409",
+    question: "Identify the silent letters in the word \"Night\".",
+    options: ["GH", "NI", "HT", "IG"],
+    correctIndex: 0,
+    explanation: "The letters gh in \"night\" are not pronounced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-410",
+    question: "Identify the silent letter in the word \"Handkerchief\" in its usual British pronunciation.",
+    options: ["H", "N", "D", "K"],
+    correctIndex: 2,
+    explanation: "The letter d is normally silent in \"handkerchief\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-411",
+    question: "Choose the correctly spelt word.",
+    options: ["Acurate", "Accurrate", "Accuratte", "Accurate"],
+    correctIndex: 3,
+    explanation: "\"Accurate\" contains double c and one r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-412",
+    question: "Choose the correctly spelt word.",
+    options: ["Account", "Acount", "Acccount", "Accounnt"],
+    correctIndex: 0,
+    explanation: "\"Account\" contains double c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-413",
+    question: "Choose the correctly spelt word.",
+    options: ["Acompany", "Accompany", "Accompanny", "Accomm pany"],
+    correctIndex: 1,
+    explanation: "\"Accompany\" contains double c and one m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-414",
+    question: "Choose the correctly spelt word.",
+    options: ["Afraid", "Affraid", "Affraiddd", "Afraidd"],
+    correctIndex: 0,
+    explanation: "\"Afraid\" contains only one f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-415",
+    question: "Choose the correctly spelt word.",
+    options: ["Afection", "Affecction", "Affection", "Affecttion"],
+    correctIndex: 2,
+    explanation: "\"Affection\" contains double f and one c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-416",
+    question: "Choose the correctly spelt word.",
+    options: ["Agressive", "Aggresive", "Aggresssive", "Aggressive"],
+    correctIndex: 3,
+    explanation: "\"Aggressive\" contains double g and double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-417",
+    question: "Choose the correctly spelt word.",
+    options: ["Alow", "Allow", "Alllow", "Alloww"],
+    correctIndex: 1,
+    explanation: "\"Allow\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-418",
+    question: "Choose the correctly spelt word.",
+    options: ["Announcement", "Anouncement", "Announcemment", "Announcment"],
+    correctIndex: 0,
+    explanation: "\"Announcement\" contains double n and retains the e of \"announce\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-419",
+    question: "Choose the correctly spelt word.",
+    options: ["Apointment", "Appointmant", "Appointment", "Apppointment"],
+    correctIndex: 2,
+    explanation: "\"Appointment\" contains double p.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-420",
+    question: "Choose the correctly spelt word.",
+    options: ["Apreciate", "Apppreciate", "Apprecciate", "Appreciate"],
+    correctIndex: 3,
+    explanation: "\"Appreciate\" contains double p and one c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-421",
+    question: "Choose the correctly spelt word.",
+    options: ["Arrive", "Arive", "Arrrive", "Arrivve"],
+    correctIndex: 0,
+    explanation: "\"Arrive\" contains double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-422",
+    question: "Choose the correctly spelt word.",
+    options: ["Arangement", "Arrangemment", "Arrangement", "Arrangment"],
+    correctIndex: 2,
+    explanation: "\"Arrangement\" contains double r and retains the e of \"arrange\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-423",
+    question: "Choose the correctly spelt word.",
+    options: ["Asistance", "Assistance", "Assisttance", "Assisstance"],
+    correctIndex: 1,
+    explanation: "\"Assistance\" contains double s near the beginning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-424",
+    question: "Choose the correctly spelt word.",
+    options: ["Atempt", "Attemmpt", "Atttempt", "Attempt"],
+    correctIndex: 3,
+    explanation: "\"Attempt\" contains double t near the beginning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-425",
+    question: "Choose the correctly spelt word.",
+    options: ["Attraction", "Atraction", "Attrraction", "Attracction"],
+    correctIndex: 0,
+    explanation: "\"Attraction\" contains double t and one c.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-426",
+    question: "Choose the correctly spelt word.",
+    options: ["Bater y", "Battery", "Batterry", "Batttery"],
+    correctIndex: 1,
+    explanation: "\"Battery\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-427",
+    question: "Choose the correctly spelt word.",
+    options: ["Beter", "Bettter", "Better", "Betterr"],
+    correctIndex: 2,
+    explanation: "\"Better\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-428",
+    question: "Choose the correctly spelt word.",
+    options: ["Biter", "Bitterr", "Bittter", "Bitter"],
+    correctIndex: 3,
+    explanation: "\"Bitter\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-429",
+    question: "Choose the correctly spelt word.",
+    options: ["Butter", "Buter", "Butt er r", "Buttter"],
+    correctIndex: 0,
+    explanation: "\"Butter\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-430",
+    question: "Choose the correctly spelt word.",
+    options: ["Carrot t", "Carot", "Carrot", "Carrrot"],
+    correctIndex: 2,
+    explanation: "\"Carrot\" contains double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-431",
+    question: "Choose the correctly spelt word.",
+    options: ["Chalenge", "Challenge", "Challlenge", "Challengge"],
+    correctIndex: 1,
+    explanation: "\"Challenge\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-432",
+    question: "Choose the correctly spelt word.",
+    options: ["Colection", "Colllection", "Collecction", "Collection"],
+    correctIndex: 3,
+    explanation: "\"Collection\" contains double l and one c after e.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-433",
+    question: "Choose the correctly spelt word.",
+    options: ["Common", "Comon", "Commmon", "Commonn"],
+    correctIndex: 0,
+    explanation: "\"Common\" contains double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-434",
+    question: "Choose the correctly spelt word.",
+    options: ["Conect", "Connectt", "Connect", "Connnect"],
+    correctIndex: 2,
+    explanation: "\"Connect\" contains double n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-435",
+    question: "Choose the correctly spelt word.",
+    options: ["Corect", "Correct", "Corrrect", "Correctt"],
+    correctIndex: 1,
+    explanation: "\"Correct\" contains double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-436",
+    question: "Choose the correctly spelt word.",
+    options: ["Cot on", "Coton", "Cottton", "Cotton"],
+    correctIndex: 3,
+    explanation: "\"Cotton\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-437",
+    question: "Choose the correctly spelt word.",
+    options: ["Dinner", "Diner r", "Dinnner", "Dinnerr"],
+    correctIndex: 0,
+    explanation: "\"Dinner\" contains double n.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-438",
+    question: "Choose the correctly spelt word.",
+    options: ["Dolar", "Dollar", "Dolllar", "Dollarr"],
+    correctIndex: 1,
+    explanation: "\"Dollar\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-439",
+    question: "Choose the correctly spelt word.",
+    options: ["Efect", "Effecct", "Effect", "Effectt"],
+    correctIndex: 2,
+    explanation: "\"Effect\" contains double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-440",
+    question: "Choose the correctly spelt word.",
+    options: ["Efort", "Efffort", "Efforrt", "Effort"],
+    correctIndex: 3,
+    explanation: "\"Effort\" contains double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-441",
+    question: "Choose the correctly spelt word.",
+    options: ["Error", "Eror", "Errror", "Errorr"],
+    correctIndex: 0,
+    explanation: "\"Error\" contains double r near the beginning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-442",
+    question: "Choose the correctly spelt word.",
+    options: ["Falloww", "Folow", "Follow", "Folllow"],
+    correctIndex: 2,
+    explanation: "\"Follow\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-443",
+    question: "Choose the correctly spelt word.",
+    options: ["Hamer", "Hammer", "Hammmer", "Hammerr"],
+    correctIndex: 1,
+    explanation: "\"Hammer\" contains double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-444",
+    question: "Choose the correctly spelt word.",
+    options: ["Hiden", "Hiddden", "Hiddenn", "Hidden"],
+    correctIndex: 3,
+    explanation: "\"Hidden\" contains double d.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-445",
+    question: "Choose the correctly spelt word.",
+    options: ["Lesson", "Leson", "Lessson", "Lessonn"],
+    correctIndex: 0,
+    explanation: "\"Lesson\" contains double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-446",
+    question: "Choose the correctly spelt word.",
+    options: ["Miror", "Mirror", "Mirrror", "Mirrorr"],
+    correctIndex: 1,
+    explanation: "\"Mirror\" contains double r in the middle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-447",
+    question: "Choose the correctly spelt word.",
+    options: ["Ofice", "Offfice", "Office", "Officce"],
+    correctIndex: 2,
+    explanation: "\"Office\" contains double f.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-448",
+    question: "Choose the correctly spelt word.",
+    options: ["Patern", "Patttern", "Patternn", "Pattern"],
+    correctIndex: 3,
+    explanation: "\"Pattern\" contains double t.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-449",
+    question: "Choose the correctly spelt word.",
+    options: ["Rabbit", "Rabit", "Rabbbit", "Rabbitt"],
+    correctIndex: 0,
+    explanation: "\"Rabbit\" contains double b.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-450",
+    question: "Choose the correctly spelt word.",
+    options: ["Vilain", "Villlain", "Villain", "Villainn"],
+    correctIndex: 2,
+    explanation: "\"Villain\" contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-451",
+    question: "Choose the correct spelling formed by adding the prefix \"un-\" to \"happy\".",
+    options: ["Unhapy", "Unhappy", "Unnhappy", "Unhappey"],
+    correctIndex: 1,
+    explanation: "Un + happy = unhappy. The original spelling of \"happy\" remains unchanged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-452",
+    question: "Choose the correct spelling formed by adding \"un-\" to \"fair\".",
+    options: ["Unfaire", "Unnfaire", "Unfa ir", "Unfair"],
+    correctIndex: 3,
+    explanation: "Un + fair = unfair, meaning not fair.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-453",
+    question: "Choose the correct spelling formed by adding \"un-\" to \"known\".",
+    options: ["Unknown", "Unkown", "Unknowen", "Unnknown"],
+    correctIndex: 0,
+    explanation: "Un + known = unknown, meaning not known.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-454",
+    question: "Choose the correct spelling formed by adding \"un-\" to \"usual\".",
+    options: ["Unussual", "Unusuel", "Unusual", "Unnusual"],
+    correctIndex: 2,
+    explanation: "Un + usual = unusual, meaning not usual.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-455",
+    question: "Choose the correct spelling formed by adding \"un-\" to \"necessary\".",
+    options: ["Unecessary", "Unnecessary", "Unneccessary", "Unnecesary"],
+    correctIndex: 1,
+    explanation: "Un + necessary = unnecessary. It contains double n at the prefix boundary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-456",
+    question: "Choose the correct spelling formed by adding \"dis-\" to \"agree\".",
+    options: ["Dissagree", "Disagre", "Disag ree", "Disagree"],
+    correctIndex: 3,
+    explanation: "Dis + agree = disagree, meaning to have a different opinion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-457",
+    question: "Choose the correct spelling formed by adding \"dis-\" to \"honest\".",
+    options: ["Dishonest", "Disshonest", "Dishonnest", "Dishonast"],
+    correctIndex: 0,
+    explanation: "Dis + honest = dishonest, meaning not honest.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-458",
+    question: "Choose the correct spelling formed by adding \"dis-\" to \"like\".",
+    options: ["Disslike", "Dislikke", "Dislike", "Disl ike"],
+    correctIndex: 2,
+    explanation: "Dis + like = dislike, meaning not to like something.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-459",
+    question: "Choose the correct spelling formed by adding \"dis-\" to \"obey\".",
+    options: ["Dissobey", "Disobey", "Disobaye", "Disobeyy"],
+    correctIndex: 1,
+    explanation: "Dis + obey = disobey, meaning to refuse to follow an instruction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-460",
+    question: "Choose the correct spelling formed by adding \"dis-\" to \"satisfy\".",
+    options: ["Disatisfy", "Dissattisfy", "Dissatisfey", "Dissatisfy"],
+    correctIndex: 3,
+    explanation: "Dis + satisfy = dissatisfy. The two s letters meet at the prefix boundary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-461",
+    question: "Choose the correct spelling formed by adding \"im-\" to \"possible\".",
+    options: ["Impossible", "Imposible", "Immpossible", "Impossibel"],
+    correctIndex: 0,
+    explanation: "Im + possible = impossible, meaning not possible.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-462",
+    question: "Choose the correct spelling formed by adding \"im-\" to \"patient\".",
+    options: ["Impatiant", "Impattient", "Impatient", "Imm patient"],
+    correctIndex: 2,
+    explanation: "Im + patient = impatient, meaning unable to wait calmly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-463",
+    question: "Choose the correct spelling formed by adding \"im-\" to \"perfect\".",
+    options: ["Imperf ect", "Imperfect", "Immperfect", "Imperffect"],
+    correctIndex: 1,
+    explanation: "Im + perfect = imperfect, meaning not perfect.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-464",
+    question: "Choose the correct spelling formed by adding \"im-\" to \"mature\".",
+    options: ["Imature", "Immat ure", "Immmature", "Immature"],
+    correctIndex: 3,
+    explanation: "Im + mature = immature. It contains double m.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-465",
+    question: "Choose the correct spelling formed by adding \"in-\" to \"correct\".",
+    options: ["Incorrect", "Incor rect", "Inncorrect", "Incorret"],
+    correctIndex: 0,
+    explanation: "In + correct = incorrect, meaning not correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-466",
+    question: "Choose the correct spelling formed by adding \"in-\" to \"complete\".",
+    options: ["Incompleat", "Incomplete", "Inncomplete", "Incomplette"],
+    correctIndex: 1,
+    explanation: "In + complete = incomplete, meaning not complete.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-467",
+    question: "Choose the correct spelling formed by adding \"il-\" to \"legal\".",
+    options: ["Ilegal", "Illlegal", "Illegal", "Illegall"],
+    correctIndex: 2,
+    explanation: "Il + legal = illegal. It contains double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-468",
+    question: "Choose the correct spelling formed by adding \"il-\" to \"logical\".",
+    options: ["Ilogical", "Illlogical", "Illogicall", "Illogical"],
+    correctIndex: 3,
+    explanation: "Il + logical = illogical, meaning not logical.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-469",
+    question: "Choose the correct spelling formed by adding \"ir-\" to \"regular\".",
+    options: ["Irregular", "Iregular", "Irrregular", "Irreguler"],
+    correctIndex: 0,
+    explanation: "Ir + regular = irregular. It contains double r.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-470",
+    question: "Choose the correct spelling formed by adding \"ir-\" to \"responsible\".",
+    options: ["Iresponsible", "Irrresponsible", "Irresponsible", "Irresponsable"],
+    correctIndex: 2,
+    explanation: "Ir + responsible = irresponsible, meaning not responsible.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-471",
+    question: "Choose the correct spelling formed by adding \"re-\" to \"write\".",
+    options: ["Rewritte", "Rewrite", "Rewrit", "Rewrit e"],
+    correctIndex: 1,
+    explanation: "Re + write = rewrite, meaning to write again.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-472",
+    question: "Choose the correct spelling formed by adding \"re-\" to \"build\".",
+    options: ["Rebuld", "Rebild", "Rebuildd", "Rebuild"],
+    correctIndex: 3,
+    explanation: "Re + build = rebuild, meaning to build again.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-473",
+    question: "Choose the correct spelling formed by adding \"mis-\" to \"understand\".",
+    options: ["Misunderstand", "Missunderstand", "Misunderstend", "Misundarstand"],
+    correctIndex: 0,
+    explanation: "Mis + understand = misunderstand, meaning to understand incorrectly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-474",
+    question: "Choose the correct spelling formed by adding \"mis-\" to \"spell\".",
+    options: ["Mispell", "Misspell", "Missspel", "Missspell"],
+    correctIndex: 1,
+    explanation: "Mis + spell = misspell. It contains double s and double l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-475",
+    question: "Choose the correct spelling formed by adding \"over-\" to \"come\".",
+    options: ["Overcomme", "Overcom", "Overcome", "Overco me"],
+    correctIndex: 2,
+    explanation: "Over + come = overcome, meaning to deal successfully with a difficulty.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-476",
+    question: "Choose the correct spelling formed by adding \"-ness\" to \"kind\".",
+    options: ["Kindnes", "Kindnness", "Kindn ess", "Kindness"],
+    correctIndex: 3,
+    explanation: "Kind + ness = kindness. The base word remains unchanged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-477",
+    question: "Choose the correct spelling formed by adding \"-ness\" to \"lazy\".",
+    options: ["Laziness", "Lazyness", "Lazines", "Lazziness"],
+    correctIndex: 0,
+    explanation: "The final y of \"lazy\" changes to i before adding ness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-478",
+    question: "Choose the correct spelling formed by adding \"-ness\" to \"weak\".",
+    options: ["Weaknes", "Weekness", "Weakness", "Weaknness"],
+    correctIndex: 2,
+    explanation: "Weak + ness = weakness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-479",
+    question: "Choose the correct spelling formed by adding \"-ness\" to \"dark\".",
+    options: ["Darknes", "Darkness", "Darknness", "Darknesse"],
+    correctIndex: 1,
+    explanation: "Dark + ness = darkness. The suffix contains double s.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-480",
+    question: "Choose the correct spelling formed by adding \"-ness\" to \"lonely\".",
+    options: ["Lonelyness", "Lonelines", "Lonneliness", "Loneliness"],
+    correctIndex: 3,
+    explanation: "The final y of \"lonely\" changes to i before adding ness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-481",
+    question: "Choose the correct spelling formed by adding \"-ful\" to \"hope\".",
+    options: ["Hopeful", "Hopefull", "Hopful", "Hopefful"],
+    correctIndex: 0,
+    explanation: "Hope + ful = hopeful. The suffix ful contains one l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-482",
+    question: "Choose the correct spelling formed by adding \"-ful\" to \"care\".",
+    options: ["Carefull", "Careful", "Carful", "Carefful"],
+    correctIndex: 1,
+    explanation: "Care + ful = careful. The final e of \"care\" is retained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-483",
+    question: "Choose the correct spelling formed by adding \"-ful\" to \"use\".",
+    options: ["Usefull", "Usful", "Useful", "Usefful"],
+    correctIndex: 2,
+    explanation: "Use + ful = useful. The suffix ful contains one l.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-484",
+    question: "Choose the correct spelling formed by adding \"-ful\" to \"peace\".",
+    options: ["Peacefull", "Peacful", "Peacefful", "Peaceful"],
+    correctIndex: 3,
+    explanation: "Peace + ful = peaceful. The final e of \"peace\" is retained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-485",
+    question: "Choose the correct spelling formed by adding \"-ful\" to \"beauty\".",
+    options: ["Beautiful", "Beautyful", "Beautifull", "Beauteful"],
+    correctIndex: 0,
+    explanation: "The final y of \"beauty\" changes to i before adding ful.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-486",
+    question: "Choose the correct spelling formed by adding \"-less\" to \"hope\".",
+    options: ["Hopless", "Hopeles", "Hopeless", "Hopelless"],
+    correctIndex: 2,
+    explanation: "Hope + less = hopeless, meaning without hope.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-487",
+    question: "Choose the correct spelling formed by adding \"-less\" to \"care\".",
+    options: ["Careles", "Careless", "Carless", "Carelless"],
+    correctIndex: 1,
+    explanation: "Care + less = careless, meaning not giving enough attention.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-488",
+    question: "Choose the correct spelling formed by adding \"-less\" to \"help\".",
+    options: ["Helples", "Hellpless", "Helppless", "Helpless"],
+    correctIndex: 3,
+    explanation: "Help + less = helpless, meaning unable to help oneself.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-489",
+    question: "Choose the correct spelling formed by adding \"-ly\" to \"happy\".",
+    options: ["Happily", "Happyly", "Happilly", "Hapily"],
+    correctIndex: 0,
+    explanation: "The final y of \"happy\" changes to i before adding ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-490",
+    question: "Choose the correct spelling formed by adding \"-ly\" to \"easy\".",
+    options: ["Easyly", "Eas ily", "Easily", "Easlly"],
+    correctIndex: 2,
+    explanation: "The final y of \"easy\" changes to i before adding ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-491",
+    question: "Choose the correct spelling formed by adding \"-ly\" to \"true\".",
+    options: ["Truely", "Truly", "Trully", "Truelyy"],
+    correctIndex: 1,
+    explanation: "The final e of \"true\" is removed before adding ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-492",
+    question: "Choose the correct spelling formed by adding \"-ly\" to \"gentle\".",
+    options: ["Gentlely", "Gentlly", "Gentely", "Gently"],
+    correctIndex: 3,
+    explanation: "The final le of \"gentle\" changes to ly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-493",
+    question: "Choose the correct spelling formed by adding \"-ment\" to \"enjoy\".",
+    options: ["Enjoyment", "Enjoymant", "Enjoiment", "Enjoymment"],
+    correctIndex: 0,
+    explanation: "Enjoy + ment = enjoyment. The final y remains unchanged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-494",
+    question: "Choose the correct spelling formed by adding \"-ment\" to \"move\".",
+    options: ["Movment", "Movement", "Movemant", "Movemment"],
+    correctIndex: 1,
+    explanation: "Move + ment = movement. The final e is retained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-495",
+    question: "Choose the correct spelling formed by adding \"-ment\" to \"agree\".",
+    options: ["Agrement", "Agreemant", "Agreement", "Agreemment"],
+    correctIndex: 2,
+    explanation: "Agree + ment = agreement. Both e letters are retained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-496",
+    question: "Choose the correct spelling formed by adding \"-ing\" to \"run\".",
+    options: ["Runing", "Runnning", "Runningg", "Running"],
+    correctIndex: 3,
+    explanation: "The final n of \"run\" is doubled before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-497",
+    question: "Choose the correct spelling formed by adding \"-ing\" to \"make\".",
+    options: ["Making", "Makeing", "Makking", "Mak ing"],
+    correctIndex: 0,
+    explanation: "The final silent e of \"make\" is removed before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-498",
+    question: "Choose the correct spelling formed by adding \"-ing\" to \"lie\".",
+    options: ["Lieing", "Liying", "Lying", "Lyying"],
+    correctIndex: 2,
+    explanation: "The final ie of \"lie\" changes to y before adding ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-499",
+    question: "Choose the correct spelling formed by adding \"-ed\" to \"stop\".",
+    options: ["Stoped", "Stopped", "Stoppped", "Stopp ed"],
+    correctIndex: 1,
+    explanation: "The final p of \"stop\" is doubled before adding ed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-16-500",
+    question: "Choose the correct spelling formed by adding \"-ed\" to \"study\".",
+    options: ["Studyed", "Studdied", "Studiedd", "Studied"],
+    correctIndex: 3,
+    explanation: "The final y of \"study\" changes to i before adding ed.",
+  ),
+];

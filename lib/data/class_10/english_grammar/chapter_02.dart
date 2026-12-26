@@ -1,4010 +1,3506 @@
-Board: Bihar School Examination Board (BSEB)
-Class: 10th
-Subject: English Grammar
-Chapter 2: Active and Passive Voice
-Total MCQs: 500
-
-Q1. Change into Passive Voice: He writes a letter.
-A) A letter was written by him.
-B) A letter is written by him.
-C) A letter has been written by him.
-D) A letter is being written by him.
-Answer: B) A letter is written by him.
-Explanation: Simple Present Passive Voice uses is/am/are + past participle (V3).
-
-Q2. Change into Passive Voice: She sings a song.
-A) A song was sung by her.
-B) A song has been sung by her.
-C) A song is sung by her.
-D) A song is being sung by her.
-Answer: C) A song is sung by her.
-Explanation: The object "a song" becomes the subject, followed by is + V3.
-
-Q3. Change into Passive Voice: They play cricket.
-A) Cricket is played by them.
-B) Cricket was played by them.
-C) Cricket has been played by them.
-D) Cricket is being played by them.
-Answer: A) Cricket is played by them.
-Explanation: Simple Present Passive Voice requires is + played.
-
-Q4. Change into Passive Voice: My mother cooks food.
-A) Food was cooked by my mother.
-B) Food has been cooked by my mother.
-C) Food is being cooked by my mother.
-D) Food is cooked by my mother.
-Answer: D) Food is cooked by my mother.
-Explanation: The object "food" becomes the subject of the passive sentence.
-
-Q5. Change into Passive Voice: The teacher teaches English.
-A) English was taught by the teacher.
-B) English is taught by the teacher.
-C) English is being taught by the teacher.
-D) English has been taught by the teacher.
-Answer: B) English is taught by the teacher.
-Explanation: The past participle of "teach" is "taught".
-
-Q6. Change into Passive Voice: We respect our teachers.
-A) Our teachers were respected by us.
-B) Our teachers have been respected by us.
-C) Our teachers are respected by us.
-D) Our teachers are being respected by us.
-Answer: C) Our teachers are respected by us.
-Explanation: The plural subject "our teachers" requires are + V3.
-
-Q7. Change into Passive Voice: The farmer grows wheat.
-A) Wheat is grown by the farmer.
-B) Wheat was grown by the farmer.
-C) Wheat has been grown by the farmer.
-D) Wheat is being grown by the farmer.
-Answer: A) Wheat is grown by the farmer.
-Explanation: Simple Present Passive Voice uses is + grown.
-
-Q8. Change into Passive Voice: He reads books.
-A) Books were read by him.
-B) Books have been read by him.
-C) Books are being read by him.
-D) Books are read by him.
-Answer: D) Books are read by him.
-Explanation: The plural object "books" becomes the subject and takes "are".
-
-Q9. Change into Passive Voice: She helps poor people.
-A) Poor people were helped by her.
-B) Poor people are helped by her.
-C) Poor people have been helped by her.
-D) Poor people are being helped by her.
-Answer: B) Poor people are helped by her.
-Explanation: The Simple Present Passive structure is are + helped.
-
-Q10. Change into Passive Voice: The gardener waters the plants.
-A) The plants were watered by the gardener.
-B) The plants have been watered by the gardener.
-C) The plants are watered by the gardener.
-D) The plants are being watered by the gardener.
-Answer: C) The plants are watered by the gardener.
-Explanation: The plural subject "the plants" requires are + V3.
-
-Q11. Change into Passive Voice: I love my country.
-A) My country is loved by me.
-B) My country was loved by me.
-C) My country has been loved by me.
-D) My country is being loved by me.
-Answer: A) My country is loved by me.
-Explanation: The subject pronoun "I" changes to "me" after "by".
-
-Q12. Change into Passive Voice: The shopkeeper sells vegetables.
-A) Vegetables were sold by the shopkeeper.
-B) Vegetables have been sold by the shopkeeper.
-C) Vegetables are being sold by the shopkeeper.
-D) Vegetables are sold by the shopkeeper.
-Answer: D) Vegetables are sold by the shopkeeper.
-Explanation: The past participle of "sell" is "sold".
-
-Q13. Change into Passive Voice: My father drives a car.
-A) A car was driven by my father.
-B) A car is driven by my father.
-C) A car has been driven by my father.
-D) A car is being driven by my father.
-Answer: B) A car is driven by my father.
-Explanation: The singular subject "a car" requires is + driven.
-
-Q14. Change into Passive Voice: The children fly kites.
-A) Kites were flown by the children.
-B) Kites have been flown by the children.
-C) Kites are flown by the children.
-D) Kites are being flown by the children.
-Answer: C) Kites are flown by the children.
-Explanation: The past participle of "fly" is "flown".
-
-Q15. Change into Passive Voice: The mechanic repairs bicycles.
-A) Bicycles are repaired by the mechanic.
-B) Bicycles were repaired by the mechanic.
-C) Bicycles have been repaired by the mechanic.
-D) Bicycles are being repaired by the mechanic.
-Answer: A) Bicycles are repaired by the mechanic.
-Explanation: Simple Present Passive Voice requires are + repaired.
-
-Q16. Change into Passive Voice: People speak Hindi in Bihar.
-A) Hindi was spoken in Bihar.
-B) Hindi has been spoken in Bihar.
-C) Hindi is being spoken in Bihar.
-D) Hindi is spoken in Bihar.
-Answer: D) Hindi is spoken in Bihar.
-Explanation: The general agent "people" can be omitted in Passive Voice.
-
-Q17. Change into Passive Voice: She washes the clothes.
-A) The clothes were washed by her.
-B) The clothes are washed by her.
-C) The clothes have been washed by her.
-D) The clothes are being washed by her.
-Answer: B) The clothes are washed by her.
-Explanation: The plural subject "the clothes" takes are + washed.
-
-Q18. Change into Passive Voice: He opens the door.
-A) The door was opened by him.
-B) The door has been opened by him.
-C) The door is opened by him.
-D) The door is being opened by him.
-Answer: C) The door is opened by him.
-Explanation: Simple Present Passive Voice uses is + opened.
-
-Q19. Change into Passive Voice: The students solve the problems.
-A) The problems are solved by the students.
-B) The problems were solved by the students.
-C) The problems have been solved by the students.
-D) The problems are being solved by the students.
-Answer: A) The problems are solved by the students.
-Explanation: The plural object becomes the subject and takes "are".
-
-Q20. Change into Passive Voice: The doctor examines the patient.
-A) The patient was examined by the doctor.
-B) The patient has been examined by the doctor.
-C) The patient is being examined by the doctor.
-D) The patient is examined by the doctor.
-Answer: D) The patient is examined by the doctor.
-Explanation: The Simple Present Passive structure is is + examined.
-
-Q21. Change into Passive Voice: The cat catches mice.
-A) Mice were caught by the cat.
-B) Mice are caught by the cat.
-C) Mice have been caught by the cat.
-D) Mice are being caught by the cat.
-Answer: B) Mice are caught by the cat.
-Explanation: "Mice" is plural, and the past participle of "catch" is "caught".
-
-Q22. Change into Passive Voice: The postman delivers letters.
-A) Letters were delivered by the postman.
-B) Letters have been delivered by the postman.
-C) Letters are delivered by the postman.
-D) Letters are being delivered by the postman.
-Answer: C) Letters are delivered by the postman.
-Explanation: Simple Present Passive Voice uses are + delivered.
-
-Q23. Change into Passive Voice: She makes beautiful paintings.
-A) Beautiful paintings are made by her.
-B) Beautiful paintings were made by her.
-C) Beautiful paintings have been made by her.
-D) Beautiful paintings are being made by her.
-Answer: A) Beautiful paintings are made by her.
-Explanation: The past participle of "make" is "made".
-
-Q24. Change into Passive Voice: The police maintain law and order.
-A) Law and order was maintained by the police.
-B) Law and order has been maintained by the police.
-C) Law and order is being maintained by the police.
-D) Law and order is maintained by the police.
-Answer: D) Law and order is maintained by the police.
-Explanation: "Law and order" is treated as a single concept and takes "is".
-
-Q25. Change into Passive Voice: He teaches mathematics.
-A) Mathematics was taught by him.
-B) Mathematics is taught by him.
-C) Mathematics has been taught by him.
-D) Mathematics is being taught by him.
-Answer: B) Mathematics is taught by him.
-Explanation: The subject "mathematics" is singular and requires "is".
-
-Q26. Change into Passive Voice: They clean the classroom every day.
-A) The classroom was cleaned by them every day.
-B) The classroom has been cleaned by them every day.
-C) The classroom is cleaned by them every day.
-D) The classroom is being cleaned by them every day.
-Answer: C) The classroom is cleaned by them every day.
-Explanation: The habitual action remains in the Simple Present Tense.
-
-Q27. Change into Passive Voice: My sister prepares breakfast.
-A) Breakfast is prepared by my sister.
-B) Breakfast was prepared by my sister.
-C) Breakfast has been prepared by my sister.
-D) Breakfast is being prepared by my sister.
-Answer: A) Breakfast is prepared by my sister.
-Explanation: The object "breakfast" becomes the subject and takes is + prepared.
-
-Q28. Change into Passive Voice: The company manufactures cars.
-A) Cars were manufactured by the company.
-B) Cars have been manufactured by the company.
-C) Cars are being manufactured by the company.
-D) Cars are manufactured by the company.
-Answer: D) Cars are manufactured by the company.
-Explanation: The plural subject "cars" requires are + V3.
-
-Q29. Change into Passive Voice: He feeds the animals.
-A) The animals were fed by him.
-B) The animals are fed by him.
-C) The animals have been fed by him.
-D) The animals are being fed by him.
-Answer: B) The animals are fed by him.
-Explanation: The past participle of "feed" is "fed".
-
-Q30. Change into Passive Voice: The librarian issues books.
-A) Books were issued by the librarian.
-B) Books have been issued by the librarian.
-C) Books are issued by the librarian.
-D) Books are being issued by the librarian.
-Answer: C) Books are issued by the librarian.
-Explanation: The Simple Present Passive structure is are + issued.
-
-Q31. Change into Passive Voice: She is writing a letter.
-A) A letter is being written by her.
-B) A letter is written by her.
-C) A letter was being written by her.
-D) A letter has been written by her.
-Answer: A) A letter is being written by her.
-Explanation: Present Continuous Passive Voice uses is/am/are + being + V3.
-
-Q32. Change into Passive Voice: They are playing football.
-A) Football is played by them.
-B) Football was being played by them.
-C) Football has been played by them.
-D) Football is being played by them.
-Answer: D) Football is being played by them.
-Explanation: The ongoing present action requires is being + played.
-
-Q33. Change into Passive Voice: He is reading a newspaper.
-A) A newspaper is read by him.
-B) A newspaper is being read by him.
-C) A newspaper was being read by him.
-D) A newspaper has been read by him.
-Answer: B) A newspaper is being read by him.
-Explanation: Present Continuous Passive Voice requires is being + V3.
-
-Q34. Change into Passive Voice: The workers are building a bridge.
-A) A bridge is built by the workers.
-B) A bridge was being built by the workers.
-C) A bridge is being built by the workers.
-D) A bridge has been built by the workers.
-Answer: C) A bridge is being built by the workers.
-Explanation: The past participle of "build" is "built".
-
-Q35. Change into Passive Voice: My mother is preparing dinner.
-A) Dinner is being prepared by my mother.
-B) Dinner is prepared by my mother.
-C) Dinner was prepared by my mother.
-D) Dinner has been prepared by my mother.
-Answer: A) Dinner is being prepared by my mother.
-Explanation: The Present Continuous Passive structure is is being + prepared.
-
-Q36. Change into Passive Voice: The teacher is checking notebooks.
-A) Notebooks are checked by the teacher.
-B) Notebooks were being checked by the teacher.
-C) Notebooks have been checked by the teacher.
-D) Notebooks are being checked by the teacher.
-Answer: D) Notebooks are being checked by the teacher.
-Explanation: The plural subject "notebooks" requires are being + V3.
-
-Q37. Change into Passive Voice: I am washing the car.
-A) The car is washed by me.
-B) The car is being washed by me.
-C) The car was being washed by me.
-D) The car has been washed by me.
-Answer: B) The car is being washed by me.
-Explanation: The new singular subject "the car" takes "is being".
-
-Q38. Change into Passive Voice: The boys are flying kites.
-A) Kites are flown by the boys.
-B) Kites were being flown by the boys.
-C) Kites are being flown by the boys.
-D) Kites have been flown by the boys.
-Answer: C) Kites are being flown by the boys.
-Explanation: Present Continuous Passive Voice uses are being + flown.
-
-Q39. Change into Passive Voice: She is drawing a picture.
-A) A picture is being drawn by her.
-B) A picture is drawn by her.
-C) A picture was being drawn by her.
-D) A picture has been drawn by her.
-Answer: A) A picture is being drawn by her.
-Explanation: The past participle of "draw" is "drawn".
-
-Q40. Change into Passive Voice: The mechanic is repairing my bicycle.
-A) My bicycle is repaired by the mechanic.
-B) My bicycle was being repaired by the mechanic.
-C) My bicycle has been repaired by the mechanic.
-D) My bicycle is being repaired by the mechanic.
-Answer: D) My bicycle is being repaired by the mechanic.
-Explanation: The ongoing present action is expressed using is being + repaired.
-
-Q41. Change into Passive Voice: We are planting trees.
-A) Trees are planted by us.
-B) Trees are being planted by us.
-C) Trees were being planted by us.
-D) Trees have been planted by us.
-Answer: B) Trees are being planted by us.
-Explanation: The plural subject "trees" requires are being + planted.
-
-Q42. Change into Passive Voice: The police are questioning the suspect.
-A) The suspect is questioned by the police.
-B) The suspect was being questioned by the police.
-C) The suspect is being questioned by the police.
-D) The suspect has been questioned by the police.
-Answer: C) The suspect is being questioned by the police.
-Explanation: Present Continuous Passive Voice requires is being + questioned.
-
-Q43. Change into Passive Voice: The children are decorating the room.
-A) The room is being decorated by the children.
-B) The room is decorated by the children.
-C) The room was being decorated by the children.
-D) The room has been decorated by the children.
-Answer: A) The room is being decorated by the children.
-Explanation: The singular subject "the room" takes is being + V3.
-
-Q44. Change into Passive Voice: He is painting the walls.
-A) The walls are painted by him.
-B) The walls were being painted by him.
-C) The walls have been painted by him.
-D) The walls are being painted by him.
-Answer: D) The walls are being painted by him.
-Explanation: The plural subject "the walls" requires "are being".
-
-Q45. Change into Passive Voice: The farmer is harvesting the crops.
-A) The crops are harvested by the farmer.
-B) The crops are being harvested by the farmer.
-C) The crops were being harvested by the farmer.
-D) The crops have been harvested by the farmer.
-Answer: B) The crops are being harvested by the farmer.
-Explanation: Present Continuous Passive Voice uses are being + harvested.
-
-Q46. Change into Passive Voice: She is baking a cake.
-A) A cake is baked by her.
-B) A cake was being baked by her.
-C) A cake is being baked by her.
-D) A cake has been baked by her.
-Answer: C) A cake is being baked by her.
-Explanation: The structure is being + baked preserves the Present Continuous Tense.
-
-Q47. Change into Passive Voice: They are constructing a new school.
-A) A new school is being constructed by them.
-B) A new school is constructed by them.
-C) A new school was being constructed by them.
-D) A new school has been constructed by them.
-Answer: A) A new school is being constructed by them.
-Explanation: The singular object becomes the subject and takes is being + V3.
-
-Q48. Change into Passive Voice: The nurse is helping the patient.
-A) The patient is helped by the nurse.
-B) The patient was being helped by the nurse.
-C) The patient has been helped by the nurse.
-D) The patient is being helped by the nurse.
-Answer: D) The patient is being helped by the nurse.
-Explanation: The Present Continuous Passive structure is is being + helped.
-
-Q49. Change into Passive Voice: The students are answering the questions.
-A) The questions are answered by the students.
-B) The questions are being answered by the students.
-C) The questions were being answered by the students.
-D) The questions have been answered by the students.
-Answer: B) The questions are being answered by the students.
-Explanation: The plural subject "the questions" requires are being + answered.
-
-Q50. Change into Passive Voice: My brother is operating the computer.
-A) The computer is operated by my brother.
-B) The computer was being operated by my brother.
-C) The computer is being operated by my brother.
-D) The computer has been operated by my brother.
-Answer: C) The computer is being operated by my brother.
-Explanation: Present Continuous Passive Voice uses is being + operated.
-
-Q51. Change into Passive Voice: He has completed his homework.
-A) His homework has been completed by him.
-B) His homework is completed by him.
-C) His homework was completed by him.
-D) His homework had been completed by him.
-Answer: A) His homework has been completed by him.
-Explanation: Present Perfect Passive Voice uses has/have + been + V3.
-
-Q52. Change into Passive Voice: She has written a poem.
-A) A poem is written by her.
-B) A poem was written by her.
-C) A poem had been written by her.
-D) A poem has been written by her.
-Answer: D) A poem has been written by her.
-Explanation: The singular subject "a poem" requires has been + written.
-
-Q53. Change into Passive Voice: They have finished the project.
-A) The project is finished by them.
-B) The project has been finished by them.
-C) The project was finished by them.
-D) The project had been finished by them.
-Answer: B) The project has been finished by them.
-Explanation: The new singular subject requires "has been" instead of "have been".
-
-Q54. Change into Passive Voice: I have read the book.
-A) The book is read by me.
-B) The book was read by me.
-C) The book has been read by me.
-D) The book had been read by me.
-Answer: C) The book has been read by me.
-Explanation: Present Perfect Passive Voice requires has been + past participle.
-
-Q55. Change into Passive Voice: The police have arrested the thief.
-A) The thief has been arrested by the police.
-B) The thief is arrested by the police.
-C) The thief was arrested by the police.
-D) The thief had been arrested by the police.
-Answer: A) The thief has been arrested by the police.
-Explanation: The singular subject "the thief" requires has been + arrested.
-
-Q56. Change into Passive Voice: The students have submitted their assignments.
-A) Their assignments are submitted by the students.
-B) Their assignments were submitted by the students.
-C) Their assignments had been submitted by the students.
-D) Their assignments have been submitted by the students.
-Answer: D) Their assignments have been submitted by the students.
-Explanation: The plural subject requires have been + submitted.
-
-Q57. Change into Passive Voice: My mother has prepared lunch.
-A) Lunch is prepared by my mother.
-B) Lunch has been prepared by my mother.
-C) Lunch was prepared by my mother.
-D) Lunch had been prepared by my mother.
-Answer: B) Lunch has been prepared by my mother.
-Explanation: Present Perfect Passive Voice uses has been + prepared.
-
-Q58. Change into Passive Voice: He has broken the window.
-A) The window is broken by him.
-B) The window was broken by him.
-C) The window has been broken by him.
-D) The window had been broken by him.
-Answer: C) The window has been broken by him.
-Explanation: The past participle of "break" is "broken".
-
-Q59. Change into Passive Voice: We have planted many trees.
-A) Many trees have been planted by us.
-B) Many trees are planted by us.
-C) Many trees were planted by us.
-D) Many trees had been planted by us.
-Answer: A) Many trees have been planted by us.
-Explanation: The plural subject "many trees" takes have been + planted.
-
-Q60. Change into Passive Voice: She has bought a new dress.
-A) A new dress is bought by her.
-B) A new dress was bought by her.
-C) A new dress had been bought by her.
-D) A new dress has been bought by her.
-Answer: D) A new dress has been bought by her.
-Explanation: The past participle of "buy" is "bought".
-
-Q61. Change into Passive Voice: The teacher has explained the lesson.
-A) The lesson is explained by the teacher.
-B) The lesson has been explained by the teacher.
-C) The lesson was explained by the teacher.
-D) The lesson had been explained by the teacher.
-Answer: B) The lesson has been explained by the teacher.
-Explanation: Present Perfect Passive Voice requires has been + explained.
-
-Q62. Change into Passive Voice: They have won the match.
-A) The match is won by them.
-B) The match was won by them.
-C) The match has been won by them.
-D) The match had been won by them.
-Answer: C) The match has been won by them.
-Explanation: The singular subject "the match" requires has been + won.
-
-Q63. Change into Passive Voice: The workers have repaired the roads.
-A) The roads have been repaired by the workers.
-B) The roads are repaired by the workers.
-C) The roads were repaired by the workers.
-D) The roads had been repaired by the workers.
-Answer: A) The roads have been repaired by the workers.
-Explanation: The plural subject "the roads" takes have been + repaired.
-
-Q64. Change into Passive Voice: He has solved the problem.
-A) The problem is solved by him.
-B) The problem was solved by him.
-C) The problem had been solved by him.
-D) The problem has been solved by him.
-Answer: D) The problem has been solved by him.
-Explanation: The Present Perfect Passive structure is has been + solved.
-
-Q65. Change into Passive Voice: She has cleaned the kitchen.
-A) The kitchen is cleaned by her.
-B) The kitchen has been cleaned by her.
-C) The kitchen was cleaned by her.
-D) The kitchen had been cleaned by her.
-Answer: B) The kitchen has been cleaned by her.
-Explanation: The singular subject "the kitchen" requires has been + cleaned.
-
-Q66. Change into Passive Voice: The company has launched a new product.
-A) A new product is launched by the company.
-B) A new product was launched by the company.
-C) A new product has been launched by the company.
-D) A new product had been launched by the company.
-Answer: C) A new product has been launched by the company.
-Explanation: Present Perfect Passive Voice uses has been + launched.
-
-Q67. Change into Passive Voice: They have invited all the guests.
-A) All the guests have been invited by them.
-B) All the guests are invited by them.
-C) All the guests were invited by them.
-D) All the guests had been invited by them.
-Answer: A) All the guests have been invited by them.
-Explanation: The plural subject requires have been + invited.
-
-Q68. Change into Passive Voice: My father has paid the electricity bill.
-A) The electricity bill is paid by my father.
-B) The electricity bill was paid by my father.
-C) The electricity bill had been paid by my father.
-D) The electricity bill has been paid by my father.
-Answer: D) The electricity bill has been paid by my father.
-Explanation: The past participle of "pay" is "paid".
-
-Q69. Change into Passive Voice: The doctor has examined the patients.
-A) The patients are examined by the doctor.
-B) The patients have been examined by the doctor.
-C) The patients were examined by the doctor.
-D) The patients had been examined by the doctor.
-Answer: B) The patients have been examined by the doctor.
-Explanation: The plural subject "the patients" requires have been + examined.
-
-Q70. Change into Passive Voice: I have sent an email.
-A) An email is sent by me.
-B) An email was sent by me.
-C) An email has been sent by me.
-D) An email had been sent by me.
-Answer: C) An email has been sent by me.
-Explanation: The past participle of "send" is "sent".
-
-Q71. Change into Active Voice: English is taught by Mr Sharma.
-A) Mr Sharma teaches English.
-B) Mr Sharma taught English.
-C) Mr Sharma is teaching English.
-D) Mr Sharma has taught English.
-Answer: A) Mr Sharma teaches English.
-Explanation: Simple Present Passive Voice changes to subject + V1 with s/es when required.
-
-Q72. Change into Active Voice: The flowers are watered by the gardener.
-A) The gardener watered the flowers.
-B) The gardener is watering the flowers.
-C) The gardener has watered the flowers.
-D) The gardener waters the flowers.
-Answer: D) The gardener waters the flowers.
-Explanation: Are + V3 changes to the Simple Present active verb.
-
-Q73. Change into Active Voice: A letter is being written by Rani.
-A) Rani writes a letter.
-B) Rani is writing a letter.
-C) Rani wrote a letter.
-D) Rani has written a letter.
-Answer: B) Rani is writing a letter.
-Explanation: Present Continuous Passive Voice changes to is/am/are + verb-ing.
-
-Q74. Change into Active Voice: The room is being cleaned by the servant.
-A) The servant cleans the room.
-B) The servant cleaned the room.
-C) The servant is cleaning the room.
-D) The servant has cleaned the room.
-Answer: C) The servant is cleaning the room.
-Explanation: Is being + V3 changes to is + verb-ing in Active Voice.
-
-Q75. Change into Active Voice: The work has been completed by Ravi.
-A) Ravi has completed the work.
-B) Ravi completes the work.
-C) Ravi completed the work.
-D) Ravi is completing the work.
-Answer: A) Ravi has completed the work.
-Explanation: Present Perfect Passive Voice changes to has/have + V3.
-
-Q76. Change into Active Voice: The books have been distributed by the teacher.
-A) The teacher distributes the books.
-B) The teacher distributed the books.
-C) The teacher is distributing the books.
-D) The teacher has distributed the books.
-Answer: D) The teacher has distributed the books.
-Explanation: The singular active subject "the teacher" requires has + distributed.
-
-Q77. Change into Active Voice: The patients are treated by the doctor.
-A) The doctor treated the patients.
-B) The doctor treats the patients.
-C) The doctor is treating the patients.
-D) The doctor has treated the patients.
-Answer: B) The doctor treats the patients.
-Explanation: Simple Present Passive Voice changes to the Simple Present active verb.
-
-Q78. Change into Active Voice: The road is being repaired by the workers.
-A) The workers repair the road.
-B) The workers repaired the road.
-C) The workers are repairing the road.
-D) The workers have repaired the road.
-Answer: C) The workers are repairing the road.
-Explanation: The plural active subject requires are + repairing.
-
-Q79. Which is the correct passive structure of the Simple Present Tense?
-A) Object + is/am/are + V3
-B) Object + was/were + V3
-C) Object + has/have been + V3
-D) Object + will be + V3
-Answer: A) Object + is/am/are + V3
-Explanation: The active object becomes the passive subject, followed by is/am/are + V3.
-
-Q80. Which tense is generally not converted into Passive Voice in standard school grammar?
-A) Simple Present Tense
-B) Present Continuous Tense
-C) Present Perfect Tense
-D) Present Perfect Continuous Tense
-Answer: D) Present Perfect Continuous Tense
-Explanation: Perfect Continuous passive constructions are possible but extremely uncommon and are generally avoided in school-level voice transformation.
-
-Q81. Change into Passive Voice: He wrote a letter.
-A) A letter is written by him.
-B) A letter was written by him.
-C) A letter has been written by him.
-D) A letter had been written by him.
-Answer: B) A letter was written by him.
-Explanation: Simple Past Passive Voice uses was/were + V3.
-
-Q82. Change into Passive Voice: She sang a song.
-A) A song is sung by her.
-B) A song has been sung by her.
-C) A song was sung by her.
-D) A song had been sung by her.
-Answer: C) A song was sung by her.
-Explanation: The past participle of "sing" is "sung".
-
-Q83. Change into Passive Voice: They won the match.
-A) The match was won by them.
-B) The match is won by them.
-C) The match has been won by them.
-D) The match had been won by them.
-Answer: A) The match was won by them.
-Explanation: The singular subject "the match" requires was + won.
-
-Q84. Change into Passive Voice: The police caught the thief.
-A) The thief is caught by the police.
-B) The thief has been caught by the police.
-C) The thief had been caught by the police.
-D) The thief was caught by the police.
-Answer: D) The thief was caught by the police.
-Explanation: Simple Past Passive Voice requires was + caught.
-
-Q85. Change into Passive Voice: My mother cooked dinner.
-A) Dinner is cooked by my mother.
-B) Dinner was cooked by my mother.
-C) Dinner has been cooked by my mother.
-D) Dinner had been cooked by my mother.
-Answer: B) Dinner was cooked by my mother.
-Explanation: The active object becomes the passive subject, followed by was + V3.
-
-Q86. Change into Passive Voice: The teacher punished the students.
-A) The students are punished by the teacher.
-B) The students have been punished by the teacher.
-C) The students were punished by the teacher.
-D) The students had been punished by the teacher.
-Answer: C) The students were punished by the teacher.
-Explanation: The plural subject "the students" requires were + punished.
-
-Q87. Change into Passive Voice: He bought a new bicycle.
-A) A new bicycle was bought by him.
-B) A new bicycle is bought by him.
-C) A new bicycle has been bought by him.
-D) A new bicycle had been bought by him.
-Answer: A) A new bicycle was bought by him.
-Explanation: The past participle of "buy" is "bought".
-
-Q88. Change into Passive Voice: The children broke the window.
-A) The window is broken by the children.
-B) The window has been broken by the children.
-C) The window had been broken by the children.
-D) The window was broken by the children.
-Answer: D) The window was broken by the children.
-Explanation: The Simple Past Passive structure is was + broken.
-
-Q89. Change into Passive Voice: She painted the walls.
-A) The walls are painted by her.
-B) The walls were painted by her.
-C) The walls have been painted by her.
-D) The walls had been painted by her.
-Answer: B) The walls were painted by her.
-Explanation: The plural subject "the walls" requires were + painted.
-
-Q90. Change into Passive Voice: The farmer harvested the crops.
-A) The crops are harvested by the farmer.
-B) The crops have been harvested by the farmer.
-C) The crops were harvested by the farmer.
-D) The crops had been harvested by the farmer.
-Answer: C) The crops were harvested by the farmer.
-Explanation: Simple Past Passive Voice uses were + harvested with a plural subject.
-
-Q91. Change into Passive Voice: I completed the assignment.
-A) The assignment was completed by me.
-B) The assignment is completed by me.
-C) The assignment has been completed by me.
-D) The assignment had been completed by me.
-Answer: A) The assignment was completed by me.
-Explanation: The subject pronoun "I" changes to "me" after "by".
-
-Q92. Change into Passive Voice: The doctor examined the patient.
-A) The patient is examined by the doctor.
-B) The patient has been examined by the doctor.
-C) The patient had been examined by the doctor.
-D) The patient was examined by the doctor.
-Answer: D) The patient was examined by the doctor.
-Explanation: Simple Past Passive Voice requires was + examined.
-
-Q93. Change into Passive Voice: They built a new hospital.
-A) A new hospital is built by them.
-B) A new hospital was built by them.
-C) A new hospital has been built by them.
-D) A new hospital had been built by them.
-Answer: B) A new hospital was built by them.
-Explanation: The past participle of "build" is "built".
-
-Q94. Change into Passive Voice: She washed the clothes.
-A) The clothes are washed by her.
-B) The clothes have been washed by her.
-C) The clothes were washed by her.
-D) The clothes had been washed by her.
-Answer: C) The clothes were washed by her.
-Explanation: The plural subject "the clothes" requires were + washed.
-
-Q95. Change into Passive Voice: The principal distributed the prizes.
-A) The prizes were distributed by the principal.
-B) The prizes are distributed by the principal.
-C) The prizes have been distributed by the principal.
-D) The prizes had been distributed by the principal.
-Answer: A) The prizes were distributed by the principal.
-Explanation: The Simple Past Passive structure is were + distributed.
-
-Q96. Change into Passive Voice: He opened the gate.
-A) The gate is opened by him.
-B) The gate has been opened by him.
-C) The gate had been opened by him.
-D) The gate was opened by him.
-Answer: D) The gate was opened by him.
-Explanation: The singular subject "the gate" requires was + opened.
-
-Q97. Change into Passive Voice: The gardener planted flowers.
-A) Flowers are planted by the gardener.
-B) Flowers were planted by the gardener.
-C) Flowers have been planted by the gardener.
-D) Flowers had been planted by the gardener.
-Answer: B) Flowers were planted by the gardener.
-Explanation: The plural object becomes the subject and takes were + V3.
-
-Q98. Change into Passive Voice: The students answered all the questions.
-A) All the questions are answered by the students.
-B) All the questions have been answered by the students.
-C) All the questions were answered by the students.
-D) All the questions had been answered by the students.
-Answer: C) All the questions were answered by the students.
-Explanation: Simple Past Passive Voice uses were + answered.
-
-Q99. Change into Passive Voice: My father repaired the television.
-A) The television was repaired by my father.
-B) The television is repaired by my father.
-C) The television has been repaired by my father.
-D) The television had been repaired by my father.
-Answer: A) The television was repaired by my father.
-Explanation: The singular subject "the television" requires was + repaired.
-
-Q100. Change into Passive Voice: The postman delivered the parcel.
-A) The parcel is delivered by the postman.
-B) The parcel has been delivered by the postman.
-C) The parcel had been delivered by the postman.
-D) The parcel was delivered by the postman.
-Answer: D) The parcel was delivered by the postman.
-Explanation: The Simple Past Passive structure is was + past participle.
-Q101. Change into Passive Voice: The carpenter made a table.
-A) A table was made by the carpenter.
-B) A table is made by the carpenter.
-C) A table has been made by the carpenter.
-D) A table had been made by the carpenter.
-Answer: A) A table was made by the carpenter.
-Explanation: Simple Past Passive Voice uses was/were + past participle (V3).
-
-Q102. Change into Passive Voice: The boy threw a stone.
-A) A stone is thrown by the boy.
-B) A stone has been thrown by the boy.
-C) A stone was thrown by the boy.
-D) A stone had been thrown by the boy.
-Answer: C) A stone was thrown by the boy.
-Explanation: The past participle of "throw" is "thrown".
-
-Q103. Change into Passive Voice: She taught us English.
-A) We are taught English by her.
-B) We were taught English by her.
-C) We have been taught English by her.
-D) We had been taught English by her.
-Answer: B) We were taught English by her.
-Explanation: The object pronoun "us" becomes "we" and takes were + taught.
-
-Q104. Change into Passive Voice: He gave me a gift.
-A) I am given a gift by him.
-B) I have been given a gift by him.
-C) I had been given a gift by him.
-D) I was given a gift by him.
-Answer: D) I was given a gift by him.
-Explanation: The indirect object "me" becomes "I", followed by was + given.
-
-Q105. Change into Passive Voice: The storm damaged several houses.
-A) Several houses were damaged by the storm.
-B) Several houses are damaged by the storm.
-C) Several houses have been damaged by the storm.
-D) Several houses had been damaged by the storm.
-Answer: A) Several houses were damaged by the storm.
-Explanation: The plural subject requires were + damaged.
-
-Q106. Change into Passive Voice: The king rewarded the soldier.
-A) The soldier is rewarded by the king.
-B) The soldier was rewarded by the king.
-C) The soldier has been rewarded by the king.
-D) The soldier had been rewarded by the king.
-Answer: B) The soldier was rewarded by the king.
-Explanation: The singular subject takes was + rewarded in the Simple Past Passive.
-
-Q107. Change into Passive Voice: The company employed fifty workers.
-A) Fifty workers are employed by the company.
-B) Fifty workers have been employed by the company.
-C) Fifty workers were employed by the company.
-D) Fifty workers had been employed by the company.
-Answer: C) Fifty workers were employed by the company.
-Explanation: The plural subject requires were + employed.
-
-Q108. Change into Passive Voice: She lost her purse.
-A) Her purse is lost by her.
-B) Her purse has been lost by her.
-C) Her purse had been lost by her.
-D) Her purse was lost by her.
-Answer: D) Her purse was lost by her.
-Explanation: The past participle of "lose" is "lost".
-
-Q109. Change into Passive Voice: The audience appreciated the performance.
-A) The performance was appreciated by the audience.
-B) The performance is appreciated by the audience.
-C) The performance has been appreciated by the audience.
-D) The performance had been appreciated by the audience.
-Answer: A) The performance was appreciated by the audience.
-Explanation: Simple Past Passive Voice uses was + appreciated.
-
-Q110. Change into Passive Voice: The librarian issued five books.
-A) Five books are issued by the librarian.
-B) Five books were issued by the librarian.
-C) Five books have been issued by the librarian.
-D) Five books had been issued by the librarian.
-Answer: B) Five books were issued by the librarian.
-Explanation: The plural subject "five books" takes were + issued.
-
-Q111. Change into Passive Voice: He was writing a letter.
-A) A letter was written by him.
-B) A letter is being written by him.
-C) A letter was being written by him.
-D) A letter had been written by him.
-Answer: C) A letter was being written by him.
-Explanation: Past Continuous Passive Voice uses was/were + being + V3.
-
-Q112. Change into Passive Voice: They were playing cricket.
-A) Cricket was being played by them.
-B) Cricket was played by them.
-C) Cricket is being played by them.
-D) Cricket had been played by them.
-Answer: A) Cricket was being played by them.
-Explanation: The singular subject "cricket" requires was being + played.
-
-Q113. Change into Passive Voice: She was preparing breakfast.
-A) Breakfast was prepared by her.
-B) Breakfast is being prepared by her.
-C) Breakfast had been prepared by her.
-D) Breakfast was being prepared by her.
-Answer: D) Breakfast was being prepared by her.
-Explanation: An ongoing past action is expressed using was being + V3 in Passive Voice.
-
-Q114. Change into Passive Voice: The workers were repairing the road.
-A) The road was repaired by the workers.
-B) The road was being repaired by the workers.
-C) The road is being repaired by the workers.
-D) The road had been repaired by the workers.
-Answer: B) The road was being repaired by the workers.
-Explanation: Past Continuous Passive Voice requires was being + repaired.
-
-Q115. Change into Passive Voice: The teacher was checking the answer sheets.
-A) The answer sheets were checked by the teacher.
-B) The answer sheets are being checked by the teacher.
-C) The answer sheets were being checked by the teacher.
-D) The answer sheets had been checked by the teacher.
-Answer: C) The answer sheets were being checked by the teacher.
-Explanation: The plural subject requires were being + checked.
-
-Q116. Change into Passive Voice: I was reading a novel.
-A) A novel was being read by me.
-B) A novel was read by me.
-C) A novel is being read by me.
-D) A novel had been read by me.
-Answer: A) A novel was being read by me.
-Explanation: The singular subject "a novel" takes was being + read.
-
-Q117. Change into Passive Voice: The boys were flying kites.
-A) Kites were flown by the boys.
-B) Kites are being flown by the boys.
-C) Kites had been flown by the boys.
-D) Kites were being flown by the boys.
-Answer: D) Kites were being flown by the boys.
-Explanation: The Past Continuous Passive structure is were being + flown.
-
-Q118. Change into Passive Voice: My mother was washing the clothes.
-A) The clothes were washed by my mother.
-B) The clothes were being washed by my mother.
-C) The clothes are being washed by my mother.
-D) The clothes had been washed by my mother.
-Answer: B) The clothes were being washed by my mother.
-Explanation: The plural subject "the clothes" requires were being + washed.
-
-Q119. Change into Passive Voice: The police were investigating the case.
-A) The case was investigated by the police.
-B) The case is being investigated by the police.
-C) The case was being investigated by the police.
-D) The case had been investigated by the police.
-Answer: C) The case was being investigated by the police.
-Explanation: Past Continuous Passive Voice uses was being + investigated.
-
-Q120. Change into Passive Voice: She was decorating the classroom.
-A) The classroom was being decorated by her.
-B) The classroom was decorated by her.
-C) The classroom is being decorated by her.
-D) The classroom had been decorated by her.
-Answer: A) The classroom was being decorated by her.
-Explanation: The singular subject requires was being + decorated.
-
-Q121. Change into Passive Voice: The children were collecting flowers.
-A) Flowers were collected by the children.
-B) Flowers are being collected by the children.
-C) Flowers had been collected by the children.
-D) Flowers were being collected by the children.
-Answer: D) Flowers were being collected by the children.
-Explanation: The plural subject "flowers" requires were being + collected.
-
-Q122. Change into Passive Voice: The mechanic was fixing the engine.
-A) The engine was fixed by the mechanic.
-B) The engine was being fixed by the mechanic.
-C) The engine is being fixed by the mechanic.
-D) The engine had been fixed by the mechanic.
-Answer: B) The engine was being fixed by the mechanic.
-Explanation: Was being + V3 preserves the Past Continuous Tense.
-
-Q123. Change into Passive Voice: We were discussing the problem.
-A) The problem was discussed by us.
-B) The problem is being discussed by us.
-C) The problem was being discussed by us.
-D) The problem had been discussed by us.
-Answer: C) The problem was being discussed by us.
-Explanation: The singular subject "the problem" takes was being + discussed.
-
-Q124. Change into Passive Voice: The farmer was watering the crops.
-A) The crops were being watered by the farmer.
-B) The crops were watered by the farmer.
-C) The crops are being watered by the farmer.
-D) The crops had been watered by the farmer.
-Answer: A) The crops were being watered by the farmer.
-Explanation: Past Continuous Passive Voice requires were being + watered.
-
-Q125. Change into Passive Voice: The nurse was giving medicine to the patient.
-A) Medicine was given to the patient by the nurse.
-B) Medicine is being given to the patient by the nurse.
-C) Medicine had been given to the patient by the nurse.
-D) Medicine was being given to the patient by the nurse.
-Answer: D) Medicine was being given to the patient by the nurse.
-Explanation: The past participle of "give" is "given", preceded by was being.
-
-Q126. Change into Passive Voice: He was painting a portrait.
-A) A portrait was painted by him.
-B) A portrait was being painted by him.
-C) A portrait is being painted by him.
-D) A portrait had been painted by him.
-Answer: B) A portrait was being painted by him.
-Explanation: The Past Continuous Passive structure is was being + painted.
-
-Q127. Change into Passive Voice: They were carrying heavy boxes.
-A) Heavy boxes were carried by them.
-B) Heavy boxes are being carried by them.
-C) Heavy boxes were being carried by them.
-D) Heavy boxes had been carried by them.
-Answer: C) Heavy boxes were being carried by them.
-Explanation: The plural subject requires were being + carried.
-
-Q128. Change into Passive Voice: The chef was preparing a special dish.
-A) A special dish was being prepared by the chef.
-B) A special dish was prepared by the chef.
-C) A special dish is being prepared by the chef.
-D) A special dish had been prepared by the chef.
-Answer: A) A special dish was being prepared by the chef.
-Explanation: Past Continuous Passive Voice uses was being + prepared.
-
-Q129. Change into Passive Voice: The students were solving mathematical problems.
-A) Mathematical problems were solved by the students.
-B) Mathematical problems are being solved by the students.
-C) Mathematical problems had been solved by the students.
-D) Mathematical problems were being solved by the students.
-Answer: D) Mathematical problems were being solved by the students.
-Explanation: The plural subject takes were being + solved.
-
-Q130. Change into Passive Voice: The gardener was cutting the grass.
-A) The grass was cut by the gardener.
-B) The grass was being cut by the gardener.
-C) The grass is being cut by the gardener.
-D) The grass had been cut by the gardener.
-Answer: B) The grass was being cut by the gardener.
-Explanation: The past participle of "cut" is "cut".
-
-Q131. Change into Passive Voice: He had completed the work.
-A) The work was completed by him.
-B) The work has been completed by him.
-C) The work had been completed by him.
-D) The work was being completed by him.
-Answer: C) The work had been completed by him.
-Explanation: Past Perfect Passive Voice uses had been + V3.
-
-Q132. Change into Passive Voice: She had written a letter.
-A) A letter had been written by her.
-B) A letter was written by her.
-C) A letter has been written by her.
-D) A letter was being written by her.
-Answer: A) A letter had been written by her.
-Explanation: Had been + written preserves the Past Perfect Tense.
-
-Q133. Change into Passive Voice: They had finished the project.
-A) The project was finished by them.
-B) The project has been finished by them.
-C) The project was being finished by them.
-D) The project had been finished by them.
-Answer: D) The project had been finished by them.
-Explanation: Past Perfect Passive Voice requires had been + finished.
-
-Q134. Change into Passive Voice: The police had arrested the criminal.
-A) The criminal was arrested by the police.
-B) The criminal had been arrested by the police.
-C) The criminal has been arrested by the police.
-D) The criminal was being arrested by the police.
-Answer: B) The criminal had been arrested by the police.
-Explanation: The auxiliary "had" is followed by been + V3 in Passive Voice.
-
-Q135. Change into Passive Voice: My mother had cooked dinner.
-A) Dinner was cooked by my mother.
-B) Dinner has been cooked by my mother.
-C) Dinner had been cooked by my mother.
-D) Dinner was being cooked by my mother.
-Answer: C) Dinner had been cooked by my mother.
-Explanation: The Past Perfect Passive structure is had been + cooked.
-
-Q136. Change into Passive Voice: The students had submitted their assignments.
-A) Their assignments had been submitted by the students.
-B) Their assignments were submitted by the students.
-C) Their assignments have been submitted by the students.
-D) Their assignments were being submitted by the students.
-Answer: A) Their assignments had been submitted by the students.
-Explanation: Had been is used with both singular and plural subjects.
-
-Q137. Change into Passive Voice: He had broken the glass.
-A) The glass was broken by him.
-B) The glass has been broken by him.
-C) The glass was being broken by him.
-D) The glass had been broken by him.
-Answer: D) The glass had been broken by him.
-Explanation: The past participle of "break" is "broken".
-
-Q138. Change into Passive Voice: The workers had constructed the bridge.
-A) The bridge was constructed by the workers.
-B) The bridge had been constructed by the workers.
-C) The bridge has been constructed by the workers.
-D) The bridge was being constructed by the workers.
-Answer: B) The bridge had been constructed by the workers.
-Explanation: Past Perfect Passive Voice uses had been + constructed.
-
-Q139. Change into Passive Voice: She had bought a new bag.
-A) A new bag was bought by her.
-B) A new bag has been bought by her.
-C) A new bag had been bought by her.
-D) A new bag was being bought by her.
-Answer: C) A new bag had been bought by her.
-Explanation: The past participle of "buy" is "bought".
-
-Q140. Change into Passive Voice: The teacher had explained the chapter.
-A) The chapter had been explained by the teacher.
-B) The chapter was explained by the teacher.
-C) The chapter has been explained by the teacher.
-D) The chapter was being explained by the teacher.
-Answer: A) The chapter had been explained by the teacher.
-Explanation: The correct passive structure is had been + explained.
-
-Q141. Change into Passive Voice: I had sent the message.
-A) The message was sent by me.
-B) The message has been sent by me.
-C) The message was being sent by me.
-D) The message had been sent by me.
-Answer: D) The message had been sent by me.
-Explanation: Past Perfect Passive Voice requires had been + sent.
-
-Q142. Change into Passive Voice: The farmer had harvested the crops.
-A) The crops were harvested by the farmer.
-B) The crops had been harvested by the farmer.
-C) The crops have been harvested by the farmer.
-D) The crops were being harvested by the farmer.
-Answer: B) The crops had been harvested by the farmer.
-Explanation: Had been + harvested preserves the original tense.
-
-Q143. Change into Passive Voice: They had invited all the relatives.
-A) All the relatives were invited by them.
-B) All the relatives have been invited by them.
-C) All the relatives had been invited by them.
-D) All the relatives were being invited by them.
-Answer: C) All the relatives had been invited by them.
-Explanation: Past Perfect Passive Voice uses had been + invited.
-
-Q144. Change into Passive Voice: She had washed the dishes.
-A) The dishes had been washed by her.
-B) The dishes were washed by her.
-C) The dishes have been washed by her.
-D) The dishes were being washed by her.
-Answer: A) The dishes had been washed by her.
-Explanation: The plural subject also takes had been + V3.
-
-Q145. Change into Passive Voice: The doctor had examined the patient.
-A) The patient was examined by the doctor.
-B) The patient has been examined by the doctor.
-C) The patient was being examined by the doctor.
-D) The patient had been examined by the doctor.
-Answer: D) The patient had been examined by the doctor.
-Explanation: The Past Perfect Passive structure is had been + examined.
-
-Q146. Change into Passive Voice: The principal had signed the certificates.
-A) The certificates were signed by the principal.
-B) The certificates had been signed by the principal.
-C) The certificates have been signed by the principal.
-D) The certificates were being signed by the principal.
-Answer: B) The certificates had been signed by the principal.
-Explanation: The active object becomes the passive subject, followed by had been + V3.
-
-Q147. Change into Passive Voice: He had locked the door.
-A) The door was locked by him.
-B) The door has been locked by him.
-C) The door had been locked by him.
-D) The door was being locked by him.
-Answer: C) The door had been locked by him.
-Explanation: Had been + locked is the correct Past Perfect Passive form.
-
-Q148. Change into Passive Voice: We had arranged the furniture.
-A) The furniture had been arranged by us.
-B) The furniture was arranged by us.
-C) The furniture has been arranged by us.
-D) The furniture was being arranged by us.
-Answer: A) The furniture had been arranged by us.
-Explanation: The subject pronoun "we" changes to "us" after "by".
-
-Q149. Change into Passive Voice: The company had delivered the goods.
-A) The goods were delivered by the company.
-B) The goods have been delivered by the company.
-C) The goods were being delivered by the company.
-D) The goods had been delivered by the company.
-Answer: D) The goods had been delivered by the company.
-Explanation: Past Perfect Passive Voice requires had been + delivered.
-
-Q150. Change into Passive Voice: The children had decorated the hall.
-A) The hall was decorated by the children.
-B) The hall had been decorated by the children.
-C) The hall has been decorated by the children.
-D) The hall was being decorated by the children.
-Answer: B) The hall had been decorated by the children.
-Explanation: The correct passive structure is had been + decorated.
-
-Q151. Change into Active Voice: The letter was written by Sita.
-A) Sita writes the letter.
-B) Sita has written the letter.
-C) Sita wrote the letter.
-D) Sita had written the letter.
-Answer: C) Sita wrote the letter.
-Explanation: Simple Past Passive Voice changes to subject + V2 in Active Voice.
-
-Q152. Change into Active Voice: The match was won by our team.
-A) Our team won the match.
-B) Our team wins the match.
-C) Our team has won the match.
-D) Our team had won the match.
-Answer: A) Our team won the match.
-Explanation: Was + won changes to the Simple Past active verb "won".
-
-Q153. Change into Active Voice: The room was being cleaned by Ravi.
-A) Ravi cleaned the room.
-B) Ravi is cleaning the room.
-C) Ravi had cleaned the room.
-D) Ravi was cleaning the room.
-Answer: D) Ravi was cleaning the room.
-Explanation: Past Continuous Passive Voice changes to was/were + verb-ing.
-
-Q154. Change into Active Voice: The books were being arranged by the librarian.
-A) The librarian arranged the books.
-B) The librarian was arranging the books.
-C) The librarian is arranging the books.
-D) The librarian had arranged the books.
-Answer: B) The librarian was arranging the books.
-Explanation: The singular active subject requires was + arranging.
-
-Q155. Change into Active Voice: The project had been completed by the students.
-A) The students completed the project.
-B) The students have completed the project.
-C) The students had completed the project.
-D) The students were completing the project.
-Answer: C) The students had completed the project.
-Explanation: Past Perfect Passive Voice changes to had + V3 in Active Voice.
-
-Q156. Change into Active Voice: The meal had been prepared by the cook.
-A) The cook had prepared the meal.
-B) The cook prepared the meal.
-C) The cook has prepared the meal.
-D) The cook was preparing the meal.
-Answer: A) The cook had prepared the meal.
-Explanation: Had been + V3 changes to had + V3.
-
-Q157. Change into Active Voice: The thief was caught by the policeman.
-A) The policeman catches the thief.
-B) The policeman has caught the thief.
-C) The policeman had caught the thief.
-D) The policeman caught the thief.
-Answer: D) The policeman caught the thief.
-Explanation: The Simple Past active form of "catch" is "caught".
-
-Q158. Which is the correct passive structure of the Simple Past Tense?
-A) Subject + is/am/are + V3
-B) Subject + was/were + V3
-C) Subject + had been + V3
-D) Subject + was/were + being + V3
-Answer: B) Subject + was/were + V3
-Explanation: Simple Past Passive Voice requires was/were followed by the past participle.
-
-Q159. Which is the correct passive structure of the Past Continuous Tense?
-A) Subject + was/were + V3
-B) Subject + had been + V3
-C) Subject + was/were + being + V3
-D) Subject + is/am/are + being + V3
-Answer: C) Subject + was/were + being + V3
-Explanation: The word "being" is used to preserve the continuous aspect in Passive Voice.
-
-Q160. Which is the correct passive structure of the Past Perfect Tense?
-A) Subject + had been + V3
-B) Subject + has been + V3
-C) Subject + was being + V3
-D) Subject + had + V3
-Answer: A) Subject + had been + V3
-Explanation: Past Perfect Passive Voice requires had been followed by the past participle.
-
-Q161. Change into Passive Voice: He will write a letter.
-A) A letter is written by him.
-B) A letter was written by him.
-C) A letter will have been written by him.
-D) A letter will be written by him.
-Answer: D) A letter will be written by him.
-Explanation: Simple Future Passive Voice uses will be + V3.
-
-Q162. Change into Passive Voice: She will sing a song.
-A) A song will have been sung by her.
-B) A song will be sung by her.
-C) A song is sung by her.
-D) A song was sung by her.
-Answer: B) A song will be sung by her.
-Explanation: The past participle of "sing" is "sung".
-
-Q163. Change into Passive Voice: They will complete the project.
-A) The project is completed by them.
-B) The project has been completed by them.
-C) The project will be completed by them.
-D) The project will have been completed by them.
-Answer: C) The project will be completed by them.
-Explanation: Simple Future Passive Voice requires will be + completed.
-
-Q164. Change into Passive Voice: The teacher will explain the lesson.
-A) The lesson will be explained by the teacher.
-B) The lesson is explained by the teacher.
-C) The lesson was explained by the teacher.
-D) The lesson will have been explained by the teacher.
-Answer: A) The lesson will be explained by the teacher.
-Explanation: The active object becomes the passive subject, followed by will be + V3.
-
-Q165. Change into Passive Voice: We will plant trees.
-A) Trees are planted by us.
-B) Trees were planted by us.
-C) Trees will have been planted by us.
-D) Trees will be planted by us.
-Answer: D) Trees will be planted by us.
-Explanation: Will be is used with both singular and plural subjects.
-
-Q166. Change into Passive Voice: My mother will prepare dinner.
-A) Dinner is prepared by my mother.
-B) Dinner will be prepared by my mother.
-C) Dinner was prepared by my mother.
-D) Dinner will have been prepared by my mother.
-Answer: B) Dinner will be prepared by my mother.
-Explanation: The Simple Future Passive structure is will be + prepared.
-
-Q167. Change into Passive Voice: The police will investigate the matter.
-A) The matter is investigated by the police.
-B) The matter has been investigated by the police.
-C) The matter will be investigated by the police.
-D) The matter will have been investigated by the police.
-Answer: C) The matter will be investigated by the police.
-Explanation: Simple Future Passive Voice uses will be + investigated.
-
-Q168. Change into Passive Voice: She will buy a new dress.
-A) A new dress will be bought by her.
-B) A new dress is bought by her.
-C) A new dress was bought by her.
-D) A new dress will have been bought by her.
-Answer: A) A new dress will be bought by her.
-Explanation: The past participle of "buy" is "bought".
-
-Q169. Change into Passive Voice: The workers will repair the road.
-A) The road is repaired by the workers.
-B) The road was repaired by the workers.
-C) The road will have been repaired by the workers.
-D) The road will be repaired by the workers.
-Answer: D) The road will be repaired by the workers.
-Explanation: Will be + repaired preserves the Simple Future Tense.
-
-Q170. Change into Passive Voice: I will send an email.
-A) An email is sent by me.
-B) An email will be sent by me.
-C) An email was sent by me.
-D) An email will have been sent by me.
-Answer: B) An email will be sent by me.
-Explanation: The past participle of "send" is "sent".
-
-Q171. Change into Passive Voice: The principal will distribute the prizes.
-A) The prizes are distributed by the principal.
-B) The prizes were distributed by the principal.
-C) The prizes will be distributed by the principal.
-D) The prizes will have been distributed by the principal.
-Answer: C) The prizes will be distributed by the principal.
-Explanation: The Simple Future Passive structure is will be + distributed.
-
-Q172. Change into Passive Voice: The farmer will harvest the crops.
-A) The crops will be harvested by the farmer.
-B) The crops are harvested by the farmer.
-C) The crops were harvested by the farmer.
-D) The crops will have been harvested by the farmer.
-Answer: A) The crops will be harvested by the farmer.
-Explanation: The plural subject takes will be + harvested.
-
-Q173. Change into Passive Voice: He will open the shop tomorrow.
-A) The shop is opened by him tomorrow.
-B) The shop was opened by him tomorrow.
-C) The shop will have been opened by him tomorrow.
-D) The shop will be opened by him tomorrow.
-Answer: D) The shop will be opened by him tomorrow.
-Explanation: Simple Future Passive Voice requires will be + opened.
-
-Q174. Change into Passive Voice: They will organise a cultural programme.
-A) A cultural programme is organised by them.
-B) A cultural programme will be organised by them.
-C) A cultural programme was organised by them.
-D) A cultural programme will have been organised by them.
-Answer: B) A cultural programme will be organised by them.
-Explanation: The object becomes the subject, followed by will be + organised.
-
-Q175. Change into Passive Voice: The doctor will examine the patients.
-A) The patients are examined by the doctor.
-B) The patients were examined by the doctor.
-C) The patients will be examined by the doctor.
-D) The patients will have been examined by the doctor.
-Answer: C) The patients will be examined by the doctor.
-Explanation: Simple Future Passive Voice uses will be + examined.
-
-Q176. Change into Passive Voice: She will decorate the room.
-A) The room will be decorated by her.
-B) The room is decorated by her.
-C) The room was decorated by her.
-D) The room will have been decorated by her.
-Answer: A) The room will be decorated by her.
-Explanation: Will be + decorated is the correct Simple Future Passive form.
-
-Q177. Change into Passive Voice: The company will launch a new product.
-A) A new product is launched by the company.
-B) A new product was launched by the company.
-C) A new product will have been launched by the company.
-D) A new product will be launched by the company.
-Answer: D) A new product will be launched by the company.
-Explanation: Simple Future Passive Voice requires will be + launched.
-
-Q178. Change into Passive Voice: The students will answer the questions.
-A) The questions are answered by the students.
-B) The questions will be answered by the students.
-C) The questions were answered by the students.
-D) The questions will have been answered by the students.
-Answer: B) The questions will be answered by the students.
-Explanation: The plural subject requires will be + answered.
-
-Q179. Change into Passive Voice: My father will pay the bill.
-A) The bill is paid by my father.
-B) The bill was paid by my father.
-C) The bill will be paid by my father.
-D) The bill will have been paid by my father.
-Answer: C) The bill will be paid by my father.
-Explanation: The past participle of "pay" is "paid".
-
-Q180. Change into Passive Voice: The government will build a new hospital.
-A) A new hospital will be built by the government.
-B) A new hospital is built by the government.
-C) A new hospital was built by the government.
-D) A new hospital will have been built by the government.
-Answer: A) A new hospital will be built by the government.
-Explanation: The past participle of "build" is "built".
-
-Q181. Change into Passive Voice: He will help the poor.
-A) The poor are helped by him.
-B) The poor were helped by him.
-C) The poor will have been helped by him.
-D) The poor will be helped by him.
-Answer: D) The poor will be helped by him.
-Explanation: Simple Future Passive Voice requires will be + helped.
-
-Q182. Change into Passive Voice: The librarian will issue the books.
-A) The books are issued by the librarian.
-B) The books will be issued by the librarian.
-C) The books were issued by the librarian.
-D) The books will have been issued by the librarian.
-Answer: B) The books will be issued by the librarian.
-Explanation: The Simple Future Passive structure is will be + issued.
-
-Q183. Change into Passive Voice: She will wash the clothes.
-A) The clothes are washed by her.
-B) The clothes were washed by her.
-C) The clothes will be washed by her.
-D) The clothes will have been washed by her.
-Answer: C) The clothes will be washed by her.
-Explanation: The active object becomes the passive subject, followed by will be + V3.
-
-Q184. Change into Passive Voice: They will invite the guests.
-A) The guests will be invited by them.
-B) The guests are invited by them.
-C) The guests were invited by them.
-D) The guests will have been invited by them.
-Answer: A) The guests will be invited by them.
-Explanation: Will be + invited preserves the Simple Future Tense.
-
-Q185. Change into Passive Voice: The mechanic will fix the machine.
-A) The machine is fixed by the mechanic.
-B) The machine was fixed by the mechanic.
-C) The machine will have been fixed by the mechanic.
-D) The machine will be fixed by the mechanic.
-Answer: D) The machine will be fixed by the mechanic.
-Explanation: Simple Future Passive Voice uses will be + fixed.
-
-Q186. Change into Passive Voice: The committee will select the candidates.
-A) The candidates are selected by the committee.
-B) The candidates will be selected by the committee.
-C) The candidates were selected by the committee.
-D) The candidates will have been selected by the committee.
-Answer: B) The candidates will be selected by the committee.
-Explanation: The plural subject takes will be + selected.
-
-Q187. Change into Passive Voice: He will solve the problem.
-A) The problem is solved by him.
-B) The problem was solved by him.
-C) The problem will be solved by him.
-D) The problem will have been solved by him.
-Answer: C) The problem will be solved by him.
-Explanation: The correct Simple Future Passive structure is will be + solved.
-
-Q188. Change into Passive Voice: The postman will deliver the parcel.
-A) The parcel will be delivered by the postman.
-B) The parcel is delivered by the postman.
-C) The parcel was delivered by the postman.
-D) The parcel will have been delivered by the postman.
-Answer: A) The parcel will be delivered by the postman.
-Explanation: Simple Future Passive Voice requires will be + delivered.
-
-Q189. Change into Passive Voice: The gardener will water the plants.
-A) The plants are watered by the gardener.
-B) The plants were watered by the gardener.
-C) The plants will have been watered by the gardener.
-D) The plants will be watered by the gardener.
-Answer: D) The plants will be watered by the gardener.
-Explanation: Will be + watered is the correct passive form.
-
-Q190. Change into Passive Voice: The school will announce the results.
-A) The results are announced by the school.
-B) The results will be announced by the school.
-C) The results were announced by the school.
-D) The results will have been announced by the school.
-Answer: B) The results will be announced by the school.
-Explanation: Simple Future Passive Voice uses will be + announced.
-
-Q191. Change into Passive Voice: He will have completed the work by Monday.
-A) The work will be completed by him by Monday.
-B) The work has been completed by him by Monday.
-C) The work will have been completed by him by Monday.
-D) The work had been completed by him by Monday.
-Answer: C) The work will have been completed by him by Monday.
-Explanation: Future Perfect Passive Voice uses will have been + V3.
-
-Q192. Change into Passive Voice: She will have written the report by tomorrow.
-A) The report will have been written by her by tomorrow.
-B) The report will be written by her by tomorrow.
-C) The report has been written by her by tomorrow.
-D) The report had been written by her by tomorrow.
-Answer: A) The report will have been written by her by tomorrow.
-Explanation: Will have been + written preserves the Future Perfect Tense.
-
-Q193. Change into Passive Voice: They will have finished the project by next week.
-A) The project will be finished by them by next week.
-B) The project has been finished by them by next week.
-C) The project had been finished by them by next week.
-D) The project will have been finished by them by next week.
-Answer: D) The project will have been finished by them by next week.
-Explanation: Future Perfect Passive Voice requires will have been + finished.
-
-Q194. Change into Passive Voice: The workers will have constructed the bridge by December.
-A) The bridge will be constructed by the workers by December.
-B) The bridge will have been constructed by the workers by December.
-C) The bridge has been constructed by the workers by December.
-D) The bridge had been constructed by the workers by December.
-Answer: B) The bridge will have been constructed by the workers by December.
-Explanation: The Future Perfect Passive structure is will have been + constructed.
-
-Q195. Change into Passive Voice: The students will have submitted their assignments by Friday.
-A) Their assignments will be submitted by the students by Friday.
-B) Their assignments have been submitted by the students by Friday.
-C) Their assignments will have been submitted by the students by Friday.
-D) Their assignments had been submitted by the students by Friday.
-Answer: C) Their assignments will have been submitted by the students by Friday.
-Explanation: Will have been is used with both singular and plural subjects.
-
-Q196. Change into Passive Voice: My mother will have prepared lunch by noon.
-A) Lunch will have been prepared by my mother by noon.
-B) Lunch will be prepared by my mother by noon.
-C) Lunch has been prepared by my mother by noon.
-D) Lunch had been prepared by my mother by noon.
-Answer: A) Lunch will have been prepared by my mother by noon.
-Explanation: Future Perfect Passive Voice requires will have been + prepared.
-
-Q197. Change into Passive Voice: The teacher will have checked the notebooks by evening.
-A) The notebooks will be checked by the teacher by evening.
-B) The notebooks have been checked by the teacher by evening.
-C) The notebooks had been checked by the teacher by evening.
-D) The notebooks will have been checked by the teacher by evening.
-Answer: D) The notebooks will have been checked by the teacher by evening.
-Explanation: Will have been + checked preserves the Future Perfect Tense.
-
-Q198. Change into Passive Voice: The farmer will have harvested the crops by next month.
-A) The crops will be harvested by the farmer by next month.
-B) The crops will have been harvested by the farmer by next month.
-C) The crops have been harvested by the farmer by next month.
-D) The crops had been harvested by the farmer by next month.
-Answer: B) The crops will have been harvested by the farmer by next month.
-Explanation: The Future Perfect Passive structure is will have been + harvested.
-
-Q199. Change into Passive Voice: The company will have delivered the goods by Saturday.
-A) The goods will be delivered by the company by Saturday.
-B) The goods have been delivered by the company by Saturday.
-C) The goods will have been delivered by the company by Saturday.
-D) The goods had been delivered by the company by Saturday.
-Answer: C) The goods will have been delivered by the company by Saturday.
-Explanation: Future Perfect Passive Voice uses will have been + delivered.
-
-Q200. Change into Passive Voice: She will have cleaned the house before the guests arrive.
-A) The house will have been cleaned by her before the guests arrive.
-B) The house will be cleaned by her before the guests arrive.
-C) The house has been cleaned by her before the guests arrive.
-D) The house had been cleaned by her before the guests arrive.
-Answer: A) The house will have been cleaned by her before the guests arrive.
-Explanation: Will have been + cleaned preserves the Future Perfect Tense and the original time clause.
-
-Q201. Change into Passive Voice: He will have repaired the bicycle by evening.
-A) The bicycle will be repaired by him by evening.
-B) The bicycle will have been repaired by him by evening.
-C) The bicycle has been repaired by him by evening.
-D) The bicycle had been repaired by him by evening.
-Answer: B) The bicycle will have been repaired by him by evening.
-Explanation: Future Perfect Passive Voice uses will have been + V3.
-
-Q202. Change into Passive Voice: The committee will have selected the candidates by Monday.
-A) The candidates will be selected by the committee by Monday.
-B) The candidates have been selected by the committee by Monday.
-C) The candidates will have been selected by the committee by Monday.
-D) The candidates had been selected by the committee by Monday.
-Answer: C) The candidates will have been selected by the committee by Monday.
-Explanation: Will have been + selected preserves the Future Perfect Tense.
-
-Q203. Change into Passive Voice: I will have read the novel by tomorrow.
-A) The novel will have been read by me by tomorrow.
-B) The novel will be read by me by tomorrow.
-C) The novel has been read by me by tomorrow.
-D) The novel had been read by me by tomorrow.
-Answer: A) The novel will have been read by me by tomorrow.
-Explanation: The Future Perfect Passive structure is will have been + read.
-
-Q204. Change into Passive Voice: The principal will have signed the documents by noon.
-A) The documents will be signed by the principal by noon.
-B) The documents have been signed by the principal by noon.
-C) The documents had been signed by the principal by noon.
-D) The documents will have been signed by the principal by noon.
-Answer: D) The documents will have been signed by the principal by noon.
-Explanation: Future Perfect Passive Voice requires will have been + signed.
-
-Q205. Change into Passive Voice: They will have painted the building by Sunday.
-A) The building will have been painted by them by Sunday.
-B) The building will be painted by them by Sunday.
-C) The building has been painted by them by Sunday.
-D) The building had been painted by them by Sunday.
-Answer: A) The building will have been painted by them by Sunday.
-Explanation: The active object becomes the passive subject, followed by will have been + V3.
-
-Q206. Change into Passive Voice: She will have arranged the books by evening.
-A) The books will be arranged by her by evening.
-B) The books will have been arranged by her by evening.
-C) The books have been arranged by her by evening.
-D) The books had been arranged by her by evening.
-Answer: B) The books will have been arranged by her by evening.
-Explanation: Will have been is used with both singular and plural subjects.
-
-Q207. Change into Passive Voice: The doctor will have examined all the patients by noon.
-A) All the patients will be examined by the doctor by noon.
-B) All the patients have been examined by the doctor by noon.
-C) All the patients had been examined by the doctor by noon.
-D) All the patients will have been examined by the doctor by noon.
-Answer: D) All the patients will have been examined by the doctor by noon.
-Explanation: Future Perfect Passive Voice uses will have been + examined.
-
-Q208. Change into Passive Voice: We will have planted fifty trees by July.
-A) Fifty trees will be planted by us by July.
-B) Fifty trees have been planted by us by July.
-C) Fifty trees will have been planted by us by July.
-D) Fifty trees had been planted by us by July.
-Answer: C) Fifty trees will have been planted by us by July.
-Explanation: Will have been + planted preserves the Future Perfect Tense.
-
-Q209. Change into Passive Voice: The mechanic will have fixed the machine by tomorrow.
-A) The machine will have been fixed by the mechanic by tomorrow.
-B) The machine will be fixed by the mechanic by tomorrow.
-C) The machine has been fixed by the mechanic by tomorrow.
-D) The machine had been fixed by the mechanic by tomorrow.
-Answer: A) The machine will have been fixed by the mechanic by tomorrow.
-Explanation: The correct Future Perfect Passive structure is will have been + fixed.
-
-Q210. Change into Passive Voice: He will have paid the fees by Friday.
-A) The fees will be paid by him by Friday.
-B) The fees will have been paid by him by Friday.
-C) The fees have been paid by him by Friday.
-D) The fees had been paid by him by Friday.
-Answer: B) The fees will have been paid by him by Friday.
-Explanation: The past participle of "pay" is "paid".
-
-Q211. Change into Active Voice: The letter will be written by Ravi.
-A) Ravi writes the letter.
-B) Ravi wrote the letter.
-C) Ravi will have written the letter.
-D) Ravi will write the letter.
-Answer: D) Ravi will write the letter.
-Explanation: Simple Future Passive Voice changes to subject + will + V1.
-
-Q212. Change into Active Voice: The prizes will be distributed by the principal.
-A) The principal distributes the prizes.
-B) The principal distributed the prizes.
-C) The principal will distribute the prizes.
-D) The principal will have distributed the prizes.
-Answer: C) The principal will distribute the prizes.
-Explanation: Will be + V3 changes to will + V1 in Active Voice.
-
-Q213. Change into Active Voice: The bridge will be constructed by the workers.
-A) The workers will construct the bridge.
-B) The workers constructed the bridge.
-C) The workers construct the bridge.
-D) The workers will have constructed the bridge.
-Answer: A) The workers will construct the bridge.
-Explanation: Simple Future Active Voice requires will + base form of the verb.
-
-Q214. Change into Active Voice: The work will have been completed by Sita by Monday.
-A) Sita will complete the work by Monday.
-B) Sita will have completed the work by Monday.
-C) Sita has completed the work by Monday.
-D) Sita had completed the work by Monday.
-Answer: B) Sita will have completed the work by Monday.
-Explanation: Future Perfect Passive Voice changes to will have + V3.
-
-Q215. Change into Active Voice: The report will have been prepared by the manager by Friday.
-A) The manager prepares the report by Friday.
-B) The manager will prepare the report by Friday.
-C) The manager has prepared the report by Friday.
-D) The manager will have prepared the report by Friday.
-Answer: D) The manager will have prepared the report by Friday.
-Explanation: Will have been + V3 changes to will have + V3 in Active Voice.
-
-Q216. Change into Active Voice: The results will be announced by the board tomorrow.
-A) The board announced the results tomorrow.
-B) The board has announced the results tomorrow.
-C) The board will announce the results tomorrow.
-D) The board will have announced the results tomorrow.
-Answer: C) The board will announce the results tomorrow.
-Explanation: Simple Future Active Voice uses will + announce.
-
-Q217. Which is the correct passive structure of the Simple Future Tense?
-A) Subject + will be + V3
-B) Subject + will + V3
-C) Subject + will have + V3
-D) Subject + will being + V3
-Answer: A) Subject + will be + V3
-Explanation: Simple Future Passive Voice requires will be followed by the past participle.
-
-Q218. Which is the correct passive structure of the Future Perfect Tense?
-A) Subject + will be + V3
-B) Subject + will have been + V3
-C) Subject + will have + V3
-D) Subject + will been + V3
-Answer: B) Subject + will have been + V3
-Explanation: The Future Perfect Passive structure is will have been + past participle.
-
-Q219. Which future tense is generally not converted into Passive Voice in school grammar?
-A) Simple Future Tense
-B) Future Perfect Tense
-C) Both Simple Future and Future Perfect
-D) Future Perfect Continuous Tense
-Answer: D) Future Perfect Continuous Tense
-Explanation: Future Perfect Continuous passive constructions are extremely uncommon and generally avoided in school grammar.
-
-Q220. Change into Passive Voice: The school is going to organise a competition.
-A) A competition will have been organised by the school.
-B) A competition was going to be organised by the school.
-C) A competition is going to be organised by the school.
-D) A competition has been organised by the school.
-Answer: C) A competition is going to be organised by the school.
-Explanation: The passive form of "is going to organise" is "is going to be organised".
-
-Q221. Change into Passive Voice: He can solve this problem.
-A) This problem can be solved by him.
-B) This problem could be solved by him.
-C) This problem can solved by him.
-D) This problem is solved by him.
-Answer: A) This problem can be solved by him.
-Explanation: Modal Passive Voice uses modal verb + be + V3.
-
-Q222. Change into Passive Voice: She can speak English.
-A) English could be spoken by her.
-B) English can be spoken by her.
-C) English can spoken by her.
-D) English is spoken by her.
-Answer: B) English can be spoken by her.
-Explanation: The modal "can" remains unchanged and is followed by be + spoken.
-
-Q223. Change into Passive Voice: They can complete the task.
-A) The task can completed by them.
-B) The task is completed by them.
-C) The task could be completed by them.
-D) The task can be completed by them.
-Answer: D) The task can be completed by them.
-Explanation: Can + be + completed is the correct passive structure.
-
-Q224. Change into Passive Voice: You can answer this question.
-A) This question can answered by you.
-B) This question is answered by you.
-C) This question can be answered by you.
-D) This question could be answered by you.
-Answer: C) This question can be answered by you.
-Explanation: The active object becomes the passive subject, followed by can be + V3.
-
-Q225. Change into Passive Voice: We can finish the work today.
-A) The work can be finished by us today.
-B) The work could be finished by us today.
-C) The work can finished by us today.
-D) The work is finished by us today.
-Answer: A) The work can be finished by us today.
-Explanation: The modal "can" is retained in Passive Voice.
-
-Q226. Change into Passive Voice: He could lift the box.
-A) The box can be lifted by him.
-B) The box could be lifted by him.
-C) The box could lifted by him.
-D) The box was lifted by him.
-Answer: B) The box could be lifted by him.
-Explanation: The correct passive structure is could + be + lifted.
-
-Q227. Change into Passive Voice: She could solve the puzzle.
-A) The puzzle can be solved by her.
-B) The puzzle was solved by her.
-C) The puzzle could solved by her.
-D) The puzzle could be solved by her.
-Answer: D) The puzzle could be solved by her.
-Explanation: The modal "could" remains unchanged during voice transformation.
-
-Q228. Change into Passive Voice: They could repair the machine.
-A) The machine can be repaired by them.
-B) The machine could repaired by them.
-C) The machine could be repaired by them.
-D) The machine was repaired by them.
-Answer: C) The machine could be repaired by them.
-Explanation: Modal Passive Voice requires could be + repaired.
-
-Q229. Change into Passive Voice: You may leave the room.
-A) The room may be left by you.
-B) The room might be left by you.
-C) The room may left by you.
-D) The room is left by you.
-Answer: A) The room may be left by you.
-Explanation: May + be + past participle is the correct passive structure.
-
-Q230. Change into Passive Voice: He may buy a new car.
-A) A new car might be bought by him.
-B) A new car may be bought by him.
-C) A new car may bought by him.
-D) A new car is bought by him.
-Answer: B) A new car may be bought by him.
-Explanation: The modal "may" remains unchanged, followed by be + bought.
-
-Q231. Change into Passive Voice: She may accept the offer.
-A) The offer may accepted by her.
-B) The offer might be accepted by her.
-C) The offer is accepted by her.
-D) The offer may be accepted by her.
-Answer: D) The offer may be accepted by her.
-Explanation: The correct modal passive form is may be + accepted.
-
-Q232. Change into Passive Voice: They may postpone the meeting.
-A) The meeting might be postponed by them.
-B) The meeting may postponed by them.
-C) The meeting may be postponed by them.
-D) The meeting is postponed by them.
-Answer: C) The meeting may be postponed by them.
-Explanation: May be + postponed preserves the original modal meaning.
-
-Q233. Change into Passive Voice: He might win the competition.
-A) The competition might be won by him.
-B) The competition may be won by him.
-C) The competition might won by him.
-D) The competition was won by him.
-Answer: A) The competition might be won by him.
-Explanation: The modal "might" is followed by be + past participle.
-
-Q234. Change into Passive Voice: She might forget the address.
-A) The address may be forgotten by her.
-B) The address might be forgotten by her.
-C) The address might forgotten by her.
-D) The address was forgotten by her.
-Answer: B) The address might be forgotten by her.
-Explanation: The past participle of "forget" is "forgotten".
-
-Q235. Change into Passive Voice: They might cancel the programme.
-A) The programme may be cancelled by them.
-B) The programme might cancelled by them.
-C) The programme is cancelled by them.
-D) The programme might be cancelled by them.
-Answer: D) The programme might be cancelled by them.
-Explanation: Might + be + cancelled is the correct passive form.
-
-Q236. Change into Passive Voice: You must obey the rules.
-A) The rules should be obeyed by you.
-B) The rules must obeyed by you.
-C) The rules must be obeyed by you.
-D) The rules are obeyed by you.
-Answer: C) The rules must be obeyed by you.
-Explanation: The modal "must" remains unchanged and takes be + V3.
-
-Q237. Change into Passive Voice: We must protect the environment.
-A) The environment must be protected by us.
-B) The environment should be protected by us.
-C) The environment must protected by us.
-D) The environment is protected by us.
-Answer: A) The environment must be protected by us.
-Explanation: Must be + protected expresses the original obligation in Passive Voice.
-
-Q238. Change into Passive Voice: Students must follow the instructions.
-A) The instructions should be followed by students.
-B) The instructions must be followed by students.
-C) The instructions must followed by students.
-D) The instructions are followed by students.
-Answer: B) The instructions must be followed by students.
-Explanation: Modal Passive Voice requires must + be + followed.
-
-Q239. Change into Passive Voice: He must pay the bill.
-A) The bill should be paid by him.
-B) The bill must paid by him.
-C) The bill is paid by him.
-D) The bill must be paid by him.
-Answer: D) The bill must be paid by him.
-Explanation: The past participle of "pay" is "paid".
-
-Q240. Change into Passive Voice: They must complete the assignment.
-A) The assignment should be completed by them.
-B) The assignment must completed by them.
-C) The assignment must be completed by them.
-D) The assignment is completed by them.
-Answer: C) The assignment must be completed by them.
-Explanation: Must be + completed preserves the meaning of necessity.
-
-Q241. Change into Passive Voice: You should respect your elders.
-A) Your elders should be respected by you.
-B) Your elders must be respected by you.
-C) Your elders should respected by you.
-D) Your elders are respected by you.
-Answer: A) Your elders should be respected by you.
-Explanation: The modal "should" is followed by be + past participle.
-
-Q242. Change into Passive Voice: We should help the needy.
-A) The needy must be helped by us.
-B) The needy should be helped by us.
-C) The needy should helped by us.
-D) The needy are helped by us.
-Answer: B) The needy should be helped by us.
-Explanation: Should be + helped preserves the original advice.
-
-Q243. Change into Passive Voice: He should complete his homework.
-A) His homework must be completed by him.
-B) His homework should completed by him.
-C) His homework is completed by him.
-D) His homework should be completed by him.
-Answer: D) His homework should be completed by him.
-Explanation: The correct modal passive structure is should be + completed.
-
-Q244. Change into Passive Voice: People should save water.
-A) Water must be saved.
-B) Water should saved.
-C) Water should be saved.
-D) Water is saved.
-Answer: C) Water should be saved.
-Explanation: The general agent "people" may be omitted in Passive Voice.
-
-Q245. Change into Passive Voice: You should follow the traffic rules.
-A) The traffic rules should be followed by you.
-B) The traffic rules must be followed by you.
-C) The traffic rules should followed by you.
-D) The traffic rules are followed by you.
-Answer: A) The traffic rules should be followed by you.
-Explanation: Should + be + V3 is used to form the passive of advice.
-
-Q246. Change into Passive Voice: We ought to respect our parents.
-A) Our parents ought respected by us.
-B) Our parents ought to be respected by us.
-C) Our parents should respected by us.
-D) Our parents are respected by us.
-Answer: B) Our parents ought to be respected by us.
-Explanation: The passive structure of "ought to" is ought to be + V3.
-
-Q247. Change into Passive Voice: You ought to keep your promises.
-A) Your promises ought kept by you.
-B) Your promises ought to keep by you.
-C) Your promises are kept by you.
-D) Your promises ought to be kept by you.
-Answer: D) Your promises ought to be kept by you.
-Explanation: Ought to be + kept is the correct passive structure.
-
-Q248. Change into Passive Voice: They ought to support the poor.
-A) The poor ought supported by them.
-B) The poor ought to support by them.
-C) The poor ought to be supported by them.
-D) The poor are supported by them.
-Answer: C) The poor ought to be supported by them.
-Explanation: The expression "ought to" is retained, followed by be + supported.
-
-Q249. Change into Passive Voice: He would accept the invitation.
-A) The invitation would be accepted by him.
-B) The invitation will be accepted by him.
-C) The invitation would accepted by him.
-D) The invitation was accepted by him.
-Answer: A) The invitation would be accepted by him.
-Explanation: Would + be + V3 forms the corresponding Passive Voice.
-
-Q250. Change into Passive Voice: She would prepare the meal.
-A) The meal will be prepared by her.
-B) The meal would be prepared by her.
-C) The meal would prepared by her.
-D) The meal was prepared by her.
-Answer: B) The meal would be prepared by her.
-Explanation: The modal "would" remains unchanged in Passive Voice.
-
-Q251. Change into Passive Voice: They would help the villagers.
-A) The villagers will be helped by them.
-B) The villagers would helped by them.
-C) The villagers were helped by them.
-D) The villagers would be helped by them.
-Answer: D) The villagers would be helped by them.
-Explanation: Would be + helped is the correct modal passive form.
-
-Q252. Change into Passive Voice: I shall complete the work.
-A) The work shall completed by me.
-B) The work is completed by me.
-C) The work shall be completed by me.
-D) The work shall have completed by me.
-Answer: C) The work shall be completed by me.
-Explanation: The passive structure is shall + be + completed.
-
-Q253. Change into Passive Voice: We shall organise the event.
-A) The event shall be organised by us.
-B) The event shall organised by us.
-C) The event is organised by us.
-D) The event was organised by us.
-Answer: A) The event shall be organised by us.
-Explanation: Shall be + organised preserves the original modal construction.
-
-Q254. Change into Passive Voice: You have to submit the form.
-A) The form have to be submitted by you.
-B) The form has to be submitted by you.
-C) The form has to submit by you.
-D) The form had to be submitted by you.
-Answer: B) The form has to be submitted by you.
-Explanation: The singular passive subject requires has to be + submitted.
-
-Q255. Change into Passive Voice: He has to finish the assignments.
-A) The assignments has to be finished by him.
-B) The assignments have to finish by him.
-C) The assignments had to be finished by him.
-D) The assignments have to be finished by him.
-Answer: D) The assignments have to be finished by him.
-Explanation: The plural subject "the assignments" requires have to be + V3.
-
-Q256. Change into Passive Voice: They had to repair the bridge.
-A) The bridge has to be repaired by them.
-B) The bridge had to repair by them.
-C) The bridge had to be repaired by them.
-D) The bridge have to be repaired by them.
-Answer: C) The bridge had to be repaired by them.
-Explanation: The past obligation "had to" changes to had to be + repaired.
-
-Q257. Change into Passive Voice: You need to clean the room.
-A) The room needs to be cleaned by you.
-B) The room need to be cleaned by you.
-C) The room needs to clean by you.
-D) The room needed to be cleaned by you.
-Answer: A) The room needs to be cleaned by you.
-Explanation: The singular passive subject requires needs to be + cleaned.
-
-Q258. Change into Passive Voice: He can have completed the work.
-A) The work can have completed by him.
-B) The work can have been completed by him.
-C) The work can be completed by him.
-D) The work could have completed by him.
-Answer: B) The work can have been completed by him.
-Explanation: A perfect modal passive uses modal + have been + V3.
-
-Q259. Change into Passive Voice: She could have solved the problem.
-A) The problem could have solved by her.
-B) The problem could be solved by her.
-C) The problem can have been solved by her.
-D) The problem could have been solved by her.
-Answer: D) The problem could have been solved by her.
-Explanation: The correct perfect modal passive structure is could have been + solved.
-
-Q260. Change into Passive Voice: They might have lost the documents.
-A) The documents might have lost by them.
-B) The documents might be lost by them.
-C) The documents might have been lost by them.
-D) The documents may have lost by them.
-Answer: C) The documents might have been lost by them.
-Explanation: Might have + V3 changes to might have been + V3.
-
-Q261. Change into Passive Voice: He must have finished the work.
-A) The work must have been finished by him.
-B) The work must have finished by him.
-C) The work must be finished by him.
-D) The work should have been finished by him.
-Answer: A) The work must have been finished by him.
-Explanation: Must have been + finished preserves the perfect modal construction.
-
-Q262. Change into Passive Voice: You should have informed the teacher.
-A) The teacher should have informed by you.
-B) The teacher should have been informed by you.
-C) The teacher should be informed by you.
-D) The teacher must have been informed by you.
-Answer: B) The teacher should have been informed by you.
-Explanation: Should have + V3 changes to should have been + V3.
-
-Q263. Change into Passive Voice: She may have written the letter.
-A) The letter may have written by her.
-B) The letter may be written by her.
-C) The letter might have written by her.
-D) The letter may have been written by her.
-Answer: D) The letter may have been written by her.
-Explanation: The perfect modal passive structure is may have been + written.
-
-Q264. Change into Active Voice: This problem can be solved by Ravi.
-A) Ravi could solve this problem.
-B) Ravi solves this problem.
-C) Ravi can solve this problem.
-D) Ravi can solved this problem.
-Answer: C) Ravi can solve this problem.
-Explanation: Can be + V3 changes to can + V1 in Active Voice.
-
-Q265. Change into Active Voice: The rules must be followed by everyone.
-A) Everyone must follow the rules.
-B) Everyone should follow the rules.
-C) Everyone must followed the rules.
-D) Everyone follows the rules.
-Answer: A) Everyone must follow the rules.
-Explanation: Must be + followed changes to must + follow.
-
-Q266. Change into Active Voice: The poor should be helped by us.
-A) We must help the poor.
-B) We should help the poor.
-C) We should helped the poor.
-D) We help the poor.
-Answer: B) We should help the poor.
-Explanation: The agent "us" becomes the subject "we", followed by should + V1.
-
-Q267. Change into Active Voice: The match might be won by our team.
-A) Our team may win the match.
-B) Our team might won the match.
-C) Our team wins the match.
-D) Our team might win the match.
-Answer: D) Our team might win the match.
-Explanation: Might be + won changes to might + win.
-
-Q268. Change into Active Voice: The letter could have been written by Sita.
-A) Sita could write the letter.
-B) Sita could have wrote the letter.
-C) Sita could have written the letter.
-D) Sita can have written the letter.
-Answer: C) Sita could have written the letter.
-Explanation: Perfect modal passive changes to modal + have + V3 in Active Voice.
-
-Q269. Which is the correct passive structure of a simple modal verb?
-A) Subject + modal + be + V3
-B) Subject + modal + V2
-C) Subject + modal + being + V1
-D) Subject + modal + been + V1
-Answer: A) Subject + modal + be + V3
-Explanation: A simple modal passive requires be followed by the past participle.
-
-Q270. Which is the correct passive structure of a perfect modal verb?
-A) Subject + modal + have + V3
-B) Subject + modal + have been + V3
-C) Subject + modal + has been + V3
-D) Subject + modal + had been + V3
-Answer: B) Subject + modal + have been + V3
-Explanation: Perfect modal passive constructions require modal + have been + past participle.
-
-Q271. Change into Passive Voice: Does he write a letter?
-A) Was a letter written by him?
-B) Has a letter been written by him?
-C) Is a letter being written by him?
-D) Is a letter written by him?
-Answer: D) Is a letter written by him?
-Explanation: Simple Present interrogative passive uses Is/Am/Are + subject + V3?
-
-Q272. Change into Passive Voice: Does she sing songs?
-A) Were songs sung by her?
-B) Have songs been sung by her?
-C) Are songs sung by her?
-D) Are songs being sung by her?
-Answer: C) Are songs sung by her?
-Explanation: The plural passive subject "songs" requires "are".
-
-Q273. Change into Passive Voice: Do they play cricket?
-A) Is cricket played by them?
-B) Was cricket played by them?
-C) Has cricket been played by them?
-D) Is cricket being played by them?
-Answer: A) Is cricket played by them?
-Explanation: The singular passive subject "cricket" requires Is + subject + V3?
-
-Q274. Change into Passive Voice: Do you know him?
-A) Is he known by you?
-B) Is he known to you?
-C) Was he known to you?
-D) Has he been known to you?
-Answer: B) Is he known to you?
-Explanation: In this sense, the conventional passive expression of "know" is "known to".
-
-Q275. Change into Passive Voice: Does the teacher teach English?
-A) Was English taught by the teacher?
-B) Has English been taught by the teacher?
-C) Is English being taught by the teacher?
-D) Is English taught by the teacher?
-Answer: D) Is English taught by the teacher?
-Explanation: Simple Present interrogative passive uses Is + subject + V3?
-
-Q276. Change into Passive Voice: Do the students respect their teachers?
-A) Were their teachers respected by the students?
-B) Have their teachers been respected by the students?
-C) Are their teachers respected by the students?
-D) Are their teachers being respected by the students?
-Answer: C) Are their teachers respected by the students?
-Explanation: The plural passive subject requires Are + subject + respected?
-
-Q277. Change into Passive Voice: Is she writing a letter?
-A) Is a letter being written by her?
-B) Is a letter written by her?
-C) Was a letter being written by her?
-D) Has a letter been written by her?
-Answer: A) Is a letter being written by her?
-Explanation: Present Continuous interrogative passive uses Is/Am/Are + subject + being + V3?
-
-Q278. Change into Passive Voice: Are they building a house?
-A) Is a house built by them?
-B) Is a house being built by them?
-C) Was a house being built by them?
-D) Has a house been built by them?
-Answer: B) Is a house being built by them?
-Explanation: The singular passive subject "a house" requires "is being".
-
-Q279. Change into Passive Voice: Is he reading the newspaper?
-A) Is the newspaper read by him?
-B) Was the newspaper being read by him?
-C) Has the newspaper been read by him?
-D) Is the newspaper being read by him?
-Answer: D) Is the newspaper being read by him?
-Explanation: The Present Continuous interrogative passive structure is Is + subject + being + V3?
-
-Q280. Change into Passive Voice: Are the workers repairing the roads?
-A) Were the roads being repaired by the workers?
-B) Are the roads repaired by the workers?
-C) Are the roads being repaired by the workers?
-D) Have the roads been repaired by the workers?
-Answer: C) Are the roads being repaired by the workers?
-Explanation: The plural passive subject takes Are + subject + being + repaired?
-
-Q281. Change into Passive Voice: Am I disturbing you?
-A) Are you being disturbed by me?
-B) Are you disturbed by me?
-C) Were you being disturbed by me?
-D) Have you been disturbed by me?
-Answer: A) Are you being disturbed by me?
-Explanation: The object "you" becomes the passive subject and requires "are being".
-
-Q282. Change into Passive Voice: Is the gardener watering the plants?
-A) Are the plants watered by the gardener?
-B) Are the plants being watered by the gardener?
-C) Were the plants being watered by the gardener?
-D) Have the plants been watered by the gardener?
-Answer: B) Are the plants being watered by the gardener?
-Explanation: The plural passive subject "the plants" requires "are being".
-
-Q283. Change into Passive Voice: Has he completed the work?
-A) Is the work completed by him?
-B) Was the work completed by him?
-C) Had the work been completed by him?
-D) Has the work been completed by him?
-Answer: D) Has the work been completed by him?
-Explanation: Present Perfect interrogative passive uses Has/Have + subject + been + V3?
-
-Q284. Change into Passive Voice: Have they finished the project?
-A) Is the project finished by them?
-B) Was the project finished by them?
-C) Has the project been finished by them?
-D) Had the project been finished by them?
-Answer: C) Has the project been finished by them?
-Explanation: The singular passive subject "the project" requires "has been".
-
-Q285. Change into Passive Voice: Has she washed the clothes?
-A) Have the clothes been washed by her?
-B) Has the clothes been washed by her?
-C) Were the clothes washed by her?
-D) Are the clothes being washed by her?
-Answer: A) Have the clothes been washed by her?
-Explanation: The plural passive subject "the clothes" requires "have been".
-
-Q286. Change into Passive Voice: Have you read the book?
-A) Is the book read by you?
-B) Has the book been read by you?
-C) Was the book read by you?
-D) Had the book been read by you?
-Answer: B) Has the book been read by you?
-Explanation: The singular passive subject requires Has + subject + been + V3?
-
-Q287. Change into Passive Voice: Has the police officer arrested the thief?
-A) Was the thief arrested by the police officer?
-B) Is the thief arrested by the police officer?
-C) Had the thief been arrested by the police officer?
-D) Has the thief been arrested by the police officer?
-Answer: D) Has the thief been arrested by the police officer?
-Explanation: Present Perfect interrogative passive requires has been + arrested.
-
-Q288. Change into Passive Voice: Have the students submitted their assignments?
-A) Were their assignments submitted by the students?
-B) Are their assignments submitted by the students?
-C) Have their assignments been submitted by the students?
-D) Had their assignments been submitted by the students?
-Answer: C) Have their assignments been submitted by the students?
-Explanation: The plural passive subject requires Have + subject + been + V3?
-
-Q289. Change into Passive Voice: Did he write a letter?
-A) Was a letter written by him?
-B) Is a letter written by him?
-C) Has a letter been written by him?
-D) Had a letter been written by him?
-Answer: A) Was a letter written by him?
-Explanation: Simple Past interrogative passive uses Was/Were + subject + V3?
-
-Q290. Change into Passive Voice: Did she buy a new dress?
-A) Is a new dress bought by her?
-B) Was a new dress bought by her?
-C) Has a new dress been bought by her?
-D) Had a new dress been bought by her?
-Answer: B) Was a new dress bought by her?
-Explanation: The singular passive subject requires "was", and the V3 of "buy" is "bought".
-
-Q291. Change into Passive Voice: Did they win the match?
-A) Is the match won by them?
-B) Has the match been won by them?
-C) Had the match been won by them?
-D) Was the match won by them?
-Answer: D) Was the match won by them?
-Explanation: The auxiliary "did" changes to "was" with the singular passive subject.
-
-Q292. Change into Passive Voice: Did the teacher punish the boys?
-A) Are the boys punished by the teacher?
-B) Have the boys been punished by the teacher?
-C) Were the boys punished by the teacher?
-D) Had the boys been punished by the teacher?
-Answer: C) Were the boys punished by the teacher?
-Explanation: The plural passive subject requires Were + subject + V3?
-
-Q293. Change into Passive Voice: Did you complete the homework?
-A) Was the homework completed by you?
-B) Is the homework completed by you?
-C) Has the homework been completed by you?
-D) Had the homework been completed by you?
-Answer: A) Was the homework completed by you?
-Explanation: Simple Past interrogative passive requires Was + subject + completed?
-
-Q294. Change into Passive Voice: Did the children break the windows?
-A) Are the windows broken by the children?
-B) Were the windows broken by the children?
-C) Have the windows been broken by the children?
-D) Had the windows been broken by the children?
-Answer: B) Were the windows broken by the children?
-Explanation: The plural passive subject "the windows" takes "were".
-
-Q295. Change into Passive Voice: Was he writing a letter?
-A) Was a letter written by him?
-B) Is a letter being written by him?
-C) Had a letter been written by him?
-D) Was a letter being written by him?
-Answer: D) Was a letter being written by him?
-Explanation: Past Continuous interrogative passive uses Was/Were + subject + being + V3?
-
-Q296. Change into Passive Voice: Were they playing football?
-A) Was football played by them?
-B) Is football being played by them?
-C) Was football being played by them?
-D) Had football been played by them?
-Answer: C) Was football being played by them?
-Explanation: The singular passive subject "football" requires "was being".
-
-Q297. Change into Passive Voice: Was she washing the clothes?
-A) Were the clothes being washed by her?
-B) Were the clothes washed by her?
-C) Are the clothes being washed by her?
-D) Had the clothes been washed by her?
-Answer: A) Were the clothes being washed by her?
-Explanation: The plural passive subject requires Were + subject + being + V3?
-
-Q298. Change into Passive Voice: Were the workers constructing the bridge?
-A) Was the bridge constructed by the workers?
-B) Was the bridge being constructed by the workers?
-C) Is the bridge being constructed by the workers?
-D) Had the bridge been constructed by the workers?
-Answer: B) Was the bridge being constructed by the workers?
-Explanation: Past Continuous interrogative passive uses was being + constructed.
-
-Q299. Change into Passive Voice: Had he finished the work?
-A) Was the work finished by him?
-B) Has the work been finished by him?
-C) Was the work being finished by him?
-D) Had the work been finished by him?
-Answer: D) Had the work been finished by him?
-Explanation: Past Perfect interrogative passive uses Had + subject + been + V3?
-
-Q300. Change into Passive Voice: Had they completed the project?
-A) Was the project completed by them?
-B) Has the project been completed by them?
-C) Had the project been completed by them?
-D) Was the project being completed by them?
-Answer: C) Had the project been completed by them?
-Explanation: Had + subject + been + completed preserves the Past Perfect interrogative structure.
-
-Q301. Change into Passive Voice: Had she prepared dinner?
-A) Had dinner been prepared by her?
-B) Has dinner been prepared by her?
-C) Was dinner prepared by her?
-D) Was dinner being prepared by her?
-Answer: A) Had dinner been prepared by her?
-Explanation: Past Perfect interrogative passive uses Had + subject + been + V3?
-
-Q302. Change into Passive Voice: Had the teacher checked the notebooks?
-A) Were the notebooks checked by the teacher?
-B) Have the notebooks been checked by the teacher?
-C) Had the notebooks been checked by the teacher?
-D) Were the notebooks being checked by the teacher?
-Answer: C) Had the notebooks been checked by the teacher?
-Explanation: Had + subject + been + checked preserves the Past Perfect Tense.
-
-Q303. Change into Passive Voice: Will he write a letter?
-A) Is a letter written by him?
-B) Will a letter be written by him?
-C) Will a letter have been written by him?
-D) Was a letter written by him?
-Answer: B) Will a letter be written by him?
-Explanation: Simple Future interrogative passive uses Will + subject + be + V3?
-
-Q304. Change into Passive Voice: Will they organise the meeting?
-A) Is the meeting organised by them?
-B) Has the meeting been organised by them?
-C) Will the meeting have been organised by them?
-D) Will the meeting be organised by them?
-Answer: D) Will the meeting be organised by them?
-Explanation: The auxiliary "will" comes before the passive subject.
-
-Q305. Change into Passive Voice: Will she complete the assignment?
-A) Will the assignment be completed by her?
-B) Will the assignment have been completed by her?
-C) Is the assignment completed by her?
-D) Has the assignment been completed by her?
-Answer: A) Will the assignment be completed by her?
-Explanation: Will + subject + be + completed is the correct interrogative passive structure.
-
-Q306. Change into Passive Voice: Can you solve this problem?
-A) Could this problem be solved by you?
-B) Can this problem be solved by you?
-C) Can this problem solved by you?
-D) Is this problem solved by you?
-Answer: B) Can this problem be solved by you?
-Explanation: Modal interrogative passive uses Modal + subject + be + V3?
-
-Q307. Change into Passive Voice: Should we help the poor?
-A) Must the poor be helped by us?
-B) Should the poor helped by us?
-C) Should the poor be helped by us?
-D) Are the poor helped by us?
-Answer: C) Should the poor be helped by us?
-Explanation: The modal "should" remains unchanged and precedes the passive subject.
-
-Q308. Change into Passive Voice: Must he pay the bill?
-A) Should the bill be paid by him?
-B) Must the bill paid by him?
-C) Is the bill paid by him?
-D) Must the bill be paid by him?
-Answer: D) Must the bill be paid by him?
-Explanation: The correct structure is Must + subject + be + V3?
-
-Q309. Change into Passive Voice: Who wrote this poem?
-A) By whom was this poem written?
-B) By whom is this poem written?
-C) By whom has this poem been written?
-D) By whom had this poem been written?
-Answer: A) By whom was this poem written?
-Explanation: The interrogative subject "who" changes to "by whom" in the conventional passive transformation.
-
-Q310. Change into Passive Voice: Who teaches you English?
-A) By whom were you taught English?
-B) By whom are you taught English?
-C) By whom have you been taught English?
-D) By whom are you being taught English?
-Answer: B) By whom are you taught English?
-Explanation: Simple Present interrogative passive requires are + taught with the subject "you".
-
-Q311. Change into Passive Voice: Who broke the window?
-A) By whom is the window broken?
-B) By whom has the window been broken?
-C) By whom was the window broken?
-D) By whom had the window been broken?
-Answer: C) By whom was the window broken?
-Explanation: The Simple Past Tense requires was + broken in Passive Voice.
-
-Q312. Change into Passive Voice: Who will distribute the prizes?
-A) By whom are the prizes distributed?
-B) By whom were the prizes distributed?
-C) By whom have the prizes been distributed?
-D) By whom will the prizes be distributed?
-Answer: D) By whom will the prizes be distributed?
-Explanation: Simple Future interrogative passive uses will + subject + be + V3.
-
-Q313. Change into Passive Voice: Why did he punish the boy?
-A) Why was the boy punished by him?
-B) Why is the boy punished by him?
-C) Why has the boy been punished by him?
-D) Why had the boy been punished by him?
-Answer: A) Why was the boy punished by him?
-Explanation: The question word "why" remains unchanged, followed by the passive interrogative structure.
-
-Q314. Change into Passive Voice: When will they announce the results?
-A) When are the results announced by them?
-B) When will the results be announced by them?
-C) When were the results announced by them?
-D) When have the results been announced by them?
-Answer: B) When will the results be announced by them?
-Explanation: The structure is When + will + subject + be + V3?
-
-Q315. Change into Passive Voice: Where did you find the book?
-A) Where is the book found by you?
-B) Where has the book been found by you?
-C) Where was the book found by you?
-D) Where had the book been found by you?
-Answer: C) Where was the book found by you?
-Explanation: Simple Past interrogative passive uses was + subject + V3 after the question word.
-
-Q316. Change into Passive Voice: How did she solve the problem?
-A) How is the problem solved by her?
-B) How has the problem been solved by her?
-C) How had the problem been solved by her?
-D) How was the problem solved by her?
-Answer: D) How was the problem solved by her?
-Explanation: The question word "how" remains unchanged, and "did" is replaced by "was".
-
-Q317. Change into Passive Voice: What did he buy?
-A) What was bought by him?
-B) What is bought by him?
-C) What has been bought by him?
-D) What had been bought by him?
-Answer: A) What was bought by him?
-Explanation: The interrogative object "what" becomes the passive subject.
-
-Q318. Change into Passive Voice: Whom did you invite?
-A) Who is invited by you?
-B) Who was invited by you?
-C) Who has been invited by you?
-D) Who had been invited by you?
-Answer: B) Who was invited by you?
-Explanation: The object pronoun "whom" changes to the subject pronoun "who".
-
-Q319. Change into Active Voice: Was the letter written by Ravi?
-A) Does Ravi write the letter?
-B) Has Ravi written the letter?
-C) Did Ravi write the letter?
-D) Had Ravi written the letter?
-Answer: C) Did Ravi write the letter?
-Explanation: Simple Past active interrogative uses Did + subject + V1?
-
-Q320. Change into Active Voice: Has the work been completed by Sita?
-A) Did Sita complete the work?
-B) Does Sita complete the work?
-C) Had Sita completed the work?
-D) Has Sita completed the work?
-Answer: D) Has Sita completed the work?
-Explanation: Present Perfect active interrogative uses Has/Have + subject + V3?
-
-Q321. Change into Passive Voice: Open the door.
-A) Let the door be opened.
-B) Let the door opened.
-C) The door is opened.
-D) Let the door be opening.
-Answer: A) Let the door be opened.
-Explanation: Imperative Passive Voice commonly uses Let + object + be + V3.
-
-Q322. Change into Passive Voice: Close the window.
-A) Let the window closed.
-B) Let the window be closed.
-C) The window was closed.
-D) Let the window be closing.
-Answer: B) Let the window be closed.
-Explanation: An imperative command changes to Let + object + be + past participle.
-
-Q323. Change into Passive Voice: Write a letter.
-A) Let a letter written.
-B) A letter is written.
-C) Let a letter be written.
-D) Let a letter be writing.
-Answer: C) Let a letter be written.
-Explanation: The past participle of "write" is "written".
-
-Q324. Change into Passive Voice: Clean the room.
-A) Let the room cleaned.
-B) The room is cleaned.
-C) Let the room be cleaning.
-D) Let the room be cleaned.
-Answer: D) Let the room be cleaned.
-Explanation: The correct imperative passive structure is Let + object + be + cleaned.
-
-Q325. Change into Passive Voice: Bring a glass of water.
-A) Let a glass of water be brought.
-B) Let a glass of water brought.
-C) Let a glass of water be bringing.
-D) A glass of water was brought.
-Answer: A) Let a glass of water be brought.
-Explanation: The past participle of "bring" is "brought".
-
-Q326. Change into Passive Voice: Read this book.
-A) Let this book read.
-B) Let this book be read.
-C) Let this book be reading.
-D) This book is read.
-Answer: B) Let this book be read.
-Explanation: Imperative Passive Voice requires Let + object + be + V3.
-
-Q327. Change into Passive Voice: Complete your homework.
-A) Let your homework completed.
-B) Your homework is completed.
-C) Let your homework be completed.
-D) Let your homework be completing.
-Answer: C) Let your homework be completed.
-Explanation: The imperative command is preserved using "let" and "be".
-
-Q328. Change into Passive Voice: Follow the instructions.
-A) Let the instructions followed.
-B) The instructions are followed.
-C) Let the instructions be following.
-D) Let the instructions be followed.
-Answer: D) Let the instructions be followed.
-Explanation: The correct imperative passive form is Let + object + be + followed.
-
-Q329. Change into Passive Voice: Water the plants.
-A) Let the plants be watered.
-B) Let the plants watered.
-C) The plants are watered.
-D) Let the plants be watering.
-Answer: A) Let the plants be watered.
-Explanation: The active object "the plants" follows "let" in the passive construction.
-
-Q330. Change into Passive Voice: Switch off the lights.
-A) Let the lights switched off.
-B) Let the lights be switched off.
-C) Let the lights be switching off.
-D) The lights are switched off.
-Answer: B) Let the lights be switched off.
-Explanation: The phrasal verb "switch off" retains its particle in Passive Voice.
-
-Q331. Change into Passive Voice: Wash the clothes.
-A) Let the clothes washed.
-B) The clothes are washed.
-C) Let the clothes be washed.
-D) Let the clothes be washing.
-Answer: C) Let the clothes be washed.
-Explanation: Imperative Passive Voice uses Let + object + be + washed.
-
-Q332. Change into Passive Voice: Repair the bicycle.
-A) Let the bicycle repaired.
-B) The bicycle is repaired.
-C) Let the bicycle be repairing.
-D) Let the bicycle be repaired.
-Answer: D) Let the bicycle be repaired.
-Explanation: The base verb "repair" changes to its past participle "repaired".
-
-Q333. Change into Passive Voice: Plant more trees.
-A) Let more trees be planted.
-B) Let more trees planted.
-C) More trees are planted.
-D) Let more trees be planting.
-Answer: A) Let more trees be planted.
-Explanation: The imperative passive construction uses be + planted after the object.
-
-Q334. Change into Passive Voice: Answer the question.
-A) Let the question answered.
-B) Let the question be answered.
-C) Let the question be answering.
-D) The question is answered.
-Answer: B) Let the question be answered.
-Explanation: The command changes to Let + object + be + V3.
-
-Q335. Change into Passive Voice: Finish the work immediately.
-A) Let the work finished immediately.
-B) The work is finished immediately.
-C) Let the work be finished immediately.
-D) Let the work be finishing immediately.
-Answer: C) Let the work be finished immediately.
-Explanation: The adverb "immediately" is retained during voice transformation.
-
-Q336. Change into Passive Voice: Lock the gate.
-A) Let the gate locked.
-B) The gate is locked.
-C) Let the gate be locking.
-D) Let the gate be locked.
-Answer: D) Let the gate be locked.
-Explanation: Let + object + be + locked is the correct imperative passive structure.
-
-Q337. Change into Passive Voice: Send the parcel.
-A) Let the parcel be sent.
-B) Let the parcel sent.
-C) Let the parcel be sending.
-D) The parcel was sent.
-Answer: A) Let the parcel be sent.
-Explanation: The past participle of "send" is "sent".
-
-Q338. Change into Passive Voice: Keep your promises.
-A) Let your promises kept.
-B) Let your promises be kept.
-C) Let your promises be keeping.
-D) Your promises were kept.
-Answer: B) Let your promises be kept.
-Explanation: The past participle of "keep" is "kept".
-
-Q339. Change into Passive Voice: Protect the environment.
-A) Let the environment protected.
-B) The environment is protected.
-C) Let the environment be protected.
-D) Let the environment be protecting.
-Answer: C) Let the environment be protected.
-Explanation: The imperative command is transformed using Let + object + be + V3.
-
-Q340. Change into Passive Voice: Save water.
-A) Let water saved.
-B) Water is saved.
-C) Let water be saving.
-D) Let water be saved.
-Answer: D) Let water be saved.
-Explanation: The object "water" follows "let", followed by be + saved.
-
-Q341. Change into Passive Voice: Do not open the box.
-A) Let the box not be opened.
-B) Let the box not opened.
-C) The box is not opened.
-D) Let the box not be opening.
-Answer: A) Let the box not be opened.
-Explanation: Negative imperative passive uses Let + object + not + be + V3.
-
-Q342. Change into Passive Voice: Do not waste time.
-A) Let time not wasted.
-B) Let time not be wasted.
-C) Time is not wasted.
-D) Let time not be wasting.
-Answer: B) Let time not be wasted.
-Explanation: The negative word "not" is placed before "be".
-
-Q343. Change into Passive Voice: Do not touch the painting.
-A) Let the painting not touched.
-B) The painting is not touched.
-C) Let the painting not be touched.
-D) Let the painting not be touching.
-Answer: C) Let the painting not be touched.
-Explanation: A negative imperative uses Let + object + not be + past participle.
-
-Q344. Change into Passive Voice: Do not break the rules.
-A) Let the rules not broken.
-B) The rules are not broken.
-C) Let the rules not be breaking.
-D) Let the rules not be broken.
-Answer: D) Let the rules not be broken.
-Explanation: The past participle of "break" is "broken".
-
-Q345. Change into Passive Voice: Do not pluck the flowers.
-A) Let the flowers not be plucked.
-B) Let the flowers not plucked.
-C) The flowers are not plucked.
-D) Let the flowers not be plucking.
-Answer: A) Let the flowers not be plucked.
-Explanation: The negative command is preserved using "not be plucked".
-
-Q346. Change into Passive Voice: Do not disturb the patient.
-A) Let the patient not disturbed.
-B) Let the patient not be disturbed.
-C) The patient is not disturbed.
-D) Let the patient not be disturbing.
-Answer: B) Let the patient not be disturbed.
-Explanation: Negative imperative passive requires not be + V3.
-
-Q347. Change into Passive Voice: Do not cut the trees.
-A) Let the trees not cut.
-B) The trees are not cut.
-C) Let the trees not be cut.
-D) Let the trees not be cutting.
-Answer: C) Let the trees not be cut.
-Explanation: The past participle of "cut" is "cut".
-
-Q348. Change into Passive Voice: Do not spoil the books.
-A) Let the books not spoiled.
-B) The books are not spoiled.
-C) Let the books not be spoiling.
-D) Let the books not be spoiled.
-Answer: D) Let the books not be spoiled.
-Explanation: The correct negative imperative passive structure is Let + object + not be + V3.
-
-Q349. Change into Passive Voice: Do not forget the instructions.
-A) Let the instructions not be forgotten.
-B) Let the instructions not forgotten.
-C) The instructions are not forgotten.
-D) Let the instructions not be forgetting.
-Answer: A) Let the instructions not be forgotten.
-Explanation: The past participle of "forget" is "forgotten".
-
-Q350. Change into Passive Voice: Do not damage public property.
-A) Let public property not damaged.
-B) Let public property not be damaged.
-C) Public property is not damaged.
-D) Let public property not be damaging.
-Answer: B) Let public property not be damaged.
-Explanation: The negative command changes to Let + object + not be + damaged.
-
-Q351. Change into Passive Voice: Please help me.
-A) I am requested to help you.
-B) You are ordered to help me.
-C) You are requested to help me.
-D) You were requested to help me.
-Answer: C) You are requested to help me.
-Explanation: A polite imperative request is conventionally transformed using "You are requested to".
-
-Q352. Change into Passive Voice: Please open the window.
-A) You are ordered to open the window.
-B) You were requested to open the window.
-C) You are advised to open the window.
-D) You are requested to open the window.
-Answer: D) You are requested to open the window.
-Explanation: The expression "please" indicates a polite request.
-
-Q353. Change into Passive Voice: Kindly lend me your pen.
-A) You are requested to lend me your pen.
-B) You are ordered to lend me your pen.
-C) You were requested to lend me your pen.
-D) You are requested to borrow my pen.
-Answer: A) You are requested to lend me your pen.
-Explanation: "Kindly" indicates a request and is conventionally transformed using "You are requested to".
-
-Q354. Change into Passive Voice: Please wait outside.
-A) You are ordered to wait outside.
-B) You are requested to wait outside.
-C) You were requested to wait outside.
-D) You are forbidden to wait outside.
-Answer: B) You are requested to wait outside.
-Explanation: The polite request is expressed through the passive reporting construction "You are requested to".
-
-Q355. Change into Passive Voice: Kindly submit your application.
-A) You are ordered to submit your application.
-B) You were requested to submit your application.
-C) You are requested to submit your application.
-D) You are forbidden to submit your application.
-Answer: C) You are requested to submit your application.
-Explanation: The word "kindly" expresses a polite request.
-
-Q356. Change into Passive Voice: Please forgive me.
-A) You are ordered to forgive me.
-B) You were requested to forgive me.
-C) I am requested to forgive you.
-D) You are requested to forgive me.
-Answer: D) You are requested to forgive me.
-Explanation: A polite request is conventionally transformed using "You are requested to".
-
-Q357. Change into Passive Voice: Kindly give me some water.
-A) You are requested to give me some water.
-B) You are ordered to give me some water.
-C) You were requested to give me some water.
-D) I am requested to give you some water.
-Answer: A) You are requested to give me some water.
-Explanation: The expression "kindly" indicates a polite request.
-
-Q358. Change into Passive Voice: Please maintain silence.
-A) You are forbidden to maintain silence.
-B) You are requested to maintain silence.
-C) You were requested to maintain silence.
-D) You are requested to break the silence.
-Answer: B) You are requested to maintain silence.
-Explanation: A polite imperative can be expressed through "You are requested to".
-
-Q359. Change into Passive Voice: Kindly attend the meeting.
-A) You are ordered to attend the meeting.
-B) You were requested to attend the meeting.
-C) You are requested to attend the meeting.
-D) You are forbidden to attend the meeting.
-Answer: C) You are requested to attend the meeting.
-Explanation: The request is preserved using the passive reporting verb "requested".
-
-Q360. Change into Passive Voice: Please do not make noise.
-A) You are requested to make noise.
-B) You were requested not to make noise.
-C) You are ordered to make noise.
-D) You are requested not to make noise.
-Answer: D) You are requested not to make noise.
-Explanation: A negative polite request uses "You are requested not to" followed by the base verb.
-
-Q361. Change into Active Voice: Let the door be opened.
-A) Open the door.
-B) The door is open.
-C) The door was opened.
-D) You opened the door.
-Answer: A) Open the door.
-Explanation: Let + object + be + V3 changes to an imperative beginning with the base verb.
-
-Q362. Change into Active Voice: Let the room be cleaned.
-A) The room is cleaned.
-B) Clean the room.
-C) The room was cleaned.
-D) You cleaned the room.
-Answer: B) Clean the room.
-Explanation: The passive imperative changes to a direct command using V1.
-
-Q363. Change into Active Voice: Let the letter be written.
-A) The letter is written.
-B) You wrote the letter.
-C) Write the letter.
-D) The letter was written.
-Answer: C) Write the letter.
-Explanation: The past participle "written" changes to the base form "write".
-
-Q364. Change into Active Voice: Let the plants be watered.
-A) The plants are watered.
-B) You watered the plants.
-C) The plants were watered.
-D) Water the plants.
-Answer: D) Water the plants.
-Explanation: The passive imperative changes to the direct command "Water the plants".
-
-Q365. Change into Active Voice: Let the work be completed.
-A) Complete the work.
-B) The work is completed.
-C) You completed the work.
-D) The work was completed.
-Answer: A) Complete the work.
-Explanation: The active imperative begins with the base form of the verb.
-
-Q366. Change into Active Voice: Let the window not be broken.
-A) The window is not broken.
-B) Do not break the window.
-C) You did not break the window.
-D) The window was not broken.
-Answer: B) Do not break the window.
-Explanation: A negative passive imperative changes to Do not + V1 + object.
-
-Q367. Change into Active Voice: Let time not be wasted.
-A) Time is not wasted.
-B) You did not waste time.
-C) Do not waste time.
-D) Time was not wasted.
-Answer: C) Do not waste time.
-Explanation: The negative command is expressed using "Do not" followed by the base verb.
-
-Q368. Change into Active Voice: Let the flowers not be plucked.
-A) The flowers are not plucked.
-B) You did not pluck the flowers.
-C) The flowers were not plucked.
-D) Do not pluck the flowers.
-Answer: D) Do not pluck the flowers.
-Explanation: Negative imperative Active Voice uses Do not + pluck + object.
-
-Q369. Which is the conventional passive structure of an affirmative imperative sentence?
-A) Let + object + be + V3
-B) Let + object + V1
-C) Let + object + being + V2
-D) Let + object + been + V1
-Answer: A) Let + object + be + V3
-Explanation: Affirmative imperative passive constructions commonly use "let" followed by the object, "be", and the past participle.
-
-Q370. Which is the conventional passive structure of a negative imperative sentence?
-A) Let + object + not + V1
-B) Let + object + not + be + V3
-C) Let + object + not + been + V2
-D) Let + object + not + being + V1
-Answer: B) Let + object + not + be + V3
-Explanation: Negative imperative passive constructions commonly place "not" before "be".
-
-Q371. Change into Passive Voice: He does not write letters.
-A) Letters were not written by him.
-B) Letters have not been written by him.
-C) Letters are not written by him.
-D) Letters are not being written by him.
-Answer: C) Letters are not written by him.
-Explanation: Simple Present negative passive uses is/am/are + not + V3.
-
-Q372. Change into Passive Voice: She does not sing songs.
-A) Songs were not sung by her.
-B) Songs have not been sung by her.
-C) Songs are not being sung by her.
-D) Songs are not sung by her.
-Answer: D) Songs are not sung by her.
-Explanation: The plural passive subject "songs" requires are not + sung.
-
-Q373. Change into Passive Voice: They do not play football.
-A) Football is not played by them.
-B) Football was not played by them.
-C) Football has not been played by them.
-D) Football is not being played by them.
-Answer: A) Football is not played by them.
-Explanation: The singular passive subject "football" requires is not + V3.
-
-Q374. Change into Passive Voice: I do not like coffee.
-A) Coffee was not liked by me.
-B) Coffee is not liked by me.
-C) Coffee has not been liked by me.
-D) Coffee is not being liked by me.
-Answer: B) Coffee is not liked by me.
-Explanation: Simple Present negative passive requires is not + liked.
-
-Q375. Change into Passive Voice: The teacher does not punish the students.
-A) The students were not punished by the teacher.
-B) The students have not been punished by the teacher.
-C) The students are not punished by the teacher.
-D) The students are not being punished by the teacher.
-Answer: C) The students are not punished by the teacher.
-Explanation: The plural passive subject takes are not + punished.
-
-Q376. Change into Passive Voice: We do not waste water.
-A) Water was not wasted by us.
-B) Water has not been wasted by us.
-C) Water is not being wasted by us.
-D) Water is not wasted by us.
-Answer: D) Water is not wasted by us.
-Explanation: The Simple Present negative passive structure is is not + wasted.
-
-Q377. Change into Passive Voice: She is not preparing dinner.
-A) Dinner is not being prepared by her.
-B) Dinner is not prepared by her.
-C) Dinner was not being prepared by her.
-D) Dinner has not been prepared by her.
-Answer: A) Dinner is not being prepared by her.
-Explanation: Present Continuous negative passive uses is/am/are + not + being + V3.
-
-Q378. Change into Passive Voice: They are not building a house.
-A) A house is not built by them.
-B) A house is not being built by them.
-C) A house was not being built by them.
-D) A house has not been built by them.
-Answer: B) A house is not being built by them.
-Explanation: The singular passive subject requires is not being + built.
-
-Q379. Change into Passive Voice: He is not reading the book.
-A) The book is not read by him.
-B) The book was not being read by him.
-C) The book is not being read by him.
-D) The book has not been read by him.
-Answer: C) The book is not being read by him.
-Explanation: The word "being" preserves the Present Continuous Tense.
-
-Q380. Change into Passive Voice: The workers are not repairing the roads.
-A) The roads are not repaired by the workers.
-B) The roads were not being repaired by the workers.
-C) The roads have not been repaired by the workers.
-D) The roads are not being repaired by the workers.
-Answer: D) The roads are not being repaired by the workers.
-Explanation: The plural passive subject requires are not being + repaired.
-
-Q381. Change into Passive Voice: He has not completed the work.
-A) The work has not been completed by him.
-B) The work is not completed by him.
-C) The work was not completed by him.
-D) The work had not been completed by him.
-Answer: A) The work has not been completed by him.
-Explanation: Present Perfect negative passive uses has/have + not + been + V3.
-
-Q382. Change into Passive Voice: They have not submitted the assignments.
-A) The assignments are not submitted by them.
-B) The assignments have not been submitted by them.
-C) The assignments were not submitted by them.
-D) The assignments had not been submitted by them.
-Answer: B) The assignments have not been submitted by them.
-Explanation: The plural passive subject requires have not been + submitted.
-
-Q383. Change into Passive Voice: She has not washed the clothes.
-A) The clothes are not washed by her.
-B) The clothes were not washed by her.
-C) The clothes have not been washed by her.
-D) The clothes had not been washed by her.
-Answer: C) The clothes have not been washed by her.
-Explanation: "Has" changes to "have" because the new subject is plural.
-
-Q384. Change into Passive Voice: I have not received the letter.
-A) The letter is not received by me.
-B) The letter was not received by me.
-C) The letter had not been received by me.
-D) The letter has not been received by me.
-Answer: D) The letter has not been received by me.
-Explanation: The singular passive subject requires has not been + received.
-
-Q385. Change into Passive Voice: He did not write the letter.
-A) The letter was not written by him.
-B) The letter is not written by him.
-C) The letter has not been written by him.
-D) The letter had not been written by him.
-Answer: A) The letter was not written by him.
-Explanation: Simple Past negative passive uses was/were + not + V3.
-
-Q386. Change into Passive Voice: She did not buy the dress.
-A) The dress is not bought by her.
-B) The dress was not bought by her.
-C) The dress has not been bought by her.
-D) The dress had not been bought by her.
-Answer: B) The dress was not bought by her.
-Explanation: The past participle of "buy" is "bought".
-
-Q387. Change into Passive Voice: They did not invite the guests.
-A) The guests are not invited by them.
-B) The guests have not been invited by them.
-C) The guests were not invited by them.
-D) The guests had not been invited by them.
-Answer: C) The guests were not invited by them.
-Explanation: The plural passive subject requires were not + invited.
-
-Q388. Change into Passive Voice: The police did not catch the thief.
-A) The thief is not caught by the police.
-B) The thief has not been caught by the police.
-C) The thief had not been caught by the police.
-D) The thief was not caught by the police.
-Answer: D) The thief was not caught by the police.
-Explanation: Simple Past negative passive requires was not + caught.
-
-Q389. Change into Passive Voice: He was not repairing the machine.
-A) The machine was not being repaired by him.
-B) The machine was not repaired by him.
-C) The machine is not being repaired by him.
-D) The machine had not been repaired by him.
-Answer: A) The machine was not being repaired by him.
-Explanation: Past Continuous negative passive uses was/were + not + being + V3.
-
-Q390. Change into Passive Voice: They were not cleaning the rooms.
-A) The rooms were not cleaned by them.
-B) The rooms were not being cleaned by them.
-C) The rooms are not being cleaned by them.
-D) The rooms had not been cleaned by them.
-Answer: B) The rooms were not being cleaned by them.
-Explanation: The plural passive subject requires were not being + cleaned.
-
-Q391. Change into Passive Voice: She was not preparing the meal.
-A) The meal was not prepared by her.
-B) The meal is not being prepared by her.
-C) The meal was not being prepared by her.
-D) The meal had not been prepared by her.
-Answer: C) The meal was not being prepared by her.
-Explanation: Was not being + prepared preserves the Past Continuous Tense.
-
-Q392. Change into Passive Voice: He had not finished the project.
-A) The project was not finished by him.
-B) The project has not been finished by him.
-C) The project was not being finished by him.
-D) The project had not been finished by him.
-Answer: D) The project had not been finished by him.
-Explanation: Past Perfect negative passive uses had + not + been + V3.
-
-Q393. Change into Passive Voice: They had not delivered the goods.
-A) The goods had not been delivered by them.
-B) The goods were not delivered by them.
-C) The goods have not been delivered by them.
-D) The goods were not being delivered by them.
-Answer: A) The goods had not been delivered by them.
-Explanation: Had not been + delivered is the correct Past Perfect negative passive form.
-
-Q394. Change into Passive Voice: She had not written the report.
-A) The report was not written by her.
-B) The report had not been written by her.
-C) The report has not been written by her.
-D) The report was not being written by her.
-Answer: B) The report had not been written by her.
-Explanation: The past participle "written" follows "had not been".
-
-Q395. Change into Passive Voice: He will not attend the meeting.
-A) The meeting is not attended by him.
-B) The meeting was not attended by him.
-C) The meeting will not be attended by him.
-D) The meeting will not have been attended by him.
-Answer: C) The meeting will not be attended by him.
-Explanation: Simple Future negative passive uses will + not + be + V3.
-
-Q396. Change into Passive Voice: They will not complete the task.
-A) The task is not completed by them.
-B) The task was not completed by them.
-C) The task will not have been completed by them.
-D) The task will not be completed by them.
-Answer: D) The task will not be completed by them.
-Explanation: Will not be + completed preserves the Simple Future Tense.
-
-Q397. Change into Passive Voice: She will not accept the offer.
-A) The offer will not be accepted by her.
-B) The offer is not accepted by her.
-C) The offer was not accepted by her.
-D) The offer will not have been accepted by her.
-Answer: A) The offer will not be accepted by her.
-Explanation: The negative word "not" is placed after "will" and before "be".
-
-Q398. Change into Passive Voice: He cannot solve this problem.
-A) This problem could not be solved by him.
-B) This problem cannot be solved by him.
-C) This problem cannot solved by him.
-D) This problem is not solved by him.
-Answer: B) This problem cannot be solved by him.
-Explanation: Negative modal passive uses modal + not + be + V3.
-
-Q399. Change into Passive Voice: You should not waste food.
-A) Food must not be wasted by you.
-B) Food should not wasted by you.
-C) Food should not be wasted by you.
-D) Food is not wasted by you.
-Answer: C) Food should not be wasted by you.
-Explanation: Should not be + wasted preserves the original negative advice.
-
-Q400. Change into Passive Voice: We must not break the rules.
-A) The rules should not be broken by us.
-B) The rules must not broken by us.
-C) The rules are not broken by us.
-D) The rules must not be broken by us.
-Answer: D) The rules must not be broken by us.
-Explanation: The correct negative modal passive structure is must not be + past participle.
-
-
-
-Q401. Change into Passive Voice: She cannot lift the suitcase.
-A) The suitcase cannot be lifted by her.
-B) The suitcase could not be lifted by her.
-C) The suitcase cannot lifted by her.
-D) The suitcase is not lifted by her.
-Answer: A) The suitcase cannot be lifted by her.
-Explanation: Negative modal passive uses cannot + be + V3.
-
-Q402. Change into Passive Voice: They may not accept the proposal.
-A) The proposal might not be accepted by them.
-B) The proposal may not accepted by them.
-C) The proposal may not be accepted by them.
-D) The proposal is not accepted by them.
-Answer: C) The proposal may not be accepted by them.
-Explanation: The modal "may" remains unchanged, followed by not be + V3.
-
-Q403. Change into Passive Voice: He could not answer the question.
-A) The question cannot be answered by him.
-B) The question could not be answered by him.
-C) The question could not answered by him.
-D) The question was not answered by him.
-Answer: B) The question could not be answered by him.
-Explanation: Could not be + answered preserves the original modal construction.
-
-Q404. Change into Passive Voice: You should not ignore your duties.
-A) Your duties must not be ignored by you.
-B) Your duties should not ignored by you.
-C) Your duties are not ignored by you.
-D) Your duties should not be ignored by you.
-Answer: D) Your duties should not be ignored by you.
-Explanation: Negative modal passive requires should not be + V3.
-
-Q405. Change into Passive Voice: The workers will not have completed the bridge by June.
-A) The bridge will not have been completed by the workers by June.
-B) The bridge will not be completed by the workers by June.
-C) The bridge has not been completed by the workers by June.
-D) The bridge had not been completed by the workers by June.
-Answer: A) The bridge will not have been completed by the workers by June.
-Explanation: Future Perfect negative passive uses will not have been + V3.
-
-Q406. Change into Active Voice: The letter was not written by Ravi.
-A) Ravi does not write the letter.
-B) Ravi has not written the letter.
-C) Ravi did not write the letter.
-D) Ravi had not written the letter.
-Answer: C) Ravi did not write the letter.
-Explanation: Simple Past negative active uses did not + V1.
-
-Q407. Change into Active Voice: The room is not being cleaned by Sita.
-A) Sita does not clean the room.
-B) Sita is not cleaning the room.
-C) Sita did not clean the room.
-D) Sita has not cleaned the room.
-Answer: B) Sita is not cleaning the room.
-Explanation: Present Continuous negative active uses is/am/are + not + verb-ing.
-
-Q408. Change into Active Voice: The work has not been completed by the students.
-A) The students did not complete the work.
-B) The students do not complete the work.
-C) The students had not completed the work.
-D) The students have not completed the work.
-Answer: D) The students have not completed the work.
-Explanation: The plural active subject requires have not + V3.
-
-Q409. Change into Active Voice: The invitation will not be accepted by him.
-A) He will not accept the invitation.
-B) He does not accept the invitation.
-C) He did not accept the invitation.
-D) He has not accepted the invitation.
-Answer: A) He will not accept the invitation.
-Explanation: Simple Future negative active uses will not + V1.
-
-Q410. Change into Active Voice: The rules must not be violated by anyone.
-A) Anyone should not violate the rules.
-B) Anyone does not violate the rules.
-C) No one must violate the rules.
-D) No one violated the rules.
-Answer: C) No one must violate the rules.
-Explanation: The negative meaning and the modal "must" are retained in Active Voice.
-
-Q411. Identify the voice: Ravi writes a letter.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The subject "Ravi" performs the action of writing.
-
-Q412. Identify the voice: A letter is written by Ravi.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: The subject "a letter" receives the action.
-
-Q413. Identify the voice: The teacher teaches mathematics.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The subject "the teacher" performs the action.
-
-Q414. Identify the voice: The road is being repaired by the workers.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: Is being + V3 indicates Present Continuous Passive Voice.
-
-Q415. Identify the voice: She has completed her homework.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The subject "she" performs the action of completing the homework.
-
-Q416. Identify the voice: The homework has been completed by her.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: Has been + V3 indicates Present Perfect Passive Voice.
-
-Q417. Identify the voice: The children played football.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The children perform the action of playing football.
-
-Q418. Identify the voice: The thief was arrested by the police.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: The subject "the thief" receives the action of arresting.
-
-Q419. Identify the voice: The farmer was harvesting the crops.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The farmer performs the action of harvesting.
-
-Q420. Identify the voice: The crops were being harvested by the farmer.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: Were being + V3 indicates Past Continuous Passive Voice.
-
-Q421. Identify the voice: She had prepared dinner.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The subject "she" performs the action in the Past Perfect Tense.
-
-Q422. Identify the voice: Dinner had been prepared by her.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: Had been + V3 indicates Past Perfect Passive Voice.
-
-Q423. Identify the voice: They will construct a bridge.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The subject "they" performs the future action.
-
-Q424. Identify the voice: A bridge will be constructed by them.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: Will be + V3 indicates Simple Future Passive Voice.
-
-Q425. Identify the voice: He will have finished the work by Monday.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The subject performs the action in the Future Perfect Tense.
-
-Q426. Identify the voice: The work will have been finished by him by Monday.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: Will have been + V3 indicates Future Perfect Passive Voice.
-
-Q427. Identify the voice: You must obey the rules.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The subject "you" performs the action of obeying.
-
-Q428. Identify the voice: The rules must be obeyed by everyone.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: Must be + V3 indicates modal Passive Voice.
-
-Q429. Identify the voice: Can you solve this problem?
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The subject "you" is the performer of the action.
-
-Q430. Identify the voice: Can this problem be solved by you?
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: Can + subject + be + V3 indicates interrogative Passive Voice.
-
-Q431. Which sentence is in Active Voice?
-A) The book was read by Rohan.
-B) Rohan reads the book.
-C) The book is being read by Rohan.
-D) The book has been read by Rohan.
-Answer: B) Rohan reads the book.
-Explanation: Rohan performs the action of reading.
-
-Q432. Which sentence is in Passive Voice?
-A) She writes poems.
-B) She wrote poems.
-C) She is writing poems.
-D) Poems are written by her.
-Answer: D) Poems are written by her.
-Explanation: The subject "poems" receives the action.
-
-Q433. Which sentence is in Active Voice?
-A) The gardener waters the plants.
-B) The plants are watered by the gardener.
-C) The plants were watered by the gardener.
-D) The plants have been watered by the gardener.
-Answer: A) The gardener waters the plants.
-Explanation: The gardener is the performer of the action.
-
-Q434. Which sentence is in Passive Voice?
-A) He repaired the bicycle.
-B) He is repairing the bicycle.
-C) The bicycle was repaired by him.
-D) He will repair the bicycle.
-Answer: C) The bicycle was repaired by him.
-Explanation: Was + repaired indicates Simple Past Passive Voice.
-
-Q435. Which sentence is in Active Voice?
-A) The match was won by our team.
-B) Our team won the match.
-C) The match has been won by our team.
-D) The match will be won by our team.
-Answer: B) Our team won the match.
-Explanation: The subject "our team" performs the action.
-
-Q436. Which sentence is in Passive Voice?
-A) The doctor examines the patient.
-B) The doctor examined the patient.
-C) The doctor is examining the patient.
-D) The patient is examined by the doctor.
-Answer: D) The patient is examined by the doctor.
-Explanation: The patient receives the action of examination.
-
-Q437. Which sentence is in Active Voice?
-A) The students have submitted their assignments.
-B) The assignments have been submitted by the students.
-C) The assignments were submitted by the students.
-D) The assignments are submitted by the students.
-Answer: A) The students have submitted their assignments.
-Explanation: The students perform the action of submitting.
-
-Q438. Which sentence is in Passive Voice?
-A) She will cook dinner.
-B) She cooks dinner.
-C) Dinner will be cooked by her.
-D) She has cooked dinner.
-Answer: C) Dinner will be cooked by her.
-Explanation: Will be + cooked indicates Simple Future Passive Voice.
-
-Q439. Which sentence is in Active Voice?
-A) The door was opened by him.
-B) He opened the door.
-C) The door is opened by him.
-D) The door will be opened by him.
-Answer: B) He opened the door.
-Explanation: The subject "he" performs the action of opening.
-
-Q440. Which sentence is in Passive Voice?
-A) They can solve the problem.
-B) They solved the problem.
-C) They are solving the problem.
-D) The problem can be solved by them.
-Answer: D) The problem can be solved by them.
-Explanation: Can be + solved indicates modal Passive Voice.
-
-Q441. Identify the voice: Open the window.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Active Voice
-Explanation: The implied subject "you" performs the action.
-
-Q442. Identify the voice: Let the window be opened.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Passive Voice
-D) Neither Active nor Passive Voice
-Answer: C) Passive Voice
-Explanation: Be opened is the passive construction within the imperative sentence.
-
-Q443. Identify the voice: Do not waste electricity.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Active Voice
-Explanation: The implied subject performs the action in this negative imperative.
-
-Q444. Identify the voice: Let electricity not be wasted.
-A) Active Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Passive Voice
-Answer: D) Passive Voice
-Explanation: Not be + wasted indicates a negative passive imperative construction.
-
-Q445. Identify the voice: Has the report been submitted?
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Passive Voice
-Explanation: Has + subject + been + V3 indicates Present Perfect interrogative passive.
-
-Q446. Identify the voice: Did she prepare the report?
-A) Passive Voice
-B) Both Active and Passive Voice
-C) Active Voice
-D) Neither Active nor Passive Voice
-Answer: C) Active Voice
-Explanation: The subject "she" performs the action in this interrogative sentence.
-
-Q447. Identify the voice: The prizes were not distributed.
-A) Active Voice
-B) Passive Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: B) Passive Voice
-Explanation: Were not + V3 indicates Simple Past negative passive, even without a stated agent.
-
-Q448. Identify the voice: They have not invited us.
-A) Passive Voice
-B) Both Active and Passive Voice
-C) Neither Active nor Passive Voice
-D) Active Voice
-Answer: D) Active Voice
-Explanation: The subject "they" performs the action of inviting.
-
-Q449. Identify the voice: Hindi is spoken in many parts of India.
-A) Passive Voice
-B) Active Voice
-C) Both Active and Passive Voice
-D) Neither Active nor Passive Voice
-Answer: A) Passive Voice
-Explanation: Is + spoken indicates Simple Present Passive Voice without an explicit agent.
-
-Q450. Identify the voice: The boys are playing hockey.
-A) Passive Voice
-B) Both Active and Passive Voice
-C) Active Voice
-D) Neither Active nor Passive Voice
-Answer: C) Active Voice
-Explanation: The boys perform the action of playing hockey.
-
-Q451. Change into Passive Voice: Someone has stolen my bicycle.
-A) My bicycle was stolen.
-B) My bicycle has been stolen.
-C) My bicycle is stolen.
-D) My bicycle had been stolen.
-Answer: B) My bicycle has been stolen.
-Explanation: Present Perfect Passive Voice uses has been + stolen, and the indefinite agent can be omitted.
-
-Q452. Change into Passive Voice: People speak English all over the world.
-A) English was spoken all over the world.
-B) English has been spoken all over the world.
-C) English is being spoken all over the world.
-D) English is spoken all over the world.
-Answer: D) English is spoken all over the world.
-Explanation: Simple Present Passive Voice uses is + spoken, and the general agent can be omitted.
-
-Q453. Change into Passive Voice: The news surprised everyone.
-A) Everyone was surprised by the news.
-B) Everyone is surprised by the news.
-C) Everyone has been surprised by the news.
-D) Everyone had been surprised by the news.
-Answer: A) Everyone was surprised by the news.
-Explanation: Simple Past Passive Voice requires was + surprised.
-
-Q454. Change into Passive Voice: His behaviour annoyed me.
-A) I am annoyed by his behaviour.
-B) I have been annoyed by his behaviour.
-C) I was annoyed by his behaviour.
-D) I had been annoyed by his behaviour.
-Answer: C) I was annoyed by his behaviour.
-Explanation: The object pronoun "me" becomes the subject pronoun "I".
-
-Q455. Change into Passive Voice: Everyone loves freedom.
-A) Freedom was loved by everyone.
-B) Freedom is loved by everyone.
-C) Freedom has been loved by everyone.
-D) Freedom is being loved by everyone.
-Answer: B) Freedom is loved by everyone.
-Explanation: The singular passive subject "freedom" requires is + loved.
-
-Q456. Change into Passive Voice: The teacher gave me a prize.
-A) I am given a prize by the teacher.
-B) I have been given a prize by the teacher.
-C) I had been given a prize by the teacher.
-D) I was given a prize by the teacher.
-Answer: D) I was given a prize by the teacher.
-Explanation: The indirect object "me" becomes the passive subject "I".
-
-Q457. Change into Passive Voice: She sent him an invitation.
-A) He was sent an invitation by her.
-B) He is sent an invitation by her.
-C) He has been sent an invitation by her.
-D) He had been sent an invitation by her.
-Answer: A) He was sent an invitation by her.
-Explanation: The indirect object "him" becomes "he", followed by was + sent.
-
-Q458. Change into Passive Voice: My father bought me a watch.
-A) A watch is bought for me by my father.
-B) A watch has been bought for me by my father.
-C) A watch was bought for me by my father.
-D) A watch had been bought for me by my father.
-Answer: C) A watch was bought for me by my father.
-Explanation: The direct object "a watch" becomes the passive subject, and "for me" identifies the beneficiary.
-
-Q459. Change into Passive Voice: The teacher asked me a question.
-A) I am asked a question by the teacher.
-B) I was asked a question by the teacher.
-C) I have been asked a question by the teacher.
-D) I had been asked a question by the teacher.
-Answer: B) I was asked a question by the teacher.
-Explanation: The indirect object "me" becomes the subject "I" in Passive Voice.
-
-Q460. Change into Passive Voice: He told us a story.
-A) We are told a story by him.
-B) We have been told a story by him.
-C) We had been told a story by him.
-D) We were told a story by him.
-Answer: D) We were told a story by him.
-Explanation: The object pronoun "us" becomes "we", requiring were + told.
-
-Q461. Change into Passive Voice: They laughed at the old man.
-A) The old man was laughed at by them.
-B) The old man was laughed by them.
-C) The old man is laughed at by them.
-D) The old man had been laughed at by them.
-Answer: A) The old man was laughed at by them.
-Explanation: The preposition "at" must be retained in the passive transformation of "laugh at".
-
-Q462. Change into Passive Voice: She looks after the children.
-A) The children were looked after by her.
-B) The children are looked by her.
-C) The children are looked after by her.
-D) The children have been looked after by her.
-Answer: C) The children are looked after by her.
-Explanation: The prepositional verb "look after" retains the preposition "after".
-
-Q463. Change into Passive Voice: They called off the meeting.
-A) The meeting is called off by them.
-B) The meeting was called off by them.
-C) The meeting was called by them.
-D) The meeting has been called off by them.
-Answer: B) The meeting was called off by them.
-Explanation: The phrasal verb "call off" retains its particle in Passive Voice.
-
-Q464. Change into Passive Voice: He turned down the offer.
-A) The offer is turned down by him.
-B) The offer was turned by him.
-C) The offer has been turned down by him.
-D) The offer was turned down by him.
-Answer: D) The offer was turned down by him.
-Explanation: The phrasal verb "turn down" remains together in the passive construction.
-
-Q465. Change into Passive Voice: The committee is looking into the matter.
-A) The matter is being looked into by the committee.
-B) The matter is looked into by the committee.
-C) The matter was being looked into by the committee.
-D) The matter has been looked into by the committee.
-Answer: A) The matter is being looked into by the committee.
-Explanation: Present Continuous Passive Voice retains the preposition "into" and uses is being + looked.
-
-Q466. Change into Passive Voice: Someone knocked down the old wall.
-A) The old wall is knocked down.
-B) The old wall has been knocked down.
-C) The old wall was knocked down.
-D) The old wall had been knocked down.
-Answer: C) The old wall was knocked down.
-Explanation: Simple Past Passive Voice uses was + knocked down, and the indefinite agent can be omitted.
-
-Q467. Change into Passive Voice: The children made fun of him.
-A) He is made fun of by the children.
-B) He was made fun of by the children.
-C) He was made fun by the children.
-D) He has been made fun of by the children.
-Answer: B) He was made fun of by the children.
-Explanation: The complete expression "make fun of" is retained in Passive Voice.
-
-Q468. Change into Passive Voice: They have taken care of the patient.
-A) The patient is taken care of by them.
-B) The patient was taken care of by them.
-C) The patient has been taken care by them.
-D) The patient has been taken care of by them.
-Answer: D) The patient has been taken care of by them.
-Explanation: Present Perfect Passive Voice uses has been + taken, retaining "care of".
-
-Q469. Change into Passive Voice: I know her.
-A) She is known to me.
-B) She was known to me.
-C) She has been known to me.
-D) She is being known to me.
-Answer: A) She is known to me.
-Explanation: The conventional passive expression of personal acquaintance is "known to".
-
-Q470. Change into Passive Voice: Smoke filled the room.
-A) The room is filled with smoke.
-B) The room has been filled with smoke.
-C) The room was filled with smoke.
-D) The room had been filled with smoke.
-Answer: C) The room was filled with smoke.
-Explanation: The expression "filled with" is used naturally with the substance that fills something.
-
-Q471. Change into Passive Voice: His conduct pleased the teacher.
-A) The teacher is pleased with his conduct.
-B) The teacher was pleased with his conduct.
-C) The teacher has been pleased with his conduct.
-D) The teacher had been pleased with his conduct.
-Answer: B) The teacher was pleased with his conduct.
-Explanation: The conventional transformation uses "pleased with" while preserving the past tense.
-
-Q472. Change into Passive Voice: The result disappointed the students.
-A) The students are disappointed by the result.
-B) The students have been disappointed by the result.
-C) The students had been disappointed by the result.
-D) The students were disappointed by the result.
-Answer: D) The students were disappointed by the result.
-Explanation: Simple Past Passive Voice requires were + disappointed.
-
-Q473. Change into Passive Voice: Nobody answered the question.
-A) The question was not answered by anybody.
-B) The question is not answered by anybody.
-C) The question has not been answered by anybody.
-D) The question had not been answered by anybody.
-Answer: A) The question was not answered by anybody.
-Explanation: The negative meaning of "nobody" is retained using "not" and "anybody".
-
-Q474. Change into Passive Voice: No one can solve this puzzle.
-A) This puzzle could not be solved by anyone.
-B) This puzzle is not solved by anyone.
-C) This puzzle cannot be solved by anyone.
-D) This puzzle has not been solved by anyone.
-Answer: C) This puzzle cannot be solved by anyone.
-Explanation: The negative subject "no one" is expressed through cannot be + V3.
-
-Q475. Change into Passive Voice: Everybody admires an honest person.
-A) An honest person was admired by everybody.
-B) An honest person is admired by everybody.
-C) An honest person has been admired by everybody.
-D) An honest person is being admired by everybody.
-Answer: B) An honest person is admired by everybody.
-Explanation: Simple Present Passive Voice requires is + admired.
-
-Q476. Change into Passive Voice: Who has broken the glass?
-A) By whom was the glass broken?
-B) By whom is the glass broken?
-C) By whom had the glass been broken?
-D) By whom has the glass been broken?
-Answer: D) By whom has the glass been broken?
-Explanation: Present Perfect interrogative passive uses has + subject + been + V3.
-
-Q477. Change into Passive Voice: Who is knocking at the door?
-A) By whom is the door being knocked at?
-B) By whom was the door knocked at?
-C) By whom has the door been knocked at?
-D) By whom is the door knocked at?
-Answer: A) By whom is the door being knocked at?
-Explanation: Present Continuous Passive Voice uses is being + knocked and retains the preposition "at".
-
-Q478. Change into Passive Voice: Why are they delaying the decision?
-A) Why was the decision delayed by them?
-B) Why is the decision delayed by them?
-C) Why is the decision being delayed by them?
-D) Why has the decision been delayed by them?
-Answer: C) Why is the decision being delayed by them?
-Explanation: The Present Continuous interrogative passive structure uses is + subject + being + V3.
-
-Q479. Change into Passive Voice: When did he finish the assignment?
-A) When is the assignment finished by him?
-B) When was the assignment finished by him?
-C) When has the assignment been finished by him?
-D) When had the assignment been finished by him?
-Answer: B) When was the assignment finished by him?
-Explanation: Simple Past interrogative passive uses was + subject + V3.
-
-Q480. Change into Passive Voice: How will you solve this problem?
-A) How is this problem solved by you?
-B) How was this problem solved by you?
-C) How has this problem been solved by you?
-D) How will this problem be solved by you?
-Answer: D) How will this problem be solved by you?
-Explanation: Simple Future interrogative passive uses will + subject + be + V3.
-
-Q481. Change into Passive Voice: Let him finish the work.
-A) Let the work be finished by him.
-B) Let the work finished by him.
-C) Let the work be finishing by him.
-D) The work is finished by him.
-Answer: A) Let the work be finished by him.
-Explanation: The imperative construction with "let" changes to Let + object + be + V3 + agent.
-
-Q482. Change into Passive Voice: Let her sing the song.
-A) Let the song sung by her.
-B) Let the song be singing by her.
-C) Let the song be sung by her.
-D) The song is sung by her.
-Answer: C) Let the song be sung by her.
-Explanation: The past participle of "sing" is "sung", preceded by "be".
-
-Q483. Change into Passive Voice: Let them complete the task.
-A) Let the task completed by them.
-B) Let the task be completed by them.
-C) Let the task be completing by them.
-D) The task was completed by them.
-Answer: B) Let the task be completed by them.
-Explanation: The correct imperative passive structure is Let + object + be + completed.
-
-Q484. Change into Passive Voice: Never tell a lie.
-A) Let a lie never told.
-B) A lie is never told.
-C) Let a lie never be telling.
-D) Let a lie never be told.
-Answer: D) Let a lie never be told.
-Explanation: The negative adverb "never" is retained before be + V3.
-
-Q485. Change into Passive Voice: Always speak the truth.
-A) Let the truth always be spoken.
-B) Let the truth always spoken.
-C) The truth was always spoken.
-D) Let the truth always be speaking.
-Answer: A) Let the truth always be spoken.
-Explanation: The adverb "always" is retained in the passive imperative construction.
-
-Q486. Change into Active Voice: The poor are helped by charitable organisations.
-A) Charitable organisations helped the poor.
-B) Charitable organisations have helped the poor.
-C) Charitable organisations help the poor.
-D) Charitable organisations are helping the poor.
-Answer: C) Charitable organisations help the poor.
-Explanation: Simple Present Passive Voice changes to the base verb with a plural active subject.
-
-Q487. Change into Active Voice: The bridge was damaged by the flood.
-A) The flood damages the bridge.
-B) The flood damaged the bridge.
-C) The flood has damaged the bridge.
-D) The flood had damaged the bridge.
-Answer: B) The flood damaged the bridge.
-Explanation: Simple Past Passive Voice changes to subject + V2.
-
-Q488. Change into Active Voice: The documents are being verified by the officers.
-A) The officers verify the documents.
-B) The officers verified the documents.
-C) The officers have verified the documents.
-D) The officers are verifying the documents.
-Answer: D) The officers are verifying the documents.
-Explanation: Present Continuous Active Voice uses are + verb-ing with a plural subject.
-
-Q489. Change into Active Voice: The classroom had been decorated by the students.
-A) The students had decorated the classroom.
-B) The students decorated the classroom.
-C) The students have decorated the classroom.
-D) The students were decorating the classroom.
-Answer: A) The students had decorated the classroom.
-Explanation: Past Perfect Passive Voice changes to had + V3.
-
-Q490. Change into Active Voice: The work should have been completed by Ravi.
-A) Ravi should complete the work.
-B) Ravi must have completed the work.
-C) Ravi should have completed the work.
-D) Ravi should have complete the work.
-Answer: C) Ravi should have completed the work.
-Explanation: Perfect modal passive changes to modal + have + V3.
-
-Q491. Which sentence is grammatically correct in Passive Voice?
-A) The letter is wrote by him.
-B) The letter is written by him.
-C) The letter is writing by him.
-D) The letter has wrote by him.
-Answer: B) The letter is written by him.
-Explanation: Passive Voice requires the past participle "written".
-
-Q492. Which sentence is grammatically correct in Passive Voice?
-A) The books has been distributed.
-B) The books have distributed.
-C) The books have been distribute.
-D) The books have been distributed.
-Answer: D) The books have been distributed.
-Explanation: The plural subject requires have been followed by the past participle.
-
-Q493. Which sentence is grammatically correct in Passive Voice?
-A) The road is being repaired.
-B) The road is been repaired.
-C) The road is being repair.
-D) The road is repairing by them.
-Answer: A) The road is being repaired.
-Explanation: Present Continuous Passive Voice requires is being + V3.
-
-Q494. Which sentence is grammatically correct in Passive Voice?
-A) The task must completed.
-B) The task must be complete by him.
-C) The task must be completed.
-D) The task must been completed.
-Answer: C) The task must be completed.
-Explanation: Modal Passive Voice uses must + be + past participle.
-
-Q495. Which sentence is grammatically correct in Passive Voice?
-A) The match will played tomorrow.
-B) The match will be played tomorrow.
-C) The match will been played tomorrow.
-D) The match will be playing by them tomorrow.
-Answer: B) The match will be played tomorrow.
-Explanation: Simple Future Passive Voice requires will be + V3.
-
-Q496. Which sentence cannot normally be changed into Passive Voice?
-A) He writes a letter.
-B) She reads a book.
-C) They play football.
-D) The baby sleeps peacefully.
-Answer: D) The baby sleeps peacefully.
-Explanation: "Sleep" is an intransitive verb in this sentence and has no object to become the passive subject.
-
-Q497. Which sentence cannot normally be changed into Passive Voice?
-A) The sun rises in the east.
-B) The farmer grows wheat.
-C) The teacher teaches English.
-D) The boy opens the door.
-Answer: A) The sun rises in the east.
-Explanation: The verb "rises" is intransitive and has no direct object.
-
-Q498. What happens to the object of an active sentence when it is changed into Passive Voice?
-A) It becomes an adjective.
-B) It always disappears.
-C) It becomes the subject of the passive sentence.
-D) It becomes an adverb.
-Answer: C) It becomes the subject of the passive sentence.
-Explanation: In a standard passive transformation, the active object becomes the passive subject.
-
-Q499. Which form of the main verb is used in standard Passive Voice constructions?
-A) Base form (V1)
-B) Past participle (V3)
-C) Simple past form (V2)
-D) Present participle (V4)
-Answer: B) Past participle (V3)
-Explanation: Standard Passive Voice uses a form of "be" followed by the past participle of the main verb.
-
-Q500. What is the main difference between Active Voice and Passive Voice?
-A) Active Voice is always in the Present Tense.
-B) Passive Voice is always in the Past Tense.
-C) Active Voice does not contain a subject.
-D) In Active Voice, the subject performs the action; in Passive Voice, the subject receives the action.
-Answer: D) In Active Voice, the subject performs the action; in Passive Voice, the subject receives the action.
-Explanation: Active Voice generally emphasises the performer of an action, whereas Passive Voice emphasises the receiver of the action.
-
-
-
-
+import 'english_grammar_mcq.dart';
+
+const String chapter02Title = "Active and Passive Voice";
+
+const List<EnglishGrammarMcq> chapter02Questions = [
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-001",
+    question: "Change into Passive Voice: He writes a letter.",
+    options: ["A letter was written by him.", "A letter is written by him.", "A letter has been written by him.", "A letter is being written by him."],
+    correctIndex: 1,
+    explanation: "Simple Present Passive Voice uses is/am/are + past participle (V3).",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-002",
+    question: "Change into Passive Voice: She sings a song.",
+    options: ["A song was sung by her.", "A song has been sung by her.", "A song is sung by her.", "A song is being sung by her."],
+    correctIndex: 2,
+    explanation: "The object \"a song\" becomes the subject, followed by is + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-003",
+    question: "Change into Passive Voice: They play cricket.",
+    options: ["Cricket is played by them.", "Cricket was played by them.", "Cricket has been played by them.", "Cricket is being played by them."],
+    correctIndex: 0,
+    explanation: "Simple Present Passive Voice requires is + played.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-004",
+    question: "Change into Passive Voice: My mother cooks food.",
+    options: ["Food was cooked by my mother.", "Food has been cooked by my mother.", "Food is being cooked by my mother.", "Food is cooked by my mother."],
+    correctIndex: 3,
+    explanation: "The object \"food\" becomes the subject of the passive sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-005",
+    question: "Change into Passive Voice: The teacher teaches English.",
+    options: ["English was taught by the teacher.", "English is taught by the teacher.", "English is being taught by the teacher.", "English has been taught by the teacher."],
+    correctIndex: 1,
+    explanation: "The past participle of \"teach\" is \"taught\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-006",
+    question: "Change into Passive Voice: We respect our teachers.",
+    options: ["Our teachers were respected by us.", "Our teachers have been respected by us.", "Our teachers are respected by us.", "Our teachers are being respected by us."],
+    correctIndex: 2,
+    explanation: "The plural subject \"our teachers\" requires are + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-007",
+    question: "Change into Passive Voice: The farmer grows wheat.",
+    options: ["Wheat is grown by the farmer.", "Wheat was grown by the farmer.", "Wheat has been grown by the farmer.", "Wheat is being grown by the farmer."],
+    correctIndex: 0,
+    explanation: "Simple Present Passive Voice uses is + grown.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-008",
+    question: "Change into Passive Voice: He reads books.",
+    options: ["Books were read by him.", "Books have been read by him.", "Books are being read by him.", "Books are read by him."],
+    correctIndex: 3,
+    explanation: "The plural object \"books\" becomes the subject and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-009",
+    question: "Change into Passive Voice: She helps poor people.",
+    options: ["Poor people were helped by her.", "Poor people are helped by her.", "Poor people have been helped by her.", "Poor people are being helped by her."],
+    correctIndex: 1,
+    explanation: "The Simple Present Passive structure is are + helped.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-010",
+    question: "Change into Passive Voice: The gardener waters the plants.",
+    options: ["The plants were watered by the gardener.", "The plants have been watered by the gardener.", "The plants are watered by the gardener.", "The plants are being watered by the gardener."],
+    correctIndex: 2,
+    explanation: "The plural subject \"the plants\" requires are + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-011",
+    question: "Change into Passive Voice: I love my country.",
+    options: ["My country is loved by me.", "My country was loved by me.", "My country has been loved by me.", "My country is being loved by me."],
+    correctIndex: 0,
+    explanation: "The subject pronoun \"I\" changes to \"me\" after \"by\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-012",
+    question: "Change into Passive Voice: The shopkeeper sells vegetables.",
+    options: ["Vegetables were sold by the shopkeeper.", "Vegetables have been sold by the shopkeeper.", "Vegetables are being sold by the shopkeeper.", "Vegetables are sold by the shopkeeper."],
+    correctIndex: 3,
+    explanation: "The past participle of \"sell\" is \"sold\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-013",
+    question: "Change into Passive Voice: My father drives a car.",
+    options: ["A car was driven by my father.", "A car is driven by my father.", "A car has been driven by my father.", "A car is being driven by my father."],
+    correctIndex: 1,
+    explanation: "The singular subject \"a car\" requires is + driven.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-014",
+    question: "Change into Passive Voice: The children fly kites.",
+    options: ["Kites were flown by the children.", "Kites have been flown by the children.", "Kites are flown by the children.", "Kites are being flown by the children."],
+    correctIndex: 2,
+    explanation: "The past participle of \"fly\" is \"flown\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-015",
+    question: "Change into Passive Voice: The mechanic repairs bicycles.",
+    options: ["Bicycles are repaired by the mechanic.", "Bicycles were repaired by the mechanic.", "Bicycles have been repaired by the mechanic.", "Bicycles are being repaired by the mechanic."],
+    correctIndex: 0,
+    explanation: "Simple Present Passive Voice requires are + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-016",
+    question: "Change into Passive Voice: People speak Hindi in Bihar.",
+    options: ["Hindi was spoken in Bihar.", "Hindi has been spoken in Bihar.", "Hindi is being spoken in Bihar.", "Hindi is spoken in Bihar."],
+    correctIndex: 3,
+    explanation: "The general agent \"people\" can be omitted in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-017",
+    question: "Change into Passive Voice: She washes the clothes.",
+    options: ["The clothes were washed by her.", "The clothes are washed by her.", "The clothes have been washed by her.", "The clothes are being washed by her."],
+    correctIndex: 1,
+    explanation: "The plural subject \"the clothes\" takes are + washed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-018",
+    question: "Change into Passive Voice: He opens the door.",
+    options: ["The door was opened by him.", "The door has been opened by him.", "The door is opened by him.", "The door is being opened by him."],
+    correctIndex: 2,
+    explanation: "Simple Present Passive Voice uses is + opened.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-019",
+    question: "Change into Passive Voice: The students solve the problems.",
+    options: ["The problems are solved by the students.", "The problems were solved by the students.", "The problems have been solved by the students.", "The problems are being solved by the students."],
+    correctIndex: 0,
+    explanation: "The plural object becomes the subject and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-020",
+    question: "Change into Passive Voice: The doctor examines the patient.",
+    options: ["The patient was examined by the doctor.", "The patient has been examined by the doctor.", "The patient is being examined by the doctor.", "The patient is examined by the doctor."],
+    correctIndex: 3,
+    explanation: "The Simple Present Passive structure is is + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-021",
+    question: "Change into Passive Voice: The cat catches mice.",
+    options: ["Mice were caught by the cat.", "Mice are caught by the cat.", "Mice have been caught by the cat.", "Mice are being caught by the cat."],
+    correctIndex: 1,
+    explanation: "\"Mice\" is plural, and the past participle of \"catch\" is \"caught\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-022",
+    question: "Change into Passive Voice: The postman delivers letters.",
+    options: ["Letters were delivered by the postman.", "Letters have been delivered by the postman.", "Letters are delivered by the postman.", "Letters are being delivered by the postman."],
+    correctIndex: 2,
+    explanation: "Simple Present Passive Voice uses are + delivered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-023",
+    question: "Change into Passive Voice: She makes beautiful paintings.",
+    options: ["Beautiful paintings are made by her.", "Beautiful paintings were made by her.", "Beautiful paintings have been made by her.", "Beautiful paintings are being made by her."],
+    correctIndex: 0,
+    explanation: "The past participle of \"make\" is \"made\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-024",
+    question: "Change into Passive Voice: The police maintain law and order.",
+    options: ["Law and order was maintained by the police.", "Law and order has been maintained by the police.", "Law and order is being maintained by the police.", "Law and order is maintained by the police."],
+    correctIndex: 3,
+    explanation: "\"Law and order\" is treated as a single concept and takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-025",
+    question: "Change into Passive Voice: He teaches mathematics.",
+    options: ["Mathematics was taught by him.", "Mathematics is taught by him.", "Mathematics has been taught by him.", "Mathematics is being taught by him."],
+    correctIndex: 1,
+    explanation: "The subject \"mathematics\" is singular and requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-026",
+    question: "Change into Passive Voice: They clean the classroom every day.",
+    options: ["The classroom was cleaned by them every day.", "The classroom has been cleaned by them every day.", "The classroom is cleaned by them every day.", "The classroom is being cleaned by them every day."],
+    correctIndex: 2,
+    explanation: "The habitual action remains in the Simple Present Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-027",
+    question: "Change into Passive Voice: My sister prepares breakfast.",
+    options: ["Breakfast is prepared by my sister.", "Breakfast was prepared by my sister.", "Breakfast has been prepared by my sister.", "Breakfast is being prepared by my sister."],
+    correctIndex: 0,
+    explanation: "The object \"breakfast\" becomes the subject and takes is + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-028",
+    question: "Change into Passive Voice: The company manufactures cars.",
+    options: ["Cars were manufactured by the company.", "Cars have been manufactured by the company.", "Cars are being manufactured by the company.", "Cars are manufactured by the company."],
+    correctIndex: 3,
+    explanation: "The plural subject \"cars\" requires are + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-029",
+    question: "Change into Passive Voice: He feeds the animals.",
+    options: ["The animals were fed by him.", "The animals are fed by him.", "The animals have been fed by him.", "The animals are being fed by him."],
+    correctIndex: 1,
+    explanation: "The past participle of \"feed\" is \"fed\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-030",
+    question: "Change into Passive Voice: The librarian issues books.",
+    options: ["Books were issued by the librarian.", "Books have been issued by the librarian.", "Books are issued by the librarian.", "Books are being issued by the librarian."],
+    correctIndex: 2,
+    explanation: "The Simple Present Passive structure is are + issued.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-031",
+    question: "Change into Passive Voice: She is writing a letter.",
+    options: ["A letter is being written by her.", "A letter is written by her.", "A letter was being written by her.", "A letter has been written by her."],
+    correctIndex: 0,
+    explanation: "Present Continuous Passive Voice uses is/am/are + being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-032",
+    question: "Change into Passive Voice: They are playing football.",
+    options: ["Football is played by them.", "Football was being played by them.", "Football has been played by them.", "Football is being played by them."],
+    correctIndex: 3,
+    explanation: "The ongoing present action requires is being + played.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-033",
+    question: "Change into Passive Voice: He is reading a newspaper.",
+    options: ["A newspaper is read by him.", "A newspaper is being read by him.", "A newspaper was being read by him.", "A newspaper has been read by him."],
+    correctIndex: 1,
+    explanation: "Present Continuous Passive Voice requires is being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-034",
+    question: "Change into Passive Voice: The workers are building a bridge.",
+    options: ["A bridge is built by the workers.", "A bridge was being built by the workers.", "A bridge is being built by the workers.", "A bridge has been built by the workers."],
+    correctIndex: 2,
+    explanation: "The past participle of \"build\" is \"built\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-035",
+    question: "Change into Passive Voice: My mother is preparing dinner.",
+    options: ["Dinner is being prepared by my mother.", "Dinner is prepared by my mother.", "Dinner was prepared by my mother.", "Dinner has been prepared by my mother."],
+    correctIndex: 0,
+    explanation: "The Present Continuous Passive structure is is being + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-036",
+    question: "Change into Passive Voice: The teacher is checking notebooks.",
+    options: ["Notebooks are checked by the teacher.", "Notebooks were being checked by the teacher.", "Notebooks have been checked by the teacher.", "Notebooks are being checked by the teacher."],
+    correctIndex: 3,
+    explanation: "The plural subject \"notebooks\" requires are being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-037",
+    question: "Change into Passive Voice: I am washing the car.",
+    options: ["The car is washed by me.", "The car is being washed by me.", "The car was being washed by me.", "The car has been washed by me."],
+    correctIndex: 1,
+    explanation: "The new singular subject \"the car\" takes \"is being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-038",
+    question: "Change into Passive Voice: The boys are flying kites.",
+    options: ["Kites are flown by the boys.", "Kites were being flown by the boys.", "Kites are being flown by the boys.", "Kites have been flown by the boys."],
+    correctIndex: 2,
+    explanation: "Present Continuous Passive Voice uses are being + flown.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-039",
+    question: "Change into Passive Voice: She is drawing a picture.",
+    options: ["A picture is being drawn by her.", "A picture is drawn by her.", "A picture was being drawn by her.", "A picture has been drawn by her."],
+    correctIndex: 0,
+    explanation: "The past participle of \"draw\" is \"drawn\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-040",
+    question: "Change into Passive Voice: The mechanic is repairing my bicycle.",
+    options: ["My bicycle is repaired by the mechanic.", "My bicycle was being repaired by the mechanic.", "My bicycle has been repaired by the mechanic.", "My bicycle is being repaired by the mechanic."],
+    correctIndex: 3,
+    explanation: "The ongoing present action is expressed using is being + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-041",
+    question: "Change into Passive Voice: We are planting trees.",
+    options: ["Trees are planted by us.", "Trees are being planted by us.", "Trees were being planted by us.", "Trees have been planted by us."],
+    correctIndex: 1,
+    explanation: "The plural subject \"trees\" requires are being + planted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-042",
+    question: "Change into Passive Voice: The police are questioning the suspect.",
+    options: ["The suspect is questioned by the police.", "The suspect was being questioned by the police.", "The suspect is being questioned by the police.", "The suspect has been questioned by the police."],
+    correctIndex: 2,
+    explanation: "Present Continuous Passive Voice requires is being + questioned.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-043",
+    question: "Change into Passive Voice: The children are decorating the room.",
+    options: ["The room is being decorated by the children.", "The room is decorated by the children.", "The room was being decorated by the children.", "The room has been decorated by the children."],
+    correctIndex: 0,
+    explanation: "The singular subject \"the room\" takes is being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-044",
+    question: "Change into Passive Voice: He is painting the walls.",
+    options: ["The walls are painted by him.", "The walls were being painted by him.", "The walls have been painted by him.", "The walls are being painted by him."],
+    correctIndex: 3,
+    explanation: "The plural subject \"the walls\" requires \"are being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-045",
+    question: "Change into Passive Voice: The farmer is harvesting the crops.",
+    options: ["The crops are harvested by the farmer.", "The crops are being harvested by the farmer.", "The crops were being harvested by the farmer.", "The crops have been harvested by the farmer."],
+    correctIndex: 1,
+    explanation: "Present Continuous Passive Voice uses are being + harvested.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-046",
+    question: "Change into Passive Voice: She is baking a cake.",
+    options: ["A cake is baked by her.", "A cake was being baked by her.", "A cake is being baked by her.", "A cake has been baked by her."],
+    correctIndex: 2,
+    explanation: "The structure is being + baked preserves the Present Continuous Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-047",
+    question: "Change into Passive Voice: They are constructing a new school.",
+    options: ["A new school is being constructed by them.", "A new school is constructed by them.", "A new school was being constructed by them.", "A new school has been constructed by them."],
+    correctIndex: 0,
+    explanation: "The singular object becomes the subject and takes is being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-048",
+    question: "Change into Passive Voice: The nurse is helping the patient.",
+    options: ["The patient is helped by the nurse.", "The patient was being helped by the nurse.", "The patient has been helped by the nurse.", "The patient is being helped by the nurse."],
+    correctIndex: 3,
+    explanation: "The Present Continuous Passive structure is is being + helped.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-049",
+    question: "Change into Passive Voice: The students are answering the questions.",
+    options: ["The questions are answered by the students.", "The questions are being answered by the students.", "The questions were being answered by the students.", "The questions have been answered by the students."],
+    correctIndex: 1,
+    explanation: "The plural subject \"the questions\" requires are being + answered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-050",
+    question: "Change into Passive Voice: My brother is operating the computer.",
+    options: ["The computer is operated by my brother.", "The computer was being operated by my brother.", "The computer is being operated by my brother.", "The computer has been operated by my brother."],
+    correctIndex: 2,
+    explanation: "Present Continuous Passive Voice uses is being + operated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-051",
+    question: "Change into Passive Voice: He has completed his homework.",
+    options: ["His homework has been completed by him.", "His homework is completed by him.", "His homework was completed by him.", "His homework had been completed by him."],
+    correctIndex: 0,
+    explanation: "Present Perfect Passive Voice uses has/have + been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-052",
+    question: "Change into Passive Voice: She has written a poem.",
+    options: ["A poem is written by her.", "A poem was written by her.", "A poem had been written by her.", "A poem has been written by her."],
+    correctIndex: 3,
+    explanation: "The singular subject \"a poem\" requires has been + written.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-053",
+    question: "Change into Passive Voice: They have finished the project.",
+    options: ["The project is finished by them.", "The project has been finished by them.", "The project was finished by them.", "The project had been finished by them."],
+    correctIndex: 1,
+    explanation: "The new singular subject requires \"has been\" instead of \"have been\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-054",
+    question: "Change into Passive Voice: I have read the book.",
+    options: ["The book is read by me.", "The book was read by me.", "The book has been read by me.", "The book had been read by me."],
+    correctIndex: 2,
+    explanation: "Present Perfect Passive Voice requires has been + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-055",
+    question: "Change into Passive Voice: The police have arrested the thief.",
+    options: ["The thief has been arrested by the police.", "The thief is arrested by the police.", "The thief was arrested by the police.", "The thief had been arrested by the police."],
+    correctIndex: 0,
+    explanation: "The singular subject \"the thief\" requires has been + arrested.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-056",
+    question: "Change into Passive Voice: The students have submitted their assignments.",
+    options: ["Their assignments are submitted by the students.", "Their assignments were submitted by the students.", "Their assignments had been submitted by the students.", "Their assignments have been submitted by the students."],
+    correctIndex: 3,
+    explanation: "The plural subject requires have been + submitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-057",
+    question: "Change into Passive Voice: My mother has prepared lunch.",
+    options: ["Lunch is prepared by my mother.", "Lunch has been prepared by my mother.", "Lunch was prepared by my mother.", "Lunch had been prepared by my mother."],
+    correctIndex: 1,
+    explanation: "Present Perfect Passive Voice uses has been + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-058",
+    question: "Change into Passive Voice: He has broken the window.",
+    options: ["The window is broken by him.", "The window was broken by him.", "The window has been broken by him.", "The window had been broken by him."],
+    correctIndex: 2,
+    explanation: "The past participle of \"break\" is \"broken\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-059",
+    question: "Change into Passive Voice: We have planted many trees.",
+    options: ["Many trees have been planted by us.", "Many trees are planted by us.", "Many trees were planted by us.", "Many trees had been planted by us."],
+    correctIndex: 0,
+    explanation: "The plural subject \"many trees\" takes have been + planted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-060",
+    question: "Change into Passive Voice: She has bought a new dress.",
+    options: ["A new dress is bought by her.", "A new dress was bought by her.", "A new dress had been bought by her.", "A new dress has been bought by her."],
+    correctIndex: 3,
+    explanation: "The past participle of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-061",
+    question: "Change into Passive Voice: The teacher has explained the lesson.",
+    options: ["The lesson is explained by the teacher.", "The lesson has been explained by the teacher.", "The lesson was explained by the teacher.", "The lesson had been explained by the teacher."],
+    correctIndex: 1,
+    explanation: "Present Perfect Passive Voice requires has been + explained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-062",
+    question: "Change into Passive Voice: They have won the match.",
+    options: ["The match is won by them.", "The match was won by them.", "The match has been won by them.", "The match had been won by them."],
+    correctIndex: 2,
+    explanation: "The singular subject \"the match\" requires has been + won.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-063",
+    question: "Change into Passive Voice: The workers have repaired the roads.",
+    options: ["The roads have been repaired by the workers.", "The roads are repaired by the workers.", "The roads were repaired by the workers.", "The roads had been repaired by the workers."],
+    correctIndex: 0,
+    explanation: "The plural subject \"the roads\" takes have been + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-064",
+    question: "Change into Passive Voice: He has solved the problem.",
+    options: ["The problem is solved by him.", "The problem was solved by him.", "The problem had been solved by him.", "The problem has been solved by him."],
+    correctIndex: 3,
+    explanation: "The Present Perfect Passive structure is has been + solved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-065",
+    question: "Change into Passive Voice: She has cleaned the kitchen.",
+    options: ["The kitchen is cleaned by her.", "The kitchen has been cleaned by her.", "The kitchen was cleaned by her.", "The kitchen had been cleaned by her."],
+    correctIndex: 1,
+    explanation: "The singular subject \"the kitchen\" requires has been + cleaned.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-066",
+    question: "Change into Passive Voice: The company has launched a new product.",
+    options: ["A new product is launched by the company.", "A new product was launched by the company.", "A new product has been launched by the company.", "A new product had been launched by the company."],
+    correctIndex: 2,
+    explanation: "Present Perfect Passive Voice uses has been + launched.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-067",
+    question: "Change into Passive Voice: They have invited all the guests.",
+    options: ["All the guests have been invited by them.", "All the guests are invited by them.", "All the guests were invited by them.", "All the guests had been invited by them."],
+    correctIndex: 0,
+    explanation: "The plural subject requires have been + invited.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-068",
+    question: "Change into Passive Voice: My father has paid the electricity bill.",
+    options: ["The electricity bill is paid by my father.", "The electricity bill was paid by my father.", "The electricity bill had been paid by my father.", "The electricity bill has been paid by my father."],
+    correctIndex: 3,
+    explanation: "The past participle of \"pay\" is \"paid\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-069",
+    question: "Change into Passive Voice: The doctor has examined the patients.",
+    options: ["The patients are examined by the doctor.", "The patients have been examined by the doctor.", "The patients were examined by the doctor.", "The patients had been examined by the doctor."],
+    correctIndex: 1,
+    explanation: "The plural subject \"the patients\" requires have been + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-070",
+    question: "Change into Passive Voice: I have sent an email.",
+    options: ["An email is sent by me.", "An email was sent by me.", "An email has been sent by me.", "An email had been sent by me."],
+    correctIndex: 2,
+    explanation: "The past participle of \"send\" is \"sent\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-071",
+    question: "Change into Active Voice: English is taught by Mr Sharma.",
+    options: ["Mr Sharma teaches English.", "Mr Sharma taught English.", "Mr Sharma is teaching English.", "Mr Sharma has taught English."],
+    correctIndex: 0,
+    explanation: "Simple Present Passive Voice changes to subject + V1 with s/es when required.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-072",
+    question: "Change into Active Voice: The flowers are watered by the gardener.",
+    options: ["The gardener watered the flowers.", "The gardener is watering the flowers.", "The gardener has watered the flowers.", "The gardener waters the flowers."],
+    correctIndex: 3,
+    explanation: "Are + V3 changes to the Simple Present active verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-073",
+    question: "Change into Active Voice: A letter is being written by Rani.",
+    options: ["Rani writes a letter.", "Rani is writing a letter.", "Rani wrote a letter.", "Rani has written a letter."],
+    correctIndex: 1,
+    explanation: "Present Continuous Passive Voice changes to is/am/are + verb-ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-074",
+    question: "Change into Active Voice: The room is being cleaned by the servant.",
+    options: ["The servant cleans the room.", "The servant cleaned the room.", "The servant is cleaning the room.", "The servant has cleaned the room."],
+    correctIndex: 2,
+    explanation: "Is being + V3 changes to is + verb-ing in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-075",
+    question: "Change into Active Voice: The work has been completed by Ravi.",
+    options: ["Ravi has completed the work.", "Ravi completes the work.", "Ravi completed the work.", "Ravi is completing the work."],
+    correctIndex: 0,
+    explanation: "Present Perfect Passive Voice changes to has/have + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-076",
+    question: "Change into Active Voice: The books have been distributed by the teacher.",
+    options: ["The teacher distributes the books.", "The teacher distributed the books.", "The teacher is distributing the books.", "The teacher has distributed the books."],
+    correctIndex: 3,
+    explanation: "The singular active subject \"the teacher\" requires has + distributed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-077",
+    question: "Change into Active Voice: The patients are treated by the doctor.",
+    options: ["The doctor treated the patients.", "The doctor treats the patients.", "The doctor is treating the patients.", "The doctor has treated the patients."],
+    correctIndex: 1,
+    explanation: "Simple Present Passive Voice changes to the Simple Present active verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-078",
+    question: "Change into Active Voice: The road is being repaired by the workers.",
+    options: ["The workers repair the road.", "The workers repaired the road.", "The workers are repairing the road.", "The workers have repaired the road."],
+    correctIndex: 2,
+    explanation: "The plural active subject requires are + repairing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-079",
+    question: "Which is the correct passive structure of the Simple Present Tense?",
+    options: ["Object + is/am/are + V3", "Object + was/were + V3", "Object + has/have been + V3", "Object + will be + V3"],
+    correctIndex: 0,
+    explanation: "The active object becomes the passive subject, followed by is/am/are + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-080",
+    question: "Which tense is generally not converted into Passive Voice in standard school grammar?",
+    options: ["Simple Present Tense", "Present Continuous Tense", "Present Perfect Tense", "Present Perfect Continuous Tense"],
+    correctIndex: 3,
+    explanation: "Perfect Continuous passive constructions are possible but extremely uncommon and are generally avoided in school-level voice transformation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-081",
+    question: "Change into Passive Voice: He wrote a letter.",
+    options: ["A letter is written by him.", "A letter was written by him.", "A letter has been written by him.", "A letter had been written by him."],
+    correctIndex: 1,
+    explanation: "Simple Past Passive Voice uses was/were + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-082",
+    question: "Change into Passive Voice: She sang a song.",
+    options: ["A song is sung by her.", "A song has been sung by her.", "A song was sung by her.", "A song had been sung by her."],
+    correctIndex: 2,
+    explanation: "The past participle of \"sing\" is \"sung\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-083",
+    question: "Change into Passive Voice: They won the match.",
+    options: ["The match was won by them.", "The match is won by them.", "The match has been won by them.", "The match had been won by them."],
+    correctIndex: 0,
+    explanation: "The singular subject \"the match\" requires was + won.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-084",
+    question: "Change into Passive Voice: The police caught the thief.",
+    options: ["The thief is caught by the police.", "The thief has been caught by the police.", "The thief had been caught by the police.", "The thief was caught by the police."],
+    correctIndex: 3,
+    explanation: "Simple Past Passive Voice requires was + caught.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-085",
+    question: "Change into Passive Voice: My mother cooked dinner.",
+    options: ["Dinner is cooked by my mother.", "Dinner was cooked by my mother.", "Dinner has been cooked by my mother.", "Dinner had been cooked by my mother."],
+    correctIndex: 1,
+    explanation: "The active object becomes the passive subject, followed by was + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-086",
+    question: "Change into Passive Voice: The teacher punished the students.",
+    options: ["The students are punished by the teacher.", "The students have been punished by the teacher.", "The students were punished by the teacher.", "The students had been punished by the teacher."],
+    correctIndex: 2,
+    explanation: "The plural subject \"the students\" requires were + punished.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-087",
+    question: "Change into Passive Voice: He bought a new bicycle.",
+    options: ["A new bicycle was bought by him.", "A new bicycle is bought by him.", "A new bicycle has been bought by him.", "A new bicycle had been bought by him."],
+    correctIndex: 0,
+    explanation: "The past participle of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-088",
+    question: "Change into Passive Voice: The children broke the window.",
+    options: ["The window is broken by the children.", "The window has been broken by the children.", "The window had been broken by the children.", "The window was broken by the children."],
+    correctIndex: 3,
+    explanation: "The Simple Past Passive structure is was + broken.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-089",
+    question: "Change into Passive Voice: She painted the walls.",
+    options: ["The walls are painted by her.", "The walls were painted by her.", "The walls have been painted by her.", "The walls had been painted by her."],
+    correctIndex: 1,
+    explanation: "The plural subject \"the walls\" requires were + painted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-090",
+    question: "Change into Passive Voice: The farmer harvested the crops.",
+    options: ["The crops are harvested by the farmer.", "The crops have been harvested by the farmer.", "The crops were harvested by the farmer.", "The crops had been harvested by the farmer."],
+    correctIndex: 2,
+    explanation: "Simple Past Passive Voice uses were + harvested with a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-091",
+    question: "Change into Passive Voice: I completed the assignment.",
+    options: ["The assignment was completed by me.", "The assignment is completed by me.", "The assignment has been completed by me.", "The assignment had been completed by me."],
+    correctIndex: 0,
+    explanation: "The subject pronoun \"I\" changes to \"me\" after \"by\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-092",
+    question: "Change into Passive Voice: The doctor examined the patient.",
+    options: ["The patient is examined by the doctor.", "The patient has been examined by the doctor.", "The patient had been examined by the doctor.", "The patient was examined by the doctor."],
+    correctIndex: 3,
+    explanation: "Simple Past Passive Voice requires was + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-093",
+    question: "Change into Passive Voice: They built a new hospital.",
+    options: ["A new hospital is built by them.", "A new hospital was built by them.", "A new hospital has been built by them.", "A new hospital had been built by them."],
+    correctIndex: 1,
+    explanation: "The past participle of \"build\" is \"built\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-094",
+    question: "Change into Passive Voice: She washed the clothes.",
+    options: ["The clothes are washed by her.", "The clothes have been washed by her.", "The clothes were washed by her.", "The clothes had been washed by her."],
+    correctIndex: 2,
+    explanation: "The plural subject \"the clothes\" requires were + washed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-095",
+    question: "Change into Passive Voice: The principal distributed the prizes.",
+    options: ["The prizes were distributed by the principal.", "The prizes are distributed by the principal.", "The prizes have been distributed by the principal.", "The prizes had been distributed by the principal."],
+    correctIndex: 0,
+    explanation: "The Simple Past Passive structure is were + distributed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-096",
+    question: "Change into Passive Voice: He opened the gate.",
+    options: ["The gate is opened by him.", "The gate has been opened by him.", "The gate had been opened by him.", "The gate was opened by him."],
+    correctIndex: 3,
+    explanation: "The singular subject \"the gate\" requires was + opened.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-097",
+    question: "Change into Passive Voice: The gardener planted flowers.",
+    options: ["Flowers are planted by the gardener.", "Flowers were planted by the gardener.", "Flowers have been planted by the gardener.", "Flowers had been planted by the gardener."],
+    correctIndex: 1,
+    explanation: "The plural object becomes the subject and takes were + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-098",
+    question: "Change into Passive Voice: The students answered all the questions.",
+    options: ["All the questions are answered by the students.", "All the questions have been answered by the students.", "All the questions were answered by the students.", "All the questions had been answered by the students."],
+    correctIndex: 2,
+    explanation: "Simple Past Passive Voice uses were + answered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-099",
+    question: "Change into Passive Voice: My father repaired the television.",
+    options: ["The television was repaired by my father.", "The television is repaired by my father.", "The television has been repaired by my father.", "The television had been repaired by my father."],
+    correctIndex: 0,
+    explanation: "The singular subject \"the television\" requires was + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-100",
+    question: "Change into Passive Voice: The postman delivered the parcel.",
+    options: ["The parcel is delivered by the postman.", "The parcel has been delivered by the postman.", "The parcel had been delivered by the postman.", "The parcel was delivered by the postman."],
+    correctIndex: 3,
+    explanation: "The Simple Past Passive structure is was + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-101",
+    question: "Change into Passive Voice: The carpenter made a table.",
+    options: ["A table was made by the carpenter.", "A table is made by the carpenter.", "A table has been made by the carpenter.", "A table had been made by the carpenter."],
+    correctIndex: 0,
+    explanation: "Simple Past Passive Voice uses was/were + past participle (V3).",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-102",
+    question: "Change into Passive Voice: The boy threw a stone.",
+    options: ["A stone is thrown by the boy.", "A stone has been thrown by the boy.", "A stone was thrown by the boy.", "A stone had been thrown by the boy."],
+    correctIndex: 2,
+    explanation: "The past participle of \"throw\" is \"thrown\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-103",
+    question: "Change into Passive Voice: She taught us English.",
+    options: ["We are taught English by her.", "We were taught English by her.", "We have been taught English by her.", "We had been taught English by her."],
+    correctIndex: 1,
+    explanation: "The object pronoun \"us\" becomes \"we\" and takes were + taught.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-104",
+    question: "Change into Passive Voice: He gave me a gift.",
+    options: ["I am given a gift by him.", "I have been given a gift by him.", "I had been given a gift by him.", "I was given a gift by him."],
+    correctIndex: 3,
+    explanation: "The indirect object \"me\" becomes \"I\", followed by was + given.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-105",
+    question: "Change into Passive Voice: The storm damaged several houses.",
+    options: ["Several houses were damaged by the storm.", "Several houses are damaged by the storm.", "Several houses have been damaged by the storm.", "Several houses had been damaged by the storm."],
+    correctIndex: 0,
+    explanation: "The plural subject requires were + damaged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-106",
+    question: "Change into Passive Voice: The king rewarded the soldier.",
+    options: ["The soldier is rewarded by the king.", "The soldier was rewarded by the king.", "The soldier has been rewarded by the king.", "The soldier had been rewarded by the king."],
+    correctIndex: 1,
+    explanation: "The singular subject takes was + rewarded in the Simple Past Passive.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-107",
+    question: "Change into Passive Voice: The company employed fifty workers.",
+    options: ["Fifty workers are employed by the company.", "Fifty workers have been employed by the company.", "Fifty workers were employed by the company.", "Fifty workers had been employed by the company."],
+    correctIndex: 2,
+    explanation: "The plural subject requires were + employed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-108",
+    question: "Change into Passive Voice: She lost her purse.",
+    options: ["Her purse is lost by her.", "Her purse has been lost by her.", "Her purse had been lost by her.", "Her purse was lost by her."],
+    correctIndex: 3,
+    explanation: "The past participle of \"lose\" is \"lost\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-109",
+    question: "Change into Passive Voice: The audience appreciated the performance.",
+    options: ["The performance was appreciated by the audience.", "The performance is appreciated by the audience.", "The performance has been appreciated by the audience.", "The performance had been appreciated by the audience."],
+    correctIndex: 0,
+    explanation: "Simple Past Passive Voice uses was + appreciated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-110",
+    question: "Change into Passive Voice: The librarian issued five books.",
+    options: ["Five books are issued by the librarian.", "Five books were issued by the librarian.", "Five books have been issued by the librarian.", "Five books had been issued by the librarian."],
+    correctIndex: 1,
+    explanation: "The plural subject \"five books\" takes were + issued.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-111",
+    question: "Change into Passive Voice: He was writing a letter.",
+    options: ["A letter was written by him.", "A letter is being written by him.", "A letter was being written by him.", "A letter had been written by him."],
+    correctIndex: 2,
+    explanation: "Past Continuous Passive Voice uses was/were + being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-112",
+    question: "Change into Passive Voice: They were playing cricket.",
+    options: ["Cricket was being played by them.", "Cricket was played by them.", "Cricket is being played by them.", "Cricket had been played by them."],
+    correctIndex: 0,
+    explanation: "The singular subject \"cricket\" requires was being + played.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-113",
+    question: "Change into Passive Voice: She was preparing breakfast.",
+    options: ["Breakfast was prepared by her.", "Breakfast is being prepared by her.", "Breakfast had been prepared by her.", "Breakfast was being prepared by her."],
+    correctIndex: 3,
+    explanation: "An ongoing past action is expressed using was being + V3 in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-114",
+    question: "Change into Passive Voice: The workers were repairing the road.",
+    options: ["The road was repaired by the workers.", "The road was being repaired by the workers.", "The road is being repaired by the workers.", "The road had been repaired by the workers."],
+    correctIndex: 1,
+    explanation: "Past Continuous Passive Voice requires was being + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-115",
+    question: "Change into Passive Voice: The teacher was checking the answer sheets.",
+    options: ["The answer sheets were checked by the teacher.", "The answer sheets are being checked by the teacher.", "The answer sheets were being checked by the teacher.", "The answer sheets had been checked by the teacher."],
+    correctIndex: 2,
+    explanation: "The plural subject requires were being + checked.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-116",
+    question: "Change into Passive Voice: I was reading a novel.",
+    options: ["A novel was being read by me.", "A novel was read by me.", "A novel is being read by me.", "A novel had been read by me."],
+    correctIndex: 0,
+    explanation: "The singular subject \"a novel\" takes was being + read.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-117",
+    question: "Change into Passive Voice: The boys were flying kites.",
+    options: ["Kites were flown by the boys.", "Kites are being flown by the boys.", "Kites had been flown by the boys.", "Kites were being flown by the boys."],
+    correctIndex: 3,
+    explanation: "The Past Continuous Passive structure is were being + flown.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-118",
+    question: "Change into Passive Voice: My mother was washing the clothes.",
+    options: ["The clothes were washed by my mother.", "The clothes were being washed by my mother.", "The clothes are being washed by my mother.", "The clothes had been washed by my mother."],
+    correctIndex: 1,
+    explanation: "The plural subject \"the clothes\" requires were being + washed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-119",
+    question: "Change into Passive Voice: The police were investigating the case.",
+    options: ["The case was investigated by the police.", "The case is being investigated by the police.", "The case was being investigated by the police.", "The case had been investigated by the police."],
+    correctIndex: 2,
+    explanation: "Past Continuous Passive Voice uses was being + investigated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-120",
+    question: "Change into Passive Voice: She was decorating the classroom.",
+    options: ["The classroom was being decorated by her.", "The classroom was decorated by her.", "The classroom is being decorated by her.", "The classroom had been decorated by her."],
+    correctIndex: 0,
+    explanation: "The singular subject requires was being + decorated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-121",
+    question: "Change into Passive Voice: The children were collecting flowers.",
+    options: ["Flowers were collected by the children.", "Flowers are being collected by the children.", "Flowers had been collected by the children.", "Flowers were being collected by the children."],
+    correctIndex: 3,
+    explanation: "The plural subject \"flowers\" requires were being + collected.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-122",
+    question: "Change into Passive Voice: The mechanic was fixing the engine.",
+    options: ["The engine was fixed by the mechanic.", "The engine was being fixed by the mechanic.", "The engine is being fixed by the mechanic.", "The engine had been fixed by the mechanic."],
+    correctIndex: 1,
+    explanation: "Was being + V3 preserves the Past Continuous Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-123",
+    question: "Change into Passive Voice: We were discussing the problem.",
+    options: ["The problem was discussed by us.", "The problem is being discussed by us.", "The problem was being discussed by us.", "The problem had been discussed by us."],
+    correctIndex: 2,
+    explanation: "The singular subject \"the problem\" takes was being + discussed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-124",
+    question: "Change into Passive Voice: The farmer was watering the crops.",
+    options: ["The crops were being watered by the farmer.", "The crops were watered by the farmer.", "The crops are being watered by the farmer.", "The crops had been watered by the farmer."],
+    correctIndex: 0,
+    explanation: "Past Continuous Passive Voice requires were being + watered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-125",
+    question: "Change into Passive Voice: The nurse was giving medicine to the patient.",
+    options: ["Medicine was given to the patient by the nurse.", "Medicine is being given to the patient by the nurse.", "Medicine had been given to the patient by the nurse.", "Medicine was being given to the patient by the nurse."],
+    correctIndex: 3,
+    explanation: "The past participle of \"give\" is \"given\", preceded by was being.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-126",
+    question: "Change into Passive Voice: He was painting a portrait.",
+    options: ["A portrait was painted by him.", "A portrait was being painted by him.", "A portrait is being painted by him.", "A portrait had been painted by him."],
+    correctIndex: 1,
+    explanation: "The Past Continuous Passive structure is was being + painted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-127",
+    question: "Change into Passive Voice: They were carrying heavy boxes.",
+    options: ["Heavy boxes were carried by them.", "Heavy boxes are being carried by them.", "Heavy boxes were being carried by them.", "Heavy boxes had been carried by them."],
+    correctIndex: 2,
+    explanation: "The plural subject requires were being + carried.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-128",
+    question: "Change into Passive Voice: The chef was preparing a special dish.",
+    options: ["A special dish was being prepared by the chef.", "A special dish was prepared by the chef.", "A special dish is being prepared by the chef.", "A special dish had been prepared by the chef."],
+    correctIndex: 0,
+    explanation: "Past Continuous Passive Voice uses was being + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-129",
+    question: "Change into Passive Voice: The students were solving mathematical problems.",
+    options: ["Mathematical problems were solved by the students.", "Mathematical problems are being solved by the students.", "Mathematical problems had been solved by the students.", "Mathematical problems were being solved by the students."],
+    correctIndex: 3,
+    explanation: "The plural subject takes were being + solved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-130",
+    question: "Change into Passive Voice: The gardener was cutting the grass.",
+    options: ["The grass was cut by the gardener.", "The grass was being cut by the gardener.", "The grass is being cut by the gardener.", "The grass had been cut by the gardener."],
+    correctIndex: 1,
+    explanation: "The past participle of \"cut\" is \"cut\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-131",
+    question: "Change into Passive Voice: He had completed the work.",
+    options: ["The work was completed by him.", "The work has been completed by him.", "The work had been completed by him.", "The work was being completed by him."],
+    correctIndex: 2,
+    explanation: "Past Perfect Passive Voice uses had been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-132",
+    question: "Change into Passive Voice: She had written a letter.",
+    options: ["A letter had been written by her.", "A letter was written by her.", "A letter has been written by her.", "A letter was being written by her."],
+    correctIndex: 0,
+    explanation: "Had been + written preserves the Past Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-133",
+    question: "Change into Passive Voice: They had finished the project.",
+    options: ["The project was finished by them.", "The project has been finished by them.", "The project was being finished by them.", "The project had been finished by them."],
+    correctIndex: 3,
+    explanation: "Past Perfect Passive Voice requires had been + finished.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-134",
+    question: "Change into Passive Voice: The police had arrested the criminal.",
+    options: ["The criminal was arrested by the police.", "The criminal had been arrested by the police.", "The criminal has been arrested by the police.", "The criminal was being arrested by the police."],
+    correctIndex: 1,
+    explanation: "The auxiliary \"had\" is followed by been + V3 in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-135",
+    question: "Change into Passive Voice: My mother had cooked dinner.",
+    options: ["Dinner was cooked by my mother.", "Dinner has been cooked by my mother.", "Dinner had been cooked by my mother.", "Dinner was being cooked by my mother."],
+    correctIndex: 2,
+    explanation: "The Past Perfect Passive structure is had been + cooked.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-136",
+    question: "Change into Passive Voice: The students had submitted their assignments.",
+    options: ["Their assignments had been submitted by the students.", "Their assignments were submitted by the students.", "Their assignments have been submitted by the students.", "Their assignments were being submitted by the students."],
+    correctIndex: 0,
+    explanation: "Had been is used with both singular and plural subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-137",
+    question: "Change into Passive Voice: He had broken the glass.",
+    options: ["The glass was broken by him.", "The glass has been broken by him.", "The glass was being broken by him.", "The glass had been broken by him."],
+    correctIndex: 3,
+    explanation: "The past participle of \"break\" is \"broken\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-138",
+    question: "Change into Passive Voice: The workers had constructed the bridge.",
+    options: ["The bridge was constructed by the workers.", "The bridge had been constructed by the workers.", "The bridge has been constructed by the workers.", "The bridge was being constructed by the workers."],
+    correctIndex: 1,
+    explanation: "Past Perfect Passive Voice uses had been + constructed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-139",
+    question: "Change into Passive Voice: She had bought a new bag.",
+    options: ["A new bag was bought by her.", "A new bag has been bought by her.", "A new bag had been bought by her.", "A new bag was being bought by her."],
+    correctIndex: 2,
+    explanation: "The past participle of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-140",
+    question: "Change into Passive Voice: The teacher had explained the chapter.",
+    options: ["The chapter had been explained by the teacher.", "The chapter was explained by the teacher.", "The chapter has been explained by the teacher.", "The chapter was being explained by the teacher."],
+    correctIndex: 0,
+    explanation: "The correct passive structure is had been + explained.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-141",
+    question: "Change into Passive Voice: I had sent the message.",
+    options: ["The message was sent by me.", "The message has been sent by me.", "The message was being sent by me.", "The message had been sent by me."],
+    correctIndex: 3,
+    explanation: "Past Perfect Passive Voice requires had been + sent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-142",
+    question: "Change into Passive Voice: The farmer had harvested the crops.",
+    options: ["The crops were harvested by the farmer.", "The crops had been harvested by the farmer.", "The crops have been harvested by the farmer.", "The crops were being harvested by the farmer."],
+    correctIndex: 1,
+    explanation: "Had been + harvested preserves the original tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-143",
+    question: "Change into Passive Voice: They had invited all the relatives.",
+    options: ["All the relatives were invited by them.", "All the relatives have been invited by them.", "All the relatives had been invited by them.", "All the relatives were being invited by them."],
+    correctIndex: 2,
+    explanation: "Past Perfect Passive Voice uses had been + invited.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-144",
+    question: "Change into Passive Voice: She had washed the dishes.",
+    options: ["The dishes had been washed by her.", "The dishes were washed by her.", "The dishes have been washed by her.", "The dishes were being washed by her."],
+    correctIndex: 0,
+    explanation: "The plural subject also takes had been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-145",
+    question: "Change into Passive Voice: The doctor had examined the patient.",
+    options: ["The patient was examined by the doctor.", "The patient has been examined by the doctor.", "The patient was being examined by the doctor.", "The patient had been examined by the doctor."],
+    correctIndex: 3,
+    explanation: "The Past Perfect Passive structure is had been + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-146",
+    question: "Change into Passive Voice: The principal had signed the certificates.",
+    options: ["The certificates were signed by the principal.", "The certificates had been signed by the principal.", "The certificates have been signed by the principal.", "The certificates were being signed by the principal."],
+    correctIndex: 1,
+    explanation: "The active object becomes the passive subject, followed by had been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-147",
+    question: "Change into Passive Voice: He had locked the door.",
+    options: ["The door was locked by him.", "The door has been locked by him.", "The door had been locked by him.", "The door was being locked by him."],
+    correctIndex: 2,
+    explanation: "Had been + locked is the correct Past Perfect Passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-148",
+    question: "Change into Passive Voice: We had arranged the furniture.",
+    options: ["The furniture had been arranged by us.", "The furniture was arranged by us.", "The furniture has been arranged by us.", "The furniture was being arranged by us."],
+    correctIndex: 0,
+    explanation: "The subject pronoun \"we\" changes to \"us\" after \"by\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-149",
+    question: "Change into Passive Voice: The company had delivered the goods.",
+    options: ["The goods were delivered by the company.", "The goods have been delivered by the company.", "The goods were being delivered by the company.", "The goods had been delivered by the company."],
+    correctIndex: 3,
+    explanation: "Past Perfect Passive Voice requires had been + delivered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-150",
+    question: "Change into Passive Voice: The children had decorated the hall.",
+    options: ["The hall was decorated by the children.", "The hall had been decorated by the children.", "The hall has been decorated by the children.", "The hall was being decorated by the children."],
+    correctIndex: 1,
+    explanation: "The correct passive structure is had been + decorated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-151",
+    question: "Change into Active Voice: The letter was written by Sita.",
+    options: ["Sita writes the letter.", "Sita has written the letter.", "Sita wrote the letter.", "Sita had written the letter."],
+    correctIndex: 2,
+    explanation: "Simple Past Passive Voice changes to subject + V2 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-152",
+    question: "Change into Active Voice: The match was won by our team.",
+    options: ["Our team won the match.", "Our team wins the match.", "Our team has won the match.", "Our team had won the match."],
+    correctIndex: 0,
+    explanation: "Was + won changes to the Simple Past active verb \"won\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-153",
+    question: "Change into Active Voice: The room was being cleaned by Ravi.",
+    options: ["Ravi cleaned the room.", "Ravi is cleaning the room.", "Ravi had cleaned the room.", "Ravi was cleaning the room."],
+    correctIndex: 3,
+    explanation: "Past Continuous Passive Voice changes to was/were + verb-ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-154",
+    question: "Change into Active Voice: The books were being arranged by the librarian.",
+    options: ["The librarian arranged the books.", "The librarian was arranging the books.", "The librarian is arranging the books.", "The librarian had arranged the books."],
+    correctIndex: 1,
+    explanation: "The singular active subject requires was + arranging.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-155",
+    question: "Change into Active Voice: The project had been completed by the students.",
+    options: ["The students completed the project.", "The students have completed the project.", "The students had completed the project.", "The students were completing the project."],
+    correctIndex: 2,
+    explanation: "Past Perfect Passive Voice changes to had + V3 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-156",
+    question: "Change into Active Voice: The meal had been prepared by the cook.",
+    options: ["The cook had prepared the meal.", "The cook prepared the meal.", "The cook has prepared the meal.", "The cook was preparing the meal."],
+    correctIndex: 0,
+    explanation: "Had been + V3 changes to had + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-157",
+    question: "Change into Active Voice: The thief was caught by the policeman.",
+    options: ["The policeman catches the thief.", "The policeman has caught the thief.", "The policeman had caught the thief.", "The policeman caught the thief."],
+    correctIndex: 3,
+    explanation: "The Simple Past active form of \"catch\" is \"caught\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-158",
+    question: "Which is the correct passive structure of the Simple Past Tense?",
+    options: ["Subject + is/am/are + V3", "Subject + was/were + V3", "Subject + had been + V3", "Subject + was/were + being + V3"],
+    correctIndex: 1,
+    explanation: "Simple Past Passive Voice requires was/were followed by the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-159",
+    question: "Which is the correct passive structure of the Past Continuous Tense?",
+    options: ["Subject + was/were + V3", "Subject + had been + V3", "Subject + was/were + being + V3", "Subject + is/am/are + being + V3"],
+    correctIndex: 2,
+    explanation: "The word \"being\" is used to preserve the continuous aspect in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-160",
+    question: "Which is the correct passive structure of the Past Perfect Tense?",
+    options: ["Subject + had been + V3", "Subject + has been + V3", "Subject + was being + V3", "Subject + had + V3"],
+    correctIndex: 0,
+    explanation: "Past Perfect Passive Voice requires had been followed by the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-161",
+    question: "Change into Passive Voice: He will write a letter.",
+    options: ["A letter is written by him.", "A letter was written by him.", "A letter will have been written by him.", "A letter will be written by him."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice uses will be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-162",
+    question: "Change into Passive Voice: She will sing a song.",
+    options: ["A song will have been sung by her.", "A song will be sung by her.", "A song is sung by her.", "A song was sung by her."],
+    correctIndex: 1,
+    explanation: "The past participle of \"sing\" is \"sung\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-163",
+    question: "Change into Passive Voice: They will complete the project.",
+    options: ["The project is completed by them.", "The project has been completed by them.", "The project will be completed by them.", "The project will have been completed by them."],
+    correctIndex: 2,
+    explanation: "Simple Future Passive Voice requires will be + completed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-164",
+    question: "Change into Passive Voice: The teacher will explain the lesson.",
+    options: ["The lesson will be explained by the teacher.", "The lesson is explained by the teacher.", "The lesson was explained by the teacher.", "The lesson will have been explained by the teacher."],
+    correctIndex: 0,
+    explanation: "The active object becomes the passive subject, followed by will be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-165",
+    question: "Change into Passive Voice: We will plant trees.",
+    options: ["Trees are planted by us.", "Trees were planted by us.", "Trees will have been planted by us.", "Trees will be planted by us."],
+    correctIndex: 3,
+    explanation: "Will be is used with both singular and plural subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-166",
+    question: "Change into Passive Voice: My mother will prepare dinner.",
+    options: ["Dinner is prepared by my mother.", "Dinner will be prepared by my mother.", "Dinner was prepared by my mother.", "Dinner will have been prepared by my mother."],
+    correctIndex: 1,
+    explanation: "The Simple Future Passive structure is will be + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-167",
+    question: "Change into Passive Voice: The police will investigate the matter.",
+    options: ["The matter is investigated by the police.", "The matter has been investigated by the police.", "The matter will be investigated by the police.", "The matter will have been investigated by the police."],
+    correctIndex: 2,
+    explanation: "Simple Future Passive Voice uses will be + investigated.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-168",
+    question: "Change into Passive Voice: She will buy a new dress.",
+    options: ["A new dress will be bought by her.", "A new dress is bought by her.", "A new dress was bought by her.", "A new dress will have been bought by her."],
+    correctIndex: 0,
+    explanation: "The past participle of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-169",
+    question: "Change into Passive Voice: The workers will repair the road.",
+    options: ["The road is repaired by the workers.", "The road was repaired by the workers.", "The road will have been repaired by the workers.", "The road will be repaired by the workers."],
+    correctIndex: 3,
+    explanation: "Will be + repaired preserves the Simple Future Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-170",
+    question: "Change into Passive Voice: I will send an email.",
+    options: ["An email is sent by me.", "An email will be sent by me.", "An email was sent by me.", "An email will have been sent by me."],
+    correctIndex: 1,
+    explanation: "The past participle of \"send\" is \"sent\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-171",
+    question: "Change into Passive Voice: The principal will distribute the prizes.",
+    options: ["The prizes are distributed by the principal.", "The prizes were distributed by the principal.", "The prizes will be distributed by the principal.", "The prizes will have been distributed by the principal."],
+    correctIndex: 2,
+    explanation: "The Simple Future Passive structure is will be + distributed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-172",
+    question: "Change into Passive Voice: The farmer will harvest the crops.",
+    options: ["The crops will be harvested by the farmer.", "The crops are harvested by the farmer.", "The crops were harvested by the farmer.", "The crops will have been harvested by the farmer."],
+    correctIndex: 0,
+    explanation: "The plural subject takes will be + harvested.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-173",
+    question: "Change into Passive Voice: He will open the shop tomorrow.",
+    options: ["The shop is opened by him tomorrow.", "The shop was opened by him tomorrow.", "The shop will have been opened by him tomorrow.", "The shop will be opened by him tomorrow."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice requires will be + opened.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-174",
+    question: "Change into Passive Voice: They will organise a cultural programme.",
+    options: ["A cultural programme is organised by them.", "A cultural programme will be organised by them.", "A cultural programme was organised by them.", "A cultural programme will have been organised by them."],
+    correctIndex: 1,
+    explanation: "The object becomes the subject, followed by will be + organised.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-175",
+    question: "Change into Passive Voice: The doctor will examine the patients.",
+    options: ["The patients are examined by the doctor.", "The patients were examined by the doctor.", "The patients will be examined by the doctor.", "The patients will have been examined by the doctor."],
+    correctIndex: 2,
+    explanation: "Simple Future Passive Voice uses will be + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-176",
+    question: "Change into Passive Voice: She will decorate the room.",
+    options: ["The room will be decorated by her.", "The room is decorated by her.", "The room was decorated by her.", "The room will have been decorated by her."],
+    correctIndex: 0,
+    explanation: "Will be + decorated is the correct Simple Future Passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-177",
+    question: "Change into Passive Voice: The company will launch a new product.",
+    options: ["A new product is launched by the company.", "A new product was launched by the company.", "A new product will have been launched by the company.", "A new product will be launched by the company."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice requires will be + launched.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-178",
+    question: "Change into Passive Voice: The students will answer the questions.",
+    options: ["The questions are answered by the students.", "The questions will be answered by the students.", "The questions were answered by the students.", "The questions will have been answered by the students."],
+    correctIndex: 1,
+    explanation: "The plural subject requires will be + answered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-179",
+    question: "Change into Passive Voice: My father will pay the bill.",
+    options: ["The bill is paid by my father.", "The bill was paid by my father.", "The bill will be paid by my father.", "The bill will have been paid by my father."],
+    correctIndex: 2,
+    explanation: "The past participle of \"pay\" is \"paid\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-180",
+    question: "Change into Passive Voice: The government will build a new hospital.",
+    options: ["A new hospital will be built by the government.", "A new hospital is built by the government.", "A new hospital was built by the government.", "A new hospital will have been built by the government."],
+    correctIndex: 0,
+    explanation: "The past participle of \"build\" is \"built\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-181",
+    question: "Change into Passive Voice: He will help the poor.",
+    options: ["The poor are helped by him.", "The poor were helped by him.", "The poor will have been helped by him.", "The poor will be helped by him."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice requires will be + helped.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-182",
+    question: "Change into Passive Voice: The librarian will issue the books.",
+    options: ["The books are issued by the librarian.", "The books will be issued by the librarian.", "The books were issued by the librarian.", "The books will have been issued by the librarian."],
+    correctIndex: 1,
+    explanation: "The Simple Future Passive structure is will be + issued.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-183",
+    question: "Change into Passive Voice: She will wash the clothes.",
+    options: ["The clothes are washed by her.", "The clothes were washed by her.", "The clothes will be washed by her.", "The clothes will have been washed by her."],
+    correctIndex: 2,
+    explanation: "The active object becomes the passive subject, followed by will be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-184",
+    question: "Change into Passive Voice: They will invite the guests.",
+    options: ["The guests will be invited by them.", "The guests are invited by them.", "The guests were invited by them.", "The guests will have been invited by them."],
+    correctIndex: 0,
+    explanation: "Will be + invited preserves the Simple Future Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-185",
+    question: "Change into Passive Voice: The mechanic will fix the machine.",
+    options: ["The machine is fixed by the mechanic.", "The machine was fixed by the mechanic.", "The machine will have been fixed by the mechanic.", "The machine will be fixed by the mechanic."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice uses will be + fixed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-186",
+    question: "Change into Passive Voice: The committee will select the candidates.",
+    options: ["The candidates are selected by the committee.", "The candidates will be selected by the committee.", "The candidates were selected by the committee.", "The candidates will have been selected by the committee."],
+    correctIndex: 1,
+    explanation: "The plural subject takes will be + selected.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-187",
+    question: "Change into Passive Voice: He will solve the problem.",
+    options: ["The problem is solved by him.", "The problem was solved by him.", "The problem will be solved by him.", "The problem will have been solved by him."],
+    correctIndex: 2,
+    explanation: "The correct Simple Future Passive structure is will be + solved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-188",
+    question: "Change into Passive Voice: The postman will deliver the parcel.",
+    options: ["The parcel will be delivered by the postman.", "The parcel is delivered by the postman.", "The parcel was delivered by the postman.", "The parcel will have been delivered by the postman."],
+    correctIndex: 0,
+    explanation: "Simple Future Passive Voice requires will be + delivered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-189",
+    question: "Change into Passive Voice: The gardener will water the plants.",
+    options: ["The plants are watered by the gardener.", "The plants were watered by the gardener.", "The plants will have been watered by the gardener.", "The plants will be watered by the gardener."],
+    correctIndex: 3,
+    explanation: "Will be + watered is the correct passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-190",
+    question: "Change into Passive Voice: The school will announce the results.",
+    options: ["The results are announced by the school.", "The results will be announced by the school.", "The results were announced by the school.", "The results will have been announced by the school."],
+    correctIndex: 1,
+    explanation: "Simple Future Passive Voice uses will be + announced.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-191",
+    question: "Change into Passive Voice: He will have completed the work by Monday.",
+    options: ["The work will be completed by him by Monday.", "The work has been completed by him by Monday.", "The work will have been completed by him by Monday.", "The work had been completed by him by Monday."],
+    correctIndex: 2,
+    explanation: "Future Perfect Passive Voice uses will have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-192",
+    question: "Change into Passive Voice: She will have written the report by tomorrow.",
+    options: ["The report will have been written by her by tomorrow.", "The report will be written by her by tomorrow.", "The report has been written by her by tomorrow.", "The report had been written by her by tomorrow."],
+    correctIndex: 0,
+    explanation: "Will have been + written preserves the Future Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-193",
+    question: "Change into Passive Voice: They will have finished the project by next week.",
+    options: ["The project will be finished by them by next week.", "The project has been finished by them by next week.", "The project had been finished by them by next week.", "The project will have been finished by them by next week."],
+    correctIndex: 3,
+    explanation: "Future Perfect Passive Voice requires will have been + finished.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-194",
+    question: "Change into Passive Voice: The workers will have constructed the bridge by December.",
+    options: ["The bridge will be constructed by the workers by December.", "The bridge will have been constructed by the workers by December.", "The bridge has been constructed by the workers by December.", "The bridge had been constructed by the workers by December."],
+    correctIndex: 1,
+    explanation: "The Future Perfect Passive structure is will have been + constructed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-195",
+    question: "Change into Passive Voice: The students will have submitted their assignments by Friday.",
+    options: ["Their assignments will be submitted by the students by Friday.", "Their assignments have been submitted by the students by Friday.", "Their assignments will have been submitted by the students by Friday.", "Their assignments had been submitted by the students by Friday."],
+    correctIndex: 2,
+    explanation: "Will have been is used with both singular and plural subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-196",
+    question: "Change into Passive Voice: My mother will have prepared lunch by noon.",
+    options: ["Lunch will have been prepared by my mother by noon.", "Lunch will be prepared by my mother by noon.", "Lunch has been prepared by my mother by noon.", "Lunch had been prepared by my mother by noon."],
+    correctIndex: 0,
+    explanation: "Future Perfect Passive Voice requires will have been + prepared.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-197",
+    question: "Change into Passive Voice: The teacher will have checked the notebooks by evening.",
+    options: ["The notebooks will be checked by the teacher by evening.", "The notebooks have been checked by the teacher by evening.", "The notebooks had been checked by the teacher by evening.", "The notebooks will have been checked by the teacher by evening."],
+    correctIndex: 3,
+    explanation: "Will have been + checked preserves the Future Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-198",
+    question: "Change into Passive Voice: The farmer will have harvested the crops by next month.",
+    options: ["The crops will be harvested by the farmer by next month.", "The crops will have been harvested by the farmer by next month.", "The crops have been harvested by the farmer by next month.", "The crops had been harvested by the farmer by next month."],
+    correctIndex: 1,
+    explanation: "The Future Perfect Passive structure is will have been + harvested.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-199",
+    question: "Change into Passive Voice: The company will have delivered the goods by Saturday.",
+    options: ["The goods will be delivered by the company by Saturday.", "The goods have been delivered by the company by Saturday.", "The goods will have been delivered by the company by Saturday.", "The goods had been delivered by the company by Saturday."],
+    correctIndex: 2,
+    explanation: "Future Perfect Passive Voice uses will have been + delivered.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-200",
+    question: "Change into Passive Voice: She will have cleaned the house before the guests arrive.",
+    options: ["The house will have been cleaned by her before the guests arrive.", "The house will be cleaned by her before the guests arrive.", "The house has been cleaned by her before the guests arrive.", "The house had been cleaned by her before the guests arrive."],
+    correctIndex: 0,
+    explanation: "Will have been + cleaned preserves the Future Perfect Tense and the original time clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-201",
+    question: "Change into Passive Voice: He will have repaired the bicycle by evening.",
+    options: ["The bicycle will be repaired by him by evening.", "The bicycle will have been repaired by him by evening.", "The bicycle has been repaired by him by evening.", "The bicycle had been repaired by him by evening."],
+    correctIndex: 1,
+    explanation: "Future Perfect Passive Voice uses will have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-202",
+    question: "Change into Passive Voice: The committee will have selected the candidates by Monday.",
+    options: ["The candidates will be selected by the committee by Monday.", "The candidates have been selected by the committee by Monday.", "The candidates will have been selected by the committee by Monday.", "The candidates had been selected by the committee by Monday."],
+    correctIndex: 2,
+    explanation: "Will have been + selected preserves the Future Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-203",
+    question: "Change into Passive Voice: I will have read the novel by tomorrow.",
+    options: ["The novel will have been read by me by tomorrow.", "The novel will be read by me by tomorrow.", "The novel has been read by me by tomorrow.", "The novel had been read by me by tomorrow."],
+    correctIndex: 0,
+    explanation: "The Future Perfect Passive structure is will have been + read.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-204",
+    question: "Change into Passive Voice: The principal will have signed the documents by noon.",
+    options: ["The documents will be signed by the principal by noon.", "The documents have been signed by the principal by noon.", "The documents had been signed by the principal by noon.", "The documents will have been signed by the principal by noon."],
+    correctIndex: 3,
+    explanation: "Future Perfect Passive Voice requires will have been + signed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-205",
+    question: "Change into Passive Voice: They will have painted the building by Sunday.",
+    options: ["The building will have been painted by them by Sunday.", "The building will be painted by them by Sunday.", "The building has been painted by them by Sunday.", "The building had been painted by them by Sunday."],
+    correctIndex: 0,
+    explanation: "The active object becomes the passive subject, followed by will have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-206",
+    question: "Change into Passive Voice: She will have arranged the books by evening.",
+    options: ["The books will be arranged by her by evening.", "The books will have been arranged by her by evening.", "The books have been arranged by her by evening.", "The books had been arranged by her by evening."],
+    correctIndex: 1,
+    explanation: "Will have been is used with both singular and plural subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-207",
+    question: "Change into Passive Voice: The doctor will have examined all the patients by noon.",
+    options: ["All the patients will be examined by the doctor by noon.", "All the patients have been examined by the doctor by noon.", "All the patients had been examined by the doctor by noon.", "All the patients will have been examined by the doctor by noon."],
+    correctIndex: 3,
+    explanation: "Future Perfect Passive Voice uses will have been + examined.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-208",
+    question: "Change into Passive Voice: We will have planted fifty trees by July.",
+    options: ["Fifty trees will be planted by us by July.", "Fifty trees have been planted by us by July.", "Fifty trees will have been planted by us by July.", "Fifty trees had been planted by us by July."],
+    correctIndex: 2,
+    explanation: "Will have been + planted preserves the Future Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-209",
+    question: "Change into Passive Voice: The mechanic will have fixed the machine by tomorrow.",
+    options: ["The machine will have been fixed by the mechanic by tomorrow.", "The machine will be fixed by the mechanic by tomorrow.", "The machine has been fixed by the mechanic by tomorrow.", "The machine had been fixed by the mechanic by tomorrow."],
+    correctIndex: 0,
+    explanation: "The correct Future Perfect Passive structure is will have been + fixed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-210",
+    question: "Change into Passive Voice: He will have paid the fees by Friday.",
+    options: ["The fees will be paid by him by Friday.", "The fees will have been paid by him by Friday.", "The fees have been paid by him by Friday.", "The fees had been paid by him by Friday."],
+    correctIndex: 1,
+    explanation: "The past participle of \"pay\" is \"paid\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-211",
+    question: "Change into Active Voice: The letter will be written by Ravi.",
+    options: ["Ravi writes the letter.", "Ravi wrote the letter.", "Ravi will have written the letter.", "Ravi will write the letter."],
+    correctIndex: 3,
+    explanation: "Simple Future Passive Voice changes to subject + will + V1.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-212",
+    question: "Change into Active Voice: The prizes will be distributed by the principal.",
+    options: ["The principal distributes the prizes.", "The principal distributed the prizes.", "The principal will distribute the prizes.", "The principal will have distributed the prizes."],
+    correctIndex: 2,
+    explanation: "Will be + V3 changes to will + V1 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-213",
+    question: "Change into Active Voice: The bridge will be constructed by the workers.",
+    options: ["The workers will construct the bridge.", "The workers constructed the bridge.", "The workers construct the bridge.", "The workers will have constructed the bridge."],
+    correctIndex: 0,
+    explanation: "Simple Future Active Voice requires will + base form of the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-214",
+    question: "Change into Active Voice: The work will have been completed by Sita by Monday.",
+    options: ["Sita will complete the work by Monday.", "Sita will have completed the work by Monday.", "Sita has completed the work by Monday.", "Sita had completed the work by Monday."],
+    correctIndex: 1,
+    explanation: "Future Perfect Passive Voice changes to will have + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-215",
+    question: "Change into Active Voice: The report will have been prepared by the manager by Friday.",
+    options: ["The manager prepares the report by Friday.", "The manager will prepare the report by Friday.", "The manager has prepared the report by Friday.", "The manager will have prepared the report by Friday."],
+    correctIndex: 3,
+    explanation: "Will have been + V3 changes to will have + V3 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-216",
+    question: "Change into Active Voice: The results will be announced by the board tomorrow.",
+    options: ["The board announced the results tomorrow.", "The board has announced the results tomorrow.", "The board will announce the results tomorrow.", "The board will have announced the results tomorrow."],
+    correctIndex: 2,
+    explanation: "Simple Future Active Voice uses will + announce.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-217",
+    question: "Which is the correct passive structure of the Simple Future Tense?",
+    options: ["Subject + will be + V3", "Subject + will + V3", "Subject + will have + V3", "Subject + will being + V3"],
+    correctIndex: 0,
+    explanation: "Simple Future Passive Voice requires will be followed by the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-218",
+    question: "Which is the correct passive structure of the Future Perfect Tense?",
+    options: ["Subject + will be + V3", "Subject + will have been + V3", "Subject + will have + V3", "Subject + will been + V3"],
+    correctIndex: 1,
+    explanation: "The Future Perfect Passive structure is will have been + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-219",
+    question: "Which future tense is generally not converted into Passive Voice in school grammar?",
+    options: ["Simple Future Tense", "Future Perfect Tense", "Both Simple Future and Future Perfect", "Future Perfect Continuous Tense"],
+    correctIndex: 3,
+    explanation: "Future Perfect Continuous passive constructions are extremely uncommon and generally avoided in school grammar.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-220",
+    question: "Change into Passive Voice: The school is going to organise a competition.",
+    options: ["A competition will have been organised by the school.", "A competition was going to be organised by the school.", "A competition is going to be organised by the school.", "A competition has been organised by the school."],
+    correctIndex: 2,
+    explanation: "The passive form of \"is going to organise\" is \"is going to be organised\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-221",
+    question: "Change into Passive Voice: He can solve this problem.",
+    options: ["This problem can be solved by him.", "This problem could be solved by him.", "This problem can solved by him.", "This problem is solved by him."],
+    correctIndex: 0,
+    explanation: "Modal Passive Voice uses modal verb + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-222",
+    question: "Change into Passive Voice: She can speak English.",
+    options: ["English could be spoken by her.", "English can be spoken by her.", "English can spoken by her.", "English is spoken by her."],
+    correctIndex: 1,
+    explanation: "The modal \"can\" remains unchanged and is followed by be + spoken.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-223",
+    question: "Change into Passive Voice: They can complete the task.",
+    options: ["The task can completed by them.", "The task is completed by them.", "The task could be completed by them.", "The task can be completed by them."],
+    correctIndex: 3,
+    explanation: "Can + be + completed is the correct passive structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-224",
+    question: "Change into Passive Voice: You can answer this question.",
+    options: ["This question can answered by you.", "This question is answered by you.", "This question can be answered by you.", "This question could be answered by you."],
+    correctIndex: 2,
+    explanation: "The active object becomes the passive subject, followed by can be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-225",
+    question: "Change into Passive Voice: We can finish the work today.",
+    options: ["The work can be finished by us today.", "The work could be finished by us today.", "The work can finished by us today.", "The work is finished by us today."],
+    correctIndex: 0,
+    explanation: "The modal \"can\" is retained in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-226",
+    question: "Change into Passive Voice: He could lift the box.",
+    options: ["The box can be lifted by him.", "The box could be lifted by him.", "The box could lifted by him.", "The box was lifted by him."],
+    correctIndex: 1,
+    explanation: "The correct passive structure is could + be + lifted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-227",
+    question: "Change into Passive Voice: She could solve the puzzle.",
+    options: ["The puzzle can be solved by her.", "The puzzle was solved by her.", "The puzzle could solved by her.", "The puzzle could be solved by her."],
+    correctIndex: 3,
+    explanation: "The modal \"could\" remains unchanged during voice transformation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-228",
+    question: "Change into Passive Voice: They could repair the machine.",
+    options: ["The machine can be repaired by them.", "The machine could repaired by them.", "The machine could be repaired by them.", "The machine was repaired by them."],
+    correctIndex: 2,
+    explanation: "Modal Passive Voice requires could be + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-229",
+    question: "Change into Passive Voice: You may leave the room.",
+    options: ["The room may be left by you.", "The room might be left by you.", "The room may left by you.", "The room is left by you."],
+    correctIndex: 0,
+    explanation: "May + be + past participle is the correct passive structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-230",
+    question: "Change into Passive Voice: He may buy a new car.",
+    options: ["A new car might be bought by him.", "A new car may be bought by him.", "A new car may bought by him.", "A new car is bought by him."],
+    correctIndex: 1,
+    explanation: "The modal \"may\" remains unchanged, followed by be + bought.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-231",
+    question: "Change into Passive Voice: She may accept the offer.",
+    options: ["The offer may accepted by her.", "The offer might be accepted by her.", "The offer is accepted by her.", "The offer may be accepted by her."],
+    correctIndex: 3,
+    explanation: "The correct modal passive form is may be + accepted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-232",
+    question: "Change into Passive Voice: They may postpone the meeting.",
+    options: ["The meeting might be postponed by them.", "The meeting may postponed by them.", "The meeting may be postponed by them.", "The meeting is postponed by them."],
+    correctIndex: 2,
+    explanation: "May be + postponed preserves the original modal meaning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-233",
+    question: "Change into Passive Voice: He might win the competition.",
+    options: ["The competition might be won by him.", "The competition may be won by him.", "The competition might won by him.", "The competition was won by him."],
+    correctIndex: 0,
+    explanation: "The modal \"might\" is followed by be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-234",
+    question: "Change into Passive Voice: She might forget the address.",
+    options: ["The address may be forgotten by her.", "The address might be forgotten by her.", "The address might forgotten by her.", "The address was forgotten by her."],
+    correctIndex: 1,
+    explanation: "The past participle of \"forget\" is \"forgotten\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-235",
+    question: "Change into Passive Voice: They might cancel the programme.",
+    options: ["The programme may be cancelled by them.", "The programme might cancelled by them.", "The programme is cancelled by them.", "The programme might be cancelled by them."],
+    correctIndex: 3,
+    explanation: "Might + be + cancelled is the correct passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-236",
+    question: "Change into Passive Voice: You must obey the rules.",
+    options: ["The rules should be obeyed by you.", "The rules must obeyed by you.", "The rules must be obeyed by you.", "The rules are obeyed by you."],
+    correctIndex: 2,
+    explanation: "The modal \"must\" remains unchanged and takes be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-237",
+    question: "Change into Passive Voice: We must protect the environment.",
+    options: ["The environment must be protected by us.", "The environment should be protected by us.", "The environment must protected by us.", "The environment is protected by us."],
+    correctIndex: 0,
+    explanation: "Must be + protected expresses the original obligation in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-238",
+    question: "Change into Passive Voice: Students must follow the instructions.",
+    options: ["The instructions should be followed by students.", "The instructions must be followed by students.", "The instructions must followed by students.", "The instructions are followed by students."],
+    correctIndex: 1,
+    explanation: "Modal Passive Voice requires must + be + followed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-239",
+    question: "Change into Passive Voice: He must pay the bill.",
+    options: ["The bill should be paid by him.", "The bill must paid by him.", "The bill is paid by him.", "The bill must be paid by him."],
+    correctIndex: 3,
+    explanation: "The past participle of \"pay\" is \"paid\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-240",
+    question: "Change into Passive Voice: They must complete the assignment.",
+    options: ["The assignment should be completed by them.", "The assignment must completed by them.", "The assignment must be completed by them.", "The assignment is completed by them."],
+    correctIndex: 2,
+    explanation: "Must be + completed preserves the meaning of necessity.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-241",
+    question: "Change into Passive Voice: You should respect your elders.",
+    options: ["Your elders should be respected by you.", "Your elders must be respected by you.", "Your elders should respected by you.", "Your elders are respected by you."],
+    correctIndex: 0,
+    explanation: "The modal \"should\" is followed by be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-242",
+    question: "Change into Passive Voice: We should help the needy.",
+    options: ["The needy must be helped by us.", "The needy should be helped by us.", "The needy should helped by us.", "The needy are helped by us."],
+    correctIndex: 1,
+    explanation: "Should be + helped preserves the original advice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-243",
+    question: "Change into Passive Voice: He should complete his homework.",
+    options: ["His homework must be completed by him.", "His homework should completed by him.", "His homework is completed by him.", "His homework should be completed by him."],
+    correctIndex: 3,
+    explanation: "The correct modal passive structure is should be + completed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-244",
+    question: "Change into Passive Voice: People should save water.",
+    options: ["Water must be saved.", "Water should saved.", "Water should be saved.", "Water is saved."],
+    correctIndex: 2,
+    explanation: "The general agent \"people\" may be omitted in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-245",
+    question: "Change into Passive Voice: You should follow the traffic rules.",
+    options: ["The traffic rules should be followed by you.", "The traffic rules must be followed by you.", "The traffic rules should followed by you.", "The traffic rules are followed by you."],
+    correctIndex: 0,
+    explanation: "Should + be + V3 is used to form the passive of advice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-246",
+    question: "Change into Passive Voice: We ought to respect our parents.",
+    options: ["Our parents ought respected by us.", "Our parents ought to be respected by us.", "Our parents should respected by us.", "Our parents are respected by us."],
+    correctIndex: 1,
+    explanation: "The passive structure of \"ought to\" is ought to be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-247",
+    question: "Change into Passive Voice: You ought to keep your promises.",
+    options: ["Your promises ought kept by you.", "Your promises ought to keep by you.", "Your promises are kept by you.", "Your promises ought to be kept by you."],
+    correctIndex: 3,
+    explanation: "Ought to be + kept is the correct passive structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-248",
+    question: "Change into Passive Voice: They ought to support the poor.",
+    options: ["The poor ought supported by them.", "The poor ought to support by them.", "The poor ought to be supported by them.", "The poor are supported by them."],
+    correctIndex: 2,
+    explanation: "The expression \"ought to\" is retained, followed by be + supported.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-249",
+    question: "Change into Passive Voice: He would accept the invitation.",
+    options: ["The invitation would be accepted by him.", "The invitation will be accepted by him.", "The invitation would accepted by him.", "The invitation was accepted by him."],
+    correctIndex: 0,
+    explanation: "Would + be + V3 forms the corresponding Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-250",
+    question: "Change into Passive Voice: She would prepare the meal.",
+    options: ["The meal will be prepared by her.", "The meal would be prepared by her.", "The meal would prepared by her.", "The meal was prepared by her."],
+    correctIndex: 1,
+    explanation: "The modal \"would\" remains unchanged in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-251",
+    question: "Change into Passive Voice: They would help the villagers.",
+    options: ["The villagers will be helped by them.", "The villagers would helped by them.", "The villagers were helped by them.", "The villagers would be helped by them."],
+    correctIndex: 3,
+    explanation: "Would be + helped is the correct modal passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-252",
+    question: "Change into Passive Voice: I shall complete the work.",
+    options: ["The work shall completed by me.", "The work is completed by me.", "The work shall be completed by me.", "The work shall have completed by me."],
+    correctIndex: 2,
+    explanation: "The passive structure is shall + be + completed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-253",
+    question: "Change into Passive Voice: We shall organise the event.",
+    options: ["The event shall be organised by us.", "The event shall organised by us.", "The event is organised by us.", "The event was organised by us."],
+    correctIndex: 0,
+    explanation: "Shall be + organised preserves the original modal construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-254",
+    question: "Change into Passive Voice: You have to submit the form.",
+    options: ["The form have to be submitted by you.", "The form has to be submitted by you.", "The form has to submit by you.", "The form had to be submitted by you."],
+    correctIndex: 1,
+    explanation: "The singular passive subject requires has to be + submitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-255",
+    question: "Change into Passive Voice: He has to finish the assignments.",
+    options: ["The assignments has to be finished by him.", "The assignments have to finish by him.", "The assignments had to be finished by him.", "The assignments have to be finished by him."],
+    correctIndex: 3,
+    explanation: "The plural subject \"the assignments\" requires have to be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-256",
+    question: "Change into Passive Voice: They had to repair the bridge.",
+    options: ["The bridge has to be repaired by them.", "The bridge had to repair by them.", "The bridge had to be repaired by them.", "The bridge have to be repaired by them."],
+    correctIndex: 2,
+    explanation: "The past obligation \"had to\" changes to had to be + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-257",
+    question: "Change into Passive Voice: You need to clean the room.",
+    options: ["The room needs to be cleaned by you.", "The room need to be cleaned by you.", "The room needs to clean by you.", "The room needed to be cleaned by you."],
+    correctIndex: 0,
+    explanation: "The singular passive subject requires needs to be + cleaned.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-258",
+    question: "Change into Passive Voice: He can have completed the work.",
+    options: ["The work can have completed by him.", "The work can have been completed by him.", "The work can be completed by him.", "The work could have completed by him."],
+    correctIndex: 1,
+    explanation: "A perfect modal passive uses modal + have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-259",
+    question: "Change into Passive Voice: She could have solved the problem.",
+    options: ["The problem could have solved by her.", "The problem could be solved by her.", "The problem can have been solved by her.", "The problem could have been solved by her."],
+    correctIndex: 3,
+    explanation: "The correct perfect modal passive structure is could have been + solved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-260",
+    question: "Change into Passive Voice: They might have lost the documents.",
+    options: ["The documents might have lost by them.", "The documents might be lost by them.", "The documents might have been lost by them.", "The documents may have lost by them."],
+    correctIndex: 2,
+    explanation: "Might have + V3 changes to might have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-261",
+    question: "Change into Passive Voice: He must have finished the work.",
+    options: ["The work must have been finished by him.", "The work must have finished by him.", "The work must be finished by him.", "The work should have been finished by him."],
+    correctIndex: 0,
+    explanation: "Must have been + finished preserves the perfect modal construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-262",
+    question: "Change into Passive Voice: You should have informed the teacher.",
+    options: ["The teacher should have informed by you.", "The teacher should have been informed by you.", "The teacher should be informed by you.", "The teacher must have been informed by you."],
+    correctIndex: 1,
+    explanation: "Should have + V3 changes to should have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-263",
+    question: "Change into Passive Voice: She may have written the letter.",
+    options: ["The letter may have written by her.", "The letter may be written by her.", "The letter might have written by her.", "The letter may have been written by her."],
+    correctIndex: 3,
+    explanation: "The perfect modal passive structure is may have been + written.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-264",
+    question: "Change into Active Voice: This problem can be solved by Ravi.",
+    options: ["Ravi could solve this problem.", "Ravi solves this problem.", "Ravi can solve this problem.", "Ravi can solved this problem."],
+    correctIndex: 2,
+    explanation: "Can be + V3 changes to can + V1 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-265",
+    question: "Change into Active Voice: The rules must be followed by everyone.",
+    options: ["Everyone must follow the rules.", "Everyone should follow the rules.", "Everyone must followed the rules.", "Everyone follows the rules."],
+    correctIndex: 0,
+    explanation: "Must be + followed changes to must + follow.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-266",
+    question: "Change into Active Voice: The poor should be helped by us.",
+    options: ["We must help the poor.", "We should help the poor.", "We should helped the poor.", "We help the poor."],
+    correctIndex: 1,
+    explanation: "The agent \"us\" becomes the subject \"we\", followed by should + V1.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-267",
+    question: "Change into Active Voice: The match might be won by our team.",
+    options: ["Our team may win the match.", "Our team might won the match.", "Our team wins the match.", "Our team might win the match."],
+    correctIndex: 3,
+    explanation: "Might be + won changes to might + win.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-268",
+    question: "Change into Active Voice: The letter could have been written by Sita.",
+    options: ["Sita could write the letter.", "Sita could have wrote the letter.", "Sita could have written the letter.", "Sita can have written the letter."],
+    correctIndex: 2,
+    explanation: "Perfect modal passive changes to modal + have + V3 in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-269",
+    question: "Which is the correct passive structure of a simple modal verb?",
+    options: ["Subject + modal + be + V3", "Subject + modal + V2", "Subject + modal + being + V1", "Subject + modal + been + V1"],
+    correctIndex: 0,
+    explanation: "A simple modal passive requires be followed by the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-270",
+    question: "Which is the correct passive structure of a perfect modal verb?",
+    options: ["Subject + modal + have + V3", "Subject + modal + have been + V3", "Subject + modal + has been + V3", "Subject + modal + had been + V3"],
+    correctIndex: 1,
+    explanation: "Perfect modal passive constructions require modal + have been + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-271",
+    question: "Change into Passive Voice: Does he write a letter?",
+    options: ["Was a letter written by him?", "Has a letter been written by him?", "Is a letter being written by him?", "Is a letter written by him?"],
+    correctIndex: 3,
+    explanation: "Simple Present interrogative passive uses Is/Am/Are + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-272",
+    question: "Change into Passive Voice: Does she sing songs?",
+    options: ["Were songs sung by her?", "Have songs been sung by her?", "Are songs sung by her?", "Are songs being sung by her?"],
+    correctIndex: 2,
+    explanation: "The plural passive subject \"songs\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-273",
+    question: "Change into Passive Voice: Do they play cricket?",
+    options: ["Is cricket played by them?", "Was cricket played by them?", "Has cricket been played by them?", "Is cricket being played by them?"],
+    correctIndex: 0,
+    explanation: "The singular passive subject \"cricket\" requires Is + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-274",
+    question: "Change into Passive Voice: Do you know him?",
+    options: ["Is he known by you?", "Is he known to you?", "Was he known to you?", "Has he been known to you?"],
+    correctIndex: 1,
+    explanation: "In this sense, the conventional passive expression of \"know\" is \"known to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-275",
+    question: "Change into Passive Voice: Does the teacher teach English?",
+    options: ["Was English taught by the teacher?", "Has English been taught by the teacher?", "Is English being taught by the teacher?", "Is English taught by the teacher?"],
+    correctIndex: 3,
+    explanation: "Simple Present interrogative passive uses Is + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-276",
+    question: "Change into Passive Voice: Do the students respect their teachers?",
+    options: ["Were their teachers respected by the students?", "Have their teachers been respected by the students?", "Are their teachers respected by the students?", "Are their teachers being respected by the students?"],
+    correctIndex: 2,
+    explanation: "The plural passive subject requires Are + subject + respected?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-277",
+    question: "Change into Passive Voice: Is she writing a letter?",
+    options: ["Is a letter being written by her?", "Is a letter written by her?", "Was a letter being written by her?", "Has a letter been written by her?"],
+    correctIndex: 0,
+    explanation: "Present Continuous interrogative passive uses Is/Am/Are + subject + being + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-278",
+    question: "Change into Passive Voice: Are they building a house?",
+    options: ["Is a house built by them?", "Is a house being built by them?", "Was a house being built by them?", "Has a house been built by them?"],
+    correctIndex: 1,
+    explanation: "The singular passive subject \"a house\" requires \"is being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-279",
+    question: "Change into Passive Voice: Is he reading the newspaper?",
+    options: ["Is the newspaper read by him?", "Was the newspaper being read by him?", "Has the newspaper been read by him?", "Is the newspaper being read by him?"],
+    correctIndex: 3,
+    explanation: "The Present Continuous interrogative passive structure is Is + subject + being + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-280",
+    question: "Change into Passive Voice: Are the workers repairing the roads?",
+    options: ["Were the roads being repaired by the workers?", "Are the roads repaired by the workers?", "Are the roads being repaired by the workers?", "Have the roads been repaired by the workers?"],
+    correctIndex: 2,
+    explanation: "The plural passive subject takes Are + subject + being + repaired?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-281",
+    question: "Change into Passive Voice: Am I disturbing you?",
+    options: ["Are you being disturbed by me?", "Are you disturbed by me?", "Were you being disturbed by me?", "Have you been disturbed by me?"],
+    correctIndex: 0,
+    explanation: "The object \"you\" becomes the passive subject and requires \"are being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-282",
+    question: "Change into Passive Voice: Is the gardener watering the plants?",
+    options: ["Are the plants watered by the gardener?", "Are the plants being watered by the gardener?", "Were the plants being watered by the gardener?", "Have the plants been watered by the gardener?"],
+    correctIndex: 1,
+    explanation: "The plural passive subject \"the plants\" requires \"are being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-283",
+    question: "Change into Passive Voice: Has he completed the work?",
+    options: ["Is the work completed by him?", "Was the work completed by him?", "Had the work been completed by him?", "Has the work been completed by him?"],
+    correctIndex: 3,
+    explanation: "Present Perfect interrogative passive uses Has/Have + subject + been + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-284",
+    question: "Change into Passive Voice: Have they finished the project?",
+    options: ["Is the project finished by them?", "Was the project finished by them?", "Has the project been finished by them?", "Had the project been finished by them?"],
+    correctIndex: 2,
+    explanation: "The singular passive subject \"the project\" requires \"has been\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-285",
+    question: "Change into Passive Voice: Has she washed the clothes?",
+    options: ["Have the clothes been washed by her?", "Has the clothes been washed by her?", "Were the clothes washed by her?", "Are the clothes being washed by her?"],
+    correctIndex: 0,
+    explanation: "The plural passive subject \"the clothes\" requires \"have been\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-286",
+    question: "Change into Passive Voice: Have you read the book?",
+    options: ["Is the book read by you?", "Has the book been read by you?", "Was the book read by you?", "Had the book been read by you?"],
+    correctIndex: 1,
+    explanation: "The singular passive subject requires Has + subject + been + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-287",
+    question: "Change into Passive Voice: Has the police officer arrested the thief?",
+    options: ["Was the thief arrested by the police officer?", "Is the thief arrested by the police officer?", "Had the thief been arrested by the police officer?", "Has the thief been arrested by the police officer?"],
+    correctIndex: 3,
+    explanation: "Present Perfect interrogative passive requires has been + arrested.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-288",
+    question: "Change into Passive Voice: Have the students submitted their assignments?",
+    options: ["Were their assignments submitted by the students?", "Are their assignments submitted by the students?", "Have their assignments been submitted by the students?", "Had their assignments been submitted by the students?"],
+    correctIndex: 2,
+    explanation: "The plural passive subject requires Have + subject + been + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-289",
+    question: "Change into Passive Voice: Did he write a letter?",
+    options: ["Was a letter written by him?", "Is a letter written by him?", "Has a letter been written by him?", "Had a letter been written by him?"],
+    correctIndex: 0,
+    explanation: "Simple Past interrogative passive uses Was/Were + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-290",
+    question: "Change into Passive Voice: Did she buy a new dress?",
+    options: ["Is a new dress bought by her?", "Was a new dress bought by her?", "Has a new dress been bought by her?", "Had a new dress been bought by her?"],
+    correctIndex: 1,
+    explanation: "The singular passive subject requires \"was\", and the V3 of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-291",
+    question: "Change into Passive Voice: Did they win the match?",
+    options: ["Is the match won by them?", "Has the match been won by them?", "Had the match been won by them?", "Was the match won by them?"],
+    correctIndex: 3,
+    explanation: "The auxiliary \"did\" changes to \"was\" with the singular passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-292",
+    question: "Change into Passive Voice: Did the teacher punish the boys?",
+    options: ["Are the boys punished by the teacher?", "Have the boys been punished by the teacher?", "Were the boys punished by the teacher?", "Had the boys been punished by the teacher?"],
+    correctIndex: 2,
+    explanation: "The plural passive subject requires Were + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-293",
+    question: "Change into Passive Voice: Did you complete the homework?",
+    options: ["Was the homework completed by you?", "Is the homework completed by you?", "Has the homework been completed by you?", "Had the homework been completed by you?"],
+    correctIndex: 0,
+    explanation: "Simple Past interrogative passive requires Was + subject + completed?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-294",
+    question: "Change into Passive Voice: Did the children break the windows?",
+    options: ["Are the windows broken by the children?", "Were the windows broken by the children?", "Have the windows been broken by the children?", "Had the windows been broken by the children?"],
+    correctIndex: 1,
+    explanation: "The plural passive subject \"the windows\" takes \"were\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-295",
+    question: "Change into Passive Voice: Was he writing a letter?",
+    options: ["Was a letter written by him?", "Is a letter being written by him?", "Had a letter been written by him?", "Was a letter being written by him?"],
+    correctIndex: 3,
+    explanation: "Past Continuous interrogative passive uses Was/Were + subject + being + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-296",
+    question: "Change into Passive Voice: Were they playing football?",
+    options: ["Was football played by them?", "Is football being played by them?", "Was football being played by them?", "Had football been played by them?"],
+    correctIndex: 2,
+    explanation: "The singular passive subject \"football\" requires \"was being\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-297",
+    question: "Change into Passive Voice: Was she washing the clothes?",
+    options: ["Were the clothes being washed by her?", "Were the clothes washed by her?", "Are the clothes being washed by her?", "Had the clothes been washed by her?"],
+    correctIndex: 0,
+    explanation: "The plural passive subject requires Were + subject + being + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-298",
+    question: "Change into Passive Voice: Were the workers constructing the bridge?",
+    options: ["Was the bridge constructed by the workers?", "Was the bridge being constructed by the workers?", "Is the bridge being constructed by the workers?", "Had the bridge been constructed by the workers?"],
+    correctIndex: 1,
+    explanation: "Past Continuous interrogative passive uses was being + constructed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-299",
+    question: "Change into Passive Voice: Had he finished the work?",
+    options: ["Was the work finished by him?", "Has the work been finished by him?", "Was the work being finished by him?", "Had the work been finished by him?"],
+    correctIndex: 3,
+    explanation: "Past Perfect interrogative passive uses Had + subject + been + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-300",
+    question: "Change into Passive Voice: Had they completed the project?",
+    options: ["Was the project completed by them?", "Has the project been completed by them?", "Had the project been completed by them?", "Was the project being completed by them?"],
+    correctIndex: 2,
+    explanation: "Had + subject + been + completed preserves the Past Perfect interrogative structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-301",
+    question: "Change into Passive Voice: Had she prepared dinner?",
+    options: ["Had dinner been prepared by her?", "Has dinner been prepared by her?", "Was dinner prepared by her?", "Was dinner being prepared by her?"],
+    correctIndex: 0,
+    explanation: "Past Perfect interrogative passive uses Had + subject + been + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-302",
+    question: "Change into Passive Voice: Had the teacher checked the notebooks?",
+    options: ["Were the notebooks checked by the teacher?", "Have the notebooks been checked by the teacher?", "Had the notebooks been checked by the teacher?", "Were the notebooks being checked by the teacher?"],
+    correctIndex: 2,
+    explanation: "Had + subject + been + checked preserves the Past Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-303",
+    question: "Change into Passive Voice: Will he write a letter?",
+    options: ["Is a letter written by him?", "Will a letter be written by him?", "Will a letter have been written by him?", "Was a letter written by him?"],
+    correctIndex: 1,
+    explanation: "Simple Future interrogative passive uses Will + subject + be + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-304",
+    question: "Change into Passive Voice: Will they organise the meeting?",
+    options: ["Is the meeting organised by them?", "Has the meeting been organised by them?", "Will the meeting have been organised by them?", "Will the meeting be organised by them?"],
+    correctIndex: 3,
+    explanation: "The auxiliary \"will\" comes before the passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-305",
+    question: "Change into Passive Voice: Will she complete the assignment?",
+    options: ["Will the assignment be completed by her?", "Will the assignment have been completed by her?", "Is the assignment completed by her?", "Has the assignment been completed by her?"],
+    correctIndex: 0,
+    explanation: "Will + subject + be + completed is the correct interrogative passive structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-306",
+    question: "Change into Passive Voice: Can you solve this problem?",
+    options: ["Could this problem be solved by you?", "Can this problem be solved by you?", "Can this problem solved by you?", "Is this problem solved by you?"],
+    correctIndex: 1,
+    explanation: "Modal interrogative passive uses Modal + subject + be + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-307",
+    question: "Change into Passive Voice: Should we help the poor?",
+    options: ["Must the poor be helped by us?", "Should the poor helped by us?", "Should the poor be helped by us?", "Are the poor helped by us?"],
+    correctIndex: 2,
+    explanation: "The modal \"should\" remains unchanged and precedes the passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-308",
+    question: "Change into Passive Voice: Must he pay the bill?",
+    options: ["Should the bill be paid by him?", "Must the bill paid by him?", "Is the bill paid by him?", "Must the bill be paid by him?"],
+    correctIndex: 3,
+    explanation: "The correct structure is Must + subject + be + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-309",
+    question: "Change into Passive Voice: Who wrote this poem?",
+    options: ["By whom was this poem written?", "By whom is this poem written?", "By whom has this poem been written?", "By whom had this poem been written?"],
+    correctIndex: 0,
+    explanation: "The interrogative subject \"who\" changes to \"by whom\" in the conventional passive transformation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-310",
+    question: "Change into Passive Voice: Who teaches you English?",
+    options: ["By whom were you taught English?", "By whom are you taught English?", "By whom have you been taught English?", "By whom are you being taught English?"],
+    correctIndex: 1,
+    explanation: "Simple Present interrogative passive requires are + taught with the subject \"you\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-311",
+    question: "Change into Passive Voice: Who broke the window?",
+    options: ["By whom is the window broken?", "By whom has the window been broken?", "By whom was the window broken?", "By whom had the window been broken?"],
+    correctIndex: 2,
+    explanation: "The Simple Past Tense requires was + broken in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-312",
+    question: "Change into Passive Voice: Who will distribute the prizes?",
+    options: ["By whom are the prizes distributed?", "By whom were the prizes distributed?", "By whom have the prizes been distributed?", "By whom will the prizes be distributed?"],
+    correctIndex: 3,
+    explanation: "Simple Future interrogative passive uses will + subject + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-313",
+    question: "Change into Passive Voice: Why did he punish the boy?",
+    options: ["Why was the boy punished by him?", "Why is the boy punished by him?", "Why has the boy been punished by him?", "Why had the boy been punished by him?"],
+    correctIndex: 0,
+    explanation: "The question word \"why\" remains unchanged, followed by the passive interrogative structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-314",
+    question: "Change into Passive Voice: When will they announce the results?",
+    options: ["When are the results announced by them?", "When will the results be announced by them?", "When were the results announced by them?", "When have the results been announced by them?"],
+    correctIndex: 1,
+    explanation: "The structure is When + will + subject + be + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-315",
+    question: "Change into Passive Voice: Where did you find the book?",
+    options: ["Where is the book found by you?", "Where has the book been found by you?", "Where was the book found by you?", "Where had the book been found by you?"],
+    correctIndex: 2,
+    explanation: "Simple Past interrogative passive uses was + subject + V3 after the question word.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-316",
+    question: "Change into Passive Voice: How did she solve the problem?",
+    options: ["How is the problem solved by her?", "How has the problem been solved by her?", "How had the problem been solved by her?", "How was the problem solved by her?"],
+    correctIndex: 3,
+    explanation: "The question word \"how\" remains unchanged, and \"did\" is replaced by \"was\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-317",
+    question: "Change into Passive Voice: What did he buy?",
+    options: ["What was bought by him?", "What is bought by him?", "What has been bought by him?", "What had been bought by him?"],
+    correctIndex: 0,
+    explanation: "The interrogative object \"what\" becomes the passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-318",
+    question: "Change into Passive Voice: Whom did you invite?",
+    options: ["Who is invited by you?", "Who was invited by you?", "Who has been invited by you?", "Who had been invited by you?"],
+    correctIndex: 1,
+    explanation: "The object pronoun \"whom\" changes to the subject pronoun \"who\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-319",
+    question: "Change into Active Voice: Was the letter written by Ravi?",
+    options: ["Does Ravi write the letter?", "Has Ravi written the letter?", "Did Ravi write the letter?", "Had Ravi written the letter?"],
+    correctIndex: 2,
+    explanation: "Simple Past active interrogative uses Did + subject + V1?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-320",
+    question: "Change into Active Voice: Has the work been completed by Sita?",
+    options: ["Did Sita complete the work?", "Does Sita complete the work?", "Had Sita completed the work?", "Has Sita completed the work?"],
+    correctIndex: 3,
+    explanation: "Present Perfect active interrogative uses Has/Have + subject + V3?",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-321",
+    question: "Change into Passive Voice: Open the door.",
+    options: ["Let the door be opened.", "Let the door opened.", "The door is opened.", "Let the door be opening."],
+    correctIndex: 0,
+    explanation: "Imperative Passive Voice commonly uses Let + object + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-322",
+    question: "Change into Passive Voice: Close the window.",
+    options: ["Let the window closed.", "Let the window be closed.", "The window was closed.", "Let the window be closing."],
+    correctIndex: 1,
+    explanation: "An imperative command changes to Let + object + be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-323",
+    question: "Change into Passive Voice: Write a letter.",
+    options: ["Let a letter written.", "A letter is written.", "Let a letter be written.", "Let a letter be writing."],
+    correctIndex: 2,
+    explanation: "The past participle of \"write\" is \"written\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-324",
+    question: "Change into Passive Voice: Clean the room.",
+    options: ["Let the room cleaned.", "The room is cleaned.", "Let the room be cleaning.", "Let the room be cleaned."],
+    correctIndex: 3,
+    explanation: "The correct imperative passive structure is Let + object + be + cleaned.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-325",
+    question: "Change into Passive Voice: Bring a glass of water.",
+    options: ["Let a glass of water be brought.", "Let a glass of water brought.", "Let a glass of water be bringing.", "A glass of water was brought."],
+    correctIndex: 0,
+    explanation: "The past participle of \"bring\" is \"brought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-326",
+    question: "Change into Passive Voice: Read this book.",
+    options: ["Let this book read.", "Let this book be read.", "Let this book be reading.", "This book is read."],
+    correctIndex: 1,
+    explanation: "Imperative Passive Voice requires Let + object + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-327",
+    question: "Change into Passive Voice: Complete your homework.",
+    options: ["Let your homework completed.", "Your homework is completed.", "Let your homework be completed.", "Let your homework be completing."],
+    correctIndex: 2,
+    explanation: "The imperative command is preserved using \"let\" and \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-328",
+    question: "Change into Passive Voice: Follow the instructions.",
+    options: ["Let the instructions followed.", "The instructions are followed.", "Let the instructions be following.", "Let the instructions be followed."],
+    correctIndex: 3,
+    explanation: "The correct imperative passive form is Let + object + be + followed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-329",
+    question: "Change into Passive Voice: Water the plants.",
+    options: ["Let the plants be watered.", "Let the plants watered.", "The plants are watered.", "Let the plants be watering."],
+    correctIndex: 0,
+    explanation: "The active object \"the plants\" follows \"let\" in the passive construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-330",
+    question: "Change into Passive Voice: Switch off the lights.",
+    options: ["Let the lights switched off.", "Let the lights be switched off.", "Let the lights be switching off.", "The lights are switched off."],
+    correctIndex: 1,
+    explanation: "The phrasal verb \"switch off\" retains its particle in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-331",
+    question: "Change into Passive Voice: Wash the clothes.",
+    options: ["Let the clothes washed.", "The clothes are washed.", "Let the clothes be washed.", "Let the clothes be washing."],
+    correctIndex: 2,
+    explanation: "Imperative Passive Voice uses Let + object + be + washed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-332",
+    question: "Change into Passive Voice: Repair the bicycle.",
+    options: ["Let the bicycle repaired.", "The bicycle is repaired.", "Let the bicycle be repairing.", "Let the bicycle be repaired."],
+    correctIndex: 3,
+    explanation: "The base verb \"repair\" changes to its past participle \"repaired\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-333",
+    question: "Change into Passive Voice: Plant more trees.",
+    options: ["Let more trees be planted.", "Let more trees planted.", "More trees are planted.", "Let more trees be planting."],
+    correctIndex: 0,
+    explanation: "The imperative passive construction uses be + planted after the object.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-334",
+    question: "Change into Passive Voice: Answer the question.",
+    options: ["Let the question answered.", "Let the question be answered.", "Let the question be answering.", "The question is answered."],
+    correctIndex: 1,
+    explanation: "The command changes to Let + object + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-335",
+    question: "Change into Passive Voice: Finish the work immediately.",
+    options: ["Let the work finished immediately.", "The work is finished immediately.", "Let the work be finished immediately.", "Let the work be finishing immediately."],
+    correctIndex: 2,
+    explanation: "The adverb \"immediately\" is retained during voice transformation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-336",
+    question: "Change into Passive Voice: Lock the gate.",
+    options: ["Let the gate locked.", "The gate is locked.", "Let the gate be locking.", "Let the gate be locked."],
+    correctIndex: 3,
+    explanation: "Let + object + be + locked is the correct imperative passive structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-337",
+    question: "Change into Passive Voice: Send the parcel.",
+    options: ["Let the parcel be sent.", "Let the parcel sent.", "Let the parcel be sending.", "The parcel was sent."],
+    correctIndex: 0,
+    explanation: "The past participle of \"send\" is \"sent\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-338",
+    question: "Change into Passive Voice: Keep your promises.",
+    options: ["Let your promises kept.", "Let your promises be kept.", "Let your promises be keeping.", "Your promises were kept."],
+    correctIndex: 1,
+    explanation: "The past participle of \"keep\" is \"kept\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-339",
+    question: "Change into Passive Voice: Protect the environment.",
+    options: ["Let the environment protected.", "The environment is protected.", "Let the environment be protected.", "Let the environment be protecting."],
+    correctIndex: 2,
+    explanation: "The imperative command is transformed using Let + object + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-340",
+    question: "Change into Passive Voice: Save water.",
+    options: ["Let water saved.", "Water is saved.", "Let water be saving.", "Let water be saved."],
+    correctIndex: 3,
+    explanation: "The object \"water\" follows \"let\", followed by be + saved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-341",
+    question: "Change into Passive Voice: Do not open the box.",
+    options: ["Let the box not be opened.", "Let the box not opened.", "The box is not opened.", "Let the box not be opening."],
+    correctIndex: 0,
+    explanation: "Negative imperative passive uses Let + object + not + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-342",
+    question: "Change into Passive Voice: Do not waste time.",
+    options: ["Let time not wasted.", "Let time not be wasted.", "Time is not wasted.", "Let time not be wasting."],
+    correctIndex: 1,
+    explanation: "The negative word \"not\" is placed before \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-343",
+    question: "Change into Passive Voice: Do not touch the painting.",
+    options: ["Let the painting not touched.", "The painting is not touched.", "Let the painting not be touched.", "Let the painting not be touching."],
+    correctIndex: 2,
+    explanation: "A negative imperative uses Let + object + not be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-344",
+    question: "Change into Passive Voice: Do not break the rules.",
+    options: ["Let the rules not broken.", "The rules are not broken.", "Let the rules not be breaking.", "Let the rules not be broken."],
+    correctIndex: 3,
+    explanation: "The past participle of \"break\" is \"broken\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-345",
+    question: "Change into Passive Voice: Do not pluck the flowers.",
+    options: ["Let the flowers not be plucked.", "Let the flowers not plucked.", "The flowers are not plucked.", "Let the flowers not be plucking."],
+    correctIndex: 0,
+    explanation: "The negative command is preserved using \"not be plucked\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-346",
+    question: "Change into Passive Voice: Do not disturb the patient.",
+    options: ["Let the patient not disturbed.", "Let the patient not be disturbed.", "The patient is not disturbed.", "Let the patient not be disturbing."],
+    correctIndex: 1,
+    explanation: "Negative imperative passive requires not be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-347",
+    question: "Change into Passive Voice: Do not cut the trees.",
+    options: ["Let the trees not cut.", "The trees are not cut.", "Let the trees not be cut.", "Let the trees not be cutting."],
+    correctIndex: 2,
+    explanation: "The past participle of \"cut\" is \"cut\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-348",
+    question: "Change into Passive Voice: Do not spoil the books.",
+    options: ["Let the books not spoiled.", "The books are not spoiled.", "Let the books not be spoiling.", "Let the books not be spoiled."],
+    correctIndex: 3,
+    explanation: "The correct negative imperative passive structure is Let + object + not be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-349",
+    question: "Change into Passive Voice: Do not forget the instructions.",
+    options: ["Let the instructions not be forgotten.", "Let the instructions not forgotten.", "The instructions are not forgotten.", "Let the instructions not be forgetting."],
+    correctIndex: 0,
+    explanation: "The past participle of \"forget\" is \"forgotten\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-350",
+    question: "Change into Passive Voice: Do not damage public property.",
+    options: ["Let public property not damaged.", "Let public property not be damaged.", "Public property is not damaged.", "Let public property not be damaging."],
+    correctIndex: 1,
+    explanation: "The negative command changes to Let + object + not be + damaged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-351",
+    question: "Change into Passive Voice: Please help me.",
+    options: ["I am requested to help you.", "You are ordered to help me.", "You are requested to help me.", "You were requested to help me."],
+    correctIndex: 2,
+    explanation: "A polite imperative request is conventionally transformed using \"You are requested to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-352",
+    question: "Change into Passive Voice: Please open the window.",
+    options: ["You are ordered to open the window.", "You were requested to open the window.", "You are advised to open the window.", "You are requested to open the window."],
+    correctIndex: 3,
+    explanation: "The expression \"please\" indicates a polite request.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-353",
+    question: "Change into Passive Voice: Kindly lend me your pen.",
+    options: ["You are requested to lend me your pen.", "You are ordered to lend me your pen.", "You were requested to lend me your pen.", "You are requested to borrow my pen."],
+    correctIndex: 0,
+    explanation: "\"Kindly\" indicates a request and is conventionally transformed using \"You are requested to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-354",
+    question: "Change into Passive Voice: Please wait outside.",
+    options: ["You are ordered to wait outside.", "You are requested to wait outside.", "You were requested to wait outside.", "You are forbidden to wait outside."],
+    correctIndex: 1,
+    explanation: "The polite request is expressed through the passive reporting construction \"You are requested to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-355",
+    question: "Change into Passive Voice: Kindly submit your application.",
+    options: ["You are ordered to submit your application.", "You were requested to submit your application.", "You are requested to submit your application.", "You are forbidden to submit your application."],
+    correctIndex: 2,
+    explanation: "The word \"kindly\" expresses a polite request.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-356",
+    question: "Change into Passive Voice: Please forgive me.",
+    options: ["You are ordered to forgive me.", "You were requested to forgive me.", "I am requested to forgive you.", "You are requested to forgive me."],
+    correctIndex: 3,
+    explanation: "A polite request is conventionally transformed using \"You are requested to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-357",
+    question: "Change into Passive Voice: Kindly give me some water.",
+    options: ["You are requested to give me some water.", "You are ordered to give me some water.", "You were requested to give me some water.", "I am requested to give you some water."],
+    correctIndex: 0,
+    explanation: "The expression \"kindly\" indicates a polite request.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-358",
+    question: "Change into Passive Voice: Please maintain silence.",
+    options: ["You are forbidden to maintain silence.", "You are requested to maintain silence.", "You were requested to maintain silence.", "You are requested to break the silence."],
+    correctIndex: 1,
+    explanation: "A polite imperative can be expressed through \"You are requested to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-359",
+    question: "Change into Passive Voice: Kindly attend the meeting.",
+    options: ["You are ordered to attend the meeting.", "You were requested to attend the meeting.", "You are requested to attend the meeting.", "You are forbidden to attend the meeting."],
+    correctIndex: 2,
+    explanation: "The request is preserved using the passive reporting verb \"requested\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-360",
+    question: "Change into Passive Voice: Please do not make noise.",
+    options: ["You are requested to make noise.", "You were requested not to make noise.", "You are ordered to make noise.", "You are requested not to make noise."],
+    correctIndex: 3,
+    explanation: "A negative polite request uses \"You are requested not to\" followed by the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-361",
+    question: "Change into Active Voice: Let the door be opened.",
+    options: ["Open the door.", "The door is open.", "The door was opened.", "You opened the door."],
+    correctIndex: 0,
+    explanation: "Let + object + be + V3 changes to an imperative beginning with the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-362",
+    question: "Change into Active Voice: Let the room be cleaned.",
+    options: ["The room is cleaned.", "Clean the room.", "The room was cleaned.", "You cleaned the room."],
+    correctIndex: 1,
+    explanation: "The passive imperative changes to a direct command using V1.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-363",
+    question: "Change into Active Voice: Let the letter be written.",
+    options: ["The letter is written.", "You wrote the letter.", "Write the letter.", "The letter was written."],
+    correctIndex: 2,
+    explanation: "The past participle \"written\" changes to the base form \"write\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-364",
+    question: "Change into Active Voice: Let the plants be watered.",
+    options: ["The plants are watered.", "You watered the plants.", "The plants were watered.", "Water the plants."],
+    correctIndex: 3,
+    explanation: "The passive imperative changes to the direct command \"Water the plants\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-365",
+    question: "Change into Active Voice: Let the work be completed.",
+    options: ["Complete the work.", "The work is completed.", "You completed the work.", "The work was completed."],
+    correctIndex: 0,
+    explanation: "The active imperative begins with the base form of the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-366",
+    question: "Change into Active Voice: Let the window not be broken.",
+    options: ["The window is not broken.", "Do not break the window.", "You did not break the window.", "The window was not broken."],
+    correctIndex: 1,
+    explanation: "A negative passive imperative changes to Do not + V1 + object.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-367",
+    question: "Change into Active Voice: Let time not be wasted.",
+    options: ["Time is not wasted.", "You did not waste time.", "Do not waste time.", "Time was not wasted."],
+    correctIndex: 2,
+    explanation: "The negative command is expressed using \"Do not\" followed by the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-368",
+    question: "Change into Active Voice: Let the flowers not be plucked.",
+    options: ["The flowers are not plucked.", "You did not pluck the flowers.", "The flowers were not plucked.", "Do not pluck the flowers."],
+    correctIndex: 3,
+    explanation: "Negative imperative Active Voice uses Do not + pluck + object.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-369",
+    question: "Which is the conventional passive structure of an affirmative imperative sentence?",
+    options: ["Let + object + be + V3", "Let + object + V1", "Let + object + being + V2", "Let + object + been + V1"],
+    correctIndex: 0,
+    explanation: "Affirmative imperative passive constructions commonly use \"let\" followed by the object, \"be\", and the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-370",
+    question: "Which is the conventional passive structure of a negative imperative sentence?",
+    options: ["Let + object + not + V1", "Let + object + not + be + V3", "Let + object + not + been + V2", "Let + object + not + being + V1"],
+    correctIndex: 1,
+    explanation: "Negative imperative passive constructions commonly place \"not\" before \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-371",
+    question: "Change into Passive Voice: He does not write letters.",
+    options: ["Letters were not written by him.", "Letters have not been written by him.", "Letters are not written by him.", "Letters are not being written by him."],
+    correctIndex: 2,
+    explanation: "Simple Present negative passive uses is/am/are + not + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-372",
+    question: "Change into Passive Voice: She does not sing songs.",
+    options: ["Songs were not sung by her.", "Songs have not been sung by her.", "Songs are not being sung by her.", "Songs are not sung by her."],
+    correctIndex: 3,
+    explanation: "The plural passive subject \"songs\" requires are not + sung.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-373",
+    question: "Change into Passive Voice: They do not play football.",
+    options: ["Football is not played by them.", "Football was not played by them.", "Football has not been played by them.", "Football is not being played by them."],
+    correctIndex: 0,
+    explanation: "The singular passive subject \"football\" requires is not + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-374",
+    question: "Change into Passive Voice: I do not like coffee.",
+    options: ["Coffee was not liked by me.", "Coffee is not liked by me.", "Coffee has not been liked by me.", "Coffee is not being liked by me."],
+    correctIndex: 1,
+    explanation: "Simple Present negative passive requires is not + liked.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-375",
+    question: "Change into Passive Voice: The teacher does not punish the students.",
+    options: ["The students were not punished by the teacher.", "The students have not been punished by the teacher.", "The students are not punished by the teacher.", "The students are not being punished by the teacher."],
+    correctIndex: 2,
+    explanation: "The plural passive subject takes are not + punished.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-376",
+    question: "Change into Passive Voice: We do not waste water.",
+    options: ["Water was not wasted by us.", "Water has not been wasted by us.", "Water is not being wasted by us.", "Water is not wasted by us."],
+    correctIndex: 3,
+    explanation: "The Simple Present negative passive structure is is not + wasted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-377",
+    question: "Change into Passive Voice: She is not preparing dinner.",
+    options: ["Dinner is not being prepared by her.", "Dinner is not prepared by her.", "Dinner was not being prepared by her.", "Dinner has not been prepared by her."],
+    correctIndex: 0,
+    explanation: "Present Continuous negative passive uses is/am/are + not + being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-378",
+    question: "Change into Passive Voice: They are not building a house.",
+    options: ["A house is not built by them.", "A house is not being built by them.", "A house was not being built by them.", "A house has not been built by them."],
+    correctIndex: 1,
+    explanation: "The singular passive subject requires is not being + built.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-379",
+    question: "Change into Passive Voice: He is not reading the book.",
+    options: ["The book is not read by him.", "The book was not being read by him.", "The book is not being read by him.", "The book has not been read by him."],
+    correctIndex: 2,
+    explanation: "The word \"being\" preserves the Present Continuous Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-380",
+    question: "Change into Passive Voice: The workers are not repairing the roads.",
+    options: ["The roads are not repaired by the workers.", "The roads were not being repaired by the workers.", "The roads have not been repaired by the workers.", "The roads are not being repaired by the workers."],
+    correctIndex: 3,
+    explanation: "The plural passive subject requires are not being + repaired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-381",
+    question: "Change into Passive Voice: He has not completed the work.",
+    options: ["The work has not been completed by him.", "The work is not completed by him.", "The work was not completed by him.", "The work had not been completed by him."],
+    correctIndex: 0,
+    explanation: "Present Perfect negative passive uses has/have + not + been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-382",
+    question: "Change into Passive Voice: They have not submitted the assignments.",
+    options: ["The assignments are not submitted by them.", "The assignments have not been submitted by them.", "The assignments were not submitted by them.", "The assignments had not been submitted by them."],
+    correctIndex: 1,
+    explanation: "The plural passive subject requires have not been + submitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-383",
+    question: "Change into Passive Voice: She has not washed the clothes.",
+    options: ["The clothes are not washed by her.", "The clothes were not washed by her.", "The clothes have not been washed by her.", "The clothes had not been washed by her."],
+    correctIndex: 2,
+    explanation: "\"Has\" changes to \"have\" because the new subject is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-384",
+    question: "Change into Passive Voice: I have not received the letter.",
+    options: ["The letter is not received by me.", "The letter was not received by me.", "The letter had not been received by me.", "The letter has not been received by me."],
+    correctIndex: 3,
+    explanation: "The singular passive subject requires has not been + received.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-385",
+    question: "Change into Passive Voice: He did not write the letter.",
+    options: ["The letter was not written by him.", "The letter is not written by him.", "The letter has not been written by him.", "The letter had not been written by him."],
+    correctIndex: 0,
+    explanation: "Simple Past negative passive uses was/were + not + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-386",
+    question: "Change into Passive Voice: She did not buy the dress.",
+    options: ["The dress is not bought by her.", "The dress was not bought by her.", "The dress has not been bought by her.", "The dress had not been bought by her."],
+    correctIndex: 1,
+    explanation: "The past participle of \"buy\" is \"bought\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-387",
+    question: "Change into Passive Voice: They did not invite the guests.",
+    options: ["The guests are not invited by them.", "The guests have not been invited by them.", "The guests were not invited by them.", "The guests had not been invited by them."],
+    correctIndex: 2,
+    explanation: "The plural passive subject requires were not + invited.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-388",
+    question: "Change into Passive Voice: The police did not catch the thief.",
+    options: ["The thief is not caught by the police.", "The thief has not been caught by the police.", "The thief had not been caught by the police.", "The thief was not caught by the police."],
+    correctIndex: 3,
+    explanation: "Simple Past negative passive requires was not + caught.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-389",
+    question: "Change into Passive Voice: He was not repairing the machine.",
+    options: ["The machine was not being repaired by him.", "The machine was not repaired by him.", "The machine is not being repaired by him.", "The machine had not been repaired by him."],
+    correctIndex: 0,
+    explanation: "Past Continuous negative passive uses was/were + not + being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-390",
+    question: "Change into Passive Voice: They were not cleaning the rooms.",
+    options: ["The rooms were not cleaned by them.", "The rooms were not being cleaned by them.", "The rooms are not being cleaned by them.", "The rooms had not been cleaned by them."],
+    correctIndex: 1,
+    explanation: "The plural passive subject requires were not being + cleaned.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-391",
+    question: "Change into Passive Voice: She was not preparing the meal.",
+    options: ["The meal was not prepared by her.", "The meal is not being prepared by her.", "The meal was not being prepared by her.", "The meal had not been prepared by her."],
+    correctIndex: 2,
+    explanation: "Was not being + prepared preserves the Past Continuous Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-392",
+    question: "Change into Passive Voice: He had not finished the project.",
+    options: ["The project was not finished by him.", "The project has not been finished by him.", "The project was not being finished by him.", "The project had not been finished by him."],
+    correctIndex: 3,
+    explanation: "Past Perfect negative passive uses had + not + been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-393",
+    question: "Change into Passive Voice: They had not delivered the goods.",
+    options: ["The goods had not been delivered by them.", "The goods were not delivered by them.", "The goods have not been delivered by them.", "The goods were not being delivered by them."],
+    correctIndex: 0,
+    explanation: "Had not been + delivered is the correct Past Perfect negative passive form.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-394",
+    question: "Change into Passive Voice: She had not written the report.",
+    options: ["The report was not written by her.", "The report had not been written by her.", "The report has not been written by her.", "The report was not being written by her."],
+    correctIndex: 1,
+    explanation: "The past participle \"written\" follows \"had not been\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-395",
+    question: "Change into Passive Voice: He will not attend the meeting.",
+    options: ["The meeting is not attended by him.", "The meeting was not attended by him.", "The meeting will not be attended by him.", "The meeting will not have been attended by him."],
+    correctIndex: 2,
+    explanation: "Simple Future negative passive uses will + not + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-396",
+    question: "Change into Passive Voice: They will not complete the task.",
+    options: ["The task is not completed by them.", "The task was not completed by them.", "The task will not have been completed by them.", "The task will not be completed by them."],
+    correctIndex: 3,
+    explanation: "Will not be + completed preserves the Simple Future Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-397",
+    question: "Change into Passive Voice: She will not accept the offer.",
+    options: ["The offer will not be accepted by her.", "The offer is not accepted by her.", "The offer was not accepted by her.", "The offer will not have been accepted by her."],
+    correctIndex: 0,
+    explanation: "The negative word \"not\" is placed after \"will\" and before \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-398",
+    question: "Change into Passive Voice: He cannot solve this problem.",
+    options: ["This problem could not be solved by him.", "This problem cannot be solved by him.", "This problem cannot solved by him.", "This problem is not solved by him."],
+    correctIndex: 1,
+    explanation: "Negative modal passive uses modal + not + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-399",
+    question: "Change into Passive Voice: You should not waste food.",
+    options: ["Food must not be wasted by you.", "Food should not wasted by you.", "Food should not be wasted by you.", "Food is not wasted by you."],
+    correctIndex: 2,
+    explanation: "Should not be + wasted preserves the original negative advice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-400",
+    question: "Change into Passive Voice: We must not break the rules.",
+    options: ["The rules should not be broken by us.", "The rules must not broken by us.", "The rules are not broken by us.", "The rules must not be broken by us."],
+    correctIndex: 3,
+    explanation: "The correct negative modal passive structure is must not be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-401",
+    question: "Change into Passive Voice: She cannot lift the suitcase.",
+    options: ["The suitcase cannot be lifted by her.", "The suitcase could not be lifted by her.", "The suitcase cannot lifted by her.", "The suitcase is not lifted by her."],
+    correctIndex: 0,
+    explanation: "Negative modal passive uses cannot + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-402",
+    question: "Change into Passive Voice: They may not accept the proposal.",
+    options: ["The proposal might not be accepted by them.", "The proposal may not accepted by them.", "The proposal may not be accepted by them.", "The proposal is not accepted by them."],
+    correctIndex: 2,
+    explanation: "The modal \"may\" remains unchanged, followed by not be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-403",
+    question: "Change into Passive Voice: He could not answer the question.",
+    options: ["The question cannot be answered by him.", "The question could not be answered by him.", "The question could not answered by him.", "The question was not answered by him."],
+    correctIndex: 1,
+    explanation: "Could not be + answered preserves the original modal construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-404",
+    question: "Change into Passive Voice: You should not ignore your duties.",
+    options: ["Your duties must not be ignored by you.", "Your duties should not ignored by you.", "Your duties are not ignored by you.", "Your duties should not be ignored by you."],
+    correctIndex: 3,
+    explanation: "Negative modal passive requires should not be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-405",
+    question: "Change into Passive Voice: The workers will not have completed the bridge by June.",
+    options: ["The bridge will not have been completed by the workers by June.", "The bridge will not be completed by the workers by June.", "The bridge has not been completed by the workers by June.", "The bridge had not been completed by the workers by June."],
+    correctIndex: 0,
+    explanation: "Future Perfect negative passive uses will not have been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-406",
+    question: "Change into Active Voice: The letter was not written by Ravi.",
+    options: ["Ravi does not write the letter.", "Ravi has not written the letter.", "Ravi did not write the letter.", "Ravi had not written the letter."],
+    correctIndex: 2,
+    explanation: "Simple Past negative active uses did not + V1.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-407",
+    question: "Change into Active Voice: The room is not being cleaned by Sita.",
+    options: ["Sita does not clean the room.", "Sita is not cleaning the room.", "Sita did not clean the room.", "Sita has not cleaned the room."],
+    correctIndex: 1,
+    explanation: "Present Continuous negative active uses is/am/are + not + verb-ing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-408",
+    question: "Change into Active Voice: The work has not been completed by the students.",
+    options: ["The students did not complete the work.", "The students do not complete the work.", "The students had not completed the work.", "The students have not completed the work."],
+    correctIndex: 3,
+    explanation: "The plural active subject requires have not + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-409",
+    question: "Change into Active Voice: The invitation will not be accepted by him.",
+    options: ["He will not accept the invitation.", "He does not accept the invitation.", "He did not accept the invitation.", "He has not accepted the invitation."],
+    correctIndex: 0,
+    explanation: "Simple Future negative active uses will not + V1.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-410",
+    question: "Change into Active Voice: The rules must not be violated by anyone.",
+    options: ["Anyone should not violate the rules.", "Anyone does not violate the rules.", "No one must violate the rules.", "No one violated the rules."],
+    correctIndex: 2,
+    explanation: "The negative meaning and the modal \"must\" are retained in Active Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-411",
+    question: "Identify the voice: Ravi writes a letter.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The subject \"Ravi\" performs the action of writing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-412",
+    question: "Identify the voice: A letter is written by Ravi.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "The subject \"a letter\" receives the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-413",
+    question: "Identify the voice: The teacher teaches mathematics.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The subject \"the teacher\" performs the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-414",
+    question: "Identify the voice: The road is being repaired by the workers.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "Is being + V3 indicates Present Continuous Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-415",
+    question: "Identify the voice: She has completed her homework.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The subject \"she\" performs the action of completing the homework.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-416",
+    question: "Identify the voice: The homework has been completed by her.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "Has been + V3 indicates Present Perfect Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-417",
+    question: "Identify the voice: The children played football.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The children perform the action of playing football.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-418",
+    question: "Identify the voice: The thief was arrested by the police.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "The subject \"the thief\" receives the action of arresting.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-419",
+    question: "Identify the voice: The farmer was harvesting the crops.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The farmer performs the action of harvesting.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-420",
+    question: "Identify the voice: The crops were being harvested by the farmer.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "Were being + V3 indicates Past Continuous Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-421",
+    question: "Identify the voice: She had prepared dinner.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The subject \"she\" performs the action in the Past Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-422",
+    question: "Identify the voice: Dinner had been prepared by her.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "Had been + V3 indicates Past Perfect Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-423",
+    question: "Identify the voice: They will construct a bridge.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The subject \"they\" performs the future action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-424",
+    question: "Identify the voice: A bridge will be constructed by them.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "Will be + V3 indicates Simple Future Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-425",
+    question: "Identify the voice: He will have finished the work by Monday.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The subject performs the action in the Future Perfect Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-426",
+    question: "Identify the voice: The work will have been finished by him by Monday.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "Will have been + V3 indicates Future Perfect Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-427",
+    question: "Identify the voice: You must obey the rules.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The subject \"you\" performs the action of obeying.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-428",
+    question: "Identify the voice: The rules must be obeyed by everyone.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "Must be + V3 indicates modal Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-429",
+    question: "Identify the voice: Can you solve this problem?",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The subject \"you\" is the performer of the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-430",
+    question: "Identify the voice: Can this problem be solved by you?",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "Can + subject + be + V3 indicates interrogative Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-431",
+    question: "Which sentence is in Active Voice?",
+    options: ["The book was read by Rohan.", "Rohan reads the book.", "The book is being read by Rohan.", "The book has been read by Rohan."],
+    correctIndex: 1,
+    explanation: "Rohan performs the action of reading.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-432",
+    question: "Which sentence is in Passive Voice?",
+    options: ["She writes poems.", "She wrote poems.", "She is writing poems.", "Poems are written by her."],
+    correctIndex: 3,
+    explanation: "The subject \"poems\" receives the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-433",
+    question: "Which sentence is in Active Voice?",
+    options: ["The gardener waters the plants.", "The plants are watered by the gardener.", "The plants were watered by the gardener.", "The plants have been watered by the gardener."],
+    correctIndex: 0,
+    explanation: "The gardener is the performer of the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-434",
+    question: "Which sentence is in Passive Voice?",
+    options: ["He repaired the bicycle.", "He is repairing the bicycle.", "The bicycle was repaired by him.", "He will repair the bicycle."],
+    correctIndex: 2,
+    explanation: "Was + repaired indicates Simple Past Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-435",
+    question: "Which sentence is in Active Voice?",
+    options: ["The match was won by our team.", "Our team won the match.", "The match has been won by our team.", "The match will be won by our team."],
+    correctIndex: 1,
+    explanation: "The subject \"our team\" performs the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-436",
+    question: "Which sentence is in Passive Voice?",
+    options: ["The doctor examines the patient.", "The doctor examined the patient.", "The doctor is examining the patient.", "The patient is examined by the doctor."],
+    correctIndex: 3,
+    explanation: "The patient receives the action of examination.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-437",
+    question: "Which sentence is in Active Voice?",
+    options: ["The students have submitted their assignments.", "The assignments have been submitted by the students.", "The assignments were submitted by the students.", "The assignments are submitted by the students."],
+    correctIndex: 0,
+    explanation: "The students perform the action of submitting.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-438",
+    question: "Which sentence is in Passive Voice?",
+    options: ["She will cook dinner.", "She cooks dinner.", "Dinner will be cooked by her.", "She has cooked dinner."],
+    correctIndex: 2,
+    explanation: "Will be + cooked indicates Simple Future Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-439",
+    question: "Which sentence is in Active Voice?",
+    options: ["The door was opened by him.", "He opened the door.", "The door is opened by him.", "The door will be opened by him."],
+    correctIndex: 1,
+    explanation: "The subject \"he\" performs the action of opening.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-440",
+    question: "Which sentence is in Passive Voice?",
+    options: ["They can solve the problem.", "They solved the problem.", "They are solving the problem.", "The problem can be solved by them."],
+    correctIndex: 3,
+    explanation: "Can be + solved indicates modal Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-441",
+    question: "Identify the voice: Open the window.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "The implied subject \"you\" performs the action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-442",
+    question: "Identify the voice: Let the window be opened.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "Be opened is the passive construction within the imperative sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-443",
+    question: "Identify the voice: Do not waste electricity.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "The implied subject performs the action in this negative imperative.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-444",
+    question: "Identify the voice: Let electricity not be wasted.",
+    options: ["Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Passive Voice"],
+    correctIndex: 3,
+    explanation: "Not be + wasted indicates a negative passive imperative construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-445",
+    question: "Identify the voice: Has the report been submitted?",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "Has + subject + been + V3 indicates Present Perfect interrogative passive.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-446",
+    question: "Identify the voice: Did she prepare the report?",
+    options: ["Passive Voice", "Both Active and Passive Voice", "Active Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "The subject \"she\" performs the action in this interrogative sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-447",
+    question: "Identify the voice: The prizes were not distributed.",
+    options: ["Active Voice", "Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 1,
+    explanation: "Were not + V3 indicates Simple Past negative passive, even without a stated agent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-448",
+    question: "Identify the voice: They have not invited us.",
+    options: ["Passive Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice", "Active Voice"],
+    correctIndex: 3,
+    explanation: "The subject \"they\" performs the action of inviting.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-449",
+    question: "Identify the voice: Hindi is spoken in many parts of India.",
+    options: ["Passive Voice", "Active Voice", "Both Active and Passive Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 0,
+    explanation: "Is + spoken indicates Simple Present Passive Voice without an explicit agent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-450",
+    question: "Identify the voice: The boys are playing hockey.",
+    options: ["Passive Voice", "Both Active and Passive Voice", "Active Voice", "Neither Active nor Passive Voice"],
+    correctIndex: 2,
+    explanation: "The boys perform the action of playing hockey.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-451",
+    question: "Change into Passive Voice: Someone has stolen my bicycle.",
+    options: ["My bicycle was stolen.", "My bicycle has been stolen.", "My bicycle is stolen.", "My bicycle had been stolen."],
+    correctIndex: 1,
+    explanation: "Present Perfect Passive Voice uses has been + stolen, and the indefinite agent can be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-452",
+    question: "Change into Passive Voice: People speak English all over the world.",
+    options: ["English was spoken all over the world.", "English has been spoken all over the world.", "English is being spoken all over the world.", "English is spoken all over the world."],
+    correctIndex: 3,
+    explanation: "Simple Present Passive Voice uses is + spoken, and the general agent can be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-453",
+    question: "Change into Passive Voice: The news surprised everyone.",
+    options: ["Everyone was surprised by the news.", "Everyone is surprised by the news.", "Everyone has been surprised by the news.", "Everyone had been surprised by the news."],
+    correctIndex: 0,
+    explanation: "Simple Past Passive Voice requires was + surprised.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-454",
+    question: "Change into Passive Voice: His behaviour annoyed me.",
+    options: ["I am annoyed by his behaviour.", "I have been annoyed by his behaviour.", "I was annoyed by his behaviour.", "I had been annoyed by his behaviour."],
+    correctIndex: 2,
+    explanation: "The object pronoun \"me\" becomes the subject pronoun \"I\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-455",
+    question: "Change into Passive Voice: Everyone loves freedom.",
+    options: ["Freedom was loved by everyone.", "Freedom is loved by everyone.", "Freedom has been loved by everyone.", "Freedom is being loved by everyone."],
+    correctIndex: 1,
+    explanation: "The singular passive subject \"freedom\" requires is + loved.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-456",
+    question: "Change into Passive Voice: The teacher gave me a prize.",
+    options: ["I am given a prize by the teacher.", "I have been given a prize by the teacher.", "I had been given a prize by the teacher.", "I was given a prize by the teacher."],
+    correctIndex: 3,
+    explanation: "The indirect object \"me\" becomes the passive subject \"I\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-457",
+    question: "Change into Passive Voice: She sent him an invitation.",
+    options: ["He was sent an invitation by her.", "He is sent an invitation by her.", "He has been sent an invitation by her.", "He had been sent an invitation by her."],
+    correctIndex: 0,
+    explanation: "The indirect object \"him\" becomes \"he\", followed by was + sent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-458",
+    question: "Change into Passive Voice: My father bought me a watch.",
+    options: ["A watch is bought for me by my father.", "A watch has been bought for me by my father.", "A watch was bought for me by my father.", "A watch had been bought for me by my father."],
+    correctIndex: 2,
+    explanation: "The direct object \"a watch\" becomes the passive subject, and \"for me\" identifies the beneficiary.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-459",
+    question: "Change into Passive Voice: The teacher asked me a question.",
+    options: ["I am asked a question by the teacher.", "I was asked a question by the teacher.", "I have been asked a question by the teacher.", "I had been asked a question by the teacher."],
+    correctIndex: 1,
+    explanation: "The indirect object \"me\" becomes the subject \"I\" in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-460",
+    question: "Change into Passive Voice: He told us a story.",
+    options: ["We are told a story by him.", "We have been told a story by him.", "We had been told a story by him.", "We were told a story by him."],
+    correctIndex: 3,
+    explanation: "The object pronoun \"us\" becomes \"we\", requiring were + told.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-461",
+    question: "Change into Passive Voice: They laughed at the old man.",
+    options: ["The old man was laughed at by them.", "The old man was laughed by them.", "The old man is laughed at by them.", "The old man had been laughed at by them."],
+    correctIndex: 0,
+    explanation: "The preposition \"at\" must be retained in the passive transformation of \"laugh at\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-462",
+    question: "Change into Passive Voice: She looks after the children.",
+    options: ["The children were looked after by her.", "The children are looked by her.", "The children are looked after by her.", "The children have been looked after by her."],
+    correctIndex: 2,
+    explanation: "The prepositional verb \"look after\" retains the preposition \"after\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-463",
+    question: "Change into Passive Voice: They called off the meeting.",
+    options: ["The meeting is called off by them.", "The meeting was called off by them.", "The meeting was called by them.", "The meeting has been called off by them."],
+    correctIndex: 1,
+    explanation: "The phrasal verb \"call off\" retains its particle in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-464",
+    question: "Change into Passive Voice: He turned down the offer.",
+    options: ["The offer is turned down by him.", "The offer was turned by him.", "The offer has been turned down by him.", "The offer was turned down by him."],
+    correctIndex: 3,
+    explanation: "The phrasal verb \"turn down\" remains together in the passive construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-465",
+    question: "Change into Passive Voice: The committee is looking into the matter.",
+    options: ["The matter is being looked into by the committee.", "The matter is looked into by the committee.", "The matter was being looked into by the committee.", "The matter has been looked into by the committee."],
+    correctIndex: 0,
+    explanation: "Present Continuous Passive Voice retains the preposition \"into\" and uses is being + looked.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-466",
+    question: "Change into Passive Voice: Someone knocked down the old wall.",
+    options: ["The old wall is knocked down.", "The old wall has been knocked down.", "The old wall was knocked down.", "The old wall had been knocked down."],
+    correctIndex: 2,
+    explanation: "Simple Past Passive Voice uses was + knocked down, and the indefinite agent can be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-467",
+    question: "Change into Passive Voice: The children made fun of him.",
+    options: ["He is made fun of by the children.", "He was made fun of by the children.", "He was made fun by the children.", "He has been made fun of by the children."],
+    correctIndex: 1,
+    explanation: "The complete expression \"make fun of\" is retained in Passive Voice.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-468",
+    question: "Change into Passive Voice: They have taken care of the patient.",
+    options: ["The patient is taken care of by them.", "The patient was taken care of by them.", "The patient has been taken care by them.", "The patient has been taken care of by them."],
+    correctIndex: 3,
+    explanation: "Present Perfect Passive Voice uses has been + taken, retaining \"care of\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-469",
+    question: "Change into Passive Voice: I know her.",
+    options: ["She is known to me.", "She was known to me.", "She has been known to me.", "She is being known to me."],
+    correctIndex: 0,
+    explanation: "The conventional passive expression of personal acquaintance is \"known to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-470",
+    question: "Change into Passive Voice: Smoke filled the room.",
+    options: ["The room is filled with smoke.", "The room has been filled with smoke.", "The room was filled with smoke.", "The room had been filled with smoke."],
+    correctIndex: 2,
+    explanation: "The expression \"filled with\" is used naturally with the substance that fills something.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-471",
+    question: "Change into Passive Voice: His conduct pleased the teacher.",
+    options: ["The teacher is pleased with his conduct.", "The teacher was pleased with his conduct.", "The teacher has been pleased with his conduct.", "The teacher had been pleased with his conduct."],
+    correctIndex: 1,
+    explanation: "The conventional transformation uses \"pleased with\" while preserving the past tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-472",
+    question: "Change into Passive Voice: The result disappointed the students.",
+    options: ["The students are disappointed by the result.", "The students have been disappointed by the result.", "The students had been disappointed by the result.", "The students were disappointed by the result."],
+    correctIndex: 3,
+    explanation: "Simple Past Passive Voice requires were + disappointed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-473",
+    question: "Change into Passive Voice: Nobody answered the question.",
+    options: ["The question was not answered by anybody.", "The question is not answered by anybody.", "The question has not been answered by anybody.", "The question had not been answered by anybody."],
+    correctIndex: 0,
+    explanation: "The negative meaning of \"nobody\" is retained using \"not\" and \"anybody\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-474",
+    question: "Change into Passive Voice: No one can solve this puzzle.",
+    options: ["This puzzle could not be solved by anyone.", "This puzzle is not solved by anyone.", "This puzzle cannot be solved by anyone.", "This puzzle has not been solved by anyone."],
+    correctIndex: 2,
+    explanation: "The negative subject \"no one\" is expressed through cannot be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-475",
+    question: "Change into Passive Voice: Everybody admires an honest person.",
+    options: ["An honest person was admired by everybody.", "An honest person is admired by everybody.", "An honest person has been admired by everybody.", "An honest person is being admired by everybody."],
+    correctIndex: 1,
+    explanation: "Simple Present Passive Voice requires is + admired.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-476",
+    question: "Change into Passive Voice: Who has broken the glass?",
+    options: ["By whom was the glass broken?", "By whom is the glass broken?", "By whom had the glass been broken?", "By whom has the glass been broken?"],
+    correctIndex: 3,
+    explanation: "Present Perfect interrogative passive uses has + subject + been + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-477",
+    question: "Change into Passive Voice: Who is knocking at the door?",
+    options: ["By whom is the door being knocked at?", "By whom was the door knocked at?", "By whom has the door been knocked at?", "By whom is the door knocked at?"],
+    correctIndex: 0,
+    explanation: "Present Continuous Passive Voice uses is being + knocked and retains the preposition \"at\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-478",
+    question: "Change into Passive Voice: Why are they delaying the decision?",
+    options: ["Why was the decision delayed by them?", "Why is the decision delayed by them?", "Why is the decision being delayed by them?", "Why has the decision been delayed by them?"],
+    correctIndex: 2,
+    explanation: "The Present Continuous interrogative passive structure uses is + subject + being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-479",
+    question: "Change into Passive Voice: When did he finish the assignment?",
+    options: ["When is the assignment finished by him?", "When was the assignment finished by him?", "When has the assignment been finished by him?", "When had the assignment been finished by him?"],
+    correctIndex: 1,
+    explanation: "Simple Past interrogative passive uses was + subject + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-480",
+    question: "Change into Passive Voice: How will you solve this problem?",
+    options: ["How is this problem solved by you?", "How was this problem solved by you?", "How has this problem been solved by you?", "How will this problem be solved by you?"],
+    correctIndex: 3,
+    explanation: "Simple Future interrogative passive uses will + subject + be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-481",
+    question: "Change into Passive Voice: Let him finish the work.",
+    options: ["Let the work be finished by him.", "Let the work finished by him.", "Let the work be finishing by him.", "The work is finished by him."],
+    correctIndex: 0,
+    explanation: "The imperative construction with \"let\" changes to Let + object + be + V3 + agent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-482",
+    question: "Change into Passive Voice: Let her sing the song.",
+    options: ["Let the song sung by her.", "Let the song be singing by her.", "Let the song be sung by her.", "The song is sung by her."],
+    correctIndex: 2,
+    explanation: "The past participle of \"sing\" is \"sung\", preceded by \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-483",
+    question: "Change into Passive Voice: Let them complete the task.",
+    options: ["Let the task completed by them.", "Let the task be completed by them.", "Let the task be completing by them.", "The task was completed by them."],
+    correctIndex: 1,
+    explanation: "The correct imperative passive structure is Let + object + be + completed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-484",
+    question: "Change into Passive Voice: Never tell a lie.",
+    options: ["Let a lie never told.", "A lie is never told.", "Let a lie never be telling.", "Let a lie never be told."],
+    correctIndex: 3,
+    explanation: "The negative adverb \"never\" is retained before be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-485",
+    question: "Change into Passive Voice: Always speak the truth.",
+    options: ["Let the truth always be spoken.", "Let the truth always spoken.", "The truth was always spoken.", "Let the truth always be speaking."],
+    correctIndex: 0,
+    explanation: "The adverb \"always\" is retained in the passive imperative construction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-486",
+    question: "Change into Active Voice: The poor are helped by charitable organisations.",
+    options: ["Charitable organisations helped the poor.", "Charitable organisations have helped the poor.", "Charitable organisations help the poor.", "Charitable organisations are helping the poor."],
+    correctIndex: 2,
+    explanation: "Simple Present Passive Voice changes to the base verb with a plural active subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-487",
+    question: "Change into Active Voice: The bridge was damaged by the flood.",
+    options: ["The flood damages the bridge.", "The flood damaged the bridge.", "The flood has damaged the bridge.", "The flood had damaged the bridge."],
+    correctIndex: 1,
+    explanation: "Simple Past Passive Voice changes to subject + V2.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-488",
+    question: "Change into Active Voice: The documents are being verified by the officers.",
+    options: ["The officers verify the documents.", "The officers verified the documents.", "The officers have verified the documents.", "The officers are verifying the documents."],
+    correctIndex: 3,
+    explanation: "Present Continuous Active Voice uses are + verb-ing with a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-489",
+    question: "Change into Active Voice: The classroom had been decorated by the students.",
+    options: ["The students had decorated the classroom.", "The students decorated the classroom.", "The students have decorated the classroom.", "The students were decorating the classroom."],
+    correctIndex: 0,
+    explanation: "Past Perfect Passive Voice changes to had + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-490",
+    question: "Change into Active Voice: The work should have been completed by Ravi.",
+    options: ["Ravi should complete the work.", "Ravi must have completed the work.", "Ravi should have completed the work.", "Ravi should have complete the work."],
+    correctIndex: 2,
+    explanation: "Perfect modal passive changes to modal + have + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-491",
+    question: "Which sentence is grammatically correct in Passive Voice?",
+    options: ["The letter is wrote by him.", "The letter is written by him.", "The letter is writing by him.", "The letter has wrote by him."],
+    correctIndex: 1,
+    explanation: "Passive Voice requires the past participle \"written\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-492",
+    question: "Which sentence is grammatically correct in Passive Voice?",
+    options: ["The books has been distributed.", "The books have distributed.", "The books have been distribute.", "The books have been distributed."],
+    correctIndex: 3,
+    explanation: "The plural subject requires have been followed by the past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-493",
+    question: "Which sentence is grammatically correct in Passive Voice?",
+    options: ["The road is being repaired.", "The road is been repaired.", "The road is being repair.", "The road is repairing by them."],
+    correctIndex: 0,
+    explanation: "Present Continuous Passive Voice requires is being + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-494",
+    question: "Which sentence is grammatically correct in Passive Voice?",
+    options: ["The task must completed.", "The task must be complete by him.", "The task must be completed.", "The task must been completed."],
+    correctIndex: 2,
+    explanation: "Modal Passive Voice uses must + be + past participle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-495",
+    question: "Which sentence is grammatically correct in Passive Voice?",
+    options: ["The match will played tomorrow.", "The match will be played tomorrow.", "The match will been played tomorrow.", "The match will be playing by them tomorrow."],
+    correctIndex: 1,
+    explanation: "Simple Future Passive Voice requires will be + V3.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-496",
+    question: "Which sentence cannot normally be changed into Passive Voice?",
+    options: ["He writes a letter.", "She reads a book.", "They play football.", "The baby sleeps peacefully."],
+    correctIndex: 3,
+    explanation: "\"Sleep\" is an intransitive verb in this sentence and has no object to become the passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-497",
+    question: "Which sentence cannot normally be changed into Passive Voice?",
+    options: ["The sun rises in the east.", "The farmer grows wheat.", "The teacher teaches English.", "The boy opens the door."],
+    correctIndex: 0,
+    explanation: "The verb \"rises\" is intransitive and has no direct object.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-498",
+    question: "What happens to the object of an active sentence when it is changed into Passive Voice?",
+    options: ["It becomes an adjective.", "It always disappears.", "It becomes the subject of the passive sentence.", "It becomes an adverb."],
+    correctIndex: 2,
+    explanation: "In a standard passive transformation, the active object becomes the passive subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-499",
+    question: "Which form of the main verb is used in standard Passive Voice constructions?",
+    options: ["Base form (V1)", "Past participle (V3)", "Simple past form (V2)", "Present participle (V4)"],
+    correctIndex: 1,
+    explanation: "Standard Passive Voice uses a form of \"be\" followed by the past participle of the main verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-02-500",
+    question: "What is the main difference between Active Voice and Passive Voice?",
+    options: ["Active Voice is always in the Present Tense.", "Passive Voice is always in the Past Tense.", "Active Voice does not contain a subject.", "In Active Voice, the subject performs the action; in Passive Voice, the subject receives the action."],
+    correctIndex: 3,
+    explanation: "Active Voice generally emphasises the performer of an action, whereas Passive Voice emphasises the receiver of the action.",
+  ),
+];

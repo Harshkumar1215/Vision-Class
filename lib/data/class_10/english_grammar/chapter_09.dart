@@ -1,4687 +1,4101 @@
-Board: Bihar School Examination Board (BSEB)
-Class: 10th
-Subject: English Grammar
-Chapter 9: Clauses
-Total MCQs: 500
-Set 1: Q1–Q100
-
-Q1. What is a main clause?
-A) A group of words without a verb
-B) A clause that can stand alone as a complete sentence
-C) A clause that always begins with a conjunction
-D) A group of words without a subject
-Answer: B) A clause that can stand alone as a complete sentence
-Explanation: A main clause expresses a complete thought and can stand independently.
-
-Q2. Identify the main clause: "I went home because I was tired."
-A) I went home
-B) Because I was tired
-C) I was
-D) Because
-Answer: A) I went home
-Explanation: "I went home" expresses a complete thought independently.
-
-Q3. A main clause is also known as a/an ___.
-A) Dependent clause
-B) Relative clause
-C) Subordinate clause
-D) Independent clause
-Answer: D) Independent clause
-Explanation: A main clause is independent because it can stand alone.
-
-Q4. Identify the main clause: "When the bell rang, the students entered the classroom."
-A) When the bell rang
-B) The bell
-C) The students entered the classroom
-D) When the bell
-Answer: C) The students entered the classroom
-Explanation: This clause expresses a complete thought without depending on another clause.
-
-Q5. Which of the following is a main clause?
-A) Because he was ill
-B) She completed her homework
-C) Although it was raining
-D) When the sun rose
-Answer: B) She completed her homework
-Explanation: It contains a subject and a finite verb and expresses a complete thought.
-
-Q6. Identify the main clause: "Although he was poor, he was honest."
-A) He was honest
-B) Although he was poor
-C) Although he
-D) Was poor
-Answer: A) He was honest
-Explanation: "He was honest" can stand alone as a complete sentence.
-
-Q7. Identify the main clause: "She smiled when she saw her mother."
-A) When she saw
-B) Her mother
-C) When she saw her mother
-D) She smiled
-Answer: D) She smiled
-Explanation: "She smiled" is independent of the subordinate clause.
-
-Q8. Which sentence consists of only one main clause?
-A) I know that he is honest.
-B) When he arrived, we left.
-C) The birds are singing.
-D) She cried because she was hurt.
-Answer: C) The birds are singing.
-Explanation: The sentence contains one independent clause and no subordinate clause.
-
-Q9. Identify the main clause: "If you work hard, you will succeed."
-A) If you work hard
-B) You will succeed
-C) Work hard
-D) If you
-Answer: B) You will succeed
-Explanation: The clause expresses a complete thought and states the result of the condition.
-
-Q10. Identify the main clause: "He stayed at home because it was raining."
-A) Because it was raining
-B) It was
-C) At home
-D) He stayed at home
-Answer: D) He stayed at home
-Explanation: This clause can stand independently.
-
-Q11. Which of the following can stand alone as a sentence?
-A) The sun shines brightly
-B) Because the sun shines
-C) When the sun shines
-D) Although the sun shines
-Answer: A) The sun shines brightly
-Explanation: It is a main clause expressing a complete thought.
-
-Q12. Identify the main clause: "Before the teacher arrived, the students were talking."
-A) Before the teacher arrived
-B) The teacher
-C) The students were talking
-D) Before the teacher
-Answer: C) The students were talking
-Explanation: This clause is grammatically independent.
-
-Q13. Identify the main clause: "I believe that he is innocent."
-A) That he is innocent
-B) I believe
-C) He is
-D) That he
-Answer: B) I believe
-Explanation: "I believe" is the main clause, while the noun clause completes its meaning.
-
-Q14. Which of the following is NOT a main clause?
-A) She reads books.
-B) He plays football.
-C) They live in Patna.
-D) Because she was busy
-Answer: D) Because she was busy
-Explanation: The conjunction "because" makes this clause dependent.
-
-Q15. Identify the main clause: "After the rain stopped, the children went outside."
-A) The children went outside
-B) After the rain stopped
-C) The rain
-D) After the rain
-Answer: A) The children went outside
-Explanation: The clause can stand independently as a complete sentence.
-
-Q16. Identify the main clause: "While my mother was cooking, I was studying."
-A) While my mother was cooking
-B) My mother
-C) I was studying
-D) While my mother
-Answer: C) I was studying
-Explanation: "I was studying" is the independent clause.
-
-Q17. How many main clauses are there in "He came and she left"?
-A) One
-B) Three
-C) Four
-D) Two
-Answer: D) Two
-Explanation: "He came" and "she left" are independent clauses joined by "and".
-
-Q18. Which conjunction joins two main clauses in "He worked hard, but he failed"?
-A) But
-B) Because
-C) Although
-D) When
-Answer: A) But
-Explanation: "But" is a coordinating conjunction connecting independent clauses.
-
-Q19. Identify the main clause: "Unless you hurry, you will miss the train."
-A) Unless you hurry
-B) You will miss the train
-C) You hurry
-D) Unless you
-Answer: B) You will miss the train
-Explanation: This clause states the result and can stand independently.
-
-Q20. Identify the main clause: "As soon as the train arrived, we boarded it."
-A) As soon as the train arrived
-B) The train
-C) We boarded it
-D) As soon as
-Answer: C) We boarded it
-Explanation: "We boarded it" is the independent clause.
-
-Q21. Which of the following contains two main clauses?
-A) I know that she is intelligent.
-B) When he arrived, we welcomed him.
-C) She cried because she was sad.
-D) He opened the door, and she entered the room.
-Answer: D) He opened the door, and she entered the room.
-Explanation: Both clauses can stand independently and are joined by "and".
-
-Q22. Identify the main clause: "Though she was nervous, she answered correctly."
-A) Though she was nervous
-B) She answered correctly
-C) She was nervous
-D) Though she
-Answer: B) She answered correctly
-Explanation: This clause expresses a complete thought independently.
-
-Q23. A main clause usually contains a subject and a ___.
-A) Finite verb
-B) Preposition
-C) Gerund only
-D) Conjunction only
-Answer: A) Finite verb
-Explanation: A main clause generally contains a subject and a finite predicate.
-
-Q24. Identify the main clause: "He will call you when he reaches Delhi."
-A) When he reaches Delhi
-B) He reaches
-C) He will call you
-D) When he
-Answer: C) He will call you
-Explanation: This clause can stand alone as a complete sentence.
-
-Q25. Identify the main clause: "Since you are tired, you should rest."
-A) Since you are tired
-B) You are
-C) Since you
-D) You should rest
-Answer: D) You should rest
-Explanation: The main clause expresses the independent recommendation.
-
-Q26. Which of the following is an independent clause?
-A) Although the road was narrow
-B) The driver stopped the bus
-C) When the bus arrived
-D) Because the driver was tired
-Answer: B) The driver stopped the bus
-Explanation: It expresses a complete thought without requiring another clause.
-
-Q27. Identify the main clause: "Wherever he goes, his dog follows him."
-A) His dog follows him
-B) Wherever he goes
-C) Wherever he
-D) He goes
-Answer: A) His dog follows him
-Explanation: This clause is independent of the clause of place.
-
-Q28. Identify the main clause: "She studies hard so that she may pass."
-A) So that she may pass
-B) She may pass
-C) She studies hard
-D) So that
-Answer: C) She studies hard
-Explanation: The main clause states the action, while the subordinate clause expresses purpose.
-
-Q29. Which sentence contains only independent clauses?
-A) She knows that he is coming.
-B) When it rains, we stay indoors.
-C) He left because he was angry.
-D) I cooked dinner, and my brother washed the dishes.
-Answer: D) I cooked dinner, and my brother washed the dishes.
-Explanation: Both clauses express complete thoughts independently.
-
-Q30. Identify the main clause: "Even though the question was difficult, Ravi solved it."
-A) Ravi solved it
-B) Even though the question was difficult
-C) The question
-D) Even though
-Answer: A) Ravi solved it
-Explanation: "Ravi solved it" can stand alone as a complete sentence.
-
-Q31. Identify the main clause: "I will wait here until you return."
-A) Until you return
-B) I will wait here
-C) You return
-D) Until you
-Answer: B) I will wait here
-Explanation: This clause expresses the main action independently.
-
-Q32. Which sentence contains one main clause and one subordinate clause?
-A) He runs fast.
-B) She sings beautifully.
-C) I stayed indoors because it was cold.
-D) He laughed, and she smiled.
-Answer: C) I stayed indoors because it was cold.
-Explanation: "I stayed indoors" is the main clause, and "because it was cold" is subordinate.
-
-Q33. Identify the main clause: "As the sun set, the birds returned to their nests."
-A) As the sun set
-B) The sun
-C) As the sun
-D) The birds returned to their nests
-Answer: D) The birds returned to their nests
-Explanation: This clause is grammatically independent.
-
-Q34. Identify the main clause: "The boy who won the prize is my brother."
-A) The boy is my brother
-B) Who won the prize
-C) Won the prize
-D) Who won
-Answer: A) The boy is my brother
-Explanation: The main clause remains after removing the embedded relative clause.
-
-Q35. Identify the main clause: "The book that you gave me is interesting."
-A) That you gave me
-B) You gave me
-C) The book is interesting
-D) That you
-Answer: C) The book is interesting
-Explanation: The relative clause modifies "book", while the remaining clause is independent.
-
-Q36. How many main clauses are present in "The sun rose, and the birds began to sing"?
-A) One
-B) Two
-C) Three
-D) Four
-Answer: B) Two
-Explanation: The sentence contains two independent clauses joined by "and".
-
-Q37. Identify the main clause: "I cannot go outside because I am unwell."
-A) Because I am unwell
-B) I am
-C) Because I
-D) I cannot go outside
-Answer: D) I cannot go outside
-Explanation: This clause expresses a complete thought independently.
-
-Q38. Which of the following is a complete main clause?
-A) They have finished their work
-B) After they finished their work
-C) Although they finished their work
-D) Because they finished their work
-Answer: A) They have finished their work
-Explanation: The clause contains a complete independent statement.
-
-Q39. Identify the main clause: "Whenever I visit Patna, I meet my uncle."
-A) Whenever I visit Patna
-B) Whenever I
-C) I meet my uncle
-D) I visit
-Answer: C) I meet my uncle
-Explanation: This clause can stand alone without the time clause.
-
-Q40. Identify the main clause: "She did not attend school as she was ill."
-A) As she was ill
-B) She did not attend school
-C) She was
-D) As she
-Answer: B) She did not attend school
-Explanation: The main clause states the independent action.
-
-Q41. Which conjunction can connect two main clauses?
-A) Although
-B) Unless
-C) Because
-D) And
-Answer: D) And
-Explanation: "And" is a coordinating conjunction that can join independent clauses.
-
-Q42. Identify the main clause: "No matter how difficult the task is, he will complete it."
-A) He will complete it
-B) No matter how difficult the task is
-C) How difficult
-D) The task
-Answer: A) He will complete it
-Explanation: This clause expresses the main independent statement.
-
-Q43. Identify the main clause: "The girl who lives next door is my friend."
-A) Who lives next door
-B) Lives next door
-C) The girl is my friend
-D) Who lives
-Answer: C) The girl is my friend
-Explanation: The relative clause modifies "girl" and is embedded within the main clause.
-
-Q44. Which sentence has three main clauses?
-A) She sings because she is happy.
-B) He came, she smiled, and they talked.
-C) When he came, she smiled.
-D) I know that he is honest.
-Answer: B) He came, she smiled, and they talked.
-Explanation: "He came", "she smiled" and "they talked" are independent clauses.
-
-Q45. Identify the main clause: "Once you finish your work, you may leave."
-A) You may leave
-B) Once you finish your work
-C) Once you
-D) Finish your work
-Answer: A) You may leave
-Explanation: The main clause expresses permission independently.
-
-Q46. Which of the following is a main clause in the imperative form?
-A) Because you opened the door
-B) When you open the door
-C) Although you opened the door
-D) Open the door
-Answer: D) Open the door
-Explanation: An imperative main clause has an understood subject, usually "you".
-
-Q47. Identify the main clause: "Whether you agree or not, I will continue."
-A) Whether you agree or not
-B) I will continue
-C) Whether you agree
-D) Or not
-Answer: B) I will continue
-Explanation: This clause expresses an independent statement.
-
-Q48. Identify the main clause: "The man whom we met yesterday is a doctor."
-A) Whom we met yesterday
-B) We met yesterday
-C) The man is a doctor
-D) Whom we met
-Answer: C) The man is a doctor
-Explanation: The relative clause modifies "man", while the main clause identifies him.
-
-Q49. Which statement about main clauses is correct?
-A) They can stand independently as sentences.
-B) They must always begin with "because".
-C) They never contain finite verbs.
-D) They cannot be joined by conjunctions.
-Answer: A) They can stand independently as sentences.
-Explanation: Independence is the defining characteristic of a main clause.
-
-Q50. Identify the main clauses in "Ravi studied hard, but Mohan wasted his time."
-A) Ravi studied
-B) But Mohan
-C) Wasted his time
-D) Ravi studied hard; Mohan wasted his time
-Answer: D) Ravi studied hard; Mohan wasted his time
-Explanation: Both clauses are independent and are connected by the coordinating conjunction "but".
-
-Q51. What is a subordinate clause?
-A) A clause that always stands alone
-B) A group of words containing no verb
-C) A clause that depends on another clause
-D) A complete independent sentence
-Answer: C) A clause that depends on another clause
-Explanation: A subordinate clause is grammatically dependent on another clause.
-
-Q52. A subordinate clause is also called a/an ___.
-A) Dependent clause
-B) Independent clause
-C) Main clause
-D) Coordinate main clause
-Answer: A) Dependent clause
-Explanation: A subordinate clause depends on another clause for its grammatical function.
-
-Q53. Identify the subordinate clause: "He went home because he was tired."
-A) He went home
-B) Went home
-C) He went
-D) Because he was tired
-Answer: D) Because he was tired
-Explanation: This dependent clause expresses the reason for going home.
-
-Q54. Which of the following is a subordinate clause?
-A) She reads novels
-B) Although she was tired
-C) He plays cricket
-D) They reached school
-Answer: B) Although she was tired
-Explanation: "Although" introduces a dependent clause expressing concession.
-
-Q55. Identify the subordinate clause: "When the teacher arrived, the students became silent."
-A) When the teacher arrived
-B) The students became silent
-C) The students
-D) Became silent
-Answer: A) When the teacher arrived
-Explanation: The subordinate clause indicates the time of the main action.
-
-Q56. Identify the subordinate clause: "I know that she is intelligent."
-A) I know
-B) She is
-C) That she is intelligent
-D) Intelligent
-Answer: C) That she is intelligent
-Explanation: The dependent noun clause functions as the object of "know".
-
-Q57. Which word introduces the subordinate clause in "She stayed home because she was ill"?
-A) Stayed
-B) Home
-C) She
-D) Because
-Answer: D) Because
-Explanation: "Because" is a subordinating conjunction expressing reason.
-
-Q58. Identify the subordinate clause: "If it rains, we will cancel the picnic."
-A) We will cancel the picnic
-B) If it rains
-C) Cancel the picnic
-D) We will
-Answer: B) If it rains
-Explanation: This subordinate clause expresses a condition.
-
-Q59. Identify the subordinate clause: "The boy who is standing there is my cousin."
-A) Who is standing there
-B) The boy is my cousin
-C) My cousin
-D) The boy
-Answer: A) Who is standing there
-Explanation: The relative clause modifies the noun "boy".
-
-Q60. Which of the following cannot normally stand alone as a complete sentence?
-A) The train arrived.
-B) He opened the door.
-C) Because the train was late
-D) She finished her homework.
-Answer: C) Because the train was late
-Explanation: The subordinating conjunction "because" makes the clause dependent.
-
-Q61. Identify the subordinate clause: "Although he worked hard, he failed."
-A) He failed
-B) Although he worked hard
-C) Worked hard
-D) He
-Answer: B) Although he worked hard
-Explanation: The subordinate clause expresses concession.
-
-Q62. Identify the subordinate clause: "She waited until the bus arrived."
-A) She waited
-B) The bus
-C) Waited
-D) Until the bus arrived
-Answer: D) Until the bus arrived
-Explanation: The subordinate clause indicates the duration of waiting.
-
-Q63. Which conjunction introduces a subordinate clause?
-A) Unless
-B) And
-C) But
-D) Or
-Answer: A) Unless
-Explanation: "Unless" is a subordinating conjunction expressing a negative condition.
-
-Q64. Identify the subordinate clause: "Before you leave, switch off the lights."
-A) Switch off the lights
-B) The lights
-C) Before you leave
-D) Switch off
-Answer: C) Before you leave
-Explanation: The subordinate clause expresses time.
-
-Q65. Identify the subordinate clause: "He asked whether I was ready."
-A) He asked
-B) Whether I was ready
-C) I was
-D) Ready
-Answer: B) Whether I was ready
-Explanation: The subordinate noun clause expresses an indirect question.
-
-Q66. Which sentence contains a subordinate clause?
-A) He runs quickly.
-B) She sings beautifully.
-C) The baby cried.
-D) I believe that he is right.
-Answer: D) I believe that he is right.
-Explanation: "That he is right" is a subordinate noun clause.
-
-Q67. Identify the subordinate clause: "As he was hungry, he ate some food."
-A) As he was hungry
-B) He ate some food
-C) Some food
-D) He ate
-Answer: A) As he was hungry
-Explanation: The subordinate clause expresses the reason for eating.
-
-Q68. Identify the subordinate clause: "She wore a coat so that she might stay warm."
-A) She wore a coat
-B) A coat
-C) So that she might stay warm
-D) She wore
-Answer: C) So that she might stay warm
-Explanation: This dependent clause expresses purpose.
-
-Q69. How many subordinate clauses are present in "I know that he is honest"?
-A) Zero
-B) One
-C) Two
-D) Three
-Answer: B) One
-Explanation: "That he is honest" is the only subordinate clause.
-
-Q70. Identify the subordinate clause: "The house where I was born is very old."
-A) The house
-B) Is very old
-C) The house is very old
-D) Where I was born
-Answer: D) Where I was born
-Explanation: The relative clause modifies the noun "house".
-
-Q71. Which of the following is a subordinating conjunction?
-A) Since
-B) And
-C) But
-D) Nor
-Answer: A) Since
-Explanation: "Since" can introduce subordinate clauses expressing time or reason.
-
-Q72. Identify the subordinate clause: "Unless you apologise, she will not forgive you."
-A) She will not forgive you
-B) Forgive you
-C) Unless you apologise
-D) She will
-Answer: C) Unless you apologise
-Explanation: The subordinate clause expresses a negative condition.
-
-Q73. Identify the subordinate clause: "He behaves as if he knows everything."
-A) He behaves
-B) As if he knows everything
-C) He knows
-D) Everything
-Answer: B) As if he knows everything
-Explanation: The subordinate clause describes the manner of his behaviour.
-
-Q74. Which sentence contains no subordinate clause?
-A) She knows that I am busy.
-B) He left when the bell rang.
-C) I stayed because it was raining.
-D) She cooked dinner, and he washed the dishes.
-Answer: D) She cooked dinner, and he washed the dishes.
-Explanation: The sentence contains two independent clauses joined by "and".
-
-Q75. Identify the subordinate clause: "Whenever she visits us, she brings sweets."
-A) Whenever she visits us
-B) She brings sweets
-C) Brings sweets
-D) She brings
-Answer: A) Whenever she visits us
-Explanation: The subordinate clause indicates the time of the repeated action.
-
-Q76. Identify the subordinate clause: "The man whose car was stolen reported the incident."
-A) The man reported the incident
-B) The incident
-C) Whose car was stolen
-D) The man
-Answer: C) Whose car was stolen
-Explanation: The relative clause describes the man and expresses possession.
-
-Q77. Which word introduces the subordinate clause in "I wonder why he is absent"?
-A) Wonder
-B) Why
-C) Absent
-D) Is
-Answer: B) Why
-Explanation: "Why" introduces a subordinate noun clause expressing an indirect question.
-
-Q78. Identify the subordinate clause: "She continued working even though she was tired."
-A) She continued working
-B) Continued working
-C) She continued
-D) Even though she was tired
-Answer: D) Even though she was tired
-Explanation: The subordinate clause expresses concession.
-
-Q79. Identify the subordinate clause: "You may sit wherever you like."
-A) Wherever you like
-B) You may sit
-C) May sit
-D) You may
-Answer: A) Wherever you like
-Explanation: The subordinate clause indicates place.
-
-Q80. Which of the following is a subordinate clause of reason?
-A) When the bell rang
-B) If you work hard
-C) Because he missed the bus
-D) Although she was tired
-Answer: C) Because he missed the bus
-Explanation: "Because" introduces a clause explaining reason.
-
-Q81. Identify the subordinate clause: "I will help you provided that you follow my advice."
-A) I will help you
-B) Provided that you follow my advice
-C) Follow my advice
-D) I will help
-Answer: B) Provided that you follow my advice
-Explanation: "Provided that" introduces a condition.
-
-Q82. Identify the subordinate clause: "The dress which she bought yesterday is expensive."
-A) The dress
-B) Is expensive
-C) The dress is expensive
-D) Which she bought yesterday
-Answer: D) Which she bought yesterday
-Explanation: The relative clause modifies the noun "dress".
-
-Q83. Which sentence contains two subordinate clauses?
-A) I know that he will come when the meeting ends.
-B) He came and sat down.
-C) She plays badminton.
-D) The sun rose, and the birds sang.
-Answer: A) I know that he will come when the meeting ends.
-Explanation: The noun clause beginning with "that" contains another subordinate clause beginning with "when".
-
-Q84. Identify the subordinate clause: "Whatever you decide will be acceptable."
-A) Will be acceptable
-B) Be acceptable
-C) Whatever you decide
-D) Acceptable
-Answer: C) Whatever you decide
-Explanation: The subordinate noun clause functions as the subject.
-
-Q85. Which word introduces the subordinate clause in "She asked where I lived"?
-A) Asked
-B) Where
-C) Lived
-D) She
-Answer: B) Where
-Explanation: "Where" introduces a subordinate clause expressing an indirect question.
-
-Q86. Identify the subordinate clause: "He ran faster than I expected."
-A) He ran faster
-B) He ran
-C) Faster
-D) Than I expected
-Answer: D) Than I expected
-Explanation: The subordinate comparative clause expresses comparison.
-
-Q87. Identify the subordinate clause: "Since he joined the school, he has made many friends."
-A) Since he joined the school
-B) He has made many friends
-C) Many friends
-D) He has made
-Answer: A) Since he joined the school
-Explanation: The subordinate clause indicates the starting point of a period.
-
-Q88. Which of the following is a subordinate clause expressing purpose?
-A) Because he was ill
-B) Although he was poor
-C) So that he could succeed
-D) When he arrived
-Answer: C) So that he could succeed
-Explanation: "So that" introduces a subordinate clause of purpose.
-
-Q89. Identify the subordinate clause: "The teacher explained how the machine worked."
-A) The teacher explained
-B) How the machine worked
-C) The machine
-D) Explained
-Answer: B) How the machine worked
-Explanation: The subordinate noun clause functions as the object of "explained".
-
-Q90. Identify the subordinate clause: "As soon as she reached home, she called me."
-A) She called me
-B) Called me
-C) She reached
-D) As soon as she reached home
-Answer: D) As soon as she reached home
-Explanation: The subordinate clause indicates the time of the main action.
-
-Q91. Which of the following correctly combines a main clause with a subordinate clause?
-A) He stayed home because he was sick.
-B) Because he was sick.
-C) Although he was tired.
-D) When he arrived.
-Answer: A) He stayed home because he was sick.
-Explanation: The sentence contains an independent main clause and a dependent reason clause.
-
-Q92. Identify the subordinate clause: "He was so tired that he could not walk."
-A) He was so tired
-B) He was
-C) That he could not walk
-D) Could not walk
-Answer: C) That he could not walk
-Explanation: The subordinate clause expresses the result of his tiredness.
-
-Q93. Which of the following is a subordinate clause of concession?
-A) Because she was ill
-B) Although she was ill
-C) When she arrived
-D) If she agrees
-Answer: B) Although she was ill
-Explanation: "Although" introduces a contrasting or concessive idea.
-
-Q94. Identify the subordinate clause: "The student whom the teacher praised received an award."
-A) The student received an award
-B) Received an award
-C) The student
-D) Whom the teacher praised
-Answer: D) Whom the teacher praised
-Explanation: The relative clause modifies the noun "student".
-
-Q95. What are the three traditional major types of subordinate clauses?
-A) Noun, adjective and adverb clauses
-B) Main, coordinate and independent clauses
-C) Simple, compound and complex sentences
-D) Subject, predicate and object
-Answer: A) Noun, adjective and adverb clauses
-Explanation: Subordinate clauses are traditionally classified according to their grammatical functions.
-
-Q96. Identify the subordinate clause: "I do not understand what you mean."
-A) I do not understand
-B) Do not understand
-C) What you mean
-D) You mean
-Answer: C) What you mean
-Explanation: The subordinate noun clause functions as the object of "understand".
-
-Q97. Which sentence begins with a subordinate clause?
-A) She smiled when she saw me.
-B) When the rain stopped, we went outside.
-C) He stayed home because he was ill.
-D) I know that she is honest.
-Answer: B) When the rain stopped, we went outside.
-Explanation: The sentence begins with a dependent adverb clause of time.
-
-Q98. Identify the subordinate clause: "You can borrow my book as long as you return it tomorrow."
-A) You can borrow my book
-B) Borrow my book
-C) You can borrow
-D) As long as you return it tomorrow
-Answer: D) As long as you return it tomorrow
-Explanation: The subordinate clause expresses a condition for borrowing the book.
-
-Q99. Which statement about subordinate clauses is incorrect?
-A) They always stand independently as complete sentences.
-B) They can function like nouns.
-C) They can modify nouns.
-D) They can express time, reason or condition.
-Answer: A) They always stand independently as complete sentences.
-Explanation: Subordinate clauses are dependent and cannot normally stand alone as complete sentences.
-
-Q100. Identify both subordinate clauses in "When I reached home, I discovered that my brother was sleeping."
-A) I discovered; my brother
-B) I reached home; I discovered
-C) When I reached home; that my brother was sleeping
-D) I discovered; that my brother
-Answer: C) When I reached home; that my brother was sleeping
-Explanation: The first subordinate clause expresses time, while the second functions as the object of "discovered".  
-
-Q101. What is a noun clause?
-A) A clause that modifies an adjective
-B) A clause that functions like a noun
-C) A clause that always expresses time
-D) A clause that modifies a verb
-Answer: B) A clause that functions like a noun
-Explanation: A noun clause performs a noun-like grammatical function in a sentence.
-
-Q102. Identify the noun clause: "I know that he is honest."
-A) I know
-B) He is
-C) Honest
-D) That he is honest
-Answer: D) That he is honest
-Explanation: The noun clause functions as the object of "know".
-
-Q103. Identify the noun clause: "What she said was true."
-A) What she said
-B) Was true
-C) She said
-D) True
-Answer: A) What she said
-Explanation: The noun clause functions as the subject of the sentence.
-
-Q104. Which sentence contains a noun clause?
-A) He came when I called him.
-B) The boy who won is my friend.
-C) I believe that she is innocent.
-D) She left because she was tired.
-Answer: C) I believe that she is innocent.
-Explanation: "That she is innocent" functions as the object of "believe".
-
-Q105. Identify the noun clause: "She asked where I lived."
-A) She asked
-B) Where I lived
-C) I lived
-D) Where
-Answer: B) Where I lived
-Explanation: The noun clause expresses an indirect question.
-
-Q106. Identify the noun clause: "I wonder why he is absent."
-A) Why he is absent
-B) I wonder
-C) He is
-D) Absent
-Answer: A) Why he is absent
-Explanation: The clause functions as the complement of "wonder".
-
-Q107. Identify the noun clause: "Nobody knows when the train will arrive."
-A) Nobody knows
-B) The train
-C) Will arrive
-D) When the train will arrive
-Answer: D) When the train will arrive
-Explanation: The noun clause functions as the object of "knows".
-
-Q108. Identify the noun clause: "Tell me what you want."
-A) Tell me
-B) You want
-C) What you want
-D) What
-Answer: C) What you want
-Explanation: The noun clause expresses what the speaker wants to know.
-
-Q109. Identify the noun clause: "Whether he will come is uncertain."
-A) Is uncertain
-B) Whether he will come
-C) He will come
-D) Uncertain
-Answer: B) Whether he will come
-Explanation: The noun clause functions as the subject.
-
-Q110. Which word introduces the noun clause in "I hope that you will succeed"?
-A) That
-B) Hope
-C) Will
-D) Succeed
-Answer: A) That
-Explanation: "That" introduces the subordinate noun clause.
-
-Q111. I believe ___ he will pass the examination.
-A) Although
-B) Unless
-C) Because
-D) That
-Answer: D) That
-Explanation: "That" introduces a noun clause expressing the content of a belief.
-
-Q112. She asked me ___ I was ready.
-A) Because
-B) Although
-C) Whether
-D) Unless
-Answer: C) Whether
-Explanation: "Whether" introduces an indirect yes-or-no question.
-
-Q113. Nobody knows ___ the missing keys are.
-A) Where
-B) Although
-C) Because
-D) Unless
-Answer: A) Where
-Explanation: "Where" introduces a noun clause asking about location.
-
-Q114. I cannot understand ___ he refused the offer.
-A) Although
-B) Why
-C) Unless
-D) Despite
-Answer: B) Why
-Explanation: "Why" introduces a noun clause expressing an unknown reason.
-
-Q115. Please explain ___ this machine works.
-A) Because
-B) Unless
-C) Although
-D) How
-Answer: D) How
-Explanation: "How" introduces a noun clause describing a method or process.
-
-Q116. Do you know ___ won the competition?
-A) Whose
-B) Whom
-C) Who
-D) Because
-Answer: C) Who
-Explanation: "Who" functions as the subject of the noun clause.
-
-Q117. I do not know ___ book this is.
-A) Whose
-B) Who
-C) Whom
-D) Where
-Answer: A) Whose
-Explanation: "Whose" introduces an indirect question about possession.
-
-Q118. She told me ___ she had completed her work.
-A) Unless
-B) Although
-C) Despite
-D) That
-Answer: D) That
-Explanation: "That" introduces the content of her statement.
-
-Q119. We are uncertain ___ the shop is open or closed.
-A) Because
-B) Whether
-C) Although
-D) Unless
-Answer: B) Whether
-Explanation: "Whether" introduces alternatives in a noun clause.
-
-Q120. Can you tell me ___ the meeting begins?
-A) Although
-B) Because
-C) When
-D) Unless
-Answer: C) When
-Explanation: "When" introduces an indirect question about time.
-
-Q121. Which sentence contains a noun clause functioning as the subject?
-A) What he said surprised everyone.
-B) I know what he said.
-C) She explained what he said.
-D) They discussed what he said.
-Answer: A) What he said surprised everyone.
-Explanation: "What he said" is the subject of "surprised".
-
-Q122. Identify the subject noun clause: "That she passed the examination made us happy."
-A) Made us happy
-B) The examination
-C) She passed
-D) That she passed the examination
-Answer: D) That she passed the examination
-Explanation: The entire noun clause functions as the subject.
-
-Q123. Identify the function of "what you did" in "What you did was wrong."
-A) Adjective
-B) Subject
-C) Adverb of time
-D) Object of a preposition
-Answer: B) Subject
-Explanation: The noun clause is the subject of the sentence.
-
-Q124. Which sentence contains a noun clause as the subject?
-A) He knows where she lives.
-B) She asked why he left.
-C) Whether we win depends on our preparation.
-D) I believe that he is honest.
-Answer: C) Whether we win depends on our preparation.
-Explanation: "Whether we win" functions as the subject of "depends".
-
-Q125. Identify the noun clause: "Whoever wins the race will receive a medal."
-A) Whoever wins the race
-B) Will receive a medal
-C) The race
-D) A medal
-Answer: A) Whoever wins the race
-Explanation: The noun clause functions as the subject.
-
-Q126. Identify the subject in "What she needs is a little rest."
-A) A little rest
-B) Is
-C) She needs
-D) What she needs
-Answer: D) What she needs
-Explanation: The noun clause acts as the subject of the linking verb "is".
-
-Q127. Which clause functions as the subject in "How he escaped remains a mystery"?
-A) Remains a mystery
-B) How he escaped
-C) He escaped
-D) A mystery
-Answer: B) How he escaped
-Explanation: The noun clause identifies the matter that remains mysterious.
-
-Q128. Identify the noun clause: "Whatever you choose will be acceptable."
-A) Will be acceptable
-B) You choose
-C) Whatever you choose
-D) Acceptable
-Answer: C) Whatever you choose
-Explanation: The clause functions as the subject of the sentence.
-
-Q129. Identify the subject noun clause: "Why she resigned is unknown."
-A) Why she resigned
-B) Is unknown
-C) She resigned
-D) Unknown
-Answer: A) Why she resigned
-Explanation: The noun clause functions as the subject.
-
-Q130. Which sentence uses a noun clause as its subject?
-A) I understand how he feels.
-B) He knows why she cried.
-C) She asked when we would arrive.
-D) Where they went remains unknown.
-Answer: D) Where they went remains unknown.
-Explanation: "Where they went" is the subject of "remains".
-
-Q131. Identify the object noun clause: "She knows that I am busy."
-A) She knows
-B) That I am busy
-C) I am
-D) Busy
-Answer: B) That I am busy
-Explanation: The noun clause functions as the object of "knows".
-
-Q132. Identify the object of "understand" in "I understand what you mean."
-A) I
-B) Understand
-C) What you mean
-D) You
-Answer: C) What you mean
-Explanation: The entire noun clause functions as the object of the verb.
-
-Q133. Which sentence contains a noun clause as the object of a verb?
-A) He admitted that he was wrong.
-B) What she said was surprising.
-C) The problem is that we are late.
-D) Whoever arrives first will win.
-Answer: A) He admitted that he was wrong.
-Explanation: "That he was wrong" functions as the object of "admitted".
-
-Q134. Identify the noun clause: "The teacher explained why the answer was incorrect."
-A) The teacher explained
-B) The answer
-C) Was incorrect
-D) Why the answer was incorrect
-Answer: D) Why the answer was incorrect
-Explanation: The noun clause functions as the object of "explained".
-
-Q135. Identify the function of "that she is talented" in "Everyone agrees that she is talented."
-A) Subject
-B) Object of the verb
-C) Adverb of time
-D) Adjective clause
-Answer: B) Object of the verb
-Explanation: The noun clause expresses the content of everyone's agreement.
-
-Q136. Identify the noun clause: "He promised that he would return soon."
-A) That he would return soon
-B) He promised
-C) Would return
-D) Soon
-Answer: A) That he would return soon
-Explanation: The clause expresses the content of his promise.
-
-Q137. Which sentence contains a noun clause as the object?
-A) What he said was correct.
-B) The boy who came is my cousin.
-C) I remember where we met.
-D) He left because he was tired.
-Answer: C) I remember where we met.
-Explanation: "Where we met" functions as the object of "remember".
-
-Q138. Identify the noun clause: "She discovered that the door was unlocked."
-A) She discovered
-B) The door
-C) Was unlocked
-D) That the door was unlocked
-Answer: D) That the door was unlocked
-Explanation: The noun clause functions as the object of "discovered".
-
-Q139. Identify the object noun clause: "He asked whether the library was open."
-A) Whether the library was open
-B) He asked
-C) The library
-D) Was open
-Answer: A) Whether the library was open
-Explanation: The noun clause expresses the indirect question.
-
-Q140. Which clause functions as the object in "They discussed how they could improve the school"?
-A) They discussed
-B) How they could improve the school
-C) Improve the school
-D) The school
-Answer: B) How they could improve the school
-Explanation: The noun clause expresses the subject matter of their discussion.
-
-Q141. Identify the noun clause: "The truth is that he was absent."
-A) The truth
-B) He was
-C) That he was absent
-D) Is
-Answer: C) That he was absent
-Explanation: The noun clause functions as a subject complement.
-
-Q142. Which sentence contains a noun clause as a subject complement?
-A) I know that she is honest.
-B) What she said was correct.
-C) He left because he was tired.
-D) The problem is that we have no money.
-Answer: D) The problem is that we have no money.
-Explanation: The noun clause completes the meaning of the subject "the problem".
-
-Q143. Identify the function of "that everyone should cooperate" in "My suggestion is that everyone should cooperate."
-A) Subject complement
-B) Adverb of reason
-C) Object of a preposition
-D) Adjective clause
-Answer: A) Subject complement
-Explanation: The noun clause identifies the content of the suggestion.
-
-Q144. Identify the noun clause: "The question is whether he will agree."
-A) The question
-B) Whether he will agree
-C) He will
-D) Is
-Answer: B) Whether he will agree
-Explanation: The noun clause functions as a complement after "is".
-
-Q145. Identify the subject complement: "My hope is that you will succeed."
-A) My hope
-B) You will succeed
-C) Is
-D) That you will succeed
-Answer: D) That you will succeed
-Explanation: The noun clause explains what the speaker hopes for.
-
-Q146. Which sentence contains a noun clause after a linking verb?
-A) She knows what I want.
-B) What I want is expensive.
-C) The difficulty is that nobody understands us.
-D) He smiled when I arrived.
-Answer: C) The difficulty is that nobody understands us.
-Explanation: The noun clause follows the linking verb "is" and functions as a complement.
-
-Q147. Identify the noun clause: "This is what I wanted."
-A) What I wanted
-B) This is
-C) I wanted
-D) This
-Answer: A) What I wanted
-Explanation: The noun clause functions as a subject complement.
-
-Q148. Identify the complement in "The mystery is how he disappeared."
-A) The mystery
-B) How he disappeared
-C) He disappeared
-D) Is
-Answer: B) How he disappeared
-Explanation: The noun clause explains the nature of the mystery.
-
-Q149. Identify the noun clause: "The main issue is whether we have enough time."
-A) The main issue
-B) Enough time
-C) We have
-D) Whether we have enough time
-Answer: D) Whether we have enough time
-Explanation: The noun clause functions as the complement of the subject.
-
-Q150. Which sentence contains a noun clause as a subject complement?
-A) She explained why she was late.
-B) I understand what you mean.
-C) His concern is that the work may be delayed.
-D) Whatever you say will be recorded.
-Answer: C) His concern is that the work may be delayed.
-Explanation: The noun clause identifies the content of his concern.
-
-Q151. Identify the noun clause: "We talked about what happened yesterday."
-A) What happened yesterday
-B) We talked
-C) About
-D) Yesterday
-Answer: A) What happened yesterday
-Explanation: The noun clause functions as the object of the preposition "about".
-
-Q152. Identify the object of the preposition in "She is interested in how the system works."
-A) She
-B) Interested
-C) The system
-D) How the system works
-Answer: D) How the system works
-Explanation: The noun clause functions as the complement of the preposition "in".
-
-Q153. Which sentence contains a noun clause after a preposition?
-A) He knows that she is honest.
-B) It depends on whether you agree.
-C) What she said was true.
-D) The truth is that he failed.
-Answer: B) It depends on whether you agree.
-Explanation: "Whether you agree" follows the preposition "on".
-
-Q154. Identify the noun clause: "She was surprised at what he said."
-A) She was surprised
-B) At
-C) What he said
-D) He said
-Answer: C) What he said
-Explanation: The noun clause functions as the object of the preposition "at".
-
-Q155. Identify the noun clause: "I am satisfied with what you have done."
-A) What you have done
-B) I am satisfied
-C) With
-D) You have
-Answer: A) What you have done
-Explanation: The noun clause follows the preposition "with".
-
-Q156. Choose the correct sentence.
-A) I know where does he live.
-B) I know where he does lives.
-C) I know where is he live.
-D) I know where he lives.
-Answer: D) I know where he lives.
-Explanation: An indirect question normally uses statement word order.
-
-Q157. Choose the correct noun clause.
-A) Why did she leave
-B) Why she left
-C) Why does she left
-D) Why left she
-Answer: B) Why she left
-Explanation: An indirect question uses subject-verb order rather than question inversion.
-
-Q158. She asked me ___.
-A) Where was I going
-B) Where did I going
-C) Where I was going
-D) Where I going was
-Answer: C) Where I was going
-Explanation: The noun clause uses the statement word order "I was going".
-
-Q159. Choose the correct sentence.
-A) Do you know what he wants?
-B) Do you know what does he want?
-C) Do you know what he want does?
-D) Do you know what wants he?
-Answer: A) Do you know what he wants?
-Explanation: The embedded question uses normal statement word order.
-
-Q160. He asked ___.
-A) When would the train arrive
-B) When did the train arrives
-C) When the train arrive would
-D) When the train would arrive
-Answer: D) When the train would arrive
-Explanation: The subject precedes the auxiliary in an indirect question.
-
-Q161. Choose the correct noun clause to complete "I wonder ___".
-A) Where has she gone
-B) Where she has gone
-C) Where she gone has
-D) Where did she gone
-Answer: B) Where she has gone
-Explanation: The noun clause follows statement word order.
-
-Q162. Can you tell me ___?
-A) How much does this book cost
-B) How much this book cost does
-C) How much this book costs
-D) How much costs this book
-Answer: C) How much this book costs
-Explanation: The embedded question does not use auxiliary inversion.
-
-Q163. Choose the correct sentence.
-A) She asked whether I was tired.
-B) She asked whether was I tired.
-C) She asked whether I tired was.
-D) She asked whether did I tired.
-Answer: A) She asked whether I was tired.
-Explanation: "Whether I was tired" is a correctly formed indirect question.
-
-Q164. I do not know ___.
-A) What does she need
-B) What she need does
-C) What is she need
-D) What she needs
-Answer: D) What she needs
-Explanation: A noun clause expressing an indirect question uses statement word order.
-
-Q165. Tell me ___.
-A) Why are you crying
-B) Why you are crying
-C) Why do you crying
-D) Why you crying are
-Answer: B) Why you are crying
-Explanation: The subject "you" precedes the auxiliary "are".
-
-Q166. Which sentence contains a noun clause introduced by "that"?
-A) The book that I bought is useful.
-B) The boy that won is my friend.
-C) She said that she was tired.
-D) The house that we visited is old.
-Answer: C) She said that she was tired.
-Explanation: "That she was tired" functions as the object of "said".
-
-Q167. Which sentence contains a noun clause introduced by "when"?
-A) I know when the examination begins.
-B) I will call you when I arrive.
-C) When it rains, we stay indoors.
-D) She smiled when she saw me.
-Answer: A) I know when the examination begins.
-Explanation: The clause functions as the object of "know", not as an adverb of time.
-
-Q168. Which sentence contains a noun clause introduced by "where"?
-A) Sit where you like.
-B) The village where he lives is beautiful.
-C) Go where your teacher tells you.
-D) I wonder where he lives.
-Answer: D) I wonder where he lives.
-Explanation: The clause functions as the complement of "wonder".
-
-Q169. Which sentence contains a noun clause introduced by "who"?
-A) The boy who won is my brother.
-B) I know who won the race.
-C) The teacher who teaches English is kind.
-D) The man who called is my uncle.
-Answer: B) I know who won the race.
-Explanation: "Who won the race" functions as the object of "know".
-
-Q170. Which sentence contains a noun clause introduced by "if"?
-A) If it rains, we will stay home.
-B) If you study, you will pass.
-C) She asked if I needed help.
-D) If he comes, tell me.
-Answer: C) She asked if I needed help.
-Explanation: "If I needed help" expresses an indirect yes-or-no question.
-
-Q171. Which sentence contains a noun clause introduced by "why"?
-A) I understand why she was upset.
-B) The reason why she was upset is unknown.
-C) She left because she was upset.
-D) Although she was upset, she smiled.
-Answer: A) I understand why she was upset.
-Explanation: "Why she was upset" functions as the object of "understand".
-
-Q172. Identify the noun clause in "I am certain that he will return."
-A) I am
-B) Certain
-C) He will
-D) That he will return
-Answer: D) That he will return
-Explanation: The noun clause completes the meaning of the adjective "certain".
-
-Q173. Identify the noun clause in "The news that she had won delighted everyone."
-A) The news
-B) That she had won
-C) Delighted everyone
-D) She had
-Answer: B) That she had won
-Explanation: The noun clause expresses the content of the news.
-
-Q174. Identify the noun clause in "The fact that he was absent worried us."
-A) The fact
-B) Worried us
-C) That he was absent
-D) He was
-Answer: C) That he was absent
-Explanation: The noun clause explains the content of the fact.
-
-Q175. Which sentence contains a noun clause explaining the content of a belief?
-A) The belief that hard work brings success motivates him.
-B) The book that he bought motivates him.
-C) He works hard because he wants success.
-D) He works whenever he has time.
-Answer: A) The belief that hard work brings success motivates him.
-Explanation: The clause explains the content of the belief.
-
-Q176. Which sentence contains two noun clauses?
-A) She left because she was tired.
-B) The boy who came is my cousin.
-C) He arrived when the bell rang.
-D) I know what you want and why you want it.
-Answer: D) I know what you want and why you want it.
-Explanation: Both subordinate clauses function as objects of "know".
-
-Q177. In which sentence can the noun clause be replaced by "something" without changing its basic grammatical structure?
-A) He arrived when the bell rang.
-B) She knows what happened.
-C) The boy who came is tall.
-D) He stayed because it rained.
-Answer: B) She knows what happened.
-Explanation: "She knows something" demonstrates the noun-like function of the clause.
-
-Q178. Which of the following is NOT a noun clause?
-A) What he said
-B) Whether she agrees
-C) Because he was tired
-D) That she is honest
-Answer: C) Because he was tired
-Explanation: This is an adverb clause expressing reason.
-
-Q179. What grammatical functions can noun clauses perform?
-A) Subject, object and complement
-B) Only adverb of time
-C) Only adjective modifier
-D) Only coordinating conjunction
-Answer: A) Subject, object and complement
-Explanation: Noun clauses can perform several functions normally associated with nouns.
-
-Q180. Which statement about noun clauses is correct?
-A) They always modify nouns.
-B) They always express conditions.
-C) They never contain a verb.
-D) They can express statements, indirect questions or noun-like meanings.
-Answer: D) They can express statements, indirect questions or noun-like meanings.
-Explanation: Noun clauses have different structures but perform noun-like grammatical functions.
-
-Q181. What is an adjective clause?
-A) A clause that always expresses time
-B) A clause that functions as the subject
-C) A clause that modifies a noun or pronoun
-D) A clause that always expresses reason
-Answer: C) A clause that modifies a noun or pronoun
-Explanation: An adjective clause provides information about a noun or pronoun.
-
-Q182. An adjective clause is commonly known as a ___.
-A) Relative clause
-B) Main clause
-C) Conditional clause
-D) Noun clause
-Answer: A) Relative clause
-Explanation: Adjective clauses are commonly introduced by relative pronouns or relative adverbs.
-
-Q183. Identify the adjective clause: "The boy who won the prize is my brother."
-A) The boy
-B) Is my brother
-C) The prize
-D) Who won the prize
-Answer: D) Who won the prize
-Explanation: The clause modifies the noun "boy".
-
-Q184. Identify the adjective clause: "The book that you gave me is interesting."
-A) The book
-B) That you gave me
-C) Is interesting
-D) You gave
-Answer: B) That you gave me
-Explanation: The clause describes or identifies the book.
-
-Q185. Identify the adjective clause: "The girl who lives next door is my friend."
-A) Who lives next door
-B) The girl
-C) Is my friend
-D) Next door
-Answer: A) Who lives next door
-Explanation: The adjective clause modifies the noun "girl".
-
-Q186. Identify the adjective clause: "The house which stands on the hill is very old."
-A) The house
-B) Is very old
-C) Which stands on the hill
-D) On the hill
-Answer: C) Which stands on the hill
-Explanation: The clause provides information about the house.
-
-Q187. Which sentence contains an adjective clause?
-A) I know that he is honest.
-B) She left because she was tired.
-C) When he arrived, we welcomed him.
-D) The man who helped me is a doctor.
-Answer: D) The man who helped me is a doctor.
-Explanation: "Who helped me" modifies the noun "man".
-
-Q188. Identify the adjective clause: "The student whom the teacher praised received a medal."
-A) The student
-B) Whom the teacher praised
-C) Received a medal
-D) The teacher
-Answer: B) Whom the teacher praised
-Explanation: The adjective clause identifies the student.
-
-Q189. Identify the adjective clause: "The woman whose purse was lost reported the incident."
-A) Whose purse was lost
-B) The woman
-C) Reported the incident
-D) Her purse
-Answer: A) Whose purse was lost
-Explanation: The adjective clause modifies "woman" and expresses possession.
-
-Q190. Identify the adjective clause: "The school where I studied is famous."
-A) The school
-B) Is famous
-C) Where I studied
-D) I studied
-Answer: C) Where I studied
-Explanation: The clause modifies the noun "school".
-
-Q191. The man ___ helped me is my neighbour.
-A) Which
-B) Whose
-C) Whom
-D) Who
-Answer: D) Who
-Explanation: "Who" refers to a person and functions as the subject of the adjective clause.
-
-Q192. The bicycle ___ was stolen has been recovered.
-A) Which
-B) Whom
-C) Whose
-D) Where
-Answer: A) Which
-Explanation: "Which" introduces an adjective clause referring to a thing.
-
-Q193. The girl ___ father is a doctor studies in my class.
-A) Who
-B) Whose
-C) Whom
-D) Which
-Answer: B) Whose
-Explanation: "Whose" expresses possession in the adjective clause.
-
-Q194. The person to ___ I spoke was very helpful.
-A) Which
-B) Whose
-C) Whom
-D) Where
-Answer: C) Whom
-Explanation: "Whom" refers to a person and functions as the object of the preposition "to".
-
-Q195. This is the village ___ my grandfather was born.
-A) Who
-B) Whom
-C) Whose
-D) Where
-Answer: D) Where
-Explanation: "Where" introduces an adjective clause modifying a place.
-
-Q196. I remember the day ___ we first met.
-A) When
-B) Whom
-C) Whose
-D) Who
-Answer: A) When
-Explanation: "When" introduces an adjective clause modifying a noun referring to time.
-
-Q197. Tell me the reason ___ you were absent.
-A) Whom
-B) Which
-C) Why
-D) Whose
-Answer: C) Why
-Explanation: "Why" introduces an adjective clause modifying the noun "reason".
-
-Q198. The teacher ___ teaches us English is very kind.
-A) Whom
-B) Who
-C) Whose
-D) Where
-Answer: B) Who
-Explanation: "Who" functions as the subject of the adjective clause and refers to the teacher.
-
-Q199. The laptop ___ I purchased yesterday is expensive.
-A) Who
-B) Whom
-C) Whose
-D) That
-Answer: D) That
-Explanation: "That" introduces a defining adjective clause modifying "laptop".
-
-Q200. The boy ___ bicycle was damaged is my classmate.
-A) Whose
-B) Whom
-C) Which
-D) Where
-Answer: A) Whose
-Explanation: "Whose" indicates that the bicycle belongs to the boy.
-
-Q201. The woman ___ teaches mathematics is my aunt.
-A) Which
-B) Whom
-C) Who
-D) Whose
-Answer: C) Who
-Explanation: "Who" refers to a person and acts as the subject of the adjective clause.
-
-Q202. The building ___ was destroyed by the storm has been rebuilt.
-A) Which
-B) Whom
-C) Who
-D) Where
-Answer: A) Which
-Explanation: "Which" introduces an adjective clause referring to the building.
-
-Q203. The farmer ___ crops were damaged received assistance.
-A) Who
-B) Which
-C) Whom
-D) Whose
-Answer: D) Whose
-Explanation: "Whose" indicates possession of the crops.
-
-Q204. The officer with ___ I discussed the matter was helpful.
-A) Who
-B) Whom
-C) Which
-D) Whose
-Answer: B) Whom
-Explanation: "Whom" functions as the object of the preposition "with".
-
-Q205. This is the hospital ___ my sister works.
-A) Where
-B) Who
-C) Whose
-D) Whom
-Answer: A) Where
-Explanation: "Where" introduces an adjective clause describing a place.
-
-Q206. I will never forget the year ___ I joined this school.
-A) Which
-B) Who
-C) When
-D) Whose
-Answer: C) When
-Explanation: "When" introduces an adjective clause referring to time.
-
-Q207. The reason ___ he resigned remains unclear.
-A) Whom
-B) Who
-C) Whose
-D) Why
-Answer: D) Why
-Explanation: "Why" introduces an adjective clause modifying "reason".
-
-Q208. The painting ___ hangs on the wall is beautiful.
-A) Whom
-B) Which
-C) Whose
-D) Where
-Answer: B) Which
-Explanation: "Which" refers to the painting and introduces an adjective clause.
-
-Q209. The child ___ mother is a nurse studies here.
-A) Whose
-B) Whom
-C) Which
-D) Where
-Answer: A) Whose
-Explanation: "Whose" expresses the relationship between the child and the mother.
-
-Q210. The man ___ repaired our television lives nearby.
-A) Which
-B) Whose
-C) Who
-D) Whom
-Answer: C) Who
-Explanation: "Who" acts as the subject of the adjective clause.
-
-Q211. Identify the noun modified by the adjective clause: "The dog that barked all night belongs to my neighbour."
-A) Night
-B) Neighbour
-C) Belongs
-D) Dog
-Answer: D) Dog
-Explanation: "That barked all night" describes the dog.
-
-Q212. Identify the adjective clause: "The flowers which bloom in spring are colourful."
-A) Which bloom in spring
-B) The flowers
-C) Are colourful
-D) In spring
-Answer: A) Which bloom in spring
-Explanation: The adjective clause modifies the noun "flowers".
-
-Q213. Which noun is modified by "who helped the injured child" in "The doctor who helped the injured child received an award"?
-A) Child
-B) Doctor
-C) Award
-D) Helped
-Answer: B) Doctor
-Explanation: The adjective clause provides information about the doctor.
-
-Q214. Identify the adjective clause: "The road that leads to the village is narrow."
-A) The road
-B) Is narrow
-C) That leads to the village
-D) To the village
-Answer: C) That leads to the village
-Explanation: The clause identifies the road being described.
-
-Q215. Identify the adjective clause: "The students who study regularly perform well."
-A) The students
-B) Perform well
-C) Study regularly
-D) Who study regularly
-Answer: D) Who study regularly
-Explanation: The adjective clause describes the students.
-
-Q216. Which noun is modified by the adjective clause in "The watch that my father gave me is valuable"?
-A) Watch
-B) Father
-C) Valuable
-D) Me
-Answer: A) Watch
-Explanation: "That my father gave me" modifies the noun "watch".
-
-Q217. Identify the adjective clause: "The restaurant where we had dinner was crowded."
-A) The restaurant
-B) Where we had dinner
-C) Was crowded
-D) Had dinner
-Answer: B) Where we had dinner
-Explanation: The adjective clause provides information about the restaurant.
-
-Q218. Identify the adjective clause: "The player whose performance impressed everyone received a trophy."
-A) The player
-B) Received a trophy
-C) Whose performance impressed everyone
-D) Impressed everyone
-Answer: C) Whose performance impressed everyone
-Explanation: The clause describes the player through his or her performance.
-
-Q219. Which noun is modified by "which was published last year" in "The novel which was published last year became popular"?
-A) Year
-B) Popular
-C) Published
-D) Novel
-Answer: D) Novel
-Explanation: The adjective clause describes the novel.
-
-Q220. Identify the adjective clause: "The teacher whom we respect is retiring."
-A) Whom we respect
-B) The teacher
-C) Is retiring
-D) We respect
-Answer: A) Whom we respect
-Explanation: The adjective clause identifies the teacher.
-
-Q221. Which sentence contains an adjective clause modifying a person?
-A) The house which stands nearby is old.
-B) The nurse who cared for me was kind.
-C) The book that I bought is useful.
-D) The place where we stayed was peaceful.
-Answer: B) The nurse who cared for me was kind.
-Explanation: "Who cared for me" modifies the noun "nurse".
-
-Q222. Which sentence contains an adjective clause modifying a thing?
-A) The man who called is my uncle.
-B) The girl whose bag was lost is crying.
-C) The pen which you lent me works well.
-D) The teacher whom we met was friendly.
-Answer: C) The pen which you lent me works well.
-Explanation: The adjective clause modifies the noun "pen".
-
-Q223. Which sentence contains an adjective clause referring to a place?
-A) I know where she lives.
-B) She went where her mother directed her.
-C) Where he went remains unknown.
-D) The town where she lives is peaceful.
-Answer: D) The town where she lives is peaceful.
-Explanation: "Where she lives" modifies the noun "town".
-
-Q224. Which sentence contains an adjective clause referring to time?
-A) I remember the evening when we met.
-B) I know when we met.
-C) She smiled when we met.
-D) When we met, she was happy.
-Answer: A) I remember the evening when we met.
-Explanation: The clause modifies the noun "evening".
-
-Q225. Which sentence contains an adjective clause introduced by "whose"?
-A) I wonder whose book this is.
-B) The boy whose book was lost is upset.
-C) Whose book is this?
-D) I know whose book you borrowed.
-Answer: B) The boy whose book was lost is upset.
-Explanation: "Whose book was lost" modifies the noun "boy".
-
-Q226. Which sentence contains an adjective clause introduced by "that"?
-A) I believe that she is honest.
-B) She said that she was busy.
-C) The car that he purchased is expensive.
-D) He knows that I am ready.
-Answer: C) The car that he purchased is expensive.
-Explanation: "That he purchased" modifies the noun "car".
-
-Q227. Which sentence contains an adjective clause introduced by "why"?
-A) I know why he left.
-B) She asked why he left.
-C) Why he left remains unknown.
-D) The reason why he left is unclear.
-Answer: D) The reason why he left is unclear.
-Explanation: The clause modifies the noun "reason".
-
-Q228. Identify the adjective clause: "The village in which he grew up is beautiful."
-A) In which he grew up
-B) The village
-C) Is beautiful
-D) He grew up
-Answer: A) In which he grew up
-Explanation: The adjective clause describes the village.
-
-Q229. Identify the adjective clause: "The person from whom I borrowed the book is my friend."
-A) The person
-B) From whom I borrowed the book
-C) Is my friend
-D) The book
-Answer: B) From whom I borrowed the book
-Explanation: The clause modifies the noun "person".
-
-Q230. Identify the adjective clause: "The chair on which he was sitting suddenly broke."
-A) The chair
-B) Suddenly broke
-C) On which he was sitting
-D) He was sitting
-Answer: C) On which he was sitting
-Explanation: The adjective clause identifies the chair.
-
-Q231. Combine the sentences using an adjective clause: "I met a man. He was a doctor."
-A) I met a man because he was a doctor.
-B) I met a man when he was a doctor.
-C) I met a man although he was a doctor.
-D) I met a man who was a doctor.
-Answer: D) I met a man who was a doctor.
-Explanation: "Who was a doctor" modifies the noun "man".
-
-Q232. Combine the sentences: "This is the book. I purchased it yesterday."
-A) This is the book that I purchased yesterday.
-B) This is the book because I purchased it yesterday.
-C) This is the book when I purchased it yesterday.
-D) This is the book although I purchased it yesterday.
-Answer: A) This is the book that I purchased yesterday.
-Explanation: The adjective clause identifies the book.
-
-Q233. Combine the sentences: "The girl is my sister. She is wearing a red dress."
-A) The girl is my sister because she is wearing a red dress.
-B) The girl who is wearing a red dress is my sister.
-C) The girl is my sister although she is wearing a red dress.
-D) The girl is my sister when she wears a red dress.
-Answer: B) The girl who is wearing a red dress is my sister.
-Explanation: The adjective clause identifies the girl.
-
-Q234. Combine the sentences: "This is the house. I was born here."
-A) This is the house because I was born here.
-B) This is the house when I was born.
-C) This is the house where I was born.
-D) This is the house although I was born here.
-Answer: C) This is the house where I was born.
-Explanation: "Where I was born" modifies the noun "house".
-
-Q235. Combine the sentences: "The boy is crying. His toy is broken."
-A) The boy which toy is broken is crying.
-B) The boy whom toy is broken is crying.
-C) The boy where toy is broken is crying.
-D) The boy whose toy is broken is crying.
-Answer: D) The boy whose toy is broken is crying.
-Explanation: "Whose" introduces an adjective clause expressing possession.
-
-Q236. Combine the sentences: "I remember the day. We visited the museum on that day."
-A) I remember the day when we visited the museum.
-B) I remember the day who we visited the museum.
-C) I remember the day whose we visited the museum.
-D) I remember the day whom we visited the museum.
-Answer: A) I remember the day when we visited the museum.
-Explanation: "When" introduces an adjective clause referring to the day.
-
-Q237. Combine the sentences: "The car belongs to Ravi. It is parked outside."
-A) The car who is parked outside belongs to Ravi.
-B) The car which is parked outside belongs to Ravi.
-C) The car whom is parked outside belongs to Ravi.
-D) The car whose is parked outside belongs to Ravi.
-Answer: B) The car which is parked outside belongs to Ravi.
-Explanation: "Which" introduces an adjective clause referring to the car.
-
-Q238. Combine the sentences: "The teacher is very kind. We met her yesterday."
-A) The teacher which we met yesterday is very kind.
-B) The teacher whose we met yesterday is very kind.
-C) The teacher whom we met yesterday is very kind.
-D) The teacher where we met yesterday is very kind.
-Answer: C) The teacher whom we met yesterday is very kind.
-Explanation: "Whom" refers to the teacher and functions as the object of "met".
-
-Q239. Combine the sentences: "The school is famous. My father studied there."
-A) The school who my father studied is famous.
-B) The school whom my father studied is famous.
-C) The school whose my father studied is famous.
-D) The school where my father studied is famous.
-Answer: D) The school where my father studied is famous.
-Explanation: "Where" introduces an adjective clause describing the school.
-
-Q240. Combine the sentences: "The woman is a scientist. Her son studies with me."
-A) The woman whose son studies with me is a scientist.
-B) The woman whom son studies with me is a scientist.
-C) The woman which son studies with me is a scientist.
-D) The woman where son studies with me is a scientist.
-Answer: A) The woman whose son studies with me is a scientist.
-Explanation: "Whose" expresses the relationship between the woman and her son.
-
-Q241. What is a defining adjective clause?
-A) A clause that always expresses reason
-B) A clause that provides essential information about a noun
-C) A clause that functions as an independent sentence
-D) A clause that always requires commas
-Answer: B) A clause that provides essential information about a noun
-Explanation: A defining adjective clause identifies the person or thing being discussed.
-
-Q242. What is a non-defining adjective clause?
-A) A clause expressing a condition
-B) A clause functioning as a subject
-C) A clause providing additional, non-essential information about a noun
-D) A clause that always begins with "that"
-Answer: C) A clause providing additional, non-essential information about a noun
-Explanation: A non-defining adjective clause adds information without identifying the noun.
-
-Q243. Which sentence contains a defining adjective clause?
-A) Patna, which is the capital of Bihar, is a historic city.
-B) My father, who is a doctor, works nearby.
-C) Ravi, who lives next door, is my friend.
-D) Students who work hard usually succeed.
-Answer: D) Students who work hard usually succeed.
-Explanation: The clause identifies the particular group of students being discussed.
-
-Q244. Which sentence contains a non-defining adjective clause?
-A) My bicycle, which I bought last year, needs repair.
-B) The bicycle that was stolen has been recovered.
-C) The student who answered correctly received a prize.
-D) The book that you lent me is useful.
-Answer: A) My bicycle, which I bought last year, needs repair.
-Explanation: The clause adds extra information and is separated by commas.
-
-Q245. Which punctuation mark normally separates a non-defining adjective clause from the main clause?
-A) Colon
-B) Comma
-C) Apostrophe
-D) Hyphen
-Answer: B) Comma
-Explanation: Non-defining adjective clauses are normally separated by commas.
-
-Q246. Choose the correctly punctuated sentence containing a non-defining adjective clause.
-A) Patna which is the capital of Bihar is a historic city.
-B) Patna which is the capital of Bihar, is a historic city.
-C) Patna, which is the capital of Bihar, is a historic city.
-D) Patna, which is the capital of Bihar is a historic city.
-Answer: C) Patna, which is the capital of Bihar, is a historic city.
-Explanation: Commas separate the non-essential information from the main clause.
-
-Q247. Which relative pronoun is not normally used in a non-defining adjective clause?
-A) Who
-B) Which
-C) Whose
-D) That
-Answer: D) That
-Explanation: "That" is normally used in defining relative clauses, not non-defining clauses.
-
-Q248. My brother, ___ lives in Delhi, is an engineer.
-A) Who
-B) That
-C) Which
-D) Whom
-Answer: A) Who
-Explanation: "Who" introduces a non-defining adjective clause referring to a person.
-
-Q249. The Taj Mahal, ___ is located in Agra, attracts many tourists.
-A) Who
-B) Which
-C) That
-D) Whom
-Answer: B) Which
-Explanation: "Which" introduces a non-defining adjective clause referring to a monument.
-
-Q250. Mr Sharma, ___ daughter is my friend, teaches mathematics.
-A) Who
-B) Whom
-C) Whose
-D) That
-Answer: C) Whose
-Explanation: "Whose" introduces a non-defining adjective clause expressing possession.
-
-Q251. In which sentence has the object relative pronoun been correctly omitted?
-A) The boy lives next door is my friend.
-B) The car stands outside is mine.
-C) The teacher teaches English is kind.
-D) The book I bought yesterday is useful.
-Answer: D) The book I bought yesterday is useful.
-Explanation: An object relative pronoun can often be omitted in a defining adjective clause.
-
-Q252. Which sentence requires a relative pronoun in the blank?
-A) The girl ___ won the race is my sister.
-B) The book ___ I read was interesting.
-C) The film ___ we watched was enjoyable.
-D) The pen ___ you gave me is useful.
-Answer: A) The girl ___ won the race is my sister.
-Explanation: A relative pronoun functioning as the subject of a clause cannot normally be omitted.
-
-Q253. Identify the adjective clause: "The movie we watched yesterday was entertaining."
-A) The movie
-B) We watched yesterday
-C) Was entertaining
-D) Yesterday
-Answer: B) We watched yesterday
-Explanation: The object relative pronoun "that" or "which" has been omitted.
-
-Q254. Which sentence contains an incorrectly omitted subject relative pronoun?
-A) The book I purchased is useful.
-B) The song we heard was beautiful.
-C) The boy won the competition is my brother.
-D) The dress she bought is expensive.
-Answer: C) The boy won the competition is my brother.
-Explanation: The correct sentence requires "who" or "that" before "won".
-
-Q255. Choose the correct adjective clause.
-A) The man which helped me
-B) The man whom helped me
-C) The man whose helped me
-D) The man who helped me
-Answer: D) The man who helped me
-Explanation: "Who" refers to a person and functions as the subject of the clause.
-
-Q256. Which sentence uses an adjective clause correctly?
-A) The house that we visited was beautiful.
-B) The house who we visited was beautiful.
-C) The house whom we visited was beautiful.
-D) The house whose we visited was beautiful.
-Answer: A) The house that we visited was beautiful.
-Explanation: "That" correctly introduces a defining adjective clause referring to a thing.
-
-Q257. Which sentence contains two adjective clauses?
-A) He left because he was tired.
-B) The boy who won the race received a medal that was made of gold.
-C) I know that she is honest.
-D) She smiled when she saw me.
-Answer: B) The boy who won the race received a medal that was made of gold.
-Explanation: The clauses modify the nouns "boy" and "medal" respectively.
-
-Q258. Identify the function of "who lives nearby" in "The woman who lives nearby is a doctor."
-A) Object of the main verb
-B) Adverb of place
-C) Modifier of the noun "woman"
-D) Subject complement
-Answer: C) Modifier of the noun "woman"
-Explanation: The adjective clause provides information about the woman.
-
-Q259. Which of the following is NOT an adjective clause?
-A) Who teaches English
-B) Which stands on the hill
-C) Whose father is a doctor
-D) Because he was absent
-Answer: D) Because he was absent
-Explanation: "Because he was absent" is an adverb clause of reason.
-
-Q260. Which statement about adjective clauses is correct?
-A) They modify nouns or pronouns and may be defining or non-defining.
-B) They always function as the subject.
-C) They always express conditions.
-D) They never contain verbs.
-Answer: A) They modify nouns or pronouns and may be defining or non-defining.
-Explanation: Adjective clauses provide essential or additional information about nouns and pronouns.
-
-Q261. What is an adverb clause?
-A) A clause that always functions as a noun
-B) A subordinate clause that performs an adverbial function
-C) A clause that always modifies a noun
-D) An independent clause
-Answer: B) A subordinate clause that performs an adverbial function
-Explanation: An adverb clause can express time, place, reason, condition, purpose, manner or other circumstances.
-
-Q262. Identify the adverb clause: "She smiled when she saw her mother."
-A) She smiled
-B) Her mother
-C) When she saw her mother
-D) She saw
-Answer: C) When she saw her mother
-Explanation: The adverb clause indicates when she smiled.
-
-Q263. Which sentence contains an adverb clause?
-A) I know that he is honest.
-B) The man who called is my uncle.
-C) What she said was true.
-D) He stayed home because he was ill.
-Answer: D) He stayed home because he was ill.
-Explanation: "Because he was ill" is an adverb clause expressing reason.
-
-Q264. Identify the adverb clause of time: "When the bell rang, the students left the classroom."
-A) When the bell rang
-B) The students left
-C) The classroom
-D) The students
-Answer: A) When the bell rang
-Explanation: The clause indicates the time of the main action.
-
-Q265. Identify the adverb clause: "I will call you after I reach home."
-A) I will call you
-B) After I reach home
-C) Reach home
-D) I will call
-Answer: B) After I reach home
-Explanation: The adverb clause indicates when the speaker will call.
-
-Q266. Wash your hands ___ you eat your meal.
-A) Although
-B) Unless
-C) Before
-D) Whereas
-Answer: C) Before
-Explanation: "Before" introduces an adverb clause of time.
-
-Q267. Identify the adverb clause of time: "She waited until the train arrived."
-A) She waited
-B) The train
-C) Waited
-D) Until the train arrived
-Answer: D) Until the train arrived
-Explanation: The clause indicates the time up to which she waited.
-
-Q268. ___ the sun rises, the birds begin to sing.
-A) When
-B) Unless
-C) Although
-D) Whereas
-Answer: A) When
-Explanation: "When" introduces an adverb clause indicating time.
-
-Q269. Identify the adverb clause: "While I was studying, my brother was playing."
-A) My brother was playing
-B) While I was studying
-C) My brother
-D) Was playing
-Answer: B) While I was studying
-Explanation: The clause expresses an action occurring simultaneously with another action.
-
-Q270. Which sentence contains an adverb clause of time?
-A) I know when he arrived.
-B) The day when he arrived was memorable.
-C) We welcomed him when he arrived.
-D) When he arrived remains uncertain.
-Answer: C) We welcomed him when he arrived.
-Explanation: "When he arrived" modifies the main action by indicating its time.
-
-Q271. Identify the adverb clause: "As soon as the rain stopped, we went outside."
-A) We went outside
-B) The rain
-C) Went outside
-D) As soon as the rain stopped
-Answer: D) As soon as the rain stopped
-Explanation: The clause indicates that the main action followed immediately.
-
-Q272. He has lived in Patna ___ he completed his education.
-A) Since
-B) Unless
-C) Although
-D) Whereas
-Answer: A) Since
-Explanation: "Since" introduces a time clause marking the beginning of a period.
-
-Q273. Identify the adverb clause of time: "Whenever she visits us, she brings chocolates."
-A) She brings chocolates
-B) Whenever she visits us
-C) Brings chocolates
-D) She visits
-Answer: B) Whenever she visits us
-Explanation: "Whenever" introduces a clause expressing repeated occasions.
-
-Q274. Choose the correct sentence.
-A) I will call you when I will reach home.
-B) I will call you when I reaching home.
-C) I will call you when I reach home.
-D) I will call you when I reaches home.
-Answer: C) I will call you when I reach home.
-Explanation: Future time clauses normally use the simple present tense rather than "will".
-
-Q275. Identify the adverb clause: "Once the examination ends, we will go on holiday."
-A) We will go on holiday
-B) The examination
-C) On holiday
-D) Once the examination ends
-Answer: D) Once the examination ends
-Explanation: The clause indicates when the holiday will begin.
-
-Q276. Identify the adverb clause of place: "You may sit wherever you like."
-A) Wherever you like
-B) You may sit
-C) May sit
-D) You like
-Answer: A) Wherever you like
-Explanation: The clause indicates the place where the person may sit.
-
-Q277. Which sentence contains an adverb clause of place?
-A) I know where she lives.
-B) You may go wherever you wish.
-C) The house where she lives is old.
-D) Where she lives remains unknown.
-Answer: B) You may go wherever you wish.
-Explanation: "Wherever you wish" modifies the verb "go" by indicating place.
-
-Q278. Put the books ___ you found them.
-A) Although
-B) Because
-C) Where
-D) Unless
-Answer: C) Where
-Explanation: "Where" introduces an adverb clause indicating location.
-
-Q279. Identify the adverb clause: "Wherever he travels, he makes new friends."
-A) He makes new friends
-B) New friends
-C) He travels
-D) Wherever he travels
-Answer: D) Wherever he travels
-Explanation: The clause expresses the places in which the main action occurs.
-
-Q280. Which conjunction commonly introduces an adverb clause of place?
-A) Wherever
-B) Although
-C) Because
-D) Unless
-Answer: A) Wherever
-Explanation: "Wherever" introduces a clause referring to any place.
-
-Q281. Identify the adverb clause of reason: "He stayed indoors because it was raining."
-A) He stayed indoors
-B) Because it was raining
-C) It was
-D) Stayed indoors
-Answer: B) Because it was raining
-Explanation: The clause explains why he stayed indoors.
-
-Q282. She did not attend school ___ she was unwell.
-A) Unless
-B) Although
-C) Because
-D) Wherever
-Answer: C) Because
-Explanation: "Because" introduces the reason for her absence.
-
-Q283. Identify the adverb clause: "Since you are tired, you should take some rest."
-A) You should take some rest
-B) Some rest
-C) You are
-D) Since you are tired
-Answer: D) Since you are tired
-Explanation: The clause explains the reason for the recommendation.
-
-Q284. ___ he was hungry, he ate a sandwich.
-A) As
-B) Unless
-C) Wherever
-D) Although
-Answer: A) As
-Explanation: "As" introduces an adverb clause expressing reason.
-
-Q285. Which sentence contains an adverb clause of reason?
-A) She left when the bell rang.
-B) She left because she was tired.
-C) She left although she was comfortable.
-D) She will leave if you ask her.
-Answer: B) She left because she was tired.
-Explanation: The clause explains the reason for leaving.
-
-Q286. Identify the adverb clause: "As the road was blocked, we took another route."
-A) We took another route
-B) Another route
-C) As the road was blocked
-D) The road
-Answer: C) As the road was blocked
-Explanation: The clause explains why another route was taken.
-
-Q287. Which of the following introduces an adverb clause of reason?
-A) Wherever
-B) Until
-C) Unless
-D) Because
-Answer: D) Because
-Explanation: "Because" introduces a clause stating the cause of an action.
-
-Q288. Identify the adverb clause: "Now that the work is complete, we can relax."
-A) Now that the work is complete
-B) We can relax
-C) The work
-D) Can relax
-Answer: A) Now that the work is complete
-Explanation: The clause expresses the circumstances that make relaxation possible.
-
-Q289. Choose the correct sentence.
-A) Because of he was ill, he stayed home.
-B) Because he was ill, he stayed home.
-C) Because he ill, he stayed home.
-D) Because of was ill, he stayed home.
-Answer: B) Because he was ill, he stayed home.
-Explanation: "Because" introduces a clause, while "because of" normally introduces a noun phrase.
-
-Q290. Identify the adverb clause of reason: "Seeing that nobody objected, the chairman approved the proposal."
-A) The chairman approved
-B) The proposal
-C) Seeing that nobody objected
-D) Approved the proposal
-Answer: C) Seeing that nobody objected
-Explanation: The clause provides the reason for approving the proposal.
-
-Q291. Identify the adverb clause of purpose: "She studies hard so that she may pass the examination."
-A) She studies hard
-B) The examination
-C) She may pass
-D) So that she may pass the examination
-Answer: D) So that she may pass the examination
-Explanation: The clause explains the purpose of studying hard.
-
-Q292. He spoke slowly ___ everyone could understand him.
-A) So that
-B) Although
-C) Unless
-D) Whereas
-Answer: A) So that
-Explanation: "So that" introduces a clause expressing purpose.
-
-Q293. Identify the adverb clause: "She saved money in order that she might buy a laptop."
-A) She saved money
-B) In order that she might buy a laptop
-C) A laptop
-D) She might buy
-Answer: B) In order that she might buy a laptop
-Explanation: The clause expresses the purpose of saving money.
-
-Q294. Which sentence contains an adverb clause of purpose?
-A) He rested because he was tired.
-B) He rested when he reached home.
-C) He worked hard so that he could support his family.
-D) He worked although he was ill.
-Answer: C) He worked hard so that he could support his family.
-Explanation: The clause explains the intended purpose of working hard.
-
-Q295. He whispered ___ nobody else would hear him.
-A) Although
-B) Whereas
-C) Unless
-D) So that
-Answer: D) So that
-Explanation: The conjunction introduces the intended purpose of whispering.
-
-Q296. Identify the adverb clause of purpose: "Walk carefully lest you should fall."
-A) Lest you should fall
-B) Walk carefully
-C) You should
-D) Should fall
-Answer: A) Lest you should fall
-Explanation: "Lest" introduces a clause expressing the purpose of preventing an undesirable event.
-
-Q297. She set an alarm ___ she would not oversleep.
-A) Although
-B) So that
-C) Whereas
-D) Unless
-Answer: B) So that
-Explanation: The clause expresses the purpose of setting the alarm.
-
-Q298. Which conjunction commonly introduces an adverb clause of purpose?
-A) Although
-B) Whenever
-C) In order that
-D) Whereas
-Answer: C) In order that
-Explanation: "In order that" introduces a clause expressing an intended objective.
-
-Q299. Identify the adverb clause of purpose: "The teacher repeated the explanation so that everyone could understand."
-A) The teacher repeated
-B) The explanation
-C) Everyone could understand
-D) So that everyone could understand
-Answer: D) So that everyone could understand
-Explanation: The clause states the purpose of repeating the explanation.
-
-Q300. Which sentence correctly uses an adverb clause of purpose?
-A) He exercised regularly so that he could improve his fitness.
-B) He exercised regularly although he could improve his fitness.
-C) He exercised regularly unless he could improve his fitness.
-D) He exercised regularly whereas he could improve his fitness.
-Answer: A) He exercised regularly so that he could improve his fitness.
-Explanation: The clause expresses the intended objective of exercising regularly.
-
-Q216. Which noun is modified by the adjective clause in "The river which flows through the city is polluted"?
-A) River
-B) City
-C) Flows
-D) Polluted
-Answer: A) River
-Explanation: "Which flows through the city" modifies the noun "river".
-
-Q217. Identify the adjective clause: "The woman who sells vegetables is hardworking."
-A) The woman
-B) Who sells vegetables
-C) Is hardworking
-D) Sells vegetables
-Answer: B) Who sells vegetables
-Explanation: The clause provides information about the woman.
-
-Q218. Identify the antecedent of "whose" in "The student whose notebook is missing looks worried."
-A) Notebook
-B) Missing
-C) Student
-D) Worried
-Answer: C) Student
-Explanation: The relative pronoun "whose" refers to the student.
-
-Q219. Identify the adjective clause: "The hotel where we stayed was comfortable."
-A) The hotel
-B) Was comfortable
-C) We stayed
-D) Where we stayed
-Answer: D) Where we stayed
-Explanation: The adjective clause modifies the noun "hotel".
-
-Q220. Which noun is modified by "when India became independent" in "1947 was the year when India became independent"?
-A) India
-B) Year
-C) Independent
-D) Became
-Answer: B) Year
-Explanation: The adjective clause provides information about the year.
-
-Q221. Which sentence contains a defining adjective clause?
-A) The students who completed the assignment may leave.
-B) My father, who is a doctor, works here.
-C) Patna, which is the capital of Bihar, is a historic city.
-D) Ravi, who is my cousin, lives nearby.
-Answer: A) The students who completed the assignment may leave.
-Explanation: The defining clause identifies which students may leave.
-
-Q222. Which sentence contains a non-defining adjective clause?
-A) The book that I purchased is useful.
-B) The man who called me is my uncle.
-C) The house where she lives is beautiful.
-D) My sister, who lives in Delhi, is a teacher.
-Answer: D) My sister, who lives in Delhi, is a teacher.
-Explanation: The clause adds extra information and is separated by commas.
-
-Q223. A defining adjective clause provides ___ information.
-A) Unnecessary
-B) Unrelated
-C) Essential
-D) Contradictory
-Answer: C) Essential
-Explanation: A defining clause identifies the particular person or thing being discussed.
-
-Q224. A non-defining adjective clause is usually separated by ___.
-A) Commas
-B) Apostrophes
-C) Question marks
-D) Hyphens
-Answer: A) Commas
-Explanation: Commas separate additional, non-essential information from the main clause.
-
-Q225. Which relative pronoun is generally not used in non-defining adjective clauses?
-A) Who
-B) That
-C) Which
-D) Whose
-Answer: B) That
-Explanation: "That" is used in defining relative clauses, not standard non-defining relative clauses.
-
-Q226. Choose the correctly punctuated sentence.
-A) My father who is a doctor, works here.
-B) My father, who is a doctor works here.
-C) My father who, is a doctor works here.
-D) My father, who is a doctor, works here.
-Answer: D) My father, who is a doctor, works here.
-Explanation: The non-defining adjective clause is enclosed by commas.
-
-Q227. Identify the non-defining adjective clause: "The Ganga, which is a major river, flows through Bihar."
-A) The Ganga
-B) Flows through Bihar
-C) Which is a major river
-D) A major river
-Answer: C) Which is a major river
-Explanation: The clause adds supplementary information about the Ganga.
-
-Q228. Which sentence uses a defining adjective clause correctly?
-A) The people who live nearby are friendly.
-B) The people which live nearby are friendly.
-C) The people whom lives nearby are friendly.
-D) The people whose live nearby are friendly.
-Answer: A) The people who live nearby are friendly.
-Explanation: "Who" correctly introduces a defining clause referring to people.
-
-Q229. Choose the correct non-defining adjective clause.
-A) My uncle, that lives in Mumbai, is visiting us.
-B) My uncle, which lives in Mumbai, is visiting us.
-C) My uncle, whom lives in Mumbai, is visiting us.
-D) My uncle, who lives in Mumbai, is visiting us.
-Answer: D) My uncle, who lives in Mumbai, is visiting us.
-Explanation: "Who" is appropriate for a person in a non-defining clause.
-
-Q230. Which sentence correctly uses "which" in a non-defining adjective clause?
-A) My bicycle which, is new needs repair.
-B) My bicycle, which is new, needs repair.
-C) My bicycle, that is new, needs repair.
-D) My bicycle, who is new, needs repair.
-Answer: B) My bicycle, which is new, needs repair.
-Explanation: "Which" refers to the bicycle, and commas enclose the additional information.
-
-Q231. Combine the sentences using an adjective clause: "I met a boy. He was very intelligent."
-A) I met a boy because he was intelligent.
-B) I met a boy when he was intelligent.
-C) I met a boy who was very intelligent.
-D) I met a boy although he was intelligent.
-Answer: C) I met a boy who was very intelligent.
-Explanation: "Who was very intelligent" modifies the noun "boy".
-
-Q232. Combine the sentences: "This is the book. I borrowed it yesterday."
-A) This is the book that I borrowed yesterday.
-B) This is the book who I borrowed yesterday.
-C) This is the book whose I borrowed yesterday.
-D) This is the book where I borrowed yesterday.
-Answer: A) This is the book that I borrowed yesterday.
-Explanation: "That" introduces an adjective clause modifying "book".
-
-Q233. Combine the sentences: "The girl is my friend. Her mother is a teacher."
-A) The girl whom mother is a teacher is my friend.
-B) The girl which mother is a teacher is my friend.
-C) The girl who mother is a teacher is my friend.
-D) The girl whose mother is a teacher is my friend.
-Answer: D) The girl whose mother is a teacher is my friend.
-Explanation: "Whose" expresses possession or relationship.
-
-Q234. Combine the sentences: "This is the park. We play here every evening."
-A) This is the park who we play every evening.
-B) This is the park where we play every evening.
-C) This is the park whose we play every evening.
-D) This is the park whom we play every evening.
-Answer: B) This is the park where we play every evening.
-Explanation: "Where" introduces an adjective clause describing the park.
-
-Q235. Combine the sentences: "I remember the day. We visited Bodh Gaya on that day."
-A) I remember the day who we visited Bodh Gaya.
-B) I remember the day whose we visited Bodh Gaya.
-C) I remember the day when we visited Bodh Gaya.
-D) I remember the day whom we visited Bodh Gaya.
-Answer: C) I remember the day when we visited Bodh Gaya.
-Explanation: "When" introduces an adjective clause referring to time.
-
-Q236. Combine the sentences: "The man is a famous writer. You met him yesterday."
-A) The man whom you met yesterday is a famous writer.
-B) The man which you met yesterday is a famous writer.
-C) The man whose you met yesterday is a famous writer.
-D) The man where you met yesterday is a famous writer.
-Answer: A) The man whom you met yesterday is a famous writer.
-Explanation: "Whom" functions as the object of "met".
-
-Q237. Combine the sentences: "The watch is expensive. It belongs to my father."
-A) The watch who belongs to my father is expensive.
-B) The watch whose belongs to my father is expensive.
-C) The watch whom belongs to my father is expensive.
-D) The watch which belongs to my father is expensive.
-Answer: D) The watch which belongs to my father is expensive.
-Explanation: "Which" introduces an adjective clause referring to the watch.
-
-Q238. Combine the sentences: "The woman is a nurse. She helped us."
-A) The woman which helped us is a nurse.
-B) The woman who helped us is a nurse.
-C) The woman whom helped us is a nurse.
-D) The woman whose helped us is a nurse.
-Answer: B) The woman who helped us is a nurse.
-Explanation: "Who" functions as the subject of the adjective clause.
-
-Q239. Combine the sentences: "The boy received a prize. His painting was excellent."
-A) The boy which painting was excellent received a prize.
-B) The boy whom painting was excellent received a prize.
-C) The boy whose painting was excellent received a prize.
-D) The boy where painting was excellent received a prize.
-Answer: C) The boy whose painting was excellent received a prize.
-Explanation: "Whose" connects the painting to its owner.
-
-Q240. Combine the sentences: "This is the reason. He refused the offer for this reason."
-A) This is the reason why he refused the offer.
-B) This is the reason who he refused the offer.
-C) This is the reason whom he refused the offer.
-D) This is the reason whose he refused the offer.
-Answer: A) This is the reason why he refused the offer.
-Explanation: "Why" introduces an adjective clause modifying "reason".
-
-Q241. In which sentence can the relative pronoun be omitted?
-A) The boy who won the race is happy.
-B) The dog which barked is mine.
-C) The teacher who teaches us is kind.
-D) The book that I bought is useful.
-Answer: D) The book that I bought is useful.
-Explanation: An object relative pronoun can often be omitted in a defining adjective clause.
-
-Q242. Which sentence correctly omits an object relative pronoun?
-A) The man helped me is my uncle.
-B) The dress I bought yesterday is beautiful.
-C) The dog barked all night belongs to me.
-D) The boy won the race is my friend.
-Answer: B) The dress I bought yesterday is beautiful.
-Explanation: The object relative pronoun "that" or "which" has been correctly omitted.
-
-Q243. Which relative pronoun cannot be omitted in "The woman who teaches us is kind"?
-A) Us
-B) The
-C) Who
-D) Is
-Answer: C) Who
-Explanation: A subject relative pronoun cannot normally be omitted.
-
-Q244. Identify the adjective clause in "The food we ordered was delicious."
-A) We ordered
-B) The food
-C) Was delicious
-D) Delicious
-Answer: A) We ordered
-Explanation: The object relative pronoun is omitted, but the clause still modifies "food".
-
-Q245. Which sentence contains an adjective clause without an explicit relative pronoun?
-A) She knows what I want.
-B) He left because he was tired.
-C) The boy who came is my cousin.
-D) The movie we watched was interesting.
-Answer: D) The movie we watched was interesting.
-Explanation: "We watched" is an adjective clause with an omitted object relative pronoun.
-
-Q246. Choose the correct sentence.
-A) The man which lives here is a doctor.
-B) The man who lives here is a doctor.
-C) The man whom lives here is a doctor.
-D) The man whose lives here is a doctor.
-Answer: B) The man who lives here is a doctor.
-Explanation: "Who" is the correct subject relative pronoun for a person.
-
-Q247. Choose the correct adjective clause.
-A) The house who stands there is ours.
-B) The house whom stands there is ours.
-C) The house which stands there is ours.
-D) The house whose stands there is ours.
-Answer: C) The house which stands there is ours.
-Explanation: "Which" correctly refers to a thing.
-
-Q248. Identify the incorrect sentence.
-A) The girl which won the prize is my sister.
-B) The boy who came is my friend.
-C) The book that I read was interesting.
-D) The house where he lives is old.
-Answer: A) The girl which won the prize is my sister.
-Explanation: "Who" or "that" should be used instead of "which" for the girl.
-
-Q249. Choose the correct sentence.
-A) The student whom bag was lost complained.
-B) The student which bag was lost complained.
-C) The student who bag was lost complained.
-D) The student whose bag was lost complained.
-Answer: D) The student whose bag was lost complained.
-Explanation: "Whose" is the correct possessive relative pronoun.
-
-Q250. Choose the correct adjective clause.
-A) The school whom I studied is famous.
-B) The school where I studied is famous.
-C) The school whose I studied is famous.
-D) The school who I studied is famous.
-Answer: B) The school where I studied is famous.
-Explanation: "Where" introduces a relative clause referring to a place.
-
-Q251. Which sentence contains an adjective clause rather than a noun clause?
-A) I know what he wants.
-B) She believes that he is honest.
-C) The pen that you gave me is lost.
-D) What she said was correct.
-Answer: C) The pen that you gave me is lost.
-Explanation: "That you gave me" modifies the noun "pen".
-
-Q252. Which sentence contains an adjective clause rather than an adverb clause?
-A) The village where I grew up is peaceful.
-B) Sit wherever you like.
-C) He left when the bell rang.
-D) She stayed because it was raining.
-Answer: A) The village where I grew up is peaceful.
-Explanation: "Where I grew up" modifies the noun "village".
-
-Q253. Identify the function of "who won the scholarship" in "The student who won the scholarship is intelligent."
-A) Subject of the main clause
-B) Adverb of reason
-C) Object of the main verb
-D) Modifier of the noun "student"
-Answer: D) Modifier of the noun "student"
-Explanation: The adjective clause describes the student.
-
-Q254. Which sentence contains two adjective clauses?
-A) She knows that he came when it rained.
-B) The boy who won the race received a medal that was made of gold.
-C) He came because I called him.
-D) What she said surprised everyone.
-Answer: B) The boy who won the race received a medal that was made of gold.
-Explanation: The two adjective clauses modify "boy" and "medal".
-
-Q255. Identify the adjective clause: "Anyone who breaks the rules will be punished."
-A) Anyone
-B) Will be punished
-C) Who breaks the rules
-D) The rules
-Answer: C) Who breaks the rules
-Explanation: The adjective clause modifies the pronoun "anyone".
-
-Q256. Which adjective clause expresses possession?
-A) Whose father works abroad
-B) Who works abroad
-C) Which was purchased yesterday
-D) Where we stayed
-Answer: A) Whose father works abroad
-Explanation: "Whose" indicates a possessive relationship.
-
-Q257. Which relative adverb introduces an adjective clause of time?
-A) Where
-B) Why
-C) Who
-D) When
-Answer: D) When
-Explanation: "When" introduces relative clauses modifying nouns referring to time.
-
-Q258. Which relative adverb introduces an adjective clause referring to place?
-A) Why
-B) Where
-C) When
-D) Whom
-Answer: B) Where
-Explanation: "Where" introduces adjective clauses describing places.
-
-Q259. Which statement about adjective clauses is incorrect?
-A) They modify nouns or pronouns.
-B) They may begin with relative pronouns.
-C) They always function as the subject of the main clause.
-D) They may provide essential or additional information.
-Answer: C) They always function as the subject of the main clause.
-Explanation: Adjective clauses function as modifiers rather than as the subject itself.
-
-Q260. What is the primary function of an adjective clause?
-A) To describe or identify a noun or pronoun
-B) To express the main action independently
-C) To join two independent clauses
-D) To function only as an object
-Answer: A) To describe or identify a noun or pronoun
-Explanation: Adjective clauses perform a modifying function similar to adjectives.
-
-Q261. What is an adverb clause?
-A) A clause that always functions as a noun
-B) A clause that modifies only a noun
-C) An independent clause
-D) A subordinate clause that performs an adverbial function
-Answer: D) A subordinate clause that performs an adverbial function
-Explanation: An adverb clause expresses circumstances such as time, reason, condition or manner.
-
-Q262. Identify the adverb clause: "She smiled when she saw her friend."
-A) She smiled
-B) When she saw her friend
-C) Her friend
-D) She saw
-Answer: B) When she saw her friend
-Explanation: The clause indicates when she smiled.
-
-Q263. Identify the adverb clause: "He stayed at home because he was ill."
-A) He stayed at home
-B) At home
-C) Because he was ill
-D) He stayed
-Answer: C) Because he was ill
-Explanation: The clause explains the reason for staying at home.
-
-Q264. Identify the adverb clause: "If you study regularly, you will pass."
-A) If you study regularly
-B) You will pass
-C) Study regularly
-D) You will
-Answer: A) If you study regularly
-Explanation: The clause expresses a condition.
-
-Q265. Identify the adverb clause: "Although he was tired, he continued working."
-A) He continued working
-B) Continued working
-C) He was tired
-D) Although he was tired
-Answer: D) Although he was tired
-Explanation: The clause expresses concession.
-
-Q266. Identify the adverb clause: "She spoke slowly so that everyone could understand."
-A) She spoke slowly
-B) So that everyone could understand
-C) Everyone
-D) Could understand
-Answer: B) So that everyone could understand
-Explanation: The clause expresses the purpose of speaking slowly.
-
-Q267. Identify the adverb clause: "You may sit wherever you like."
-A) You may sit
-B) May sit
-C) Wherever you like
-D) You may
-Answer: C) Wherever you like
-Explanation: The clause indicates the place where the person may sit.
-
-Q268. Identify the adverb clause: "He behaved as if he were the owner."
-A) As if he were the owner
-B) He behaved
-C) The owner
-D) He were
-Answer: A) As if he were the owner
-Explanation: The clause describes the manner of his behaviour.
-
-Q269. Identify the adverb clause: "She was so weak that she could not stand."
-A) She was so weak
-B) She was
-C) Could not stand
-D) That she could not stand
-Answer: D) That she could not stand
-Explanation: The clause expresses the result of her weakness.
-
-Q270. Identify the adverb clause: "He runs faster than I do."
-A) He runs
-B) Than I do
-C) Faster
-D) I do
-Answer: B) Than I do
-Explanation: The clause expresses comparison.
-
-Q271. Which sentence contains an adverb clause of time?
-A) I know that he is honest.
-B) The boy who came is my brother.
-C) We went outside after the rain stopped.
-D) What she said was true.
-Answer: C) We went outside after the rain stopped.
-Explanation: "After the rain stopped" indicates when the action occurred.
-
-Q272. I will call you ___ I reach home.
-A) When
-B) Whose
-C) Whom
-D) Which
-Answer: A) When
-Explanation: "When" introduces an adverb clause of time.
-
-Q273. Wait here ___ the teacher arrives.
-A) Although
-B) Whose
-C) Whereas
-D) Until
-Answer: D) Until
-Explanation: "Until" indicates the ending point of the waiting period.
-
-Q274. Wash your hands ___ you eat your food.
-A) Whom
-B) Before
-C) Whose
-D) Which
-Answer: B) Before
-Explanation: "Before" introduces a clause indicating the sequence of actions.
-
-Q275. The children went outside ___ the rain had stopped.
-A) Whose
-B) Whereas
-C) After
-D) Whom
-Answer: C) After
-Explanation: "After" introduces a clause expressing time.
-
-Q276. ___ my mother was cooking, I was doing my homework.
-A) While
-B) Whom
-C) Which
-D) Whose
-Answer: A) While
-Explanation: "While" introduces an adverb clause expressing simultaneous actions.
-
-Q277. ___ the bell rang, the students rushed outside.
-A) Whose
-B) Whom
-C) Which
-D) As soon as
-Answer: D) As soon as
-Explanation: "As soon as" indicates that one action immediately followed another.
-
-Q278. He has lived here ___ he was a child.
-A) Unless
-B) Since
-C) Whereas
-D) Although
-Answer: B) Since
-Explanation: "Since" introduces a clause indicating the starting point of a period.
-
-Q279. ___ I visit my grandmother, she prepares sweets for me.
-A) Whom
-B) Which
-C) Whenever
-D) Whose
-Answer: C) Whenever
-Explanation: "Whenever" introduces a time clause describing a repeated action.
-
-Q280. Identify the adverb clause of time: "Once the examination ends, we will go on holiday."
-A) Once the examination ends
-B) We will go on holiday
-C) The examination
-D) On holiday
-Answer: A) Once the examination ends
-Explanation: The clause indicates when the holiday will begin.
-
-Q281. Which sentence contains an adverb clause of reason?
-A) She came when I called her.
-B) If it rains, we will stay home.
-C) Although he was tired, he worked.
-D) He missed school because he was ill.
-Answer: D) He missed school because he was ill.
-Explanation: "Because he was ill" explains the reason for missing school.
-
-Q282. She stayed indoors ___ it was raining heavily.
-A) Whom
-B) Because
-C) Whose
-D) Which
-Answer: B) Because
-Explanation: "Because" introduces an adverb clause of reason.
-
-Q283. ___ he was hungry, he ate some bread.
-A) Whose
-B) Which
-C) Since
-D) Whom
-Answer: C) Since
-Explanation: "Since" introduces the reason for eating.
-
-Q284. ___ the weather was pleasant, we decided to go for a walk.
-A) As
-B) Whom
-C) Whose
-D) Which
-Answer: A) As
-Explanation: "As" introduces a clause explaining the reason for the decision.
-
-Q285. Identify the reason clause: "The match was cancelled because the ground was wet."
-A) The match
-B) Was cancelled
-C) The ground
-D) Because the ground was wet
-Answer: D) Because the ground was wet
-Explanation: The clause explains why the match was cancelled.
-
-Q286. Which question is answered by an adverb clause of reason?
-A) Where?
-B) Why?
-C) When?
-D) How many?
-Answer: B) Why?
-Explanation: An adverb clause of reason explains why something happens.
-
-Q287. Which sentence contains an adverb clause of reason introduced by "since"?
-A) I have lived here since I was born.
-B) She has been studying since the sun rose.
-C) Since you are unwell, you should rest.
-D) He has worked here since he graduated.
-Answer: C) Since you are unwell, you should rest.
-Explanation: "Since" expresses the reason for the recommendation.
-
-Q288. Choose the correct sentence containing an adverb clause of reason.
-A) She was absent because she had a fever.
-B) She was absent because of a fever.
-C) She was absent due to illness.
-D) She was absent owing to illness.
-Answer: A) She was absent because she had a fever.
-Explanation: The clause contains a subject and a finite verb, unlike the phrases in the other options.
-
-Q289. Which of the following is an adverb clause of reason?
-A) In the morning
-B) Because of heavy rain
-C) Due to illness
-D) Because the roads were flooded
-Answer: D) Because the roads were flooded
-Explanation: It contains a subject and finite verb and explains a reason.
-
-Q290. Identify the adverb clause in "As nobody answered the door, I returned home."
-A) I returned home
-B) As nobody answered the door
-C) Nobody
-D) The door
-Answer: B) As nobody answered the door
-Explanation: The clause explains why the speaker returned home.
-
-Q291. Which sentence contains an adverb clause of purpose?
-A) He left because he was tired.
-B) He came when I called him.
-C) He studied hard so that he might pass.
-D) He failed although he worked hard.
-Answer: C) He studied hard so that he might pass.
-Explanation: The subordinate clause expresses the purpose of studying hard.
-
-Q292. She saved money ___ she could buy a bicycle.
-A) So that
-B) Whom
-C) Whose
-D) Which
-Answer: A) So that
-Explanation: "So that" introduces an adverb clause of purpose.
-
-Q293. He spoke clearly ___ everyone might understand him.
-A) Although
-B) Whereas
-C) Unless
-D) In order that
-Answer: D) In order that
-Explanation: "In order that" introduces a clause expressing purpose.
-
-Q294. Identify the purpose clause: "The teacher repeated the explanation so that the students could understand."
-A) The teacher repeated the explanation
-B) So that the students could understand
-C) The explanation
-D) The students
-Answer: B) So that the students could understand
-Explanation: The clause explains the purpose of repeating the explanation.
-
-Q295. Which sentence contains an adverb clause rather than an infinitive phrase of purpose?
-A) He went to the market to buy vegetables.
-B) She studied hard to pass the examination.
-C) He spoke loudly so that everyone could hear him.
-D) They came here to meet us.
-Answer: C) He spoke loudly so that everyone could hear him.
-Explanation: The purpose clause contains a subject and a finite verb.
-
-Q296. She set an alarm ___ she might wake up early.
-A) So that
-B) Whose
-C) Whereas
-D) Although
-Answer: A) So that
-Explanation: The clause expresses the intended purpose of setting the alarm.
-
-Q297. Which question does an adverb clause of purpose answer?
-A) When did the action happen?
-B) Where did the action happen?
-C) Who performed the action?
-D) For what purpose was the action performed?
-Answer: D) For what purpose was the action performed?
-Explanation: A purpose clause expresses the intended aim of an action.
-
-Q298. Identify the adverb clause of purpose: "He worked overtime in order that he could support his family."
-A) He worked overtime
-B) In order that he could support his family
-C) His family
-D) Worked overtime
-Answer: B) In order that he could support his family
-Explanation: The clause expresses the purpose of working overtime.
-
-Q299. Which conjunction commonly introduces an adverb clause of purpose?
-A) Although
-B) Whereas
-C) So that
-D) Unless
-Answer: C) So that
-Explanation: "So that" commonly introduces a clause describing an intended result or purpose.
-
-Q300. Choose the sentence containing an adverb clause of purpose.
-A) She closed the window so that the room would remain warm.
-B) She closed the window because it was cold.
-C) She closed the window when it started raining.
-D) She closed the window although the room was hot.
-Answer: A) She closed the window so that the room would remain warm.
-Explanation: The subordinate clause explains the intended purpose of closing the window.
-
-Q301. Identify the adverb clause of result: "He was so tired that he fell asleep immediately."
-A) He was so tired
-B) That he fell asleep immediately
-C) He was
-D) Fell asleep
-Answer: B) That he fell asleep immediately
-Explanation: The clause expresses the result of his tiredness.
-
-Q302. It was such a beautiful painting ___ everyone admired it.
-A) Although
-B) Unless
-C) Whereas
-D) That
-Answer: D) That
-Explanation: The construction "such ... that" introduces a clause of result.
-
-Q303. Which sentence contains an adverb clause of result?
-A) She was so happy that she began to dance.
-B) She danced because she was happy.
-C) She danced when the music started.
-D) She danced although she was tired.
-Answer: A) She was so happy that she began to dance.
-Explanation: The clause describes the result of her happiness.
-
-Q304. The box was so heavy ___ nobody could lift it.
-A) Unless
-B) Although
-C) That
-D) Whereas
-Answer: C) That
-Explanation: The construction "so ... that" expresses a result.
-
-Q305. Identify the result clause: "It was such a difficult question that nobody could answer it."
-A) It was such a difficult question
-B) That nobody could answer it
-C) A difficult question
-D) Nobody
-Answer: B) That nobody could answer it
-Explanation: The clause expresses the consequence of the question's difficulty.
-
-Q306. Which construction commonly introduces an adverb clause of result?
-A) So ... that
-B) Even though
-C) As long as
-D) As if
-Answer: A) So ... that
-Explanation: "So ... that" connects a degree or intensity with its consequence.
-
-Q307. The weather was so cold that the lake froze. What does the subordinate clause express?
-A) Time
-B) Purpose
-C) Condition
-D) Result
-Answer: D) Result
-Explanation: The freezing of the lake was the result of the cold weather.
-
-Q308. Identify the adverb clause of concession: "Although she was ill, she attended the examination."
-A) She attended the examination
-B) The examination
-C) Although she was ill
-D) She was
-Answer: C) Although she was ill
-Explanation: The clause introduces a circumstance that contrasts with the main action.
-
-Q309. ___ he was inexperienced, he performed the task successfully.
-A) Because
-B) Although
-C) Until
-D) Wherever
-Answer: B) Although
-Explanation: "Although" introduces an adverb clause of concession.
-
-Q310. Which sentence contains an adverb clause of concession?
-A) Even though it was raining, they continued playing.
-B) They played because the weather was pleasant.
-C) They played when the teacher arrived.
-D) They played wherever they found space.
-Answer: A) Even though it was raining, they continued playing.
-Explanation: The subordinate clause expresses a contrast with the main action.
-
-Q311. Identify the concessive clause: "Though he is wealthy, he lives simply."
-A) He lives simply
-B) He lives
-C) Simply
-D) Though he is wealthy
-Answer: D) Though he is wealthy
-Explanation: The clause expresses a contrast between wealth and a simple lifestyle.
-
-Q312. ___ difficult the task may be, we will complete it.
-A) Because
-B) Unless
-C) However
-D) Until
-Answer: C) However
-Explanation: "However difficult" introduces a concessive clause.
-
-Q313. Which conjunction introduces an adverb clause of concession?
-A) Even though
-B) So that
-C) As soon as
-D) Provided that
-Answer: A) Even though
-Explanation: "Even though" introduces a circumstance that contrasts with the main statement.
-
-Q314. Choose the correct sentence.
-A) Although he was tired, but he continued working.
-B) Although he was tired, he continued working.
-C) Although he tired, he continued working.
-D) Although was tired, he continued working.
-Answer: B) Although he was tired, he continued working.
-Explanation: In standard English, "although" does not require a coordinating "but" in the main clause.
-
-Q315. Identify the adverb clause of manner: "Do as your teacher instructs you."
-A) Do
-B) Your teacher
-C) Instructs you
-D) As your teacher instructs you
-Answer: D) As your teacher instructs you
-Explanation: The clause explains how the action should be performed.
-
-Q316. He talks ___ he knows everything.
-A) Because of
-B) Despite
-C) As if
-D) In spite of
-Answer: C) As if
-Explanation: "As if" introduces an adverb clause of manner.
-
-Q317. Which sentence contains an adverb clause of manner?
-A) She arranged the flowers as her mother had shown her.
-B) She arranged the flowers because she liked them.
-C) She arranged the flowers when she arrived.
-D) She arranged the flowers although she was tired.
-Answer: A) She arranged the flowers as her mother had shown her.
-Explanation: The clause describes the manner in which the flowers were arranged.
-
-Q318. Identify the manner clause: "He looked at me as though he had seen a ghost."
-A) He looked at me
-B) He looked
-C) A ghost
-D) As though he had seen a ghost
-Answer: D) As though he had seen a ghost
-Explanation: The clause describes the manner of his expression.
-
-Q319. Complete the sentence with a conjunction of manner: "You should complete the work ___ I have instructed you."
-A) Because
-B) As
-C) Although
-D) Unless
-Answer: B) As
-Explanation: "As" indicates the manner in which the work should be completed.
-
-Q320. Which question does an adverb clause of manner usually answer?
-A) When?
-B) Where?
-C) How?
-D) Why?
-Answer: C) How?
-Explanation: An adverb clause of manner explains how an action is performed.
-
-Q321. Identify the adverb clause of comparison: "Ravi is taller than Mohan is."
-A) Than Mohan is
-B) Ravi is taller
-C) Mohan
-D) Ravi
-Answer: A) Than Mohan is
-Explanation: The clause compares the heights of Ravi and Mohan.
-
-Q322. She sings better ___ I do.
-A) Although
-B) Because
-C) Unless
-D) Than
-Answer: D) Than
-Explanation: "Than" introduces a comparative clause after a comparative adjective or adverb.
-
-Q323. Which sentence contains an adverb clause of comparison?
-A) He runs when the whistle blows.
-B) He runs faster than his brother does.
-C) He runs because he enjoys exercise.
-D) He runs wherever he finds space.
-Answer: B) He runs faster than his brother does.
-Explanation: The clause compares the running speeds of two people.
-
-Q324. She is as intelligent ___ her sister is.
-A) Than
-B) Because
-C) As
-D) Unless
-Answer: C) As
-Explanation: The construction "as ... as" expresses comparison of equality.
-
-Q325. Identify the comparative clause: "The examination was easier than we had expected."
-A) Than we had expected
-B) The examination
-C) Was easier
-D) We had
-Answer: A) Than we had expected
-Explanation: The clause compares the actual difficulty with the expected difficulty.
-
-Q326. He does not work as efficiently ___ his colleague does.
-A) Than
-B) Although
-C) Because
-D) As
-Answer: D) As
-Explanation: The second "as" introduces a clause of comparison.
-
-Q327. Identify the adverb clause of condition: "If you practise regularly, you will improve."
-A) You will improve
-B) If you practise regularly
-C) Practise regularly
-D) You will
-Answer: B) If you practise regularly
-Explanation: The clause states the condition necessary for improvement.
-
-Q328. You cannot succeed ___ you make an effort.
-A) Because
-B) Whereas
-C) Unless
-D) Although
-Answer: C) Unless
-Explanation: "Unless" means "if not" and introduces a negative condition.
-
-Q329. Which sentence contains an adverb clause of condition?
-A) You may borrow my bicycle provided that you return it safely.
-B) You may borrow my bicycle because I trust you.
-C) You may borrow my bicycle when I return.
-D) You may borrow my bicycle although it is old.
-Answer: A) You may borrow my bicycle provided that you return it safely.
-Explanation: The clause establishes a condition for borrowing the bicycle.
-
-Q330. Identify the conditional adverb clause: "As long as you remain honest, I will trust you."
-A) I will trust you
-B) You remain
-C) I will
-D) As long as you remain honest
-Answer: D) As long as you remain honest
-Explanation: "As long as" introduces a condition.
-
-Q331. Which sentence contains an adverb clause of contrast?
-A) Ravi studied because he wanted good marks.
-B) Ravi enjoys mathematics, whereas Mohan prefers history.
-C) Ravi studied when he reached home.
-D) Ravi studied so that he could pass.
-Answer: B) Ravi enjoys mathematics, whereas Mohan prefers history.
-Explanation: "Whereas" introduces a clause contrasting two preferences.
-
-Q332. Identify the contrast clause: "While my brother enjoys cricket, I prefer football."
-A) I prefer football
-B) My brother
-C) While my brother enjoys cricket
-D) I prefer
-Answer: C) While my brother enjoys cricket
-Explanation: "While" introduces a contrast between the preferences of two people.
-
-Q333. Which sentence contains an adverb clause of place?
-A) Wherever you find shade, you may rest.
-B) I know where he lives.
-C) The village where he lives is beautiful.
-D) Where he went remains unknown.
-Answer: A) Wherever you find shade, you may rest.
-Explanation: The clause indicates where the person may rest.
-
-Q334. Identify the type of adverb clause in "He waited until the shop opened."
-A) Reason
-B) Purpose
-C) Comparison
-D) Time
-Answer: D) Time
-Explanation: The clause specifies the ending point of the waiting period.
-
-Q335. Identify the type of adverb clause in "She worked hard so that she could win the scholarship."
-A) Result
-B) Purpose
-C) Place
-D) Concession
-Answer: B) Purpose
-Explanation: The clause expresses the intended objective of working hard.
-
-Q336. Identify the type of adverb clause in "He was so excited that he could not sleep."
-A) Condition
-B) Reason
-C) Result
-D) Manner
-Answer: C) Result
-Explanation: The inability to sleep was the result of his excitement.
-
-Q337. Identify the type of adverb clause in "Although the road was rough, we continued our journey."
-A) Concession
-B) Time
-C) Purpose
-D) Place
-Answer: A) Concession
-Explanation: The clause introduces a difficulty that did not prevent the journey.
-
-Q338. Identify the type of adverb clause in "She behaves as if she were a queen."
-A) Time
-B) Reason
-C) Condition
-D) Manner
-Answer: D) Manner
-Explanation: The clause describes how she behaves.
-
-Q339. Identify the type of adverb clause in "He is stronger than I am."
-A) Purpose
-B) Comparison
-C) Concession
-D) Result
-Answer: B) Comparison
-Explanation: The clause compares the strength of two people.
-
-Q340. Which statement about adverb clauses is correct?
-A) They always function as nouns.
-B) They only modify nouns.
-C) They can express time, reason, purpose, condition, manner and other circumstances.
-D) They always stand independently.
-Answer: C) They can express time, reason, purpose, condition, manner and other circumstances.
-Explanation: Adverb clauses perform different adverbial functions within sentences.
-
-Q341. What is a relative clause?
-A) A clause that always expresses reason
-B) A clause that always functions independently
-C) A clause without a grammatical function
-D) A clause that commonly provides information about a noun or pronoun
-Answer: D) A clause that commonly provides information about a noun or pronoun
-Explanation: Relative clauses commonly modify an antecedent and begin with a relative word.
-
-Q342. Which of the following is a relative pronoun?
-A) Who
-B) Because
-C) Although
-D) Unless
-Answer: A) Who
-Explanation: "Who" introduces relative clauses referring to people.
-
-Q343. What is an antecedent in a relative clause?
-A) The main verb
-B) A subordinating conjunction
-C) The noun or pronoun to which the relative word refers
-D) The final punctuation mark
-Answer: C) The noun or pronoun to which the relative word refers
-Explanation: An antecedent is the word or expression identified or described by the relative clause.
-
-Q344. Identify the relative clause: "The scientist who invented this device received an award."
-A) The scientist
-B) Who invented this device
-C) Received an award
-D) This device
-Answer: B) Who invented this device
-Explanation: The relative clause modifies the noun "scientist".
-
-Q345. Identify the antecedent of "which" in "The bridge which crosses the river is old."
-A) Bridge
-B) River
-C) Crosses
-D) Old
-Answer: A) Bridge
-Explanation: "Which" refers to the bridge.
-
-Q346. The author ___ wrote this novel is famous.
-A) Which
-B) Whose
-C) Whom
-D) Who
-Answer: D) Who
-Explanation: "Who" refers to a person and functions as the subject of the relative clause.
-
-Q347. The computer ___ stopped working has been repaired.
-A) Whom
-B) Which
-C) Who
-D) Where
-Answer: B) Which
-Explanation: "Which" introduces a relative clause referring to a thing.
-
-Q348. The musician ___ songs are popular will perform tonight.
-A) Whom
-B) Who
-C) Whose
-D) Which
-Answer: C) Whose
-Explanation: "Whose" expresses the relationship between the musician and the songs.
-
-Q349. The gentleman to ___ you sent the invitation has arrived.
-A) Whom
-B) Which
-C) Whose
-D) That
-Answer: A) Whom
-Explanation: "Whom" functions as the object of the preposition "to".
-
-Q350. The museum ___ we saw the ancient sculptures is nearby.
-A) Whom
-B) Whose
-C) Who
-D) Where
-Answer: D) Where
-Explanation: "Where" introduces a relative clause referring to a place.
-
-Q351. Sunday is the day ___ we usually visit our grandparents.
-A) Whom
-B) When
-C) Whose
-D) Who
-Answer: B) When
-Explanation: "When" introduces a relative clause modifying a noun referring to time.
-
-Q352. I understand the reason ___ she refused the invitation.
-A) Whose
-B) Whom
-C) Why
-D) Who
-Answer: C) Why
-Explanation: "Why" introduces a relative clause modifying the noun "reason".
-
-Q353. Which relative pronoun expresses possession?
-A) Whose
-B) Whom
-C) Which
-D) Who
-Answer: A) Whose
-Explanation: "Whose" indicates possession or association.
-
-Q354. Which relative pronoun can refer to both people and things in defining relative clauses?
-A) Whom
-B) Who
-C) Where
-D) That
-Answer: D) That
-Explanation: "That" can introduce defining relative clauses referring to people or things.
-
-Q355. Identify the relative pronoun functioning as the subject: "The boy who found the wallet returned it."
-A) Wallet
-B) Who
-C) It
-D) Boy
-Answer: B) Who
-Explanation: "Who" is the subject of the verb "found".
-
-Q356. Identify the relative pronoun functioning as the object: "The woman whom we invited arrived early."
-A) Woman
-B) We
-C) Whom
-D) Early
-Answer: C) Whom
-Explanation: "Whom" functions as the object of the verb "invited".
-
-Q357. Which sentence uses a relative pronoun as the subject of its clause?
-A) The dog that chased the cat belongs to me.
-B) The book that I borrowed is useful.
-C) The person whom I met was friendly.
-D) The song which she sang was beautiful.
-Answer: A) The dog that chased the cat belongs to me.
-Explanation: "That" is the subject of the verb "chased".
-
-Q358. Which sentence uses a relative pronoun as the object of its clause?
-A) The man who called is my uncle.
-B) The bird which sings is beautiful.
-C) The car that stands outside is mine.
-D) The photograph that she took is beautiful.
-Answer: D) The photograph that she took is beautiful.
-Explanation: "That" functions as the object of the verb "took".
-
-Q359. The company for ___ he works is expanding.
-A) Who
-B) Which
-C) Whose
-D) That
-Answer: B) Which
-Explanation: "Which" follows the preposition "for" and refers to the company.
-
-Q360. The friend with ___ I travelled lives in Patna.
-A) Which
-B) That
-C) Whom
-D) Whose
-Answer: C) Whom
-Explanation: "Whom" is the formal object relative pronoun following a preposition.
-
-Q361. Which sentence correctly uses a preposition before a relative pronoun?
-A) The room in which we stayed was spacious.
-B) The room in that we stayed was spacious.
-C) The room in who we stayed was spacious.
-D) The room in whose we stayed was spacious.
-Answer: A) The room in which we stayed was spacious.
-Explanation: "Which" can follow a preposition when referring to a thing or place.
-
-Q362. Choose the correct sentence.
-A) The person to which I spoke was polite.
-B) The person to that I spoke was polite.
-C) The person to whose I spoke was polite.
-D) The person to whom I spoke was polite.
-Answer: D) The person to whom I spoke was polite.
-Explanation: "Whom" correctly follows the preposition "to" when referring to a person.
-
-Q363. Which sentence contains a defining relative clause?
-A) My mother, who is a teacher, works nearby.
-B) The workers who arrived early received instructions.
-C) Delhi, which is India's capital, is a large city.
-D) Ravi, who is my cousin, lives here.
-Answer: B) The workers who arrived early received instructions.
-Explanation: The relative clause identifies which workers received instructions.
-
-Q364. Which sentence contains a non-defining relative clause?
-A) The pen that I bought is blue.
-B) The man who repaired the car is experienced.
-C) My grandfather, who is eighty years old, walks daily.
-D) The students who passed received certificates.
-Answer: C) My grandfather, who is eighty years old, walks daily.
-Explanation: The relative clause adds supplementary information about the grandfather.
-
-Q365. Which relative clause is restrictive?
-A) Who submitted their forms, in "Students who submitted their forms may enter."
-B) Who lives nearby, in "Ravi, who lives nearby, is my cousin."
-C) Which is new, in "My laptop, which is new, works well."
-D) Who is a doctor, in "My father, who is a doctor, works here."
-Answer: A) Who submitted their forms, in "Students who submitted their forms may enter."
-Explanation: The restrictive clause identifies a particular group of students.
-
-Q366. Which relative clause is non-restrictive?
-A) That I purchased, in "The shirt that I purchased is blue."
-B) Who won, in "The player who won received a trophy."
-C) Which was missing, in "The file which was missing has been found."
-D) Which is very old, in "This temple, which is very old, attracts visitors."
-Answer: D) Which is very old, in "This temple, which is very old, attracts visitors."
-Explanation: The clause provides additional information about an already identified temple.
-
-Q367. My aunt, ___ lives in Kolkata, is visiting us tomorrow.
-A) That
-B) Who
-C) Which
-D) Whom
-Answer: B) Who
-Explanation: "Who" introduces a non-defining relative clause referring to a person.
-
-Q368. The Red Fort, ___ is situated in Delhi, is a historic monument.
-A) That
-B) Whom
-C) Which
-D) Who
-Answer: C) Which
-Explanation: "Which" introduces a non-defining relative clause referring to the monument.
-
-Q369. Choose the correctly punctuated sentence.
-A) My bicycle, which is five years old, still works well.
-B) My bicycle which, is five years old still works well.
-C) My bicycle, which is five years old still works well.
-D) My bicycle which is five years old, still works well.
-Answer: A) My bicycle, which is five years old, still works well.
-Explanation: A non-defining relative clause is separated by commas.
-
-Q370. Which sentence incorrectly uses "that" in a non-defining relative clause?
-A) The car that I bought is expensive.
-B) The boy that won the race is my friend.
-C) The house that stands nearby is empty.
-D) My laptop, that I bought yesterday, is expensive.
-Answer: D) My laptop, that I bought yesterday, is expensive.
-Explanation: "Which" should replace "that" in this non-defining relative clause.
-
-Q371. In which sentence can the relative pronoun be omitted?
-A) The girl who teaches music is my sister.
-B) The novel which I read was interesting.
-C) The train that arrives at noon is late.
-D) The man who lives here is a doctor.
-Answer: B) The novel which I read was interesting.
-Explanation: "Which" functions as the object of "read" and can be omitted in a defining clause.
-
-Q372. Which sentence correctly omits a relative pronoun?
-A) The man lives here is my friend.
-B) The bird sings every morning is beautiful.
-C) The gift you gave me is precious.
-D) The bus arrives at six is crowded.
-Answer: C) The gift you gave me is precious.
-Explanation: The omitted relative pronoun is the object of "gave".
-
-Q373. Identify the relative clause: "The vegetables we purchased were fresh."
-A) We purchased
-B) The vegetables
-C) Were fresh
-D) Fresh
-Answer: A) We purchased
-Explanation: The object relative pronoun has been omitted from the defining clause.
-
-Q374. In which sentence must the relative pronoun be retained?
-A) The book that I read was useful.
-B) The film which we watched was enjoyable.
-C) The bag that she purchased was expensive.
-D) The woman who teaches us is kind.
-Answer: D) The woman who teaches us is kind.
-Explanation: "Who" is the subject of the relative clause and cannot normally be omitted.
-
-Q375. Combine the sentences: "The man is my neighbour. His dog is missing."
-A) The man whom dog is missing is my neighbour.
-B) The man whose dog is missing is my neighbour.
-C) The man which dog is missing is my neighbour.
-D) The man who dog is missing is my neighbour.
-Answer: B) The man whose dog is missing is my neighbour.
-Explanation: "Whose" connects the dog with its owner.
-
-Q376. Combine the sentences: "The chair is broken. I was sitting on it."
-A) The chair who I was sitting on is broken.
-B) The chair whom I was sitting on is broken.
-C) The chair on which I was sitting is broken.
-D) The chair whose I was sitting on is broken.
-Answer: C) The chair on which I was sitting is broken.
-Explanation: "On which" introduces a relative clause describing the chair.
-
-Q377. Combine the sentences: "The student received a scholarship. She scored the highest marks."
-A) The student who scored the highest marks received a scholarship.
-B) The student whom scored the highest marks received a scholarship.
-C) The student whose scored the highest marks received a scholarship.
-D) The student which scored the highest marks received a scholarship.
-Answer: A) The student who scored the highest marks received a scholarship.
-Explanation: "Who" functions as the subject of the relative clause.
-
-Q378. Combine the sentences: "This is the library. We study here every day."
-A) This is the library whom we study every day.
-B) This is the library whose we study every day.
-C) This is the library who we study every day.
-D) This is the library where we study every day.
-Answer: D) This is the library where we study every day.
-Explanation: "Where" introduces a relative clause referring to a place.
-
-Q379. Choose the correct relative clause to complete "The bicycle ___ belongs to my brother."
-A) Who is standing outside
-B) Which is parked outside
-C) Whom is parked outside
-D) Whose is parked outside
-Answer: B) Which is parked outside
-Explanation: "Which" refers to the bicycle and acts as the subject of the relative clause.
-
-Q380. Identify the incorrect sentence.
-A) The girl who won the competition is happy.
-B) The house which we visited was beautiful.
-C) The boy whom helped me is my cousin.
-D) The man whose car was damaged complained.
-Answer: C) The boy whom helped me is my cousin.
-Explanation: "Who" should replace "whom" because the relative pronoun is the subject.
-
-Q381. Choose the correct sentence.
-A) The students who work hard deserve appreciation.
-B) The students which work hard deserve appreciation.
-C) The students whom work hard deserve appreciation.
-D) The students whose work hard deserve appreciation.
-Answer: A) The students who work hard deserve appreciation.
-Explanation: "Who" refers to the students and functions as the subject.
-
-Q382. Which sentence uses correct subject-verb agreement in the relative clause?
-A) The boys who plays cricket are my friends.
-B) The boys who playing cricket are my friends.
-C) The boys who has played cricket are my friends.
-D) The boys who play cricket are my friends.
-Answer: D) The boys who play cricket are my friends.
-Explanation: The relative clause takes the plural verb "play" because its antecedent is "boys".
-
-Q383. Choose the correct sentence.
-A) The girl who sing beautifully is my sister.
-B) The girl who sings beautifully is my sister.
-C) The girl who singing beautifully is my sister.
-D) The girl who have sung beautifully is my sister.
-Answer: B) The girl who sings beautifully is my sister.
-Explanation: The singular antecedent "girl" requires the singular present-tense verb "sings".
-
-Q384. Which sentence contains a relative clause referring to an entire preceding statement?
-A) The book which I bought is useful.
-B) The boy who came is my brother.
-C) He missed the train, which upset him.
-D) The house where I live is old.
-Answer: C) He missed the train, which upset him.
-Explanation: "Which upset him" refers to the event of missing the train.
-
-Q385. Identify the relative clause in "She passed the examination, which delighted her parents."
-A) Which delighted her parents
-B) She passed
-C) The examination
-D) Her parents
-Answer: A) Which delighted her parents
-Explanation: The relative clause comments on the preceding event.
-
-Q386. Which sentence contains two relative clauses?
-A) She believes that he is honest.
-B) He arrived when the bell rang.
-C) He stayed because it was raining.
-D) The woman who teaches us owns a car that runs on electricity.
-Answer: D) The woman who teaches us owns a car that runs on electricity.
-Explanation: The relative clauses modify "woman" and "car".
-
-Q387. Which sentence contains a relative clause rather than an indirect question?
-A) I wonder where she lives.
-B) The town where she lives is peaceful.
-C) I know where she lives.
-D) She asked where I lived.
-Answer: B) The town where she lives is peaceful.
-Explanation: The clause modifies the antecedent "town".
-
-Q388. Which sentence contains a relative clause introduced by "that" rather than a noun clause?
-A) He said that he was tired.
-B) She believes that he is honest.
-C) The bicycle that he repaired works well.
-D) I hope that she will come.
-Answer: C) The bicycle that he repaired works well.
-Explanation: "That he repaired" modifies the noun "bicycle".
-
-Q389. Which statement about relative clauses is correct?
-A) They may provide essential or supplementary information.
-B) They always begin with "because".
-C) They always express conditions.
-D) They cannot modify pronouns.
-Answer: A) They may provide essential or supplementary information.
-Explanation: Relative clauses may be defining or non-defining.
-
-Q390. What is the main difference between defining and non-defining relative clauses?
-A) Defining clauses never contain verbs.
-B) Non-defining clauses always begin with "that".
-C) Defining clauses always express time.
-D) Defining clauses identify their antecedents, while non-defining clauses add supplementary information.
-Answer: D) Defining clauses identify their antecedents, while non-defining clauses add supplementary information.
-Explanation: Defining clauses restrict reference, while non-defining clauses provide additional details.
-
-Q391. What is a conditional clause?
-A) A clause that always describes a noun
-B) A clause that expresses a condition
-C) A clause that always expresses time
-D) A clause that always functions independently
-Answer: B) A clause that expresses a condition
-Explanation: A conditional clause states a condition associated with a result or consequence.
-
-Q392. Which conjunction commonly introduces a conditional clause?
-A) Although
-B) Whereas
-C) If
-D) Because
-Answer: C) If
-Explanation: "If" commonly introduces clauses expressing conditions.
-
-Q393. Identify the conditional clause: "If you work hard, you will succeed."
-A) If you work hard
-B) You will succeed
-C) Work hard
-D) You will
-Answer: A) If you work hard
-Explanation: The clause states the condition for success.
-
-Q394. How many commonly taught basic types of conditional sentences are there?
-A) One
-B) Two
-C) Three
-D) Four
-Answer: D) Four
-Explanation: The four basic types are zero, first, second and third conditionals.
-
-Q395. Which conditional type expresses general truths and scientific facts?
-A) First conditional
-B) Zero conditional
-C) Second conditional
-D) Third conditional
-Answer: B) Zero conditional
-Explanation: The zero conditional describes general facts and predictable results.
-
-Q396. If you heat ice sufficiently, it ___.
-A) Melted
-B) Would melt
-C) Melts
-D) Had melted
-Answer: C) Melts
-Explanation: The zero conditional commonly uses the simple present tense in both clauses.
-
-Q397. If plants do not receive enough water, they eventually ___.
-A) Die
-B) Died
-C) Had died
-D) Would have died
-Answer: A) Die
-Explanation: The zero conditional expresses a general biological fact.
-
-Q398. Which sentence is an example of the zero conditional?
-A) If it rains tomorrow, we will stay home.
-B) If I were rich, I would travel.
-C) If she had studied, she would have passed.
-D) If water reaches its freezing point under normal conditions, it freezes.
-Answer: D) If water reaches its freezing point under normal conditions, it freezes.
-Explanation: The sentence expresses a general scientific relationship.
-
-Q399. What is the usual structure of the zero conditional?
-A) If + past perfect, would have + past participle
-B) If + simple present, simple present
-C) If + simple past, would + base verb
-D) If + simple present, will + base verb
-Answer: B) If + simple present, simple present
-Explanation: The zero conditional commonly uses the present simple in both clauses.
-
-Q400. If you mix red and yellow paint, you generally ___ orange.
-A) Got
-B) Would have got
-C) Get
-D) Had got
-Answer: C) Get
-Explanation: The zero conditional expresses a generally predictable result.
-
-Q401. Which conditional sentence expresses a possible future situation?
-A) Third conditional
-B) Second conditional
-C) First conditional
-D) Zero conditional
-Answer: C) First conditional
-Explanation: The first conditional expresses a real or possible future condition and its result.
-
-Q402. If you study hard, you ___ the examination.
-A) Will pass
-B) Would have passed
-C) Had passed
-D) Would passed
-Answer: A) Will pass
-Explanation: The first conditional normally uses the simple present in the if-clause and "will" in the main clause.
-
-Q403. If it rains tomorrow, we ___ the picnic.
-A) Cancelled
-B) Had cancelled
-C) Would have cancelled
-D) Will cancel
-Answer: D) Will cancel
-Explanation: The sentence expresses a possible future condition and its consequence.
-
-Q404. What is the usual structure of the first conditional?
-A) If + past perfect, would have + past participle
-B) If + simple present, will + base verb
-C) If + simple past, would + base verb
-D) If + past perfect, simple present
-Answer: B) If + simple present, will + base verb
-Explanation: This structure expresses a possible future situation.
-
-Q405. If she ___ early, she will catch the bus.
-A) Leaves
-B) Left
-C) Had left
-D) Leaving
-Answer: A) Leaves
-Explanation: The first conditional uses the simple present tense in the conditional clause.
-
-Q406. Which sentence is an example of the first conditional?
-A) If I were rich, I would travel.
-B) If she had studied, she would have passed.
-C) If you invite me, I will attend the party.
-D) If water freezes, it becomes solid.
-Answer: C) If you invite me, I will attend the party.
-Explanation: The sentence expresses a possible future condition.
-
-Q407. If you do not hurry, you ___ the train.
-A) Had missed
-B) Would have missed
-C) Missing
-D) Will miss
-Answer: D) Will miss
-Explanation: The main clause expresses the possible future consequence of not hurrying.
-
-Q408. If he ___ enough money, he will buy a laptop.
-A) Have
-B) Has
-C) Had
-D) Having
-Answer: B) Has
-Explanation: The simple present form "has" agrees with the singular subject "he".
-
-Q409. Choose the correct first conditional sentence.
-A) If you practise regularly, you will improve.
-B) If you practises regularly, you will improve.
-C) If you practising regularly, you will improve.
-D) If you had practised regularly, you will improves.
-Answer: A) If you practise regularly, you will improve.
-Explanation: The conditional clause uses the simple present, and the main clause uses "will".
-
-Q410. If the weather improves, we ___ for a walk.
-A) Had gone
-B) Would have gone
-C) Will go
-D) Went
-Answer: C) Will go
-Explanation: The first conditional describes a possible future action.
-
-Q411. Which conditional type expresses an imaginary or unlikely present situation?
-A) Zero conditional
-B) Third conditional
-C) First conditional
-D) Second conditional
-Answer: D) Second conditional
-Explanation: The second conditional describes hypothetical present or future situations.
-
-Q412. If I were rich, I ___ a large house.
-A) Will buy
-B) Would buy
-C) Had bought
-D) Would have bought
-Answer: B) Would buy
-Explanation: The second conditional uses "would" followed by the base form of the verb.
-
-Q413. If she knew the answer, she ___ us.
-A) Would tell
-B) Will tell
-C) Had told
-D) Would have told
-Answer: A) Would tell
-Explanation: The sentence expresses a hypothetical present situation.
-
-Q414. What is the usual structure of the second conditional?
-A) If + simple present, will + base verb
-B) If + past perfect, would have + past participle
-C) If + simple past, would + base verb
-D) If + simple present, simple present
-Answer: C) If + simple past, would + base verb
-Explanation: This structure expresses imaginary or unlikely situations.
-
-Q415. If I ___ you, I would accept the offer.
-A) Am
-B) Have been
-C) Will be
-D) Were
-Answer: D) Were
-Explanation: "Were" is the standard hypothetical form used in this conditional expression.
-
-Q416. Which sentence is an example of the second conditional?
-A) If you heat ice, it melts.
-B) If I had wings, I would fly.
-C) If you call me, I will answer.
-D) If he had arrived earlier, he would have met us.
-Answer: B) If I had wings, I would fly.
-Explanation: The sentence expresses an imaginary situation.
-
-Q417. If he lived closer to school, he ___ there every day.
-A) Would walk
-B) Will walk
-C) Had walked
-D) Would have walked
-Answer: A) Would walk
-Explanation: The second conditional describes the hypothetical result of a present condition.
-
-Q418. If she ___ more confident, she would participate in the competition.
-A) Is
-B) Will be
-C) Were
-D) Has been
-Answer: C) Were
-Explanation: "Were" expresses a hypothetical present condition.
-
-Q419. If we had a car, we ___ more often.
-A) Will travel
-B) Had travelled
-C) Would have travelled
-D) Would travel
-Answer: D) Would travel
-Explanation: The second conditional uses "would" with the base verb.
-
-Q420. Choose the correct second conditional sentence.
-A) If I knew his address, I will visit him.
-B) If I knew his address, I would visit him.
-C) If I know his address, I would visited him.
-D) If I had known his address, I would visits him.
-Answer: B) If I knew his address, I would visit him.
-Explanation: The sentence correctly uses the simple past and "would + base verb".
-
-Q421. Which conditional type describes an unreal past situation?
-A) First conditional
-B) Zero conditional
-C) Third conditional
-D) Second conditional
-Answer: C) Third conditional
-Explanation: The third conditional imagines a different past condition and its possible result.
-
-Q422. If he had studied harder, he ___ the examination.
-A) Would have passed
-B) Will pass
-C) Would pass
-D) Passes
-Answer: A) Would have passed
-Explanation: The third conditional uses "would have + past participle" in the main clause.
-
-Q423. If she had left earlier, she ___ the train.
-A) Will catch
-B) Would catch
-C) Catches
-D) Would have caught
-Answer: D) Would have caught
-Explanation: The sentence describes an unreal past condition and its imagined consequence.
-
-Q424. What is the usual structure of the third conditional?
-A) If + simple present, simple present
-B) If + past perfect, would have + past participle
-C) If + simple past, would + base verb
-D) If + simple present, will + base verb
-Answer: B) If + past perfect, would have + past participle
-Explanation: This structure expresses hypothetical past situations.
-
-Q425. If they ___ the map, they would not have lost their way.
-A) Check
-B) Will check
-C) Had checked
-D) Have check
-Answer: C) Had checked
-Explanation: The third conditional uses the past perfect tense in the if-clause.
-
-Q426. Which sentence is an example of the third conditional?
-A) If I had known about the meeting, I would have attended it.
-B) If I know the answer, I will tell you.
-C) If I were taller, I would play basketball.
-D) If you heat water, its temperature rises.
-Answer: A) If I had known about the meeting, I would have attended it.
-Explanation: The sentence imagines a different outcome in the past.
-
-Q427. If you had called me, I ___ you.
-A) Will help
-B) Help
-C) Would help
-D) Would have helped
-Answer: D) Would have helped
-Explanation: The main clause expresses the imagined consequence of an unreal past condition.
-
-Q428. If the driver ___ the warning sign, the accident might have been avoided.
-A) Notices
-B) Had noticed
-C) Will notice
-D) Notice
-Answer: B) Had noticed
-Explanation: The past perfect expresses a condition that was not fulfilled in the past.
-
-Q429. If we had booked our tickets earlier, we ___ better seats.
-A) Would have got
-B) Will get
-C) Get
-D) Would getting
-Answer: A) Would have got
-Explanation: The third conditional expresses an imagined past result.
-
-Q430. Choose the correct third conditional sentence.
-A) If she had worked harder, she will succeed.
-B) If she works harder, she would have succeeded.
-C) If she had worked harder, she would have succeeded.
-D) If she had worked harder, she would has succeeded.
-Answer: C) If she had worked harder, she would have succeeded.
-Explanation: The sentence correctly follows the third conditional structure.
-
-Q431. What does "unless" generally mean in a conditional clause?
-A) Even though
-B) Because
-C) As soon as
-D) If not
-Answer: D) If not
-Explanation: "Unless" introduces a negative condition.
-
-Q432. Unless you study regularly, you will not improve. Which sentence has the same meaning?
-A) If you study regularly, you will not improve.
-B) If you do not study regularly, you will not improve.
-C) Although you study regularly, you will improve.
-D) Because you study regularly, you will improve.
-Answer: B) If you do not study regularly, you will not improve.
-Explanation: "Unless" can be replaced by "if ... not" in this sentence.
-
-Q433. You cannot enter the examination hall ___ you have an admit card.
-A) Unless
-B) Because
-C) Whereas
-D) Although
-Answer: A) Unless
-Explanation: Having an admit card is a necessary condition for entering.
-
-Q434. You may use my computer ___ you handle it carefully.
-A) Whereas
-B) Even though
-C) Provided that
-D) Because of
-Answer: C) Provided that
-Explanation: "Provided that" introduces a condition that must be satisfied.
-
-Q435. Identify the conditional clause: "You can stay here as long as you follow the rules."
-A) You can stay here
-B) Follow the rules
-C) You can stay
-D) As long as you follow the rules
-Answer: D) As long as you follow the rules
-Explanation: The clause establishes the condition for staying.
-
-Q436. Which conjunction introduces a conditional clause?
-A) Whereas
-B) On condition that
-C) Although
-D) As soon as
-Answer: B) On condition that
-Explanation: "On condition that" introduces a requirement that must be fulfilled.
-
-Q437. Choose the sentence equivalent to "Unless you apologise, she will not forgive you."
-A) If you do not apologise, she will not forgive you.
-B) If you apologise, she will not forgive you.
-C) Because you apologise, she will forgive you.
-D) Although you apologise, she will forgive you.
-Answer: A) If you do not apologise, she will not forgive you.
-Explanation: "Unless" expresses a negative condition.
-
-Q438. Which sentence contains an inverted conditional clause?
-A) Because I knew the answer, I replied.
-B) Although I knew the answer, I remained silent.
-C) Had I known the answer, I would have replied.
-D) When I knew the answer, I replied.
-Answer: C) Had I known the answer, I would have replied.
-Explanation: "Had I known" is an inverted form of "If I had known".
-
-Q439. What is the equivalent of "Were I you, I would reconsider"?
-A) Because I am you, I would reconsider.
-B) If I had been you, I will reconsider.
-C) Although I am you, I would reconsider.
-D) If I were you, I would reconsider.
-Answer: D) If I were you, I would reconsider.
-Explanation: Conditional inversion allows "if" to be omitted and "were" to precede the subject.
-
-Q440. Which sentence contains a mixed conditional?
-A) If you heat ice, it melts.
-B) If I had studied medicine, I would be a doctor now.
-C) If you call me, I will answer.
-D) If she were rich, she would travel.
-Answer: B) If I had studied medicine, I would be a doctor now.
-Explanation: The sentence connects an unreal past condition with an imagined present result.
-
-Q441. Identify the type of clause in "The children are playing in the garden."
-A) Noun clause
-B) Adjective clause
-C) Main clause
-D) Conditional clause
-Answer: C) Main clause
-Explanation: The clause expresses a complete thought independently.
-
-Q442. Identify the type of "because he was hungry" in "He ate some bread because he was hungry."
-A) Adverb clause
-B) Noun clause
-C) Adjective clause
-D) Main clause
-Answer: A) Adverb clause
-Explanation: The clause explains the reason for eating.
-
-Q443. Identify the type of "that she is honest" in "I believe that she is honest."
-A) Adverb clause
-B) Main clause
-C) Adjective clause
-D) Noun clause
-Answer: D) Noun clause
-Explanation: The clause functions as the object of "believe".
-
-Q444. Identify the type of "who won the competition" in "The boy who won the competition is my friend."
-A) Noun clause
-B) Adjective clause
-C) Adverb clause
-D) Main clause
-Answer: B) Adjective clause
-Explanation: The clause modifies the noun "boy".
-
-Q445. Identify the type of "when the sun rises" in "The birds begin to sing when the sun rises."
-A) Adverb clause of time
-B) Noun clause
-C) Adjective clause
-D) Main clause
-Answer: A) Adverb clause of time
-Explanation: The clause indicates when the birds begin to sing.
-
-Q446. Identify the type of "what he said" in "What he said was surprising."
-A) Adjective clause
-B) Main clause
-C) Noun clause
-D) Adverb clause
-Answer: C) Noun clause
-Explanation: The clause functions as the subject of the sentence.
-
-Q447. Identify the type of "although she was tired" in "Although she was tired, she continued studying."
-A) Adverb clause of place
-B) Noun clause
-C) Adjective clause
-D) Adverb clause of concession
-Answer: D) Adverb clause of concession
-Explanation: The clause expresses a circumstance that contrasts with the main action.
-
-Q448. Identify the type of "where he lives" in "I know where he lives."
-A) Adjective clause
-B) Noun clause
-C) Adverb clause of place
-D) Main clause
-Answer: B) Noun clause
-Explanation: The clause functions as the object of "know".
-
-Q449. Identify the type of "where he lives" in "The village where he lives is beautiful."
-A) Adjective clause
-B) Noun clause
-C) Main clause
-D) Adverb clause of reason
-Answer: A) Adjective clause
-Explanation: The clause modifies the noun "village".
-
-Q450. Identify the type of "wherever you wish" in "You may go wherever you wish."
-A) Noun clause
-B) Main clause
-C) Adverb clause of place
-D) Adjective clause
-Answer: C) Adverb clause of place
-Explanation: The clause indicates where the person may go.
-
-Q451. Identify the type of "so that she could succeed" in "She worked hard so that she could succeed."
-A) Adverb clause of comparison
-B) Adjective clause
-C) Noun clause
-D) Adverb clause of purpose
-Answer: D) Adverb clause of purpose
-Explanation: The clause expresses the intended objective of working hard.
-
-Q452. Identify the type of "that nobody could lift it" in "The box was so heavy that nobody could lift it."
-A) Noun clause
-B) Adverb clause of result
-C) Adjective clause
-D) Main clause
-Answer: B) Adverb clause of result
-Explanation: The clause expresses the consequence of the box's weight.
-
-Q453. Identify the type of "whether she will come" in "Nobody knows whether she will come."
-A) Noun clause
-B) Adjective clause
-C) Adverb clause of place
-D) Main clause
-Answer: A) Noun clause
-Explanation: The clause expresses an indirect question and functions as the object of "knows".
-
-Q454. Identify the type of "whose father is a doctor" in "The boy whose father is a doctor studies here."
-A) Noun clause
-B) Adverb clause
-C) Adjective clause
-D) Main clause
-Answer: C) Adjective clause
-Explanation: The clause describes the boy and expresses a possessive relationship.
-
-Q455. Identify the type of "if you work hard" in "If you work hard, you will succeed."
-A) Noun clause
-B) Adjective clause
-C) Main clause
-D) Adverb clause of condition
-Answer: D) Adverb clause of condition
-Explanation: The clause states the condition for success.
-
-Q456. Identify the type of "as if he were angry" in "He spoke as if he were angry."
-A) Noun clause
-B) Adverb clause of manner
-C) Adjective clause
-D) Main clause
-Answer: B) Adverb clause of manner
-Explanation: The clause describes how he spoke.
-
-Q457. Identify the type of "than I expected" in "The journey was shorter than I expected."
-A) Adverb clause of comparison
-B) Adjective clause
-C) Noun clause
-D) Adverb clause of purpose
-Answer: A) Adverb clause of comparison
-Explanation: The clause compares the actual journey with the expected journey.
-
-Q458. Identify the type of "how the machine works" in "The teacher explained how the machine works."
-A) Main clause
-B) Adjective clause
-C) Noun clause
-D) Adverb clause of time
-Answer: C) Noun clause
-Explanation: The clause functions as the object of "explained".
-
-Q459. Identify the type of "which was built last year" in "The bridge which was built last year is strong."
-A) Adverb clause
-B) Noun clause
-C) Main clause
-D) Adjective clause
-Answer: D) Adjective clause
-Explanation: The clause modifies the noun "bridge".
-
-Q460. Identify the type of "until the doctor arrived" in "We waited until the doctor arrived."
-A) Adjective clause
-B) Adverb clause of time
-C) Noun clause
-D) Main clause
-Answer: B) Adverb clause of time
-Explanation: The clause indicates the ending point of the waiting period.
-
-Q461. How many main clauses are present in "He opened the window, and she closed the door"?
-A) Two
-B) One
-C) Three
-D) Four
-Answer: A) Two
-Explanation: Both clauses can stand independently.
-
-Q462. How many subordinate clauses are present in "I know that she will call when she reaches home"?
-A) Zero
-B) One
-C) Two
-D) Three
-Answer: C) Two
-Explanation: The noun clause beginning with "that" contains a subordinate time clause beginning with "when".
-
-Q463. Which sentence contains a noun clause functioning as a subject complement?
-A) I know that he is honest.
-B) She smiled when he arrived.
-C) The boy who came is my cousin.
-D) The truth is that he was absent.
-Answer: D) The truth is that he was absent.
-Explanation: The noun clause completes the meaning of the subject "the truth".
-
-Q464. Which sentence contains an adjective clause with an omitted relative pronoun?
-A) The boy who came is my brother.
-B) The book I borrowed was interesting.
-C) She knows what I want.
-D) He left because he was tired.
-Answer: B) The book I borrowed was interesting.
-Explanation: The relative pronoun "that" or "which" has been omitted from the adjective clause.
-
-Q465. Identify the main clause in "Although the examination was difficult, the students performed well."
-A) The students performed well
-B) Although the examination was difficult
-C) The examination
-D) Was difficult
-Answer: A) The students performed well
-Explanation: This clause expresses a complete thought independently.
-
-Q466. Identify the subordinate clause in "She asked whether I had finished my homework."
-A) She asked
-B) My homework
-C) Whether I had finished my homework
-D) I had
-Answer: C) Whether I had finished my homework
-Explanation: The dependent noun clause expresses the indirect question.
-
-Q467. Which sentence contains no subordinate clause?
-A) He left because he was tired.
-B) I know that he is honest.
-C) The girl who came is my sister.
-D) The children laughed and played.
-Answer: D) The children laughed and played.
-Explanation: The sentence contains one independent clause with coordinated verbs.
-
-Q468. Identify the type of "since you are unwell" in "Since you are unwell, you should rest."
-A) Adverb clause of time
-B) Adverb clause of reason
-C) Adjective clause
-D) Noun clause
-Answer: B) Adverb clause of reason
-Explanation: The clause explains the reason for the recommendation.
-
-Q469. Identify the type of "when the meeting starts" in "Tell me when the meeting starts."
-A) Noun clause
-B) Adverb clause of time
-C) Adjective clause
-D) Main clause
-Answer: A) Noun clause
-Explanation: The clause expresses an indirect question about the meeting's starting time.
-
-Q470. Identify the type of "which surprised everyone" in "He resigned suddenly, which surprised everyone."
-A) Noun clause
-B) Adverb clause of time
-C) Non-defining relative clause
-D) Conditional clause
-Answer: C) Non-defining relative clause
-Explanation: The clause provides additional information about the preceding event.
-
-Q471. Which sentence contains both a noun clause and an adverb clause?
-A) The boy who won the race is my friend.
-B) She sings beautifully.
-C) He opened the door, and she entered.
-D) I know that she will come if you invite her.
-Answer: D) I know that she will come if you invite her.
-Explanation: The sentence contains a noun clause and an embedded conditional adverb clause.
-
-Q472. Which sentence contains both an adjective clause and an adverb clause?
-A) I believe that she is honest.
-B) The boy who won the race smiled when he received the medal.
-C) She reads books every day.
-D) What he said was true.
-Answer: B) The boy who won the race smiled when he received the medal.
-Explanation: "Who won the race" is an adjective clause, and "when he received the medal" is an adverb clause.
-
-Q473. Choose the correct sentence containing a noun clause.
-A) I know what she wants.
-B) I know what does she want.
-C) I know what she want does.
-D) I know what wants she.
-Answer: A) I know what she wants.
-Explanation: The noun clause uses normal statement word order.
-
-Q474. Choose the correct sentence containing an adjective clause.
-A) The man which helped us is kind.
-B) The man whom helped us is kind.
-C) The man who helped us is kind.
-D) The man whose helped us is kind.
-Answer: C) The man who helped us is kind.
-Explanation: "Who" correctly refers to a person and functions as the subject.
-
-Q475. Choose the correct sentence containing an adverb clause.
-A) Because of she was ill, she stayed home.
-B) Although she was ill, but she attended school.
-C) When she will arrive, I will call you.
-D) Because she was ill, she stayed home.
-Answer: D) Because she was ill, she stayed home.
-Explanation: "Because" correctly introduces a finite clause expressing reason.
-
-Q476. Which sentence is a complex sentence?
-A) The sun shines brightly.
-B) She stayed indoors because it was raining.
-C) He came and sat down.
-D) The birds are singing.
-Answer: B) She stayed indoors because it was raining.
-Explanation: A complex sentence contains a main clause and at least one subordinate clause.
-
-Q477. Which sentence is a compound sentence?
-A) He worked hard, but he failed.
-B) Although he worked hard, he failed.
-C) He failed because he was careless.
-D) The boy who worked hard succeeded.
-Answer: A) He worked hard, but he failed.
-Explanation: The sentence contains two independent clauses joined by a coordinating conjunction.
-
-Q478. Which sentence is a simple sentence?
-A) She knows that he is honest.
-B) He arrived when the bell rang.
-C) The children played in the garden.
-D) He came, and she left.
-Answer: C) The children played in the garden.
-Explanation: The sentence contains only one independent clause.
-
-Q479. Which sentence is a compound-complex sentence?
-A) The sun shines brightly.
-B) She smiled because she was happy.
-C) He came, and she left.
-D) I stayed home because it was raining, but my brother went outside.
-Answer: D) I stayed home because it was raining, but my brother went outside.
-Explanation: The sentence contains two independent clauses and one subordinate clause.
-
-Q480. Which conjunction joins independent clauses?
-A) Although
-B) But
-C) Because
-D) Unless
-Answer: B) But
-Explanation: "But" is a coordinating conjunction that can join two independent clauses.
-
-Q481. Which conjunction introduces a subordinate clause?
-A) Although
-B) And
-C) Nor
-D) But
-Answer: A) Although
-Explanation: "Although" is a subordinating conjunction expressing concession.
-
-Q482. Which sentence uses "if" to introduce a noun clause?
-A) If it rains, we will stay indoors.
-B) If you work hard, you will succeed.
-C) She asked if I was ready.
-D) If he comes, tell me.
-Answer: C) She asked if I was ready.
-Explanation: "If I was ready" expresses an indirect yes-or-no question.
-
-Q483. Which sentence uses "that" to introduce an adjective clause?
-A) I believe that he is innocent.
-B) She said that she was tired.
-C) He knows that I am busy.
-D) The watch that I purchased is expensive.
-Answer: D) The watch that I purchased is expensive.
-Explanation: The clause modifies the noun "watch".
-
-Q484. Which sentence uses "that" to introduce an adverb clause of result?
-A) I know that he is honest.
-B) He was so tired that he fell asleep.
-C) The book that I bought is useful.
-D) She said that she was ready.
-Answer: B) He was so tired that he fell asleep.
-Explanation: The construction "so ... that" introduces a result clause.
-
-Q485. Which sentence uses "when" to introduce an adjective clause?
-A) I remember the day when we first met.
-B) I know when he arrived.
-C) She smiled when she saw me.
-D) When the rain stopped, we left.
-Answer: A) I remember the day when we first met.
-Explanation: The clause modifies the noun "day".
-
-Q486. Which sentence uses "where" to introduce an adverb clause of place?
-A) I know where she lives.
-B) The house where she lives is beautiful.
-C) Put the bag where you found it.
-D) Where she lives remains unknown.
-Answer: C) Put the bag where you found it.
-Explanation: The clause indicates the place where the bag should be put.
-
-Q487. Choose the correct combination: "He was tired. He continued working."
-A) He was tired because he continued working.
-B) He continued working unless he was tired.
-C) He continued working so that he was tired.
-D) Although he was tired, he continued working.
-Answer: D) Although he was tired, he continued working.
-Explanation: "Although" introduces a concessive clause expressing contrast.
-
-Q488. Combine the sentences using a noun clause: "She is honest. I believe it."
-A) I believe her because she is honest.
-B) I believe that she is honest.
-C) I believe her when she is honest.
-D) I believe her although she is honest.
-Answer: B) I believe that she is honest.
-Explanation: "That she is honest" functions as the object of "believe".
-
-Q489. Combine the sentences using an adjective clause: "The girl is my sister. She won the competition."
-A) The girl who won the competition is my sister.
-B) The girl is my sister because she won the competition.
-C) The girl is my sister when she wins the competition.
-D) The girl is my sister although she won the competition.
-Answer: A) The girl who won the competition is my sister.
-Explanation: The adjective clause identifies the girl.
-
-Q490. Combine the sentences using an adverb clause of reason: "He was ill. He did not attend school."
-A) He did not attend school although he was ill.
-B) He did not attend school unless he was ill.
-C) He did not attend school because he was ill.
-D) He did not attend school so that he was ill.
-Answer: C) He did not attend school because he was ill.
-Explanation: "Because he was ill" explains the reason for his absence.
-
-Q491. Combine the sentences using an adverb clause of purpose: "She studies hard. She wants to pass the examination."
-A) She studies hard although she wants to pass.
-B) She studies hard unless she passes.
-C) She studies hard whereas she wants to pass.
-D) She studies hard so that she can pass the examination.
-Answer: D) She studies hard so that she can pass the examination.
-Explanation: The purpose clause expresses the intended objective of studying hard.
-
-Q492. Combine the sentences using a conditional clause: "Work hard. You will succeed."
-A) Although you work hard, you will succeed.
-B) If you work hard, you will succeed.
-C) You will succeed whereas you work hard.
-D) You work hard so that you succeeded.
-Answer: B) If you work hard, you will succeed.
-Explanation: The if-clause establishes a condition for success.
-
-Q493. Which sentence correctly uses a non-defining relative clause?
-A) My mother, who is a teacher, works nearby.
-B) My mother, that is a teacher, works nearby.
-C) My mother, which is a teacher, works nearby.
-D) My mother, whom is a teacher, works nearby.
-Answer: A) My mother, who is a teacher, works nearby.
-Explanation: "Who" introduces a non-defining relative clause referring to a person.
-
-Q494. Which sentence contains an incorrect conditional structure?
-A) If you study, you will pass.
-B) If I were rich, I would travel.
-C) If he had studied, he would has passed.
-D) If you heat ice, it melts.
-Answer: C) If he had studied, he would has passed.
-Explanation: The correct third conditional form is "would have passed".
-
-Q495. Which sentence contains a noun clause functioning as the object of a preposition?
-A) She knows that I am busy.
-B) What he said was true.
-C) The truth is that he was absent.
-D) We talked about what happened yesterday.
-Answer: D) We talked about what happened yesterday.
-Explanation: "What happened yesterday" functions as the object of the preposition "about".
-
-Q496. Which sentence contains an adverb clause of comparison?
-A) She sings because she is happy.
-B) She sings better than I do.
-C) She sings when she is alone.
-D) She sings although she is tired.
-Answer: B) She sings better than I do.
-Explanation: The clause compares the singing abilities of two people.
-
-Q497. Which sentence contains two subordinate adjective clauses?
-A) The teacher who teaches English owns a car that runs on electricity.
-B) I know that he will arrive when the meeting ends.
-C) She left because she was tired.
-D) He asked whether I was ready.
-Answer: A) The teacher who teaches English owns a car that runs on electricity.
-Explanation: The adjective clauses modify the nouns "teacher" and "car".
-
-Q498. What is the main difference between a phrase and a finite clause?
-A) A phrase always contains a finite verb.
-B) A clause never contains a subject.
-C) A finite clause contains a finite verb and normally has an explicit or understood subject.
-D) A phrase always expresses a complete sentence.
-Answer: C) A finite clause contains a finite verb and normally has an explicit or understood subject.
-Explanation: A finite clause has a finite predicate, whereas a phrase does not have a complete finite subject-predicate structure.
-
-Q499. Which statement about clauses is incorrect?
-A) Main clauses can stand independently.
-B) Noun clauses perform noun-like functions.
-C) Adjective clauses modify nouns or pronouns.
-D) All subordinate clauses can stand independently as complete sentences.
-Answer: D) All subordinate clauses can stand independently as complete sentences.
-Explanation: Subordinate clauses are grammatically dependent on other clauses or sentence elements.
-
-Q500. Identify all the subordinate clauses in "The student who won the prize said that he was happy because his parents were proud."
-A) The student; said; was happy
-B) Who won the prize; that he was happy because his parents were proud; because his parents were proud
-C) The student who won the prize; his parents
-D) Said that; the prize; his parents were proud
-Answer: B) Who won the prize; that he was happy because his parents were proud; because his parents were proud
-Explanation: The sentence contains an adjective clause modifying "student", a noun clause expressing what he said, and an embedded adverb clause expressing the reason for his happiness.
-
+import 'english_grammar_mcq.dart';
+
+const String chapter09Title = "Clauses";
+
+const List<EnglishGrammarMcq> chapter09Questions = [
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-001",
+    question: "What is a main clause?",
+    options: ["A group of words without a verb", "A clause that can stand alone as a complete sentence", "A clause that always begins with a conjunction", "A group of words without a subject"],
+    correctIndex: 1,
+    explanation: "A main clause expresses a complete thought and can stand independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-002",
+    question: "Identify the main clause: \"I went home because I was tired.\"",
+    options: ["I went home", "Because I was tired", "I was", "Because"],
+    correctIndex: 0,
+    explanation: "\"I went home\" expresses a complete thought independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-003",
+    question: "A main clause is also known as a/an ___.",
+    options: ["Dependent clause", "Relative clause", "Subordinate clause", "Independent clause"],
+    correctIndex: 3,
+    explanation: "A main clause is independent because it can stand alone.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-004",
+    question: "Identify the main clause: \"When the bell rang, the students entered the classroom.\"",
+    options: ["When the bell rang", "The bell", "The students entered the classroom", "When the bell"],
+    correctIndex: 2,
+    explanation: "This clause expresses a complete thought without depending on another clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-005",
+    question: "Which of the following is a main clause?",
+    options: ["Because he was ill", "She completed her homework", "Although it was raining", "When the sun rose"],
+    correctIndex: 1,
+    explanation: "It contains a subject and a finite verb and expresses a complete thought.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-006",
+    question: "Identify the main clause: \"Although he was poor, he was honest.\"",
+    options: ["He was honest", "Although he was poor", "Although he", "Was poor"],
+    correctIndex: 0,
+    explanation: "\"He was honest\" can stand alone as a complete sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-007",
+    question: "Identify the main clause: \"She smiled when she saw her mother.\"",
+    options: ["When she saw", "Her mother", "When she saw her mother", "She smiled"],
+    correctIndex: 3,
+    explanation: "\"She smiled\" is independent of the subordinate clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-008",
+    question: "Which sentence consists of only one main clause?",
+    options: ["I know that he is honest.", "When he arrived, we left.", "The birds are singing.", "She cried because she was hurt."],
+    correctIndex: 2,
+    explanation: "The sentence contains one independent clause and no subordinate clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-009",
+    question: "Identify the main clause: \"If you work hard, you will succeed.\"",
+    options: ["If you work hard", "You will succeed", "Work hard", "If you"],
+    correctIndex: 1,
+    explanation: "The clause expresses a complete thought and states the result of the condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-010",
+    question: "Identify the main clause: \"He stayed at home because it was raining.\"",
+    options: ["Because it was raining", "It was", "At home", "He stayed at home"],
+    correctIndex: 3,
+    explanation: "This clause can stand independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-011",
+    question: "Which of the following can stand alone as a sentence?",
+    options: ["The sun shines brightly", "Because the sun shines", "When the sun shines", "Although the sun shines"],
+    correctIndex: 0,
+    explanation: "It is a main clause expressing a complete thought.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-012",
+    question: "Identify the main clause: \"Before the teacher arrived, the students were talking.\"",
+    options: ["Before the teacher arrived", "The teacher", "The students were talking", "Before the teacher"],
+    correctIndex: 2,
+    explanation: "This clause is grammatically independent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-013",
+    question: "Identify the main clause: \"I believe that he is innocent.\"",
+    options: ["That he is innocent", "I believe", "He is", "That he"],
+    correctIndex: 1,
+    explanation: "\"I believe\" is the main clause, while the noun clause completes its meaning.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-014",
+    question: "Which of the following is NOT a main clause?",
+    options: ["She reads books.", "He plays football.", "They live in Patna.", "Because she was busy"],
+    correctIndex: 3,
+    explanation: "The conjunction \"because\" makes this clause dependent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-015",
+    question: "Identify the main clause: \"After the rain stopped, the children went outside.\"",
+    options: ["The children went outside", "After the rain stopped", "The rain", "After the rain"],
+    correctIndex: 0,
+    explanation: "The clause can stand independently as a complete sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-016",
+    question: "Identify the main clause: \"While my mother was cooking, I was studying.\"",
+    options: ["While my mother was cooking", "My mother", "I was studying", "While my mother"],
+    correctIndex: 2,
+    explanation: "\"I was studying\" is the independent clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-017",
+    question: "How many main clauses are there in \"He came and she left\"?",
+    options: ["One", "Three", "Four", "Two"],
+    correctIndex: 3,
+    explanation: "\"He came\" and \"she left\" are independent clauses joined by \"and\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-018",
+    question: "Which conjunction joins two main clauses in \"He worked hard, but he failed\"?",
+    options: ["But", "Because", "Although", "When"],
+    correctIndex: 0,
+    explanation: "\"But\" is a coordinating conjunction connecting independent clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-019",
+    question: "Identify the main clause: \"Unless you hurry, you will miss the train.\"",
+    options: ["Unless you hurry", "You will miss the train", "You hurry", "Unless you"],
+    correctIndex: 1,
+    explanation: "This clause states the result and can stand independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-020",
+    question: "Identify the main clause: \"As soon as the train arrived, we boarded it.\"",
+    options: ["As soon as the train arrived", "The train", "We boarded it", "As soon as"],
+    correctIndex: 2,
+    explanation: "\"We boarded it\" is the independent clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-021",
+    question: "Which of the following contains two main clauses?",
+    options: ["I know that she is intelligent.", "When he arrived, we welcomed him.", "She cried because she was sad.", "He opened the door, and she entered the room."],
+    correctIndex: 3,
+    explanation: "Both clauses can stand independently and are joined by \"and\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-022",
+    question: "Identify the main clause: \"Though she was nervous, she answered correctly.\"",
+    options: ["Though she was nervous", "She answered correctly", "She was nervous", "Though she"],
+    correctIndex: 1,
+    explanation: "This clause expresses a complete thought independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-023",
+    question: "A main clause usually contains a subject and a ___.",
+    options: ["Finite verb", "Preposition", "Gerund only", "Conjunction only"],
+    correctIndex: 0,
+    explanation: "A main clause generally contains a subject and a finite predicate.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-024",
+    question: "Identify the main clause: \"He will call you when he reaches Delhi.\"",
+    options: ["When he reaches Delhi", "He reaches", "He will call you", "When he"],
+    correctIndex: 2,
+    explanation: "This clause can stand alone as a complete sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-025",
+    question: "Identify the main clause: \"Since you are tired, you should rest.\"",
+    options: ["Since you are tired", "You are", "Since you", "You should rest"],
+    correctIndex: 3,
+    explanation: "The main clause expresses the independent recommendation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-026",
+    question: "Which of the following is an independent clause?",
+    options: ["Although the road was narrow", "The driver stopped the bus", "When the bus arrived", "Because the driver was tired"],
+    correctIndex: 1,
+    explanation: "It expresses a complete thought without requiring another clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-027",
+    question: "Identify the main clause: \"Wherever he goes, his dog follows him.\"",
+    options: ["His dog follows him", "Wherever he goes", "Wherever he", "He goes"],
+    correctIndex: 0,
+    explanation: "This clause is independent of the clause of place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-028",
+    question: "Identify the main clause: \"She studies hard so that she may pass.\"",
+    options: ["So that she may pass", "She may pass", "She studies hard", "So that"],
+    correctIndex: 2,
+    explanation: "The main clause states the action, while the subordinate clause expresses purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-029",
+    question: "Which sentence contains only independent clauses?",
+    options: ["She knows that he is coming.", "When it rains, we stay indoors.", "He left because he was angry.", "I cooked dinner, and my brother washed the dishes."],
+    correctIndex: 3,
+    explanation: "Both clauses express complete thoughts independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-030",
+    question: "Identify the main clause: \"Even though the question was difficult, Ravi solved it.\"",
+    options: ["Ravi solved it", "Even though the question was difficult", "The question", "Even though"],
+    correctIndex: 0,
+    explanation: "\"Ravi solved it\" can stand alone as a complete sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-031",
+    question: "Identify the main clause: \"I will wait here until you return.\"",
+    options: ["Until you return", "I will wait here", "You return", "Until you"],
+    correctIndex: 1,
+    explanation: "This clause expresses the main action independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-032",
+    question: "Which sentence contains one main clause and one subordinate clause?",
+    options: ["He runs fast.", "She sings beautifully.", "I stayed indoors because it was cold.", "He laughed, and she smiled."],
+    correctIndex: 2,
+    explanation: "\"I stayed indoors\" is the main clause, and \"because it was cold\" is subordinate.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-033",
+    question: "Identify the main clause: \"As the sun set, the birds returned to their nests.\"",
+    options: ["As the sun set", "The sun", "As the sun", "The birds returned to their nests"],
+    correctIndex: 3,
+    explanation: "This clause is grammatically independent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-034",
+    question: "Identify the main clause: \"The boy who won the prize is my brother.\"",
+    options: ["The boy is my brother", "Who won the prize", "Won the prize", "Who won"],
+    correctIndex: 0,
+    explanation: "The main clause remains after removing the embedded relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-035",
+    question: "Identify the main clause: \"The book that you gave me is interesting.\"",
+    options: ["That you gave me", "You gave me", "The book is interesting", "That you"],
+    correctIndex: 2,
+    explanation: "The relative clause modifies \"book\", while the remaining clause is independent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-036",
+    question: "How many main clauses are present in \"The sun rose, and the birds began to sing\"?",
+    options: ["One", "Two", "Three", "Four"],
+    correctIndex: 1,
+    explanation: "The sentence contains two independent clauses joined by \"and\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-037",
+    question: "Identify the main clause: \"I cannot go outside because I am unwell.\"",
+    options: ["Because I am unwell", "I am", "Because I", "I cannot go outside"],
+    correctIndex: 3,
+    explanation: "This clause expresses a complete thought independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-038",
+    question: "Which of the following is a complete main clause?",
+    options: ["They have finished their work", "After they finished their work", "Although they finished their work", "Because they finished their work"],
+    correctIndex: 0,
+    explanation: "The clause contains a complete independent statement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-039",
+    question: "Identify the main clause: \"Whenever I visit Patna, I meet my uncle.\"",
+    options: ["Whenever I visit Patna", "Whenever I", "I meet my uncle", "I visit"],
+    correctIndex: 2,
+    explanation: "This clause can stand alone without the time clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-040",
+    question: "Identify the main clause: \"She did not attend school as she was ill.\"",
+    options: ["As she was ill", "She did not attend school", "She was", "As she"],
+    correctIndex: 1,
+    explanation: "The main clause states the independent action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-041",
+    question: "Which conjunction can connect two main clauses?",
+    options: ["Although", "Unless", "Because", "And"],
+    correctIndex: 3,
+    explanation: "\"And\" is a coordinating conjunction that can join independent clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-042",
+    question: "Identify the main clause: \"No matter how difficult the task is, he will complete it.\"",
+    options: ["He will complete it", "No matter how difficult the task is", "How difficult", "The task"],
+    correctIndex: 0,
+    explanation: "This clause expresses the main independent statement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-043",
+    question: "Identify the main clause: \"The girl who lives next door is my friend.\"",
+    options: ["Who lives next door", "Lives next door", "The girl is my friend", "Who lives"],
+    correctIndex: 2,
+    explanation: "The relative clause modifies \"girl\" and is embedded within the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-044",
+    question: "Which sentence has three main clauses?",
+    options: ["She sings because she is happy.", "He came, she smiled, and they talked.", "When he came, she smiled.", "I know that he is honest."],
+    correctIndex: 1,
+    explanation: "\"He came\", \"she smiled\" and \"they talked\" are independent clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-045",
+    question: "Identify the main clause: \"Once you finish your work, you may leave.\"",
+    options: ["You may leave", "Once you finish your work", "Once you", "Finish your work"],
+    correctIndex: 0,
+    explanation: "The main clause expresses permission independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-046",
+    question: "Which of the following is a main clause in the imperative form?",
+    options: ["Because you opened the door", "When you open the door", "Although you opened the door", "Open the door"],
+    correctIndex: 3,
+    explanation: "An imperative main clause has an understood subject, usually \"you\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-047",
+    question: "Identify the main clause: \"Whether you agree or not, I will continue.\"",
+    options: ["Whether you agree or not", "I will continue", "Whether you agree", "Or not"],
+    correctIndex: 1,
+    explanation: "This clause expresses an independent statement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-048",
+    question: "Identify the main clause: \"The man whom we met yesterday is a doctor.\"",
+    options: ["Whom we met yesterday", "We met yesterday", "The man is a doctor", "Whom we met"],
+    correctIndex: 2,
+    explanation: "The relative clause modifies \"man\", while the main clause identifies him.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-049",
+    question: "Which statement about main clauses is correct?",
+    options: ["They can stand independently as sentences.", "They must always begin with \"because\".", "They never contain finite verbs.", "They cannot be joined by conjunctions."],
+    correctIndex: 0,
+    explanation: "Independence is the defining characteristic of a main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-050",
+    question: "Identify the main clauses in \"Ravi studied hard, but Mohan wasted his time.\"",
+    options: ["Ravi studied", "But Mohan", "Wasted his time", "Ravi studied hard; Mohan wasted his time"],
+    correctIndex: 3,
+    explanation: "Both clauses are independent and are connected by the coordinating conjunction \"but\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-051",
+    question: "What is a subordinate clause?",
+    options: ["A clause that always stands alone", "A group of words containing no verb", "A clause that depends on another clause", "A complete independent sentence"],
+    correctIndex: 2,
+    explanation: "A subordinate clause is grammatically dependent on another clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-052",
+    question: "A subordinate clause is also called a/an ___.",
+    options: ["Dependent clause", "Independent clause", "Main clause", "Coordinate main clause"],
+    correctIndex: 0,
+    explanation: "A subordinate clause depends on another clause for its grammatical function.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-053",
+    question: "Identify the subordinate clause: \"He went home because he was tired.\"",
+    options: ["He went home", "Went home", "He went", "Because he was tired"],
+    correctIndex: 3,
+    explanation: "This dependent clause expresses the reason for going home.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-054",
+    question: "Which of the following is a subordinate clause?",
+    options: ["She reads novels", "Although she was tired", "He plays cricket", "They reached school"],
+    correctIndex: 1,
+    explanation: "\"Although\" introduces a dependent clause expressing concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-055",
+    question: "Identify the subordinate clause: \"When the teacher arrived, the students became silent.\"",
+    options: ["When the teacher arrived", "The students became silent", "The students", "Became silent"],
+    correctIndex: 0,
+    explanation: "The subordinate clause indicates the time of the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-056",
+    question: "Identify the subordinate clause: \"I know that she is intelligent.\"",
+    options: ["I know", "She is", "That she is intelligent", "Intelligent"],
+    correctIndex: 2,
+    explanation: "The dependent noun clause functions as the object of \"know\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-057",
+    question: "Which word introduces the subordinate clause in \"She stayed home because she was ill\"?",
+    options: ["Stayed", "Home", "She", "Because"],
+    correctIndex: 3,
+    explanation: "\"Because\" is a subordinating conjunction expressing reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-058",
+    question: "Identify the subordinate clause: \"If it rains, we will cancel the picnic.\"",
+    options: ["We will cancel the picnic", "If it rains", "Cancel the picnic", "We will"],
+    correctIndex: 1,
+    explanation: "This subordinate clause expresses a condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-059",
+    question: "Identify the subordinate clause: \"The boy who is standing there is my cousin.\"",
+    options: ["Who is standing there", "The boy is my cousin", "My cousin", "The boy"],
+    correctIndex: 0,
+    explanation: "The relative clause modifies the noun \"boy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-060",
+    question: "Which of the following cannot normally stand alone as a complete sentence?",
+    options: ["The train arrived.", "He opened the door.", "Because the train was late", "She finished her homework."],
+    correctIndex: 2,
+    explanation: "The subordinating conjunction \"because\" makes the clause dependent.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-061",
+    question: "Identify the subordinate clause: \"Although he worked hard, he failed.\"",
+    options: ["He failed", "Although he worked hard", "Worked hard", "He"],
+    correctIndex: 1,
+    explanation: "The subordinate clause expresses concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-062",
+    question: "Identify the subordinate clause: \"She waited until the bus arrived.\"",
+    options: ["She waited", "The bus", "Waited", "Until the bus arrived"],
+    correctIndex: 3,
+    explanation: "The subordinate clause indicates the duration of waiting.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-063",
+    question: "Which conjunction introduces a subordinate clause?",
+    options: ["Unless", "And", "But", "Or"],
+    correctIndex: 0,
+    explanation: "\"Unless\" is a subordinating conjunction expressing a negative condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-064",
+    question: "Identify the subordinate clause: \"Before you leave, switch off the lights.\"",
+    options: ["Switch off the lights", "The lights", "Before you leave", "Switch off"],
+    correctIndex: 2,
+    explanation: "The subordinate clause expresses time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-065",
+    question: "Identify the subordinate clause: \"He asked whether I was ready.\"",
+    options: ["He asked", "Whether I was ready", "I was", "Ready"],
+    correctIndex: 1,
+    explanation: "The subordinate noun clause expresses an indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-066",
+    question: "Which sentence contains a subordinate clause?",
+    options: ["He runs quickly.", "She sings beautifully.", "The baby cried.", "I believe that he is right."],
+    correctIndex: 3,
+    explanation: "\"That he is right\" is a subordinate noun clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-067",
+    question: "Identify the subordinate clause: \"As he was hungry, he ate some food.\"",
+    options: ["As he was hungry", "He ate some food", "Some food", "He ate"],
+    correctIndex: 0,
+    explanation: "The subordinate clause expresses the reason for eating.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-068",
+    question: "Identify the subordinate clause: \"She wore a coat so that she might stay warm.\"",
+    options: ["She wore a coat", "A coat", "So that she might stay warm", "She wore"],
+    correctIndex: 2,
+    explanation: "This dependent clause expresses purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-069",
+    question: "How many subordinate clauses are present in \"I know that he is honest\"?",
+    options: ["Zero", "One", "Two", "Three"],
+    correctIndex: 1,
+    explanation: "\"That he is honest\" is the only subordinate clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-070",
+    question: "Identify the subordinate clause: \"The house where I was born is very old.\"",
+    options: ["The house", "Is very old", "The house is very old", "Where I was born"],
+    correctIndex: 3,
+    explanation: "The relative clause modifies the noun \"house\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-071",
+    question: "Which of the following is a subordinating conjunction?",
+    options: ["Since", "And", "But", "Nor"],
+    correctIndex: 0,
+    explanation: "\"Since\" can introduce subordinate clauses expressing time or reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-072",
+    question: "Identify the subordinate clause: \"Unless you apologise, she will not forgive you.\"",
+    options: ["She will not forgive you", "Forgive you", "Unless you apologise", "She will"],
+    correctIndex: 2,
+    explanation: "The subordinate clause expresses a negative condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-073",
+    question: "Identify the subordinate clause: \"He behaves as if he knows everything.\"",
+    options: ["He behaves", "As if he knows everything", "He knows", "Everything"],
+    correctIndex: 1,
+    explanation: "The subordinate clause describes the manner of his behaviour.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-074",
+    question: "Which sentence contains no subordinate clause?",
+    options: ["She knows that I am busy.", "He left when the bell rang.", "I stayed because it was raining.", "She cooked dinner, and he washed the dishes."],
+    correctIndex: 3,
+    explanation: "The sentence contains two independent clauses joined by \"and\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-075",
+    question: "Identify the subordinate clause: \"Whenever she visits us, she brings sweets.\"",
+    options: ["Whenever she visits us", "She brings sweets", "Brings sweets", "She brings"],
+    correctIndex: 0,
+    explanation: "The subordinate clause indicates the time of the repeated action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-076",
+    question: "Identify the subordinate clause: \"The man whose car was stolen reported the incident.\"",
+    options: ["The man reported the incident", "The incident", "Whose car was stolen", "The man"],
+    correctIndex: 2,
+    explanation: "The relative clause describes the man and expresses possession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-077",
+    question: "Which word introduces the subordinate clause in \"I wonder why he is absent\"?",
+    options: ["Wonder", "Why", "Absent", "Is"],
+    correctIndex: 1,
+    explanation: "\"Why\" introduces a subordinate noun clause expressing an indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-078",
+    question: "Identify the subordinate clause: \"She continued working even though she was tired.\"",
+    options: ["She continued working", "Continued working", "She continued", "Even though she was tired"],
+    correctIndex: 3,
+    explanation: "The subordinate clause expresses concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-079",
+    question: "Identify the subordinate clause: \"You may sit wherever you like.\"",
+    options: ["Wherever you like", "You may sit", "May sit", "You may"],
+    correctIndex: 0,
+    explanation: "The subordinate clause indicates place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-080",
+    question: "Which of the following is a subordinate clause of reason?",
+    options: ["When the bell rang", "If you work hard", "Because he missed the bus", "Although she was tired"],
+    correctIndex: 2,
+    explanation: "\"Because\" introduces a clause explaining reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-081",
+    question: "Identify the subordinate clause: \"I will help you provided that you follow my advice.\"",
+    options: ["I will help you", "Provided that you follow my advice", "Follow my advice", "I will help"],
+    correctIndex: 1,
+    explanation: "\"Provided that\" introduces a condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-082",
+    question: "Identify the subordinate clause: \"The dress which she bought yesterday is expensive.\"",
+    options: ["The dress", "Is expensive", "The dress is expensive", "Which she bought yesterday"],
+    correctIndex: 3,
+    explanation: "The relative clause modifies the noun \"dress\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-083",
+    question: "Which sentence contains two subordinate clauses?",
+    options: ["I know that he will come when the meeting ends.", "He came and sat down.", "She plays badminton.", "The sun rose, and the birds sang."],
+    correctIndex: 0,
+    explanation: "The noun clause beginning with \"that\" contains another subordinate clause beginning with \"when\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-084",
+    question: "Identify the subordinate clause: \"Whatever you decide will be acceptable.\"",
+    options: ["Will be acceptable", "Be acceptable", "Whatever you decide", "Acceptable"],
+    correctIndex: 2,
+    explanation: "The subordinate noun clause functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-085",
+    question: "Which word introduces the subordinate clause in \"She asked where I lived\"?",
+    options: ["Asked", "Where", "Lived", "She"],
+    correctIndex: 1,
+    explanation: "\"Where\" introduces a subordinate clause expressing an indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-086",
+    question: "Identify the subordinate clause: \"He ran faster than I expected.\"",
+    options: ["He ran faster", "He ran", "Faster", "Than I expected"],
+    correctIndex: 3,
+    explanation: "The subordinate comparative clause expresses comparison.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-087",
+    question: "Identify the subordinate clause: \"Since he joined the school, he has made many friends.\"",
+    options: ["Since he joined the school", "He has made many friends", "Many friends", "He has made"],
+    correctIndex: 0,
+    explanation: "The subordinate clause indicates the starting point of a period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-088",
+    question: "Which of the following is a subordinate clause expressing purpose?",
+    options: ["Because he was ill", "Although he was poor", "So that he could succeed", "When he arrived"],
+    correctIndex: 2,
+    explanation: "\"So that\" introduces a subordinate clause of purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-089",
+    question: "Identify the subordinate clause: \"The teacher explained how the machine worked.\"",
+    options: ["The teacher explained", "How the machine worked", "The machine", "Explained"],
+    correctIndex: 1,
+    explanation: "The subordinate noun clause functions as the object of \"explained\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-090",
+    question: "Identify the subordinate clause: \"As soon as she reached home, she called me.\"",
+    options: ["She called me", "Called me", "She reached", "As soon as she reached home"],
+    correctIndex: 3,
+    explanation: "The subordinate clause indicates the time of the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-091",
+    question: "Which of the following correctly combines a main clause with a subordinate clause?",
+    options: ["He stayed home because he was sick.", "Because he was sick.", "Although he was tired.", "When he arrived."],
+    correctIndex: 0,
+    explanation: "The sentence contains an independent main clause and a dependent reason clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-092",
+    question: "Identify the subordinate clause: \"He was so tired that he could not walk.\"",
+    options: ["He was so tired", "He was", "That he could not walk", "Could not walk"],
+    correctIndex: 2,
+    explanation: "The subordinate clause expresses the result of his tiredness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-093",
+    question: "Which of the following is a subordinate clause of concession?",
+    options: ["Because she was ill", "Although she was ill", "When she arrived", "If she agrees"],
+    correctIndex: 1,
+    explanation: "\"Although\" introduces a contrasting or concessive idea.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-094",
+    question: "Identify the subordinate clause: \"The student whom the teacher praised received an award.\"",
+    options: ["The student received an award", "Received an award", "The student", "Whom the teacher praised"],
+    correctIndex: 3,
+    explanation: "The relative clause modifies the noun \"student\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-095",
+    question: "What are the three traditional major types of subordinate clauses?",
+    options: ["Noun, adjective and adverb clauses", "Main, coordinate and independent clauses", "Simple, compound and complex sentences", "Subject, predicate and object"],
+    correctIndex: 0,
+    explanation: "Subordinate clauses are traditionally classified according to their grammatical functions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-096",
+    question: "Identify the subordinate clause: \"I do not understand what you mean.\"",
+    options: ["I do not understand", "Do not understand", "What you mean", "You mean"],
+    correctIndex: 2,
+    explanation: "The subordinate noun clause functions as the object of \"understand\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-097",
+    question: "Which sentence begins with a subordinate clause?",
+    options: ["She smiled when she saw me.", "When the rain stopped, we went outside.", "He stayed home because he was ill.", "I know that she is honest."],
+    correctIndex: 1,
+    explanation: "The sentence begins with a dependent adverb clause of time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-098",
+    question: "Identify the subordinate clause: \"You can borrow my book as long as you return it tomorrow.\"",
+    options: ["You can borrow my book", "Borrow my book", "You can borrow", "As long as you return it tomorrow"],
+    correctIndex: 3,
+    explanation: "The subordinate clause expresses a condition for borrowing the book.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-099",
+    question: "Which statement about subordinate clauses is incorrect?",
+    options: ["They always stand independently as complete sentences.", "They can function like nouns.", "They can modify nouns.", "They can express time, reason or condition."],
+    correctIndex: 0,
+    explanation: "Subordinate clauses are dependent and cannot normally stand alone as complete sentences.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-100",
+    question: "Identify both subordinate clauses in \"When I reached home, I discovered that my brother was sleeping.\"",
+    options: ["I discovered; my brother", "I reached home; I discovered", "When I reached home; that my brother was sleeping", "I discovered; that my brother"],
+    correctIndex: 2,
+    explanation: "The first subordinate clause expresses time, while the second functions as the object of \"discovered\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-101",
+    question: "What is a noun clause?",
+    options: ["A clause that modifies an adjective", "A clause that functions like a noun", "A clause that always expresses time", "A clause that modifies a verb"],
+    correctIndex: 1,
+    explanation: "A noun clause performs a noun-like grammatical function in a sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-102",
+    question: "Identify the noun clause: \"I know that he is honest.\"",
+    options: ["I know", "He is", "Honest", "That he is honest"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the object of \"know\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-103",
+    question: "Identify the noun clause: \"What she said was true.\"",
+    options: ["What she said", "Was true", "She said", "True"],
+    correctIndex: 0,
+    explanation: "The noun clause functions as the subject of the sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-104",
+    question: "Which sentence contains a noun clause?",
+    options: ["He came when I called him.", "The boy who won is my friend.", "I believe that she is innocent.", "She left because she was tired."],
+    correctIndex: 2,
+    explanation: "\"That she is innocent\" functions as the object of \"believe\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-105",
+    question: "Identify the noun clause: \"She asked where I lived.\"",
+    options: ["She asked", "Where I lived", "I lived", "Where"],
+    correctIndex: 1,
+    explanation: "The noun clause expresses an indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-106",
+    question: "Identify the noun clause: \"I wonder why he is absent.\"",
+    options: ["Why he is absent", "I wonder", "He is", "Absent"],
+    correctIndex: 0,
+    explanation: "The clause functions as the complement of \"wonder\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-107",
+    question: "Identify the noun clause: \"Nobody knows when the train will arrive.\"",
+    options: ["Nobody knows", "The train", "Will arrive", "When the train will arrive"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the object of \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-108",
+    question: "Identify the noun clause: \"Tell me what you want.\"",
+    options: ["Tell me", "You want", "What you want", "What"],
+    correctIndex: 2,
+    explanation: "The noun clause expresses what the speaker wants to know.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-109",
+    question: "Identify the noun clause: \"Whether he will come is uncertain.\"",
+    options: ["Is uncertain", "Whether he will come", "He will come", "Uncertain"],
+    correctIndex: 1,
+    explanation: "The noun clause functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-110",
+    question: "Which word introduces the noun clause in \"I hope that you will succeed\"?",
+    options: ["That", "Hope", "Will", "Succeed"],
+    correctIndex: 0,
+    explanation: "\"That\" introduces the subordinate noun clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-111",
+    question: "I believe ___ he will pass the examination.",
+    options: ["Although", "Unless", "Because", "That"],
+    correctIndex: 3,
+    explanation: "\"That\" introduces a noun clause expressing the content of a belief.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-112",
+    question: "She asked me ___ I was ready.",
+    options: ["Because", "Although", "Whether", "Unless"],
+    correctIndex: 2,
+    explanation: "\"Whether\" introduces an indirect yes-or-no question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-113",
+    question: "Nobody knows ___ the missing keys are.",
+    options: ["Where", "Although", "Because", "Unless"],
+    correctIndex: 0,
+    explanation: "\"Where\" introduces a noun clause asking about location.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-114",
+    question: "I cannot understand ___ he refused the offer.",
+    options: ["Although", "Why", "Unless", "Despite"],
+    correctIndex: 1,
+    explanation: "\"Why\" introduces a noun clause expressing an unknown reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-115",
+    question: "Please explain ___ this machine works.",
+    options: ["Because", "Unless", "Although", "How"],
+    correctIndex: 3,
+    explanation: "\"How\" introduces a noun clause describing a method or process.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-116",
+    question: "Do you know ___ won the competition?",
+    options: ["Whose", "Whom", "Who", "Because"],
+    correctIndex: 2,
+    explanation: "\"Who\" functions as the subject of the noun clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-117",
+    question: "I do not know ___ book this is.",
+    options: ["Whose", "Who", "Whom", "Where"],
+    correctIndex: 0,
+    explanation: "\"Whose\" introduces an indirect question about possession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-118",
+    question: "She told me ___ she had completed her work.",
+    options: ["Unless", "Although", "Despite", "That"],
+    correctIndex: 3,
+    explanation: "\"That\" introduces the content of her statement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-119",
+    question: "We are uncertain ___ the shop is open or closed.",
+    options: ["Because", "Whether", "Although", "Unless"],
+    correctIndex: 1,
+    explanation: "\"Whether\" introduces alternatives in a noun clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-120",
+    question: "Can you tell me ___ the meeting begins?",
+    options: ["Although", "Because", "When", "Unless"],
+    correctIndex: 2,
+    explanation: "\"When\" introduces an indirect question about time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-121",
+    question: "Which sentence contains a noun clause functioning as the subject?",
+    options: ["What he said surprised everyone.", "I know what he said.", "She explained what he said.", "They discussed what he said."],
+    correctIndex: 0,
+    explanation: "\"What he said\" is the subject of \"surprised\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-122",
+    question: "Identify the subject noun clause: \"That she passed the examination made us happy.\"",
+    options: ["Made us happy", "The examination", "She passed", "That she passed the examination"],
+    correctIndex: 3,
+    explanation: "The entire noun clause functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-123",
+    question: "Identify the function of \"what you did\" in \"What you did was wrong.\"",
+    options: ["Adjective", "Subject", "Adverb of time", "Object of a preposition"],
+    correctIndex: 1,
+    explanation: "The noun clause is the subject of the sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-124",
+    question: "Which sentence contains a noun clause as the subject?",
+    options: ["He knows where she lives.", "She asked why he left.", "Whether we win depends on our preparation.", "I believe that he is honest."],
+    correctIndex: 2,
+    explanation: "\"Whether we win\" functions as the subject of \"depends\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-125",
+    question: "Identify the noun clause: \"Whoever wins the race will receive a medal.\"",
+    options: ["Whoever wins the race", "Will receive a medal", "The race", "A medal"],
+    correctIndex: 0,
+    explanation: "The noun clause functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-126",
+    question: "Identify the subject in \"What she needs is a little rest.\"",
+    options: ["A little rest", "Is", "She needs", "What she needs"],
+    correctIndex: 3,
+    explanation: "The noun clause acts as the subject of the linking verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-127",
+    question: "Which clause functions as the subject in \"How he escaped remains a mystery\"?",
+    options: ["Remains a mystery", "How he escaped", "He escaped", "A mystery"],
+    correctIndex: 1,
+    explanation: "The noun clause identifies the matter that remains mysterious.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-128",
+    question: "Identify the noun clause: \"Whatever you choose will be acceptable.\"",
+    options: ["Will be acceptable", "You choose", "Whatever you choose", "Acceptable"],
+    correctIndex: 2,
+    explanation: "The clause functions as the subject of the sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-129",
+    question: "Identify the subject noun clause: \"Why she resigned is unknown.\"",
+    options: ["Why she resigned", "Is unknown", "She resigned", "Unknown"],
+    correctIndex: 0,
+    explanation: "The noun clause functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-130",
+    question: "Which sentence uses a noun clause as its subject?",
+    options: ["I understand how he feels.", "He knows why she cried.", "She asked when we would arrive.", "Where they went remains unknown."],
+    correctIndex: 3,
+    explanation: "\"Where they went\" is the subject of \"remains\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-131",
+    question: "Identify the object noun clause: \"She knows that I am busy.\"",
+    options: ["She knows", "That I am busy", "I am", "Busy"],
+    correctIndex: 1,
+    explanation: "The noun clause functions as the object of \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-132",
+    question: "Identify the object of \"understand\" in \"I understand what you mean.\"",
+    options: ["I", "Understand", "What you mean", "You"],
+    correctIndex: 2,
+    explanation: "The entire noun clause functions as the object of the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-133",
+    question: "Which sentence contains a noun clause as the object of a verb?",
+    options: ["He admitted that he was wrong.", "What she said was surprising.", "The problem is that we are late.", "Whoever arrives first will win."],
+    correctIndex: 0,
+    explanation: "\"That he was wrong\" functions as the object of \"admitted\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-134",
+    question: "Identify the noun clause: \"The teacher explained why the answer was incorrect.\"",
+    options: ["The teacher explained", "The answer", "Was incorrect", "Why the answer was incorrect"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the object of \"explained\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-135",
+    question: "Identify the function of \"that she is talented\" in \"Everyone agrees that she is talented.\"",
+    options: ["Subject", "Object of the verb", "Adverb of time", "Adjective clause"],
+    correctIndex: 1,
+    explanation: "The noun clause expresses the content of everyone's agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-136",
+    question: "Identify the noun clause: \"He promised that he would return soon.\"",
+    options: ["That he would return soon", "He promised", "Would return", "Soon"],
+    correctIndex: 0,
+    explanation: "The clause expresses the content of his promise.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-137",
+    question: "Which sentence contains a noun clause as the object?",
+    options: ["What he said was correct.", "The boy who came is my cousin.", "I remember where we met.", "He left because he was tired."],
+    correctIndex: 2,
+    explanation: "\"Where we met\" functions as the object of \"remember\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-138",
+    question: "Identify the noun clause: \"She discovered that the door was unlocked.\"",
+    options: ["She discovered", "The door", "Was unlocked", "That the door was unlocked"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the object of \"discovered\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-139",
+    question: "Identify the object noun clause: \"He asked whether the library was open.\"",
+    options: ["Whether the library was open", "He asked", "The library", "Was open"],
+    correctIndex: 0,
+    explanation: "The noun clause expresses the indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-140",
+    question: "Which clause functions as the object in \"They discussed how they could improve the school\"?",
+    options: ["They discussed", "How they could improve the school", "Improve the school", "The school"],
+    correctIndex: 1,
+    explanation: "The noun clause expresses the subject matter of their discussion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-141",
+    question: "Identify the noun clause: \"The truth is that he was absent.\"",
+    options: ["The truth", "He was", "That he was absent", "Is"],
+    correctIndex: 2,
+    explanation: "The noun clause functions as a subject complement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-142",
+    question: "Which sentence contains a noun clause as a subject complement?",
+    options: ["I know that she is honest.", "What she said was correct.", "He left because he was tired.", "The problem is that we have no money."],
+    correctIndex: 3,
+    explanation: "The noun clause completes the meaning of the subject \"the problem\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-143",
+    question: "Identify the function of \"that everyone should cooperate\" in \"My suggestion is that everyone should cooperate.\"",
+    options: ["Subject complement", "Adverb of reason", "Object of a preposition", "Adjective clause"],
+    correctIndex: 0,
+    explanation: "The noun clause identifies the content of the suggestion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-144",
+    question: "Identify the noun clause: \"The question is whether he will agree.\"",
+    options: ["The question", "Whether he will agree", "He will", "Is"],
+    correctIndex: 1,
+    explanation: "The noun clause functions as a complement after \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-145",
+    question: "Identify the subject complement: \"My hope is that you will succeed.\"",
+    options: ["My hope", "You will succeed", "Is", "That you will succeed"],
+    correctIndex: 3,
+    explanation: "The noun clause explains what the speaker hopes for.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-146",
+    question: "Which sentence contains a noun clause after a linking verb?",
+    options: ["She knows what I want.", "What I want is expensive.", "The difficulty is that nobody understands us.", "He smiled when I arrived."],
+    correctIndex: 2,
+    explanation: "The noun clause follows the linking verb \"is\" and functions as a complement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-147",
+    question: "Identify the noun clause: \"This is what I wanted.\"",
+    options: ["What I wanted", "This is", "I wanted", "This"],
+    correctIndex: 0,
+    explanation: "The noun clause functions as a subject complement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-148",
+    question: "Identify the complement in \"The mystery is how he disappeared.\"",
+    options: ["The mystery", "How he disappeared", "He disappeared", "Is"],
+    correctIndex: 1,
+    explanation: "The noun clause explains the nature of the mystery.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-149",
+    question: "Identify the noun clause: \"The main issue is whether we have enough time.\"",
+    options: ["The main issue", "Enough time", "We have", "Whether we have enough time"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the complement of the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-150",
+    question: "Which sentence contains a noun clause as a subject complement?",
+    options: ["She explained why she was late.", "I understand what you mean.", "His concern is that the work may be delayed.", "Whatever you say will be recorded."],
+    correctIndex: 2,
+    explanation: "The noun clause identifies the content of his concern.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-151",
+    question: "Identify the noun clause: \"We talked about what happened yesterday.\"",
+    options: ["What happened yesterday", "We talked", "About", "Yesterday"],
+    correctIndex: 0,
+    explanation: "The noun clause functions as the object of the preposition \"about\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-152",
+    question: "Identify the object of the preposition in \"She is interested in how the system works.\"",
+    options: ["She", "Interested", "The system", "How the system works"],
+    correctIndex: 3,
+    explanation: "The noun clause functions as the complement of the preposition \"in\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-153",
+    question: "Which sentence contains a noun clause after a preposition?",
+    options: ["He knows that she is honest.", "It depends on whether you agree.", "What she said was true.", "The truth is that he failed."],
+    correctIndex: 1,
+    explanation: "\"Whether you agree\" follows the preposition \"on\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-154",
+    question: "Identify the noun clause: \"She was surprised at what he said.\"",
+    options: ["She was surprised", "At", "What he said", "He said"],
+    correctIndex: 2,
+    explanation: "The noun clause functions as the object of the preposition \"at\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-155",
+    question: "Identify the noun clause: \"I am satisfied with what you have done.\"",
+    options: ["What you have done", "I am satisfied", "With", "You have"],
+    correctIndex: 0,
+    explanation: "The noun clause follows the preposition \"with\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-156",
+    question: "Choose the correct sentence.",
+    options: ["I know where does he live.", "I know where he does lives.", "I know where is he live.", "I know where he lives."],
+    correctIndex: 3,
+    explanation: "An indirect question normally uses statement word order.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-157",
+    question: "Choose the correct noun clause.",
+    options: ["Why did she leave", "Why she left", "Why does she left", "Why left she"],
+    correctIndex: 1,
+    explanation: "An indirect question uses subject-verb order rather than question inversion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-158",
+    question: "She asked me ___.",
+    options: ["Where was I going", "Where did I going", "Where I was going", "Where I going was"],
+    correctIndex: 2,
+    explanation: "The noun clause uses the statement word order \"I was going\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-159",
+    question: "Choose the correct sentence.",
+    options: ["Do you know what he wants?", "Do you know what does he want?", "Do you know what he want does?", "Do you know what wants he?"],
+    correctIndex: 0,
+    explanation: "The embedded question uses normal statement word order.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-160",
+    question: "He asked ___.",
+    options: ["When would the train arrive", "When did the train arrives", "When the train arrive would", "When the train would arrive"],
+    correctIndex: 3,
+    explanation: "The subject precedes the auxiliary in an indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-161",
+    question: "Choose the correct noun clause to complete \"I wonder ___\".",
+    options: ["Where has she gone", "Where she has gone", "Where she gone has", "Where did she gone"],
+    correctIndex: 1,
+    explanation: "The noun clause follows statement word order.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-162",
+    question: "Can you tell me ___?",
+    options: ["How much does this book cost", "How much this book cost does", "How much this book costs", "How much costs this book"],
+    correctIndex: 2,
+    explanation: "The embedded question does not use auxiliary inversion.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-163",
+    question: "Choose the correct sentence.",
+    options: ["She asked whether I was tired.", "She asked whether was I tired.", "She asked whether I tired was.", "She asked whether did I tired."],
+    correctIndex: 0,
+    explanation: "\"Whether I was tired\" is a correctly formed indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-164",
+    question: "I do not know ___.",
+    options: ["What does she need", "What she need does", "What is she need", "What she needs"],
+    correctIndex: 3,
+    explanation: "A noun clause expressing an indirect question uses statement word order.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-165",
+    question: "Tell me ___.",
+    options: ["Why are you crying", "Why you are crying", "Why do you crying", "Why you crying are"],
+    correctIndex: 1,
+    explanation: "The subject \"you\" precedes the auxiliary \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-166",
+    question: "Which sentence contains a noun clause introduced by \"that\"?",
+    options: ["The book that I bought is useful.", "The boy that won is my friend.", "She said that she was tired.", "The house that we visited is old."],
+    correctIndex: 2,
+    explanation: "\"That she was tired\" functions as the object of \"said\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-167",
+    question: "Which sentence contains a noun clause introduced by \"when\"?",
+    options: ["I know when the examination begins.", "I will call you when I arrive.", "When it rains, we stay indoors.", "She smiled when she saw me."],
+    correctIndex: 0,
+    explanation: "The clause functions as the object of \"know\", not as an adverb of time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-168",
+    question: "Which sentence contains a noun clause introduced by \"where\"?",
+    options: ["Sit where you like.", "The village where he lives is beautiful.", "Go where your teacher tells you.", "I wonder where he lives."],
+    correctIndex: 3,
+    explanation: "The clause functions as the complement of \"wonder\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-169",
+    question: "Which sentence contains a noun clause introduced by \"who\"?",
+    options: ["The boy who won is my brother.", "I know who won the race.", "The teacher who teaches English is kind.", "The man who called is my uncle."],
+    correctIndex: 1,
+    explanation: "\"Who won the race\" functions as the object of \"know\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-170",
+    question: "Which sentence contains a noun clause introduced by \"if\"?",
+    options: ["If it rains, we will stay home.", "If you study, you will pass.", "She asked if I needed help.", "If he comes, tell me."],
+    correctIndex: 2,
+    explanation: "\"If I needed help\" expresses an indirect yes-or-no question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-171",
+    question: "Which sentence contains a noun clause introduced by \"why\"?",
+    options: ["I understand why she was upset.", "The reason why she was upset is unknown.", "She left because she was upset.", "Although she was upset, she smiled."],
+    correctIndex: 0,
+    explanation: "\"Why she was upset\" functions as the object of \"understand\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-172",
+    question: "Identify the noun clause in \"I am certain that he will return.\"",
+    options: ["I am", "Certain", "He will", "That he will return"],
+    correctIndex: 3,
+    explanation: "The noun clause completes the meaning of the adjective \"certain\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-173",
+    question: "Identify the noun clause in \"The news that she had won delighted everyone.\"",
+    options: ["The news", "That she had won", "Delighted everyone", "She had"],
+    correctIndex: 1,
+    explanation: "The noun clause expresses the content of the news.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-174",
+    question: "Identify the noun clause in \"The fact that he was absent worried us.\"",
+    options: ["The fact", "Worried us", "That he was absent", "He was"],
+    correctIndex: 2,
+    explanation: "The noun clause explains the content of the fact.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-175",
+    question: "Which sentence contains a noun clause explaining the content of a belief?",
+    options: ["The belief that hard work brings success motivates him.", "The book that he bought motivates him.", "He works hard because he wants success.", "He works whenever he has time."],
+    correctIndex: 0,
+    explanation: "The clause explains the content of the belief.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-176",
+    question: "Which sentence contains two noun clauses?",
+    options: ["She left because she was tired.", "The boy who came is my cousin.", "He arrived when the bell rang.", "I know what you want and why you want it."],
+    correctIndex: 3,
+    explanation: "Both subordinate clauses function as objects of \"know\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-177",
+    question: "In which sentence can the noun clause be replaced by \"something\" without changing its basic grammatical structure?",
+    options: ["He arrived when the bell rang.", "She knows what happened.", "The boy who came is tall.", "He stayed because it rained."],
+    correctIndex: 1,
+    explanation: "\"She knows something\" demonstrates the noun-like function of the clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-178",
+    question: "Which of the following is NOT a noun clause?",
+    options: ["What he said", "Whether she agrees", "Because he was tired", "That she is honest"],
+    correctIndex: 2,
+    explanation: "This is an adverb clause expressing reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-179",
+    question: "What grammatical functions can noun clauses perform?",
+    options: ["Subject, object and complement", "Only adverb of time", "Only adjective modifier", "Only coordinating conjunction"],
+    correctIndex: 0,
+    explanation: "Noun clauses can perform several functions normally associated with nouns.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-180",
+    question: "Which statement about noun clauses is correct?",
+    options: ["They always modify nouns.", "They always express conditions.", "They never contain a verb.", "They can express statements, indirect questions or noun-like meanings."],
+    correctIndex: 3,
+    explanation: "Noun clauses have different structures but perform noun-like grammatical functions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-181",
+    question: "What is an adjective clause?",
+    options: ["A clause that always expresses time", "A clause that functions as the subject", "A clause that modifies a noun or pronoun", "A clause that always expresses reason"],
+    correctIndex: 2,
+    explanation: "An adjective clause provides information about a noun or pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-182",
+    question: "An adjective clause is commonly known as a ___.",
+    options: ["Relative clause", "Main clause", "Conditional clause", "Noun clause"],
+    correctIndex: 0,
+    explanation: "Adjective clauses are commonly introduced by relative pronouns or relative adverbs.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-183",
+    question: "Identify the adjective clause: \"The boy who won the prize is my brother.\"",
+    options: ["The boy", "Is my brother", "The prize", "Who won the prize"],
+    correctIndex: 3,
+    explanation: "The clause modifies the noun \"boy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-184",
+    question: "Identify the adjective clause: \"The book that you gave me is interesting.\"",
+    options: ["The book", "That you gave me", "Is interesting", "You gave"],
+    correctIndex: 1,
+    explanation: "The clause describes or identifies the book.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-185",
+    question: "Identify the adjective clause: \"The girl who lives next door is my friend.\"",
+    options: ["Who lives next door", "The girl", "Is my friend", "Next door"],
+    correctIndex: 0,
+    explanation: "The adjective clause modifies the noun \"girl\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-186",
+    question: "Identify the adjective clause: \"The house which stands on the hill is very old.\"",
+    options: ["The house", "Is very old", "Which stands on the hill", "On the hill"],
+    correctIndex: 2,
+    explanation: "The clause provides information about the house.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-187",
+    question: "Which sentence contains an adjective clause?",
+    options: ["I know that he is honest.", "She left because she was tired.", "When he arrived, we welcomed him.", "The man who helped me is a doctor."],
+    correctIndex: 3,
+    explanation: "\"Who helped me\" modifies the noun \"man\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-188",
+    question: "Identify the adjective clause: \"The student whom the teacher praised received a medal.\"",
+    options: ["The student", "Whom the teacher praised", "Received a medal", "The teacher"],
+    correctIndex: 1,
+    explanation: "The adjective clause identifies the student.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-189",
+    question: "Identify the adjective clause: \"The woman whose purse was lost reported the incident.\"",
+    options: ["Whose purse was lost", "The woman", "Reported the incident", "Her purse"],
+    correctIndex: 0,
+    explanation: "The adjective clause modifies \"woman\" and expresses possession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-190",
+    question: "Identify the adjective clause: \"The school where I studied is famous.\"",
+    options: ["The school", "Is famous", "Where I studied", "I studied"],
+    correctIndex: 2,
+    explanation: "The clause modifies the noun \"school\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-191",
+    question: "The man ___ helped me is my neighbour.",
+    options: ["Which", "Whose", "Whom", "Who"],
+    correctIndex: 3,
+    explanation: "\"Who\" refers to a person and functions as the subject of the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-192",
+    question: "The bicycle ___ was stolen has been recovered.",
+    options: ["Which", "Whom", "Whose", "Where"],
+    correctIndex: 0,
+    explanation: "\"Which\" introduces an adjective clause referring to a thing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-193",
+    question: "The girl ___ father is a doctor studies in my class.",
+    options: ["Who", "Whose", "Whom", "Which"],
+    correctIndex: 1,
+    explanation: "\"Whose\" expresses possession in the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-194",
+    question: "The person to ___ I spoke was very helpful.",
+    options: ["Which", "Whose", "Whom", "Where"],
+    correctIndex: 2,
+    explanation: "\"Whom\" refers to a person and functions as the object of the preposition \"to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-195",
+    question: "This is the village ___ my grandfather was born.",
+    options: ["Who", "Whom", "Whose", "Where"],
+    correctIndex: 3,
+    explanation: "\"Where\" introduces an adjective clause modifying a place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-196",
+    question: "I remember the day ___ we first met.",
+    options: ["When", "Whom", "Whose", "Who"],
+    correctIndex: 0,
+    explanation: "\"When\" introduces an adjective clause modifying a noun referring to time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-197",
+    question: "Tell me the reason ___ you were absent.",
+    options: ["Whom", "Which", "Why", "Whose"],
+    correctIndex: 2,
+    explanation: "\"Why\" introduces an adjective clause modifying the noun \"reason\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-198",
+    question: "The teacher ___ teaches us English is very kind.",
+    options: ["Whom", "Who", "Whose", "Where"],
+    correctIndex: 1,
+    explanation: "\"Who\" functions as the subject of the adjective clause and refers to the teacher.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-199",
+    question: "The laptop ___ I purchased yesterday is expensive.",
+    options: ["Who", "Whom", "Whose", "That"],
+    correctIndex: 3,
+    explanation: "\"That\" introduces a defining adjective clause modifying \"laptop\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-200",
+    question: "The boy ___ bicycle was damaged is my classmate.",
+    options: ["Whose", "Whom", "Which", "Where"],
+    correctIndex: 0,
+    explanation: "\"Whose\" indicates that the bicycle belongs to the boy.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-201",
+    question: "The woman ___ teaches mathematics is my aunt.",
+    options: ["Which", "Whom", "Who", "Whose"],
+    correctIndex: 2,
+    explanation: "\"Who\" refers to a person and acts as the subject of the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-202",
+    question: "The building ___ was destroyed by the storm has been rebuilt.",
+    options: ["Which", "Whom", "Who", "Where"],
+    correctIndex: 0,
+    explanation: "\"Which\" introduces an adjective clause referring to the building.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-203",
+    question: "The farmer ___ crops were damaged received assistance.",
+    options: ["Who", "Which", "Whom", "Whose"],
+    correctIndex: 3,
+    explanation: "\"Whose\" indicates possession of the crops.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-204",
+    question: "The officer with ___ I discussed the matter was helpful.",
+    options: ["Who", "Whom", "Which", "Whose"],
+    correctIndex: 1,
+    explanation: "\"Whom\" functions as the object of the preposition \"with\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-205",
+    question: "This is the hospital ___ my sister works.",
+    options: ["Where", "Who", "Whose", "Whom"],
+    correctIndex: 0,
+    explanation: "\"Where\" introduces an adjective clause describing a place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-206",
+    question: "I will never forget the year ___ I joined this school.",
+    options: ["Which", "Who", "When", "Whose"],
+    correctIndex: 2,
+    explanation: "\"When\" introduces an adjective clause referring to time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-207",
+    question: "The reason ___ he resigned remains unclear.",
+    options: ["Whom", "Who", "Whose", "Why"],
+    correctIndex: 3,
+    explanation: "\"Why\" introduces an adjective clause modifying \"reason\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-208",
+    question: "The painting ___ hangs on the wall is beautiful.",
+    options: ["Whom", "Which", "Whose", "Where"],
+    correctIndex: 1,
+    explanation: "\"Which\" refers to the painting and introduces an adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-209",
+    question: "The child ___ mother is a nurse studies here.",
+    options: ["Whose", "Whom", "Which", "Where"],
+    correctIndex: 0,
+    explanation: "\"Whose\" expresses the relationship between the child and the mother.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-210",
+    question: "The man ___ repaired our television lives nearby.",
+    options: ["Which", "Whose", "Who", "Whom"],
+    correctIndex: 2,
+    explanation: "\"Who\" acts as the subject of the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-211",
+    question: "Identify the noun modified by the adjective clause: \"The dog that barked all night belongs to my neighbour.\"",
+    options: ["Night", "Neighbour", "Belongs", "Dog"],
+    correctIndex: 3,
+    explanation: "\"That barked all night\" describes the dog.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-212",
+    question: "Identify the adjective clause: \"The flowers which bloom in spring are colourful.\"",
+    options: ["Which bloom in spring", "The flowers", "Are colourful", "In spring"],
+    correctIndex: 0,
+    explanation: "The adjective clause modifies the noun \"flowers\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-213",
+    question: "Which noun is modified by \"who helped the injured child\" in \"The doctor who helped the injured child received an award\"?",
+    options: ["Child", "Doctor", "Award", "Helped"],
+    correctIndex: 1,
+    explanation: "The adjective clause provides information about the doctor.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-214",
+    question: "Identify the adjective clause: \"The road that leads to the village is narrow.\"",
+    options: ["The road", "Is narrow", "That leads to the village", "To the village"],
+    correctIndex: 2,
+    explanation: "The clause identifies the road being described.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-215",
+    question: "Identify the adjective clause: \"The students who study regularly perform well.\"",
+    options: ["The students", "Perform well", "Study regularly", "Who study regularly"],
+    correctIndex: 3,
+    explanation: "The adjective clause describes the students.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-216",
+    question: "Which noun is modified by the adjective clause in \"The watch that my father gave me is valuable\"?",
+    options: ["Watch", "Father", "Valuable", "Me"],
+    correctIndex: 0,
+    explanation: "\"That my father gave me\" modifies the noun \"watch\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-217",
+    question: "Identify the adjective clause: \"The restaurant where we had dinner was crowded.\"",
+    options: ["The restaurant", "Where we had dinner", "Was crowded", "Had dinner"],
+    correctIndex: 1,
+    explanation: "The adjective clause provides information about the restaurant.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-218",
+    question: "Identify the adjective clause: \"The player whose performance impressed everyone received a trophy.\"",
+    options: ["The player", "Received a trophy", "Whose performance impressed everyone", "Impressed everyone"],
+    correctIndex: 2,
+    explanation: "The clause describes the player through his or her performance.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-219",
+    question: "Which noun is modified by \"which was published last year\" in \"The novel which was published last year became popular\"?",
+    options: ["Year", "Popular", "Published", "Novel"],
+    correctIndex: 3,
+    explanation: "The adjective clause describes the novel.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-220",
+    question: "Identify the adjective clause: \"The teacher whom we respect is retiring.\"",
+    options: ["Whom we respect", "The teacher", "Is retiring", "We respect"],
+    correctIndex: 0,
+    explanation: "The adjective clause identifies the teacher.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-221",
+    question: "Which sentence contains an adjective clause modifying a person?",
+    options: ["The house which stands nearby is old.", "The nurse who cared for me was kind.", "The book that I bought is useful.", "The place where we stayed was peaceful."],
+    correctIndex: 1,
+    explanation: "\"Who cared for me\" modifies the noun \"nurse\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-222",
+    question: "Which sentence contains an adjective clause modifying a thing?",
+    options: ["The man who called is my uncle.", "The girl whose bag was lost is crying.", "The pen which you lent me works well.", "The teacher whom we met was friendly."],
+    correctIndex: 2,
+    explanation: "The adjective clause modifies the noun \"pen\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-223",
+    question: "Which sentence contains an adjective clause referring to a place?",
+    options: ["I know where she lives.", "She went where her mother directed her.", "Where he went remains unknown.", "The town where she lives is peaceful."],
+    correctIndex: 3,
+    explanation: "\"Where she lives\" modifies the noun \"town\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-224",
+    question: "Which sentence contains an adjective clause referring to time?",
+    options: ["I remember the evening when we met.", "I know when we met.", "She smiled when we met.", "When we met, she was happy."],
+    correctIndex: 0,
+    explanation: "The clause modifies the noun \"evening\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-225",
+    question: "Which sentence contains an adjective clause introduced by \"whose\"?",
+    options: ["I wonder whose book this is.", "The boy whose book was lost is upset.", "Whose book is this?", "I know whose book you borrowed."],
+    correctIndex: 1,
+    explanation: "\"Whose book was lost\" modifies the noun \"boy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-226",
+    question: "Which sentence contains an adjective clause introduced by \"that\"?",
+    options: ["I believe that she is honest.", "She said that she was busy.", "The car that he purchased is expensive.", "He knows that I am ready."],
+    correctIndex: 2,
+    explanation: "\"That he purchased\" modifies the noun \"car\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-227",
+    question: "Which sentence contains an adjective clause introduced by \"why\"?",
+    options: ["I know why he left.", "She asked why he left.", "Why he left remains unknown.", "The reason why he left is unclear."],
+    correctIndex: 3,
+    explanation: "The clause modifies the noun \"reason\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-228",
+    question: "Identify the adjective clause: \"The village in which he grew up is beautiful.\"",
+    options: ["In which he grew up", "The village", "Is beautiful", "He grew up"],
+    correctIndex: 0,
+    explanation: "The adjective clause describes the village.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-229",
+    question: "Identify the adjective clause: \"The person from whom I borrowed the book is my friend.\"",
+    options: ["The person", "From whom I borrowed the book", "Is my friend", "The book"],
+    correctIndex: 1,
+    explanation: "The clause modifies the noun \"person\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-230",
+    question: "Identify the adjective clause: \"The chair on which he was sitting suddenly broke.\"",
+    options: ["The chair", "Suddenly broke", "On which he was sitting", "He was sitting"],
+    correctIndex: 2,
+    explanation: "The adjective clause identifies the chair.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-231",
+    question: "Combine the sentences using an adjective clause: \"I met a man. He was a doctor.\"",
+    options: ["I met a man because he was a doctor.", "I met a man when he was a doctor.", "I met a man although he was a doctor.", "I met a man who was a doctor."],
+    correctIndex: 3,
+    explanation: "\"Who was a doctor\" modifies the noun \"man\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-232",
+    question: "Combine the sentences: \"This is the book. I purchased it yesterday.\"",
+    options: ["This is the book that I purchased yesterday.", "This is the book because I purchased it yesterday.", "This is the book when I purchased it yesterday.", "This is the book although I purchased it yesterday."],
+    correctIndex: 0,
+    explanation: "The adjective clause identifies the book.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-233",
+    question: "Combine the sentences: \"The girl is my sister. She is wearing a red dress.\"",
+    options: ["The girl is my sister because she is wearing a red dress.", "The girl who is wearing a red dress is my sister.", "The girl is my sister although she is wearing a red dress.", "The girl is my sister when she wears a red dress."],
+    correctIndex: 1,
+    explanation: "The adjective clause identifies the girl.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-234",
+    question: "Combine the sentences: \"This is the house. I was born here.\"",
+    options: ["This is the house because I was born here.", "This is the house when I was born.", "This is the house where I was born.", "This is the house although I was born here."],
+    correctIndex: 2,
+    explanation: "\"Where I was born\" modifies the noun \"house\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-235",
+    question: "Combine the sentences: \"The boy is crying. His toy is broken.\"",
+    options: ["The boy which toy is broken is crying.", "The boy whom toy is broken is crying.", "The boy where toy is broken is crying.", "The boy whose toy is broken is crying."],
+    correctIndex: 3,
+    explanation: "\"Whose\" introduces an adjective clause expressing possession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-236",
+    question: "Combine the sentences: \"I remember the day. We visited the museum on that day.\"",
+    options: ["I remember the day when we visited the museum.", "I remember the day who we visited the museum.", "I remember the day whose we visited the museum.", "I remember the day whom we visited the museum."],
+    correctIndex: 0,
+    explanation: "\"When\" introduces an adjective clause referring to the day.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-237",
+    question: "Combine the sentences: \"The car belongs to Ravi. It is parked outside.\"",
+    options: ["The car who is parked outside belongs to Ravi.", "The car which is parked outside belongs to Ravi.", "The car whom is parked outside belongs to Ravi.", "The car whose is parked outside belongs to Ravi."],
+    correctIndex: 1,
+    explanation: "\"Which\" introduces an adjective clause referring to the car.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-238",
+    question: "Combine the sentences: \"The teacher is very kind. We met her yesterday.\"",
+    options: ["The teacher which we met yesterday is very kind.", "The teacher whose we met yesterday is very kind.", "The teacher whom we met yesterday is very kind.", "The teacher where we met yesterday is very kind."],
+    correctIndex: 2,
+    explanation: "\"Whom\" refers to the teacher and functions as the object of \"met\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-239",
+    question: "Combine the sentences: \"The school is famous. My father studied there.\"",
+    options: ["The school who my father studied is famous.", "The school whom my father studied is famous.", "The school whose my father studied is famous.", "The school where my father studied is famous."],
+    correctIndex: 3,
+    explanation: "\"Where\" introduces an adjective clause describing the school.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-240",
+    question: "Combine the sentences: \"The woman is a scientist. Her son studies with me.\"",
+    options: ["The woman whose son studies with me is a scientist.", "The woman whom son studies with me is a scientist.", "The woman which son studies with me is a scientist.", "The woman where son studies with me is a scientist."],
+    correctIndex: 0,
+    explanation: "\"Whose\" expresses the relationship between the woman and her son.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-241",
+    question: "What is a defining adjective clause?",
+    options: ["A clause that always expresses reason", "A clause that provides essential information about a noun", "A clause that functions as an independent sentence", "A clause that always requires commas"],
+    correctIndex: 1,
+    explanation: "A defining adjective clause identifies the person or thing being discussed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-242",
+    question: "What is a non-defining adjective clause?",
+    options: ["A clause expressing a condition", "A clause functioning as a subject", "A clause providing additional, non-essential information about a noun", "A clause that always begins with \"that\""],
+    correctIndex: 2,
+    explanation: "A non-defining adjective clause adds information without identifying the noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-243",
+    question: "Which sentence contains a defining adjective clause?",
+    options: ["Patna, which is the capital of Bihar, is a historic city.", "My father, who is a doctor, works nearby.", "Ravi, who lives next door, is my friend.", "Students who work hard usually succeed."],
+    correctIndex: 3,
+    explanation: "The clause identifies the particular group of students being discussed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-244",
+    question: "Which sentence contains a non-defining adjective clause?",
+    options: ["My bicycle, which I bought last year, needs repair.", "The bicycle that was stolen has been recovered.", "The student who answered correctly received a prize.", "The book that you lent me is useful."],
+    correctIndex: 0,
+    explanation: "The clause adds extra information and is separated by commas.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-245",
+    question: "Which punctuation mark normally separates a non-defining adjective clause from the main clause?",
+    options: ["Colon", "Comma", "Apostrophe", "Hyphen"],
+    correctIndex: 1,
+    explanation: "Non-defining adjective clauses are normally separated by commas.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-246",
+    question: "Choose the correctly punctuated sentence containing a non-defining adjective clause.",
+    options: ["Patna which is the capital of Bihar is a historic city.", "Patna which is the capital of Bihar, is a historic city.", "Patna, which is the capital of Bihar, is a historic city.", "Patna, which is the capital of Bihar is a historic city."],
+    correctIndex: 2,
+    explanation: "Commas separate the non-essential information from the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-247",
+    question: "Which relative pronoun is not normally used in a non-defining adjective clause?",
+    options: ["Who", "Which", "Whose", "That"],
+    correctIndex: 3,
+    explanation: "\"That\" is normally used in defining relative clauses, not non-defining clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-248",
+    question: "My brother, ___ lives in Delhi, is an engineer.",
+    options: ["Who", "That", "Which", "Whom"],
+    correctIndex: 0,
+    explanation: "\"Who\" introduces a non-defining adjective clause referring to a person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-249",
+    question: "The Taj Mahal, ___ is located in Agra, attracts many tourists.",
+    options: ["Who", "Which", "That", "Whom"],
+    correctIndex: 1,
+    explanation: "\"Which\" introduces a non-defining adjective clause referring to a monument.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-250",
+    question: "Mr Sharma, ___ daughter is my friend, teaches mathematics.",
+    options: ["Who", "Whom", "Whose", "That"],
+    correctIndex: 2,
+    explanation: "\"Whose\" introduces a non-defining adjective clause expressing possession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-251",
+    question: "In which sentence has the object relative pronoun been correctly omitted?",
+    options: ["The boy lives next door is my friend.", "The car stands outside is mine.", "The teacher teaches English is kind.", "The book I bought yesterday is useful."],
+    correctIndex: 3,
+    explanation: "An object relative pronoun can often be omitted in a defining adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-252",
+    question: "Which sentence requires a relative pronoun in the blank?",
+    options: ["The girl ___ won the race is my sister.", "The book ___ I read was interesting.", "The film ___ we watched was enjoyable.", "The pen ___ you gave me is useful."],
+    correctIndex: 0,
+    explanation: "A relative pronoun functioning as the subject of a clause cannot normally be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-253",
+    question: "Identify the adjective clause: \"The movie we watched yesterday was entertaining.\"",
+    options: ["The movie", "We watched yesterday", "Was entertaining", "Yesterday"],
+    correctIndex: 1,
+    explanation: "The object relative pronoun \"that\" or \"which\" has been omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-254",
+    question: "Which sentence contains an incorrectly omitted subject relative pronoun?",
+    options: ["The book I purchased is useful.", "The song we heard was beautiful.", "The boy won the competition is my brother.", "The dress she bought is expensive."],
+    correctIndex: 2,
+    explanation: "The correct sentence requires \"who\" or \"that\" before \"won\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-255",
+    question: "Choose the correct adjective clause.",
+    options: ["The man which helped me", "The man whom helped me", "The man whose helped me", "The man who helped me"],
+    correctIndex: 3,
+    explanation: "\"Who\" refers to a person and functions as the subject of the clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-256",
+    question: "Which sentence uses an adjective clause correctly?",
+    options: ["The house that we visited was beautiful.", "The house who we visited was beautiful.", "The house whom we visited was beautiful.", "The house whose we visited was beautiful."],
+    correctIndex: 0,
+    explanation: "\"That\" correctly introduces a defining adjective clause referring to a thing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-257",
+    question: "Which sentence contains two adjective clauses?",
+    options: ["He left because he was tired.", "The boy who won the race received a medal that was made of gold.", "I know that she is honest.", "She smiled when she saw me."],
+    correctIndex: 1,
+    explanation: "The clauses modify the nouns \"boy\" and \"medal\" respectively.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-258",
+    question: "Identify the function of \"who lives nearby\" in \"The woman who lives nearby is a doctor.\"",
+    options: ["Object of the main verb", "Adverb of place", "Modifier of the noun \"woman\"", "Subject complement"],
+    correctIndex: 2,
+    explanation: "The adjective clause provides information about the woman.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-259",
+    question: "Which of the following is NOT an adjective clause?",
+    options: ["Who teaches English", "Which stands on the hill", "Whose father is a doctor", "Because he was absent"],
+    correctIndex: 3,
+    explanation: "\"Because he was absent\" is an adverb clause of reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-260",
+    question: "Which statement about adjective clauses is correct?",
+    options: ["They modify nouns or pronouns and may be defining or non-defining.", "They always function as the subject.", "They always express conditions.", "They never contain verbs."],
+    correctIndex: 0,
+    explanation: "Adjective clauses provide essential or additional information about nouns and pronouns.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-261",
+    question: "What is an adverb clause?",
+    options: ["A clause that always functions as a noun", "A subordinate clause that performs an adverbial function", "A clause that always modifies a noun", "An independent clause"],
+    correctIndex: 1,
+    explanation: "An adverb clause can express time, place, reason, condition, purpose, manner or other circumstances.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-262",
+    question: "Identify the adverb clause: \"She smiled when she saw her mother.\"",
+    options: ["She smiled", "Her mother", "When she saw her mother", "She saw"],
+    correctIndex: 2,
+    explanation: "The adverb clause indicates when she smiled.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-263",
+    question: "Which sentence contains an adverb clause?",
+    options: ["I know that he is honest.", "The man who called is my uncle.", "What she said was true.", "He stayed home because he was ill."],
+    correctIndex: 3,
+    explanation: "\"Because he was ill\" is an adverb clause expressing reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-264",
+    question: "Identify the adverb clause of time: \"When the bell rang, the students left the classroom.\"",
+    options: ["When the bell rang", "The students left", "The classroom", "The students"],
+    correctIndex: 0,
+    explanation: "The clause indicates the time of the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-265",
+    question: "Identify the adverb clause: \"I will call you after I reach home.\"",
+    options: ["I will call you", "After I reach home", "Reach home", "I will call"],
+    correctIndex: 1,
+    explanation: "The adverb clause indicates when the speaker will call.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-266",
+    question: "Wash your hands ___ you eat your meal.",
+    options: ["Although", "Unless", "Before", "Whereas"],
+    correctIndex: 2,
+    explanation: "\"Before\" introduces an adverb clause of time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-267",
+    question: "Identify the adverb clause of time: \"She waited until the train arrived.\"",
+    options: ["She waited", "The train", "Waited", "Until the train arrived"],
+    correctIndex: 3,
+    explanation: "The clause indicates the time up to which she waited.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-268",
+    question: "___ the sun rises, the birds begin to sing.",
+    options: ["When", "Unless", "Although", "Whereas"],
+    correctIndex: 0,
+    explanation: "\"When\" introduces an adverb clause indicating time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-269",
+    question: "Identify the adverb clause: \"While I was studying, my brother was playing.\"",
+    options: ["My brother was playing", "While I was studying", "My brother", "Was playing"],
+    correctIndex: 1,
+    explanation: "The clause expresses an action occurring simultaneously with another action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-270",
+    question: "Which sentence contains an adverb clause of time?",
+    options: ["I know when he arrived.", "The day when he arrived was memorable.", "We welcomed him when he arrived.", "When he arrived remains uncertain."],
+    correctIndex: 2,
+    explanation: "\"When he arrived\" modifies the main action by indicating its time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-271",
+    question: "Identify the adverb clause: \"As soon as the rain stopped, we went outside.\"",
+    options: ["We went outside", "The rain", "Went outside", "As soon as the rain stopped"],
+    correctIndex: 3,
+    explanation: "The clause indicates that the main action followed immediately.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-272",
+    question: "He has lived in Patna ___ he completed his education.",
+    options: ["Since", "Unless", "Although", "Whereas"],
+    correctIndex: 0,
+    explanation: "\"Since\" introduces a time clause marking the beginning of a period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-273",
+    question: "Identify the adverb clause of time: \"Whenever she visits us, she brings chocolates.\"",
+    options: ["She brings chocolates", "Whenever she visits us", "Brings chocolates", "She visits"],
+    correctIndex: 1,
+    explanation: "\"Whenever\" introduces a clause expressing repeated occasions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-274",
+    question: "Choose the correct sentence.",
+    options: ["I will call you when I will reach home.", "I will call you when I reaching home.", "I will call you when I reach home.", "I will call you when I reaches home."],
+    correctIndex: 2,
+    explanation: "Future time clauses normally use the simple present tense rather than \"will\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-275",
+    question: "Identify the adverb clause: \"Once the examination ends, we will go on holiday.\"",
+    options: ["We will go on holiday", "The examination", "On holiday", "Once the examination ends"],
+    correctIndex: 3,
+    explanation: "The clause indicates when the holiday will begin.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-276",
+    question: "Identify the adverb clause of place: \"You may sit wherever you like.\"",
+    options: ["Wherever you like", "You may sit", "May sit", "You like"],
+    correctIndex: 0,
+    explanation: "The clause indicates the place where the person may sit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-277",
+    question: "Which sentence contains an adverb clause of place?",
+    options: ["I know where she lives.", "You may go wherever you wish.", "The house where she lives is old.", "Where she lives remains unknown."],
+    correctIndex: 1,
+    explanation: "\"Wherever you wish\" modifies the verb \"go\" by indicating place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-278",
+    question: "Put the books ___ you found them.",
+    options: ["Although", "Because", "Where", "Unless"],
+    correctIndex: 2,
+    explanation: "\"Where\" introduces an adverb clause indicating location.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-279",
+    question: "Identify the adverb clause: \"Wherever he travels, he makes new friends.\"",
+    options: ["He makes new friends", "New friends", "He travels", "Wherever he travels"],
+    correctIndex: 3,
+    explanation: "The clause expresses the places in which the main action occurs.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-280",
+    question: "Which conjunction commonly introduces an adverb clause of place?",
+    options: ["Wherever", "Although", "Because", "Unless"],
+    correctIndex: 0,
+    explanation: "\"Wherever\" introduces a clause referring to any place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-281",
+    question: "Identify the adverb clause of reason: \"He stayed indoors because it was raining.\"",
+    options: ["He stayed indoors", "Because it was raining", "It was", "Stayed indoors"],
+    correctIndex: 1,
+    explanation: "The clause explains why he stayed indoors.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-282",
+    question: "She did not attend school ___ she was unwell.",
+    options: ["Unless", "Although", "Because", "Wherever"],
+    correctIndex: 2,
+    explanation: "\"Because\" introduces the reason for her absence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-283",
+    question: "Identify the adverb clause: \"Since you are tired, you should take some rest.\"",
+    options: ["You should take some rest", "Some rest", "You are", "Since you are tired"],
+    correctIndex: 3,
+    explanation: "The clause explains the reason for the recommendation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-284",
+    question: "___ he was hungry, he ate a sandwich.",
+    options: ["As", "Unless", "Wherever", "Although"],
+    correctIndex: 0,
+    explanation: "\"As\" introduces an adverb clause expressing reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-285",
+    question: "Which sentence contains an adverb clause of reason?",
+    options: ["She left when the bell rang.", "She left because she was tired.", "She left although she was comfortable.", "She will leave if you ask her."],
+    correctIndex: 1,
+    explanation: "The clause explains the reason for leaving.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-286",
+    question: "Identify the adverb clause: \"As the road was blocked, we took another route.\"",
+    options: ["We took another route", "Another route", "As the road was blocked", "The road"],
+    correctIndex: 2,
+    explanation: "The clause explains why another route was taken.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-287",
+    question: "Which of the following introduces an adverb clause of reason?",
+    options: ["Wherever", "Until", "Unless", "Because"],
+    correctIndex: 3,
+    explanation: "\"Because\" introduces a clause stating the cause of an action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-288",
+    question: "Identify the adverb clause: \"Now that the work is complete, we can relax.\"",
+    options: ["Now that the work is complete", "We can relax", "The work", "Can relax"],
+    correctIndex: 0,
+    explanation: "The clause expresses the circumstances that make relaxation possible.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-289",
+    question: "Choose the correct sentence.",
+    options: ["Because of he was ill, he stayed home.", "Because he was ill, he stayed home.", "Because he ill, he stayed home.", "Because of was ill, he stayed home."],
+    correctIndex: 1,
+    explanation: "\"Because\" introduces a clause, while \"because of\" normally introduces a noun phrase.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-290",
+    question: "Identify the adverb clause of reason: \"Seeing that nobody objected, the chairman approved the proposal.\"",
+    options: ["The chairman approved", "The proposal", "Seeing that nobody objected", "Approved the proposal"],
+    correctIndex: 2,
+    explanation: "The clause provides the reason for approving the proposal.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-291",
+    question: "Identify the adverb clause of purpose: \"She studies hard so that she may pass the examination.\"",
+    options: ["She studies hard", "The examination", "She may pass", "So that she may pass the examination"],
+    correctIndex: 3,
+    explanation: "The clause explains the purpose of studying hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-292",
+    question: "He spoke slowly ___ everyone could understand him.",
+    options: ["So that", "Although", "Unless", "Whereas"],
+    correctIndex: 0,
+    explanation: "\"So that\" introduces a clause expressing purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-293",
+    question: "Identify the adverb clause: \"She saved money in order that she might buy a laptop.\"",
+    options: ["She saved money", "In order that she might buy a laptop", "A laptop", "She might buy"],
+    correctIndex: 1,
+    explanation: "The clause expresses the purpose of saving money.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-294",
+    question: "Which sentence contains an adverb clause of purpose?",
+    options: ["He rested because he was tired.", "He rested when he reached home.", "He worked hard so that he could support his family.", "He worked although he was ill."],
+    correctIndex: 2,
+    explanation: "The clause explains the intended purpose of working hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-295",
+    question: "He whispered ___ nobody else would hear him.",
+    options: ["Although", "Whereas", "Unless", "So that"],
+    correctIndex: 3,
+    explanation: "The conjunction introduces the intended purpose of whispering.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-296",
+    question: "Identify the adverb clause of purpose: \"Walk carefully lest you should fall.\"",
+    options: ["Lest you should fall", "Walk carefully", "You should", "Should fall"],
+    correctIndex: 0,
+    explanation: "\"Lest\" introduces a clause expressing the purpose of preventing an undesirable event.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-297",
+    question: "She set an alarm ___ she would not oversleep.",
+    options: ["Although", "So that", "Whereas", "Unless"],
+    correctIndex: 1,
+    explanation: "The clause expresses the purpose of setting the alarm.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-298",
+    question: "Which conjunction commonly introduces an adverb clause of purpose?",
+    options: ["Although", "Whenever", "In order that", "Whereas"],
+    correctIndex: 2,
+    explanation: "\"In order that\" introduces a clause expressing an intended objective.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-299",
+    question: "Identify the adverb clause of purpose: \"The teacher repeated the explanation so that everyone could understand.\"",
+    options: ["The teacher repeated", "The explanation", "Everyone could understand", "So that everyone could understand"],
+    correctIndex: 3,
+    explanation: "The clause states the purpose of repeating the explanation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-300",
+    question: "Which sentence correctly uses an adverb clause of purpose?",
+    options: ["He exercised regularly so that he could improve his fitness.", "He exercised regularly although he could improve his fitness.", "He exercised regularly unless he could improve his fitness.", "He exercised regularly whereas he could improve his fitness."],
+    correctIndex: 0,
+    explanation: "The clause expresses the intended objective of exercising regularly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-301",
+    question: "Which noun is modified by the adjective clause in \"The river which flows through the city is polluted\"?",
+    options: ["River", "City", "Flows", "Polluted"],
+    correctIndex: 0,
+    explanation: "\"Which flows through the city\" modifies the noun \"river\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-302",
+    question: "Identify the adjective clause: \"The woman who sells vegetables is hardworking.\"",
+    options: ["The woman", "Who sells vegetables", "Is hardworking", "Sells vegetables"],
+    correctIndex: 1,
+    explanation: "The clause provides information about the woman.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-303",
+    question: "Identify the antecedent of \"whose\" in \"The student whose notebook is missing looks worried.\"",
+    options: ["Notebook", "Missing", "Student", "Worried"],
+    correctIndex: 2,
+    explanation: "The relative pronoun \"whose\" refers to the student.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-304",
+    question: "Identify the adjective clause: \"The hotel where we stayed was comfortable.\"",
+    options: ["The hotel", "Was comfortable", "We stayed", "Where we stayed"],
+    correctIndex: 3,
+    explanation: "The adjective clause modifies the noun \"hotel\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-305",
+    question: "Which noun is modified by \"when India became independent\" in \"1947 was the year when India became independent\"?",
+    options: ["India", "Year", "Independent", "Became"],
+    correctIndex: 1,
+    explanation: "The adjective clause provides information about the year.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-306",
+    question: "Which sentence contains a defining adjective clause?",
+    options: ["The students who completed the assignment may leave.", "My father, who is a doctor, works here.", "Patna, which is the capital of Bihar, is a historic city.", "Ravi, who is my cousin, lives nearby."],
+    correctIndex: 0,
+    explanation: "The defining clause identifies which students may leave.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-307",
+    question: "Which sentence contains a non-defining adjective clause?",
+    options: ["The book that I purchased is useful.", "The man who called me is my uncle.", "The house where she lives is beautiful.", "My sister, who lives in Delhi, is a teacher."],
+    correctIndex: 3,
+    explanation: "The clause adds extra information and is separated by commas.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-308",
+    question: "A defining adjective clause provides ___ information.",
+    options: ["Unnecessary", "Unrelated", "Essential", "Contradictory"],
+    correctIndex: 2,
+    explanation: "A defining clause identifies the particular person or thing being discussed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-309",
+    question: "A non-defining adjective clause is usually separated by ___.",
+    options: ["Commas", "Apostrophes", "Question marks", "Hyphens"],
+    correctIndex: 0,
+    explanation: "Commas separate additional, non-essential information from the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-310",
+    question: "Which relative pronoun is generally not used in non-defining adjective clauses?",
+    options: ["Who", "That", "Which", "Whose"],
+    correctIndex: 1,
+    explanation: "\"That\" is used in defining relative clauses, not standard non-defining relative clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-311",
+    question: "Choose the correctly punctuated sentence.",
+    options: ["My father who is a doctor, works here.", "My father, who is a doctor works here.", "My father who, is a doctor works here.", "My father, who is a doctor, works here."],
+    correctIndex: 3,
+    explanation: "The non-defining adjective clause is enclosed by commas.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-312",
+    question: "Identify the non-defining adjective clause: \"The Ganga, which is a major river, flows through Bihar.\"",
+    options: ["The Ganga", "Flows through Bihar", "Which is a major river", "A major river"],
+    correctIndex: 2,
+    explanation: "The clause adds supplementary information about the Ganga.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-313",
+    question: "Which sentence uses a defining adjective clause correctly?",
+    options: ["The people who live nearby are friendly.", "The people which live nearby are friendly.", "The people whom lives nearby are friendly.", "The people whose live nearby are friendly."],
+    correctIndex: 0,
+    explanation: "\"Who\" correctly introduces a defining clause referring to people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-314",
+    question: "Choose the correct non-defining adjective clause.",
+    options: ["My uncle, that lives in Mumbai, is visiting us.", "My uncle, which lives in Mumbai, is visiting us.", "My uncle, whom lives in Mumbai, is visiting us.", "My uncle, who lives in Mumbai, is visiting us."],
+    correctIndex: 3,
+    explanation: "\"Who\" is appropriate for a person in a non-defining clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-315",
+    question: "Which sentence correctly uses \"which\" in a non-defining adjective clause?",
+    options: ["My bicycle which, is new needs repair.", "My bicycle, which is new, needs repair.", "My bicycle, that is new, needs repair.", "My bicycle, who is new, needs repair."],
+    correctIndex: 1,
+    explanation: "\"Which\" refers to the bicycle, and commas enclose the additional information.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-316",
+    question: "Combine the sentences using an adjective clause: \"I met a boy. He was very intelligent.\"",
+    options: ["I met a boy because he was intelligent.", "I met a boy when he was intelligent.", "I met a boy who was very intelligent.", "I met a boy although he was intelligent."],
+    correctIndex: 2,
+    explanation: "\"Who was very intelligent\" modifies the noun \"boy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-317",
+    question: "Combine the sentences: \"This is the book. I borrowed it yesterday.\"",
+    options: ["This is the book that I borrowed yesterday.", "This is the book who I borrowed yesterday.", "This is the book whose I borrowed yesterday.", "This is the book where I borrowed yesterday."],
+    correctIndex: 0,
+    explanation: "\"That\" introduces an adjective clause modifying \"book\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-318",
+    question: "Combine the sentences: \"The girl is my friend. Her mother is a teacher.\"",
+    options: ["The girl whom mother is a teacher is my friend.", "The girl which mother is a teacher is my friend.", "The girl who mother is a teacher is my friend.", "The girl whose mother is a teacher is my friend."],
+    correctIndex: 3,
+    explanation: "\"Whose\" expresses possession or relationship.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-319",
+    question: "Combine the sentences: \"This is the park. We play here every evening.\"",
+    options: ["This is the park who we play every evening.", "This is the park where we play every evening.", "This is the park whose we play every evening.", "This is the park whom we play every evening."],
+    correctIndex: 1,
+    explanation: "\"Where\" introduces an adjective clause describing the park.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-320",
+    question: "Combine the sentences: \"I remember the day. We visited Bodh Gaya on that day.\"",
+    options: ["I remember the day who we visited Bodh Gaya.", "I remember the day whose we visited Bodh Gaya.", "I remember the day when we visited Bodh Gaya.", "I remember the day whom we visited Bodh Gaya."],
+    correctIndex: 2,
+    explanation: "\"When\" introduces an adjective clause referring to time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-321",
+    question: "Combine the sentences: \"The man is a famous writer. You met him yesterday.\"",
+    options: ["The man whom you met yesterday is a famous writer.", "The man which you met yesterday is a famous writer.", "The man whose you met yesterday is a famous writer.", "The man where you met yesterday is a famous writer."],
+    correctIndex: 0,
+    explanation: "\"Whom\" functions as the object of \"met\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-322",
+    question: "Combine the sentences: \"The watch is expensive. It belongs to my father.\"",
+    options: ["The watch who belongs to my father is expensive.", "The watch whose belongs to my father is expensive.", "The watch whom belongs to my father is expensive.", "The watch which belongs to my father is expensive."],
+    correctIndex: 3,
+    explanation: "\"Which\" introduces an adjective clause referring to the watch.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-323",
+    question: "Combine the sentences: \"The woman is a nurse. She helped us.\"",
+    options: ["The woman which helped us is a nurse.", "The woman who helped us is a nurse.", "The woman whom helped us is a nurse.", "The woman whose helped us is a nurse."],
+    correctIndex: 1,
+    explanation: "\"Who\" functions as the subject of the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-324",
+    question: "Combine the sentences: \"The boy received a prize. His painting was excellent.\"",
+    options: ["The boy which painting was excellent received a prize.", "The boy whom painting was excellent received a prize.", "The boy whose painting was excellent received a prize.", "The boy where painting was excellent received a prize."],
+    correctIndex: 2,
+    explanation: "\"Whose\" connects the painting to its owner.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-325",
+    question: "Combine the sentences: \"This is the reason. He refused the offer for this reason.\"",
+    options: ["This is the reason why he refused the offer.", "This is the reason who he refused the offer.", "This is the reason whom he refused the offer.", "This is the reason whose he refused the offer."],
+    correctIndex: 0,
+    explanation: "\"Why\" introduces an adjective clause modifying \"reason\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-326",
+    question: "In which sentence can the relative pronoun be omitted?",
+    options: ["The boy who won the race is happy.", "The dog which barked is mine.", "The teacher who teaches us is kind.", "The book that I bought is useful."],
+    correctIndex: 3,
+    explanation: "An object relative pronoun can often be omitted in a defining adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-327",
+    question: "Which sentence correctly omits an object relative pronoun?",
+    options: ["The man helped me is my uncle.", "The dress I bought yesterday is beautiful.", "The dog barked all night belongs to me.", "The boy won the race is my friend."],
+    correctIndex: 1,
+    explanation: "The object relative pronoun \"that\" or \"which\" has been correctly omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-328",
+    question: "Which relative pronoun cannot be omitted in \"The woman who teaches us is kind\"?",
+    options: ["Us", "The", "Who", "Is"],
+    correctIndex: 2,
+    explanation: "A subject relative pronoun cannot normally be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-329",
+    question: "Identify the adjective clause in \"The food we ordered was delicious.\"",
+    options: ["We ordered", "The food", "Was delicious", "Delicious"],
+    correctIndex: 0,
+    explanation: "The object relative pronoun is omitted, but the clause still modifies \"food\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-330",
+    question: "Which sentence contains an adjective clause without an explicit relative pronoun?",
+    options: ["She knows what I want.", "He left because he was tired.", "The boy who came is my cousin.", "The movie we watched was interesting."],
+    correctIndex: 3,
+    explanation: "\"We watched\" is an adjective clause with an omitted object relative pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-331",
+    question: "Choose the correct sentence.",
+    options: ["The man which lives here is a doctor.", "The man who lives here is a doctor.", "The man whom lives here is a doctor.", "The man whose lives here is a doctor."],
+    correctIndex: 1,
+    explanation: "\"Who\" is the correct subject relative pronoun for a person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-332",
+    question: "Choose the correct adjective clause.",
+    options: ["The house who stands there is ours.", "The house whom stands there is ours.", "The house which stands there is ours.", "The house whose stands there is ours."],
+    correctIndex: 2,
+    explanation: "\"Which\" correctly refers to a thing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-333",
+    question: "Identify the incorrect sentence.",
+    options: ["The girl which won the prize is my sister.", "The boy who came is my friend.", "The book that I read was interesting.", "The house where he lives is old."],
+    correctIndex: 0,
+    explanation: "\"Who\" or \"that\" should be used instead of \"which\" for the girl.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-334",
+    question: "Choose the correct sentence.",
+    options: ["The student whom bag was lost complained.", "The student which bag was lost complained.", "The student who bag was lost complained.", "The student whose bag was lost complained."],
+    correctIndex: 3,
+    explanation: "\"Whose\" is the correct possessive relative pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-335",
+    question: "Choose the correct adjective clause.",
+    options: ["The school whom I studied is famous.", "The school where I studied is famous.", "The school whose I studied is famous.", "The school who I studied is famous."],
+    correctIndex: 1,
+    explanation: "\"Where\" introduces a relative clause referring to a place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-336",
+    question: "Which sentence contains an adjective clause rather than a noun clause?",
+    options: ["I know what he wants.", "She believes that he is honest.", "The pen that you gave me is lost.", "What she said was correct."],
+    correctIndex: 2,
+    explanation: "\"That you gave me\" modifies the noun \"pen\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-337",
+    question: "Which sentence contains an adjective clause rather than an adverb clause?",
+    options: ["The village where I grew up is peaceful.", "Sit wherever you like.", "He left when the bell rang.", "She stayed because it was raining."],
+    correctIndex: 0,
+    explanation: "\"Where I grew up\" modifies the noun \"village\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-338",
+    question: "Identify the function of \"who won the scholarship\" in \"The student who won the scholarship is intelligent.\"",
+    options: ["Subject of the main clause", "Adverb of reason", "Object of the main verb", "Modifier of the noun \"student\""],
+    correctIndex: 3,
+    explanation: "The adjective clause describes the student.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-339",
+    question: "Which sentence contains two adjective clauses?",
+    options: ["She knows that he came when it rained.", "The boy who won the race received a medal that was made of gold.", "He came because I called him.", "What she said surprised everyone."],
+    correctIndex: 1,
+    explanation: "The two adjective clauses modify \"boy\" and \"medal\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-340",
+    question: "Identify the adjective clause: \"Anyone who breaks the rules will be punished.\"",
+    options: ["Anyone", "Will be punished", "Who breaks the rules", "The rules"],
+    correctIndex: 2,
+    explanation: "The adjective clause modifies the pronoun \"anyone\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-341",
+    question: "Which adjective clause expresses possession?",
+    options: ["Whose father works abroad", "Who works abroad", "Which was purchased yesterday", "Where we stayed"],
+    correctIndex: 0,
+    explanation: "\"Whose\" indicates a possessive relationship.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-342",
+    question: "Which relative adverb introduces an adjective clause of time?",
+    options: ["Where", "Why", "Who", "When"],
+    correctIndex: 3,
+    explanation: "\"When\" introduces relative clauses modifying nouns referring to time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-343",
+    question: "Which relative adverb introduces an adjective clause referring to place?",
+    options: ["Why", "Where", "When", "Whom"],
+    correctIndex: 1,
+    explanation: "\"Where\" introduces adjective clauses describing places.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-344",
+    question: "Which statement about adjective clauses is incorrect?",
+    options: ["They modify nouns or pronouns.", "They may begin with relative pronouns.", "They always function as the subject of the main clause.", "They may provide essential or additional information."],
+    correctIndex: 2,
+    explanation: "Adjective clauses function as modifiers rather than as the subject itself.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-345",
+    question: "What is the primary function of an adjective clause?",
+    options: ["To describe or identify a noun or pronoun", "To express the main action independently", "To join two independent clauses", "To function only as an object"],
+    correctIndex: 0,
+    explanation: "Adjective clauses perform a modifying function similar to adjectives.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-346",
+    question: "What is an adverb clause?",
+    options: ["A clause that always functions as a noun", "A clause that modifies only a noun", "An independent clause", "A subordinate clause that performs an adverbial function"],
+    correctIndex: 3,
+    explanation: "An adverb clause expresses circumstances such as time, reason, condition or manner.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-347",
+    question: "Identify the adverb clause: \"She smiled when she saw her friend.\"",
+    options: ["She smiled", "When she saw her friend", "Her friend", "She saw"],
+    correctIndex: 1,
+    explanation: "The clause indicates when she smiled.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-348",
+    question: "Identify the adverb clause: \"He stayed at home because he was ill.\"",
+    options: ["He stayed at home", "At home", "Because he was ill", "He stayed"],
+    correctIndex: 2,
+    explanation: "The clause explains the reason for staying at home.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-349",
+    question: "Identify the adverb clause: \"If you study regularly, you will pass.\"",
+    options: ["If you study regularly", "You will pass", "Study regularly", "You will"],
+    correctIndex: 0,
+    explanation: "The clause expresses a condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-350",
+    question: "Identify the adverb clause: \"Although he was tired, he continued working.\"",
+    options: ["He continued working", "Continued working", "He was tired", "Although he was tired"],
+    correctIndex: 3,
+    explanation: "The clause expresses concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-351",
+    question: "Identify the adverb clause: \"She spoke slowly so that everyone could understand.\"",
+    options: ["She spoke slowly", "So that everyone could understand", "Everyone", "Could understand"],
+    correctIndex: 1,
+    explanation: "The clause expresses the purpose of speaking slowly.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-352",
+    question: "Identify the adverb clause: \"You may sit wherever you like.\"",
+    options: ["You may sit", "May sit", "Wherever you like", "You may"],
+    correctIndex: 2,
+    explanation: "The clause indicates the place where the person may sit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-353",
+    question: "Identify the adverb clause: \"He behaved as if he were the owner.\"",
+    options: ["As if he were the owner", "He behaved", "The owner", "He were"],
+    correctIndex: 0,
+    explanation: "The clause describes the manner of his behaviour.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-354",
+    question: "Identify the adverb clause: \"She was so weak that she could not stand.\"",
+    options: ["She was so weak", "She was", "Could not stand", "That she could not stand"],
+    correctIndex: 3,
+    explanation: "The clause expresses the result of her weakness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-355",
+    question: "Identify the adverb clause: \"He runs faster than I do.\"",
+    options: ["He runs", "Than I do", "Faster", "I do"],
+    correctIndex: 1,
+    explanation: "The clause expresses comparison.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-356",
+    question: "Which sentence contains an adverb clause of time?",
+    options: ["I know that he is honest.", "The boy who came is my brother.", "We went outside after the rain stopped.", "What she said was true."],
+    correctIndex: 2,
+    explanation: "\"After the rain stopped\" indicates when the action occurred.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-357",
+    question: "I will call you ___ I reach home.",
+    options: ["When", "Whose", "Whom", "Which"],
+    correctIndex: 0,
+    explanation: "\"When\" introduces an adverb clause of time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-358",
+    question: "Wait here ___ the teacher arrives.",
+    options: ["Although", "Whose", "Whereas", "Until"],
+    correctIndex: 3,
+    explanation: "\"Until\" indicates the ending point of the waiting period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-359",
+    question: "Wash your hands ___ you eat your food.",
+    options: ["Whom", "Before", "Whose", "Which"],
+    correctIndex: 1,
+    explanation: "\"Before\" introduces a clause indicating the sequence of actions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-360",
+    question: "The children went outside ___ the rain had stopped.",
+    options: ["Whose", "Whereas", "After", "Whom"],
+    correctIndex: 2,
+    explanation: "\"After\" introduces a clause expressing time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-361",
+    question: "___ my mother was cooking, I was doing my homework.",
+    options: ["While", "Whom", "Which", "Whose"],
+    correctIndex: 0,
+    explanation: "\"While\" introduces an adverb clause expressing simultaneous actions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-362",
+    question: "___ the bell rang, the students rushed outside.",
+    options: ["Whose", "Whom", "Which", "As soon as"],
+    correctIndex: 3,
+    explanation: "\"As soon as\" indicates that one action immediately followed another.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-363",
+    question: "He has lived here ___ he was a child.",
+    options: ["Unless", "Since", "Whereas", "Although"],
+    correctIndex: 1,
+    explanation: "\"Since\" introduces a clause indicating the starting point of a period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-364",
+    question: "___ I visit my grandmother, she prepares sweets for me.",
+    options: ["Whom", "Which", "Whenever", "Whose"],
+    correctIndex: 2,
+    explanation: "\"Whenever\" introduces a time clause describing a repeated action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-365",
+    question: "Identify the adverb clause of time: \"Once the examination ends, we will go on holiday.\"",
+    options: ["Once the examination ends", "We will go on holiday", "The examination", "On holiday"],
+    correctIndex: 0,
+    explanation: "The clause indicates when the holiday will begin.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-366",
+    question: "Which sentence contains an adverb clause of reason?",
+    options: ["She came when I called her.", "If it rains, we will stay home.", "Although he was tired, he worked.", "He missed school because he was ill."],
+    correctIndex: 3,
+    explanation: "\"Because he was ill\" explains the reason for missing school.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-367",
+    question: "She stayed indoors ___ it was raining heavily.",
+    options: ["Whom", "Because", "Whose", "Which"],
+    correctIndex: 1,
+    explanation: "\"Because\" introduces an adverb clause of reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-368",
+    question: "___ he was hungry, he ate some bread.",
+    options: ["Whose", "Which", "Since", "Whom"],
+    correctIndex: 2,
+    explanation: "\"Since\" introduces the reason for eating.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-369",
+    question: "___ the weather was pleasant, we decided to go for a walk.",
+    options: ["As", "Whom", "Whose", "Which"],
+    correctIndex: 0,
+    explanation: "\"As\" introduces a clause explaining the reason for the decision.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-370",
+    question: "Identify the reason clause: \"The match was cancelled because the ground was wet.\"",
+    options: ["The match", "Was cancelled", "The ground", "Because the ground was wet"],
+    correctIndex: 3,
+    explanation: "The clause explains why the match was cancelled.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-371",
+    question: "Which question is answered by an adverb clause of reason?",
+    options: ["Where?", "Why?", "When?", "How many?"],
+    correctIndex: 1,
+    explanation: "An adverb clause of reason explains why something happens.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-372",
+    question: "Which sentence contains an adverb clause of reason introduced by \"since\"?",
+    options: ["I have lived here since I was born.", "She has been studying since the sun rose.", "Since you are unwell, you should rest.", "He has worked here since he graduated."],
+    correctIndex: 2,
+    explanation: "\"Since\" expresses the reason for the recommendation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-373",
+    question: "Choose the correct sentence containing an adverb clause of reason.",
+    options: ["She was absent because she had a fever.", "She was absent because of a fever.", "She was absent due to illness.", "She was absent owing to illness."],
+    correctIndex: 0,
+    explanation: "The clause contains a subject and a finite verb, unlike the phrases in the other options.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-374",
+    question: "Which of the following is an adverb clause of reason?",
+    options: ["In the morning", "Because of heavy rain", "Due to illness", "Because the roads were flooded"],
+    correctIndex: 3,
+    explanation: "It contains a subject and finite verb and explains a reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-375",
+    question: "Identify the adverb clause in \"As nobody answered the door, I returned home.\"",
+    options: ["I returned home", "As nobody answered the door", "Nobody", "The door"],
+    correctIndex: 1,
+    explanation: "The clause explains why the speaker returned home.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-376",
+    question: "Which sentence contains an adverb clause of purpose?",
+    options: ["He left because he was tired.", "He came when I called him.", "He studied hard so that he might pass.", "He failed although he worked hard."],
+    correctIndex: 2,
+    explanation: "The subordinate clause expresses the purpose of studying hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-377",
+    question: "She saved money ___ she could buy a bicycle.",
+    options: ["So that", "Whom", "Whose", "Which"],
+    correctIndex: 0,
+    explanation: "\"So that\" introduces an adverb clause of purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-378",
+    question: "He spoke clearly ___ everyone might understand him.",
+    options: ["Although", "Whereas", "Unless", "In order that"],
+    correctIndex: 3,
+    explanation: "\"In order that\" introduces a clause expressing purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-379",
+    question: "Identify the purpose clause: \"The teacher repeated the explanation so that the students could understand.\"",
+    options: ["The teacher repeated the explanation", "So that the students could understand", "The explanation", "The students"],
+    correctIndex: 1,
+    explanation: "The clause explains the purpose of repeating the explanation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-380",
+    question: "Which sentence contains an adverb clause rather than an infinitive phrase of purpose?",
+    options: ["He went to the market to buy vegetables.", "She studied hard to pass the examination.", "He spoke loudly so that everyone could hear him.", "They came here to meet us."],
+    correctIndex: 2,
+    explanation: "The purpose clause contains a subject and a finite verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-381",
+    question: "She set an alarm ___ she might wake up early.",
+    options: ["So that", "Whose", "Whereas", "Although"],
+    correctIndex: 0,
+    explanation: "The clause expresses the intended purpose of setting the alarm.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-382",
+    question: "Which question does an adverb clause of purpose answer?",
+    options: ["When did the action happen?", "Where did the action happen?", "Who performed the action?", "For what purpose was the action performed?"],
+    correctIndex: 3,
+    explanation: "A purpose clause expresses the intended aim of an action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-383",
+    question: "Identify the adverb clause of purpose: \"He worked overtime in order that he could support his family.\"",
+    options: ["He worked overtime", "In order that he could support his family", "His family", "Worked overtime"],
+    correctIndex: 1,
+    explanation: "The clause expresses the purpose of working overtime.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-384",
+    question: "Which conjunction commonly introduces an adverb clause of purpose?",
+    options: ["Although", "Whereas", "So that", "Unless"],
+    correctIndex: 2,
+    explanation: "\"So that\" commonly introduces a clause describing an intended result or purpose.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-385",
+    question: "Choose the sentence containing an adverb clause of purpose.",
+    options: ["She closed the window so that the room would remain warm.", "She closed the window because it was cold.", "She closed the window when it started raining.", "She closed the window although the room was hot."],
+    correctIndex: 0,
+    explanation: "The subordinate clause explains the intended purpose of closing the window.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-386",
+    question: "Identify the adverb clause of result: \"He was so tired that he fell asleep immediately.\"",
+    options: ["He was so tired", "That he fell asleep immediately", "He was", "Fell asleep"],
+    correctIndex: 1,
+    explanation: "The clause expresses the result of his tiredness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-387",
+    question: "It was such a beautiful painting ___ everyone admired it.",
+    options: ["Although", "Unless", "Whereas", "That"],
+    correctIndex: 3,
+    explanation: "The construction \"such ... that\" introduces a clause of result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-388",
+    question: "Which sentence contains an adverb clause of result?",
+    options: ["She was so happy that she began to dance.", "She danced because she was happy.", "She danced when the music started.", "She danced although she was tired."],
+    correctIndex: 0,
+    explanation: "The clause describes the result of her happiness.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-389",
+    question: "The box was so heavy ___ nobody could lift it.",
+    options: ["Unless", "Although", "That", "Whereas"],
+    correctIndex: 2,
+    explanation: "The construction \"so ... that\" expresses a result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-390",
+    question: "Identify the result clause: \"It was such a difficult question that nobody could answer it.\"",
+    options: ["It was such a difficult question", "That nobody could answer it", "A difficult question", "Nobody"],
+    correctIndex: 1,
+    explanation: "The clause expresses the consequence of the question's difficulty.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-391",
+    question: "Which construction commonly introduces an adverb clause of result?",
+    options: ["So ... that", "Even though", "As long as", "As if"],
+    correctIndex: 0,
+    explanation: "\"So ... that\" connects a degree or intensity with its consequence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-392",
+    question: "The weather was so cold that the lake froze. What does the subordinate clause express?",
+    options: ["Time", "Purpose", "Condition", "Result"],
+    correctIndex: 3,
+    explanation: "The freezing of the lake was the result of the cold weather.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-393",
+    question: "Identify the adverb clause of concession: \"Although she was ill, she attended the examination.\"",
+    options: ["She attended the examination", "The examination", "Although she was ill", "She was"],
+    correctIndex: 2,
+    explanation: "The clause introduces a circumstance that contrasts with the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-394",
+    question: "___ he was inexperienced, he performed the task successfully.",
+    options: ["Because", "Although", "Until", "Wherever"],
+    correctIndex: 1,
+    explanation: "\"Although\" introduces an adverb clause of concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-395",
+    question: "Which sentence contains an adverb clause of concession?",
+    options: ["Even though it was raining, they continued playing.", "They played because the weather was pleasant.", "They played when the teacher arrived.", "They played wherever they found space."],
+    correctIndex: 0,
+    explanation: "The subordinate clause expresses a contrast with the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-396",
+    question: "Identify the concessive clause: \"Though he is wealthy, he lives simply.\"",
+    options: ["He lives simply", "He lives", "Simply", "Though he is wealthy"],
+    correctIndex: 3,
+    explanation: "The clause expresses a contrast between wealth and a simple lifestyle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-397",
+    question: "___ difficult the task may be, we will complete it.",
+    options: ["Because", "Unless", "However", "Until"],
+    correctIndex: 2,
+    explanation: "\"However difficult\" introduces a concessive clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-398",
+    question: "Which conjunction introduces an adverb clause of concession?",
+    options: ["Even though", "So that", "As soon as", "Provided that"],
+    correctIndex: 0,
+    explanation: "\"Even though\" introduces a circumstance that contrasts with the main statement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-399",
+    question: "Choose the correct sentence.",
+    options: ["Although he was tired, but he continued working.", "Although he was tired, he continued working.", "Although he tired, he continued working.", "Although was tired, he continued working."],
+    correctIndex: 1,
+    explanation: "In standard English, \"although\" does not require a coordinating \"but\" in the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-400",
+    question: "Identify the adverb clause of manner: \"Do as your teacher instructs you.\"",
+    options: ["Do", "Your teacher", "Instructs you", "As your teacher instructs you"],
+    correctIndex: 3,
+    explanation: "The clause explains how the action should be performed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-401",
+    question: "He talks ___ he knows everything.",
+    options: ["Because of", "Despite", "As if", "In spite of"],
+    correctIndex: 2,
+    explanation: "\"As if\" introduces an adverb clause of manner.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-402",
+    question: "Which sentence contains an adverb clause of manner?",
+    options: ["She arranged the flowers as her mother had shown her.", "She arranged the flowers because she liked them.", "She arranged the flowers when she arrived.", "She arranged the flowers although she was tired."],
+    correctIndex: 0,
+    explanation: "The clause describes the manner in which the flowers were arranged.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-403",
+    question: "Identify the manner clause: \"He looked at me as though he had seen a ghost.\"",
+    options: ["He looked at me", "He looked", "A ghost", "As though he had seen a ghost"],
+    correctIndex: 3,
+    explanation: "The clause describes the manner of his expression.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-404",
+    question: "Complete the sentence with a conjunction of manner: \"You should complete the work ___ I have instructed you.\"",
+    options: ["Because", "As", "Although", "Unless"],
+    correctIndex: 1,
+    explanation: "\"As\" indicates the manner in which the work should be completed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-405",
+    question: "Which question does an adverb clause of manner usually answer?",
+    options: ["When?", "Where?", "How?", "Why?"],
+    correctIndex: 2,
+    explanation: "An adverb clause of manner explains how an action is performed.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-406",
+    question: "Identify the adverb clause of comparison: \"Ravi is taller than Mohan is.\"",
+    options: ["Than Mohan is", "Ravi is taller", "Mohan", "Ravi"],
+    correctIndex: 0,
+    explanation: "The clause compares the heights of Ravi and Mohan.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-407",
+    question: "She sings better ___ I do.",
+    options: ["Although", "Because", "Unless", "Than"],
+    correctIndex: 3,
+    explanation: "\"Than\" introduces a comparative clause after a comparative adjective or adverb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-408",
+    question: "Which sentence contains an adverb clause of comparison?",
+    options: ["He runs when the whistle blows.", "He runs faster than his brother does.", "He runs because he enjoys exercise.", "He runs wherever he finds space."],
+    correctIndex: 1,
+    explanation: "The clause compares the running speeds of two people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-409",
+    question: "She is as intelligent ___ her sister is.",
+    options: ["Than", "Because", "As", "Unless"],
+    correctIndex: 2,
+    explanation: "The construction \"as ... as\" expresses comparison of equality.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-410",
+    question: "Identify the comparative clause: \"The examination was easier than we had expected.\"",
+    options: ["Than we had expected", "The examination", "Was easier", "We had"],
+    correctIndex: 0,
+    explanation: "The clause compares the actual difficulty with the expected difficulty.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-411",
+    question: "He does not work as efficiently ___ his colleague does.",
+    options: ["Than", "Although", "Because", "As"],
+    correctIndex: 3,
+    explanation: "The second \"as\" introduces a clause of comparison.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-412",
+    question: "Identify the adverb clause of condition: \"If you practise regularly, you will improve.\"",
+    options: ["You will improve", "If you practise regularly", "Practise regularly", "You will"],
+    correctIndex: 1,
+    explanation: "The clause states the condition necessary for improvement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-413",
+    question: "You cannot succeed ___ you make an effort.",
+    options: ["Because", "Whereas", "Unless", "Although"],
+    correctIndex: 2,
+    explanation: "\"Unless\" means \"if not\" and introduces a negative condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-414",
+    question: "Which sentence contains an adverb clause of condition?",
+    options: ["You may borrow my bicycle provided that you return it safely.", "You may borrow my bicycle because I trust you.", "You may borrow my bicycle when I return.", "You may borrow my bicycle although it is old."],
+    correctIndex: 0,
+    explanation: "The clause establishes a condition for borrowing the bicycle.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-415",
+    question: "Identify the conditional adverb clause: \"As long as you remain honest, I will trust you.\"",
+    options: ["I will trust you", "You remain", "I will", "As long as you remain honest"],
+    correctIndex: 3,
+    explanation: "\"As long as\" introduces a condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-416",
+    question: "Which sentence contains an adverb clause of contrast?",
+    options: ["Ravi studied because he wanted good marks.", "Ravi enjoys mathematics, whereas Mohan prefers history.", "Ravi studied when he reached home.", "Ravi studied so that he could pass."],
+    correctIndex: 1,
+    explanation: "\"Whereas\" introduces a clause contrasting two preferences.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-417",
+    question: "Identify the contrast clause: \"While my brother enjoys cricket, I prefer football.\"",
+    options: ["I prefer football", "My brother", "While my brother enjoys cricket", "I prefer"],
+    correctIndex: 2,
+    explanation: "\"While\" introduces a contrast between the preferences of two people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-418",
+    question: "Which sentence contains an adverb clause of place?",
+    options: ["Wherever you find shade, you may rest.", "I know where he lives.", "The village where he lives is beautiful.", "Where he went remains unknown."],
+    correctIndex: 0,
+    explanation: "The clause indicates where the person may rest.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-419",
+    question: "Identify the type of adverb clause in \"He waited until the shop opened.\"",
+    options: ["Reason", "Purpose", "Comparison", "Time"],
+    correctIndex: 3,
+    explanation: "The clause specifies the ending point of the waiting period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-420",
+    question: "Identify the type of adverb clause in \"She worked hard so that she could win the scholarship.\"",
+    options: ["Result", "Purpose", "Place", "Concession"],
+    correctIndex: 1,
+    explanation: "The clause expresses the intended objective of working hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-421",
+    question: "Identify the type of adverb clause in \"He was so excited that he could not sleep.\"",
+    options: ["Condition", "Reason", "Result", "Manner"],
+    correctIndex: 2,
+    explanation: "The inability to sleep was the result of his excitement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-422",
+    question: "Identify the type of adverb clause in \"Although the road was rough, we continued our journey.\"",
+    options: ["Concession", "Time", "Purpose", "Place"],
+    correctIndex: 0,
+    explanation: "The clause introduces a difficulty that did not prevent the journey.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-423",
+    question: "Identify the type of adverb clause in \"She behaves as if she were a queen.\"",
+    options: ["Time", "Reason", "Condition", "Manner"],
+    correctIndex: 3,
+    explanation: "The clause describes how she behaves.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-424",
+    question: "Identify the type of adverb clause in \"He is stronger than I am.\"",
+    options: ["Purpose", "Comparison", "Concession", "Result"],
+    correctIndex: 1,
+    explanation: "The clause compares the strength of two people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-425",
+    question: "Which statement about adverb clauses is correct?",
+    options: ["They always function as nouns.", "They only modify nouns.", "They can express time, reason, purpose, condition, manner and other circumstances.", "They always stand independently."],
+    correctIndex: 2,
+    explanation: "Adverb clauses perform different adverbial functions within sentences.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-426",
+    question: "What is a relative clause?",
+    options: ["A clause that always expresses reason", "A clause that always functions independently", "A clause without a grammatical function", "A clause that commonly provides information about a noun or pronoun"],
+    correctIndex: 3,
+    explanation: "Relative clauses commonly modify an antecedent and begin with a relative word.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-427",
+    question: "Which of the following is a relative pronoun?",
+    options: ["Who", "Because", "Although", "Unless"],
+    correctIndex: 0,
+    explanation: "\"Who\" introduces relative clauses referring to people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-428",
+    question: "What is an antecedent in a relative clause?",
+    options: ["The main verb", "A subordinating conjunction", "The noun or pronoun to which the relative word refers", "The final punctuation mark"],
+    correctIndex: 2,
+    explanation: "An antecedent is the word or expression identified or described by the relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-429",
+    question: "Identify the relative clause: \"The scientist who invented this device received an award.\"",
+    options: ["The scientist", "Who invented this device", "Received an award", "This device"],
+    correctIndex: 1,
+    explanation: "The relative clause modifies the noun \"scientist\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-430",
+    question: "Identify the antecedent of \"which\" in \"The bridge which crosses the river is old.\"",
+    options: ["Bridge", "River", "Crosses", "Old"],
+    correctIndex: 0,
+    explanation: "\"Which\" refers to the bridge.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-431",
+    question: "The author ___ wrote this novel is famous.",
+    options: ["Which", "Whose", "Whom", "Who"],
+    correctIndex: 3,
+    explanation: "\"Who\" refers to a person and functions as the subject of the relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-432",
+    question: "The computer ___ stopped working has been repaired.",
+    options: ["Whom", "Which", "Who", "Where"],
+    correctIndex: 1,
+    explanation: "\"Which\" introduces a relative clause referring to a thing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-433",
+    question: "The musician ___ songs are popular will perform tonight.",
+    options: ["Whom", "Who", "Whose", "Which"],
+    correctIndex: 2,
+    explanation: "\"Whose\" expresses the relationship between the musician and the songs.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-434",
+    question: "The gentleman to ___ you sent the invitation has arrived.",
+    options: ["Whom", "Which", "Whose", "That"],
+    correctIndex: 0,
+    explanation: "\"Whom\" functions as the object of the preposition \"to\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-435",
+    question: "The museum ___ we saw the ancient sculptures is nearby.",
+    options: ["Whom", "Whose", "Who", "Where"],
+    correctIndex: 3,
+    explanation: "\"Where\" introduces a relative clause referring to a place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-436",
+    question: "Sunday is the day ___ we usually visit our grandparents.",
+    options: ["Whom", "When", "Whose", "Who"],
+    correctIndex: 1,
+    explanation: "\"When\" introduces a relative clause modifying a noun referring to time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-437",
+    question: "I understand the reason ___ she refused the invitation.",
+    options: ["Whose", "Whom", "Why", "Who"],
+    correctIndex: 2,
+    explanation: "\"Why\" introduces a relative clause modifying the noun \"reason\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-438",
+    question: "Which relative pronoun expresses possession?",
+    options: ["Whose", "Whom", "Which", "Who"],
+    correctIndex: 0,
+    explanation: "\"Whose\" indicates possession or association.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-439",
+    question: "Which relative pronoun can refer to both people and things in defining relative clauses?",
+    options: ["Whom", "Who", "Where", "That"],
+    correctIndex: 3,
+    explanation: "\"That\" can introduce defining relative clauses referring to people or things.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-440",
+    question: "Identify the relative pronoun functioning as the subject: \"The boy who found the wallet returned it.\"",
+    options: ["Wallet", "Who", "It", "Boy"],
+    correctIndex: 1,
+    explanation: "\"Who\" is the subject of the verb \"found\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-441",
+    question: "Identify the relative pronoun functioning as the object: \"The woman whom we invited arrived early.\"",
+    options: ["Woman", "We", "Whom", "Early"],
+    correctIndex: 2,
+    explanation: "\"Whom\" functions as the object of the verb \"invited\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-442",
+    question: "Which sentence uses a relative pronoun as the subject of its clause?",
+    options: ["The dog that chased the cat belongs to me.", "The book that I borrowed is useful.", "The person whom I met was friendly.", "The song which she sang was beautiful."],
+    correctIndex: 0,
+    explanation: "\"That\" is the subject of the verb \"chased\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-443",
+    question: "Which sentence uses a relative pronoun as the object of its clause?",
+    options: ["The man who called is my uncle.", "The bird which sings is beautiful.", "The car that stands outside is mine.", "The photograph that she took is beautiful."],
+    correctIndex: 3,
+    explanation: "\"That\" functions as the object of the verb \"took\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-444",
+    question: "The company for ___ he works is expanding.",
+    options: ["Who", "Which", "Whose", "That"],
+    correctIndex: 1,
+    explanation: "\"Which\" follows the preposition \"for\" and refers to the company.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-445",
+    question: "The friend with ___ I travelled lives in Patna.",
+    options: ["Which", "That", "Whom", "Whose"],
+    correctIndex: 2,
+    explanation: "\"Whom\" is the formal object relative pronoun following a preposition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-446",
+    question: "Which sentence correctly uses a preposition before a relative pronoun?",
+    options: ["The room in which we stayed was spacious.", "The room in that we stayed was spacious.", "The room in who we stayed was spacious.", "The room in whose we stayed was spacious."],
+    correctIndex: 0,
+    explanation: "\"Which\" can follow a preposition when referring to a thing or place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-447",
+    question: "Choose the correct sentence.",
+    options: ["The person to which I spoke was polite.", "The person to that I spoke was polite.", "The person to whose I spoke was polite.", "The person to whom I spoke was polite."],
+    correctIndex: 3,
+    explanation: "\"Whom\" correctly follows the preposition \"to\" when referring to a person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-448",
+    question: "Which sentence contains a defining relative clause?",
+    options: ["My mother, who is a teacher, works nearby.", "The workers who arrived early received instructions.", "Delhi, which is India's capital, is a large city.", "Ravi, who is my cousin, lives here."],
+    correctIndex: 1,
+    explanation: "The relative clause identifies which workers received instructions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-449",
+    question: "Which sentence contains a non-defining relative clause?",
+    options: ["The pen that I bought is blue.", "The man who repaired the car is experienced.", "My grandfather, who is eighty years old, walks daily.", "The students who passed received certificates."],
+    correctIndex: 2,
+    explanation: "The relative clause adds supplementary information about the grandfather.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-450",
+    question: "Which relative clause is restrictive?",
+    options: ["Who submitted their forms, in \"Students who submitted their forms may enter.\"", "Who lives nearby, in \"Ravi, who lives nearby, is my cousin.\"", "Which is new, in \"My laptop, which is new, works well.\"", "Who is a doctor, in \"My father, who is a doctor, works here.\""],
+    correctIndex: 0,
+    explanation: "The restrictive clause identifies a particular group of students.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-451",
+    question: "Which relative clause is non-restrictive?",
+    options: ["That I purchased, in \"The shirt that I purchased is blue.\"", "Who won, in \"The player who won received a trophy.\"", "Which was missing, in \"The file which was missing has been found.\"", "Which is very old, in \"This temple, which is very old, attracts visitors.\""],
+    correctIndex: 3,
+    explanation: "The clause provides additional information about an already identified temple.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-452",
+    question: "My aunt, ___ lives in Kolkata, is visiting us tomorrow.",
+    options: ["That", "Who", "Which", "Whom"],
+    correctIndex: 1,
+    explanation: "\"Who\" introduces a non-defining relative clause referring to a person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-453",
+    question: "The Red Fort, ___ is situated in Delhi, is a historic monument.",
+    options: ["That", "Whom", "Which", "Who"],
+    correctIndex: 2,
+    explanation: "\"Which\" introduces a non-defining relative clause referring to the monument.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-454",
+    question: "Choose the correctly punctuated sentence.",
+    options: ["My bicycle, which is five years old, still works well.", "My bicycle which, is five years old still works well.", "My bicycle, which is five years old still works well.", "My bicycle which is five years old, still works well."],
+    correctIndex: 0,
+    explanation: "A non-defining relative clause is separated by commas.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-455",
+    question: "Which sentence incorrectly uses \"that\" in a non-defining relative clause?",
+    options: ["The car that I bought is expensive.", "The boy that won the race is my friend.", "The house that stands nearby is empty.", "My laptop, that I bought yesterday, is expensive."],
+    correctIndex: 3,
+    explanation: "\"Which\" should replace \"that\" in this non-defining relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-456",
+    question: "In which sentence can the relative pronoun be omitted?",
+    options: ["The girl who teaches music is my sister.", "The novel which I read was interesting.", "The train that arrives at noon is late.", "The man who lives here is a doctor."],
+    correctIndex: 1,
+    explanation: "\"Which\" functions as the object of \"read\" and can be omitted in a defining clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-457",
+    question: "Which sentence correctly omits a relative pronoun?",
+    options: ["The man lives here is my friend.", "The bird sings every morning is beautiful.", "The gift you gave me is precious.", "The bus arrives at six is crowded."],
+    correctIndex: 2,
+    explanation: "The omitted relative pronoun is the object of \"gave\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-458",
+    question: "Identify the relative clause: \"The vegetables we purchased were fresh.\"",
+    options: ["We purchased", "The vegetables", "Were fresh", "Fresh"],
+    correctIndex: 0,
+    explanation: "The object relative pronoun has been omitted from the defining clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-459",
+    question: "In which sentence must the relative pronoun be retained?",
+    options: ["The book that I read was useful.", "The film which we watched was enjoyable.", "The bag that she purchased was expensive.", "The woman who teaches us is kind."],
+    correctIndex: 3,
+    explanation: "\"Who\" is the subject of the relative clause and cannot normally be omitted.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-460",
+    question: "Combine the sentences: \"The man is my neighbour. His dog is missing.\"",
+    options: ["The man whom dog is missing is my neighbour.", "The man whose dog is missing is my neighbour.", "The man which dog is missing is my neighbour.", "The man who dog is missing is my neighbour."],
+    correctIndex: 1,
+    explanation: "\"Whose\" connects the dog with its owner.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-461",
+    question: "Combine the sentences: \"The chair is broken. I was sitting on it.\"",
+    options: ["The chair who I was sitting on is broken.", "The chair whom I was sitting on is broken.", "The chair on which I was sitting is broken.", "The chair whose I was sitting on is broken."],
+    correctIndex: 2,
+    explanation: "\"On which\" introduces a relative clause describing the chair.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-462",
+    question: "Combine the sentences: \"The student received a scholarship. She scored the highest marks.\"",
+    options: ["The student who scored the highest marks received a scholarship.", "The student whom scored the highest marks received a scholarship.", "The student whose scored the highest marks received a scholarship.", "The student which scored the highest marks received a scholarship."],
+    correctIndex: 0,
+    explanation: "\"Who\" functions as the subject of the relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-463",
+    question: "Combine the sentences: \"This is the library. We study here every day.\"",
+    options: ["This is the library whom we study every day.", "This is the library whose we study every day.", "This is the library who we study every day.", "This is the library where we study every day."],
+    correctIndex: 3,
+    explanation: "\"Where\" introduces a relative clause referring to a place.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-464",
+    question: "Choose the correct relative clause to complete \"The bicycle ___ belongs to my brother.\"",
+    options: ["Who is standing outside", "Which is parked outside", "Whom is parked outside", "Whose is parked outside"],
+    correctIndex: 1,
+    explanation: "\"Which\" refers to the bicycle and acts as the subject of the relative clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-465",
+    question: "Identify the incorrect sentence.",
+    options: ["The girl who won the competition is happy.", "The house which we visited was beautiful.", "The boy whom helped me is my cousin.", "The man whose car was damaged complained."],
+    correctIndex: 2,
+    explanation: "\"Who\" should replace \"whom\" because the relative pronoun is the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-466",
+    question: "Choose the correct sentence.",
+    options: ["The students who work hard deserve appreciation.", "The students which work hard deserve appreciation.", "The students whom work hard deserve appreciation.", "The students whose work hard deserve appreciation."],
+    correctIndex: 0,
+    explanation: "\"Who\" refers to the students and functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-467",
+    question: "Which sentence uses correct subject-verb agreement in the relative clause?",
+    options: ["The boys who plays cricket are my friends.", "The boys who playing cricket are my friends.", "The boys who has played cricket are my friends.", "The boys who play cricket are my friends."],
+    correctIndex: 3,
+    explanation: "The relative clause takes the plural verb \"play\" because its antecedent is \"boys\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-468",
+    question: "Choose the correct sentence.",
+    options: ["The girl who sing beautifully is my sister.", "The girl who sings beautifully is my sister.", "The girl who singing beautifully is my sister.", "The girl who have sung beautifully is my sister."],
+    correctIndex: 1,
+    explanation: "The singular antecedent \"girl\" requires the singular present-tense verb \"sings\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-469",
+    question: "Which sentence contains a relative clause referring to an entire preceding statement?",
+    options: ["The book which I bought is useful.", "The boy who came is my brother.", "He missed the train, which upset him.", "The house where I live is old."],
+    correctIndex: 2,
+    explanation: "\"Which upset him\" refers to the event of missing the train.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-470",
+    question: "Identify the relative clause in \"She passed the examination, which delighted her parents.\"",
+    options: ["Which delighted her parents", "She passed", "The examination", "Her parents"],
+    correctIndex: 0,
+    explanation: "The relative clause comments on the preceding event.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-471",
+    question: "Which sentence contains two relative clauses?",
+    options: ["She believes that he is honest.", "He arrived when the bell rang.", "He stayed because it was raining.", "The woman who teaches us owns a car that runs on electricity."],
+    correctIndex: 3,
+    explanation: "The relative clauses modify \"woman\" and \"car\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-472",
+    question: "Which sentence contains a relative clause rather than an indirect question?",
+    options: ["I wonder where she lives.", "The town where she lives is peaceful.", "I know where she lives.", "She asked where I lived."],
+    correctIndex: 1,
+    explanation: "The clause modifies the antecedent \"town\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-473",
+    question: "Which sentence contains a relative clause introduced by \"that\" rather than a noun clause?",
+    options: ["He said that he was tired.", "She believes that he is honest.", "The bicycle that he repaired works well.", "I hope that she will come."],
+    correctIndex: 2,
+    explanation: "\"That he repaired\" modifies the noun \"bicycle\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-474",
+    question: "Which statement about relative clauses is correct?",
+    options: ["They may provide essential or supplementary information.", "They always begin with \"because\".", "They always express conditions.", "They cannot modify pronouns."],
+    correctIndex: 0,
+    explanation: "Relative clauses may be defining or non-defining.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-475",
+    question: "What is the main difference between defining and non-defining relative clauses?",
+    options: ["Defining clauses never contain verbs.", "Non-defining clauses always begin with \"that\".", "Defining clauses always express time.", "Defining clauses identify their antecedents, while non-defining clauses add supplementary information."],
+    correctIndex: 3,
+    explanation: "Defining clauses restrict reference, while non-defining clauses provide additional details.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-476",
+    question: "What is a conditional clause?",
+    options: ["A clause that always describes a noun", "A clause that expresses a condition", "A clause that always expresses time", "A clause that always functions independently"],
+    correctIndex: 1,
+    explanation: "A conditional clause states a condition associated with a result or consequence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-477",
+    question: "Which conjunction commonly introduces a conditional clause?",
+    options: ["Although", "Whereas", "If", "Because"],
+    correctIndex: 2,
+    explanation: "\"If\" commonly introduces clauses expressing conditions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-478",
+    question: "Identify the conditional clause: \"If you work hard, you will succeed.\"",
+    options: ["If you work hard", "You will succeed", "Work hard", "You will"],
+    correctIndex: 0,
+    explanation: "The clause states the condition for success.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-479",
+    question: "How many commonly taught basic types of conditional sentences are there?",
+    options: ["One", "Two", "Three", "Four"],
+    correctIndex: 3,
+    explanation: "The four basic types are zero, first, second and third conditionals.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-480",
+    question: "Which conditional type expresses general truths and scientific facts?",
+    options: ["First conditional", "Zero conditional", "Second conditional", "Third conditional"],
+    correctIndex: 1,
+    explanation: "The zero conditional describes general facts and predictable results.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-481",
+    question: "If you heat ice sufficiently, it ___.",
+    options: ["Melted", "Would melt", "Melts", "Had melted"],
+    correctIndex: 2,
+    explanation: "The zero conditional commonly uses the simple present tense in both clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-482",
+    question: "If plants do not receive enough water, they eventually ___.",
+    options: ["Die", "Died", "Had died", "Would have died"],
+    correctIndex: 0,
+    explanation: "The zero conditional expresses a general biological fact.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-483",
+    question: "Which sentence is an example of the zero conditional?",
+    options: ["If it rains tomorrow, we will stay home.", "If I were rich, I would travel.", "If she had studied, she would have passed.", "If water reaches its freezing point under normal conditions, it freezes."],
+    correctIndex: 3,
+    explanation: "The sentence expresses a general scientific relationship.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-484",
+    question: "What is the usual structure of the zero conditional?",
+    options: ["If + past perfect, would have + past participle", "If + simple present, simple present", "If + simple past, would + base verb", "If + simple present, will + base verb"],
+    correctIndex: 1,
+    explanation: "The zero conditional commonly uses the present simple in both clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-485",
+    question: "If you mix red and yellow paint, you generally ___ orange.",
+    options: ["Got", "Would have got", "Get", "Had got"],
+    correctIndex: 2,
+    explanation: "The zero conditional expresses a generally predictable result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-486",
+    question: "Which conditional sentence expresses a possible future situation?",
+    options: ["Third conditional", "Second conditional", "First conditional", "Zero conditional"],
+    correctIndex: 2,
+    explanation: "The first conditional expresses a real or possible future condition and its result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-487",
+    question: "If you study hard, you ___ the examination.",
+    options: ["Will pass", "Would have passed", "Had passed", "Would passed"],
+    correctIndex: 0,
+    explanation: "The first conditional normally uses the simple present in the if-clause and \"will\" in the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-488",
+    question: "If it rains tomorrow, we ___ the picnic.",
+    options: ["Cancelled", "Had cancelled", "Would have cancelled", "Will cancel"],
+    correctIndex: 3,
+    explanation: "The sentence expresses a possible future condition and its consequence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-489",
+    question: "What is the usual structure of the first conditional?",
+    options: ["If + past perfect, would have + past participle", "If + simple present, will + base verb", "If + simple past, would + base verb", "If + past perfect, simple present"],
+    correctIndex: 1,
+    explanation: "This structure expresses a possible future situation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-490",
+    question: "If she ___ early, she will catch the bus.",
+    options: ["Leaves", "Left", "Had left", "Leaving"],
+    correctIndex: 0,
+    explanation: "The first conditional uses the simple present tense in the conditional clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-491",
+    question: "Which sentence is an example of the first conditional?",
+    options: ["If I were rich, I would travel.", "If she had studied, she would have passed.", "If you invite me, I will attend the party.", "If water freezes, it becomes solid."],
+    correctIndex: 2,
+    explanation: "The sentence expresses a possible future condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-492",
+    question: "If you do not hurry, you ___ the train.",
+    options: ["Had missed", "Would have missed", "Missing", "Will miss"],
+    correctIndex: 3,
+    explanation: "The main clause expresses the possible future consequence of not hurrying.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-493",
+    question: "If he ___ enough money, he will buy a laptop.",
+    options: ["Have", "Has", "Had", "Having"],
+    correctIndex: 1,
+    explanation: "The simple present form \"has\" agrees with the singular subject \"he\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-494",
+    question: "Choose the correct first conditional sentence.",
+    options: ["If you practise regularly, you will improve.", "If you practises regularly, you will improve.", "If you practising regularly, you will improve.", "If you had practised regularly, you will improves."],
+    correctIndex: 0,
+    explanation: "The conditional clause uses the simple present, and the main clause uses \"will\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-495",
+    question: "If the weather improves, we ___ for a walk.",
+    options: ["Had gone", "Would have gone", "Will go", "Went"],
+    correctIndex: 2,
+    explanation: "The first conditional describes a possible future action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-496",
+    question: "Which conditional type expresses an imaginary or unlikely present situation?",
+    options: ["Zero conditional", "Third conditional", "First conditional", "Second conditional"],
+    correctIndex: 3,
+    explanation: "The second conditional describes hypothetical present or future situations.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-497",
+    question: "If I were rich, I ___ a large house.",
+    options: ["Will buy", "Would buy", "Had bought", "Would have bought"],
+    correctIndex: 1,
+    explanation: "The second conditional uses \"would\" followed by the base form of the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-498",
+    question: "If she knew the answer, she ___ us.",
+    options: ["Would tell", "Will tell", "Had told", "Would have told"],
+    correctIndex: 0,
+    explanation: "The sentence expresses a hypothetical present situation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-499",
+    question: "What is the usual structure of the second conditional?",
+    options: ["If + simple present, will + base verb", "If + past perfect, would have + past participle", "If + simple past, would + base verb", "If + simple present, simple present"],
+    correctIndex: 2,
+    explanation: "This structure expresses imaginary or unlikely situations.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-500",
+    question: "If I ___ you, I would accept the offer.",
+    options: ["Am", "Have been", "Will be", "Were"],
+    correctIndex: 3,
+    explanation: "\"Were\" is the standard hypothetical form used in this conditional expression.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-501",
+    question: "Which sentence is an example of the second conditional?",
+    options: ["If you heat ice, it melts.", "If I had wings, I would fly.", "If you call me, I will answer.", "If he had arrived earlier, he would have met us."],
+    correctIndex: 1,
+    explanation: "The sentence expresses an imaginary situation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-502",
+    question: "If he lived closer to school, he ___ there every day.",
+    options: ["Would walk", "Will walk", "Had walked", "Would have walked"],
+    correctIndex: 0,
+    explanation: "The second conditional describes the hypothetical result of a present condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-503",
+    question: "If she ___ more confident, she would participate in the competition.",
+    options: ["Is", "Will be", "Were", "Has been"],
+    correctIndex: 2,
+    explanation: "\"Were\" expresses a hypothetical present condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-504",
+    question: "If we had a car, we ___ more often.",
+    options: ["Will travel", "Had travelled", "Would have travelled", "Would travel"],
+    correctIndex: 3,
+    explanation: "The second conditional uses \"would\" with the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-505",
+    question: "Choose the correct second conditional sentence.",
+    options: ["If I knew his address, I will visit him.", "If I knew his address, I would visit him.", "If I know his address, I would visited him.", "If I had known his address, I would visits him."],
+    correctIndex: 1,
+    explanation: "The sentence correctly uses the simple past and \"would + base verb\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-506",
+    question: "Which conditional type describes an unreal past situation?",
+    options: ["First conditional", "Zero conditional", "Third conditional", "Second conditional"],
+    correctIndex: 2,
+    explanation: "The third conditional imagines a different past condition and its possible result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-507",
+    question: "If he had studied harder, he ___ the examination.",
+    options: ["Would have passed", "Will pass", "Would pass", "Passes"],
+    correctIndex: 0,
+    explanation: "The third conditional uses \"would have + past participle\" in the main clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-508",
+    question: "If she had left earlier, she ___ the train.",
+    options: ["Will catch", "Would catch", "Catches", "Would have caught"],
+    correctIndex: 3,
+    explanation: "The sentence describes an unreal past condition and its imagined consequence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-509",
+    question: "What is the usual structure of the third conditional?",
+    options: ["If + simple present, simple present", "If + past perfect, would have + past participle", "If + simple past, would + base verb", "If + simple present, will + base verb"],
+    correctIndex: 1,
+    explanation: "This structure expresses hypothetical past situations.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-510",
+    question: "If they ___ the map, they would not have lost their way.",
+    options: ["Check", "Will check", "Had checked", "Have check"],
+    correctIndex: 2,
+    explanation: "The third conditional uses the past perfect tense in the if-clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-511",
+    question: "Which sentence is an example of the third conditional?",
+    options: ["If I had known about the meeting, I would have attended it.", "If I know the answer, I will tell you.", "If I were taller, I would play basketball.", "If you heat water, its temperature rises."],
+    correctIndex: 0,
+    explanation: "The sentence imagines a different outcome in the past.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-512",
+    question: "If you had called me, I ___ you.",
+    options: ["Will help", "Help", "Would help", "Would have helped"],
+    correctIndex: 3,
+    explanation: "The main clause expresses the imagined consequence of an unreal past condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-513",
+    question: "If the driver ___ the warning sign, the accident might have been avoided.",
+    options: ["Notices", "Had noticed", "Will notice", "Notice"],
+    correctIndex: 1,
+    explanation: "The past perfect expresses a condition that was not fulfilled in the past.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-514",
+    question: "If we had booked our tickets earlier, we ___ better seats.",
+    options: ["Would have got", "Will get", "Get", "Would getting"],
+    correctIndex: 0,
+    explanation: "The third conditional expresses an imagined past result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-515",
+    question: "Choose the correct third conditional sentence.",
+    options: ["If she had worked harder, she will succeed.", "If she works harder, she would have succeeded.", "If she had worked harder, she would have succeeded.", "If she had worked harder, she would has succeeded."],
+    correctIndex: 2,
+    explanation: "The sentence correctly follows the third conditional structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-516",
+    question: "What does \"unless\" generally mean in a conditional clause?",
+    options: ["Even though", "Because", "As soon as", "If not"],
+    correctIndex: 3,
+    explanation: "\"Unless\" introduces a negative condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-517",
+    question: "Unless you study regularly, you will not improve. Which sentence has the same meaning?",
+    options: ["If you study regularly, you will not improve.", "If you do not study regularly, you will not improve.", "Although you study regularly, you will improve.", "Because you study regularly, you will improve."],
+    correctIndex: 1,
+    explanation: "\"Unless\" can be replaced by \"if ... not\" in this sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-518",
+    question: "You cannot enter the examination hall ___ you have an admit card.",
+    options: ["Unless", "Because", "Whereas", "Although"],
+    correctIndex: 0,
+    explanation: "Having an admit card is a necessary condition for entering.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-519",
+    question: "You may use my computer ___ you handle it carefully.",
+    options: ["Whereas", "Even though", "Provided that", "Because of"],
+    correctIndex: 2,
+    explanation: "\"Provided that\" introduces a condition that must be satisfied.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-520",
+    question: "Identify the conditional clause: \"You can stay here as long as you follow the rules.\"",
+    options: ["You can stay here", "Follow the rules", "You can stay", "As long as you follow the rules"],
+    correctIndex: 3,
+    explanation: "The clause establishes the condition for staying.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-521",
+    question: "Which conjunction introduces a conditional clause?",
+    options: ["Whereas", "On condition that", "Although", "As soon as"],
+    correctIndex: 1,
+    explanation: "\"On condition that\" introduces a requirement that must be fulfilled.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-522",
+    question: "Choose the sentence equivalent to \"Unless you apologise, she will not forgive you.\"",
+    options: ["If you do not apologise, she will not forgive you.", "If you apologise, she will not forgive you.", "Because you apologise, she will forgive you.", "Although you apologise, she will forgive you."],
+    correctIndex: 0,
+    explanation: "\"Unless\" expresses a negative condition.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-523",
+    question: "Which sentence contains an inverted conditional clause?",
+    options: ["Because I knew the answer, I replied.", "Although I knew the answer, I remained silent.", "Had I known the answer, I would have replied.", "When I knew the answer, I replied."],
+    correctIndex: 2,
+    explanation: "\"Had I known\" is an inverted form of \"If I had known\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-524",
+    question: "What is the equivalent of \"Were I you, I would reconsider\"?",
+    options: ["Because I am you, I would reconsider.", "If I had been you, I will reconsider.", "Although I am you, I would reconsider.", "If I were you, I would reconsider."],
+    correctIndex: 3,
+    explanation: "Conditional inversion allows \"if\" to be omitted and \"were\" to precede the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-525",
+    question: "Which sentence contains a mixed conditional?",
+    options: ["If you heat ice, it melts.", "If I had studied medicine, I would be a doctor now.", "If you call me, I will answer.", "If she were rich, she would travel."],
+    correctIndex: 1,
+    explanation: "The sentence connects an unreal past condition with an imagined present result.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-526",
+    question: "Identify the type of clause in \"The children are playing in the garden.\"",
+    options: ["Noun clause", "Adjective clause", "Main clause", "Conditional clause"],
+    correctIndex: 2,
+    explanation: "The clause expresses a complete thought independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-527",
+    question: "Identify the type of \"because he was hungry\" in \"He ate some bread because he was hungry.\"",
+    options: ["Adverb clause", "Noun clause", "Adjective clause", "Main clause"],
+    correctIndex: 0,
+    explanation: "The clause explains the reason for eating.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-528",
+    question: "Identify the type of \"that she is honest\" in \"I believe that she is honest.\"",
+    options: ["Adverb clause", "Main clause", "Adjective clause", "Noun clause"],
+    correctIndex: 3,
+    explanation: "The clause functions as the object of \"believe\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-529",
+    question: "Identify the type of \"who won the competition\" in \"The boy who won the competition is my friend.\"",
+    options: ["Noun clause", "Adjective clause", "Adverb clause", "Main clause"],
+    correctIndex: 1,
+    explanation: "The clause modifies the noun \"boy\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-530",
+    question: "Identify the type of \"when the sun rises\" in \"The birds begin to sing when the sun rises.\"",
+    options: ["Adverb clause of time", "Noun clause", "Adjective clause", "Main clause"],
+    correctIndex: 0,
+    explanation: "The clause indicates when the birds begin to sing.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-531",
+    question: "Identify the type of \"what he said\" in \"What he said was surprising.\"",
+    options: ["Adjective clause", "Main clause", "Noun clause", "Adverb clause"],
+    correctIndex: 2,
+    explanation: "The clause functions as the subject of the sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-532",
+    question: "Identify the type of \"although she was tired\" in \"Although she was tired, she continued studying.\"",
+    options: ["Adverb clause of place", "Noun clause", "Adjective clause", "Adverb clause of concession"],
+    correctIndex: 3,
+    explanation: "The clause expresses a circumstance that contrasts with the main action.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-533",
+    question: "Identify the type of \"where he lives\" in \"I know where he lives.\"",
+    options: ["Adjective clause", "Noun clause", "Adverb clause of place", "Main clause"],
+    correctIndex: 1,
+    explanation: "The clause functions as the object of \"know\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-534",
+    question: "Identify the type of \"where he lives\" in \"The village where he lives is beautiful.\"",
+    options: ["Adjective clause", "Noun clause", "Main clause", "Adverb clause of reason"],
+    correctIndex: 0,
+    explanation: "The clause modifies the noun \"village\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-535",
+    question: "Identify the type of \"wherever you wish\" in \"You may go wherever you wish.\"",
+    options: ["Noun clause", "Main clause", "Adverb clause of place", "Adjective clause"],
+    correctIndex: 2,
+    explanation: "The clause indicates where the person may go.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-536",
+    question: "Identify the type of \"so that she could succeed\" in \"She worked hard so that she could succeed.\"",
+    options: ["Adverb clause of comparison", "Adjective clause", "Noun clause", "Adverb clause of purpose"],
+    correctIndex: 3,
+    explanation: "The clause expresses the intended objective of working hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-537",
+    question: "Identify the type of \"that nobody could lift it\" in \"The box was so heavy that nobody could lift it.\"",
+    options: ["Noun clause", "Adverb clause of result", "Adjective clause", "Main clause"],
+    correctIndex: 1,
+    explanation: "The clause expresses the consequence of the box's weight.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-538",
+    question: "Identify the type of \"whether she will come\" in \"Nobody knows whether she will come.\"",
+    options: ["Noun clause", "Adjective clause", "Adverb clause of place", "Main clause"],
+    correctIndex: 0,
+    explanation: "The clause expresses an indirect question and functions as the object of \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-539",
+    question: "Identify the type of \"whose father is a doctor\" in \"The boy whose father is a doctor studies here.\"",
+    options: ["Noun clause", "Adverb clause", "Adjective clause", "Main clause"],
+    correctIndex: 2,
+    explanation: "The clause describes the boy and expresses a possessive relationship.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-540",
+    question: "Identify the type of \"if you work hard\" in \"If you work hard, you will succeed.\"",
+    options: ["Noun clause", "Adjective clause", "Main clause", "Adverb clause of condition"],
+    correctIndex: 3,
+    explanation: "The clause states the condition for success.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-541",
+    question: "Identify the type of \"as if he were angry\" in \"He spoke as if he were angry.\"",
+    options: ["Noun clause", "Adverb clause of manner", "Adjective clause", "Main clause"],
+    correctIndex: 1,
+    explanation: "The clause describes how he spoke.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-542",
+    question: "Identify the type of \"than I expected\" in \"The journey was shorter than I expected.\"",
+    options: ["Adverb clause of comparison", "Adjective clause", "Noun clause", "Adverb clause of purpose"],
+    correctIndex: 0,
+    explanation: "The clause compares the actual journey with the expected journey.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-543",
+    question: "Identify the type of \"how the machine works\" in \"The teacher explained how the machine works.\"",
+    options: ["Main clause", "Adjective clause", "Noun clause", "Adverb clause of time"],
+    correctIndex: 2,
+    explanation: "The clause functions as the object of \"explained\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-544",
+    question: "Identify the type of \"which was built last year\" in \"The bridge which was built last year is strong.\"",
+    options: ["Adverb clause", "Noun clause", "Main clause", "Adjective clause"],
+    correctIndex: 3,
+    explanation: "The clause modifies the noun \"bridge\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-545",
+    question: "Identify the type of \"until the doctor arrived\" in \"We waited until the doctor arrived.\"",
+    options: ["Adjective clause", "Adverb clause of time", "Noun clause", "Main clause"],
+    correctIndex: 1,
+    explanation: "The clause indicates the ending point of the waiting period.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-546",
+    question: "How many main clauses are present in \"He opened the window, and she closed the door\"?",
+    options: ["Two", "One", "Three", "Four"],
+    correctIndex: 0,
+    explanation: "Both clauses can stand independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-547",
+    question: "How many subordinate clauses are present in \"I know that she will call when she reaches home\"?",
+    options: ["Zero", "One", "Two", "Three"],
+    correctIndex: 2,
+    explanation: "The noun clause beginning with \"that\" contains a subordinate time clause beginning with \"when\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-548",
+    question: "Which sentence contains a noun clause functioning as a subject complement?",
+    options: ["I know that he is honest.", "She smiled when he arrived.", "The boy who came is my cousin.", "The truth is that he was absent."],
+    correctIndex: 3,
+    explanation: "The noun clause completes the meaning of the subject \"the truth\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-549",
+    question: "Which sentence contains an adjective clause with an omitted relative pronoun?",
+    options: ["The boy who came is my brother.", "The book I borrowed was interesting.", "She knows what I want.", "He left because he was tired."],
+    correctIndex: 1,
+    explanation: "The relative pronoun \"that\" or \"which\" has been omitted from the adjective clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-550",
+    question: "Identify the main clause in \"Although the examination was difficult, the students performed well.\"",
+    options: ["The students performed well", "Although the examination was difficult", "The examination", "Was difficult"],
+    correctIndex: 0,
+    explanation: "This clause expresses a complete thought independently.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-551",
+    question: "Identify the subordinate clause in \"She asked whether I had finished my homework.\"",
+    options: ["She asked", "My homework", "Whether I had finished my homework", "I had"],
+    correctIndex: 2,
+    explanation: "The dependent noun clause expresses the indirect question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-552",
+    question: "Which sentence contains no subordinate clause?",
+    options: ["He left because he was tired.", "I know that he is honest.", "The girl who came is my sister.", "The children laughed and played."],
+    correctIndex: 3,
+    explanation: "The sentence contains one independent clause with coordinated verbs.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-553",
+    question: "Identify the type of \"since you are unwell\" in \"Since you are unwell, you should rest.\"",
+    options: ["Adverb clause of time", "Adverb clause of reason", "Adjective clause", "Noun clause"],
+    correctIndex: 1,
+    explanation: "The clause explains the reason for the recommendation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-554",
+    question: "Identify the type of \"when the meeting starts\" in \"Tell me when the meeting starts.\"",
+    options: ["Noun clause", "Adverb clause of time", "Adjective clause", "Main clause"],
+    correctIndex: 0,
+    explanation: "The clause expresses an indirect question about the meeting's starting time.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-555",
+    question: "Identify the type of \"which surprised everyone\" in \"He resigned suddenly, which surprised everyone.\"",
+    options: ["Noun clause", "Adverb clause of time", "Non-defining relative clause", "Conditional clause"],
+    correctIndex: 2,
+    explanation: "The clause provides additional information about the preceding event.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-556",
+    question: "Which sentence contains both a noun clause and an adverb clause?",
+    options: ["The boy who won the race is my friend.", "She sings beautifully.", "He opened the door, and she entered.", "I know that she will come if you invite her."],
+    correctIndex: 3,
+    explanation: "The sentence contains a noun clause and an embedded conditional adverb clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-557",
+    question: "Which sentence contains both an adjective clause and an adverb clause?",
+    options: ["I believe that she is honest.", "The boy who won the race smiled when he received the medal.", "She reads books every day.", "What he said was true."],
+    correctIndex: 1,
+    explanation: "\"Who won the race\" is an adjective clause, and \"when he received the medal\" is an adverb clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-558",
+    question: "Choose the correct sentence containing a noun clause.",
+    options: ["I know what she wants.", "I know what does she want.", "I know what she want does.", "I know what wants she."],
+    correctIndex: 0,
+    explanation: "The noun clause uses normal statement word order.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-559",
+    question: "Choose the correct sentence containing an adjective clause.",
+    options: ["The man which helped us is kind.", "The man whom helped us is kind.", "The man who helped us is kind.", "The man whose helped us is kind."],
+    correctIndex: 2,
+    explanation: "\"Who\" correctly refers to a person and functions as the subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-560",
+    question: "Choose the correct sentence containing an adverb clause.",
+    options: ["Because of she was ill, she stayed home.", "Although she was ill, but she attended school.", "When she will arrive, I will call you.", "Because she was ill, she stayed home."],
+    correctIndex: 3,
+    explanation: "\"Because\" correctly introduces a finite clause expressing reason.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-561",
+    question: "Which sentence is a complex sentence?",
+    options: ["The sun shines brightly.", "She stayed indoors because it was raining.", "He came and sat down.", "The birds are singing."],
+    correctIndex: 1,
+    explanation: "A complex sentence contains a main clause and at least one subordinate clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-562",
+    question: "Which sentence is a compound sentence?",
+    options: ["He worked hard, but he failed.", "Although he worked hard, he failed.", "He failed because he was careless.", "The boy who worked hard succeeded."],
+    correctIndex: 0,
+    explanation: "The sentence contains two independent clauses joined by a coordinating conjunction.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-563",
+    question: "Which sentence is a simple sentence?",
+    options: ["She knows that he is honest.", "He arrived when the bell rang.", "The children played in the garden.", "He came, and she left."],
+    correctIndex: 2,
+    explanation: "The sentence contains only one independent clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-564",
+    question: "Which sentence is a compound-complex sentence?",
+    options: ["The sun shines brightly.", "She smiled because she was happy.", "He came, and she left.", "I stayed home because it was raining, but my brother went outside."],
+    correctIndex: 3,
+    explanation: "The sentence contains two independent clauses and one subordinate clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-565",
+    question: "Which conjunction joins independent clauses?",
+    options: ["Although", "But", "Because", "Unless"],
+    correctIndex: 1,
+    explanation: "\"But\" is a coordinating conjunction that can join two independent clauses.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-566",
+    question: "Which conjunction introduces a subordinate clause?",
+    options: ["Although", "And", "Nor", "But"],
+    correctIndex: 0,
+    explanation: "\"Although\" is a subordinating conjunction expressing concession.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-567",
+    question: "Which sentence uses \"if\" to introduce a noun clause?",
+    options: ["If it rains, we will stay indoors.", "If you work hard, you will succeed.", "She asked if I was ready.", "If he comes, tell me."],
+    correctIndex: 2,
+    explanation: "\"If I was ready\" expresses an indirect yes-or-no question.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-568",
+    question: "Which sentence uses \"that\" to introduce an adjective clause?",
+    options: ["I believe that he is innocent.", "She said that she was tired.", "He knows that I am busy.", "The watch that I purchased is expensive."],
+    correctIndex: 3,
+    explanation: "The clause modifies the noun \"watch\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-569",
+    question: "Which sentence uses \"that\" to introduce an adverb clause of result?",
+    options: ["I know that he is honest.", "He was so tired that he fell asleep.", "The book that I bought is useful.", "She said that she was ready."],
+    correctIndex: 1,
+    explanation: "The construction \"so ... that\" introduces a result clause.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-570",
+    question: "Which sentence uses \"when\" to introduce an adjective clause?",
+    options: ["I remember the day when we first met.", "I know when he arrived.", "She smiled when she saw me.", "When the rain stopped, we left."],
+    correctIndex: 0,
+    explanation: "The clause modifies the noun \"day\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-571",
+    question: "Which sentence uses \"where\" to introduce an adverb clause of place?",
+    options: ["I know where she lives.", "The house where she lives is beautiful.", "Put the bag where you found it.", "Where she lives remains unknown."],
+    correctIndex: 2,
+    explanation: "The clause indicates the place where the bag should be put.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-572",
+    question: "Choose the correct combination: \"He was tired. He continued working.\"",
+    options: ["He was tired because he continued working.", "He continued working unless he was tired.", "He continued working so that he was tired.", "Although he was tired, he continued working."],
+    correctIndex: 3,
+    explanation: "\"Although\" introduces a concessive clause expressing contrast.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-573",
+    question: "Combine the sentences using a noun clause: \"She is honest. I believe it.\"",
+    options: ["I believe her because she is honest.", "I believe that she is honest.", "I believe her when she is honest.", "I believe her although she is honest."],
+    correctIndex: 1,
+    explanation: "\"That she is honest\" functions as the object of \"believe\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-574",
+    question: "Combine the sentences using an adjective clause: \"The girl is my sister. She won the competition.\"",
+    options: ["The girl who won the competition is my sister.", "The girl is my sister because she won the competition.", "The girl is my sister when she wins the competition.", "The girl is my sister although she won the competition."],
+    correctIndex: 0,
+    explanation: "The adjective clause identifies the girl.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-575",
+    question: "Combine the sentences using an adverb clause of reason: \"He was ill. He did not attend school.\"",
+    options: ["He did not attend school although he was ill.", "He did not attend school unless he was ill.", "He did not attend school because he was ill.", "He did not attend school so that he was ill."],
+    correctIndex: 2,
+    explanation: "\"Because he was ill\" explains the reason for his absence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-576",
+    question: "Combine the sentences using an adverb clause of purpose: \"She studies hard. She wants to pass the examination.\"",
+    options: ["She studies hard although she wants to pass.", "She studies hard unless she passes.", "She studies hard whereas she wants to pass.", "She studies hard so that she can pass the examination."],
+    correctIndex: 3,
+    explanation: "The purpose clause expresses the intended objective of studying hard.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-577",
+    question: "Combine the sentences using a conditional clause: \"Work hard. You will succeed.\"",
+    options: ["Although you work hard, you will succeed.", "If you work hard, you will succeed.", "You will succeed whereas you work hard.", "You work hard so that you succeeded."],
+    correctIndex: 1,
+    explanation: "The if-clause establishes a condition for success.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-578",
+    question: "Which sentence correctly uses a non-defining relative clause?",
+    options: ["My mother, who is a teacher, works nearby.", "My mother, that is a teacher, works nearby.", "My mother, which is a teacher, works nearby.", "My mother, whom is a teacher, works nearby."],
+    correctIndex: 0,
+    explanation: "\"Who\" introduces a non-defining relative clause referring to a person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-579",
+    question: "Which sentence contains an incorrect conditional structure?",
+    options: ["If you study, you will pass.", "If I were rich, I would travel.", "If he had studied, he would has passed.", "If you heat ice, it melts."],
+    correctIndex: 2,
+    explanation: "The correct third conditional form is \"would have passed\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-580",
+    question: "Which sentence contains a noun clause functioning as the object of a preposition?",
+    options: ["She knows that I am busy.", "What he said was true.", "The truth is that he was absent.", "We talked about what happened yesterday."],
+    correctIndex: 3,
+    explanation: "\"What happened yesterday\" functions as the object of the preposition \"about\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-581",
+    question: "Which sentence contains an adverb clause of comparison?",
+    options: ["She sings because she is happy.", "She sings better than I do.", "She sings when she is alone.", "She sings although she is tired."],
+    correctIndex: 1,
+    explanation: "The clause compares the singing abilities of two people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-582",
+    question: "Which sentence contains two subordinate adjective clauses?",
+    options: ["The teacher who teaches English owns a car that runs on electricity.", "I know that he will arrive when the meeting ends.", "She left because she was tired.", "He asked whether I was ready."],
+    correctIndex: 0,
+    explanation: "The adjective clauses modify the nouns \"teacher\" and \"car\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-583",
+    question: "What is the main difference between a phrase and a finite clause?",
+    options: ["A phrase always contains a finite verb.", "A clause never contains a subject.", "A finite clause contains a finite verb and normally has an explicit or understood subject.", "A phrase always expresses a complete sentence."],
+    correctIndex: 2,
+    explanation: "A finite clause has a finite predicate, whereas a phrase does not have a complete finite subject-predicate structure.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-584",
+    question: "Which statement about clauses is incorrect?",
+    options: ["Main clauses can stand independently.", "Noun clauses perform noun-like functions.", "Adjective clauses modify nouns or pronouns.", "All subordinate clauses can stand independently as complete sentences."],
+    correctIndex: 3,
+    explanation: "Subordinate clauses are grammatically dependent on other clauses or sentence elements.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-09-585",
+    question: "Identify all the subordinate clauses in \"The student who won the prize said that he was happy because his parents were proud.\"",
+    options: ["The student; said; was happy", "Who won the prize; that he was happy because his parents were proud; because his parents were proud", "The student who won the prize; his parents", "Said that; the prize; his parents were proud"],
+    correctIndex: 1,
+    explanation: "The sentence contains an adjective clause modifying \"student\", a noun clause expressing what he said, and an embedded adverb clause expressing the reason for his happiness.",
+  ),
+];

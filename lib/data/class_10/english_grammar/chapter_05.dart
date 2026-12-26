@@ -1,4011 +1,3506 @@
-Board: Bihar School Examination Board (BSEB)
-Class: 10th
-Subject: English Grammar
-Chapter 5: Subject-Verb Agreement
-Total MCQs: 500
-Set 1: Q1–Q100
-
-Q1. The boy ___ playing in the garden.
-A) Are
-B) Is
-C) Am
-D) Were
-Answer: B) Is
-Explanation: The singular subject "boy" takes the singular verb "is".
-
-Q2. The students ___ preparing for their examination.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The plural subject "students" takes the plural verb "are".
-
-Q3. She ___ to school every morning.
-A) Goes
-B) Go
-C) Going
-D) Gone
-Answer: A) Goes
-Explanation: A third-person singular subject takes "goes" in the Simple Present Tense.
-
-Q4. They ___ cricket every Sunday.
-A) Plays
-B) Playing
-C) Play
-D) Has played
-Answer: C) Play
-Explanation: The plural subject "they" takes the base verb "play".
-
-Q5. My brother ___ a new bicycle.
-A) Have
-B) Has
-C) Having
-D) Are having
-Answer: B) Has
-Explanation: The singular subject "brother" takes "has".
-
-Q6. The birds ___ flying in the sky.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The plural subject "birds" agrees with "are".
-
-Q7. I ___ a student of Class 10.
-A) Am
-B) Is
-C) Are
-D) Were
-Answer: A) Am
-Explanation: The first-person singular pronoun "I" takes "am" in the present tense.
-
-Q8. The teacher ___ English every day.
-A) Teach
-B) Teaching
-C) Teaches
-D) Have taught
-Answer: C) Teaches
-Explanation: The singular subject "teacher" takes "teaches".
-
-Q9. We ___ our homework regularly.
-A) Does
-B) Do
-C) Doing
-D) Has done
-Answer: B) Do
-Explanation: The plural subject "we" agrees with "do".
-
-Q10. The dog ___ loudly at strangers.
-A) Bark
-B) Barking
-C) Have barked
-D) Barks
-Answer: D) Barks
-Explanation: The singular subject "dog" takes "barks" in the Simple Present Tense.
-
-Q11. My parents ___ very kind.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The plural subject "parents" takes "are".
-
-Q12. Rohan ___ his bicycle every morning.
-A) Ride
-B) Riding
-C) Rides
-D) Have ridden
-Answer: C) Rides
-Explanation: A singular proper noun takes a singular present-tense verb.
-
-Q13. The children ___ happy yesterday.
-A) Was
-B) Were
-C) Is
-D) Am
-Answer: B) Were
-Explanation: The plural subject "children" takes "were" in the past tense.
-
-Q14. My sister ___ completed her assignment.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The singular subject "sister" agrees with "has".
-
-Q15. The flowers ___ beautiful.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The plural subject "flowers" takes the plural verb "are".
-
-Q16. He ___ not like coffee.
-A) Do
-B) Doing
-C) Does
-D) Have
-Answer: C) Does
-Explanation: "Does" is used with third-person singular subjects.
-
-Q17. You ___ my best friend.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The pronoun "you" takes "are" whether it refers to one person or more.
-
-Q18. The baby ___ every afternoon.
-A) Sleep
-B) Sleeping
-C) Have slept
-D) Sleeps
-Answer: D) Sleeps
-Explanation: The singular subject "baby" takes "sleeps".
-
-Q19. The workers ___ finished their work.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The plural subject "workers" agrees with "have".
-
-Q20. My uncle ___ in Patna.
-A) Live
-B) Living
-C) Lives
-D) Have lived
-Answer: C) Lives
-Explanation: The singular subject "uncle" takes "lives".
-
-Q21. The girls ___ singing a song.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "girls" agrees with "are".
-
-Q22. The book ___ on the table yesterday.
-A) Were
-B) Are
-C) Have been
-D) Was
-Answer: D) Was
-Explanation: The singular subject "book" takes "was" in the past tense.
-
-Q23. Cows ___ grass.
-A) Eat
-B) Eats
-C) Eating
-D) Has eaten
-Answer: A) Eat
-Explanation: The plural subject "cows" takes the base verb "eat".
-
-Q24. The sun ___ in the east.
-A) Rise
-B) Rising
-C) Rises
-D) Have risen
-Answer: C) Rises
-Explanation: The singular subject "sun" takes "rises".
-
-Q25. These pencils ___ mine.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "pencils" agrees with "are".
-
-Q26. My father ___ the newspaper every morning.
-A) Read
-B) Reading
-C) Have read
-D) Reads
-Answer: D) Reads
-Explanation: The singular subject "father" takes "reads".
-
-Q27. The horses ___ running in the field.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The plural subject "horses" takes "are".
-
-Q28. Anita ___ a beautiful dress.
-A) Have
-B) Having
-C) Has
-D) Are having
-Answer: C) Has
-Explanation: The singular proper noun "Anita" agrees with "has".
-
-Q29. The boys ___ not understand this question.
-A) Does
-B) Do
-C) Has
-D) Is
-Answer: B) Do
-Explanation: The plural subject "boys" takes the auxiliary "do".
-
-Q30. This mango ___ sweet.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The singular subject "mango" takes "is".
-
-Q31. The doctors ___ patients every day.
-A) Treat
-B) Treats
-C) Treating
-D) Has treated
-Answer: A) Treat
-Explanation: The plural subject "doctors" takes the base verb "treat".
-
-Q32. A farmer ___ crops in the field.
-A) Grow
-B) Growing
-C) Grows
-D) Have grown
-Answer: C) Grows
-Explanation: The singular subject "farmer" takes "grows".
-
-Q33. The trees ___ tall and green.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "trees" agrees with "are".
-
-Q34. She ___ absent from school yesterday.
-A) Were
-B) Are
-C) Have been
-D) Was
-Answer: D) Was
-Explanation: The singular pronoun "she" takes "was" in the past tense.
-
-Q35. My friends ___ invited me to their party.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The plural subject "friends" agrees with "have".
-
-Q36. The cat ___ milk every morning.
-A) Drink
-B) Drinking
-C) Drinks
-D) Have drunk
-Answer: C) Drinks
-Explanation: The singular subject "cat" takes "drinks".
-
-Q37. Those houses ___ very expensive.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "houses" takes "are".
-
-Q38. My mother ___ delicious food.
-A) Cook
-B) Cooking
-C) Have cooked
-D) Cooks
-Answer: D) Cooks
-Explanation: The singular subject "mother" takes "cooks".
-
-Q39. The players ___ practising for the match.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The plural subject "players" agrees with "are".
-
-Q40. The shopkeeper ___ his shop at nine every morning.
-A) Open
-B) Opening
-C) Opens
-D) Have opened
-Answer: C) Opens
-Explanation: The singular subject "shopkeeper" takes "opens".
-
-Q41. The men ___ working in the factory yesterday.
-A) Was
-B) Were
-C) Is
-D) Am
-Answer: B) Were
-Explanation: "Men" is a plural noun and takes "were".
-
-Q42. The woman ___ carrying a basket.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Woman" is singular and agrees with "is".
-
-Q43. The women ___ attending the meeting.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: "Women" is the plural form of "woman" and takes "are".
-
-Q44. A child ___ playing outside.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The singular noun "child" agrees with "is".
-
-Q45. The children ___ toys every evening.
-A) Collects
-B) Collect
-C) Collecting
-D) Has collected
-Answer: B) Collect
-Explanation: "Children" is plural and takes the base verb "collect".
-
-Q46. The bus ___ at eight every morning.
-A) Arrive
-B) Arriving
-C) Have arrived
-D) Arrives
-Answer: D) Arrives
-Explanation: The singular subject "bus" takes "arrives".
-
-Q47. The buses ___ at regular intervals.
-A) Arrive
-B) Arrives
-C) Arriving
-D) Has arrived
-Answer: A) Arrive
-Explanation: The plural subject "buses" takes "arrive".
-
-Q48. This student ___ excellent handwriting.
-A) Have
-B) Having
-C) Has
-D) Are having
-Answer: C) Has
-Explanation: The singular subject "student" takes "has".
-
-Q49. These students ___ excellent handwriting.
-A) Has
-B) Have
-C) Having
-D) Is having
-Answer: B) Have
-Explanation: The plural subject "students" takes "have".
-
-Q50. The river ___ through the village.
-A) Flow
-B) Flowing
-C) Have flowed
-D) Flows
-Answer: D) Flows
-Explanation: The singular subject "river" takes "flows".
-
-Q51. The rivers ___ into the sea.
-A) Flow
-B) Flows
-C) Flowing
-D) Has flowed
-Answer: A) Flow
-Explanation: The plural subject "rivers" agrees with "flow".
-
-Q52. Which sentence is grammatically correct?
-A) The boy play football.
-B) The boy playing football.
-C) The boy plays football.
-D) The boy have played football.
-Answer: C) The boy plays football.
-Explanation: A singular subject takes an appropriate singular verb in the Simple Present Tense.
-
-Q53. Which sentence correctly uses a plural subject?
-A) The girls sings well.
-B) The girls sing well.
-C) The girls is singing well.
-D) The girls has sung well.
-Answer: B) The girls sing well.
-Explanation: The plural subject "girls" agrees with "sing".
-
-Q54. The elephant ___ a long trunk.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The singular subject "elephant" takes "has".
-
-Q55. Elephants ___ large ears.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The plural subject "elephants" agrees with "have".
-
-Q56. My grandmother ___ stories every evening.
-A) Tell
-B) Telling
-C) Tells
-D) Have told
-Answer: C) Tells
-Explanation: The singular subject "grandmother" takes "tells".
-
-Q57. The stars ___ brightly at night.
-A) Shines
-B) Shine
-C) Shining
-D) Has shone
-Answer: B) Shine
-Explanation: The plural subject "stars" takes the base verb "shine".
-
-Q58. The moon ___ brightly at night.
-A) Shine
-B) Shining
-C) Have shone
-D) Shines
-Answer: D) Shines
-Explanation: The singular subject "moon" takes "shines".
-
-Q59. The computers ___ working properly.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The plural subject "computers" agrees with "are".
-
-Q60. My computer ___ not working properly.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: The singular subject "computer" takes "is".
-
-Q61. The postman ___ letters every morning.
-A) Deliver
-B) Delivers
-C) Delivering
-D) Have delivered
-Answer: B) Delivers
-Explanation: The singular subject "postman" takes "delivers".
-
-Q62. The nurses ___ care of the patients.
-A) Takes
-B) Taking
-C) Has taken
-D) Take
-Answer: D) Take
-Explanation: The plural subject "nurses" agrees with "take".
-
-Q63. The nurse ___ care of the patient.
-A) Takes
-B) Take
-C) Taking
-D) Have taken
-Answer: A) Takes
-Explanation: The singular subject "nurse" takes "takes".
-
-Q64. Which sentence is grammatically correct?
-A) I is ready.
-B) I are ready.
-C) I am ready.
-D) I has ready.
-Answer: C) I am ready.
-Explanation: The pronoun "I" takes the present-tense verb "am".
-
-Q65. Which sentence contains correct subject-verb agreement?
-A) You is very helpful.
-B) You are very helpful.
-C) You am very helpful.
-D) You has very helpful.
-Answer: B) You are very helpful.
-Explanation: The pronoun "you" always takes "are" in the present tense of "be".
-
-Q66. The mechanic ___ vehicles every day.
-A) Repair
-B) Repairing
-C) Have repaired
-D) Repairs
-Answer: D) Repairs
-Explanation: The singular subject "mechanic" takes "repairs".
-
-Q67. The mechanics ___ vehicles every day.
-A) Repair
-B) Repairs
-C) Repairing
-D) Has repaired
-Answer: A) Repair
-Explanation: The plural subject "mechanics" takes "repair".
-
-Q68. The old man ___ walking slowly.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: The singular subject "man" agrees with "is".
-
-Q69. The old men ___ walking slowly.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural noun "men" takes "are".
-
-Q70. The gardener ___ the plants every evening.
-A) Water
-B) Watering
-C) Have watered
-D) Waters
-Answer: D) Waters
-Explanation: The singular subject "gardener" takes "waters".
-
-Q71. The gardeners ___ the plants every evening.
-A) Water
-B) Waters
-C) Watering
-D) Has watered
-Answer: A) Water
-Explanation: The plural subject "gardeners" takes the base verb "water".
-
-Q72. Choose the correct question.
-A) Do she like music?
-B) Does she likes music?
-C) Does she like music?
-D) Does she liking music?
-Answer: C) Does she like music?
-Explanation: A third-person singular subject takes "does", followed by the base verb.
-
-Q73. Choose the correct question with a plural subject.
-A) Does they play football?
-B) Do they play football?
-C) Do they plays football?
-D) Does they plays football?
-Answer: B) Do they play football?
-Explanation: The plural pronoun "they" takes "do" in questions.
-
-Q74. The clock ___ the correct time.
-A) Show
-B) Showing
-C) Have shown
-D) Shows
-Answer: D) Shows
-Explanation: The singular subject "clock" takes "shows".
-
-Q75. The clocks ___ different times.
-A) Show
-B) Shows
-C) Showing
-D) Has shown
-Answer: A) Show
-Explanation: The plural subject "clocks" takes "show".
-
-Q76. The passenger ___ waiting for the train.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: The singular subject "passenger" agrees with "is".
-
-Q77. The passengers ___ waiting for the train.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "passengers" agrees with "are".
-
-Q78. The lion ___ in the forest.
-A) Live
-B) Living
-C) Have lived
-D) Lives
-Answer: D) Lives
-Explanation: The singular subject "lion" takes "lives".
-
-Q79. Lions ___ in groups called prides.
-A) Live
-B) Lives
-C) Living
-D) Has lived
-Answer: A) Live
-Explanation: The plural subject "lions" takes the base verb "live".
-
-Q80. Which statement about subject-verb agreement is correct?
-A) Every subject takes a plural verb.
-B) Every subject takes a singular verb.
-C) A verb generally agrees with its subject in person and number.
-D) The verb never depends on the subject.
-Answer: C) A verb generally agrees with its subject in person and number.
-Explanation: Subject-verb agreement requires the verb to match the grammatical person and number of its subject.
-
-Q81. Ram and Shyam ___ good friends.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two subjects joined by "and" generally take a plural verb.
-
-Q82. My brother and sister ___ studying in the same school.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The compound subject refers to two different people and takes "are".
-
-Q83. The teacher and the principal ___ attending the meeting.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: Two distinct people joined by "and" require a plural verb.
-
-Q84. Tea and coffee ___ popular beverages.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: The compound subject refers to two different beverages and takes "are".
-
-Q85. Honesty and kindness ___ admirable qualities.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two separate qualities joined by "and" take a plural verb.
-
-Q86. The pen and the pencil ___ on the desk.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: Two separate objects joined by "and" form a plural subject.
-
-Q87. My mother and father ___ gone to the market.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The compound subject refers to two people and agrees with "have".
-
-Q88. Bread and butter ___ my usual breakfast.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: "Bread and butter" is treated as one combined meal in this sentence.
-
-Q89. The doctor and the nurse ___ working in the hospital.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two distinct subjects joined by "and" take a plural verb.
-
-Q90. The poet and philosopher, who is one person, ___ arrived.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: When two descriptions refer to the same person, the subject takes a singular verb.
-
-Q91. Mathematics and English ___ my favourite subjects.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The compound subject names two separate academic subjects.
-
-Q92. The owner and manager of the shop, Mr. Sharma, ___ present.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: Both titles refer to the same person, so the singular verb "is" is required.
-
-Q93. Gold and silver ___ precious metals.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two distinct metals joined by "and" form a plural subject.
-
-Q94. The captain and the coach ___ discussing the match.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The compound subject refers to two different people and takes "are".
-
-Q95. Rice and curry ___ my favourite meal.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Rice and curry" is considered one combined meal in this context.
-
-Q96. The cat and the dog ___ playing together.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: Two different animals joined by "and" require a plural verb.
-
-Q97. Both Ravi and Mohan ___ completed their homework.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: Subjects joined by "both...and" take a plural verb.
-
-Q98. The singer and the dancer ___ performing on the stage.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: Two separate performers form a plural subject.
-
-Q99. Slow and steady ___ the race.
-A) Wins
-B) Win
-C) Winning
-D) Have won
-Answer: A) Wins
-Explanation: In this proverb, "slow and steady" expresses a single combined idea and takes a singular verb.
-
-Q100. Which sentence correctly uses a compound subject?
-A) Ramesh and Suresh is brothers.
-B) Ramesh and Suresh has arrived.
-C) Ramesh and Suresh are brothers.
-D) Ramesh and Suresh was present.
-Answer: C) Ramesh and Suresh are brothers.
-Explanation: Two distinct subjects joined by "and" generally require a plural verb.
-
-Q101. The farmer and his son ___ working in the field.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two different people joined by "and" take a plural verb.
-
-Q102. The writer and editor, Mr. Verma, ___ received an award.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: Both titles refer to the same person, so a singular verb is required.
-
-Q103. Both the manager and the accountant ___ present today.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: Subjects joined by "both...and" take a plural verb.
-
-Q104. Health and education ___ important for national development.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: Two separate concepts joined by "and" take a plural verb.
-
-Q105. The horse and the donkey ___ standing near the fence.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: Two distinct animals form a plural subject.
-
-Q106. The principal and founder of the institution, Mrs. Sharma, ___ retiring this year.
-A) Are
-B) Is
-C) Am
-D) Were
-Answer: B) Is
-Explanation: Both descriptions refer to one person and require a singular verb.
-
-Q107. Reading and writing ___ essential language skills.
-A) Is
-B) Was
-C) Are
-D) Am
-Answer: C) Are
-Explanation: Reading and writing are two separate activities and take a plural verb.
-
-Q108. The table and the chairs ___ been repaired.
-A) Has
-B) Having
-C) Is
-D) Have
-Answer: D) Have
-Explanation: The compound subject takes the plural auxiliary "have".
-
-Q109. Both my cousins and my brother ___ interested in music.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Subjects connected by "both...and" require a plural verb.
-
-Q110. The actor and director, who is the same person, ___ attending the ceremony.
-A) Is
-B) Are
-C) Am
-D) Were
-Answer: A) Is
-Explanation: Two descriptions of the same person take a singular verb.
-
-Q111. The police officer and the security guard ___ standing outside.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: Two distinct people joined by "and" form a plural subject.
-
-Q112. Milk and cereal ___ my usual breakfast.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The combination is treated as a single meal in this context.
-
-Q113. The laptop and the printer ___ working properly.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: Two separate objects joined by "and" take a plural verb.
-
-Q114. Poverty and unemployment ___ serious social problems.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Two distinct social problems form a plural subject.
-
-Q115. Which sentence correctly uses a compound subject?
-A) My uncle and aunt is visiting us.
-B) My uncle and aunt has visited us.
-C) My uncle and aunt are visiting us.
-D) My uncle and aunt was visiting us.
-Answer: C) My uncle and aunt are visiting us.
-Explanation: Two people joined by "and" take a plural verb.
-
-Q116. Both the library and the laboratory ___ closed on Sundays.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Both...and" connects two subjects and requires a plural verb.
-
-Q117. The poet and the novelist ___ written several books.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: The separate articles indicate two different people.
-
-Q118. The secretary and treasurer of the club, Mr. Singh, ___ resigned.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: Both positions are held by one person, so "has" is correct.
-
-Q119. Apples and oranges ___ rich in vitamins.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: Two different kinds of fruit form a plural subject.
-
-Q120. The teacher and the librarian ___ organising the competition.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: Two distinct people joined by "and" require a plural verb.
-
-Q121. Peace and prosperity ___ desirable goals.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The sentence refers to two separate goals.
-
-Q122. The novelist and journalist, Ms. Roy, ___ published a new book.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: Both professions refer to the same individual.
-
-Q123. Both the father and the mother ___ responsible for their children.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: Subjects joined by "both...and" take a plural verb.
-
-Q124. The doors and windows ___ painted yesterday.
-A) Was
-B) Is
-C) Am
-D) Were
-Answer: D) Were
-Explanation: The plural compound subject requires "were" in the past tense.
-
-Q125. Which sentence contains incorrect subject-verb agreement?
-A) Ravi and Amit are classmates.
-B) The pen and the notebook is missing.
-C) Both girls have arrived.
-D) My father and mother are teachers.
-Answer: B) The pen and the notebook is missing.
-Explanation: Two separate objects joined by "and" require "are".
-
-Q126. The owner and founder of the company, Mr. Gupta, ___ an experienced businessman.
-A) Is
-B) Are
-C) Am
-D) Were
-Answer: A) Is
-Explanation: The compound description identifies one person.
-
-Q127. Science and technology ___ transformed modern life.
-A) Has
-B) Having
-C) Is
-D) Have
-Answer: D) Have
-Explanation: Two distinct fields joined by "and" take a plural verb.
-
-Q128. The knife and the fork ___ lying on the dining table.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: Two separate objects form a plural subject.
-
-Q129. Which compound subject takes a singular verb when referring to one combined meal?
-A) Bread and butter
-B) Ram and Mohan
-C) Books and notebooks
-D) Teachers and students
-Answer: A) Bread and butter
-Explanation: A compound subject representing a single combined idea can take a singular verb.
-
-Q130. Which rule generally applies to subjects joined by "and"?
-A) They always take a singular verb.
-B) They generally take a plural verb unless they represent one person, thing or idea.
-C) They never require a verb.
-D) They always take "has".
-Answer: B) They generally take a plural verb unless they represent one person, thing or idea.
-Explanation: Agreement depends on whether the compound subject represents separate entities or a single unit.
-
-Q131. Either Ram or Shyam ___ responsible for this mistake.
-A) Are
-B) Am
-C) Is
-D) Were
-Answer: C) Is
-Explanation: Two singular subjects joined by "either...or" take a singular verb.
-
-Q132. Neither the teacher nor the students ___ present yesterday.
-A) Was
-B) Is
-C) Am
-D) Were
-Answer: D) Were
-Explanation: The verb agrees with the nearer subject "students".
-
-Q133. Either the boys or their sister ___ going to the market.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The nearer subject "sister" is singular.
-
-Q134. Neither Rohan nor Mohan ___ completed the assignment.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: Both subjects are singular, so "has" is correct.
-
-Q135. Either the principal or the teachers ___ attending the conference.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: The verb agrees with the nearer plural subject "teachers".
-
-Q136. Neither the players nor the captain ___ ready for the match.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The nearer subject "captain" is singular.
-
-Q137. Either my father or my mother ___ coming to school.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: Both subjects joined by "either...or" are singular.
-
-Q138. Neither the books nor the notebook ___ on the desk.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The nearer subject "notebook" takes a singular verb.
-
-Q139. Either the manager or the employees ___ responsible for opening the office.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The verb agrees with the nearer plural subject "employees".
-
-Q140. Neither the dog nor the cat ___ hungry.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: Two singular subjects joined by "neither...nor" take a singular verb.
-
-Q141. Either you or I ___ responsible for the work.
-A) Am
-B) Is
-C) Are
-D) Has
-Answer: A) Am
-Explanation: The verb agrees with the nearer pronoun "I".
-
-Q142. Neither I nor you ___ at fault.
-A) Am
-B) Is
-C) Has
-D) Are
-Answer: D) Are
-Explanation: The nearer pronoun "you" takes "are".
-
-Q143. Either the doctor or the nurses ___ available at the hospital.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The nearer subject "nurses" is plural.
-
-Q144. Neither the students nor the teacher ___ arrived yet.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The nearer subject "teacher" requires "has".
-
-Q145. Either the pen or the pencil ___ suitable for this task.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: Both alternatives are singular.
-
-Q146. Neither the mother nor her children ___ at home yesterday.
-A) Was
-B) Were
-C) Is
-D) Am
-Answer: B) Were
-Explanation: The nearer subject "children" takes the plural past-tense verb "were".
-
-Q147. Either the girls or their brother ___ won the competition.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The nearer subject "brother" is singular.
-
-Q148. Neither the principal nor the teachers ___ agreed to the proposal.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: The nearer plural subject "teachers" agrees with "have".
-
-Q149. Choose the correct sentence.
-A) Either Ravi or Amit is coming.
-B) Either Ravi or Amit are coming.
-C) Either Ravi or Amit have coming.
-D) Either Ravi or Amit am coming.
-Answer: A) Either Ravi or Amit is coming.
-Explanation: Two singular alternatives require a singular verb.
-
-Q150. Neither the windows nor the door ___ open.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The verb agrees with the nearer singular subject "door".
-
-Q151. Either the captain or the players ___ responsible for the decision.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The nearer subject "players" requires a plural verb.
-
-Q152. Neither my uncle nor my aunt ___ visited us this year.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: Both subjects are singular and take "has".
-
-Q153. Either she or I ___ going to deliver the speech.
-A) Am
-B) Is
-C) Are
-D) Has
-Answer: A) Am
-Explanation: The verb agrees with the nearer subject "I".
-
-Q154. Neither you nor he ___ responsible for the delay.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The nearer pronoun "he" takes "is".
-
-Q155. Either the librarian or the assistants ___ the keys.
-A) Has
-B) Having
-C) Is having
-D) Have
-Answer: D) Have
-Explanation: The nearer subject "assistants" is plural.
-
-Q156. Neither the employees nor the manager ___ satisfied with the decision.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The singular subject "manager" is nearest to the verb.
-
-Q157. Either the bus or the train ___ available at this hour.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: Both alternative subjects are singular.
-
-Q158. Neither the boys nor the girls ___ completed the project.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: Both subjects are plural and require "have".
-
-Q159. Either my parents or my brother ___ attending the ceremony.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The nearer subject "brother" takes a singular verb.
-
-Q160. Which sentence is grammatically correct?
-A) Neither Ram nor Shyam are absent.
-B) Neither Ram nor Shyam have absent.
-C) Neither Ram nor Shyam is absent.
-D) Neither Ram nor Shyam am absent.
-Answer: C) Neither Ram nor Shyam is absent.
-Explanation: Two singular subjects joined by "neither...nor" take a singular verb.
-
-Q161. Either the shopkeeper or the customers ___ mistaken.
-A) Are
-B) Is
-C) Am
-D) Has
-Answer: A) Are
-Explanation: The nearer plural subject "customers" requires "are".
-
-Q162. Neither the children nor their father ___ watching television.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The nearer subject "father" is singular.
-
-Q163. Either the headmaster or the teachers ___ signed the documents.
-A) Has
-B) Having
-C) Is
-D) Have
-Answer: D) Have
-Explanation: The nearer plural subject "teachers" takes "have".
-
-Q164. Neither the pencils nor the eraser ___ missing.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The nearer subject "eraser" requires a singular verb.
-
-Q165. Either the sisters or their mother ___ preparing dinner.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The verb agrees with the nearer subject "mother".
-
-Q166. Neither the doctor nor the pharmacist ___ available yesterday.
-A) Were
-B) Was
-C) Are
-D) Am
-Answer: B) Was
-Explanation: Both subjects are singular, so the singular past-tense verb "was" is correct.
-
-Q167. Either the officers or the clerk ___ made the mistake.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The nearer singular subject "clerk" takes "has".
-
-Q168. Neither the passengers nor the driver ___ injured in the accident.
-A) Were
-B) Are
-C) Was
-D) Am
-Answer: C) Was
-Explanation: The nearer subject "driver" is singular.
-
-Q169. Either the chair or the tables ___ to be moved.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The nearer plural subject "tables" takes "have".
-
-Q170. Neither the teachers nor the students ___ willing to cancel the event.
-A) Is
-B) Are
-C) Am
-D) Has
-Answer: B) Are
-Explanation: Both subjects are plural and require "are".
-
-Q171. Either he or they ___ responsible for the arrangement.
-A) Is
-B) Am
-C) Has
-D) Are
-Answer: D) Are
-Explanation: The nearer pronoun "they" takes a plural verb.
-
-Q172. Neither they nor she ___ interested in the competition.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The nearer pronoun "she" requires "is".
-
-Q173. Either the engineer or the workers ___ completed the repairs.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The nearer subject "workers" is plural.
-
-Q174. Neither the mobile phone nor the computer ___ working properly.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: Both alternative subjects are singular.
-
-Q175. Which sentence contains incorrect subject-verb agreement?
-A) Either Ravi or Mohan is present.
-B) Neither the teacher nor the students are ready.
-C) Either the girls or the boy is coming.
-D) Neither the boys nor their father are present.
-Answer: D) Neither the boys nor their father are present.
-Explanation: The nearer singular subject "father" requires "is".
-
-Q176. Either the football players or their coach ___ speaking to the reporters.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The nearer singular subject "coach" takes "is".
-
-Q177. Neither the owner nor the workers ___ received the notice.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The verb agrees with the nearer plural subject "workers".
-
-Q178. Either the teacher or the student ___ the correct answer.
-A) Know
-B) Knows
-C) Knowing
-D) Have known
-Answer: B) Knows
-Explanation: Both subjects are singular, so "knows" is correct.
-
-Q179. Neither my brother nor my sisters ___ this television programme.
-A) Likes
-B) Liking
-C) Has liked
-D) Like
-Answer: D) Like
-Explanation: The nearer plural subject "sisters" takes the base verb "like".
-
-Q180. Which rule applies when subjects are joined by "either...or" or "neither...nor"?
-A) The verb always agrees with the first subject.
-B) The verb is always singular.
-C) The verb generally agrees with the subject nearer to it.
-D) The verb is always plural.
-Answer: C) The verb generally agrees with the subject nearer to it.
-Explanation: The proximity rule is generally applied to subjects joined by these correlative conjunctions.
-
-Q181. Each student ___ given a notebook yesterday.
-A) Was
-B) Were
-C) Are
-D) Am
-Answer: A) Was
-Explanation: "Each" treats the members of a group individually and takes a singular verb.
-
-Q182. Every child ___ the right to education.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Every child" is a singular subject and requires "has".
-
-Q183. Everyone ___ ready for the examination.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Everyone" is grammatically singular.
-
-Q184. Everybody ___ invited to the ceremony yesterday.
-A) Were
-B) Are
-C) Was
-D) Am
-Answer: C) Was
-Explanation: "Everybody" takes a singular verb.
-
-Q185. Each of the boys ___ a school uniform.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The subject "each" is singular despite the plural noun following "of".
-
-Q186. Every student ___ to follow the school rules.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Every student" requires a singular verb.
-
-Q187. Everyone in the classroom ___ completed the assignment.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Everyone" is a singular indefinite pronoun.
-
-Q188. Everybody ___ the importance of discipline.
-A) Know
-B) Knowing
-C) Knows
-D) Have known
-Answer: C) Knows
-Explanation: "Everybody" takes a third-person singular present-tense verb.
-
-Q189. Each of the books ___ a different cover.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The subject is "each", which requires a singular verb.
-
-Q190. Every teacher ___ responsible for maintaining discipline.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Every teacher" is grammatically singular.
-
-Q191. Each boy and each girl ___ given a certificate yesterday.
-A) Were
-B) Are
-C) Am
-D) Was
-Answer: D) Was
-Explanation: When "each" precedes both singular subjects, the traditional agreement rule requires a singular verb.
-
-Q192. Every man and every woman ___ entitled to equal rights.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: Repeated "every" treats the subjects individually and takes a singular verb.
-
-Q193. Everyone ___ to succeed in life.
-A) Wants
-B) Want
-C) Wanting
-D) Have wanted
-Answer: A) Wants
-Explanation: "Everyone" takes a singular present-tense verb.
-
-Q194. Each of the players ___ received a medal.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Each of" followed by a plural noun takes a singular verb.
-
-Q195. Everybody ___ enjoying the cultural programme.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Everybody" is grammatically singular.
-
-Q196. Every room in the building ___ a window.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The singular subject "every room" agrees with "has".
-
-Q197. Each of the questions ___ equally important.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The verb agrees with "each", not the plural noun "questions".
-
-Q198. Which sentence correctly uses "everyone"?
-A) Everyone are happy.
-B) Everyone is happy.
-C) Everyone am happy.
-D) Everyone have happy.
-Answer: B) Everyone is happy.
-Explanation: "Everyone" requires a singular verb.
-
-Q199. Every member of the committee ___ received the invitation.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Every member" is a singular subject.
-
-Q200. Everybody in the village ___ this story.
-A) Know
-B) Knowing
-C) Knows
-D) Have known
-Answer: C) Knows
-Explanation: "Everybody" takes the third-person singular verb "knows".
-
-
-
-Q201. Each of the houses ___ a beautiful garden.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Each of" takes a singular verb even when followed by a plural noun.
-
-Q202. Every flower in the garden ___ beautiful.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Every flower" is a singular subject.
-
-Q203. Everybody ___ to participate in the competition.
-A) Want
-B) Wanting
-C) Have wanted
-D) Wants
-Answer: D) Wants
-Explanation: "Everybody" takes a third-person singular verb.
-
-Q204. Each of the workers ___ paid yesterday.
-A) Were
-B) Are
-C) Was
-D) Have
-Answer: C) Was
-Explanation: The singular subject "each" requires "was".
-
-Q205. Everyone ___ a different opinion.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "Everyone" is grammatically singular.
-
-Q206. Every village in this district ___ a primary school.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Every village" takes a singular verb.
-
-Q207. Each of the participants ___ a unique identification number.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The verb agrees with the singular subject "each".
-
-Q208. Everybody ___ the rules of the game.
-A) Understand
-B) Understanding
-C) Understands
-D) Have understood
-Answer: C) Understands
-Explanation: "Everybody" requires a singular present-tense verb.
-
-Q209. Every pen and every pencil ___ counted yesterday.
-A) Was
-B) Were
-C) Are
-D) Have
-Answer: A) Was
-Explanation: Repeated "every" treats the objects individually and takes a singular verb.
-
-Q210. Each of the girls ___ wearing a blue dress.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Each" is singular and agrees with "is".
-
-Q211. Everyone in the audience ___ the performance.
-A) Enjoy
-B) Enjoys
-C) Enjoying
-D) Have enjoyed
-Answer: B) Enjoys
-Explanation: The singular pronoun "everyone" takes "enjoys".
-
-Q212. Every page of this book ___ useful information.
-A) Contain
-B) Containing
-C) Contains
-D) Have contained
-Answer: C) Contains
-Explanation: The subject "every page" is singular.
-
-Q213. The students each ___ a separate notebook.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: When "each" follows a plural subject, the verb agrees with that plural subject.
-
-Q214. Each of the students ___ submitted the application.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: When "each" is the subject, it requires a singular verb.
-
-Q215. Everybody ___ present at the meeting yesterday.
-A) Were
-B) Was
-C) Are
-D) Am
-Answer: B) Was
-Explanation: "Everybody" takes a singular past-tense verb.
-
-Q216. Every passenger ___ to carry a valid ticket.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Every passenger" requires the singular auxiliary "has".
-
-Q217. Choose the correct sentence.
-A) Each of the boys is intelligent.
-B) Each of the boys are intelligent.
-C) Each of the boys am intelligent.
-D) Each of the boys have intelligent.
-Answer: A) Each of the boys is intelligent.
-Explanation: The singular subject "each" takes "is".
-
-Q218. Which sentence contains incorrect subject-verb agreement?
-A) Everyone is ready.
-B) Each student has a book.
-C) Everybody knows the answer.
-D) Every child are happy.
-Answer: D) Every child are happy.
-Explanation: "Every child" requires the singular verb "is".
-
-Q219. Every one of these machines ___ properly.
-A) Work
-B) Works
-C) Working
-D) Have worked
-Answer: B) Works
-Explanation: "Every one" is singular despite the plural noun "machines".
-
-Q220. Each of the answers ___ correct.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Each" takes a singular verb.
-
-Q221. Everybody ___ been informed about the new schedule.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "Everybody" agrees with the singular auxiliary "has".
-
-Q222. Every citizen ___ certain responsibilities.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Every citizen" is grammatically singular.
-
-Q223. Each of these roads ___ to the railway station.
-A) Lead
-B) Leads
-C) Leading
-D) Have led
-Answer: B) Leads
-Explanation: The singular subject "each" requires "leads".
-
-Q224. Everyone ___ treated equally under the rules.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Everyone" takes a singular verb.
-
-Q225. Every tree in the park ___ regularly watered.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The subject "every tree" is singular.
-
-Q226. Each of the candidates ___ passed the interview.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Each of the candidates" takes a singular verb.
-
-Q227. Everybody ___ that honesty is important.
-A) Believe
-B) Believes
-C) Believing
-D) Have believed
-Answer: B) Believes
-Explanation: "Everybody" requires the singular verb "believes".
-
-Q228. Which sentence correctly uses "each" after a plural subject?
-A) The players each has a uniform.
-B) The players each is ready.
-C) The players each have a uniform.
-D) The players each was ready.
-Answer: C) The players each have a uniform.
-Explanation: The verb agrees with the plural subject "players".
-
-Q229. Every boy and every girl ___ expected to follow the instructions.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: Repeated "every" before singular nouns generally requires a singular verb.
-
-Q230. Which statement about "each", "every", "everyone" and "everybody" is correct?
-A) They always require plural verbs.
-B) They are used only with past-tense verbs.
-C) They never affect subject-verb agreement.
-D) When they function as singular subjects or determine singular subjects, they require singular verbs.
-Answer: D) When they function as singular subjects or determine singular subjects, they require singular verbs.
-Explanation: These expressions generally refer to individuals and require singular agreement.
-
-Q231. The committee ___ submitted its final report.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The committee is acting as a single unit and takes a singular verb.
-
-Q232. The team ___ won its first match of the season.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The team is considered one unit.
-
-Q233. The members of the jury ___ expressing different opinions.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The plural subject "members" requires a plural verb.
-
-Q234. The audience ___ remained silent throughout the performance.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The audience is treated as a single collective unit.
-
-Q235. The police ___ investigating the case.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: "Police" normally takes a plural verb.
-
-Q236. The family ___ celebrating its annual reunion.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The family is considered one collective unit.
-
-Q237. The cattle ___ grazing in the field.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Cattle" is a plural collective noun and takes a plural verb.
-
-Q238. The class ___ completed its project successfully.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The class is acting as one group.
-
-Q239. The army ___ established its headquarters.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The army is considered a single organisation.
-
-Q240. The members of the committee ___ discussing their individual proposals.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The plural subject "members" requires "are".
-
-Q241. A flock of birds ___ flying over the lake.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The head noun "flock" is singular.
-
-Q242. The government ___ announced its new policy.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The government is acting as a single authority.
-
-Q243. A herd of elephants ___ moving towards the river.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular collective noun "herd" takes "is".
-
-Q244. The police ___ arrested the suspect.
-A) Has
-B) Having
-C) Is
-D) Have
-Answer: D) Have
-Explanation: "Police" takes a plural verb.
-
-Q245. The jury ___ delivered its unanimous verdict.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The jury is acting as a single unit.
-
-Q246. The staff members ___ attending a training programme.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: The subject "staff members" is plural.
-
-Q247. A bunch of grapes ___ lying on the table.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular head noun "bunch" determines the verb.
-
-Q248. The orchestra ___ performed its final composition.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The orchestra is treated as one performing group.
-
-Q249. The crew members ___ preparing for their individual duties.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural noun "members" takes "are".
-
-Q250. A pack of wolves ___ moving through the forest.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The collective noun "pack" is singular.
-
-Q251. The public ___ been informed through an official notice.
-A) Has
-B) Having
-C) Is
-D) Am
-Answer: A) Has
-Explanation: The public is treated as a collective unit in this sentence.
-
-Q252. Several groups of students ___ participating in the exhibition.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The head noun "groups" is plural.
-
-Q253. The board of directors ___ approved its annual budget.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The board is acting as a single decision-making body.
-
-Q254. The crowd ___ gathered near the entrance.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The crowd is considered a single collective group.
-
-Q255. The committee members ___ signed their individual declarations.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The subject "committee members" is plural.
-
-Q256. A collection of rare books ___ displayed in the museum.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The singular head noun "collection" takes "is".
-
-Q257. The choir ___ performing its opening song.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The choir is performing as a single group.
-
-Q258. The cattle ___ been moved to another field.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: "Cattle" requires a plural verb.
-
-Q259. A swarm of bees ___ approaching the garden.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular collective noun "swarm" determines the verb.
-
-Q260. The company ___ expanded its operations.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The company is considered a single organisation.
-
-Q261. The police officers ___ questioning the witnesses.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Police officers" is a plural subject.
-
-Q262. The panel ___ reached its final decision.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The panel is acting as one decision-making unit.
-
-Q263. A fleet of ships ___ approaching the harbour.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular collective noun "fleet" takes "is".
-
-Q264. The teams ___ preparing for the tournament.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Teams" is the plural form of the collective noun "team".
-
-Q265. The association ___ published its annual report.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The association is considered a single organisation.
-
-Q266. The audience members ___ returning to their seats.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: The subject "audience members" is plural.
-
-Q267. A bundle of sticks ___ lying near the door.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular head noun "bundle" requires "is".
-
-Q268. The organisation ___ revised its membership rules.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The organisation is acting as one entity.
-
-Q269. The families ___ living in different parts of the city.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Families" is plural and takes "are".
-
-Q270. The delegation ___ completed its official visit.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The delegation is considered a single group.
-
-Q271. Which sentence correctly uses a collective noun as a single unit?
-A) The team has achieved its goal.
-B) The team have achieved its goal.
-C) The team are achieved its goal.
-D) The team having achieved its goal.
-Answer: A) The team has achieved its goal.
-Explanation: The team is acting collectively and takes "has".
-
-Q272. Which sentence contains incorrect subject-verb agreement?
-A) The police are investigating.
-B) The cattle are grazing.
-C) The committee has issued its report.
-D) The police is investigating.
-Answer: D) The police is investigating.
-Explanation: "Police" normally requires a plural verb.
-
-Q273. A group of tourists ___ visiting the museum.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The singular head noun "group" takes "is".
-
-Q274. The club ___ organised its annual sports event.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The club is treated as a single organisation.
-
-Q275. The crew ___ completed its assigned mission.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The crew is acting as one collective unit.
-
-Q276. Which of the following collective nouns normally takes a plural verb?
-A) Committee
-B) Orchestra
-C) Jury
-D) Cattle
-Answer: D) Cattle
-Explanation: "Cattle" is grammatically plural.
-
-Q277. The jury members ___ unable to agree with one another.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "jury members" requires "are".
-
-Q278. A troop of monkeys ___ crossing the road.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The singular collective noun "troop" takes "is".
-
-Q279. Which sentence uses a plural collective noun correctly?
-A) The police have received the complaint.
-B) The police has received the complaint.
-C) The police is receiving the complaint.
-D) The police was receiving the complaint.
-Answer: A) The police have received the complaint.
-Explanation: "Police" takes the plural auxiliary "have".
-
-Q280. Which statement about collective nouns is correct?
-A) Collective nouns always take plural verbs.
-B) Collective nouns never take singular verbs.
-C) All collective nouns follow exactly the same agreement rule.
-D) Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members.
-Answer: D) Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members.
-Explanation: Collective noun agreement depends on meaning and language variety, particularly in British English.
-
-Q281. Someone ___ knocking at the door.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Someone" is a singular indefinite pronoun.
-
-Q282. Nobody ___ the correct answer.
-A) Knows
-B) Know
-C) Knowing
-D) Have known
-Answer: A) Knows
-Explanation: "Nobody" requires a singular verb.
-
-Q283. Several of the students ___ absent yesterday.
-A) Was
-B) Is
-C) Am
-D) Were
-Answer: D) Were
-Explanation: The indefinite pronoun "several" takes a plural verb.
-
-Q284. Something ___ wrong with this machine.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Something" is grammatically singular.
-
-Q285. Both of the answers ___ correct.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: "Both" refers to two things and requires a plural verb.
-
-Q286. Anybody who ___ interested may join the club.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Who" refers to the singular indefinite pronoun "anybody".
-
-Q287. Many of the workers ___ completed their assignments.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: "Many" refers to multiple individuals and takes a plural verb.
-
-Q288. Nothing ___ impossible with determination.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Nothing" is a singular indefinite pronoun.
-
-Q289. Somebody ___ left a bag in the classroom.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "Somebody" requires a singular auxiliary verb.
-
-Q290. Few of the participants ___ qualified for the final round.
-A) Has
-B) Having
-C) Is
-D) Have
-Answer: D) Have
-Explanation: "Few" refers to a plural number of people.
-
-Q291. Everything ___ ready for the celebration.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Everything" takes a singular verb.
-
-Q292. All of the books ___ arranged neatly.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: "All" refers to the plural noun "books" and takes a plural verb.
-
-Q293. All of the water ___ been used.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "All" refers to the uncountable noun "water" and takes a singular verb.
-
-Q294. Most of the students ___ preparing for the examination.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Most" refers to the plural noun "students".
-
-Q295. Most of the food ___ already been eaten.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Most" refers to the uncountable noun "food" and takes a singular verb.
-
-Q296. Anyone who ___ the answer should raise a hand.
-A) Know
-B) Knowing
-C) Knows
-D) Have known
-Answer: C) Knows
-Explanation: "Anyone" is singular, so the relative clause requires "knows".
-
-Q297. None of the milk ___ fresh.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "None" refers to the uncountable noun "milk" and takes a singular verb.
-
-Q298. Some of the apples ___ rotten.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Some" refers to the plural noun "apples".
-
-Q299. Some of the sugar ___ dissolved in the water.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Some" refers to the uncountable noun "sugar" and takes a singular verb.
-
-Q300. Which sentence correctly uses an indefinite pronoun?
-A) Someone have called you.
-B) Nobody know the answer.
-C) Several of the students are absent.
-D) Everything are ready.
-Answer: C) Several of the students are absent.
-Explanation: The indefinite pronoun "several" takes a plural verb.
-
-
-Q301. Somebody ___ waiting for you outside.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Somebody" is a singular indefinite pronoun.
-
-Q302. Several of these machines ___ repairing.
-A) Need
-B) Needs
-C) Needing
-D) Has needed
-Answer: A) Need
-Explanation: "Several" refers to more than one thing and takes a plural verb.
-
-Q303. Nobody in the office ___ the password.
-A) Know
-B) Knowing
-C) Have known
-D) Knows
-Answer: D) Knows
-Explanation: "Nobody" requires a singular verb.
-
-Q304. Both of my friends ___ interested in photography.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Both" refers to two people and takes a plural verb.
-
-Q305. Anything ___ possible with proper preparation.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Anything" is grammatically singular.
-
-Q306. Many of the books ___ missing from the library.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: "Many" refers to multiple books and takes a plural verb.
-
-Q307. Someone ___ broken the classroom window.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Someone" takes a singular auxiliary verb.
-
-Q308. Few of the passengers ___ carrying luggage.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Few" is a plural indefinite pronoun.
-
-Q309. Everything in this shop ___ expensive.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Everything" requires a singular verb.
-
-Q310. Most of the houses ___ damaged during the storm yesterday.
-A) Was
-B) Is
-C) Were
-D) Am
-Answer: C) Were
-Explanation: "Most" refers to the plural noun "houses" and takes "were".
-
-Q311. Nobody ___ been able to solve this puzzle.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Nobody" is grammatically singular.
-
-Q312. All of the furniture ___ been delivered.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "All" refers to the uncountable noun "furniture" and takes a singular verb.
-
-Q313. Some of the children ___ playing outside.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: "Some" refers to the plural noun "children".
-
-Q314. Something ___ happened to my computer.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Something" takes the singular auxiliary "has".
-
-Q315. Much of the work ___ already been completed.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Much" refers to an uncountable quantity and takes a singular verb.
-
-Q316. Which sentence contains incorrect subject-verb agreement?
-A) Somebody is calling you.
-B) Both are correct.
-C) Several have arrived.
-D) Nobody are interested.
-Answer: D) Nobody are interested.
-Explanation: "Nobody" requires the singular verb "is".
-
-Q317. Neither of the two answers ___ correct according to the traditional agreement rule.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: In formal school grammar, "neither of" generally takes a singular verb.
-
-Q318. All of the money ___ been spent.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Money" is uncountable, so "all of the money" takes a singular verb.
-
-Q319. Others ___ waiting for their turn.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Others" is a plural indefinite pronoun.
-
-Q320. Anybody who ___ a valid ticket may enter.
-A) Have
-B) Having
-C) Are having
-D) Has
-Answer: D) Has
-Explanation: "Anybody" is singular, so the relative clause requires "has".
-
-Q321. Some of the information ___ incorrect.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Information" is uncountable and requires singular agreement.
-
-Q322. Several of my relatives ___ in Bihar.
-A) Lives
-B) Living
-C) Live
-D) Has lived
-Answer: C) Live
-Explanation: "Several" takes a plural verb.
-
-Q323. No one ___ allowed to enter without permission.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "No one" is a singular indefinite pronoun.
-
-Q324. Most of the rice ___ been cooked.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Rice" is uncountable, so the verb is singular.
-
-Q325. Which sentence correctly uses "few"?
-A) Few of the students understand the lesson.
-B) Few of the students understands the lesson.
-C) Few of the students is understanding the lesson.
-D) Few of the students has understood the lesson.
-Answer: A) Few of the students understand the lesson.
-Explanation: "Few" refers to multiple individuals and takes a plural verb.
-
-Q326. Either of these two roads ___ to the railway station.
-A) Lead
-B) Leading
-C) Leads
-D) Have led
-Answer: C) Leads
-Explanation: In formal grammar, "either of" generally takes a singular verb.
-
-Q327. Nothing in these documents ___ changed.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The singular pronoun "nothing" determines the verb.
-
-Q328. Which indefinite pronoun always refers to more than one person or thing?
-A) Someone
-B) Nobody
-C) Anything
-D) Several
-Answer: D) Several
-Explanation: "Several" refers to multiple people or things.
-
-Q329. Which sentence correctly uses "all" with an uncountable noun?
-A) All of the milk is fresh.
-B) All of the milk are fresh.
-C) All of the milk were fresh.
-D) All of the milk have fresh.
-Answer: A) All of the milk is fresh.
-Explanation: "All" takes singular agreement when referring to an uncountable noun.
-
-Q330. Which statement about indefinite pronouns is correct?
-A) All indefinite pronouns take singular verbs.
-B) All indefinite pronouns take plural verbs.
-C) Some take singular verbs, some take plural verbs, and others depend on context.
-D) Indefinite pronouns never function as subjects.
-Answer: C) Some take singular verbs, some take plural verbs, and others depend on context.
-Explanation: Agreement varies according to the indefinite pronoun and its reference.
-
-Q331. Water ___ essential for life.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Water" is an uncountable noun and takes a singular verb.
-
-Q332. The furniture in this room ___ expensive.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Furniture" is uncountable and grammatically singular.
-
-Q333. The information you provided ___ useful.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Information" takes a singular verb.
-
-Q334. Milk ___ calcium.
-A) Contain
-B) Containing
-C) Contains
-D) Have contained
-Answer: C) Contains
-Explanation: The uncountable noun "milk" requires a singular present-tense verb.
-
-Q335. The luggage ___ arrived at the airport.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "Luggage" is uncountable and takes "has".
-
-Q336. His advice ___ very helpful.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Advice" is an uncountable noun and takes a singular verb.
-
-Q337. The equipment ___ working properly.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Equipment" is grammatically singular.
-
-Q338. Knowledge ___ a person to make better decisions.
-A) Help
-B) Helping
-C) Helps
-D) Have helped
-Answer: C) Helps
-Explanation: The uncountable noun "knowledge" takes "helps".
-
-Q339. The rice ___ ready to serve.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Rice" is an uncountable noun.
-
-Q340. The bread ___ become stale.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Bread" takes a singular verb when referring to food generally.
-
-Q341. The traffic ___ moving slowly.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Traffic" is uncountable and takes "is".
-
-Q342. The homework ___ been completed.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Homework" is uncountable and requires singular agreement.
-
-Q343. Honesty ___ an important virtue.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The abstract uncountable noun "honesty" takes a singular verb.
-
-Q344. The machinery ___ installed yesterday.
-A) Were
-B) Are
-C) Am
-D) Was
-Answer: D) Was
-Explanation: "Machinery" is an uncountable noun and takes "was".
-
-Q345. The money in my wallet ___ missing.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Money" is grammatically singular.
-
-Q346. The sugar ___ completely dissolved.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Sugar" is an uncountable noun.
-
-Q347. The scenery of this place ___ beautiful.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Scenery" is uncountable and takes a singular verb.
-
-Q348. The stationery ___ been purchased.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Stationery" is an uncountable noun.
-
-Q349. The evidence ___ sufficient to support the conclusion.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Evidence" is uncountable and requires singular agreement.
-
-Q350. The news ___ surprising.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: Although "news" ends in "s", it is grammatically singular.
-
-Q351. The weather ___ pleasant today.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Weather" is an uncountable noun.
-
-Q352. The electricity supply ___ been restored.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: The singular subject "electricity supply" requires "has".
-
-Q353. The research ___ produced useful results.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "Research" is generally uncountable when referring to investigative work.
-
-Q354. The progress of the students ___ satisfactory.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The head noun "progress" is uncountable.
-
-Q355. The rubbish ___ collected every morning.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Rubbish" is an uncountable noun.
-
-Q356. The jewellery ___ kept in a safe place.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "Jewellery" is uncountable and takes a singular verb.
-
-Q357. The air in this room ___ fresh.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: "Air" is an uncountable noun.
-
-Q358. The software ___ been updated.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Software" is uncountable and requires singular agreement.
-
-Q359. The clothing displayed in this shop ___ fashionable.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Clothing" is an uncountable noun.
-
-Q360. The poetry in this collection ___ inspired many readers.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Poetry" is uncountable and takes a singular verb.
-
-Q361. Which sentence correctly uses an uncountable noun?
-A) The furniture are new.
-B) The furniture is new.
-C) The furniture have new.
-D) The furniture were new today.
-Answer: B) The furniture is new.
-Explanation: "Furniture" requires a singular verb.
-
-Q362. Two pieces of advice ___ given to me yesterday.
-A) Was
-B) Is
-C) Were
-D) Am
-Answer: C) Were
-Explanation: The countable head noun "pieces" is plural.
-
-Q363. A piece of information ___ missing from the report.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular head noun "piece" takes "is".
-
-Q364. Three bottles of water ___ on the table.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The plural head noun "bottles" determines the verb.
-
-Q365. A glass of milk ___ sufficient for this recipe.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The singular head noun "glass" takes a singular verb.
-
-Q366. The dust on these shelves ___ been removed.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Dust" is uncountable and takes "has".
-
-Q367. Which of the following nouns normally takes a singular verb?
-A) Information
-B) Students
-C) Books
-D) Chairs
-Answer: A) Information
-Explanation: "Information" is an uncountable noun.
-
-Q368. Which sentence contains incorrect subject-verb agreement?
-A) The equipment is ready.
-B) The luggage has arrived.
-C) The advice is useful.
-D) The machinery are working.
-Answer: D) The machinery are working.
-Explanation: "Machinery" requires the singular verb "is".
-
-Q369. Several items of furniture ___ been sold.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: The head noun "items" is plural, so "have" is correct.
-
-Q370. Which statement about uncountable nouns is correct?
-A) They always take plural verbs.
-B) They never function as subjects.
-C) They generally take singular verbs when used as subjects.
-D) They always require the auxiliary "are".
-Answer: C) They generally take singular verbs when used as subjects.
-Explanation: Uncountable nouns are generally treated as grammatically singular.
-
-Q371. Mathematics ___ my favourite subject.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Mathematics" is the name of an academic subject and takes a singular verb.
-
-Q372. Ten kilometres ___ a long distance to walk.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: A measurement of distance treated as one unit takes a singular verb.
-
-Q373. A number of students ___ absent today.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "A number of" followed by a plural noun takes a plural verb.
-
-Q374. The number of students in this school ___ increased.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "The number of" refers to a single total and takes a singular verb.
-
-Q375. Physics ___ an important branch of science.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The name of the academic subject "Physics" takes a singular verb.
-
-Q376. Five hundred rupees ___ enough to purchase this book.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: A sum of money considered one amount takes a singular verb.
-
-Q377. The scissors ___ lying on the table.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Scissors" is a plural-only noun and takes a plural verb.
-
-Q378. A pair of scissors ___ lying on the table.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The head noun "pair" is singular.
-
-Q379. The teacher, along with his students, ___ attending the function.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The phrase "along with his students" does not change the number of the subject "teacher".
-
-Q380. The boys, together with their coach, ___ preparing for the competition.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The verb agrees with the main plural subject "boys".
-
-Q381. More than one student ___ received a scholarship.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: "More than one" followed by a singular noun generally takes a singular verb.
-
-Q382. Many a student ___ made this mistake.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Many a" is followed by a singular noun and a singular verb.
-
-Q383. Two hours ___ sufficient to complete this examination.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: A period of time considered one duration takes a singular verb.
-
-Q384. The trousers ___ too long for me.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Trousers" is a plural-only noun.
-
-Q385. A pair of trousers ___ hanging in the cupboard.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The singular head noun "pair" determines the verb.
-
-Q386. The principal, as well as the teachers, ___ invited to the ceremony.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The verb agrees with the main subject "principal", not the noun following "as well as".
-
-Q387. The rich ___ not always happy.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: "The rich" refers collectively to rich people and takes a plural verb.
-
-Q388. The poor ___ access to basic facilities.
-A) Needs
-B) Needing
-C) Has needed
-D) Need
-Answer: D) Need
-Explanation: "The poor" refers to poor people collectively and requires a plural verb.
-
-Q389. One of my friends ___ a doctor.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The subject "one" is singular.
-
-Q390. One of the books ___ missing from the shelf.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The verb agrees with "one", not the plural noun "books".
-
-Q391. There ___ a book on the desk.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: In a "there" construction, the verb agrees with the following subject "a book".
-
-Q392. There ___ several books on the desk.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: The following subject "several books" is plural.
-
-Q393. Fifty percent of the students ___ passed the examination.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: Percentage expressions agree with the noun they refer to, which is plural here.
-
-Q394. Fifty percent of the work ___ been completed.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The percentage refers to the uncountable noun "work", so the verb is singular.
-
-Q395. Half of the cake ___ been eaten.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "Half" refers to a singular cake and takes a singular verb.
-
-Q396. Half of the students ___ attending the seminar.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "Half" refers to the plural noun "students".
-
-Q397. The quality of these products ___ improved.
-A) Have
-B) Has
-C) Having
-D) Are
-Answer: B) Has
-Explanation: The singular head noun "quality" determines the verb.
-
-Q398. The prices of these products ___ increased.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: The head noun "prices" is plural.
-
-Q399. Reading books ___ a good habit.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: A gerund phrase functioning as a single subject generally takes a singular verb.
-
-Q400. To help others ___ a noble act.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: An infinitive phrase functioning as the subject generally takes a singular verb.
-
-
-Q401. Economics ___ an interesting subject.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: Economics is the name of an academic subject and takes a singular verb.
-
-Q402. The United States ___ a federal republic.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The name of a country is treated as a singular subject.
-
-Q403. The Arabian Nights ___ a famous collection of stories.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The title of a literary work takes a singular verb.
-
-Q404. Two-thirds of the land ___ covered with trees.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The fraction refers to the uncountable noun "land" and takes a singular verb.
-
-Q405. Two-thirds of the workers ___ completed their tasks.
-A) Have
-B) Has
-C) Having
-D) Is
-Answer: A) Have
-Explanation: The fraction refers to the plural noun "workers".
-
-Q406. The cattle in the field ___ healthy.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: Cattle is a plural noun and requires a plural verb.
-
-Q407. Measles ___ an infectious disease.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The name of the disease "measles" takes a singular verb.
-
-Q408. The captain, accompanied by his players, ___ arrived.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: The verb agrees with the main singular subject "captain".
-
-Q409. Here ___ the documents you requested.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: The subject "documents" is plural and follows the verb.
-
-Q410. Here ___ your admission letter.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The following subject "admission letter" is singular.
-
-Q411. The proceeds from the exhibition ___ donated to charity yesterday.
-A) Was
-B) Is
-C) Am
-D) Were
-Answer: D) Were
-Explanation: "Proceeds" is a plural noun and takes a plural verb.
-
-Q412. Statistics ___ a branch of mathematics.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: Statistics takes a singular verb when referring to an academic discipline.
-
-Q413. The statistics in this report ___ inaccurate.
-A) Are
-B) Is
-C) Am
-D) Was
-Answer: A) Are
-Explanation: Statistics takes a plural verb when referring to numerical data.
-
-Q414. The means of transport available in this village ___ limited.
-A) Is
-B) Are
-C) Am
-D) Has
-Answer: B) Are
-Explanation: "Means" refers to multiple methods of transport in this context.
-
-Q415. A means of communication ___ necessary in an emergency.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: "A means" refers to one method and takes a singular verb.
-
-Q416. She is one of the students who ___ won scholarships.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: The relative pronoun "who" refers to the plural noun "students".
-
-Q417. She is the only one of the students who ___ won a scholarship.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: "The only one" identifies a single student and requires a singular verb.
-
-Q418. What he says ___ true.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: A noun clause functioning as a single subject generally takes a singular verb.
-
-Q419. Five kilograms of flour ___ enough for this recipe.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: A measurement of weight treated as one quantity takes a singular verb.
-
-Q420. The introduction to these chapters ___ very informative.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The verb agrees with the singular head noun "introduction".
-
-Q421. Identify the incorrect part of the sentence: The boy / are playing / in the garden / today.
-A) The boy
-B) Are playing
-C) In the garden
-D) Today
-Answer: B) Are playing
-Explanation: The singular subject "boy" requires "is playing".
-
-Q422. Identify the incorrect part: My parents / lives / in a small village / near Patna.
-A) Lives
-B) My parents
-C) In a small village
-D) Near Patna
-Answer: A) Lives
-Explanation: The plural subject "parents" requires "live".
-
-Q423. Identify the incorrect part: Each of the students / in our class / has received / their certificates.
-A) Each of the students
-B) In our class
-C) Has received
-D) No subject-verb agreement error
-Answer: D) No subject-verb agreement error
-Explanation: The singular subject "each" correctly takes "has".
-
-Q424. Identify the incorrect part: The news / about the examination / are / surprising.
-A) The news
-B) About the examination
-C) Are
-D) Surprising
-Answer: C) Are
-Explanation: "News" is grammatically singular and requires "is".
-
-Q425. Identify the incorrect part: Neither the teacher nor the students / was present / at the meeting / yesterday.
-A) Was present
-B) Neither the teacher nor the students
-C) At the meeting
-D) Yesterday
-Answer: A) Was present
-Explanation: The nearer subject "students" is plural and requires "were present".
-
-Q426. Identify the incorrect part: The furniture / in this room / are / very expensive.
-A) The furniture
-B) In this room
-C) Very expensive
-D) Are
-Answer: D) Are
-Explanation: "Furniture" is uncountable and takes the singular verb "is".
-
-Q427. Identify the incorrect part: Ramesh and Suresh / has completed / their homework / on time.
-A) Ramesh and Suresh
-B) Has completed
-C) Their homework
-D) On time
-Answer: B) Has completed
-Explanation: Two distinct subjects joined by "and" require "have completed".
-
-Q428. Identify the incorrect part: Everyone / in the classroom / are listening / carefully.
-A) Everyone
-B) In the classroom
-C) Are listening
-D) Carefully
-Answer: C) Are listening
-Explanation: "Everyone" is singular and requires "is listening".
-
-Q429. Identify the incorrect part: The police / is investigating / the matter / carefully.
-A) Is investigating
-B) The police
-C) The matter
-D) Carefully
-Answer: A) Is investigating
-Explanation: "Police" takes a plural verb, so "are investigating" is correct.
-
-Q430. Identify the incorrect part: A number of students / from this school / has participated / in the competition.
-A) A number of students
-B) From this school
-C) In the competition
-D) Has participated
-Answer: D) Has participated
-Explanation: "A number of" followed by a plural noun requires "have participated".
-
-Q431. Identify the incorrect part: The number of applicants / have increased / considerably / this year.
-A) The number of applicants
-B) Have increased
-C) Considerably
-D) This year
-Answer: B) Have increased
-Explanation: "The number of" refers to a single total and requires "has increased".
-
-Q432. Identify the incorrect part: Mathematics / is / my favourite subject / at school.
-A) Mathematics
-B) Is
-C) My favourite subject
-D) No error
-Answer: D) No error
-Explanation: Mathematics is an academic subject and correctly takes "is".
-
-Q433. Identify the incorrect part: One of my friends / are working / in a hospital / in Delhi.
-A) Are working
-B) One of my friends
-C) In a hospital
-D) In Delhi
-Answer: A) Are working
-Explanation: The subject "one" is singular and requires "is working".
-
-Q434. Identify the incorrect part: The scissors / on the table / is / very sharp.
-A) The scissors
-B) On the table
-C) Is
-D) Very sharp
-Answer: C) Is
-Explanation: "Scissors" is a plural-only noun and requires "are".
-
-Q435. Identify the incorrect part: A pair of shoes / are lying / near the door / of my room.
-A) A pair of shoes
-B) Are lying
-C) Near the door
-D) Of my room
-Answer: B) Are lying
-Explanation: The singular head noun "pair" requires "is lying".
-
-Q436. Identify the incorrect part: Nobody / in this village / know / the answer.
-A) Nobody
-B) In this village
-C) The answer
-D) Know
-Answer: D) Know
-Explanation: "Nobody" is singular and requires "knows".
-
-Q437. Identify the incorrect part: Every child / have / the right / to education.
-A) Have
-B) Every child
-C) The right
-D) To education
-Answer: A) Have
-Explanation: "Every child" requires the singular verb "has".
-
-Q438. Identify the incorrect part: The teacher, along with his students, / are going / to the museum / tomorrow.
-A) The teacher, along with his students
-B) To the museum
-C) Are going
-D) Tomorrow
-Answer: C) Are going
-Explanation: The main subject "teacher" is singular and requires "is going".
-
-Q439. Identify the incorrect part: There / is / many books / in the library.
-A) There
-B) Is
-C) Many books
-D) In the library
-Answer: B) Is
-Explanation: The following subject "many books" is plural and requires "are".
-
-Q440. Identify the incorrect part: The cattle / is grazing / in the field / near the river.
-A) The cattle
-B) In the field
-C) Near the river
-D) Is grazing
-Answer: D) Is grazing
-Explanation: "Cattle" takes a plural verb, so "are grazing" is correct.
-
-Q441. Identify the incorrect part: Five hundred rupees / are / enough / for this purchase.
-A) Are
-B) Five hundred rupees
-C) Enough
-D) For this purchase
-Answer: A) Are
-Explanation: A sum of money treated as one amount requires "is".
-
-Q442. Identify the incorrect part: The information / provided by the officer / were / accurate.
-A) The information
-B) Provided by the officer
-C) Were
-D) Accurate
-Answer: C) Were
-Explanation: "Information" is uncountable and requires "was".
-
-Q443. Identify the incorrect part: Both Ravi and Amit / is preparing / for their examination / sincerely.
-A) Both Ravi and Amit
-B) Is preparing
-C) For their examination
-D) Sincerely
-Answer: B) Is preparing
-Explanation: Subjects joined by "both...and" require a plural verb.
-
-Q444. Identify the incorrect part: Either the manager or the workers / has signed / the documents / already.
-A) Either the manager or the workers
-B) The documents
-C) Already
-D) Has signed
-Answer: D) Has signed
-Explanation: The nearer subject "workers" requires "have signed".
-
-Q445. Identify the incorrect part: The quality of these products / are / better than before / this year.
-A) Are
-B) The quality of these products
-C) Better than before
-D) This year
-Answer: A) Are
-Explanation: The singular head noun "quality" requires "is".
-
-Q446. Identify the incorrect part: The children / plays / in the park / every evening.
-A) The children
-B) In the park
-C) Plays
-D) Every evening
-Answer: C) Plays
-Explanation: The plural subject "children" requires "play".
-
-Q447. Identify the incorrect part: Much of the work / have been completed / by the employees / already.
-A) Much of the work
-B) Have been completed
-C) By the employees
-D) Already
-Answer: B) Have been completed
-Explanation: "Work" is uncountable and requires "has been completed".
-
-Q448. Identify the incorrect part: Several of the candidates / has qualified / for the interview / this year.
-A) Several of the candidates
-B) For the interview
-C) This year
-D) Has qualified
-Answer: D) Has qualified
-Explanation: "Several" is plural and requires "have qualified".
-
-Q449. Identify the incorrect part: The rich / is not always / satisfied / with their wealth.
-A) Is not always
-B) The rich
-C) Satisfied
-D) With their wealth
-Answer: A) Is not always
-Explanation: "The rich" refers to rich people collectively and requires "are not always".
-
-Q450. Identify the incorrect part: Reading books / improve / our knowledge / and vocabulary.
-A) Reading books
-B) Our knowledge
-C) Improve
-D) And vocabulary
-Answer: C) Improve
-Explanation: The gerund phrase "reading books" takes the singular verb "improves".
-
-Q451. Identify the incorrect part: The committee / has submitted / its final report / to the authorities.
-A) The committee
-B) Has submitted
-C) Its final report
-D) No error
-Answer: D) No error
-Explanation: The committee is treated as a single unit and correctly takes "has".
-
-Q452. Identify the incorrect part: The trousers / is hanging / in the cupboard / upstairs.
-A) The trousers
-B) Is hanging
-C) In the cupboard
-D) Upstairs
-Answer: B) Is hanging
-Explanation: "Trousers" is plural and requires "are hanging".
-
-Q453. Identify the incorrect part: More than one student / have received / an award / this year.
-A) Have received
-B) More than one student
-C) An award
-D) This year
-Answer: A) Have received
-Explanation: "More than one" followed by a singular noun generally takes "has received".
-
-Q454. Identify the incorrect part: My brother / do not like / spicy food / at all.
-A) My brother
-B) Spicy food
-C) Do not like
-D) At all
-Answer: C) Do not like
-Explanation: A third-person singular subject requires "does not like".
-
-Q455. Identify the incorrect part: The luggage / have arrived / at the railway station / safely.
-A) The luggage
-B) Have arrived
-C) At the railway station
-D) Safely
-Answer: B) Have arrived
-Explanation: "Luggage" is uncountable and requires "has arrived".
-
-Q456. Identify the incorrect part: Neither of the two boys / are ready / for the examination / today.
-A) Neither of the two boys
-B) For the examination
-C) Today
-D) Are ready
-Answer: D) Are ready
-Explanation: In traditional formal school grammar, "neither of" takes the singular verb "is".
-
-Q457. Identify the incorrect part: The prices of vegetables / has increased / during the winter / season.
-A) Has increased
-B) The prices of vegetables
-C) During the winter
-D) Season
-Answer: A) Has increased
-Explanation: The plural head noun "prices" requires "have increased".
-
-Q458. Identify the incorrect part: All of the water / in this tank / have been used / already.
-A) All of the water
-B) In this tank
-C) Have been used
-D) Already
-Answer: C) Have been used
-Explanation: "Water" is uncountable and requires "has been used".
-
-Q459. Identify the incorrect part: The students / each has / a separate desk / in the classroom.
-A) The students
-B) Each has
-C) A separate desk
-D) In the classroom
-Answer: B) Each has
-Explanation: The verb agrees with the plural subject "students", so "each have" is correct.
-
-Q460. Identify the incorrect part: Two hours / is / sufficient to complete / this assignment.
-A) Two hours
-B) Is
-C) Sufficient to complete
-D) No error
-Answer: D) No error
-Explanation: A period of time considered one duration correctly takes a singular verb.
-
-Q461. The list of selected candidates ___ displayed on the notice board.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular head noun "list" determines the verb.
-
-Q462. Neither the children nor their mother ___ at home.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: The nearer subject "mother" is singular.
-
-Q463. Every student and every teacher ___ required to attend the assembly.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: Repeated "every" treats the subjects individually and requires a singular verb.
-
-Q464. The books on the upper shelf ___ covered with dust.
-A) Is
-B) Am
-C) Has
-D) Are
-Answer: D) Are
-Explanation: The main subject "books" is plural.
-
-Q465. A bouquet of flowers ___ placed on the table yesterday.
-A) Was
-B) Were
-C) Are
-D) Am
-Answer: A) Was
-Explanation: The singular head noun "bouquet" requires "was".
-
-Q466. Which sentence has correct subject-verb agreement?
-A) The equipment are expensive.
-B) The news are surprising.
-C) The furniture is comfortable.
-D) The luggage have arrived.
-Answer: C) The furniture is comfortable.
-Explanation: "Furniture" is an uncountable noun and takes a singular verb.
-
-Q467. The poet and the musician ___ invited to the festival yesterday.
-A) Was
-B) Were
-C) Is
-D) Am
-Answer: B) Were
-Explanation: Two distinct people joined by "and" require a plural verb.
-
-Q468. One of these machines ___ not working properly.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The main subject "one" is singular.
-
-Q469. Choose the correct sentence.
-A) Neither the teacher nor the boys are absent.
-B) Neither the teacher nor the boys is absent.
-C) Neither the teacher nor the boys am absent.
-D) Neither the teacher nor the boys has absent.
-Answer: A) Neither the teacher nor the boys are absent.
-Explanation: The verb agrees with the nearer plural subject "boys".
-
-Q470. Most of the furniture ___ already been sold.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Furniture" is uncountable and requires a singular verb.
-
-Q471. The students, as well as their teacher, ___ going on a picnic.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The verb agrees with the main plural subject "students".
-
-Q472. There ___ a large number of people waiting outside.
-A) Is
-B) Am
-C) Was
-D) Are
-Answer: D) Are
-Explanation: "A large number of people" refers to multiple individuals and takes a plural verb.
-
-Q473. The pair of spectacles ___ lying beside the newspaper.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The singular head noun "pair" requires "is".
-
-Q474. Somebody in the neighbourhood ___ playing loud music.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "Somebody" is a singular indefinite pronoun.
-
-Q475. Neither the bus driver nor the passengers ___ injured yesterday.
-A) Was
-B) Were
-C) Is
-D) Am
-Answer: B) Were
-Explanation: The nearer subject "passengers" is plural.
-
-Q476. Which sentence contains incorrect subject-verb agreement?
-A) The police are on duty.
-B) Mathematics is difficult.
-C) Each student has a notebook.
-D) The children is playing outside.
-Answer: D) The children is playing outside.
-Explanation: The plural subject "children" requires "are playing".
-
-Q477. The cost of these books ___ increased recently.
-A) Has
-B) Have
-C) Having
-D) Are
-Answer: A) Has
-Explanation: The singular head noun "cost" determines the verb.
-
-Q478. All of the participants ___ received their certificates.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: "All" refers to the plural noun "participants".
-
-Q479. The manager, together with his assistants, ___ inspecting the office.
-A) Are
-B) Is
-C) Am
-D) Have
-Answer: B) Is
-Explanation: The main subject "manager" is singular.
-
-Q480. The results of the examination ___ announced yesterday.
-A) Was
-B) Is
-C) Am
-D) Were
-Answer: D) Were
-Explanation: The plural head noun "results" requires "were".
-
-Q481. Swimming in the morning ___ good for health.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: A gerund phrase functioning as one subject takes a singular verb.
-
-Q482. Neither of these two methods ___ effective according to the traditional agreement rule.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: In formal school grammar, "neither of" generally takes a singular verb.
-
-Q483. The members of the family ___ planning their holidays separately.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: The plural subject "members" requires "are".
-
-Q484. A great deal of money ___ been spent on this project.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "A great deal of money" refers to an uncountable quantity and takes a singular verb.
-
-Q485. Which sentence correctly uses "a number of"?
-A) A number of students are absent.
-B) A number of students is absent.
-C) A number of students has absent.
-D) A number of students am absent.
-Answer: A) A number of students are absent.
-Explanation: "A number of" followed by a plural noun requires a plural verb.
-
-Q486. The number of vehicles on this road ___ increasing.
-A) Are
-B) Am
-C) Is
-D) Have
-Answer: C) Is
-Explanation: "The number of" refers to one total and takes a singular verb.
-
-Q487. Both of these questions ___ difficult.
-A) Is
-B) Are
-C) Am
-D) Was
-Answer: B) Are
-Explanation: "Both" refers to two things and requires a plural verb.
-
-Q488. Every one of the players ___ received a medal.
-A) Have
-B) Having
-C) Are
-D) Has
-Answer: D) Has
-Explanation: "Every one" is grammatically singular.
-
-Q489. The sound of the bells ___ pleasant.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: The main subject "sound" is singular.
-
-Q490. The leaves of this tree ___ turning yellow.
-A) Is
-B) Am
-C) Are
-D) Was
-Answer: C) Are
-Explanation: The plural head noun "leaves" requires "are".
-
-Q491. Choose the correct sentence.
-A) She do not understand the lesson.
-B) She does not understand the lesson.
-C) She does not understands the lesson.
-D) She do not understands the lesson.
-Answer: B) She does not understand the lesson.
-Explanation: A third-person singular subject takes "does", followed by the base verb.
-
-Q492. Either my cousins or my sister ___ responsible for arranging the party.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: The nearer subject "sister" is singular.
-
-Q493. The equipment in these laboratories ___ regularly inspected.
-A) Is
-B) Are
-C) Am
-D) Have
-Answer: A) Is
-Explanation: "Equipment" is uncountable and requires singular agreement.
-
-Q494. Many a traveller ___ visited this historical monument.
-A) Have
-B) Having
-C) Has
-D) Are
-Answer: C) Has
-Explanation: "Many a" followed by a singular noun requires a singular verb.
-
-Q495. The majority of the voters ___ supported the proposal.
-A) Has
-B) Have
-C) Having
-D) Is
-Answer: B) Have
-Explanation: The majority refers to individual voters in this context and takes a plural verb.
-
-Q496. Twenty minutes ___ enough to reach the railway station.
-A) Are
-B) Am
-C) Have
-D) Is
-Answer: D) Is
-Explanation: A period of time treated as one duration takes a singular verb.
-
-Q497. Which sentence correctly applies subject-verb agreement?
-A) The principal, along with the teachers, is present.
-B) The principal, along with the teachers, are present.
-C) The principal, along with the teachers, am present.
-D) The principal, along with the teachers, have present.
-Answer: A) The principal, along with the teachers, is present.
-Explanation: The verb agrees with the main singular subject "principal".
-
-Q498. Some of the oranges ___ fallen from the basket.
-A) Has
-B) Having
-C) Have
-D) Is
-Answer: C) Have
-Explanation: "Some" refers to the plural noun "oranges".
-
-Q499. Which sentence contains no subject-verb agreement error?
-A) Everyone have completed the work.
-B) Each of the girls has received a prize.
-C) The police is investigating the case.
-D) The furniture are expensive.
-Answer: B) Each of the girls has received a prize.
-Explanation: The singular subject "each" correctly takes "has".
-
-Q500. Which statement correctly describes subject-verb agreement?
-A) The verb always agrees with the nearest noun.
-B) All subjects ending in "s" take plural verbs.
-C) Every compound subject takes a singular verb.
-D) A verb agrees with its subject in person and number according to the applicable grammatical rules.
-Answer: D) A verb agrees with its subject in person and number according to the applicable grammatical rules.
-Explanation: Subject-verb agreement depends on the grammatical person, number, structure and meaning of the subject.
-
+import 'english_grammar_mcq.dart';
+
+const String chapter05Title = "Subject-Verb Agreement";
+
+const List<EnglishGrammarMcq> chapter05Questions = [
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-001",
+    question: "The boy ___ playing in the garden.",
+    options: ["Are", "Is", "Am", "Were"],
+    correctIndex: 1,
+    explanation: "The singular subject \"boy\" takes the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-002",
+    question: "The students ___ preparing for their examination.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The plural subject \"students\" takes the plural verb \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-003",
+    question: "She ___ to school every morning.",
+    options: ["Goes", "Go", "Going", "Gone"],
+    correctIndex: 0,
+    explanation: "A third-person singular subject takes \"goes\" in the Simple Present Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-004",
+    question: "They ___ cricket every Sunday.",
+    options: ["Plays", "Playing", "Play", "Has played"],
+    correctIndex: 2,
+    explanation: "The plural subject \"they\" takes the base verb \"play\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-005",
+    question: "My brother ___ a new bicycle.",
+    options: ["Have", "Has", "Having", "Are having"],
+    correctIndex: 1,
+    explanation: "The singular subject \"brother\" takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-006",
+    question: "The birds ___ flying in the sky.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The plural subject \"birds\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-007",
+    question: "I ___ a student of Class 10.",
+    options: ["Am", "Is", "Are", "Were"],
+    correctIndex: 0,
+    explanation: "The first-person singular pronoun \"I\" takes \"am\" in the present tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-008",
+    question: "The teacher ___ English every day.",
+    options: ["Teach", "Teaching", "Teaches", "Have taught"],
+    correctIndex: 2,
+    explanation: "The singular subject \"teacher\" takes \"teaches\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-009",
+    question: "We ___ our homework regularly.",
+    options: ["Does", "Do", "Doing", "Has done"],
+    correctIndex: 1,
+    explanation: "The plural subject \"we\" agrees with \"do\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-010",
+    question: "The dog ___ loudly at strangers.",
+    options: ["Bark", "Barking", "Have barked", "Barks"],
+    correctIndex: 3,
+    explanation: "The singular subject \"dog\" takes \"barks\" in the Simple Present Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-011",
+    question: "My parents ___ very kind.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The plural subject \"parents\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-012",
+    question: "Rohan ___ his bicycle every morning.",
+    options: ["Ride", "Riding", "Rides", "Have ridden"],
+    correctIndex: 2,
+    explanation: "A singular proper noun takes a singular present-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-013",
+    question: "The children ___ happy yesterday.",
+    options: ["Was", "Were", "Is", "Am"],
+    correctIndex: 1,
+    explanation: "The plural subject \"children\" takes \"were\" in the past tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-014",
+    question: "My sister ___ completed her assignment.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The singular subject \"sister\" agrees with \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-015",
+    question: "The flowers ___ beautiful.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The plural subject \"flowers\" takes the plural verb \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-016",
+    question: "He ___ not like coffee.",
+    options: ["Do", "Doing", "Does", "Have"],
+    correctIndex: 2,
+    explanation: "\"Does\" is used with third-person singular subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-017",
+    question: "You ___ my best friend.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The pronoun \"you\" takes \"are\" whether it refers to one person or more.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-018",
+    question: "The baby ___ every afternoon.",
+    options: ["Sleep", "Sleeping", "Have slept", "Sleeps"],
+    correctIndex: 3,
+    explanation: "The singular subject \"baby\" takes \"sleeps\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-019",
+    question: "The workers ___ finished their work.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The plural subject \"workers\" agrees with \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-020",
+    question: "My uncle ___ in Patna.",
+    options: ["Live", "Living", "Lives", "Have lived"],
+    correctIndex: 2,
+    explanation: "The singular subject \"uncle\" takes \"lives\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-021",
+    question: "The girls ___ singing a song.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"girls\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-022",
+    question: "The book ___ on the table yesterday.",
+    options: ["Were", "Are", "Have been", "Was"],
+    correctIndex: 3,
+    explanation: "The singular subject \"book\" takes \"was\" in the past tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-023",
+    question: "Cows ___ grass.",
+    options: ["Eat", "Eats", "Eating", "Has eaten"],
+    correctIndex: 0,
+    explanation: "The plural subject \"cows\" takes the base verb \"eat\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-024",
+    question: "The sun ___ in the east.",
+    options: ["Rise", "Rising", "Rises", "Have risen"],
+    correctIndex: 2,
+    explanation: "The singular subject \"sun\" takes \"rises\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-025",
+    question: "These pencils ___ mine.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"pencils\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-026",
+    question: "My father ___ the newspaper every morning.",
+    options: ["Read", "Reading", "Have read", "Reads"],
+    correctIndex: 3,
+    explanation: "The singular subject \"father\" takes \"reads\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-027",
+    question: "The horses ___ running in the field.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The plural subject \"horses\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-028",
+    question: "Anita ___ a beautiful dress.",
+    options: ["Have", "Having", "Has", "Are having"],
+    correctIndex: 2,
+    explanation: "The singular proper noun \"Anita\" agrees with \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-029",
+    question: "The boys ___ not understand this question.",
+    options: ["Does", "Do", "Has", "Is"],
+    correctIndex: 1,
+    explanation: "The plural subject \"boys\" takes the auxiliary \"do\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-030",
+    question: "This mango ___ sweet.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The singular subject \"mango\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-031",
+    question: "The doctors ___ patients every day.",
+    options: ["Treat", "Treats", "Treating", "Has treated"],
+    correctIndex: 0,
+    explanation: "The plural subject \"doctors\" takes the base verb \"treat\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-032",
+    question: "A farmer ___ crops in the field.",
+    options: ["Grow", "Growing", "Grows", "Have grown"],
+    correctIndex: 2,
+    explanation: "The singular subject \"farmer\" takes \"grows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-033",
+    question: "The trees ___ tall and green.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"trees\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-034",
+    question: "She ___ absent from school yesterday.",
+    options: ["Were", "Are", "Have been", "Was"],
+    correctIndex: 3,
+    explanation: "The singular pronoun \"she\" takes \"was\" in the past tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-035",
+    question: "My friends ___ invited me to their party.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The plural subject \"friends\" agrees with \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-036",
+    question: "The cat ___ milk every morning.",
+    options: ["Drink", "Drinking", "Drinks", "Have drunk"],
+    correctIndex: 2,
+    explanation: "The singular subject \"cat\" takes \"drinks\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-037",
+    question: "Those houses ___ very expensive.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"houses\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-038",
+    question: "My mother ___ delicious food.",
+    options: ["Cook", "Cooking", "Have cooked", "Cooks"],
+    correctIndex: 3,
+    explanation: "The singular subject \"mother\" takes \"cooks\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-039",
+    question: "The players ___ practising for the match.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The plural subject \"players\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-040",
+    question: "The shopkeeper ___ his shop at nine every morning.",
+    options: ["Open", "Opening", "Opens", "Have opened"],
+    correctIndex: 2,
+    explanation: "The singular subject \"shopkeeper\" takes \"opens\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-041",
+    question: "The men ___ working in the factory yesterday.",
+    options: ["Was", "Were", "Is", "Am"],
+    correctIndex: 1,
+    explanation: "\"Men\" is a plural noun and takes \"were\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-042",
+    question: "The woman ___ carrying a basket.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Woman\" is singular and agrees with \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-043",
+    question: "The women ___ attending the meeting.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "\"Women\" is the plural form of \"woman\" and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-044",
+    question: "A child ___ playing outside.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The singular noun \"child\" agrees with \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-045",
+    question: "The children ___ toys every evening.",
+    options: ["Collects", "Collect", "Collecting", "Has collected"],
+    correctIndex: 1,
+    explanation: "\"Children\" is plural and takes the base verb \"collect\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-046",
+    question: "The bus ___ at eight every morning.",
+    options: ["Arrive", "Arriving", "Have arrived", "Arrives"],
+    correctIndex: 3,
+    explanation: "The singular subject \"bus\" takes \"arrives\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-047",
+    question: "The buses ___ at regular intervals.",
+    options: ["Arrive", "Arrives", "Arriving", "Has arrived"],
+    correctIndex: 0,
+    explanation: "The plural subject \"buses\" takes \"arrive\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-048",
+    question: "This student ___ excellent handwriting.",
+    options: ["Have", "Having", "Has", "Are having"],
+    correctIndex: 2,
+    explanation: "The singular subject \"student\" takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-049",
+    question: "These students ___ excellent handwriting.",
+    options: ["Has", "Have", "Having", "Is having"],
+    correctIndex: 1,
+    explanation: "The plural subject \"students\" takes \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-050",
+    question: "The river ___ through the village.",
+    options: ["Flow", "Flowing", "Have flowed", "Flows"],
+    correctIndex: 3,
+    explanation: "The singular subject \"river\" takes \"flows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-051",
+    question: "The rivers ___ into the sea.",
+    options: ["Flow", "Flows", "Flowing", "Has flowed"],
+    correctIndex: 0,
+    explanation: "The plural subject \"rivers\" agrees with \"flow\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-052",
+    question: "Which sentence is grammatically correct?",
+    options: ["The boy play football.", "The boy playing football.", "The boy plays football.", "The boy have played football."],
+    correctIndex: 2,
+    explanation: "A singular subject takes an appropriate singular verb in the Simple Present Tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-053",
+    question: "Which sentence correctly uses a plural subject?",
+    options: ["The girls sings well.", "The girls sing well.", "The girls is singing well.", "The girls has sung well."],
+    correctIndex: 1,
+    explanation: "The plural subject \"girls\" agrees with \"sing\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-054",
+    question: "The elephant ___ a long trunk.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The singular subject \"elephant\" takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-055",
+    question: "Elephants ___ large ears.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The plural subject \"elephants\" agrees with \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-056",
+    question: "My grandmother ___ stories every evening.",
+    options: ["Tell", "Telling", "Tells", "Have told"],
+    correctIndex: 2,
+    explanation: "The singular subject \"grandmother\" takes \"tells\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-057",
+    question: "The stars ___ brightly at night.",
+    options: ["Shines", "Shine", "Shining", "Has shone"],
+    correctIndex: 1,
+    explanation: "The plural subject \"stars\" takes the base verb \"shine\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-058",
+    question: "The moon ___ brightly at night.",
+    options: ["Shine", "Shining", "Have shone", "Shines"],
+    correctIndex: 3,
+    explanation: "The singular subject \"moon\" takes \"shines\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-059",
+    question: "The computers ___ working properly.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The plural subject \"computers\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-060",
+    question: "My computer ___ not working properly.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "The singular subject \"computer\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-061",
+    question: "The postman ___ letters every morning.",
+    options: ["Deliver", "Delivers", "Delivering", "Have delivered"],
+    correctIndex: 1,
+    explanation: "The singular subject \"postman\" takes \"delivers\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-062",
+    question: "The nurses ___ care of the patients.",
+    options: ["Takes", "Taking", "Has taken", "Take"],
+    correctIndex: 3,
+    explanation: "The plural subject \"nurses\" agrees with \"take\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-063",
+    question: "The nurse ___ care of the patient.",
+    options: ["Takes", "Take", "Taking", "Have taken"],
+    correctIndex: 0,
+    explanation: "The singular subject \"nurse\" takes \"takes\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-064",
+    question: "Which sentence is grammatically correct?",
+    options: ["I is ready.", "I are ready.", "I am ready.", "I has ready."],
+    correctIndex: 2,
+    explanation: "The pronoun \"I\" takes the present-tense verb \"am\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-065",
+    question: "Which sentence contains correct subject-verb agreement?",
+    options: ["You is very helpful.", "You are very helpful.", "You am very helpful.", "You has very helpful."],
+    correctIndex: 1,
+    explanation: "The pronoun \"you\" always takes \"are\" in the present tense of \"be\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-066",
+    question: "The mechanic ___ vehicles every day.",
+    options: ["Repair", "Repairing", "Have repaired", "Repairs"],
+    correctIndex: 3,
+    explanation: "The singular subject \"mechanic\" takes \"repairs\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-067",
+    question: "The mechanics ___ vehicles every day.",
+    options: ["Repair", "Repairs", "Repairing", "Has repaired"],
+    correctIndex: 0,
+    explanation: "The plural subject \"mechanics\" takes \"repair\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-068",
+    question: "The old man ___ walking slowly.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "The singular subject \"man\" agrees with \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-069",
+    question: "The old men ___ walking slowly.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural noun \"men\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-070",
+    question: "The gardener ___ the plants every evening.",
+    options: ["Water", "Watering", "Have watered", "Waters"],
+    correctIndex: 3,
+    explanation: "The singular subject \"gardener\" takes \"waters\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-071",
+    question: "The gardeners ___ the plants every evening.",
+    options: ["Water", "Waters", "Watering", "Has watered"],
+    correctIndex: 0,
+    explanation: "The plural subject \"gardeners\" takes the base verb \"water\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-072",
+    question: "Choose the correct question.",
+    options: ["Do she like music?", "Does she likes music?", "Does she like music?", "Does she liking music?"],
+    correctIndex: 2,
+    explanation: "A third-person singular subject takes \"does\", followed by the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-073",
+    question: "Choose the correct question with a plural subject.",
+    options: ["Does they play football?", "Do they play football?", "Do they plays football?", "Does they plays football?"],
+    correctIndex: 1,
+    explanation: "The plural pronoun \"they\" takes \"do\" in questions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-074",
+    question: "The clock ___ the correct time.",
+    options: ["Show", "Showing", "Have shown", "Shows"],
+    correctIndex: 3,
+    explanation: "The singular subject \"clock\" takes \"shows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-075",
+    question: "The clocks ___ different times.",
+    options: ["Show", "Shows", "Showing", "Has shown"],
+    correctIndex: 0,
+    explanation: "The plural subject \"clocks\" takes \"show\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-076",
+    question: "The passenger ___ waiting for the train.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "The singular subject \"passenger\" agrees with \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-077",
+    question: "The passengers ___ waiting for the train.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"passengers\" agrees with \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-078",
+    question: "The lion ___ in the forest.",
+    options: ["Live", "Living", "Have lived", "Lives"],
+    correctIndex: 3,
+    explanation: "The singular subject \"lion\" takes \"lives\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-079",
+    question: "Lions ___ in groups called prides.",
+    options: ["Live", "Lives", "Living", "Has lived"],
+    correctIndex: 0,
+    explanation: "The plural subject \"lions\" takes the base verb \"live\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-080",
+    question: "Which statement about subject-verb agreement is correct?",
+    options: ["Every subject takes a plural verb.", "Every subject takes a singular verb.", "A verb generally agrees with its subject in person and number.", "The verb never depends on the subject."],
+    correctIndex: 2,
+    explanation: "Subject-verb agreement requires the verb to match the grammatical person and number of its subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-081",
+    question: "Ram and Shyam ___ good friends.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two subjects joined by \"and\" generally take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-082",
+    question: "My brother and sister ___ studying in the same school.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The compound subject refers to two different people and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-083",
+    question: "The teacher and the principal ___ attending the meeting.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "Two distinct people joined by \"and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-084",
+    question: "Tea and coffee ___ popular beverages.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "The compound subject refers to two different beverages and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-085",
+    question: "Honesty and kindness ___ admirable qualities.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two separate qualities joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-086",
+    question: "The pen and the pencil ___ on the desk.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "Two separate objects joined by \"and\" form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-087",
+    question: "My mother and father ___ gone to the market.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The compound subject refers to two people and agrees with \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-088",
+    question: "Bread and butter ___ my usual breakfast.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "\"Bread and butter\" is treated as one combined meal in this sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-089",
+    question: "The doctor and the nurse ___ working in the hospital.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two distinct subjects joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-090",
+    question: "The poet and philosopher, who is one person, ___ arrived.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "When two descriptions refer to the same person, the subject takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-091",
+    question: "Mathematics and English ___ my favourite subjects.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The compound subject names two separate academic subjects.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-092",
+    question: "The owner and manager of the shop, Mr. Sharma, ___ present.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "Both titles refer to the same person, so the singular verb \"is\" is required.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-093",
+    question: "Gold and silver ___ precious metals.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two distinct metals joined by \"and\" form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-094",
+    question: "The captain and the coach ___ discussing the match.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The compound subject refers to two different people and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-095",
+    question: "Rice and curry ___ my favourite meal.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Rice and curry\" is considered one combined meal in this context.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-096",
+    question: "The cat and the dog ___ playing together.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "Two different animals joined by \"and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-097",
+    question: "Both Ravi and Mohan ___ completed their homework.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "Subjects joined by \"both...and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-098",
+    question: "The singer and the dancer ___ performing on the stage.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "Two separate performers form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-099",
+    question: "Slow and steady ___ the race.",
+    options: ["Wins", "Win", "Winning", "Have won"],
+    correctIndex: 0,
+    explanation: "In this proverb, \"slow and steady\" expresses a single combined idea and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-100",
+    question: "Which sentence correctly uses a compound subject?",
+    options: ["Ramesh and Suresh is brothers.", "Ramesh and Suresh has arrived.", "Ramesh and Suresh are brothers.", "Ramesh and Suresh was present."],
+    correctIndex: 2,
+    explanation: "Two distinct subjects joined by \"and\" generally require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-101",
+    question: "The farmer and his son ___ working in the field.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two different people joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-102",
+    question: "The writer and editor, Mr. Verma, ___ received an award.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "Both titles refer to the same person, so a singular verb is required.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-103",
+    question: "Both the manager and the accountant ___ present today.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "Subjects joined by \"both...and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-104",
+    question: "Health and education ___ important for national development.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "Two separate concepts joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-105",
+    question: "The horse and the donkey ___ standing near the fence.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "Two distinct animals form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-106",
+    question: "The principal and founder of the institution, Mrs. Sharma, ___ retiring this year.",
+    options: ["Are", "Is", "Am", "Were"],
+    correctIndex: 1,
+    explanation: "Both descriptions refer to one person and require a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-107",
+    question: "Reading and writing ___ essential language skills.",
+    options: ["Is", "Was", "Are", "Am"],
+    correctIndex: 2,
+    explanation: "Reading and writing are two separate activities and take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-108",
+    question: "The table and the chairs ___ been repaired.",
+    options: ["Has", "Having", "Is", "Have"],
+    correctIndex: 3,
+    explanation: "The compound subject takes the plural auxiliary \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-109",
+    question: "Both my cousins and my brother ___ interested in music.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Subjects connected by \"both...and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-110",
+    question: "The actor and director, who is the same person, ___ attending the ceremony.",
+    options: ["Is", "Are", "Am", "Were"],
+    correctIndex: 0,
+    explanation: "Two descriptions of the same person take a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-111",
+    question: "The police officer and the security guard ___ standing outside.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "Two distinct people joined by \"and\" form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-112",
+    question: "Milk and cereal ___ my usual breakfast.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The combination is treated as a single meal in this context.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-113",
+    question: "The laptop and the printer ___ working properly.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "Two separate objects joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-114",
+    question: "Poverty and unemployment ___ serious social problems.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Two distinct social problems form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-115",
+    question: "Which sentence correctly uses a compound subject?",
+    options: ["My uncle and aunt is visiting us.", "My uncle and aunt has visited us.", "My uncle and aunt are visiting us.", "My uncle and aunt was visiting us."],
+    correctIndex: 2,
+    explanation: "Two people joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-116",
+    question: "Both the library and the laboratory ___ closed on Sundays.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Both...and\" connects two subjects and requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-117",
+    question: "The poet and the novelist ___ written several books.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "The separate articles indicate two different people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-118",
+    question: "The secretary and treasurer of the club, Mr. Singh, ___ resigned.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "Both positions are held by one person, so \"has\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-119",
+    question: "Apples and oranges ___ rich in vitamins.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "Two different kinds of fruit form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-120",
+    question: "The teacher and the librarian ___ organising the competition.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "Two distinct people joined by \"and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-121",
+    question: "Peace and prosperity ___ desirable goals.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The sentence refers to two separate goals.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-122",
+    question: "The novelist and journalist, Ms. Roy, ___ published a new book.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "Both professions refer to the same individual.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-123",
+    question: "Both the father and the mother ___ responsible for their children.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "Subjects joined by \"both...and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-124",
+    question: "The doors and windows ___ painted yesterday.",
+    options: ["Was", "Is", "Am", "Were"],
+    correctIndex: 3,
+    explanation: "The plural compound subject requires \"were\" in the past tense.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-125",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["Ravi and Amit are classmates.", "The pen and the notebook is missing.", "Both girls have arrived.", "My father and mother are teachers."],
+    correctIndex: 1,
+    explanation: "Two separate objects joined by \"and\" require \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-126",
+    question: "The owner and founder of the company, Mr. Gupta, ___ an experienced businessman.",
+    options: ["Is", "Are", "Am", "Were"],
+    correctIndex: 0,
+    explanation: "The compound description identifies one person.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-127",
+    question: "Science and technology ___ transformed modern life.",
+    options: ["Has", "Having", "Is", "Have"],
+    correctIndex: 3,
+    explanation: "Two distinct fields joined by \"and\" take a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-128",
+    question: "The knife and the fork ___ lying on the dining table.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "Two separate objects form a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-129",
+    question: "Which compound subject takes a singular verb when referring to one combined meal?",
+    options: ["Bread and butter", "Ram and Mohan", "Books and notebooks", "Teachers and students"],
+    correctIndex: 0,
+    explanation: "A compound subject representing a single combined idea can take a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-130",
+    question: "Which rule generally applies to subjects joined by \"and\"?",
+    options: ["They always take a singular verb.", "They generally take a plural verb unless they represent one person, thing or idea.", "They never require a verb.", "They always take \"has\"."],
+    correctIndex: 1,
+    explanation: "Agreement depends on whether the compound subject represents separate entities or a single unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-131",
+    question: "Either Ram or Shyam ___ responsible for this mistake.",
+    options: ["Are", "Am", "Is", "Were"],
+    correctIndex: 2,
+    explanation: "Two singular subjects joined by \"either...or\" take a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-132",
+    question: "Neither the teacher nor the students ___ present yesterday.",
+    options: ["Was", "Is", "Am", "Were"],
+    correctIndex: 3,
+    explanation: "The verb agrees with the nearer subject \"students\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-133",
+    question: "Either the boys or their sister ___ going to the market.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The nearer subject \"sister\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-134",
+    question: "Neither Rohan nor Mohan ___ completed the assignment.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "Both subjects are singular, so \"has\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-135",
+    question: "Either the principal or the teachers ___ attending the conference.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "The verb agrees with the nearer plural subject \"teachers\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-136",
+    question: "Neither the players nor the captain ___ ready for the match.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"captain\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-137",
+    question: "Either my father or my mother ___ coming to school.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "Both subjects joined by \"either...or\" are singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-138",
+    question: "Neither the books nor the notebook ___ on the desk.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The nearer subject \"notebook\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-139",
+    question: "Either the manager or the employees ___ responsible for opening the office.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The verb agrees with the nearer plural subject \"employees\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-140",
+    question: "Neither the dog nor the cat ___ hungry.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "Two singular subjects joined by \"neither...nor\" take a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-141",
+    question: "Either you or I ___ responsible for the work.",
+    options: ["Am", "Is", "Are", "Has"],
+    correctIndex: 0,
+    explanation: "The verb agrees with the nearer pronoun \"I\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-142",
+    question: "Neither I nor you ___ at fault.",
+    options: ["Am", "Is", "Has", "Are"],
+    correctIndex: 3,
+    explanation: "The nearer pronoun \"you\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-143",
+    question: "Either the doctor or the nurses ___ available at the hospital.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The nearer subject \"nurses\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-144",
+    question: "Neither the students nor the teacher ___ arrived yet.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The nearer subject \"teacher\" requires \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-145",
+    question: "Either the pen or the pencil ___ suitable for this task.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "Both alternatives are singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-146",
+    question: "Neither the mother nor her children ___ at home yesterday.",
+    options: ["Was", "Were", "Is", "Am"],
+    correctIndex: 1,
+    explanation: "The nearer subject \"children\" takes the plural past-tense verb \"were\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-147",
+    question: "Either the girls or their brother ___ won the competition.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"brother\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-148",
+    question: "Neither the principal nor the teachers ___ agreed to the proposal.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "The nearer plural subject \"teachers\" agrees with \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-149",
+    question: "Choose the correct sentence.",
+    options: ["Either Ravi or Amit is coming.", "Either Ravi or Amit are coming.", "Either Ravi or Amit have coming.", "Either Ravi or Amit am coming."],
+    correctIndex: 0,
+    explanation: "Two singular alternatives require a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-150",
+    question: "Neither the windows nor the door ___ open.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The verb agrees with the nearer singular subject \"door\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-151",
+    question: "Either the captain or the players ___ responsible for the decision.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"players\" requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-152",
+    question: "Neither my uncle nor my aunt ___ visited us this year.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "Both subjects are singular and take \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-153",
+    question: "Either she or I ___ going to deliver the speech.",
+    options: ["Am", "Is", "Are", "Has"],
+    correctIndex: 0,
+    explanation: "The verb agrees with the nearer subject \"I\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-154",
+    question: "Neither you nor he ___ responsible for the delay.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The nearer pronoun \"he\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-155",
+    question: "Either the librarian or the assistants ___ the keys.",
+    options: ["Has", "Having", "Is having", "Have"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"assistants\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-156",
+    question: "Neither the employees nor the manager ___ satisfied with the decision.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The singular subject \"manager\" is nearest to the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-157",
+    question: "Either the bus or the train ___ available at this hour.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "Both alternative subjects are singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-158",
+    question: "Neither the boys nor the girls ___ completed the project.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "Both subjects are plural and require \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-159",
+    question: "Either my parents or my brother ___ attending the ceremony.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"brother\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-160",
+    question: "Which sentence is grammatically correct?",
+    options: ["Neither Ram nor Shyam are absent.", "Neither Ram nor Shyam have absent.", "Neither Ram nor Shyam is absent.", "Neither Ram nor Shyam am absent."],
+    correctIndex: 2,
+    explanation: "Two singular subjects joined by \"neither...nor\" take a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-161",
+    question: "Either the shopkeeper or the customers ___ mistaken.",
+    options: ["Are", "Is", "Am", "Has"],
+    correctIndex: 0,
+    explanation: "The nearer plural subject \"customers\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-162",
+    question: "Neither the children nor their father ___ watching television.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The nearer subject \"father\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-163",
+    question: "Either the headmaster or the teachers ___ signed the documents.",
+    options: ["Has", "Having", "Is", "Have"],
+    correctIndex: 3,
+    explanation: "The nearer plural subject \"teachers\" takes \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-164",
+    question: "Neither the pencils nor the eraser ___ missing.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The nearer subject \"eraser\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-165",
+    question: "Either the sisters or their mother ___ preparing dinner.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The verb agrees with the nearer subject \"mother\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-166",
+    question: "Neither the doctor nor the pharmacist ___ available yesterday.",
+    options: ["Were", "Was", "Are", "Am"],
+    correctIndex: 1,
+    explanation: "Both subjects are singular, so the singular past-tense verb \"was\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-167",
+    question: "Either the officers or the clerk ___ made the mistake.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The nearer singular subject \"clerk\" takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-168",
+    question: "Neither the passengers nor the driver ___ injured in the accident.",
+    options: ["Were", "Are", "Was", "Am"],
+    correctIndex: 2,
+    explanation: "The nearer subject \"driver\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-169",
+    question: "Either the chair or the tables ___ to be moved.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The nearer plural subject \"tables\" takes \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-170",
+    question: "Neither the teachers nor the students ___ willing to cancel the event.",
+    options: ["Is", "Are", "Am", "Has"],
+    correctIndex: 1,
+    explanation: "Both subjects are plural and require \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-171",
+    question: "Either he or they ___ responsible for the arrangement.",
+    options: ["Is", "Am", "Has", "Are"],
+    correctIndex: 3,
+    explanation: "The nearer pronoun \"they\" takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-172",
+    question: "Neither they nor she ___ interested in the competition.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The nearer pronoun \"she\" requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-173",
+    question: "Either the engineer or the workers ___ completed the repairs.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The nearer subject \"workers\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-174",
+    question: "Neither the mobile phone nor the computer ___ working properly.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "Both alternative subjects are singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-175",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["Either Ravi or Mohan is present.", "Neither the teacher nor the students are ready.", "Either the girls or the boy is coming.", "Neither the boys nor their father are present."],
+    correctIndex: 3,
+    explanation: "The nearer singular subject \"father\" requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-176",
+    question: "Either the football players or their coach ___ speaking to the reporters.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The nearer singular subject \"coach\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-177",
+    question: "Neither the owner nor the workers ___ received the notice.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The verb agrees with the nearer plural subject \"workers\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-178",
+    question: "Either the teacher or the student ___ the correct answer.",
+    options: ["Know", "Knows", "Knowing", "Have known"],
+    correctIndex: 1,
+    explanation: "Both subjects are singular, so \"knows\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-179",
+    question: "Neither my brother nor my sisters ___ this television programme.",
+    options: ["Likes", "Liking", "Has liked", "Like"],
+    correctIndex: 3,
+    explanation: "The nearer plural subject \"sisters\" takes the base verb \"like\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-180",
+    question: "Which rule applies when subjects are joined by \"either...or\" or \"neither...nor\"?",
+    options: ["The verb always agrees with the first subject.", "The verb is always singular.", "The verb generally agrees with the subject nearer to it.", "The verb is always plural."],
+    correctIndex: 2,
+    explanation: "The proximity rule is generally applied to subjects joined by these correlative conjunctions.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-181",
+    question: "Each student ___ given a notebook yesterday.",
+    options: ["Was", "Were", "Are", "Am"],
+    correctIndex: 0,
+    explanation: "\"Each\" treats the members of a group individually and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-182",
+    question: "Every child ___ the right to education.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Every child\" is a singular subject and requires \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-183",
+    question: "Everyone ___ ready for the examination.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Everyone\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-184",
+    question: "Everybody ___ invited to the ceremony yesterday.",
+    options: ["Were", "Are", "Was", "Am"],
+    correctIndex: 2,
+    explanation: "\"Everybody\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-185",
+    question: "Each of the boys ___ a school uniform.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The subject \"each\" is singular despite the plural noun following \"of\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-186",
+    question: "Every student ___ to follow the school rules.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Every student\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-187",
+    question: "Everyone in the classroom ___ completed the assignment.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Everyone\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-188",
+    question: "Everybody ___ the importance of discipline.",
+    options: ["Know", "Knowing", "Knows", "Have known"],
+    correctIndex: 2,
+    explanation: "\"Everybody\" takes a third-person singular present-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-189",
+    question: "Each of the books ___ a different cover.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The subject is \"each\", which requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-190",
+    question: "Every teacher ___ responsible for maintaining discipline.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Every teacher\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-191",
+    question: "Each boy and each girl ___ given a certificate yesterday.",
+    options: ["Were", "Are", "Am", "Was"],
+    correctIndex: 3,
+    explanation: "When \"each\" precedes both singular subjects, the traditional agreement rule requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-192",
+    question: "Every man and every woman ___ entitled to equal rights.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "Repeated \"every\" treats the subjects individually and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-193",
+    question: "Everyone ___ to succeed in life.",
+    options: ["Wants", "Want", "Wanting", "Have wanted"],
+    correctIndex: 0,
+    explanation: "\"Everyone\" takes a singular present-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-194",
+    question: "Each of the players ___ received a medal.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Each of\" followed by a plural noun takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-195",
+    question: "Everybody ___ enjoying the cultural programme.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Everybody\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-196",
+    question: "Every room in the building ___ a window.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The singular subject \"every room\" agrees with \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-197",
+    question: "Each of the questions ___ equally important.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The verb agrees with \"each\", not the plural noun \"questions\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-198",
+    question: "Which sentence correctly uses \"everyone\"?",
+    options: ["Everyone are happy.", "Everyone is happy.", "Everyone am happy.", "Everyone have happy."],
+    correctIndex: 1,
+    explanation: "\"Everyone\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-199",
+    question: "Every member of the committee ___ received the invitation.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Every member\" is a singular subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-200",
+    question: "Everybody in the village ___ this story.",
+    options: ["Know", "Knowing", "Knows", "Have known"],
+    correctIndex: 2,
+    explanation: "\"Everybody\" takes the third-person singular verb \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-201",
+    question: "Each of the houses ___ a beautiful garden.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Each of\" takes a singular verb even when followed by a plural noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-202",
+    question: "Every flower in the garden ___ beautiful.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Every flower\" is a singular subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-203",
+    question: "Everybody ___ to participate in the competition.",
+    options: ["Want", "Wanting", "Have wanted", "Wants"],
+    correctIndex: 3,
+    explanation: "\"Everybody\" takes a third-person singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-204",
+    question: "Each of the workers ___ paid yesterday.",
+    options: ["Were", "Are", "Was", "Have"],
+    correctIndex: 2,
+    explanation: "The singular subject \"each\" requires \"was\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-205",
+    question: "Everyone ___ a different opinion.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"Everyone\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-206",
+    question: "Every village in this district ___ a primary school.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Every village\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-207",
+    question: "Each of the participants ___ a unique identification number.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The verb agrees with the singular subject \"each\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-208",
+    question: "Everybody ___ the rules of the game.",
+    options: ["Understand", "Understanding", "Understands", "Have understood"],
+    correctIndex: 2,
+    explanation: "\"Everybody\" requires a singular present-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-209",
+    question: "Every pen and every pencil ___ counted yesterday.",
+    options: ["Was", "Were", "Are", "Have"],
+    correctIndex: 0,
+    explanation: "Repeated \"every\" treats the objects individually and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-210",
+    question: "Each of the girls ___ wearing a blue dress.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Each\" is singular and agrees with \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-211",
+    question: "Everyone in the audience ___ the performance.",
+    options: ["Enjoy", "Enjoys", "Enjoying", "Have enjoyed"],
+    correctIndex: 1,
+    explanation: "The singular pronoun \"everyone\" takes \"enjoys\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-212",
+    question: "Every page of this book ___ useful information.",
+    options: ["Contain", "Containing", "Contains", "Have contained"],
+    correctIndex: 2,
+    explanation: "The subject \"every page\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-213",
+    question: "The students each ___ a separate notebook.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "When \"each\" follows a plural subject, the verb agrees with that plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-214",
+    question: "Each of the students ___ submitted the application.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "When \"each\" is the subject, it requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-215",
+    question: "Everybody ___ present at the meeting yesterday.",
+    options: ["Were", "Was", "Are", "Am"],
+    correctIndex: 1,
+    explanation: "\"Everybody\" takes a singular past-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-216",
+    question: "Every passenger ___ to carry a valid ticket.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Every passenger\" requires the singular auxiliary \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-217",
+    question: "Choose the correct sentence.",
+    options: ["Each of the boys is intelligent.", "Each of the boys are intelligent.", "Each of the boys am intelligent.", "Each of the boys have intelligent."],
+    correctIndex: 0,
+    explanation: "The singular subject \"each\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-218",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["Everyone is ready.", "Each student has a book.", "Everybody knows the answer.", "Every child are happy."],
+    correctIndex: 3,
+    explanation: "\"Every child\" requires the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-219",
+    question: "Every one of these machines ___ properly.",
+    options: ["Work", "Works", "Working", "Have worked"],
+    correctIndex: 1,
+    explanation: "\"Every one\" is singular despite the plural noun \"machines\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-220",
+    question: "Each of the answers ___ correct.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Each\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-221",
+    question: "Everybody ___ been informed about the new schedule.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"Everybody\" agrees with the singular auxiliary \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-222",
+    question: "Every citizen ___ certain responsibilities.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Every citizen\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-223",
+    question: "Each of these roads ___ to the railway station.",
+    options: ["Lead", "Leads", "Leading", "Have led"],
+    correctIndex: 1,
+    explanation: "The singular subject \"each\" requires \"leads\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-224",
+    question: "Everyone ___ treated equally under the rules.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Everyone\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-225",
+    question: "Every tree in the park ___ regularly watered.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The subject \"every tree\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-226",
+    question: "Each of the candidates ___ passed the interview.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Each of the candidates\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-227",
+    question: "Everybody ___ that honesty is important.",
+    options: ["Believe", "Believes", "Believing", "Have believed"],
+    correctIndex: 1,
+    explanation: "\"Everybody\" requires the singular verb \"believes\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-228",
+    question: "Which sentence correctly uses \"each\" after a plural subject?",
+    options: ["The players each has a uniform.", "The players each is ready.", "The players each have a uniform.", "The players each was ready."],
+    correctIndex: 2,
+    explanation: "The verb agrees with the plural subject \"players\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-229",
+    question: "Every boy and every girl ___ expected to follow the instructions.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "Repeated \"every\" before singular nouns generally requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-230",
+    question: "Which statement about \"each\", \"every\", \"everyone\" and \"everybody\" is correct?",
+    options: ["They always require plural verbs.", "They are used only with past-tense verbs.", "They never affect subject-verb agreement.", "When they function as singular subjects or determine singular subjects, they require singular verbs."],
+    correctIndex: 3,
+    explanation: "These expressions generally refer to individuals and require singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-231",
+    question: "The committee ___ submitted its final report.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The committee is acting as a single unit and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-232",
+    question: "The team ___ won its first match of the season.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The team is considered one unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-233",
+    question: "The members of the jury ___ expressing different opinions.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The plural subject \"members\" requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-234",
+    question: "The audience ___ remained silent throughout the performance.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The audience is treated as a single collective unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-235",
+    question: "The police ___ investigating the case.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "\"Police\" normally takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-236",
+    question: "The family ___ celebrating its annual reunion.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The family is considered one collective unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-237",
+    question: "The cattle ___ grazing in the field.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Cattle\" is a plural collective noun and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-238",
+    question: "The class ___ completed its project successfully.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The class is acting as one group.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-239",
+    question: "The army ___ established its headquarters.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The army is considered a single organisation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-240",
+    question: "The members of the committee ___ discussing their individual proposals.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The plural subject \"members\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-241",
+    question: "A flock of birds ___ flying over the lake.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The head noun \"flock\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-242",
+    question: "The government ___ announced its new policy.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The government is acting as a single authority.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-243",
+    question: "A herd of elephants ___ moving towards the river.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular collective noun \"herd\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-244",
+    question: "The police ___ arrested the suspect.",
+    options: ["Has", "Having", "Is", "Have"],
+    correctIndex: 3,
+    explanation: "\"Police\" takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-245",
+    question: "The jury ___ delivered its unanimous verdict.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The jury is acting as a single unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-246",
+    question: "The staff members ___ attending a training programme.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "The subject \"staff members\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-247",
+    question: "A bunch of grapes ___ lying on the table.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"bunch\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-248",
+    question: "The orchestra ___ performed its final composition.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The orchestra is treated as one performing group.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-249",
+    question: "The crew members ___ preparing for their individual duties.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural noun \"members\" takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-250",
+    question: "A pack of wolves ___ moving through the forest.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The collective noun \"pack\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-251",
+    question: "The public ___ been informed through an official notice.",
+    options: ["Has", "Having", "Is", "Am"],
+    correctIndex: 0,
+    explanation: "The public is treated as a collective unit in this sentence.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-252",
+    question: "Several groups of students ___ participating in the exhibition.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The head noun \"groups\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-253",
+    question: "The board of directors ___ approved its annual budget.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The board is acting as a single decision-making body.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-254",
+    question: "The crowd ___ gathered near the entrance.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The crowd is considered a single collective group.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-255",
+    question: "The committee members ___ signed their individual declarations.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The subject \"committee members\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-256",
+    question: "A collection of rare books ___ displayed in the museum.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The singular head noun \"collection\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-257",
+    question: "The choir ___ performing its opening song.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The choir is performing as a single group.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-258",
+    question: "The cattle ___ been moved to another field.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "\"Cattle\" requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-259",
+    question: "A swarm of bees ___ approaching the garden.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular collective noun \"swarm\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-260",
+    question: "The company ___ expanded its operations.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The company is considered a single organisation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-261",
+    question: "The police officers ___ questioning the witnesses.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Police officers\" is a plural subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-262",
+    question: "The panel ___ reached its final decision.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The panel is acting as one decision-making unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-263",
+    question: "A fleet of ships ___ approaching the harbour.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular collective noun \"fleet\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-264",
+    question: "The teams ___ preparing for the tournament.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Teams\" is the plural form of the collective noun \"team\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-265",
+    question: "The association ___ published its annual report.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The association is considered a single organisation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-266",
+    question: "The audience members ___ returning to their seats.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "The subject \"audience members\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-267",
+    question: "A bundle of sticks ___ lying near the door.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"bundle\" requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-268",
+    question: "The organisation ___ revised its membership rules.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The organisation is acting as one entity.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-269",
+    question: "The families ___ living in different parts of the city.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Families\" is plural and takes \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-270",
+    question: "The delegation ___ completed its official visit.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The delegation is considered a single group.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-271",
+    question: "Which sentence correctly uses a collective noun as a single unit?",
+    options: ["The team has achieved its goal.", "The team have achieved its goal.", "The team are achieved its goal.", "The team having achieved its goal."],
+    correctIndex: 0,
+    explanation: "The team is acting collectively and takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-272",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["The police are investigating.", "The cattle are grazing.", "The committee has issued its report.", "The police is investigating."],
+    correctIndex: 3,
+    explanation: "\"Police\" normally requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-273",
+    question: "A group of tourists ___ visiting the museum.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The singular head noun \"group\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-274",
+    question: "The club ___ organised its annual sports event.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The club is treated as a single organisation.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-275",
+    question: "The crew ___ completed its assigned mission.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The crew is acting as one collective unit.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-276",
+    question: "Which of the following collective nouns normally takes a plural verb?",
+    options: ["Committee", "Orchestra", "Jury", "Cattle"],
+    correctIndex: 3,
+    explanation: "\"Cattle\" is grammatically plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-277",
+    question: "The jury members ___ unable to agree with one another.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"jury members\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-278",
+    question: "A troop of monkeys ___ crossing the road.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The singular collective noun \"troop\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-279",
+    question: "Which sentence uses a plural collective noun correctly?",
+    options: ["The police have received the complaint.", "The police has received the complaint.", "The police is receiving the complaint.", "The police was receiving the complaint."],
+    correctIndex: 0,
+    explanation: "\"Police\" takes the plural auxiliary \"have\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-280",
+    question: "Which statement about collective nouns is correct?",
+    options: ["Collective nouns always take plural verbs.", "Collective nouns never take singular verbs.", "All collective nouns follow exactly the same agreement rule.", "Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members."],
+    correctIndex: 3,
+    explanation: "Collective noun agreement depends on meaning and language variety, particularly in British English.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-281",
+    question: "Someone ___ knocking at the door.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Someone\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-282",
+    question: "Nobody ___ the correct answer.",
+    options: ["Knows", "Know", "Knowing", "Have known"],
+    correctIndex: 0,
+    explanation: "\"Nobody\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-283",
+    question: "Several of the students ___ absent yesterday.",
+    options: ["Was", "Is", "Am", "Were"],
+    correctIndex: 3,
+    explanation: "The indefinite pronoun \"several\" takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-284",
+    question: "Something ___ wrong with this machine.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Something\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-285",
+    question: "Both of the answers ___ correct.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "\"Both\" refers to two things and requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-286",
+    question: "Anybody who ___ interested may join the club.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Who\" refers to the singular indefinite pronoun \"anybody\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-287",
+    question: "Many of the workers ___ completed their assignments.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "\"Many\" refers to multiple individuals and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-288",
+    question: "Nothing ___ impossible with determination.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Nothing\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-289",
+    question: "Somebody ___ left a bag in the classroom.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"Somebody\" requires a singular auxiliary verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-290",
+    question: "Few of the participants ___ qualified for the final round.",
+    options: ["Has", "Having", "Is", "Have"],
+    correctIndex: 3,
+    explanation: "\"Few\" refers to a plural number of people.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-291",
+    question: "Everything ___ ready for the celebration.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Everything\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-292",
+    question: "All of the books ___ arranged neatly.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "\"All\" refers to the plural noun \"books\" and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-293",
+    question: "All of the water ___ been used.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"All\" refers to the uncountable noun \"water\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-294",
+    question: "Most of the students ___ preparing for the examination.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Most\" refers to the plural noun \"students\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-295",
+    question: "Most of the food ___ already been eaten.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Most\" refers to the uncountable noun \"food\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-296",
+    question: "Anyone who ___ the answer should raise a hand.",
+    options: ["Know", "Knowing", "Knows", "Have known"],
+    correctIndex: 2,
+    explanation: "\"Anyone\" is singular, so the relative clause requires \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-297",
+    question: "None of the milk ___ fresh.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"None\" refers to the uncountable noun \"milk\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-298",
+    question: "Some of the apples ___ rotten.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Some\" refers to the plural noun \"apples\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-299",
+    question: "Some of the sugar ___ dissolved in the water.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Some\" refers to the uncountable noun \"sugar\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-300",
+    question: "Which sentence correctly uses an indefinite pronoun?",
+    options: ["Someone have called you.", "Nobody know the answer.", "Several of the students are absent.", "Everything are ready."],
+    correctIndex: 2,
+    explanation: "The indefinite pronoun \"several\" takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-301",
+    question: "Somebody ___ waiting for you outside.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Somebody\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-302",
+    question: "Several of these machines ___ repairing.",
+    options: ["Need", "Needs", "Needing", "Has needed"],
+    correctIndex: 0,
+    explanation: "\"Several\" refers to more than one thing and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-303",
+    question: "Nobody in the office ___ the password.",
+    options: ["Know", "Knowing", "Have known", "Knows"],
+    correctIndex: 3,
+    explanation: "\"Nobody\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-304",
+    question: "Both of my friends ___ interested in photography.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Both\" refers to two people and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-305",
+    question: "Anything ___ possible with proper preparation.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Anything\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-306",
+    question: "Many of the books ___ missing from the library.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "\"Many\" refers to multiple books and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-307",
+    question: "Someone ___ broken the classroom window.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Someone\" takes a singular auxiliary verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-308",
+    question: "Few of the passengers ___ carrying luggage.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Few\" is a plural indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-309",
+    question: "Everything in this shop ___ expensive.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Everything\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-310",
+    question: "Most of the houses ___ damaged during the storm yesterday.",
+    options: ["Was", "Is", "Were", "Am"],
+    correctIndex: 2,
+    explanation: "\"Most\" refers to the plural noun \"houses\" and takes \"were\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-311",
+    question: "Nobody ___ been able to solve this puzzle.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Nobody\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-312",
+    question: "All of the furniture ___ been delivered.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"All\" refers to the uncountable noun \"furniture\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-313",
+    question: "Some of the children ___ playing outside.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "\"Some\" refers to the plural noun \"children\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-314",
+    question: "Something ___ happened to my computer.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Something\" takes the singular auxiliary \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-315",
+    question: "Much of the work ___ already been completed.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Much\" refers to an uncountable quantity and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-316",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["Somebody is calling you.", "Both are correct.", "Several have arrived.", "Nobody are interested."],
+    correctIndex: 3,
+    explanation: "\"Nobody\" requires the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-317",
+    question: "Neither of the two answers ___ correct according to the traditional agreement rule.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "In formal school grammar, \"neither of\" generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-318",
+    question: "All of the money ___ been spent.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Money\" is uncountable, so \"all of the money\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-319",
+    question: "Others ___ waiting for their turn.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Others\" is a plural indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-320",
+    question: "Anybody who ___ a valid ticket may enter.",
+    options: ["Have", "Having", "Are having", "Has"],
+    correctIndex: 3,
+    explanation: "\"Anybody\" is singular, so the relative clause requires \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-321",
+    question: "Some of the information ___ incorrect.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Information\" is uncountable and requires singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-322",
+    question: "Several of my relatives ___ in Bihar.",
+    options: ["Lives", "Living", "Live", "Has lived"],
+    correctIndex: 2,
+    explanation: "\"Several\" takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-323",
+    question: "No one ___ allowed to enter without permission.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"No one\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-324",
+    question: "Most of the rice ___ been cooked.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Rice\" is uncountable, so the verb is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-325",
+    question: "Which sentence correctly uses \"few\"?",
+    options: ["Few of the students understand the lesson.", "Few of the students understands the lesson.", "Few of the students is understanding the lesson.", "Few of the students has understood the lesson."],
+    correctIndex: 0,
+    explanation: "\"Few\" refers to multiple individuals and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-326",
+    question: "Either of these two roads ___ to the railway station.",
+    options: ["Lead", "Leading", "Leads", "Have led"],
+    correctIndex: 2,
+    explanation: "In formal grammar, \"either of\" generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-327",
+    question: "Nothing in these documents ___ changed.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The singular pronoun \"nothing\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-328",
+    question: "Which indefinite pronoun always refers to more than one person or thing?",
+    options: ["Someone", "Nobody", "Anything", "Several"],
+    correctIndex: 3,
+    explanation: "\"Several\" refers to multiple people or things.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-329",
+    question: "Which sentence correctly uses \"all\" with an uncountable noun?",
+    options: ["All of the milk is fresh.", "All of the milk are fresh.", "All of the milk were fresh.", "All of the milk have fresh."],
+    correctIndex: 0,
+    explanation: "\"All\" takes singular agreement when referring to an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-330",
+    question: "Which statement about indefinite pronouns is correct?",
+    options: ["All indefinite pronouns take singular verbs.", "All indefinite pronouns take plural verbs.", "Some take singular verbs, some take plural verbs, and others depend on context.", "Indefinite pronouns never function as subjects."],
+    correctIndex: 2,
+    explanation: "Agreement varies according to the indefinite pronoun and its reference.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-331",
+    question: "Water ___ essential for life.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Water\" is an uncountable noun and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-332",
+    question: "The furniture in this room ___ expensive.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Furniture\" is uncountable and grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-333",
+    question: "The information you provided ___ useful.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Information\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-334",
+    question: "Milk ___ calcium.",
+    options: ["Contain", "Containing", "Contains", "Have contained"],
+    correctIndex: 2,
+    explanation: "The uncountable noun \"milk\" requires a singular present-tense verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-335",
+    question: "The luggage ___ arrived at the airport.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"Luggage\" is uncountable and takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-336",
+    question: "His advice ___ very helpful.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Advice\" is an uncountable noun and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-337",
+    question: "The equipment ___ working properly.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Equipment\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-338",
+    question: "Knowledge ___ a person to make better decisions.",
+    options: ["Help", "Helping", "Helps", "Have helped"],
+    correctIndex: 2,
+    explanation: "The uncountable noun \"knowledge\" takes \"helps\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-339",
+    question: "The rice ___ ready to serve.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Rice\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-340",
+    question: "The bread ___ become stale.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Bread\" takes a singular verb when referring to food generally.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-341",
+    question: "The traffic ___ moving slowly.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Traffic\" is uncountable and takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-342",
+    question: "The homework ___ been completed.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Homework\" is uncountable and requires singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-343",
+    question: "Honesty ___ an important virtue.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The abstract uncountable noun \"honesty\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-344",
+    question: "The machinery ___ installed yesterday.",
+    options: ["Were", "Are", "Am", "Was"],
+    correctIndex: 3,
+    explanation: "\"Machinery\" is an uncountable noun and takes \"was\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-345",
+    question: "The money in my wallet ___ missing.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Money\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-346",
+    question: "The sugar ___ completely dissolved.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Sugar\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-347",
+    question: "The scenery of this place ___ beautiful.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Scenery\" is uncountable and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-348",
+    question: "The stationery ___ been purchased.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Stationery\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-349",
+    question: "The evidence ___ sufficient to support the conclusion.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Evidence\" is uncountable and requires singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-350",
+    question: "The news ___ surprising.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "Although \"news\" ends in \"s\", it is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-351",
+    question: "The weather ___ pleasant today.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Weather\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-352",
+    question: "The electricity supply ___ been restored.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "The singular subject \"electricity supply\" requires \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-353",
+    question: "The research ___ produced useful results.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"Research\" is generally uncountable when referring to investigative work.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-354",
+    question: "The progress of the students ___ satisfactory.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The head noun \"progress\" is uncountable.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-355",
+    question: "The rubbish ___ collected every morning.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Rubbish\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-356",
+    question: "The jewellery ___ kept in a safe place.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"Jewellery\" is uncountable and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-357",
+    question: "The air in this room ___ fresh.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "\"Air\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-358",
+    question: "The software ___ been updated.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Software\" is uncountable and requires singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-359",
+    question: "The clothing displayed in this shop ___ fashionable.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Clothing\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-360",
+    question: "The poetry in this collection ___ inspired many readers.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Poetry\" is uncountable and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-361",
+    question: "Which sentence correctly uses an uncountable noun?",
+    options: ["The furniture are new.", "The furniture is new.", "The furniture have new.", "The furniture were new today."],
+    correctIndex: 1,
+    explanation: "\"Furniture\" requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-362",
+    question: "Two pieces of advice ___ given to me yesterday.",
+    options: ["Was", "Is", "Were", "Am"],
+    correctIndex: 2,
+    explanation: "The countable head noun \"pieces\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-363",
+    question: "A piece of information ___ missing from the report.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"piece\" takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-364",
+    question: "Three bottles of water ___ on the table.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The plural head noun \"bottles\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-365",
+    question: "A glass of milk ___ sufficient for this recipe.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The singular head noun \"glass\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-366",
+    question: "The dust on these shelves ___ been removed.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Dust\" is uncountable and takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-367",
+    question: "Which of the following nouns normally takes a singular verb?",
+    options: ["Information", "Students", "Books", "Chairs"],
+    correctIndex: 0,
+    explanation: "\"Information\" is an uncountable noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-368",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["The equipment is ready.", "The luggage has arrived.", "The advice is useful.", "The machinery are working."],
+    correctIndex: 3,
+    explanation: "\"Machinery\" requires the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-369",
+    question: "Several items of furniture ___ been sold.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "The head noun \"items\" is plural, so \"have\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-370",
+    question: "Which statement about uncountable nouns is correct?",
+    options: ["They always take plural verbs.", "They never function as subjects.", "They generally take singular verbs when used as subjects.", "They always require the auxiliary \"are\"."],
+    correctIndex: 2,
+    explanation: "Uncountable nouns are generally treated as grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-371",
+    question: "Mathematics ___ my favourite subject.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Mathematics\" is the name of an academic subject and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-372",
+    question: "Ten kilometres ___ a long distance to walk.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "A measurement of distance treated as one unit takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-373",
+    question: "A number of students ___ absent today.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"A number of\" followed by a plural noun takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-374",
+    question: "The number of students in this school ___ increased.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"The number of\" refers to a single total and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-375",
+    question: "Physics ___ an important branch of science.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The name of the academic subject \"Physics\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-376",
+    question: "Five hundred rupees ___ enough to purchase this book.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "A sum of money considered one amount takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-377",
+    question: "The scissors ___ lying on the table.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Scissors\" is a plural-only noun and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-378",
+    question: "A pair of scissors ___ lying on the table.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The head noun \"pair\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-379",
+    question: "The teacher, along with his students, ___ attending the function.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The phrase \"along with his students\" does not change the number of the subject \"teacher\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-380",
+    question: "The boys, together with their coach, ___ preparing for the competition.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The verb agrees with the main plural subject \"boys\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-381",
+    question: "More than one student ___ received a scholarship.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "\"More than one\" followed by a singular noun generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-382",
+    question: "Many a student ___ made this mistake.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Many a\" is followed by a singular noun and a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-383",
+    question: "Two hours ___ sufficient to complete this examination.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "A period of time considered one duration takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-384",
+    question: "The trousers ___ too long for me.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Trousers\" is a plural-only noun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-385",
+    question: "A pair of trousers ___ hanging in the cupboard.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The singular head noun \"pair\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-386",
+    question: "The principal, as well as the teachers, ___ invited to the ceremony.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The verb agrees with the main subject \"principal\", not the noun following \"as well as\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-387",
+    question: "The rich ___ not always happy.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "\"The rich\" refers collectively to rich people and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-388",
+    question: "The poor ___ access to basic facilities.",
+    options: ["Needs", "Needing", "Has needed", "Need"],
+    correctIndex: 3,
+    explanation: "\"The poor\" refers to poor people collectively and requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-389",
+    question: "One of my friends ___ a doctor.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The subject \"one\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-390",
+    question: "One of the books ___ missing from the shelf.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The verb agrees with \"one\", not the plural noun \"books\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-391",
+    question: "There ___ a book on the desk.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "In a \"there\" construction, the verb agrees with the following subject \"a book\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-392",
+    question: "There ___ several books on the desk.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "The following subject \"several books\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-393",
+    question: "Fifty percent of the students ___ passed the examination.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "Percentage expressions agree with the noun they refer to, which is plural here.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-394",
+    question: "Fifty percent of the work ___ been completed.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The percentage refers to the uncountable noun \"work\", so the verb is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-395",
+    question: "Half of the cake ___ been eaten.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"Half\" refers to a singular cake and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-396",
+    question: "Half of the students ___ attending the seminar.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"Half\" refers to the plural noun \"students\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-397",
+    question: "The quality of these products ___ improved.",
+    options: ["Have", "Has", "Having", "Are"],
+    correctIndex: 1,
+    explanation: "The singular head noun \"quality\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-398",
+    question: "The prices of these products ___ increased.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "The head noun \"prices\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-399",
+    question: "Reading books ___ a good habit.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "A gerund phrase functioning as a single subject generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-400",
+    question: "To help others ___ a noble act.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "An infinitive phrase functioning as the subject generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-401",
+    question: "Economics ___ an interesting subject.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "Economics is the name of an academic subject and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-402",
+    question: "The United States ___ a federal republic.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The name of a country is treated as a singular subject.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-403",
+    question: "The Arabian Nights ___ a famous collection of stories.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The title of a literary work takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-404",
+    question: "Two-thirds of the land ___ covered with trees.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The fraction refers to the uncountable noun \"land\" and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-405",
+    question: "Two-thirds of the workers ___ completed their tasks.",
+    options: ["Have", "Has", "Having", "Is"],
+    correctIndex: 0,
+    explanation: "The fraction refers to the plural noun \"workers\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-406",
+    question: "The cattle in the field ___ healthy.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "Cattle is a plural noun and requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-407",
+    question: "Measles ___ an infectious disease.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The name of the disease \"measles\" takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-408",
+    question: "The captain, accompanied by his players, ___ arrived.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "The verb agrees with the main singular subject \"captain\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-409",
+    question: "Here ___ the documents you requested.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "The subject \"documents\" is plural and follows the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-410",
+    question: "Here ___ your admission letter.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The following subject \"admission letter\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-411",
+    question: "The proceeds from the exhibition ___ donated to charity yesterday.",
+    options: ["Was", "Is", "Am", "Were"],
+    correctIndex: 3,
+    explanation: "\"Proceeds\" is a plural noun and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-412",
+    question: "Statistics ___ a branch of mathematics.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "Statistics takes a singular verb when referring to an academic discipline.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-413",
+    question: "The statistics in this report ___ inaccurate.",
+    options: ["Are", "Is", "Am", "Was"],
+    correctIndex: 0,
+    explanation: "Statistics takes a plural verb when referring to numerical data.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-414",
+    question: "The means of transport available in this village ___ limited.",
+    options: ["Is", "Are", "Am", "Has"],
+    correctIndex: 1,
+    explanation: "\"Means\" refers to multiple methods of transport in this context.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-415",
+    question: "A means of communication ___ necessary in an emergency.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "\"A means\" refers to one method and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-416",
+    question: "She is one of the students who ___ won scholarships.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "The relative pronoun \"who\" refers to the plural noun \"students\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-417",
+    question: "She is the only one of the students who ___ won a scholarship.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "\"The only one\" identifies a single student and requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-418",
+    question: "What he says ___ true.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "A noun clause functioning as a single subject generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-419",
+    question: "Five kilograms of flour ___ enough for this recipe.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "A measurement of weight treated as one quantity takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-420",
+    question: "The introduction to these chapters ___ very informative.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The verb agrees with the singular head noun \"introduction\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-421",
+    question: "Identify the incorrect part of the sentence: The boy / are playing / in the garden / today.",
+    options: ["The boy", "Are playing", "In the garden", "Today"],
+    correctIndex: 1,
+    explanation: "The singular subject \"boy\" requires \"is playing\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-422",
+    question: "Identify the incorrect part: My parents / lives / in a small village / near Patna.",
+    options: ["Lives", "My parents", "In a small village", "Near Patna"],
+    correctIndex: 0,
+    explanation: "The plural subject \"parents\" requires \"live\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-423",
+    question: "Identify the incorrect part: Each of the students / in our class / has received / their certificates.",
+    options: ["Each of the students", "In our class", "Has received", "No subject-verb agreement error"],
+    correctIndex: 3,
+    explanation: "The singular subject \"each\" correctly takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-424",
+    question: "Identify the incorrect part: The news / about the examination / are / surprising.",
+    options: ["The news", "About the examination", "Are", "Surprising"],
+    correctIndex: 2,
+    explanation: "\"News\" is grammatically singular and requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-425",
+    question: "Identify the incorrect part: Neither the teacher nor the students / was present / at the meeting / yesterday.",
+    options: ["Was present", "Neither the teacher nor the students", "At the meeting", "Yesterday"],
+    correctIndex: 0,
+    explanation: "The nearer subject \"students\" is plural and requires \"were present\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-426",
+    question: "Identify the incorrect part: The furniture / in this room / are / very expensive.",
+    options: ["The furniture", "In this room", "Very expensive", "Are"],
+    correctIndex: 3,
+    explanation: "\"Furniture\" is uncountable and takes the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-427",
+    question: "Identify the incorrect part: Ramesh and Suresh / has completed / their homework / on time.",
+    options: ["Ramesh and Suresh", "Has completed", "Their homework", "On time"],
+    correctIndex: 1,
+    explanation: "Two distinct subjects joined by \"and\" require \"have completed\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-428",
+    question: "Identify the incorrect part: Everyone / in the classroom / are listening / carefully.",
+    options: ["Everyone", "In the classroom", "Are listening", "Carefully"],
+    correctIndex: 2,
+    explanation: "\"Everyone\" is singular and requires \"is listening\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-429",
+    question: "Identify the incorrect part: The police / is investigating / the matter / carefully.",
+    options: ["Is investigating", "The police", "The matter", "Carefully"],
+    correctIndex: 0,
+    explanation: "\"Police\" takes a plural verb, so \"are investigating\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-430",
+    question: "Identify the incorrect part: A number of students / from this school / has participated / in the competition.",
+    options: ["A number of students", "From this school", "In the competition", "Has participated"],
+    correctIndex: 3,
+    explanation: "\"A number of\" followed by a plural noun requires \"have participated\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-431",
+    question: "Identify the incorrect part: The number of applicants / have increased / considerably / this year.",
+    options: ["The number of applicants", "Have increased", "Considerably", "This year"],
+    correctIndex: 1,
+    explanation: "\"The number of\" refers to a single total and requires \"has increased\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-432",
+    question: "Identify the incorrect part: Mathematics / is / my favourite subject / at school.",
+    options: ["Mathematics", "Is", "My favourite subject", "No error"],
+    correctIndex: 3,
+    explanation: "Mathematics is an academic subject and correctly takes \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-433",
+    question: "Identify the incorrect part: One of my friends / are working / in a hospital / in Delhi.",
+    options: ["Are working", "One of my friends", "In a hospital", "In Delhi"],
+    correctIndex: 0,
+    explanation: "The subject \"one\" is singular and requires \"is working\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-434",
+    question: "Identify the incorrect part: The scissors / on the table / is / very sharp.",
+    options: ["The scissors", "On the table", "Is", "Very sharp"],
+    correctIndex: 2,
+    explanation: "\"Scissors\" is a plural-only noun and requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-435",
+    question: "Identify the incorrect part: A pair of shoes / are lying / near the door / of my room.",
+    options: ["A pair of shoes", "Are lying", "Near the door", "Of my room"],
+    correctIndex: 1,
+    explanation: "The singular head noun \"pair\" requires \"is lying\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-436",
+    question: "Identify the incorrect part: Nobody / in this village / know / the answer.",
+    options: ["Nobody", "In this village", "The answer", "Know"],
+    correctIndex: 3,
+    explanation: "\"Nobody\" is singular and requires \"knows\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-437",
+    question: "Identify the incorrect part: Every child / have / the right / to education.",
+    options: ["Have", "Every child", "The right", "To education"],
+    correctIndex: 0,
+    explanation: "\"Every child\" requires the singular verb \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-438",
+    question: "Identify the incorrect part: The teacher, along with his students, / are going / to the museum / tomorrow.",
+    options: ["The teacher, along with his students", "To the museum", "Are going", "Tomorrow"],
+    correctIndex: 2,
+    explanation: "The main subject \"teacher\" is singular and requires \"is going\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-439",
+    question: "Identify the incorrect part: There / is / many books / in the library.",
+    options: ["There", "Is", "Many books", "In the library"],
+    correctIndex: 1,
+    explanation: "The following subject \"many books\" is plural and requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-440",
+    question: "Identify the incorrect part: The cattle / is grazing / in the field / near the river.",
+    options: ["The cattle", "In the field", "Near the river", "Is grazing"],
+    correctIndex: 3,
+    explanation: "\"Cattle\" takes a plural verb, so \"are grazing\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-441",
+    question: "Identify the incorrect part: Five hundred rupees / are / enough / for this purchase.",
+    options: ["Are", "Five hundred rupees", "Enough", "For this purchase"],
+    correctIndex: 0,
+    explanation: "A sum of money treated as one amount requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-442",
+    question: "Identify the incorrect part: The information / provided by the officer / were / accurate.",
+    options: ["The information", "Provided by the officer", "Were", "Accurate"],
+    correctIndex: 2,
+    explanation: "\"Information\" is uncountable and requires \"was\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-443",
+    question: "Identify the incorrect part: Both Ravi and Amit / is preparing / for their examination / sincerely.",
+    options: ["Both Ravi and Amit", "Is preparing", "For their examination", "Sincerely"],
+    correctIndex: 1,
+    explanation: "Subjects joined by \"both...and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-444",
+    question: "Identify the incorrect part: Either the manager or the workers / has signed / the documents / already.",
+    options: ["Either the manager or the workers", "The documents", "Already", "Has signed"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"workers\" requires \"have signed\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-445",
+    question: "Identify the incorrect part: The quality of these products / are / better than before / this year.",
+    options: ["Are", "The quality of these products", "Better than before", "This year"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"quality\" requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-446",
+    question: "Identify the incorrect part: The children / plays / in the park / every evening.",
+    options: ["The children", "In the park", "Plays", "Every evening"],
+    correctIndex: 2,
+    explanation: "The plural subject \"children\" requires \"play\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-447",
+    question: "Identify the incorrect part: Much of the work / have been completed / by the employees / already.",
+    options: ["Much of the work", "Have been completed", "By the employees", "Already"],
+    correctIndex: 1,
+    explanation: "\"Work\" is uncountable and requires \"has been completed\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-448",
+    question: "Identify the incorrect part: Several of the candidates / has qualified / for the interview / this year.",
+    options: ["Several of the candidates", "For the interview", "This year", "Has qualified"],
+    correctIndex: 3,
+    explanation: "\"Several\" is plural and requires \"have qualified\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-449",
+    question: "Identify the incorrect part: The rich / is not always / satisfied / with their wealth.",
+    options: ["Is not always", "The rich", "Satisfied", "With their wealth"],
+    correctIndex: 0,
+    explanation: "\"The rich\" refers to rich people collectively and requires \"are not always\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-450",
+    question: "Identify the incorrect part: Reading books / improve / our knowledge / and vocabulary.",
+    options: ["Reading books", "Our knowledge", "Improve", "And vocabulary"],
+    correctIndex: 2,
+    explanation: "The gerund phrase \"reading books\" takes the singular verb \"improves\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-451",
+    question: "Identify the incorrect part: The committee / has submitted / its final report / to the authorities.",
+    options: ["The committee", "Has submitted", "Its final report", "No error"],
+    correctIndex: 3,
+    explanation: "The committee is treated as a single unit and correctly takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-452",
+    question: "Identify the incorrect part: The trousers / is hanging / in the cupboard / upstairs.",
+    options: ["The trousers", "Is hanging", "In the cupboard", "Upstairs"],
+    correctIndex: 1,
+    explanation: "\"Trousers\" is plural and requires \"are hanging\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-453",
+    question: "Identify the incorrect part: More than one student / have received / an award / this year.",
+    options: ["Have received", "More than one student", "An award", "This year"],
+    correctIndex: 0,
+    explanation: "\"More than one\" followed by a singular noun generally takes \"has received\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-454",
+    question: "Identify the incorrect part: My brother / do not like / spicy food / at all.",
+    options: ["My brother", "Spicy food", "Do not like", "At all"],
+    correctIndex: 2,
+    explanation: "A third-person singular subject requires \"does not like\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-455",
+    question: "Identify the incorrect part: The luggage / have arrived / at the railway station / safely.",
+    options: ["The luggage", "Have arrived", "At the railway station", "Safely"],
+    correctIndex: 1,
+    explanation: "\"Luggage\" is uncountable and requires \"has arrived\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-456",
+    question: "Identify the incorrect part: Neither of the two boys / are ready / for the examination / today.",
+    options: ["Neither of the two boys", "For the examination", "Today", "Are ready"],
+    correctIndex: 3,
+    explanation: "In traditional formal school grammar, \"neither of\" takes the singular verb \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-457",
+    question: "Identify the incorrect part: The prices of vegetables / has increased / during the winter / season.",
+    options: ["Has increased", "The prices of vegetables", "During the winter", "Season"],
+    correctIndex: 0,
+    explanation: "The plural head noun \"prices\" requires \"have increased\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-458",
+    question: "Identify the incorrect part: All of the water / in this tank / have been used / already.",
+    options: ["All of the water", "In this tank", "Have been used", "Already"],
+    correctIndex: 2,
+    explanation: "\"Water\" is uncountable and requires \"has been used\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-459",
+    question: "Identify the incorrect part: The students / each has / a separate desk / in the classroom.",
+    options: ["The students", "Each has", "A separate desk", "In the classroom"],
+    correctIndex: 1,
+    explanation: "The verb agrees with the plural subject \"students\", so \"each have\" is correct.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-460",
+    question: "Identify the incorrect part: Two hours / is / sufficient to complete / this assignment.",
+    options: ["Two hours", "Is", "Sufficient to complete", "No error"],
+    correctIndex: 3,
+    explanation: "A period of time considered one duration correctly takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-461",
+    question: "The list of selected candidates ___ displayed on the notice board.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"list\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-462",
+    question: "Neither the children nor their mother ___ at home.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "The nearer subject \"mother\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-463",
+    question: "Every student and every teacher ___ required to attend the assembly.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "Repeated \"every\" treats the subjects individually and requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-464",
+    question: "The books on the upper shelf ___ covered with dust.",
+    options: ["Is", "Am", "Has", "Are"],
+    correctIndex: 3,
+    explanation: "The main subject \"books\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-465",
+    question: "A bouquet of flowers ___ placed on the table yesterday.",
+    options: ["Was", "Were", "Are", "Am"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"bouquet\" requires \"was\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-466",
+    question: "Which sentence has correct subject-verb agreement?",
+    options: ["The equipment are expensive.", "The news are surprising.", "The furniture is comfortable.", "The luggage have arrived."],
+    correctIndex: 2,
+    explanation: "\"Furniture\" is an uncountable noun and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-467",
+    question: "The poet and the musician ___ invited to the festival yesterday.",
+    options: ["Was", "Were", "Is", "Am"],
+    correctIndex: 1,
+    explanation: "Two distinct people joined by \"and\" require a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-468",
+    question: "One of these machines ___ not working properly.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The main subject \"one\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-469",
+    question: "Choose the correct sentence.",
+    options: ["Neither the teacher nor the boys are absent.", "Neither the teacher nor the boys is absent.", "Neither the teacher nor the boys am absent.", "Neither the teacher nor the boys has absent."],
+    correctIndex: 0,
+    explanation: "The verb agrees with the nearer plural subject \"boys\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-470",
+    question: "Most of the furniture ___ already been sold.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Furniture\" is uncountable and requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-471",
+    question: "The students, as well as their teacher, ___ going on a picnic.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The verb agrees with the main plural subject \"students\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-472",
+    question: "There ___ a large number of people waiting outside.",
+    options: ["Is", "Am", "Was", "Are"],
+    correctIndex: 3,
+    explanation: "\"A large number of people\" refers to multiple individuals and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-473",
+    question: "The pair of spectacles ___ lying beside the newspaper.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"pair\" requires \"is\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-474",
+    question: "Somebody in the neighbourhood ___ playing loud music.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"Somebody\" is a singular indefinite pronoun.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-475",
+    question: "Neither the bus driver nor the passengers ___ injured yesterday.",
+    options: ["Was", "Were", "Is", "Am"],
+    correctIndex: 1,
+    explanation: "The nearer subject \"passengers\" is plural.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-476",
+    question: "Which sentence contains incorrect subject-verb agreement?",
+    options: ["The police are on duty.", "Mathematics is difficult.", "Each student has a notebook.", "The children is playing outside."],
+    correctIndex: 3,
+    explanation: "The plural subject \"children\" requires \"are playing\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-477",
+    question: "The cost of these books ___ increased recently.",
+    options: ["Has", "Have", "Having", "Are"],
+    correctIndex: 0,
+    explanation: "The singular head noun \"cost\" determines the verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-478",
+    question: "All of the participants ___ received their certificates.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "\"All\" refers to the plural noun \"participants\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-479",
+    question: "The manager, together with his assistants, ___ inspecting the office.",
+    options: ["Are", "Is", "Am", "Have"],
+    correctIndex: 1,
+    explanation: "The main subject \"manager\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-480",
+    question: "The results of the examination ___ announced yesterday.",
+    options: ["Was", "Is", "Am", "Were"],
+    correctIndex: 3,
+    explanation: "The plural head noun \"results\" requires \"were\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-481",
+    question: "Swimming in the morning ___ good for health.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "A gerund phrase functioning as one subject takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-482",
+    question: "Neither of these two methods ___ effective according to the traditional agreement rule.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "In formal school grammar, \"neither of\" generally takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-483",
+    question: "The members of the family ___ planning their holidays separately.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "The plural subject \"members\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-484",
+    question: "A great deal of money ___ been spent on this project.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"A great deal of money\" refers to an uncountable quantity and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-485",
+    question: "Which sentence correctly uses \"a number of\"?",
+    options: ["A number of students are absent.", "A number of students is absent.", "A number of students has absent.", "A number of students am absent."],
+    correctIndex: 0,
+    explanation: "\"A number of\" followed by a plural noun requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-486",
+    question: "The number of vehicles on this road ___ increasing.",
+    options: ["Are", "Am", "Is", "Have"],
+    correctIndex: 2,
+    explanation: "\"The number of\" refers to one total and takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-487",
+    question: "Both of these questions ___ difficult.",
+    options: ["Is", "Are", "Am", "Was"],
+    correctIndex: 1,
+    explanation: "\"Both\" refers to two things and requires a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-488",
+    question: "Every one of the players ___ received a medal.",
+    options: ["Have", "Having", "Are", "Has"],
+    correctIndex: 3,
+    explanation: "\"Every one\" is grammatically singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-489",
+    question: "The sound of the bells ___ pleasant.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "The main subject \"sound\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-490",
+    question: "The leaves of this tree ___ turning yellow.",
+    options: ["Is", "Am", "Are", "Was"],
+    correctIndex: 2,
+    explanation: "The plural head noun \"leaves\" requires \"are\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-491",
+    question: "Choose the correct sentence.",
+    options: ["She do not understand the lesson.", "She does not understand the lesson.", "She does not understands the lesson.", "She do not understands the lesson."],
+    correctIndex: 1,
+    explanation: "A third-person singular subject takes \"does\", followed by the base verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-492",
+    question: "Either my cousins or my sister ___ responsible for arranging the party.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "The nearer subject \"sister\" is singular.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-493",
+    question: "The equipment in these laboratories ___ regularly inspected.",
+    options: ["Is", "Are", "Am", "Have"],
+    correctIndex: 0,
+    explanation: "\"Equipment\" is uncountable and requires singular agreement.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-494",
+    question: "Many a traveller ___ visited this historical monument.",
+    options: ["Have", "Having", "Has", "Are"],
+    correctIndex: 2,
+    explanation: "\"Many a\" followed by a singular noun requires a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-495",
+    question: "The majority of the voters ___ supported the proposal.",
+    options: ["Has", "Have", "Having", "Is"],
+    correctIndex: 1,
+    explanation: "The majority refers to individual voters in this context and takes a plural verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-496",
+    question: "Twenty minutes ___ enough to reach the railway station.",
+    options: ["Are", "Am", "Have", "Is"],
+    correctIndex: 3,
+    explanation: "A period of time treated as one duration takes a singular verb.",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-497",
+    question: "Which sentence correctly applies subject-verb agreement?",
+    options: ["The principal, along with the teachers, is present.", "The principal, along with the teachers, are present.", "The principal, along with the teachers, am present.", "The principal, along with the teachers, have present."],
+    correctIndex: 0,
+    explanation: "The verb agrees with the main singular subject \"principal\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-498",
+    question: "Some of the oranges ___ fallen from the basket.",
+    options: ["Has", "Having", "Have", "Is"],
+    correctIndex: 2,
+    explanation: "\"Some\" refers to the plural noun \"oranges\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-499",
+    question: "Which sentence contains no subject-verb agreement error?",
+    options: ["Everyone have completed the work.", "Each of the girls has received a prize.", "The police is investigating the case.", "The furniture are expensive."],
+    correctIndex: 1,
+    explanation: "The singular subject \"each\" correctly takes \"has\".",
+  ),
+  EnglishGrammarMcq(
+    id: "BSEB-10-ENG-GR-05-500",
+    question: "Which statement correctly describes subject-verb agreement?",
+    options: ["The verb always agrees with the nearest noun.", "All subjects ending in \"s\" take plural verbs.", "Every compound subject takes a singular verb.", "A verb agrees with its subject in person and number according to the applicable grammatical rules."],
+    correctIndex: 3,
+    explanation: "Subject-verb agreement depends on the grammatical person, number, structure and meaning of the subject.",
+  ),
+];
