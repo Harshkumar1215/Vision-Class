@@ -12,7 +12,7 @@ class Class10SanskritGrammarCh02 {
     'अव्ययीभाव',
   ];
 
-+  static const questions = <SanskritGrammarMcq>[
+  static const questions = <SanskritGrammarMcq>[
     SanskritGrammarMcq(
       id: "BSEB-10-SKG-02-001",
       question: "'राजपुत्रः' इत्यत्र कः समासः अस्ति?",
@@ -4656,5 +4656,4 @@ class Class10SanskritGrammarCh02 {
           "अव्ययीभाव समास में पूर्वपद प्रधान तथा समस्त पद अव्यय होता है।",
     ),
   ];
-}
 }
