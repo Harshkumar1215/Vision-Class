@@ -55,7 +55,10 @@ void main() {
     expect(find.text('VISION CLASS'), findsOneWidget);
     expect(find.text('Home Ready'), findsNothing);
     expect(
-      tester.widget<FadeTransition>(find.byType(FadeTransition).first).opacity.value,
+      tester
+          .widget<FadeTransition>(find.byType(FadeTransition).first)
+          .opacity
+          .value,
       1,
     );
     await tester.pump(const Duration(milliseconds: 1200));
