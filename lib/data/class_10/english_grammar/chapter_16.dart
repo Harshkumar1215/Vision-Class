@@ -807,48 +807,4 @@ Answer: D) Writing
 Explanation: The final silent e of "write" is removed before adding ing.
 
 
-END OF SET 1
-
-CHAPTER 16: SPELLING CORRECTION
-QUESTION BANK PROGRESS
-
-Choose the Correct Spelling:      100/150
-Identify the Incorrect Spelling:    0/100
-Missing Letters:                     0/50
-Commonly Misspelled Words:           0/70
-Silent Letter Words:                 0/40
-Double Letter Words:                 0/40
-Prefix and Suffix Spelling:          0/50
-------------------------------------------
-Total MCQs Completed:              100/500
-Remaining MCQs:                    400
-Progress:                           20%
-
-
-COMPLETE QUESTION BANK DISTRIBUTION
-
-SET 1: Questions 1–100
-Choose the Correct Spelling: 100 MCQs
-
-SET 2: Questions 101–200
-Choose the Correct Spelling: 50 MCQs
-Identify the Incorrect Spelling: 50 MCQs
-
-SET 3: Questions 201–300
-Identify the Incorrect Spelling: 50 MCQs
-Missing Letters: 50 MCQs
-
-SET 4: Questions 301–400
-Commonly Misspelled Words: 70 MCQs
-Silent Letter Words: 30 MCQs
-
-SET 5: Questions 401–500
-Silent Letter Words: 10 MCQs
-Double Letter Words: 40 MCQs
-Prefix and Suffix Spelling: 50 MCQs
-
-Note: These are original practice MCQs prepared
-for Bihar Board Class 10 English Grammar level,
-not official previous-year board questions.
-Standard British English spelling conventions
-are preferred where applicable.
+ 
