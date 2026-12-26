@@ -2443,4 +2443,820 @@ Answer: D) They enclose direct speech and exact quotations.
 Explanation: Quotation marks identify the exact words spoken or quoted from another source.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 17: Punctuation
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 6: QUOTATION MARKS
+(Remaining 20 MCQs)
+
+Q301. Choose the correctly punctuated sentence.
+A) The farmer said, "The crops are ready.
+B) The farmer said, "The crops are ready."
+C) The farmer said, The crops are ready."
+D) The farmer said The crops are ready.
+Answer: B) The farmer said, "The crops are ready."
+Explanation: Quotation marks enclose the exact words spoken by the farmer.
+
+Q302. Choose the correct punctuation.
+A) "Why are you laughing"? asked Ramesh.
+B) Why are you laughing? asked Ramesh.
+C) "Why are you laughing," asked Ramesh.
+D) "Why are you laughing?" asked Ramesh.
+Answer: D) "Why are you laughing?" asked Ramesh.
+Explanation: The question mark belongs to the quoted question and appears inside the quotation marks.
+
+Q303. Which sentence correctly uses quotation marks?
+A) "I shall help you," said my neighbour.
+B) "I shall help you." said my neighbour.
+C) I shall help you," said my neighbour.
+D) "I shall help you, said my neighbour.
+Answer: A) "I shall help you," said my neighbour.
+Explanation: A comma separates the quoted statement from the following reporting clause.
+
+Q304. Choose the correctly punctuated direct speech.
+A) The woman cried, "What a disaster"!
+B) The woman cried, What a disaster!
+C) The woman cried, "What a disaster!"
+D) The woman cried, "What a disaster.
+Answer: C) The woman cried, "What a disaster!"
+Explanation: The exclamation mark is placed inside the quotation marks because it belongs to the spoken words.
+
+Q305. Which sentence correctly represents indirect speech?
+A) She said, "That she liked music."
+B) She said that she liked music.
+C) She said, that she liked music.
+D) She said that "she liked music.
+Answer: B) She said that she liked music.
+Explanation: Indirect speech reports the meaning of spoken words without quotation marks.
+
+Q306. Choose the correct punctuation for interrupted direct speech.
+A) "If you study regularly" said Father "you will succeed."
+B) "If you study regularly," said Father "You will succeed."
+C) If you study regularly, said Father, "you will succeed."
+D) "If you study regularly," said Father, "you will succeed."
+Answer: D) "If you study regularly," said Father, "you will succeed."
+Explanation: Commas separate the reporting clause from the two parts of the quoted sentence.
+
+Q307. Choose the correctly punctuated sentence.
+A) The librarian said, "Keep your books on the table."
+B) The librarian said, "keep your books on the table."
+C) The librarian said Keep your books on the table.
+D) The librarian said, "Keep your books on the table.
+Answer: A) The librarian said, "Keep your books on the table."
+Explanation: A complete sentence in direct speech begins with a capital letter and is enclosed within quotation marks.
+
+Q308. Which sentence correctly uses nested quotation marks?
+A) She said, "My mother told me, "Be patient.""
+B) She said, My mother told me, 'Be patient.'
+C) She said, "My mother told me, 'Be patient.'"
+D) She said, "My mother told me, 'Be patient."
+Answer: C) She said, "My mother told me, 'Be patient.'"
+Explanation: Single quotation marks enclose a quotation within double quotation marks.
+
+Q309. Choose the correct punctuation.
+A) The stranger asked, "Which road leads to the station"?
+B) The stranger asked, "Which road leads to the station?"
+C) The stranger asked, Which road leads to the station?
+D) The stranger asked, "Which road leads to the station."
+Answer: B) The stranger asked, "Which road leads to the station?"
+Explanation: A question mark appears inside the quotation marks when the quoted words form a question.
+
+Q310. Which sentence correctly uses quotation marks to identify a word?
+A) The word courage" means bravery.
+B) The word "courage means bravery.
+C) The word courage means "bravery.
+D) The word "courage" means bravery.
+Answer: D) The word "courage" means bravery.
+Explanation: Quotation marks can identify a particular word being discussed.
+
+Q311. Choose the correctly punctuated sentence.
+A) "We enjoyed the picnic," said the children.
+B) "We enjoyed the picnic." said the children.
+C) We enjoyed the picnic," said the children.
+D) "We enjoyed the picnic, said the children.
+Answer: A) "We enjoyed the picnic," said the children.
+Explanation: A comma replaces the full stop before a following reporting clause.
+
+Q312. Choose the correct punctuation.
+A) The coach shouted, "Excellent work"!
+B) The coach shouted, Excellent work!
+C) The coach shouted, "Excellent work!"
+D) The coach shouted, "Excellent work.
+Answer: C) The coach shouted, "Excellent work!"
+Explanation: The quoted expression of praise ends with an exclamation mark inside the quotation marks.
+
+Q313. Which sentence correctly uses quotation marks?
+A) "Have you seen my keys," asked Mother.
+B) "Have you seen my keys?" asked Mother.
+C) "Have you seen my keys"? asked Mother.
+D) Have you seen my keys? asked Mother.
+Answer: B) "Have you seen my keys?" asked Mother.
+Explanation: A quoted direct question retains its question mark before the reporting clause.
+
+Q314. Choose the correctly punctuated direct speech.
+A) The student replied, "i have understood the lesson."
+B) The student replied I have understood the lesson.
+C) The student replied, "I have understood the lesson.
+D) The student replied, "I have understood the lesson."
+Answer: D) The student replied, "I have understood the lesson."
+Explanation: Direct speech requires quotation marks and correct capitalization.
+
+Q315. Choose the correct punctuation for a question about quoted words.
+A) Did he really say, "I will resign"?
+B) Did he really say, "I will resign?"
+C) Did he really say, "I will resign".
+D) Did he really say, I will resign?
+Answer: A) Did he really say, "I will resign"?
+Explanation: The question mark belongs to the entire sentence, not the quoted statement.
+
+Q316. Which sentence correctly uses quotation marks?
+A) "Do not touch the painting." said the guard.
+B) Do not touch the painting," said the guard.
+C) "Do not touch the painting," said the guard.
+D) "Do not touch the painting, said the guard.
+Answer: C) "Do not touch the painting," said the guard.
+Explanation: A comma separates the quoted instruction from the following reporting clause.
+
+Q317. Choose the correctly punctuated sentence.
+A) She asked, "May I borrow your umbrella".
+B) She asked, "May I borrow your umbrella?"
+C) She asked, May I borrow your umbrella?
+D) She asked, "May I borrow your umbrella"?
+Answer: B) She asked, "May I borrow your umbrella?"
+Explanation: The quoted request is a direct question and requires a question mark inside the quotation marks.
+
+Q318. Which sentence correctly uses quotation marks for a short poem title?
+A) We read the poem "The Little Bird.
+B) We read the poem The Little Bird".
+C) We read the poem "The Little Bird.
+D) We read the poem "The Little Bird".
+Answer: D) We read the poem "The Little Bird".
+Explanation: Quotation marks may enclose the title of a short poem.
+
+Q319. Choose the correct punctuation.
+A) "I am sorry," said Priya, "but I cannot come today."
+B) "I am sorry" said Priya "but I cannot come today."
+C) "I am sorry," said Priya "But I cannot come today."
+D) I am sorry, said Priya, "but I cannot come today."
+Answer: A) "I am sorry," said Priya, "but I cannot come today."
+Explanation: A reporting clause interrupting direct speech is separated by commas.
+
+Q320. Which statement about quotation marks is incorrect?
+A) They can enclose direct speech.
+B) They can identify exact quotations.
+C) They must be used in every indirect speech sentence.
+D) They can identify titles of short poems.
+Answer: C) They must be used in every indirect speech sentence.
+Explanation: Indirect speech normally does not require quotation marks.
+
+
+TOPIC 7: COLON AND SEMICOLON
+(50 MCQs)
+
+Q321. Which symbol represents a colon?
+A) ;
+B) :
+C) ,
+D) .
+Answer: B) :
+Explanation: A colon consists of two vertically arranged dots.
+
+Q322. Which symbol represents a semicolon?
+A) :
+B) ,
+C) !
+D) ;
+Answer: D) ;
+Explanation: A semicolon consists of a dot above a comma.
+
+Q323. Choose the correctly punctuated sentence.
+A) I need three things: a pen, a notebook and a ruler.
+B) I need three things; a pen, a notebook and a ruler.
+C) I need three things. a pen, a notebook and a ruler.
+D) I need three things? a pen, a notebook and a ruler.
+Answer: A) I need three things: a pen, a notebook and a ruler.
+Explanation: A colon introduces a list after a complete statement.
+
+Q324. Choose the correct use of a semicolon.
+A) The sun was setting, the sky was turning red.
+B) The sun was; setting the sky was turning red.
+C) The sun was setting; the sky was turning red.
+D) The sun was setting the sky; was turning red.
+Answer: C) The sun was setting; the sky was turning red.
+Explanation: A semicolon can join two closely related independent clauses.
+
+Q325. Which punctuation mark commonly introduces a list after a complete statement?
+A) Apostrophe
+B) Colon
+C) Question mark
+D) Exclamation mark
+Answer: B) Colon
+Explanation: A colon introduces a list, explanation or example.
+
+Q326. Choose the correctly punctuated sentence.
+A) She has one ambition; to become a doctor.
+B) She has one ambition? to become a doctor.
+C) She has one ambition. to become a doctor.
+D) She has one ambition: to become a doctor.
+Answer: D) She has one ambition: to become a doctor.
+Explanation: A colon introduces an explanation of the ambition mentioned in the first part.
+
+Q327. Which sentence correctly uses a semicolon?
+A) I wanted to play outside; it was raining heavily.
+B) I wanted; to play outside it was raining heavily.
+C) I wanted to play outside, it was raining heavily.
+D) I wanted to play; outside it was raining heavily.
+Answer: A) I wanted to play outside; it was raining heavily.
+Explanation: A semicolon connects two complete and closely related statements.
+
+Q328. Choose the correct punctuation.
+A) The national flag has three colours; saffron, white and green.
+B) The national flag has three colours? saffron, white and green.
+C) The national flag has three colours: saffron, white and green.
+D) The national flag has three colours. saffron, white and green.
+Answer: C) The national flag has three colours: saffron, white and green.
+Explanation: A colon introduces the list of colours.
+
+Q329. Which punctuation mark can join two independent clauses without a coordinating conjunction?
+A) Apostrophe
+B) Semicolon
+C) Hyphen
+D) Quotation mark
+Answer: B) Semicolon
+Explanation: A semicolon can connect closely related independent clauses without a conjunction.
+
+Q330. Choose the correctly punctuated sentence.
+A) He studied hard, however, he did not pass.
+B) He studied hard however; he did not pass.
+C) He studied hard; however he did not pass.
+D) He studied hard; however, he did not pass.
+Answer: D) He studied hard; however, he did not pass.
+Explanation: A semicolon precedes however when it connects independent clauses, and a comma follows however.
+
+Q331. Choose the correct use of a colon.
+A) Remember this rule: always speak the truth.
+B) Remember this rule; always speak the truth.
+C) Remember this rule? always speak the truth.
+D) Remember this rule, always speak the truth.
+Answer: A) Remember this rule: always speak the truth.
+Explanation: A colon introduces the specific rule mentioned in the first clause.
+
+Q332. Which sentence correctly uses a semicolon?
+A) Riya likes; dancing her sister likes singing.
+B) Riya likes dancing, her sister likes singing.
+C) Riya likes dancing; her sister likes singing.
+D) Riya likes dancing her sister; likes singing.
+Answer: C) Riya likes dancing; her sister likes singing.
+Explanation: A semicolon separates two related independent clauses.
+
+Q333. Choose the correctly punctuated sentence.
+A) Bring the following items; soap, towels and toothpaste.
+B) Bring the following items: soap, towels and toothpaste.
+C) Bring the following items? soap, towels and toothpaste.
+D) Bring the following items. soap, towels and toothpaste.
+Answer: B) Bring the following items: soap, towels and toothpaste.
+Explanation: A colon introduces a list of items after a complete instruction.
+
+Q334. Choose the correct use of a semicolon.
+A) The road was blocked, therefore, we took another route.
+B) The road was blocked therefore; we took another route.
+C) The road was blocked; therefore we took another route.
+D) The road was blocked; therefore, we took another route.
+Answer: D) The road was blocked; therefore, we took another route.
+Explanation: A semicolon precedes therefore when it connects two independent clauses.
+
+Q335. Which sentence correctly uses a colon?
+A) The answer is simple: practice.
+B) The answer is simple; practice.
+C) The answer is simple? practice.
+D) The answer is simple, practice.
+Answer: A) The answer is simple: practice.
+Explanation: A colon introduces a word that explains the preceding statement.
+
+Q336. Choose the correctly punctuated sentence.
+A) The examination was difficult, many students struggled.
+B) The examination; was difficult many students struggled.
+C) The examination was difficult; many students struggled.
+D) The examination was difficult many; students struggled.
+Answer: C) The examination was difficult; many students struggled.
+Explanation: A semicolon joins two independent clauses expressing related ideas.
+
+Q337. Which sentence contains an incorrectly placed colon?
+A) I have one request: please listen carefully.
+B) I bought: apples and oranges.
+C) We need three items: paper, glue and scissors.
+D) She had one wish: to travel abroad.
+Answer: B) I bought: apples and oranges.
+Explanation: A colon should not normally separate a verb from its direct object.
+
+Q338. Choose the correct punctuation for time in the hours-and-minutes format.
+A) 10;30 a.m.
+B) 10,30 a.m.
+C) 10?30 a.m.
+D) 10:30 a.m.
+Answer: D) 10:30 a.m.
+Explanation: A colon is commonly used to separate hours from minutes.
+
+Q339. Choose the correctly punctuated sentence.
+A) The shop was closed; we returned home.
+B) The shop was; closed we returned home.
+C) The shop was closed, we returned home.
+D) The shop was closed we; returned home.
+Answer: A) The shop was closed; we returned home.
+Explanation: A semicolon separates two closely related complete statements.
+
+Q340. Which sentence correctly uses a colon to introduce an explanation?
+A) She was delighted? she had received a scholarship.
+B) She was delighted, she had received a scholarship.
+C) She was delighted: she had received a scholarship.
+D) She was: delighted she had received a scholarship.
+Answer: C) She was delighted: she had received a scholarship.
+Explanation: A colon introduces an explanation of why she was delighted.
+
+Q341. Choose the correct use of a semicolon.
+A) He is poor, nevertheless, he is generous.
+B) He is poor; nevertheless, he is generous.
+C) He is poor nevertheless; he is generous.
+D) He is poor; nevertheless he is generous.
+Answer: B) He is poor; nevertheless, he is generous.
+Explanation: A semicolon precedes nevertheless when it joins independent clauses.
+
+Q342. Choose the correctly punctuated sentence.
+A) The bag contains the following items; books, pencils and a lunchbox.
+B) The bag contains the following items? books, pencils and a lunchbox.
+C) The bag contains the following items. books, pencils and a lunchbox.
+D) The bag contains the following items: books, pencils and a lunchbox.
+Answer: D) The bag contains the following items: books, pencils and a lunchbox.
+Explanation: A colon introduces the items mentioned in the preceding statement.
+
+Q343. Which sentence correctly uses a semicolon?
+A) Some students prefer science; others prefer mathematics.
+B) Some students prefer; science others prefer mathematics.
+C) Some students prefer science, others prefer mathematics.
+D) Some students; prefer science others prefer mathematics.
+Answer: A) Some students prefer science; others prefer mathematics.
+Explanation: A semicolon connects two related independent clauses expressing contrast.
+
+Q344. Choose the correct punctuation for a ratio.
+A) 3;2
+B) 3,2
+C) 3:2
+D) 3?2
+Answer: C) 3:2
+Explanation: A colon is commonly used to express a ratio between two quantities.
+
+Q345. Which sentence correctly uses a colon?
+A) He has a simple plan; to study every morning.
+B) He has a simple plan: to study every morning.
+C) He has a simple plan? to study every morning.
+D) He has a simple plan. to study every morning.
+Answer: B) He has a simple plan: to study every morning.
+Explanation: A colon introduces the details of his plan.
+
+Q346. Choose the correctly punctuated sentence.
+A) The train was delayed, consequently, we arrived late.
+B) The train was delayed consequently; we arrived late.
+C) The train was delayed; consequently we arrived late.
+D) The train was delayed; consequently, we arrived late.
+Answer: D) The train was delayed; consequently, we arrived late.
+Explanation: A semicolon precedes consequently when it connects two independent clauses.
+
+Q347. Which sentence correctly uses a semicolon?
+A) The library was quiet; everyone was reading.
+B) The library was; quiet everyone was reading.
+C) The library was quiet, everyone was reading.
+D) The library was quiet everyone; was reading.
+Answer: A) The library was quiet; everyone was reading.
+Explanation: A semicolon separates closely related complete statements.
+
+Q348. Choose the correct punctuation.
+A) My favourite subjects are: English and science.
+B) My favourite subjects are; English and science.
+C) I have two favourite subjects: English and science.
+D) I have two favourite subjects? English and science.
+Answer: C) I have two favourite subjects: English and science.
+Explanation: A colon correctly introduces a list after a complete independent clause.
+
+Q349. Which punctuation mark is useful for separating complex list items that already contain commas?
+A) Apostrophe
+B) Semicolon
+C) Question mark
+D) Exclamation mark
+Answer: B) Semicolon
+Explanation: Semicolons make complicated lists clearer when individual items contain commas.
+
+Q350. Choose the correctly punctuated complex list.
+A) We visited Patna, Bihar, Jaipur, Rajasthan, and Lucknow, Uttar Pradesh.
+B) We visited Patna; Bihar, Jaipur; Rajasthan, and Lucknow; Uttar Pradesh.
+C) We visited Patna: Bihar, Jaipur: Rajasthan, and Lucknow: Uttar Pradesh.
+D) We visited Patna, Bihar; Jaipur, Rajasthan; and Lucknow, Uttar Pradesh.
+Answer: D) We visited Patna, Bihar; Jaipur, Rajasthan; and Lucknow, Uttar Pradesh.
+Explanation: Semicolons separate list items that already contain commas.
+
+Q351. Choose the correct use of a colon.
+A) The instructions are clear: complete the form and submit it.
+B) The instructions are clear? complete the form and submit it.
+C) The instructions are clear. complete the form and submit it.
+D) The instructions are clear, complete the form and submit it.
+Answer: A) The instructions are clear: complete the form and submit it.
+Explanation: A colon introduces the instructions described in the first clause.
+
+Q352. Which sentence correctly uses a semicolon?
+A) My father enjoys gardening, my mother enjoys painting.
+B) My father enjoys; gardening my mother enjoys painting.
+C) My father enjoys gardening; my mother enjoys painting.
+D) My father enjoys gardening my mother; enjoys painting.
+Answer: C) My father enjoys gardening; my mother enjoys painting.
+Explanation: A semicolon joins two independent clauses without a coordinating conjunction.
+
+Q353. Choose the correctly punctuated sentence.
+A) There are four main directions; north, south, east and west.
+B) There are four main directions: north, south, east and west.
+C) There are four main directions? north, south, east and west.
+D) There are four main directions. north, south, east and west.
+Answer: B) There are four main directions: north, south, east and west.
+Explanation: A colon introduces the list of four main directions.
+
+Q354. Choose the correct punctuation.
+A) She was tired, moreover, she was hungry.
+B) She was tired moreover; she was hungry.
+C) She was tired; moreover she was hungry.
+D) She was tired; moreover, she was hungry.
+Answer: D) She was tired; moreover, she was hungry.
+Explanation: A semicolon precedes moreover when it connects two independent clauses.
+
+Q355. Which sentence contains an incorrectly placed semicolon?
+A) Because it was raining; we stayed indoors.
+B) It was raining; we stayed indoors.
+C) The room was cold; nobody wanted to enter.
+D) He was hungry; he prepared some food.
+Answer: A) Because it was raining; we stayed indoors.
+Explanation: A semicolon should not separate a dependent clause from its main clause.
+
+Q356. Choose the correct use of a colon.
+A) She needs only one thing; encouragement.
+B) She needs only one thing? encouragement.
+C) She needs only one thing: encouragement.
+D) She needs only one thing. encouragement.
+Answer: C) She needs only one thing: encouragement.
+Explanation: A colon introduces the word that explains what she needs.
+
+Q357. Which sentence correctly uses a semicolon?
+A) The flowers were blooming, the garden looked beautiful.
+B) The flowers were blooming; the garden looked beautiful.
+C) The flowers; were blooming the garden looked beautiful.
+D) The flowers were blooming the garden; looked beautiful.
+Answer: B) The flowers were blooming; the garden looked beautiful.
+Explanation: A semicolon joins two independent clauses with closely related meanings.
+
+Q358. Choose the correctly punctuated sentence.
+A) The teacher gave us this advice? revise your lessons daily.
+B) The teacher gave us this advice. revise your lessons daily.
+C) The teacher gave us this advice, revise your lessons daily.
+D) The teacher gave us this advice: revise your lessons daily.
+Answer: D) The teacher gave us this advice: revise your lessons daily.
+Explanation: A colon introduces the specific advice mentioned in the first clause.
+
+Q359. Choose the correct use of a semicolon.
+A) The food was delicious; everyone enjoyed it.
+B) The food was; delicious everyone enjoyed it.
+C) The food was delicious, everyone enjoyed it.
+D) The food was delicious everyone; enjoyed it.
+Answer: A) The food was delicious; everyone enjoyed it.
+Explanation: A semicolon separates two complete and closely related statements.
+
+Q360. Which sentence correctly uses a colon?
+A) The box contains; three toys.
+B) The box: contains three toys.
+C) The box contains three toys: a doll, a car and a ball.
+D) The box contains three toys? a doll, a car and a ball.
+Answer: C) The box contains three toys: a doll, a car and a ball.
+Explanation: A colon introduces a list after a complete statement.
+
+Q361. Choose the correctly punctuated sentence.
+A) He missed several classes, as a result, he fell behind.
+B) He missed several classes; as a result, he fell behind.
+C) He missed several classes as a result; he fell behind.
+D) He missed several classes; as a result he fell behind.
+Answer: B) He missed several classes; as a result, he fell behind.
+Explanation: A semicolon separates the independent clauses, and a comma follows the transitional expression.
+
+Q362. Choose the correct use of a colon in a title and subtitle.
+A) Education; The Key to Success
+B) Education, The Key to Success
+C) Education? The Key to Success
+D) Education: The Key to Success
+Answer: D) Education: The Key to Success
+Explanation: A colon can separate a main title from its subtitle.
+
+Q363. Which sentence correctly uses a semicolon?
+A) The first question was easy; the second was difficult.
+B) The first question was easy, the second was difficult.
+C) The first question; was easy the second was difficult.
+D) The first question was easy the second; was difficult.
+Answer: A) The first question was easy; the second was difficult.
+Explanation: A semicolon connects two related independent clauses expressing contrast.
+
+Q364. Choose the correctly punctuated sentence.
+A) We must protect three natural resources; air, water and soil.
+B) We must protect three natural resources? air, water and soil.
+C) We must protect three natural resources: air, water and soil.
+D) We must protect three natural resources. air, water and soil.
+Answer: C) We must protect three natural resources: air, water and soil.
+Explanation: A colon introduces the three resources mentioned in the first clause.
+
+Q365. Which sentence uses a semicolon incorrectly?
+A) The weather was pleasant; we went for a walk.
+B) Although she was tired; she continued working.
+C) He opened the window; fresh air entered the room.
+D) The lights went out; the room became dark.
+Answer: B) Although she was tired; she continued working.
+Explanation: A dependent clause beginning with although should not be separated from its main clause by a semicolon.
+
+Q366. Choose the correct use of a colon.
+A) There was only one reason for his absence; illness.
+B) There was only one reason for his absence? illness.
+C) There was only one reason for his absence. illness.
+D) There was only one reason for his absence: illness.
+Answer: D) There was only one reason for his absence: illness.
+Explanation: A colon introduces the specific reason for his absence.
+
+Q367. Which sentence correctly uses a semicolon?
+A) The children were playing; their parents were watching.
+B) The children were playing, their parents were watching.
+C) The children were; playing their parents were watching.
+D) The children were playing their parents; were watching.
+Answer: A) The children were playing; their parents were watching.
+Explanation: A semicolon separates two related independent clauses.
+
+Q368. Choose the correctly punctuated sentence.
+A) Success requires three qualities; patience, discipline and determination.
+B) Success requires three qualities? patience, discipline and determination.
+C) Success requires three qualities: patience, discipline and determination.
+D) Success requires three qualities. patience, discipline and determination.
+Answer: C) Success requires three qualities: patience, discipline and determination.
+Explanation: A colon introduces a list of qualities.
+
+Q369. Which statement about the colon is correct?
+A) It always marks the end of a question.
+B) It can introduce a list or an explanation.
+C) It indicates possession.
+D) It is used only in contractions.
+Answer: B) It can introduce a list or an explanation.
+Explanation: A colon directs attention to information that follows a complete statement.
+
+Q370. Which statement about the semicolon is correct?
+A) It is used to indicate omitted letters.
+B) It always ends an exclamatory sentence.
+C) It is used only after proper nouns.
+D) It can connect closely related independent clauses.
+Answer: D) It can connect closely related independent clauses.
+Explanation: A semicolon links related complete statements and can also separate complex list items.
+
+
+TOPIC 8: CAPITALIZATION
+(First 30 of 60 MCQs)
+
+Q371. Choose the correctly capitalized sentence.
+A) India is a beautiful country.
+B) india is a beautiful country.
+C) India is a Beautiful country.
+D) india is a Beautiful Country.
+Answer: A) India is a beautiful country.
+Explanation: The name of a country is a proper noun and begins with a capital letter.
+
+Q372. Which word should always be written with a capital letter when used as a personal pronoun?
+A) you
+B) he
+C) I
+D) they
+Answer: C) I
+Explanation: The first-person singular pronoun I is always capitalized.
+
+Q373. Choose the correctly capitalized sentence.
+A) My friend lives in patna.
+B) My friend lives in Patna.
+C) my Friend lives in Patna.
+D) My Friend Lives in patna.
+Answer: B) My friend lives in Patna.
+Explanation: The first word of a sentence and the name of a city begin with capital letters.
+
+Q374. Choose the correct capitalization.
+A) We shall meet on monday.
+B) we shall meet on Monday.
+C) We Shall Meet on monday.
+D) We shall meet on Monday.
+Answer: D) We shall meet on Monday.
+Explanation: The names of days of the week are capitalized.
+
+Q375. Which sentence is correctly capitalized?
+A) My birthday is in December.
+B) My birthday is in december.
+C) my birthday is in December.
+D) My Birthday is in december.
+Answer: A) My birthday is in December.
+Explanation: The names of months begin with capital letters.
+
+Q376. Choose the correctly capitalized sentence.
+A) She speaks english fluently.
+B) she speaks English fluently.
+C) She speaks English fluently.
+D) She Speaks english Fluently.
+Answer: C) She speaks English fluently.
+Explanation: The names of languages are always capitalized.
+
+Q377. Which sentence correctly uses capital letters?
+A) The ganga flows through Bihar.
+B) The Ganga flows through Bihar.
+C) the Ganga flows through bihar.
+D) The ganga flows through bihar.
+Answer: B) The Ganga flows through Bihar.
+Explanation: The names of rivers and states are proper nouns.
+
+Q378. Choose the correct capitalization.
+A) mahatma gandhi was a great leader.
+B) Mahatma gandhi was a great leader.
+C) mahatma Gandhi was a great leader.
+D) Mahatma Gandhi was a great leader.
+Answer: D) Mahatma Gandhi was a great leader.
+Explanation: Each main part of a person's name begins with a capital letter.
+
+Q379. Which sentence is correctly capitalized?
+A) We celebrate Diwali every year.
+B) We celebrate diwali every year.
+C) we celebrate Diwali every year.
+D) We Celebrate diwali Every Year.
+Answer: A) We celebrate Diwali every year.
+Explanation: The names of festivals are proper nouns and begin with capital letters.
+
+Q380. Choose the correctly capitalized sentence.
+A) My uncle visited the taj mahal.
+B) My uncle visited the Taj mahal.
+C) My uncle visited the Taj Mahal.
+D) my uncle visited the taj Mahal.
+Answer: C) My uncle visited the Taj Mahal.
+Explanation: The names of famous monuments are capitalized.
+
+Q381. Which sentence correctly uses capitalization?
+A) The children are studying french.
+B) The children are studying French.
+C) the children are studying French.
+D) The Children Are Studying french.
+Answer: B) The children are studying French.
+Explanation: French is the name of a language and must be capitalized.
+
+Q382. Choose the correctly capitalized sentence.
+A) We visited new delhi last summer.
+B) We visited New delhi last summer.
+C) we visited New Delhi last Summer.
+D) We visited New Delhi last summer.
+Answer: D) We visited New Delhi last summer.
+Explanation: Both words in the name New Delhi are capitalized, but the season summer is not.
+
+Q383. Which sentence correctly uses capital letters?
+A) Dr Sharma is our family doctor.
+B) dr Sharma is our family doctor.
+C) Dr sharma is our Family Doctor.
+D) dr sharma is our family Doctor.
+Answer: A) Dr Sharma is our family doctor.
+Explanation: A title before a person's name and the person's surname begin with capital letters.
+
+Q384. Choose the correct capitalization.
+A) My sister and i went shopping.
+B) my sister and I went shopping.
+C) My sister and I went shopping.
+D) My Sister and i went Shopping.
+Answer: C) My sister and I went shopping.
+Explanation: The first word of a sentence and the pronoun I are capitalized.
+
+Q385. Which sentence is correctly capitalized?
+A) The himalayas are located in Asia.
+B) The Himalayas are located in Asia.
+C) the Himalayas are located in asia.
+D) The Himalayas are Located in asia.
+Answer: B) The Himalayas are located in Asia.
+Explanation: The names of mountain ranges and continents begin with capital letters.
+
+Q386. Choose the correctly capitalized sentence.
+A) christmas is celebrated in December.
+B) Christmas is celebrated in december.
+C) Christmas Is Celebrated in december.
+D) Christmas is celebrated in December.
+Answer: D) Christmas is celebrated in December.
+Explanation: The names of festivals and months are capitalized.
+
+Q387. Which sentence correctly uses capital letters?
+A) My favourite subject is mathematics.
+B) My Favourite Subject is mathematics.
+C) my favourite subject is Mathematics.
+D) My favourite Subject is Mathematics.
+Answer: A) My favourite subject is mathematics.
+Explanation: Ordinary school subjects such as mathematics are generally not capitalized in running text.
+
+Q388. Choose the correct capitalization.
+A) She bought a book on indian history.
+B) she bought a book on Indian history.
+C) She bought a book on Indian history.
+D) She Bought a Book on indian History.
+Answer: C) She bought a book on Indian history.
+Explanation: Adjectives derived from the names of countries, such as Indian, are capitalized.
+
+Q389. Which sentence is correctly capitalized?
+A) We are planning a trip to nepal.
+B) We are planning a trip to Nepal.
+C) we are planning a trip to Nepal.
+D) We Are Planning a Trip to nepal.
+Answer: B) We are planning a trip to Nepal.
+Explanation: Nepal is the name of a country and begins with a capital letter.
+
+Q390. Choose the correctly capitalized sentence.
+A) The pacific ocean is very large.
+B) The Pacific ocean is very large.
+C) the pacific Ocean is very large.
+D) The Pacific Ocean is very large.
+Answer: D) The Pacific Ocean is very large.
+Explanation: The main words in the name of an ocean are capitalized.
+
+Q391. Which sentence correctly uses capital letters?
+A) My school remains closed on Sunday.
+B) My school remains closed on sunday.
+C) my school remains closed on Sunday.
+D) My School Remains Closed on sunday.
+Answer: A) My school remains closed on Sunday.
+Explanation: Sunday is the name of a day and must be capitalized.
+
+Q392. Choose the correct capitalization in direct speech.
+A) She said, "i am ready."
+B) she said, "I am ready."
+C) She said, "I am ready."
+D) She Said, "i am Ready."
+Answer: C) She said, "I am ready."
+Explanation: The first word of the sentence and the pronoun I must be capitalized.
+
+Q393. Which sentence is correctly capitalized?
+A) The indian ocean lies south of Asia.
+B) The Indian Ocean lies south of Asia.
+C) the Indian ocean lies South of asia.
+D) The indian Ocean lies South of Asia.
+Answer: B) The Indian Ocean lies south of Asia.
+Explanation: Proper geographical names are capitalized, but ordinary directions are not.
+
+Q394. Choose the correctly capitalized sentence.
+A) My brother studies at patna university.
+B) My brother studies at Patna university.
+C) my brother studies at patna University.
+D) My brother studies at Patna University.
+Answer: D) My brother studies at Patna University.
+Explanation: The main words in the official name of an educational institution are capitalized.
+
+Q395. Which sentence correctly uses capitalization?
+A) The weather is pleasant in spring.
+B) The Weather is Pleasant in Spring.
+C) the weather is pleasant in Spring.
+D) The weather Is pleasant in Spring.
+Answer: A) The weather is pleasant in spring.
+Explanation: The names of seasons are generally written in lowercase.
+
+Q396. Choose the correct capitalization.
+A) We celebrate independence day on 15 August.
+B) We celebrate Independence day on 15 august.
+C) We celebrate Independence Day on 15 August.
+D) we celebrate independence Day on 15 August.
+Answer: C) We celebrate Independence Day on 15 August.
+Explanation: The names of national celebrations and months are capitalized.
+
+Q397. Which sentence is correctly capitalized?
+A) rabindranath tagore was a famous poet.
+B) Rabindranath Tagore was a famous poet.
+C) Rabindranath tagore was a Famous Poet.
+D) rabindranath Tagore was a famous Poet.
+Answer: B) Rabindranath Tagore was a famous poet.
+Explanation: Both parts of a person's name begin with capital letters.
+
+Q398. Choose the correctly capitalized sentence.
+A) The students visited the red fort.
+B) The students visited the Red fort.
+C) the students visited the red Fort.
+D) The students visited the Red Fort.
+Answer: D) The students visited the Red Fort.
+Explanation: The official name of a historical monument is capitalized.
+
+Q399. Which sentence correctly uses capital letters?
+A) Hindi and English are taught in our school.
+B) hindi and english are taught in our school.
+C) Hindi and english are taught in our School.
+D) hindi and English are Taught in our school.
+Answer: A) Hindi and English are taught in our school.
+Explanation: The names of languages must begin with capital letters.
+
+Q400. Choose the correctly capitalized sentences.
+A) The rain stopped. we went outside.
+B) the rain stopped. We went outside.
+C) The rain stopped. We went outside.
+D) the Rain stopped. we went Outside.
+Answer: C) The rain stopped. We went outside.
+Explanation: Every new sentence begins with a capital letter.
+
  
