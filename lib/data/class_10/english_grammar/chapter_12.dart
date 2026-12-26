@@ -3255,6 +3255,818 @@ D) He is very poor to afford a new house.
 Answer: C) He is so poor that he cannot afford a new house.
 Explanation: Too poor to afford is transformed into so poor that he cannot afford.
 
- 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 12: Transformation of Sentences
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 8: TOO–TO AND SO–THAT
+(Remaining 30 MCQs)
+
+Q401. Remove too: The old man is too weak to stand.
+A) The old man is weak enough to stand.
+B) The old man is so weak that he cannot stand.
+C) The old man is so weak that he can stand.
+D) The old man is very weak to stand.
+Answer: B) The old man is so weak that he cannot stand.
+Explanation: Too...to is replaced by so...that...cannot in the present tense.
+
+Q402. Rewrite using too...to: The road is so narrow that two cars cannot pass each other.
+A) The road is wide enough for two cars to pass each other.
+B) The road is very narrow for two cars.
+C) The road is too narrow for two cars to pass each other.
+D) The road is too wide for two cars to pass each other.
+Answer: C) The road is too narrow for two cars to pass each other.
+Explanation: So...that...cannot is replaced by too + adjective + for + noun + to-infinitive.
+
+Q403. Remove too: She was too nervous to answer the question.
+A) She was so nervous that she could not answer the question.
+B) She was so nervous that she could answer the question.
+C) She was nervous enough to answer the question.
+D) She was so nervous that she cannot answer the question.
+Answer: A) She was so nervous that she could not answer the question.
+Explanation: Could not is used because the original sentence is in the past tense.
+
+Q404. Rewrite using too...to: The wall is so high that the child cannot climb it.
+A) The wall is low enough for the child to climb.
+B) The wall is very high to climb.
+C) The wall is too low for the child to climb.
+D) The wall is too high for the child to climb.
+Answer: D) The wall is too high for the child to climb.
+Explanation: The subject of the subordinate clause becomes the object of for in the too-to construction.
+
+Q405. Remove too: The bag is too expensive for her to buy.
+A) The bag is so expensive that she can buy it.
+B) The bag is so expensive that she cannot buy it.
+C) The bag is cheap enough for her to buy.
+D) The bag is so expensive that her cannot buy it.
+Answer: B) The bag is so expensive that she cannot buy it.
+Explanation: For her becomes she, and cannot expresses inability.
+
+Q406. Rewrite using too...to: He was so sleepy that he could not study.
+A) He was sleepy enough to study.
+B) He was very sleepy to study.
+C) He was too sleepy to study.
+D) He was too active to study.
+Answer: C) He was too sleepy to study.
+Explanation: So...that...could not is replaced by too...to.
+
+Q407. Remove too: The mango is too sour to eat.
+A) The mango is so sour that one cannot eat it.
+B) The mango is so sour that one can eat it.
+C) The mango is sweet enough to eat.
+D) The mango is very sour to eat.
+Answer: A) The mango is so sour that one cannot eat it.
+Explanation: A general subject such as one is introduced in the so-that clause.
+
+Q408. Rewrite using too...to: The river was so deep that we could not cross it.
+A) The river was shallow enough for us to cross.
+B) The river was very deep to cross.
+C) The river was too shallow for us to cross.
+D) The river was too deep for us to cross.
+Answer: D) The river was too deep for us to cross.
+Explanation: We changes to us after for, and the negative clause becomes an infinitive phrase.
+
+Q409. Remove too: He is too proud to admit his mistake.
+A) He is so proud that he admits his mistake.
+B) He is so proud that he cannot bring himself to admit his mistake.
+C) He is humble enough to admit his mistake.
+D) He is very proud to admit his mistake.
+Answer: B) He is so proud that he cannot bring himself to admit his mistake.
+Explanation: Excessive pride prevents him from admitting his mistake.
+
+Q410. Rewrite using too...to: The room was so dark that I could not read.
+A) The room was bright enough for me to read.
+B) The room was very dark to read.
+C) The room was too dark for me to read.
+D) The room was too bright for me to read.
+Answer: C) The room was too dark for me to read.
+Explanation: So...that...could not is replaced by too...for me to.
+
+Q411. Remove too: She is too short to reach the cupboard.
+A) She is so short that she cannot reach the cupboard.
+B) She is so short that she can reach the cupboard.
+C) She is tall enough to reach the cupboard.
+D) She is very short to reach the cupboard.
+Answer: A) She is so short that she cannot reach the cupboard.
+Explanation: Too short expresses a limitation that prevents the action.
+
+Q412. Rewrite using too...to: The suitcase is so heavy that the boy cannot carry it.
+A) The suitcase is light enough for the boy to carry.
+B) The suitcase is very heavy to carry.
+C) The suitcase is too light for the boy to carry.
+D) The suitcase is too heavy for the boy to carry.
+Answer: D) The suitcase is too heavy for the boy to carry.
+Explanation: The negative result clause is replaced by for the boy + to-infinitive.
+
+Q413. Remove too: He was too shocked to reply.
+A) He was so shocked that he could reply.
+B) He was so shocked that he could not reply.
+C) He was shocked enough to reply.
+D) He was so shocked that he cannot reply.
+Answer: B) He was so shocked that he could not reply.
+Explanation: The past tense requires could not in the result clause.
+
+Q414. Rewrite using too...to: The milk is so hot that the baby cannot drink it.
+A) The milk is cold enough for the baby to drink.
+B) The milk is very hot to drink.
+C) The milk is too hot for the baby to drink.
+D) The milk is too cold for the baby to drink.
+Answer: C) The milk is too hot for the baby to drink.
+Explanation: Too hot expresses excessive heat that prevents the baby from drinking the milk.
+
+Q415. Remove too: The boy is too lazy to complete his homework.
+A) The boy is so lazy that he does not complete his homework.
+B) The boy is so lazy that he completes his homework.
+C) The boy is hardworking enough to complete his homework.
+D) The boy is very lazy to complete his homework.
+Answer: A) The boy is so lazy that he does not complete his homework.
+Explanation: The so-that construction expresses the negative result of his laziness.
+
+Q416. Rewrite using too...to: The weather was so cold that we could not go outside.
+A) The weather was warm enough for us to go outside.
+B) The weather was very cold to go outside.
+C) The weather was too warm for us to go outside.
+D) The weather was too cold for us to go outside.
+Answer: D) The weather was too cold for us to go outside.
+Explanation: So cold that we could not becomes too cold for us to.
+
+Q417. Remove too: The instructions are too complicated for me to understand.
+A) The instructions are so complicated that I can understand them.
+B) The instructions are so complicated that I cannot understand them.
+C) The instructions are simple enough for me to understand.
+D) The instructions are very complicated to understand.
+Answer: B) The instructions are so complicated that I cannot understand them.
+Explanation: For me becomes I, and them refers to the plural noun instructions.
+
+Q418. Rewrite using too...to: He was so angry that he could not speak calmly.
+A) He was calm enough to speak.
+B) He was very angry to speak calmly.
+C) He was too angry to speak calmly.
+D) He was too happy to speak calmly.
+Answer: C) He was too angry to speak calmly.
+Explanation: Too + adjective + to-infinitive replaces the negative result clause.
+
+Q419. Remove too: The ladder is too short to reach the roof.
+A) The ladder is so short that it cannot reach the roof.
+B) The ladder is so short that it can reach the roof.
+C) The ladder is long enough to reach the roof.
+D) The ladder is very short to reach the roof.
+Answer: A) The ladder is so short that it cannot reach the roof.
+Explanation: Cannot expresses the limitation caused by the ladder's short length.
+
+Q420. Rewrite using too...to: The music was so loud that I could not concentrate.
+A) The music was quiet enough for me to concentrate.
+B) The music was very loud to concentrate.
+C) The music was too quiet for me to concentrate.
+D) The music was too loud for me to concentrate.
+Answer: D) The music was too loud for me to concentrate.
+Explanation: So...that...could not is replaced by too...for me to.
+
+Q421. Remove too: He is too inexperienced to manage the business alone.
+A) He is so inexperienced that he can manage the business alone.
+B) He is so inexperienced that he cannot manage the business alone.
+C) He is experienced enough to manage the business alone.
+D) He is very inexperienced to manage the business alone.
+Answer: B) He is so inexperienced that he cannot manage the business alone.
+Explanation: Too inexperienced indicates that his lack of experience prevents him from managing the business alone.
+
+Q422. Rewrite using too...to: The handwriting is so unclear that nobody can read it.
+A) The handwriting is clear enough for everyone to read.
+B) The handwriting is very unclear to read.
+C) The handwriting is too unclear for anyone to read.
+D) The handwriting is too clear for anyone to read.
+Answer: C) The handwriting is too unclear for anyone to read.
+Explanation: Nobody can is transformed into for anyone to in the too-to construction.
+
+Q423. Remove too: The patient was too weak to sit up.
+A) The patient was so weak that he could not sit up.
+B) The patient was so weak that he could sit up.
+C) The patient was strong enough to sit up.
+D) The patient was very weak to sit up.
+Answer: A) The patient was so weak that he could not sit up.
+Explanation: Could not is used to express inability in the past.
+
+Q424. Rewrite using too...to: The hill is so steep that the children cannot climb it.
+A) The hill is gentle enough for the children to climb.
+B) The hill is very steep to climb.
+C) The hill is too gentle for the children to climb.
+D) The hill is too steep for the children to climb.
+Answer: D) The hill is too steep for the children to climb.
+Explanation: The result clause is replaced by for the children + to-infinitive.
+
+Q425. Remove too: The shoes are too small for him to wear.
+A) The shoes are so small that he can wear them.
+B) The shoes are so small that he cannot wear them.
+C) The shoes are large enough for him to wear.
+D) The shoes are so small that him cannot wear them.
+Answer: B) The shoes are so small that he cannot wear them.
+Explanation: Him changes to he, and them refers to the shoes.
+
+Q426. Rewrite using too...to: She was so upset that she could not eat anything.
+A) She was happy enough to eat something.
+B) She was very upset to eat anything.
+C) She was too upset to eat anything.
+D) She was too cheerful to eat anything.
+Answer: C) She was too upset to eat anything.
+Explanation: So upset that she could not is transformed into too upset to.
+
+Q427. Remove too: The distance is too great for us to walk.
+A) The distance is so great that we cannot walk it.
+B) The distance is so great that we can walk it.
+C) The distance is short enough for us to walk.
+D) The distance is very great to walk.
+Answer: A) The distance is so great that we cannot walk it.
+Explanation: For us becomes we, and cannot expresses inability.
+
+Q428. Rewrite using too...to: The passage is so long that I cannot memorise it.
+A) The passage is short enough for me to memorise.
+B) The passage is very long to memorise.
+C) The passage is too short for me to memorise.
+D) The passage is too long for me to memorise.
+Answer: D) The passage is too long for me to memorise.
+Explanation: So long that I cannot becomes too long for me to.
+
+Q429. Remove too: The ground was too wet for the players to play on.
+A) The ground was so wet that the players could play on it.
+B) The ground was so wet that the players could not play on it.
+C) The ground was dry enough for the players to play on.
+D) The ground was very wet to play on.
+Answer: B) The ground was so wet that the players could not play on it.
+Explanation: The negative result clause uses could not because the sentence is in the past tense.
+
+Q430. Rewrite using too...to: The problem is so complex that nobody can solve it.
+A) The problem is simple enough for everyone to solve.
+B) The problem is very complex to solve.
+C) The problem is too complex for anyone to solve.
+D) The problem is too simple for anyone to solve.
+Answer: C) The problem is too complex for anyone to solve.
+Explanation: So...that nobody can is replaced by too...for anyone to.
+
+TOPIC 9: UNLESS AND IF
+(40 MCQs)
+
+Q431. Rewrite using unless: If you do not work hard, you will fail.
+A) Unless you work hard, you will fail.
+B) Unless you do not work hard, you will fail.
+C) Unless you work hard, you will pass.
+D) Unless you fail, you will work hard.
+Answer: A) Unless you work hard, you will fail.
+Explanation: Unless means if...not, so the negative word not is removed.
+
+Q432. Rewrite using if: Unless you hurry, you will miss the bus.
+A) If you hurry, you will miss the bus.
+B) If you hurry, you will not miss the bus.
+C) If you do not hurry, you will catch the bus.
+D) If you do not hurry, you will miss the bus.
+Answer: D) If you do not hurry, you will miss the bus.
+Explanation: Unless is replaced by if...not without changing the result clause.
+
+Q433. Rewrite using unless: If you do not study regularly, you cannot improve.
+A) Unless you do not study regularly, you cannot improve.
+B) Unless you study regularly, you cannot improve.
+C) Unless you study regularly, you can improve.
+D) Unless you improve, you cannot study regularly.
+Answer: B) Unless you study regularly, you cannot improve.
+Explanation: If you do not study becomes unless you study.
+
+Q434. Rewrite using if: Unless it rains, we shall go for a picnic.
+A) If it rains, we shall go for a picnic.
+B) If it does not rain, we shall not go for a picnic.
+C) If it does not rain, we shall go for a picnic.
+D) If it rains, we shall stay at home.
+Answer: C) If it does not rain, we shall go for a picnic.
+Explanation: Unless it rains means if it does not rain.
+
+Q435. Rewrite using unless: If you do not follow the rules, you may be punished.
+A) Unless you follow the rules, you may be punished.
+B) Unless you do not follow the rules, you may be punished.
+C) Unless you follow the rules, you may be rewarded.
+D) Unless you are punished, you will follow the rules.
+Answer: A) Unless you follow the rules, you may be punished.
+Explanation: Unless replaces if...not in a negative conditional clause.
+
+Q436. Rewrite using if: Unless he apologises, I shall not forgive him.
+A) If he apologises, I shall not forgive him.
+B) If he does not apologise, I shall forgive him.
+C) If he apologises, I shall forgive him.
+D) If he does not apologise, I shall not forgive him.
+Answer: D) If he does not apologise, I shall not forgive him.
+Explanation: Unless he apologises becomes if he does not apologise.
+
+Q437. Rewrite using unless: If you do not water the plants, they will die.
+A) Unless you do not water the plants, they will die.
+B) Unless you water the plants, they will die.
+C) Unless you water the plants, they will grow.
+D) Unless the plants die, you will water them.
+Answer: B) Unless you water the plants, they will die.
+Explanation: Unless replaces if...not, while the main clause remains unchanged.
+
+Q438. Rewrite using if: Unless you invite me, I shall not attend the party.
+A) If you invite me, I shall not attend the party.
+B) If you do not invite me, I shall attend the party.
+C) If you do not invite me, I shall not attend the party.
+D) If you invite me, I shall attend the party.
+Answer: C) If you do not invite me, I shall not attend the party.
+Explanation: Unless you invite me means if you do not invite me.
+
+Q439. Rewrite using unless: If he does not leave now, he will be late.
+A) Unless he leaves now, he will be late.
+B) Unless he does not leave now, he will be late.
+C) Unless he leaves now, he will arrive early.
+D) Unless he is late, he will leave now.
+Answer: A) Unless he leaves now, he will be late.
+Explanation: Does not leave becomes leaves after unless.
+
+Q440. Rewrite using if: Unless you speak clearly, nobody will understand you.
+A) If you speak clearly, nobody will understand you.
+B) If you do not speak clearly, everybody will understand you.
+C) If you speak clearly, everybody will understand you.
+D) If you do not speak clearly, nobody will understand you.
+Answer: D) If you do not speak clearly, nobody will understand you.
+Explanation: Unless is replaced by if...not, while nobody remains unchanged.
+
+Q441. Rewrite using unless: If you do not save money, you cannot buy a laptop.
+A) Unless you do not save money, you cannot buy a laptop.
+B) Unless you save money, you cannot buy a laptop.
+C) Unless you save money, you can buy a laptop.
+D) Unless you buy a laptop, you cannot save money.
+Answer: B) Unless you save money, you cannot buy a laptop.
+Explanation: Unless you save money is equivalent to if you do not save money.
+
+Q442. Rewrite using if: Unless she practises daily, she will not improve.
+A) If she practises daily, she will not improve.
+B) If she does not practise daily, she will improve.
+C) If she does not practise daily, she will not improve.
+D) If she practises daily, she will improve.
+Answer: C) If she does not practise daily, she will not improve.
+Explanation: Unless she practises becomes if she does not practise.
+
+Q443. Rewrite using unless: If you do not eat enough food, you will feel weak.
+A) Unless you eat enough food, you will feel weak.
+B) Unless you do not eat enough food, you will feel weak.
+C) Unless you eat enough food, you will feel strong.
+D) Unless you feel weak, you will eat enough food.
+Answer: A) Unless you eat enough food, you will feel weak.
+Explanation: The negative condition is expressed using unless without not.
+
+Q444. Rewrite using if: Unless the weather improves, the match will be cancelled.
+A) If the weather improves, the match will be cancelled.
+B) If the weather does not improve, the match will be played.
+C) If the weather improves, the match will be played.
+D) If the weather does not improve, the match will be cancelled.
+Answer: D) If the weather does not improve, the match will be cancelled.
+Explanation: Unless the weather improves means if the weather does not improve.
+
+Q445. Rewrite using unless: If you do not listen carefully, you will miss important information.
+A) Unless you do not listen carefully, you will miss important information.
+B) Unless you listen carefully, you will miss important information.
+C) Unless you listen carefully, you will understand everything.
+D) Unless you miss information, you will listen carefully.
+Answer: B) Unless you listen carefully, you will miss important information.
+Explanation: Unless replaces if...not in the conditional clause.
+
+Q446. Rewrite using if: Unless he tells the truth, nobody will trust him.
+A) If he tells the truth, nobody will trust him.
+B) If he does not tell the truth, everybody will trust him.
+C) If he does not tell the truth, nobody will trust him.
+D) If he tells the truth, everybody will trust him.
+Answer: C) If he does not tell the truth, nobody will trust him.
+Explanation: Unless he tells becomes if he does not tell.
+
+Q447. Rewrite using unless: If you do not wear a helmet, you may be injured.
+A) Unless you wear a helmet, you may be injured.
+B) Unless you do not wear a helmet, you may be injured.
+C) Unless you wear a helmet, you will be completely safe.
+D) Unless you are injured, you will wear a helmet.
+Answer: A) Unless you wear a helmet, you may be injured.
+Explanation: Unless expresses the same negative condition as if...not.
+
+Q448. Rewrite using if: Unless we leave early, we shall miss the train.
+A) If we leave early, we shall miss the train.
+B) If we do not leave early, we shall catch the train.
+C) If we leave early, we shall catch the train.
+D) If we do not leave early, we shall miss the train.
+Answer: D) If we do not leave early, we shall miss the train.
+Explanation: Unless we leave early becomes if we do not leave early.
+
+Q449. Rewrite using unless: If you do not submit the form today, your application may be rejected.
+A) Unless you do not submit the form today, your application may be rejected.
+B) Unless you submit the form today, your application may be rejected.
+C) Unless you submit the form today, your application will be accepted.
+D) Unless your application is rejected, you will submit the form.
+Answer: B) Unless you submit the form today, your application may be rejected.
+Explanation: The negative condition is transformed using unless.
+
+Q450. Rewrite using if: Unless you help me, I cannot finish this task.
+A) If you help me, I cannot finish this task.
+B) If you do not help me, I can finish this task.
+C) If you do not help me, I cannot finish this task.
+D) If you help me, I can finish this task.
+Answer: C) If you do not help me, I cannot finish this task.
+Explanation: Unless you help me means if you do not help me.
+
+Q451. Rewrite using unless: If you are not careful, you may make mistakes.
+A) Unless you are careful, you may make mistakes.
+B) Unless you are not careful, you may make mistakes.
+C) Unless you are careful, you will make no mistakes.
+D) Unless you make mistakes, you will be careful.
+Answer: A) Unless you are careful, you may make mistakes.
+Explanation: When the verb is are, only not is removed after replacing if with unless.
+
+Q452. Rewrite using if: Unless he is honest, people will not respect him.
+A) If he is honest, people will not respect him.
+B) If he is not honest, people will respect him.
+C) If he is honest, people will respect him.
+D) If he is not honest, people will not respect him.
+Answer: D) If he is not honest, people will not respect him.
+Explanation: Unless he is honest becomes if he is not honest.
+
+Q453. Rewrite using unless: If the shop is not open, we cannot buy anything.
+A) Unless the shop is not open, we cannot buy anything.
+B) Unless the shop is open, we cannot buy anything.
+C) Unless the shop is open, we can buy everything.
+D) Unless we buy something, the shop will not open.
+Answer: B) Unless the shop is open, we cannot buy anything.
+Explanation: If...not is replaced by unless without changing the main clause.
+
+Q454. Rewrite using if: Unless you are ready, we cannot start.
+A) If you are ready, we cannot start.
+B) If you are not ready, we can start.
+C) If you are not ready, we cannot start.
+D) If you are ready, we can start.
+Answer: C) If you are not ready, we cannot start.
+Explanation: Unless you are ready means if you are not ready.
+
+Q455. Rewrite using unless: If you do not charge your phone, its battery will run out.
+A) Unless you charge your phone, its battery will run out.
+B) Unless you do not charge your phone, its battery will run out.
+C) Unless you charge your phone, its battery will remain full.
+D) Unless the battery runs out, you will charge your phone.
+Answer: A) Unless you charge your phone, its battery will run out.
+Explanation: Unless replaces the negative condition if you do not charge.
+
+Q456. Rewrite using if: Unless the teacher explains the lesson, I shall not understand it.
+A) If the teacher explains the lesson, I shall not understand it.
+B) If the teacher does not explain the lesson, I shall understand it.
+C) If the teacher explains the lesson, I shall understand it.
+D) If the teacher does not explain the lesson, I shall not understand it.
+Answer: D) If the teacher does not explain the lesson, I shall not understand it.
+Explanation: Explains changes to does not explain when unless is replaced by if.
+
+Q457. Rewrite using unless: If you do not exercise regularly, your fitness may decline.
+A) Unless you do not exercise regularly, your fitness may decline.
+B) Unless you exercise regularly, your fitness may decline.
+C) Unless you exercise regularly, your fitness will improve.
+D) Unless your fitness declines, you will exercise regularly.
+Answer: B) Unless you exercise regularly, your fitness may decline.
+Explanation: Unless expresses the negative condition without using not.
+
+Q458. Rewrite using if: Unless she arrives on time, she will miss the lecture.
+A) If she arrives on time, she will miss the lecture.
+B) If she does not arrive on time, she will attend the lecture.
+C) If she does not arrive on time, she will miss the lecture.
+D) If she arrives on time, she will attend the lecture.
+Answer: C) If she does not arrive on time, she will miss the lecture.
+Explanation: Unless she arrives becomes if she does not arrive.
+
+Q459. Rewrite using unless: If you do not keep your promises, people may lose faith in you.
+A) Unless you keep your promises, people may lose faith in you.
+B) Unless you do not keep your promises, people may lose faith in you.
+C) Unless you keep your promises, people will trust you.
+D) Unless people lose faith in you, you will keep your promises.
+Answer: A) Unless you keep your promises, people may lose faith in you.
+Explanation: Unless replaces if...not while retaining the original consequence.
+
+Q460. Rewrite using if: Unless you read the instructions, you may use the machine incorrectly.
+A) If you read the instructions, you may use the machine incorrectly.
+B) If you do not read the instructions, you will use the machine correctly.
+C) If you read the instructions, you will use the machine correctly.
+D) If you do not read the instructions, you may use the machine incorrectly.
+Answer: D) If you do not read the instructions, you may use the machine incorrectly.
+Explanation: Unless you read becomes if you do not read.
+
+Q461. Rewrite using unless: If you do not respect others, they may not respect you.
+A) Unless you do not respect others, they may not respect you.
+B) Unless you respect others, they may not respect you.
+C) Unless you respect others, they will respect you.
+D) Unless others respect you, you will respect them.
+Answer: B) Unless you respect others, they may not respect you.
+Explanation: Unless replaces the negative condition, but the negative main clause remains unchanged.
+
+Q462. Rewrite using if: Unless the rain stops, the children cannot play outside.
+A) If the rain stops, the children cannot play outside.
+B) If the rain does not stop, the children can play outside.
+C) If the rain does not stop, the children cannot play outside.
+D) If the rain stops, the children can play outside.
+Answer: C) If the rain does not stop, the children cannot play outside.
+Explanation: Unless the rain stops means if the rain does not stop.
+
+Q463. Rewrite using unless: If you do not switch off the lights, electricity will be wasted.
+A) Unless you switch off the lights, electricity will be wasted.
+B) Unless you do not switch off the lights, electricity will be wasted.
+C) Unless you switch off the lights, electricity will be saved.
+D) Unless electricity is wasted, you will switch off the lights.
+Answer: A) Unless you switch off the lights, electricity will be wasted.
+Explanation: Unless replaces if...not without changing the passive main clause.
+
+Q464. Rewrite using if: Unless he completes the assignment, he cannot submit it.
+A) If he completes the assignment, he cannot submit it.
+B) If he does not complete the assignment, he can submit it.
+C) If he completes the assignment, he can submit it.
+D) If he does not complete the assignment, he cannot submit it.
+Answer: D) If he does not complete the assignment, he cannot submit it.
+Explanation: Unless he completes becomes if he does not complete.
+
+Q465. Rewrite using unless: If you do not protect the environment, future generations may suffer.
+A) Unless you do not protect the environment, future generations may suffer.
+B) Unless you protect the environment, future generations may suffer.
+C) Unless you protect the environment, future generations will prosper.
+D) Unless future generations suffer, you will protect the environment.
+Answer: B) Unless you protect the environment, future generations may suffer.
+Explanation: The negative conditional clause is replaced by an unless-clause.
+
+Q466. Rewrite using if: Unless you pay the fee, you cannot register.
+A) If you pay the fee, you cannot register.
+B) If you do not pay the fee, you can register.
+C) If you do not pay the fee, you cannot register.
+D) If you pay the fee, you can register.
+Answer: C) If you do not pay the fee, you cannot register.
+Explanation: Unless you pay means if you do not pay.
+
+Q467. Rewrite using unless: If she does not receive permission, she cannot enter the laboratory.
+A) Unless she receives permission, she cannot enter the laboratory.
+B) Unless she does not receive permission, she cannot enter the laboratory.
+C) Unless she receives permission, she can enter the laboratory.
+D) Unless she enters the laboratory, she cannot receive permission.
+Answer: A) Unless she receives permission, she cannot enter the laboratory.
+Explanation: Does not receive becomes receives after unless.
+
+Q468. Rewrite using if: Unless the workers finish the repairs, the road will remain closed.
+A) If the workers finish the repairs, the road will remain closed.
+B) If the workers do not finish the repairs, the road will reopen.
+C) If the workers finish the repairs, the road will reopen.
+D) If the workers do not finish the repairs, the road will remain closed.
+Answer: D) If the workers do not finish the repairs, the road will remain closed.
+Explanation: Unless is replaced by if...not, and the main clause remains unchanged.
+
+Q469. Rewrite using unless: If you do not have a valid ticket, you cannot enter the cinema.
+A) Unless you do not have a valid ticket, you cannot enter the cinema.
+B) Unless you have a valid ticket, you cannot enter the cinema.
+C) Unless you have a valid ticket, you can enter the cinema.
+D) Unless you enter the cinema, you cannot have a valid ticket.
+Answer: B) Unless you have a valid ticket, you cannot enter the cinema.
+Explanation: Unless you have is equivalent to if you do not have.
+
+Q470. Rewrite using if: Unless you revise the chapter, you may forget the important points.
+A) If you revise the chapter, you may forget the important points.
+B) If you do not revise the chapter, you will remember everything.
+C) If you do not revise the chapter, you may forget the important points.
+D) If you revise the chapter, you will remember everything.
+Answer: C) If you do not revise the chapter, you may forget the important points.
+Explanation: Unless is transformed into if...not without changing the original meaning.
+
+TOPIC 10: MIXED TRANSFORMATION
+(30 MCQs)
+
+Q471. Change into negative: Every member supported the decision.
+A) There was no member who did not support the decision.
+B) No member supported the decision.
+C) Every member opposed the decision.
+D) Some members supported the decision.
+Answer: A) There was no member who did not support the decision.
+Explanation: Every is replaced by no followed by a negative relative clause.
+
+Q472. Change into interrogative: We should respect our national flag.
+A) Should we disrespect our national flag?
+B) Why should we ignore our national flag?
+C) Do we have a national flag?
+D) Should we not respect our national flag?
+Answer: D) Should we not respect our national flag?
+Explanation: An affirmative assertive sentence becomes a negative rhetorical question.
+
+Q473. Change into exclamatory: It is a very charming place.
+A) How a charming place it is!
+B) What a charming place it is!
+C) What charming place is it!
+D) Is it a charming place?
+Answer: B) What a charming place it is!
+Explanation: What a + adjective + singular noun + subject + verb forms an exclamatory sentence.
+
+Q474. Change into compound: Being thirsty, she drank a glass of water.
+A) As she was thirsty, she drank a glass of water.
+B) She drank a glass of water because she was thirsty.
+C) She was thirsty, so she drank a glass of water.
+D) The thirsty girl drank a glass of water.
+Answer: C) She was thirsty, so she drank a glass of water.
+Explanation: The participial phrase is converted into an independent clause joined by so.
+
+Q475. Change into complex: He was nervous, but he answered correctly.
+A) Although he was nervous, he answered correctly.
+B) Despite his nervousness, he answered correctly.
+C) In spite of being nervous, he answered correctly.
+D) He was nervous and answered correctly.
+Answer: A) Although he was nervous, he answered correctly.
+Explanation: Although replaces but and introduces a subordinate clause of concession.
+
+Q476. Change into simple: After she completed the painting, she displayed it.
+A) She completed the painting, and then she displayed it.
+B) When she completed the painting, she displayed it.
+C) She displayed the painting after she completed it.
+D) Having completed the painting, she displayed it.
+Answer: D) Having completed the painting, she displayed it.
+Explanation: The subordinate clause is replaced by a perfect participial phrase.
+
+Q477. Change into comparative degree: No other student in the group is as punctual as Neha.
+A) Neha is as punctual as every student.
+B) Neha is more punctual than any other student in the group.
+C) Neha is less punctual than other students.
+D) Neha is one of the punctual students.
+Answer: B) Neha is more punctual than any other student in the group.
+Explanation: No other...as punctual as becomes more punctual than any other.
+
+Q478. Remove too: The fruit is too bitter to eat.
+A) The fruit is so bitter that one can eat it.
+B) The fruit is sweet enough to eat.
+C) The fruit is so bitter that one cannot eat it.
+D) The fruit is very bitter to eat.
+Answer: C) The fruit is so bitter that one cannot eat it.
+Explanation: Too...to is replaced by so...that...cannot.
+
+Q479. Rewrite using unless: If you do not prepare well, you may fail the interview.
+A) Unless you prepare well, you may fail the interview.
+B) Unless you do not prepare well, you may fail the interview.
+C) Unless you prepare well, you will pass the interview.
+D) Unless you fail the interview, you will prepare well.
+Answer: A) Unless you prepare well, you may fail the interview.
+Explanation: Unless replaces if...not in the conditional clause.
+
+Q480. Change into negative: Only Meena knew the answer.
+A) Meena did not know the answer.
+B) Nobody knew the answer.
+C) Everybody knew the answer.
+D) None but Meena knew the answer.
+Answer: D) None but Meena knew the answer.
+Explanation: Only before a person's name can be replaced by none but.
+
+Q481. Change into interrogative: Nobody can prevent the arrival of old age.
+A) Who cannot prevent the arrival of old age?
+B) Who can prevent the arrival of old age?
+C) Can everybody prevent old age?
+D) Why should everyone prevent old age?
+Answer: B) Who can prevent the arrival of old age?
+Explanation: Nobody can is replaced by who can to form an affirmative rhetorical question.
+
+Q482. Change into exclamatory: The rainbow is very colourful.
+A) What colourful the rainbow is!
+B) How colourful is the rainbow?
+C) How colourful the rainbow is!
+D) What a colourful the rainbow is!
+Answer: C) How colourful the rainbow is!
+Explanation: How + adjective + subject + verb forms an exclamatory sentence.
+
+Q483. Change into compound: Despite the difficulties, they completed the project.
+A) They faced difficulties, but they completed the project.
+B) Although they faced difficulties, they completed the project.
+C) They completed the project despite the difficulties.
+D) In spite of the difficulties, they completed the project.
+Answer: A) They faced difficulties, but they completed the project.
+Explanation: Despite expresses contrast, which is represented by the coordinating conjunction but.
+
+Q484. Change into complex: Follow the instructions, or you may lose marks.
+A) Follow the instructions to avoid losing marks.
+B) Without following the instructions, you may lose marks.
+C) Follow the instructions, and you may avoid losing marks.
+D) Unless you follow the instructions, you may lose marks.
+Answer: D) Unless you follow the instructions, you may lose marks.
+Explanation: Unless introduces a subordinate clause of condition.
+
+Q485. Change into simple: He visited the museum so that he could learn about history.
+A) He wanted to learn about history, so he visited the museum.
+B) He visited the museum to learn about history.
+C) He visited the museum because he wanted to learn about history.
+D) He visited the museum in order that he could learn about history.
+Answer: B) He visited the museum to learn about history.
+Explanation: The subordinate clause of purpose is replaced by a to-infinitive phrase.
+
+Q486. Change into positive degree: This computer is faster than that computer.
+A) That computer is faster than this computer.
+B) Both computers are equally fast.
+C) That computer is not as fast as this computer.
+D) This is the fastest computer.
+Answer: C) That computer is not as fast as this computer.
+Explanation: The comparative form faster than becomes not as fast as.
+
+Q487. Rewrite using too...to: The stone is so heavy that the child cannot move it.
+A) The stone is too heavy for the child to move.
+B) The stone is light enough for the child to move.
+C) The stone is very heavy to move.
+D) The stone is too light for the child to move.
+Answer: A) The stone is too heavy for the child to move.
+Explanation: So...that...cannot is replaced by too + adjective + for + noun + to-infinitive.
+
+Q488. Rewrite using if: Unless you control your expenses, you may face financial problems.
+A) If you control your expenses, you may face financial problems.
+B) If you do not control your expenses, you will have no financial problems.
+C) If you control your expenses, you will have no financial problems.
+D) If you do not control your expenses, you may face financial problems.
+Answer: D) If you do not control your expenses, you may face financial problems.
+Explanation: Unless is replaced by if...not.
+
+Q489. Change into negative: She always remembers her duties.
+A) She never remembers her duties.
+B) She never forgets her duties.
+C) She always forgets her duties.
+D) She does not remember her duties.
+Answer: B) She never forgets her duties.
+Explanation: Always remembers is transformed into never forgets.
+
+Q490. Change into interrogative: We must preserve our cultural heritage.
+A) Must we destroy our cultural heritage?
+B) Why should we ignore our cultural heritage?
+C) Must we not preserve our cultural heritage?
+D) Is our cultural heritage useless?
+Answer: C) Must we not preserve our cultural heritage?
+Explanation: The modal verb must is placed before the subject, and not is added.
+
+Q491. Change into exclamatory: It is a very unfortunate event.
+A) What an unfortunate event it is!
+B) What a unfortunate event it is!
+C) How an unfortunate event it is!
+D) Is it an unfortunate event?
+Answer: A) What an unfortunate event it is!
+Explanation: An is used before unfortunate because it begins with a vowel sound.
+
+Q492. Change into compound: Having packed his luggage, he left for the airport.
+A) After he packed his luggage, he left for the airport.
+B) After packing his luggage, he left for the airport.
+C) He left for the airport after packing his luggage.
+D) He packed his luggage, and then he left for the airport.
+Answer: D) He packed his luggage, and then he left for the airport.
+Explanation: Two successive actions are expressed as independent clauses joined by and then.
+
+Q493. Change into complex: The electricity went off, so the room became dark.
+A) Due to the power failure, the room became dark.
+B) Because the electricity went off, the room became dark.
+C) The room became dark due to the power failure.
+D) The electricity went off, and the room became dark.
+Answer: B) Because the electricity went off, the room became dark.
+Explanation: Because introduces a subordinate clause of reason.
+
+Q494. Change into simple: Although she was disappointed, she remained calm.
+A) She was disappointed, but she remained calm.
+B) Though she was disappointed, she remained calm.
+C) Despite her disappointment, she remained calm.
+D) She remained calm although she was disappointed.
+Answer: C) Despite her disappointment, she remained calm.
+Explanation: The subordinate clause is replaced by despite + noun phrase.
+
+Q495. Change into superlative degree: This tower is higher than any other tower in the city.
+A) This is the highest tower in the city.
+B) This tower is as high as every tower.
+C) This tower is higher than some towers.
+D) This is one of the lower towers.
+Answer: A) This is the highest tower in the city.
+Explanation: Higher than any other is transformed into the highest.
+
+Q496. Remove too: The child was too excited to sleep.
+A) The child was so excited that he could sleep.
+B) The child was calm enough to sleep.
+C) The child was very excited to sleep.
+D) The child was so excited that he could not sleep.
+Answer: D) The child was so excited that he could not sleep.
+Explanation: Too...to is replaced by so...that...could not in the past tense.
+
+Q497. Rewrite using unless: If you do not keep the room clean, it will become untidy.
+A) Unless you do not keep the room clean, it will become untidy.
+B) Unless you keep the room clean, it will become untidy.
+C) Unless you keep the room clean, it will remain tidy.
+D) Unless the room becomes untidy, you will keep it clean.
+Answer: B) Unless you keep the room clean, it will become untidy.
+Explanation: Unless replaces if...not and retains the original conditional meaning.
+
+Q498. Change into positive degree: The Himalayas are among the highest mountain ranges in the world.
+A) No mountain range is as high as the Himalayas.
+B) All mountain ranges are higher than the Himalayas.
+C) Very few mountain ranges in the world are as high as the Himalayas.
+D) The Himalayas are not high mountain ranges.
+Answer: C) Very few mountain ranges in the world are as high as the Himalayas.
+Explanation: Among the highest is conventionally transformed into very few...as high as.
+
+Q499. Change into simple: I know that he is an intelligent person.
+A) I know him to be an intelligent person.
+B) I know him, and he is an intelligent person.
+C) I know that he is intelligent.
+D) I know him because he is intelligent.
+Answer: A) I know him to be an intelligent person.
+Explanation: The noun clause is replaced by an object and a to-infinitive phrase.
+
+Q500. Change into compound: In spite of numerous obstacles, the team achieved its goal.
+A) Although the team faced numerous obstacles, it achieved its goal.
+B) Despite numerous obstacles, the team achieved its goal.
+C) The team achieved its goal in spite of numerous obstacles.
+D) The team faced numerous obstacles, but it achieved its goal.
+Answer: D) The team faced numerous obstacles, but it achieved its goal.
+Explanation: The prepositional phrase is converted into an independent clause joined by but.
 
  
