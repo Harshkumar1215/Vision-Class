@@ -1,6 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
 import '../services/social_studies_question_bank.dart';
+import '../services/rewarded_hint_ad_manager.dart';
+import '../widgets/settings_ad_placements.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
@@ -38,7 +40,7 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
           const SizedBox(height: VisionSpacing.section),
           const VisionSectionTitle('अध्याय'),
           const SizedBox(height: VisionSpacing.item),
-          for (var i = 0; i < chapters.length; i++)
+          for (var i = 0; i < chapters.length; i++) ...[
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
               child: VisionCard(
@@ -85,6 +87,13 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if ((i + 1) % 5 == 0)
+              InlineNativeAd(
+                key: ValueKey('social-studies-native-ad-${i + 1}'),
+                adUnitId:
+                    AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
+              ),
+          ],
         ],
       ),
     );

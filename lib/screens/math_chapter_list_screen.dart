@@ -6,6 +6,8 @@ import '../design_system/vision_spacing.dart';
 import '../design_system/vision_typography.dart';
 import '../design_system/practice_sets_gui.dart';
 import '../services/math_question_service.dart';
+import '../services/rewarded_hint_ad_manager.dart';
+import '../widgets/settings_ad_placements.dart';
 import '../data/class_10/math/math_question_bank.dart';
 import 'practice/mcq_practice_page.dart';
 
@@ -30,7 +32,7 @@ class MathChapterListScreen extends StatelessWidget {
           const SizedBox(height: VisionSpacing.section),
           const VisionSectionTitle('All Chapters (अध्याय)'),
           const SizedBox(height: VisionSpacing.item),
-          for (final ch in chapters)
+          for (final (index, ch) in chapters.indexed) ...[
             Padding(
               padding: const EdgeInsets.only(bottom: VisionSpacing.item),
               child: VisionCard(
@@ -93,6 +95,13 @@ class MathChapterListScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if ((index + 1) % 5 == 0)
+              InlineNativeAd(
+                key: ValueKey('math-chapter-native-ad-${index + 1}'),
+                adUnitId:
+                    AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
+              ),
+          ],
         ],
       ),
     );

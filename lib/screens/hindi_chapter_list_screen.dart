@@ -7,6 +7,8 @@ import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
 import '../design_system/vision_typography.dart';
 import '../services/hindi_question_service.dart';
+import '../services/rewarded_hint_ad_manager.dart';
+import '../widgets/settings_ad_placements.dart';
 import 'practice/mcq_practice_page.dart';
 
 class HindiChapterListScreen extends StatelessWidget {
@@ -49,7 +51,7 @@ class HindiChapterListScreen extends StatelessWidget {
                   ? 'Hindi grammar chapters are not available yet.'
                   : 'Literature chapters for this class are not available yet.',
             ),
-          for (final (index, chapter) in chapters.indexed)
+          for (final (index, chapter) in chapters.indexed) ...[
             Padding(
               padding: const EdgeInsets.only(bottom: VisionSpacing.item),
               child: VisionCard(
@@ -108,6 +110,13 @@ class HindiChapterListScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if ((index + 1) % 5 == 0)
+              InlineNativeAd(
+                key: ValueKey('hindi-chapter-native-ad-${index + 1}'),
+                adUnitId:
+                    AdMobConfiguration.activeSubjectChapterNativeAdUnitId,
+              ),
+          ],
         ],
       ),
     );
