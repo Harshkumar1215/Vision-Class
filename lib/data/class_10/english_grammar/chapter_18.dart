@@ -3255,4 +3255,817 @@ Answer: B) Have a nice day.
 Explanation: Have a nice day is a polite expression used to wish someone a pleasant day.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 18: Hindi to English Translation
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 8: DAILY LIFE SENTENCES
+(Remaining 40 MCQs)
+
+Q401. Translate into English: मुझे माफ कर दीजिए।
+A) Thank you very much.
+B) Please forgive me.
+C) Please help me.
+D) You are welcome.
+Answer: B) Please forgive me.
+Explanation: Please forgive me is a polite expression used to ask for forgiveness.
+
+Q402. Translate into English: अभी कितने बजे हैं?
+A) What day is it today?
+B) When will you come?
+C) How much time do you need?
+D) What time is it now?
+Answer: D) What time is it now?
+Explanation: What time is it is used to ask about the current time.
+
+Q403. Translate into English: मुझे नींद आ रही है।
+A) I am feeling sleepy.
+B) I am feeling hungry.
+C) I am feeling angry.
+D) I am feeling thirsty.
+Answer: A) I am feeling sleepy.
+Explanation: Feeling sleepy means feeling the need to sleep.
+
+Q404. Translate into English: अपना ख्याल रखना।
+A) Take my advice.
+B) Take your bag.
+C) Take care of yourself.
+D) Take some rest.
+Answer: C) Take care of yourself.
+Explanation: Take care of yourself is a common expression of concern.
+
+Q405. Translate into English: मुझे आपकी मदद चाहिए।
+A) I need your help.
+B) I need your permission.
+C) You need my help.
+D) I helped you.
+Answer: A) I need your help.
+Explanation: Need expresses a present requirement.
+
+Q406. Translate into English: क्या हुआ?
+A) What will happen?
+B) What happened?
+C) What are you doing?
+D) What do you want?
+Answer: B) What happened?
+Explanation: What happened is used to ask about an event that has occurred.
+
+Q407. Translate into English: चिंता मत कीजिए।
+A) Please be careful.
+B) Do not speak.
+C) Please wait.
+D) Do not worry.
+Answer: D) Do not worry.
+Explanation: Do not worry is used to reassure someone.
+
+Q408. Translate into English: मुझे घर जाना है।
+A) I am at home.
+B) I went home.
+C) I have to go home.
+D) I came from home.
+Answer: C) I have to go home.
+Explanation: Have to expresses necessity or obligation.
+
+Q409. Translate into English: आज बहुत गर्मी है।
+A) It is very cold today.
+B) It is very hot today.
+C) It was very hot yesterday.
+D) It is raining today.
+Answer: B) It is very hot today.
+Explanation: It is is commonly used to describe weather conditions.
+
+Q410. Translate into English: मैं रास्ता भूल गया हूँ।
+A) I have found the way.
+B) I know the way.
+C) I will show you the way.
+D) I have lost my way.
+Answer: D) I have lost my way.
+Explanation: Lost my way means being unable to find the correct route.
+
+Q411. Translate into English: आप कहाँ जा रहे हैं?
+A) Where are you going?
+B) Where do you live?
+C) Where did you go?
+D) Where are you staying?
+Answer: A) Where are you going?
+Explanation: This present continuous question asks about someone's destination.
+
+Q412. Translate into English: मुझे थोड़ा आराम चाहिए।
+A) I need some money.
+B) I need some food.
+C) I need some rest.
+D) I need some work.
+Answer: C) I need some rest.
+Explanation: Some rest means a period of relaxation.
+
+Q413. Translate into English: मैं अभी व्यस्त हूँ।
+A) I was busy yesterday.
+B) I am busy right now.
+C) I will be busy tomorrow.
+D) I am free right now.
+Answer: B) I am busy right now.
+Explanation: Right now refers to the present moment.
+
+Q414. Translate into English: जल्दी वापस आना।
+A) Come back soon.
+B) Go away quickly.
+C) Come here tomorrow.
+D) Wait for me.
+Answer: A) Come back soon.
+Explanation: Come back soon is an instruction to return shortly.
+
+Q415. Translate into English: मुझे यह पसंद है।
+A) I dislike this.
+B) I want that.
+C) I bought this.
+D) I like this.
+Answer: D) I like this.
+Explanation: Like expresses a present preference.
+
+Q416. Translate into English: मुझे समझ नहीं आया।
+A) I understand everything.
+B) I will understand it.
+C) I did not understand.
+D) I do not remember.
+Answer: C) I did not understand.
+Explanation: Did not understand expresses a failure to understand something in the past.
+
+Q417. Translate into English: आप बिल्कुल सही हैं।
+A) You are absolutely right.
+B) You are completely wrong.
+C) You are very kind.
+D) You are very busy.
+Answer: A) You are absolutely right.
+Explanation: Absolutely right means completely correct.
+
+Q418. Translate into English: आज कौन-सा दिन है?
+A) What time is it today?
+B) What day is it today?
+C) What is today's weather like?
+D) What did you do today?
+Answer: B) What day is it today?
+Explanation: What day is it asks about the day of the week.
+
+Q419. Translate into English: मैं तुमसे बाद में बात करूँगा।
+A) I talked to you yesterday.
+B) I am talking to you now.
+C) I talk to you every day.
+D) I will talk to you later.
+Answer: D) I will talk to you later.
+Explanation: Later indicates a time after the present moment.
+
+Q420. Translate into English: तुम्हें क्या चाहिए?
+A) What did you buy?
+B) What are you doing?
+C) What do you want?
+D) What do you know?
+Answer: C) What do you want?
+Explanation: What do you want asks about someone's desire or requirement.
+
+Q421. Translate into English: मुझे कुछ पैसे उधार चाहिए।
+A) I want to save some money.
+B) I need to borrow some money.
+C) I want to lend some money.
+D) I have enough money.
+Answer: B) I need to borrow some money.
+Explanation: Borrow means to receive something temporarily with the intention of returning it.
+
+Q422. Translate into English: मुझे आप पर गर्व है।
+A) I am proud of you.
+B) I am angry with you.
+C) I am afraid of you.
+D) I am worried about you.
+Answer: A) I am proud of you.
+Explanation: Proud of expresses satisfaction with someone's achievements or qualities.
+
+Q423. Translate into English: यहाँ से स्टेशन कितनी दूर है?
+A) Where is the station?
+B) When does the train arrive?
+C) How big is the station?
+D) How far is the station from here?
+Answer: D) How far is the station from here?
+Explanation: How far is used to ask about distance.
+
+Q424. Translate into English: मुझे एक टिकट चाहिए।
+A) I have a ticket.
+B) I lost my ticket.
+C) I need a ticket.
+D) I sold my ticket.
+Answer: C) I need a ticket.
+Explanation: Need a ticket expresses a present requirement.
+
+Q425. Translate into English: मुझे बहुत खुशी है।
+A) I am very happy.
+B) I am very sad.
+C) I am very tired.
+D) I am very angry.
+Answer: A) I am very happy.
+Explanation: Am happy expresses a present emotional state.
+
+Q426. Translate into English: कृपया थोड़ा इंतजार कीजिए।
+A) Please leave immediately.
+B) Please come tomorrow.
+C) Please speak slowly.
+D) Please wait for a while.
+Answer: D) Please wait for a while.
+Explanation: For a while means for a short period of time.
+
+Q427. Translate into English: क्या सब ठीक है?
+A) Is anything missing?
+B) Is everything all right?
+C) Was everyone absent?
+D) Is everyone leaving?
+Answer: B) Is everything all right?
+Explanation: This expression asks whether there is any problem.
+
+Q428. Translate into English: मुझे ठंड लग रही है।
+A) I am feeling hot.
+B) I am feeling hungry.
+C) I am feeling cold.
+D) I am feeling sleepy.
+Answer: C) I am feeling cold.
+Explanation: Feeling cold describes the sensation of low temperature.
+
+Q429. Translate into English: तुम्हारा स्वागत है।
+A) You are welcome.
+B) You are late.
+C) You are correct.
+D) You are lucky.
+Answer: A) You are welcome.
+Explanation: You are welcome is a polite response to thanks.
+
+Q430. Translate into English: मुझे अकेला छोड़ दो।
+A) Come with me.
+B) Wait for me.
+C) Help me.
+D) Leave me alone.
+Answer: D) Leave me alone.
+Explanation: Leave me alone means to allow someone to remain undisturbed.
+
+Q431. Translate into English: क्या तुम तैयार हो?
+A) Were you tired?
+B) Are you ready?
+C) Are you hungry?
+D) Will you come?
+Answer: B) Are you ready?
+Explanation: Are you ready asks about someone's present preparedness.
+
+Q432. Translate into English: मुझे इस बारे में कुछ नहीं पता।
+A) I know everything about it.
+B) I will tell you about it.
+C) I know nothing about it.
+D) I remember everything about it.
+Answer: C) I know nothing about it.
+Explanation: Nothing expresses the complete absence of knowledge.
+
+Q433. Translate into English: बहुत समय हो गया है।
+A) It has been a long time.
+B) It is too early.
+C) It will take a little time.
+D) There is enough time.
+Answer: A) It has been a long time.
+Explanation: The present perfect tense describes the time that has passed.
+
+Q434. Translate into English: कृपया मुझे दोबारा बताइए।
+A) Please forget it.
+B) Please tell him.
+C) Please write it down.
+D) Please tell me again.
+Answer: D) Please tell me again.
+Explanation: Again indicates the repetition of an action.
+
+Q435. Translate into English: मुझे यकीन नहीं है।
+A) I am completely certain.
+B) I am not sure.
+C) I am not ready.
+D) I am very happy.
+Answer: B) I am not sure.
+Explanation: Not sure expresses uncertainty.
+
+Q436. Translate into English: तुम्हारी यात्रा शुभ हो।
+A) Have a nice day.
+B) Have a good meal.
+C) Have a safe journey.
+D) Have a good sleep.
+Answer: C) Have a safe journey.
+Explanation: Have a safe journey is used to wish someone well before travelling.
+
+Q437. Translate into English: मैं पूरी तरह सहमत हूँ।
+A) I completely agree.
+B) I completely disagree.
+C) I do not understand.
+D) I am not interested.
+Answer: A) I completely agree.
+Explanation: Completely agree expresses full agreement.
+
+Q438. Translate into English: यह मेरी गलती थी।
+A) This is your mistake.
+B) It will be my fault.
+C) It is not my fault.
+D) It was my fault.
+Answer: D) It was my fault.
+Explanation: Was indicates past time, and fault means responsibility for a mistake.
+
+Q439. Translate into English: मुझे तुम पर भरोसा है।
+A) I am afraid of you.
+B) I trust you.
+C) I am waiting for you.
+D) I disagree with you.
+Answer: B) I trust you.
+Explanation: Trust expresses confidence in another person.
+
+Q440. Translate into English: शुभ रात्रि, अच्छे सपने देखना।
+A) Good morning, have a nice day.
+B) Good evening, welcome home.
+C) Good night, sweet dreams.
+D) Goodbye, see you tomorrow.
+Answer: C) Good night, sweet dreams.
+Explanation: Good night and sweet dreams are common expressions used before bedtime.
+
+
+TOPIC 9: MIXED TRANSLATION
+(60 MCQs)
+
+Q441. Translate into English: ईमानदारी सबसे अच्छी नीति है।
+A) Honesty is the best policy.
+B) Honesty was the best policy.
+C) Honesty is a difficult policy.
+D) Honesty will become a policy.
+Answer: A) Honesty is the best policy.
+Explanation: Proverbs and general truths are expressed in the simple present tense.
+
+Q442. Translate into English: यदि तुम मेहनत करोगे, तो सफल हो जाओगे।
+A) If you worked hard, you failed.
+B) If you work hard, you will succeed.
+C) If you will work hard, you succeeded.
+D) If you are working hard, you failed.
+Answer: B) If you work hard, you will succeed.
+Explanation: The first conditional uses the simple present in the if-clause and will in the main clause.
+
+Q443. Translate into English: वह इतना थका हुआ था कि चल नहीं सकता था।
+A) He was tired but could walk.
+B) He is too tired to walk.
+C) He will be too tired to walk.
+D) He was too tired to walk.
+Answer: D) He was too tired to walk.
+Explanation: Too + adjective + to-infinitive expresses an excessive condition preventing an action.
+
+Q444. Translate into English: गंगा भारत की एक पवित्र नदी है।
+A) The Ganges was a small river in India.
+B) The Ganges is a mountain in India.
+C) The Ganges is a sacred river in India.
+D) The Ganges flows outside India.
+Answer: C) The Ganges is a sacred river in India.
+Explanation: Is expresses a general fact, and sacred means holy.
+
+Q445. Translate into English: वह न केवल बुद्धिमान है बल्कि मेहनती भी है।
+A) He is not only intelligent but also hardworking.
+B) He is either intelligent or hardworking.
+C) He is neither intelligent nor hardworking.
+D) He is intelligent but lazy.
+Answer: A) He is not only intelligent but also hardworking.
+Explanation: Not only...but also connects two qualities of the same person.
+
+Q446. Translate into English: जब तक तुम वापस नहीं आओगे, मैं यहाँ रहूँगा।
+A) I stayed here before you returned.
+B) I will stay here until you return.
+C) I will leave before you return.
+D) I stay here whenever you leave.
+Answer: B) I will stay here until you return.
+Explanation: Until indicates the point at which a continuing action ends.
+
+Q447. Translate into English: पटना बिहार की राजधानी है।
+A) Bihar is the capital of Patna.
+B) Patna was the capital of India.
+C) Patna is a village in Bihar.
+D) Patna is the capital of Bihar.
+Answer: D) Patna is the capital of Bihar.
+Explanation: The simple present tense expresses a geographical fact.
+
+Q448. Translate into English: उसने कहा कि वह बीमार था।
+A) He says that he is ill.
+B) He said that he would be ill.
+C) He said that he was ill.
+D) He says that he was healthy.
+Answer: C) He said that he was ill.
+Explanation: Said that introduces reported speech, and was expresses the reported past state.
+
+Q449. Translate into English: मेरे पास पढ़ने के लिए बहुत सारी पुस्तकें हैं।
+A) I have many books to read.
+B) I had many books to sell.
+C) I will buy many books.
+D) I have no books to read.
+Answer: A) I have many books to read.
+Explanation: Many is used with countable plural nouns, and to read expresses purpose.
+
+Q450. Translate into English: वह अपने भाई से लंबा है।
+A) He is as tall as his brother.
+B) He is shorter than his brother.
+C) He is the tallest boy.
+D) He is taller than his brother.
+Answer: D) He is taller than his brother.
+Explanation: Taller than is the comparative form used to compare two people.
+
+Q451. Translate into English: बारिश के कारण हम बाहर नहीं गए।
+A) We went out because of the rain.
+B) We did not go out because of the rain.
+C) We will not go out tomorrow.
+D) We are going out in the rain.
+Answer: B) We did not go out because of the rain.
+Explanation: Because of introduces the reason for an action or situation.
+
+Q452. Translate into English: समय और ज्वार किसी की प्रतीक्षा नहीं करते।
+A) Time waits for everyone.
+B) Time and tide waited for nobody.
+C) Time and tide wait for no man.
+D) Time and tide will wait for everyone.
+Answer: C) Time and tide wait for no man.
+Explanation: This traditional proverb expresses the importance of using time wisely.
+
+Q453. Translate into English: वह अंग्रेजी सीखने के लिए लंदन गया।
+A) He went to London to learn English.
+B) He came from London to teach Hindi.
+C) He goes to London every year.
+D) He will go to London to learn English.
+Answer: A) He went to London to learn English.
+Explanation: To learn is an infinitive expressing the purpose of travelling.
+
+Q454. Translate into English: काश मैं एक पक्षी होता!
+A) I am a bird.
+B) I will become a bird.
+C) I was watching a bird.
+D) I wish I were a bird!
+Answer: D) I wish I were a bird!
+Explanation: Wish + were expresses an imaginary or unreal present situation.
+
+Q455. Translate into English: जैसे ही घंटी बजी, छात्र बाहर चले गए।
+A) The students went out before the bell rang.
+B) As soon as the bell rang, the students went out.
+C) The students will go out when the bell rings.
+D) The students stayed inside after the bell rang.
+Answer: B) As soon as the bell rang, the students went out.
+Explanation: As soon as indicates that one action immediately follows another.
+
+Q456. Translate into English: यह मेरे जीवन का सबसे अच्छा दिन है।
+A) This was the worst day of my life.
+B) This is a good day for you.
+C) This is the best day of my life.
+D) This will be the longest day of my life.
+Answer: C) This is the best day of my life.
+Explanation: Best is the superlative form of good.
+
+Q457. Translate into English: मुझे नहीं पता कि वह कहाँ रहता है।
+A) I do not know where he lives.
+B) I know where he lives.
+C) I do not know where does he live.
+D) I knew where he lived.
+Answer: A) I do not know where he lives.
+Explanation: An embedded question uses normal subject-verb order.
+
+Q458. Translate into English: जो मेहनत करता है, वह सफल होता है।
+A) Those who work hard always fail.
+B) Those who succeed never work.
+C) Those who worked hard failed.
+D) Those who work hard succeed.
+Answer: D) Those who work hard succeed.
+Explanation: Who introduces a relative clause describing people.
+
+Q459. Translate into English: इस कमरे की सफाई प्रतिदिन की जाती है।
+A) This room was cleaned yesterday.
+B) This room is cleaned every day.
+C) This room will be cleaned tomorrow.
+D) This room is being painted.
+Answer: B) This room is cleaned every day.
+Explanation: Is + past participle forms the simple present passive voice.
+
+Q460. Translate into English: हमें दूसरों की भावनाओं का सम्मान करना चाहिए।
+A) We respected the feelings of others.
+B) We may ignore the feelings of others.
+C) We should respect the feelings of others.
+D) We cannot understand the feelings of others.
+Answer: C) We should respect the feelings of others.
+Explanation: Should expresses moral advice or responsibility.
+
+Q461. Translate into English: वह इतना बुद्धिमान है कि इस प्रश्न को हल कर सकता है।
+A) He is intelligent enough to solve this problem.
+B) He is too intelligent to solve this problem.
+C) He is unable to solve this problem.
+D) He was intelligent enough to solve this problem.
+Answer: A) He is intelligent enough to solve this problem.
+Explanation: Adjective + enough + to-infinitive expresses sufficient ability.
+
+Q462. Translate into English: न राम आया और न श्याम।
+A) Both Ram and Shyam came.
+B) Either Ram or Shyam came.
+C) Ram came but Shyam did not.
+D) Neither Ram nor Shyam came.
+Answer: D) Neither Ram nor Shyam came.
+Explanation: Neither...nor connects two negative alternatives.
+
+Q463. Translate into English: यदि मेरे पास पैसे होते, तो मैं एक कार खरीदता।
+A) If I have money, I will buy a car.
+B) If I had money, I would buy a car.
+C) If I had money, I bought a car.
+D) If I have money, I bought a car.
+Answer: B) If I had money, I would buy a car.
+Explanation: The second conditional expresses an imaginary or unlikely present situation.
+
+Q464. Translate into English: हमें पेड़ लगाने चाहिए ताकि पर्यावरण सुरक्षित रहे।
+A) We should cut down trees to protect the environment.
+B) We planted trees yesterday.
+C) We should plant trees so that the environment remains protected.
+D) We must remove trees from the environment.
+Answer: C) We should plant trees so that the environment remains protected.
+Explanation: So that introduces the purpose of an action.
+
+Q465. Translate into English: दूध स्वास्थ्य के लिए अच्छा है।
+A) Milk is good for health.
+B) Milk was bad for health.
+C) Milk will be expensive.
+D) Milk is harmful to health.
+Answer: A) Milk is good for health.
+Explanation: Good for expresses a beneficial effect.
+
+Q466. Translate into English: वह बीमार होने के बावजूद स्कूल गया।
+A) He did not go to school because he was ill.
+B) He went to school before becoming ill.
+C) He will go to school despite his illness.
+D) He went to school despite being ill.
+Answer: D) He went to school despite being ill.
+Explanation: Despite expresses contrast and can be followed by a verb ending in -ing.
+
+Q467. Translate into English: मेरी घड़ी तुम्हारी घड़ी से अधिक महँगी है।
+A) My watch is cheaper than yours.
+B) My watch is more expensive than yours.
+C) My watch is as expensive as yours.
+D) Your watch is more expensive than mine.
+Answer: B) My watch is more expensive than yours.
+Explanation: More expensive than is the comparative form of expensive.
+
+Q468. Translate into English: यह पत्र कल भेजा गया था।
+A) This letter is sent every day.
+B) This letter will be sent tomorrow.
+C) This letter was sent yesterday.
+D) This letter has been written today.
+Answer: C) This letter was sent yesterday.
+Explanation: Was + past participle forms the simple past passive voice.
+
+Q469. Translate into English: मुझे संगीत सुनना पसंद है।
+A) I like listening to music.
+B) I dislike listening to music.
+C) I liked singing songs.
+D) I am writing music.
+Answer: A) I like listening to music.
+Explanation: Like can be followed by a gerund to express enjoyment of an activity.
+
+Q470. Translate into English: भगवान तुम्हें सफलता प्रदान करें!
+A) God gave you success.
+B) God will punish you.
+C) You must succeed.
+D) May God grant you success!
+Answer: D) May God grant you success!
+Explanation: May at the beginning of a sentence can express a wish or blessing.
+
+Q471. Translate into English: वह मुझसे मिलने के लिए उत्सुक है।
+A) He is afraid of meeting me.
+B) He is eager to meet me.
+C) He refused to meet me.
+D) He met me yesterday.
+Answer: B) He is eager to meet me.
+Explanation: Eager to expresses a strong desire to do something.
+
+Q472. Translate into English: यदि बारिश हुई, तो हम घर पर रहेंगे।
+A) If it rained, we stayed at home.
+B) If it rains, we will go outside.
+C) If it rains, we will stay at home.
+D) If it will rain, we stayed at home.
+Answer: C) If it rains, we will stay at home.
+Explanation: The first conditional expresses a possible future condition and its result.
+
+Q473. Translate into English: सभी चमकने वाली चीजें सोना नहीं होतीं।
+A) All that glitters is not gold.
+B) Everything that glitters is gold.
+C) Gold never glitters.
+D) Only gold is valuable.
+Answer: A) All that glitters is not gold.
+Explanation: This proverb means that attractive appearances can be misleading.
+
+Q474. Translate into English: शिक्षक ने छात्रों को चुप रहने के लिए कहा।
+A) The teacher asked the students to speak.
+B) The students asked the teacher to remain quiet.
+C) The teacher told the students to leave.
+D) The teacher told the students to remain quiet.
+Answer: D) The teacher told the students to remain quiet.
+Explanation: Told + object + to-infinitive is used to report an instruction.
+
+Q475. Translate into English: मुझे इस समस्या को हल करने में कठिनाई हो रही है।
+A) I have solved this problem easily.
+B) I am having difficulty solving this problem.
+C) I will create a difficult problem.
+D) I had no difficulty solving this problem.
+Answer: B) I am having difficulty solving this problem.
+Explanation: Have difficulty is commonly followed by a verb ending in -ing.
+
+Q476. Translate into English: भारत दुनिया के सबसे बड़े देशों में से एक है।
+A) India is the smallest country in the world.
+B) India is the only large country in the world.
+C) India is one of the largest countries in the world.
+D) India was the largest country in the world.
+Answer: C) India is one of the largest countries in the world.
+Explanation: One of the + superlative adjective + plural noun identifies a member of a group.
+
+Q477. Translate into English: वह सुबह जल्दी उठने का आदी है।
+A) He is used to getting up early in the morning.
+B) He used to get up early but no longer does.
+C) He dislikes getting up early.
+D) He will get up early tomorrow.
+Answer: A) He is used to getting up early in the morning.
+Explanation: Be used to + gerund expresses an established habit or familiarity.
+
+Q478. Translate into English: सड़क की मरम्मत की जा रही है।
+A) The road was repaired yesterday.
+B) The road will be repaired tomorrow.
+C) The road has been repaired.
+D) The road is being repaired.
+Answer: D) The road is being repaired.
+Explanation: Is being + past participle forms the present continuous passive voice.
+
+Q479. Translate into English: तुम्हें जितना संभव हो उतना पढ़ना चाहिए।
+A) You should stop reading.
+B) You should study as much as possible.
+C) You should study very little.
+D) You studied as much as possible.
+Answer: B) You should study as much as possible.
+Explanation: As much as possible means to the greatest possible extent.
+
+Q480. Translate into English: मुझे आशा है कि तुम परीक्षा में सफल होगे।
+A) I hoped that you had failed.
+B) I know that you failed the examination.
+C) I hope that you will pass the examination.
+D) I wish you would stop studying.
+Answer: C) I hope that you will pass the examination.
+Explanation: Hope expresses a positive expectation about a future event.
+
+Q481. Translate into English: ज्ञान ही शक्ति है।
+A) Knowledge is power.
+B) Knowledge was power.
+C) Power is money.
+D) Knowledge will disappear.
+Answer: A) Knowledge is power.
+Explanation: General truths and sayings use the simple present tense.
+
+Q482. Translate into English: वह तब तक नहीं जाएगा जब तक तुम नहीं आओगे।
+A) He will leave before you arrive.
+B) He left after you arrived.
+C) He will never come back.
+D) He will not leave until you arrive.
+Answer: D) He will not leave until you arrive.
+Explanation: Not...until indicates that an action will not happen before a specified event.
+
+Q483. Translate into English: मुझे चाय की अपेक्षा कॉफी अधिक पसंद है।
+A) I prefer tea to coffee.
+B) I prefer coffee to tea.
+C) I dislike both tea and coffee.
+D) I prefer coffee than tea.
+Answer: B) I prefer coffee to tea.
+Explanation: Prefer is followed by to when comparing two preferences.
+
+Q484. Translate into English: उसने मुझसे पूछा कि मैं कहाँ जा रहा था।
+A) He asked me where I live.
+B) He asked me where was I going.
+C) He asked me where I was going.
+D) He told me where to go.
+Answer: C) He asked me where I was going.
+Explanation: Reported questions use statement word order.
+
+Q485. Translate into English: हमें अपने समय का सदुपयोग करना चाहिए।
+A) We should make good use of our time.
+B) We should waste our time.
+C) We should forget the time.
+D) We wasted our time yesterday.
+Answer: A) We should make good use of our time.
+Explanation: Make good use of means to use something effectively.
+
+Q486. Translate into English: यह काम कल तक पूरा कर दिया जाएगा।
+A) This work was completed yesterday.
+B) This work is being completed now.
+C) This work has already been completed.
+D) This work will be completed by tomorrow.
+Answer: D) This work will be completed by tomorrow.
+Explanation: Will be + past participle forms the simple future passive voice.
+
+Q487. Translate into English: वह अपने पिता की तरह दिखता है।
+A) He dislikes his father.
+B) He looks like his father.
+C) He looks after his father.
+D) He looks for his father.
+Answer: B) He looks like his father.
+Explanation: Look like means to resemble someone or something.
+
+Q488. Translate into English: क्या सुंदर दृश्य है!
+A) Is the view beautiful?
+B) The view is not beautiful.
+C) What a beautiful view!
+D) What is the view?
+Answer: C) What a beautiful view!
+Explanation: What + a + adjective + singular noun forms an exclamatory sentence.
+
+Q489. Translate into English: अभ्यास मनुष्य को निपुण बनाता है।
+A) Practice makes a man perfect.
+B) Practice made a man weak.
+C) A man never needs practice.
+D) Practice will make everyone tired.
+Answer: A) Practice makes a man perfect.
+Explanation: This proverb expresses the importance of regular practice.
+
+Q490. Translate into English: यदि तुम समय पर नहीं आओगे, तो बस छूट जाएगी।
+A) If you arrive on time, you will miss the bus.
+B) If you arrived late, you caught the bus.
+C) If you do not come, the bus will wait.
+D) If you do not arrive on time, you will miss the bus.
+Answer: D) If you do not arrive on time, you will miss the bus.
+Explanation: A negative if-clause can express a condition leading to a future consequence.
+
+Q491. Translate into English: मैं तुम्हारे उत्तर की प्रतीक्षा कर रहा हूँ।
+A) I have received your reply.
+B) I am waiting for your reply.
+C) I will write your reply.
+D) I forgot your reply.
+Answer: B) I am waiting for your reply.
+Explanation: Wait for is the correct expression for awaiting something.
+
+Q492. Translate into English: यह पुस्तक पढ़ने योग्य है।
+A) This book is difficult to read.
+B) This book has been read.
+C) This book is worth reading.
+D) This book is not useful.
+Answer: C) This book is worth reading.
+Explanation: Worth is followed by a gerund to express the value of an activity.
+
+Q493. Translate into English: वह न तो पढ़ सकता है और न लिख सकता है।
+A) He can neither read nor write.
+B) He can both read and write.
+C) He can read but cannot write.
+D) He can either read or write.
+Answer: A) He can neither read nor write.
+Explanation: Neither...nor expresses the absence of both abilities.
+
+Q494. Translate into English: मेरे स्कूल में पाँच सौ से अधिक छात्र हैं।
+A) There were exactly five hundred students in my school.
+B) There are fewer than five hundred students in my school.
+C) There will be five hundred teachers in my school.
+D) There are more than five hundred students in my school.
+Answer: D) There are more than five hundred students in my school.
+Explanation: There are expresses existence, and more than indicates a greater quantity.
+
+Q495. Translate into English: उसने बिना कुछ कहे कमरा छोड़ दिया।
+A) He entered the room without permission.
+B) He left the room without saying anything.
+C) He stayed in the room and spoke.
+D) He will leave the room without speaking.
+Answer: B) He left the room without saying anything.
+Explanation: Without is followed by a gerund to describe an action that did not occur.
+
+Q496. Translate into English: मुझे अपनी सफलता पर गर्व है।
+A) I am ashamed of my success.
+B) I am worried about my success.
+C) I am proud of my success.
+D) I am waiting for my success.
+Answer: C) I am proud of my success.
+Explanation: Proud of is the correct adjective-preposition combination.
+
+Q497. Translate into English: काश मैंने अधिक मेहनत की होती!
+A) I wish I had worked harder!
+B) I wish I work harder!
+C) I wish I will work harder!
+D) I am working harder!
+Answer: A) I wish I had worked harder!
+Explanation: Wish + past perfect expresses regret about a past action.
+
+Q498. Translate into English: हमें कभी भी दूसरों का मजाक नहीं उड़ाना चाहिए।
+A) We should always laugh at others.
+B) We laughed at others yesterday.
+C) We may make fun of everyone.
+D) We should never make fun of others.
+Answer: D) We should never make fun of others.
+Explanation: Make fun of means to ridicule someone, and should never expresses strong negative advice.
+
+Q499. Translate into English: जब मैं छोटा था, तब मैं रोज अपने दादाजी के साथ टहलता था।
+A) I go for a walk with my grandfather every day.
+B) When I was young, I used to go for a walk with my grandfather every day.
+C) When I grow up, I will walk with my grandfather.
+D) I am walking with my grandfather now.
+Answer: B) When I was young, I used to go for a walk with my grandfather every day.
+Explanation: Used to + base verb expresses a regular habit in the past.
+
+Q500. Translate into English: यदि हम ईमानदारी और मेहनत से काम करें, तो हम अपने लक्ष्य प्राप्त कर सकते हैं।
+A) If we work dishonestly, we can achieve our goals.
+B) If we worked hard, we could not achieve our goals.
+C) If we work honestly and hard, we can achieve our goals.
+D) If we stop working, we will achieve our goals.
+Answer: C) If we work honestly and hard, we can achieve our goals.
+Explanation: The conditional sentence expresses a possible result, and can indicates possibility or ability.
+
+
  
