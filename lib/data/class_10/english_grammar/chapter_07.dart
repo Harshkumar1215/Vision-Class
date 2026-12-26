@@ -3206,4 +3206,804 @@ Answer: D) To
 Explanation: "Belong to" indicates ownership or association.
 
 
+Q401. The teacher is satisfied ___ our progress.
+A) At
+B) With
+C) On
+D) From
+Answer: B) With
+Explanation: "Satisfied with" expresses satisfaction with something.
+
+Q402. She is accustomed ___ waking up early.
+A) To
+B) At
+C) For
+D) On
+Answer: A) To
+Explanation: "Accustomed to" means being familiar with a habit or situation.
+
+Q403. He prevented me ___ making a serious mistake.
+A) At
+B) With
+C) On
+D) From
+Answer: D) From
+Explanation: "Prevent someone from" means stopping someone from doing something.
+
+Q404. The students participated ___ the competition.
+A) At
+B) On
+C) In
+D) For
+Answer: C) In
+Explanation: "Participate in" means taking part in an activity.
+
+Q405. She is grateful ___ her parents for their support.
+A) To
+B) At
+C) On
+D) From
+Answer: A) To
+Explanation: "Grateful to" identifies the person to whom gratitude is expressed.
+
+Q406. He is jealous ___ his brother's success.
+A) At
+B) Of
+C) With
+D) From
+Answer: B) Of
+Explanation: "Jealous of" expresses jealousy towards someone or something.
+
+Q407. The manager objected ___ the proposal.
+A) At
+B) With
+C) From
+D) To
+Answer: D) To
+Explanation: "Object to" means expressing opposition to something.
+
+Q408. She is excellent ___ solving mathematical problems.
+A) On
+B) For
+C) At
+D) From
+Answer: C) At
+Explanation: "Excellent at" expresses a high level of skill.
+
+Q409. The police accused him ___ theft.
+A) Of
+B) At
+C) With
+D) On
+Answer: A) Of
+Explanation: "Accuse someone of" introduces an alleged wrongdoing.
+
+Q410. We should be kind ___ animals.
+A) At
+B) From
+C) On
+D) To
+Answer: D) To
+Explanation: "Kind to" expresses considerate behaviour towards someone or something.
+
+Q411. He is addicted ___ online games.
+A) With
+B) To
+C) At
+D) From
+Answer: B) To
+Explanation: "Addicted to" indicates excessive dependence on an activity or substance.
+
+Q412. She has great confidence ___ her abilities.
+A) At
+B) On
+C) In
+D) From
+Answer: C) In
+Explanation: "Confidence in" expresses belief or trust in someone or something.
+
+Q413. The teacher explained the lesson ___ the students.
+A) To
+B) At
+C) On
+D) From
+Answer: A) To
+Explanation: "Explain something to someone" identifies the recipient of an explanation.
+
+Q414. He was absent ___ school yesterday.
+A) On
+B) At
+C) With
+D) From
+Answer: D) From
+Explanation: "Absent from" indicates absence from a place or activity.
+
+Q415. She is worried ___ her examination results.
+A) At
+B) About
+C) Into
+D) From
+Answer: B) About
+Explanation: "Worried about" introduces the cause of concern.
+
+Q416. The employees complained ___ the poor working conditions.
+A) At
+B) Into
+C) About
+D) From
+Answer: C) About
+Explanation: "Complain about" introduces the subject of dissatisfaction.
+
+Q417. The child is dependent ___ his parents.
+A) On
+B) At
+C) From
+D) Into
+Answer: A) On
+Explanation: "Dependent on" indicates reliance on someone or something.
+
+Q418. She is familiar ___ this neighbourhood.
+A) At
+B) On
+C) From
+D) With
+Answer: D) With
+Explanation: "Familiar with" indicates knowledge or acquaintance with something.
+
+Q419. The student succeeded ___ passing the examination.
+A) At
+B) In
+C) On
+D) From
+Answer: B) In
+Explanation: "Succeed in" is followed by a noun or gerund expressing an achievement.
+
+Q420. He is senior ___ me in the organisation.
+A) Than
+B) From
+C) To
+D) With
+Answer: C) To
+Explanation: The adjective "senior" takes "to" rather than "than".
+
+Q421. This product is superior ___ that one.
+A) To
+B) Than
+C) From
+D) With
+Answer: A) To
+Explanation: "Superior to" is the correct comparative expression.
+
+Q422. She prefers tea ___ coffee.
+A) Than
+B) From
+C) With
+D) To
+Answer: D) To
+Explanation: "Prefer one thing to another" expresses a preference.
+
+Q423. The old man was deprived ___ his property.
+A) From
+B) Of
+C) With
+D) At
+Answer: B) Of
+Explanation: "Deprive someone of" means taking something away from someone.
+
+Q424. The doctor advised him to abstain ___ smoking.
+A) At
+B) On
+C) From
+D) With
+Answer: C) From
+Explanation: "Abstain from" means deliberately avoiding an activity.
+
+Q425. She is eligible ___ the scholarship.
+A) For
+B) At
+C) On
+D) With
+Answer: A) For
+Explanation: "Eligible for" indicates that someone meets the required conditions.
+
+Q426. The teacher compared the poem ___ a beautiful painting.
+A) At
+B) From
+C) On
+D) To
+Answer: D) To
+Explanation: "Compare to" can be used to express a resemblance between different things.
+
+Q427. He is faithful ___ his promises.
+A) At
+B) To
+C) From
+D) On
+Answer: B) To
+Explanation: "Faithful to" expresses loyalty or commitment.
+
+Q428. The students are eager ___ knowledge.
+A) At
+B) On
+C) For
+D) From
+Answer: C) For
+Explanation: "Eager for" expresses a strong desire for something.
+
+Q429. She was ashamed ___ her behaviour.
+A) Of
+B) At
+C) On
+D) From
+Answer: A) Of
+Explanation: "Ashamed of" introduces the cause of shame.
+
+Q430. The committee approved ___ the proposed changes.
+A) At
+B) From
+C) On
+D) Of
+Answer: D) Of
+Explanation: "Approve of" means considering something acceptable or desirable.
+
+Q431. He is indifferent ___ criticism.
+A) With
+B) To
+C) At
+D) From
+Answer: B) To
+Explanation: "Indifferent to" indicates a lack of interest or concern.
+
+Q432. The teacher was impressed ___ the student's creativity.
+A) At
+B) From
+C) By
+D) On
+Answer: C) By
+Explanation: "Impressed by" identifies the cause of admiration.
+
+Q433. She has no objection ___ working on Sunday.
+A) To
+B) At
+C) From
+D) On
+Answer: A) To
+Explanation: "Objection to" introduces the matter being opposed.
+
+Q434. The students must comply ___ the school regulations.
+A) At
+B) From
+C) On
+D) With
+Answer: D) With
+Explanation: "Comply with" means acting according to rules or requirements.
+
+Q435. He is engaged ___ research work.
+A) At
+B) In
+C) On
+D) From
+Answer: B) In
+Explanation: "Engaged in" means being involved in an activity.
+
+Q436. The young athlete is determined to compete ___ the championship title.
+A) At
+B) Into
+C) For
+D) From
+Answer: C) For
+Explanation: "Compete for" identifies the prize or objective being sought.
+
+Q437. She is conscious ___ her responsibilities.
+A) Of
+B) At
+C) On
+D) From
+Answer: A) Of
+Explanation: "Conscious of" means being aware of something.
+
+Q438. The new rules are applicable ___ all employees.
+A) At
+B) With
+C) From
+D) To
+Answer: D) To
+Explanation: "Applicable to" identifies the people or situations covered by a rule.
+
+Q439. The villagers rely ___ agriculture for their livelihood.
+A) At
+B) On
+C) From
+D) Into
+Answer: B) On
+Explanation: "Rely on" expresses dependence or trust.
+
+Q440. The students were prohibited ___ using mobile phones during the examination.
+A) At
+B) With
+C) From
+D) On
+Answer: C) From
+Explanation: "Prohibit someone from" means officially preventing someone from doing something.
+
+Q441. Identify the correct sentence.
+A) He is good at English.
+B) He is good on English.
+C) He is good from English.
+D) He is good to English.
+Answer: A) He is good at English.
+Explanation: "Good at" is used to express skill in a subject or activity.
+
+Q442. Correct the sentence: "She is interested on painting."
+A) She is interested at painting.
+B) She is interested from painting.
+C) She is interested for painting.
+D) She is interested in painting.
+Answer: D) She is interested in painting.
+Explanation: The correct fixed preposition after "interested" is "in".
+
+Q443. Identify the incorrect sentence.
+A) He is afraid of dogs.
+B) She depends at her parents.
+C) They arrived at noon.
+D) We live in Bihar.
+Answer: B) She depends at her parents.
+Explanation: The correct expression is "depends on her parents".
+
+Q444. Correct the sentence: "He has been working here since five years."
+A) He has been working here at five years.
+B) He has been working here on five years.
+C) He has been working here for five years.
+D) He has been working here from five years.
+Answer: C) He has been working here for five years.
+Explanation: "For" is used with a duration of time.
+
+Q445. Choose the correct sentence.
+A) The train arrived at 7 a.m.
+B) The train arrived on 7 a.m.
+C) The train arrived in 7 a.m.
+D) The train arrived into 7 a.m.
+Answer: A) The train arrived at 7 a.m.
+Explanation: "At" is used before an exact clock time.
+
+Q446. Correct the sentence: "She was born on 2009."
+A) She was born at 2009.
+B) She was born from 2009.
+C) She was born to 2009.
+D) She was born in 2009.
+Answer: D) She was born in 2009.
+Explanation: Years take the preposition "in".
+
+Q447. Identify the incorrect expression.
+A) Fond of music
+B) Married with a doctor
+C) Interested in science
+D) Proud of success
+Answer: B) Married with a doctor
+Explanation: The correct expression is "married to a doctor".
+
+Q448. Correct the sentence: "He is senior than me."
+A) He is senior from me.
+B) He is senior with me.
+C) He is senior to me.
+D) He is senior at me.
+Answer: C) He is senior to me.
+Explanation: "Senior" is followed by "to", not "than".
+
+Q449. Choose the correct sentence.
+A) She is suffering from fever.
+B) She is suffering at fever.
+C) She is suffering on fever.
+D) She is suffering into fever.
+Answer: A) She is suffering from fever.
+Explanation: "Suffer from" introduces an illness or medical condition.
+
+Q450. Correct the sentence: "The book belongs with me."
+A) The book belongs at me.
+B) The book belongs from me.
+C) The book belongs on me.
+D) The book belongs to me.
+Answer: D) The book belongs to me.
+Explanation: "Belong to" indicates ownership.
+
+Q451. Identify the incorrect sentence.
+A) She is listening to music.
+B) He is waiting since two hours.
+C) They travelled by bus.
+D) We arrived on Monday.
+Answer: B) He is waiting since two hours.
+Explanation: The correct sentence is "He has been waiting for two hours".
+
+Q452. Correct the sentence: "The letter was written with Ravi."
+A) The letter was written at Ravi.
+B) The letter was written on Ravi.
+C) The letter was written by Ravi.
+D) The letter was written into Ravi.
+Answer: C) The letter was written by Ravi.
+Explanation: "By" introduces Ravi as the agent who wrote the letter.
+
+Q453. Choose the correct sentence.
+A) She cut the paper with scissors.
+B) She cut the paper at scissors.
+C) She cut the paper on scissors.
+D) She cut the paper from scissors.
+Answer: A) She cut the paper with scissors.
+Explanation: "With" introduces the instrument used for cutting.
+
+Q454. Correct the sentence: "He congratulated me for my success."
+A) He congratulated me at my success.
+B) He congratulated me from my success.
+C) He congratulated me into my success.
+D) He congratulated me on my success.
+Answer: D) He congratulated me on my success.
+Explanation: "Congratulate someone on" is the standard examination usage.
+
+Q455. Identify the incorrect sentence.
+A) She is proud of her son.
+B) He is capable to solving the problem.
+C) They are responsible for the work.
+D) I agree with you.
+Answer: B) He is capable to solving the problem.
+Explanation: The correct expression is "capable of solving the problem".
+
+Q456. Correct the sentence: "The students are waiting at the bus to arrive."
+A) The students are waiting on the bus to arrive.
+B) The students are waiting from the bus to arrive.
+C) The students are waiting for the bus to arrive.
+D) The students are waiting into the bus to arrive.
+Answer: C) The students are waiting for the bus to arrive.
+Explanation: "Wait for" introduces the person, thing or event being awaited.
+
+Q457. Choose the correct sentence.
+A) He walked across the road to reach the opposite side.
+B) He walked at the road to reach the opposite side.
+C) He walked above the road to reach the opposite side.
+D) He walked into the road to reach the opposite side.
+Answer: A) He walked across the road to reach the opposite side.
+Explanation: "Across" indicates movement from one side to the other.
+
+Q458. Correct the sentence: "The examination begins in Monday."
+A) The examination begins at Monday.
+B) The examination begins from Monday.
+C) The examination begins into Monday.
+D) The examination begins on Monday.
+Answer: D) The examination begins on Monday.
+Explanation: "On" is used before days of the week.
+
+Q459. Identify the incorrect expression.
+A) At midnight
+B) On December
+C) In summer
+D) On Sunday
+Answer: B) On December
+Explanation: The correct expression is "in December".
+
+Q460. Correct the sentence: "She insisted at paying the bill."
+A) She insisted from paying the bill.
+B) She insisted into paying the bill.
+C) She insisted on paying the bill.
+D) She insisted with paying the bill.
+Answer: C) She insisted on paying the bill.
+Explanation: "Insist on" is followed by a noun or gerund.
+
+Q461. Choose the correct sentence.
+A) The money was divided between the two brothers.
+B) The money was divided into the two brothers.
+C) The money was divided at the two brothers.
+D) The money was divided among the two brothers.
+Answer: A) The money was divided between the two brothers.
+Explanation: "Between" is the standard choice when referring to two identified individuals.
+
+Q462. Correct the sentence: "He is responsible of maintaining discipline."
+A) He is responsible at maintaining discipline.
+B) He is responsible on maintaining discipline.
+C) He is responsible from maintaining discipline.
+D) He is responsible for maintaining discipline.
+Answer: D) He is responsible for maintaining discipline.
+Explanation: "Responsible for" introduces a duty or obligation.
+
+Q463. Identify the incorrect sentence.
+A) The train passed through the tunnel.
+B) She entered into the classroom.
+C) He walked along the road.
+D) The bird flew over the wall.
+Answer: B) She entered into the classroom.
+Explanation: When referring to physically entering a place, "enter" normally takes a direct object: "She entered the classroom".
+
+Q464. Correct the sentence: "He prefers milk than tea."
+A) He prefers milk from tea.
+B) He prefers milk with tea.
+C) He prefers milk to tea.
+D) He prefers milk at tea.
+Answer: C) He prefers milk to tea.
+Explanation: "Prefer one thing to another" is the correct comparative construction.
+
+Q465. Choose the correct sentence.
+A) We have lived here since 2016.
+B) We have lived here at 2016.
+C) We have lived here on 2016.
+D) We have lived here for 2016.
+Answer: A) We have lived here since 2016.
+Explanation: "Since" identifies the starting year of a continuing situation.
+
+Q466. Correct the sentence: "She is fond with chocolates."
+A) She is fond at chocolates.
+B) She is fond from chocolates.
+C) She is fond on chocolates.
+D) She is fond of chocolates.
+Answer: D) She is fond of chocolates.
+Explanation: "Fond of" expresses liking or affection.
+
+Q467. Identify the incorrect sentence.
+A) The children are playing in the garden.
+B) The books are into the shelf.
+C) The teacher is standing at the gate.
+D) The picture is on the wall.
+Answer: B) The books are into the shelf.
+Explanation: "On the shelf" is correct because the sentence describes a stationary position.
+
+Q468. Correct the sentence: "The committee consists from five members."
+A) The committee consists at five members.
+B) The committee consists on five members.
+C) The committee consists of five members.
+D) The committee consists to five members.
+Answer: C) The committee consists of five members.
+Explanation: "Consist of" introduces the members or components of a whole.
+
+Q469. Choose the correct sentence.
+A) The teacher distributed sweets among the children.
+B) The teacher distributed sweets into the children.
+C) The teacher distributed sweets at the children.
+D) The teacher distributed sweets onto the children.
+Answer: A) The teacher distributed sweets among the children.
+Explanation: "Among" indicates distribution within a group.
+
+Q470. Correct the sentence: "He is accustomed with getting up early."
+A) He is accustomed at getting up early.
+B) He is accustomed on getting up early.
+C) He is accustomed from getting up early.
+D) He is accustomed to getting up early.
+Answer: D) He is accustomed to getting up early.
+Explanation: "Accustomed to" is followed by a noun or gerund.
+
+Q471. The examination will commence ___ 10 a.m.
+A) In
+B) At
+C) On
+D) For
+Answer: B) At
+Explanation: "At" indicates an exact clock time.
+
+Q472. The children are hiding ___ the bushes.
+A) Among
+B) Onto
+C) Towards
+D) Into
+Answer: A) Among
+Explanation: "Among" indicates a position within a surrounding group.
+
+Q473. She has been learning French ___ last September.
+A) For
+B) During
+C) At
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the starting point of a continuing action.
+
+Q474. The window was repaired ___ a skilled carpenter.
+A) With
+B) At
+C) By
+D) On
+Answer: C) By
+Explanation: "By" introduces the agent in a passive sentence.
+
+Q475. The students travelled ___ bus to the museum.
+A) By
+B) With
+C) At
+D) Into
+Answer: A) By
+Explanation: "By bus" indicates the means of transport.
+
+Q476. He is looking ___ his lost wallet.
+A) At
+B) After
+C) Into
+D) For
+Answer: D) For
+Explanation: "Look for" means searching for someone or something.
+
+Q477. The cat jumped ___ the box and hid inside it.
+A) Onto
+B) Into
+C) Above
+D) At
+Answer: B) Into
+Explanation: "Into" indicates movement from outside to inside.
+
+Q478. The students remained quiet ___ the lecture.
+A) Since
+B) For
+C) During
+D) Onto
+Answer: C) During
+Explanation: "During" indicates that an action occurs within an event or period.
+
+Q479. The hospital is situated ___ the bank and the railway station.
+A) Between
+B) Among
+C) Through
+D) Into
+Answer: A) Between
+Explanation: "Between" indicates a position separating two identified locations.
+
+Q480. She is proud ___ her academic achievements.
+A) At
+B) On
+C) From
+D) Of
+Answer: D) Of
+Explanation: "Proud of" expresses pride in someone or something.
+
+Q481. The tourists walked ___ the narrow path, following its course.
+A) Into
+B) Along
+C) Above
+D) At
+Answer: B) Along
+Explanation: "Along" indicates movement following the length of a path.
+
+Q482. We have been waiting ___ forty-five minutes.
+A) Since
+B) On
+C) For
+D) At
+Answer: C) For
+Explanation: "For" indicates the duration of an action.
+
+Q483. The application must be submitted ___ 31st March at the latest.
+A) By
+B) Since
+C) During
+D) For
+Answer: A) By
+Explanation: "By" establishes the latest permissible time for completing an action.
+
+Q484. The photograph is hanging ___ the wall.
+A) Into
+B) Towards
+C) Through
+D) On
+Answer: D) On
+Explanation: "On" indicates attachment to a surface.
+
+Q485. The boy drew a straight line ___ a ruler.
+A) By
+B) With
+C) From
+D) At
+Answer: B) With
+Explanation: "With" identifies the instrument used for drawing.
+
+Q486. The bird flew ___ the open window and entered the room.
+A) Above
+B) At
+C) Through
+D) Onto
+Answer: C) Through
+Explanation: "Through" indicates movement from one side of an opening to another.
+
+Q487. The teacher divided the class ___ four groups.
+A) Into
+B) At
+C) On
+D) With
+Answer: A) Into
+Explanation: "Divide into" indicates separation into different parts or groups.
+
+Q488. He apologised to the teacher ___ arriving late.
+A) At
+B) On
+C) From
+D) For
+Answer: D) For
+Explanation: "Apologise for" introduces the reason for an apology.
+
+Q489. The students are preparing ___ their final examination.
+A) At
+B) For
+C) From
+D) Into
+Answer: B) For
+Explanation: "Prepare for" means getting ready for a future event.
+
+Q490. The school is located ___ the temple, directly facing it.
+A) Into
+B) Through
+C) Opposite
+D) Onto
+Answer: C) Opposite
+Explanation: "Opposite" indicates a position facing another place.
+
+Q491. The river flows ___ the bridge.
+A) Under
+B) Onto
+C) At
+D) Into
+Answer: A) Under
+Explanation: "Under" indicates movement beneath an object.
+
+Q492. The guests arrived just ___ time to attend the opening ceremony.
+A) At
+B) Since
+C) For
+D) In
+Answer: D) In
+Explanation: "In time" means early enough for a particular purpose.
+
+Q493. She is looking forward ___ meeting her grandparents.
+A) At
+B) To
+C) From
+D) On
+Answer: B) To
+Explanation: "Look forward to" is followed by a noun or gerund.
+
+Q494. The teacher advised the students to concentrate ___ their studies.
+A) At
+B) From
+C) On
+D) Into
+Answer: C) On
+Explanation: "Concentrate on" means directing attention towards something.
+
+Q495. The train travelled ___ Delhi to Patna.
+A) From
+B) At
+C) On
+D) Into
+Answer: A) From
+Explanation: "From" indicates the starting point of a journey.
+
+Q496. The children ran ___ the tree in circles.
+A) Into
+B) At
+C) Above
+D) Around
+Answer: D) Around
+Explanation: "Around" indicates movement following a circular path.
+
+Q497. Which sentence contains a preposition of time?
+A) The cat is under the table.
+B) The meeting begins at noon.
+C) The boy walked towards the gate.
+D) The picture is on the wall.
+Answer: B) The meeting begins at noon.
+Explanation: "At noon" identifies a specific time.
+
+Q498. Which sentence contains a preposition of instrument?
+A) The poem was written by a poet.
+B) The train arrived at midnight.
+C) She painted the picture with a brush.
+D) The children played in the garden.
+Answer: C) She painted the picture with a brush.
+Explanation: "With a brush" identifies the instrument used for painting.
+
+Q499. Which sentence contains no preposition error?
+A) She has been studying for three hours.
+B) He is interested on mathematics.
+C) They arrived in Monday.
+D) The book belongs with me.
+Answer: A) She has been studying for three hours.
+Explanation: "For" correctly introduces a duration of time.
+
+Q500. Which statement correctly defines a preposition?
+A) A word that always describes a noun.
+B) A word that expresses only an action.
+C) A word that always joins two independent clauses.
+D) A word that shows the relationship of a noun, pronoun or noun phrase to another element in a sentence.
+Answer: D) A word that shows the relationship of a noun, pronoun or noun phrase to another element in a sentence.
+Explanation: Prepositions express relationships involving time, place, direction, movement, agency, instruments and other meanings.
+
 
