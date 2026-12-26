@@ -2443,13 +2443,4 @@ Answer: D) They enclose direct speech and exact quotations.
 Explanation: Quotation marks identify the exact words spoken or quoted from another source.
 
 
-END OF SET 3
-
-Total MCQs Completed: 300/500
-Remaining MCQs: 200
-
-NEXT SET: QUESTIONS 301–400
-
-Quotation Marks: 20 MCQs
-Colon and Semicolon: 50 MCQs
-Capitalization: 30 MCQs 
+ 
