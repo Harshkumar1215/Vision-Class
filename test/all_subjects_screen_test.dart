@@ -5,7 +5,9 @@ import 'package:vision_class/screens/history_chapter_list_screen.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
-  testWidgets('Disaster Management opens chapter practice sets', (tester) async {
+  testWidgets('Disaster Management opens chapter practice sets', (
+    tester,
+  ) async {
     await tester.pumpWidget(
       const MaterialApp(
         home: SocialStudiesSubjectScreen(
