@@ -227,6 +227,7 @@ void main() {
       find.byKey(const ValueKey('subject-banner-before-class10')),
       findsOneWidget,
     );
+    await tester.scrollUntilVisible(find.text('Civics (राजनीति विज्ञान)'), 250);
     expect(
       find.byKey(const ValueKey('subject-banner-between-civics-geography')),
       findsOneWidget,
