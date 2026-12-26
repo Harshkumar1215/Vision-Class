@@ -1605,3 +1605,803 @@ D) Where
 Answer: A) Whose
 Explanation: "Whose" indicates that the bicycle belongs to the boy.
 
+Q201. The woman ___ teaches mathematics is my aunt.
+A) Which
+B) Whom
+C) Who
+D) Whose
+Answer: C) Who
+Explanation: "Who" refers to a person and acts as the subject of the adjective clause.
+
+Q202. The building ___ was destroyed by the storm has been rebuilt.
+A) Which
+B) Whom
+C) Who
+D) Where
+Answer: A) Which
+Explanation: "Which" introduces an adjective clause referring to the building.
+
+Q203. The farmer ___ crops were damaged received assistance.
+A) Who
+B) Which
+C) Whom
+D) Whose
+Answer: D) Whose
+Explanation: "Whose" indicates possession of the crops.
+
+Q204. The officer with ___ I discussed the matter was helpful.
+A) Who
+B) Whom
+C) Which
+D) Whose
+Answer: B) Whom
+Explanation: "Whom" functions as the object of the preposition "with".
+
+Q205. This is the hospital ___ my sister works.
+A) Where
+B) Who
+C) Whose
+D) Whom
+Answer: A) Where
+Explanation: "Where" introduces an adjective clause describing a place.
+
+Q206. I will never forget the year ___ I joined this school.
+A) Which
+B) Who
+C) When
+D) Whose
+Answer: C) When
+Explanation: "When" introduces an adjective clause referring to time.
+
+Q207. The reason ___ he resigned remains unclear.
+A) Whom
+B) Who
+C) Whose
+D) Why
+Answer: D) Why
+Explanation: "Why" introduces an adjective clause modifying "reason".
+
+Q208. The painting ___ hangs on the wall is beautiful.
+A) Whom
+B) Which
+C) Whose
+D) Where
+Answer: B) Which
+Explanation: "Which" refers to the painting and introduces an adjective clause.
+
+Q209. The child ___ mother is a nurse studies here.
+A) Whose
+B) Whom
+C) Which
+D) Where
+Answer: A) Whose
+Explanation: "Whose" expresses the relationship between the child and the mother.
+
+Q210. The man ___ repaired our television lives nearby.
+A) Which
+B) Whose
+C) Who
+D) Whom
+Answer: C) Who
+Explanation: "Who" acts as the subject of the adjective clause.
+
+Q211. Identify the noun modified by the adjective clause: "The dog that barked all night belongs to my neighbour."
+A) Night
+B) Neighbour
+C) Belongs
+D) Dog
+Answer: D) Dog
+Explanation: "That barked all night" describes the dog.
+
+Q212. Identify the adjective clause: "The flowers which bloom in spring are colourful."
+A) Which bloom in spring
+B) The flowers
+C) Are colourful
+D) In spring
+Answer: A) Which bloom in spring
+Explanation: The adjective clause modifies the noun "flowers".
+
+Q213. Which noun is modified by "who helped the injured child" in "The doctor who helped the injured child received an award"?
+A) Child
+B) Doctor
+C) Award
+D) Helped
+Answer: B) Doctor
+Explanation: The adjective clause provides information about the doctor.
+
+Q214. Identify the adjective clause: "The road that leads to the village is narrow."
+A) The road
+B) Is narrow
+C) That leads to the village
+D) To the village
+Answer: C) That leads to the village
+Explanation: The clause identifies the road being described.
+
+Q215. Identify the adjective clause: "The students who study regularly perform well."
+A) The students
+B) Perform well
+C) Study regularly
+D) Who study regularly
+Answer: D) Who study regularly
+Explanation: The adjective clause describes the students.
+
+Q216. Which noun is modified by the adjective clause in "The watch that my father gave me is valuable"?
+A) Watch
+B) Father
+C) Valuable
+D) Me
+Answer: A) Watch
+Explanation: "That my father gave me" modifies the noun "watch".
+
+Q217. Identify the adjective clause: "The restaurant where we had dinner was crowded."
+A) The restaurant
+B) Where we had dinner
+C) Was crowded
+D) Had dinner
+Answer: B) Where we had dinner
+Explanation: The adjective clause provides information about the restaurant.
+
+Q218. Identify the adjective clause: "The player whose performance impressed everyone received a trophy."
+A) The player
+B) Received a trophy
+C) Whose performance impressed everyone
+D) Impressed everyone
+Answer: C) Whose performance impressed everyone
+Explanation: The clause describes the player through his or her performance.
+
+Q219. Which noun is modified by "which was published last year" in "The novel which was published last year became popular"?
+A) Year
+B) Popular
+C) Published
+D) Novel
+Answer: D) Novel
+Explanation: The adjective clause describes the novel.
+
+Q220. Identify the adjective clause: "The teacher whom we respect is retiring."
+A) Whom we respect
+B) The teacher
+C) Is retiring
+D) We respect
+Answer: A) Whom we respect
+Explanation: The adjective clause identifies the teacher.
+
+Q221. Which sentence contains an adjective clause modifying a person?
+A) The house which stands nearby is old.
+B) The nurse who cared for me was kind.
+C) The book that I bought is useful.
+D) The place where we stayed was peaceful.
+Answer: B) The nurse who cared for me was kind.
+Explanation: "Who cared for me" modifies the noun "nurse".
+
+Q222. Which sentence contains an adjective clause modifying a thing?
+A) The man who called is my uncle.
+B) The girl whose bag was lost is crying.
+C) The pen which you lent me works well.
+D) The teacher whom we met was friendly.
+Answer: C) The pen which you lent me works well.
+Explanation: The adjective clause modifies the noun "pen".
+
+Q223. Which sentence contains an adjective clause referring to a place?
+A) I know where she lives.
+B) She went where her mother directed her.
+C) Where he went remains unknown.
+D) The town where she lives is peaceful.
+Answer: D) The town where she lives is peaceful.
+Explanation: "Where she lives" modifies the noun "town".
+
+Q224. Which sentence contains an adjective clause referring to time?
+A) I remember the evening when we met.
+B) I know when we met.
+C) She smiled when we met.
+D) When we met, she was happy.
+Answer: A) I remember the evening when we met.
+Explanation: The clause modifies the noun "evening".
+
+Q225. Which sentence contains an adjective clause introduced by "whose"?
+A) I wonder whose book this is.
+B) The boy whose book was lost is upset.
+C) Whose book is this?
+D) I know whose book you borrowed.
+Answer: B) The boy whose book was lost is upset.
+Explanation: "Whose book was lost" modifies the noun "boy".
+
+Q226. Which sentence contains an adjective clause introduced by "that"?
+A) I believe that she is honest.
+B) She said that she was busy.
+C) The car that he purchased is expensive.
+D) He knows that I am ready.
+Answer: C) The car that he purchased is expensive.
+Explanation: "That he purchased" modifies the noun "car".
+
+Q227. Which sentence contains an adjective clause introduced by "why"?
+A) I know why he left.
+B) She asked why he left.
+C) Why he left remains unknown.
+D) The reason why he left is unclear.
+Answer: D) The reason why he left is unclear.
+Explanation: The clause modifies the noun "reason".
+
+Q228. Identify the adjective clause: "The village in which he grew up is beautiful."
+A) In which he grew up
+B) The village
+C) Is beautiful
+D) He grew up
+Answer: A) In which he grew up
+Explanation: The adjective clause describes the village.
+
+Q229. Identify the adjective clause: "The person from whom I borrowed the book is my friend."
+A) The person
+B) From whom I borrowed the book
+C) Is my friend
+D) The book
+Answer: B) From whom I borrowed the book
+Explanation: The clause modifies the noun "person".
+
+Q230. Identify the adjective clause: "The chair on which he was sitting suddenly broke."
+A) The chair
+B) Suddenly broke
+C) On which he was sitting
+D) He was sitting
+Answer: C) On which he was sitting
+Explanation: The adjective clause identifies the chair.
+
+Q231. Combine the sentences using an adjective clause: "I met a man. He was a doctor."
+A) I met a man because he was a doctor.
+B) I met a man when he was a doctor.
+C) I met a man although he was a doctor.
+D) I met a man who was a doctor.
+Answer: D) I met a man who was a doctor.
+Explanation: "Who was a doctor" modifies the noun "man".
+
+Q232. Combine the sentences: "This is the book. I purchased it yesterday."
+A) This is the book that I purchased yesterday.
+B) This is the book because I purchased it yesterday.
+C) This is the book when I purchased it yesterday.
+D) This is the book although I purchased it yesterday.
+Answer: A) This is the book that I purchased yesterday.
+Explanation: The adjective clause identifies the book.
+
+Q233. Combine the sentences: "The girl is my sister. She is wearing a red dress."
+A) The girl is my sister because she is wearing a red dress.
+B) The girl who is wearing a red dress is my sister.
+C) The girl is my sister although she is wearing a red dress.
+D) The girl is my sister when she wears a red dress.
+Answer: B) The girl who is wearing a red dress is my sister.
+Explanation: The adjective clause identifies the girl.
+
+Q234. Combine the sentences: "This is the house. I was born here."
+A) This is the house because I was born here.
+B) This is the house when I was born.
+C) This is the house where I was born.
+D) This is the house although I was born here.
+Answer: C) This is the house where I was born.
+Explanation: "Where I was born" modifies the noun "house".
+
+Q235. Combine the sentences: "The boy is crying. His toy is broken."
+A) The boy which toy is broken is crying.
+B) The boy whom toy is broken is crying.
+C) The boy where toy is broken is crying.
+D) The boy whose toy is broken is crying.
+Answer: D) The boy whose toy is broken is crying.
+Explanation: "Whose" introduces an adjective clause expressing possession.
+
+Q236. Combine the sentences: "I remember the day. We visited the museum on that day."
+A) I remember the day when we visited the museum.
+B) I remember the day who we visited the museum.
+C) I remember the day whose we visited the museum.
+D) I remember the day whom we visited the museum.
+Answer: A) I remember the day when we visited the museum.
+Explanation: "When" introduces an adjective clause referring to the day.
+
+Q237. Combine the sentences: "The car belongs to Ravi. It is parked outside."
+A) The car who is parked outside belongs to Ravi.
+B) The car which is parked outside belongs to Ravi.
+C) The car whom is parked outside belongs to Ravi.
+D) The car whose is parked outside belongs to Ravi.
+Answer: B) The car which is parked outside belongs to Ravi.
+Explanation: "Which" introduces an adjective clause referring to the car.
+
+Q238. Combine the sentences: "The teacher is very kind. We met her yesterday."
+A) The teacher which we met yesterday is very kind.
+B) The teacher whose we met yesterday is very kind.
+C) The teacher whom we met yesterday is very kind.
+D) The teacher where we met yesterday is very kind.
+Answer: C) The teacher whom we met yesterday is very kind.
+Explanation: "Whom" refers to the teacher and functions as the object of "met".
+
+Q239. Combine the sentences: "The school is famous. My father studied there."
+A) The school who my father studied is famous.
+B) The school whom my father studied is famous.
+C) The school whose my father studied is famous.
+D) The school where my father studied is famous.
+Answer: D) The school where my father studied is famous.
+Explanation: "Where" introduces an adjective clause describing the school.
+
+Q240. Combine the sentences: "The woman is a scientist. Her son studies with me."
+A) The woman whose son studies with me is a scientist.
+B) The woman whom son studies with me is a scientist.
+C) The woman which son studies with me is a scientist.
+D) The woman where son studies with me is a scientist.
+Answer: A) The woman whose son studies with me is a scientist.
+Explanation: "Whose" expresses the relationship between the woman and her son.
+
+Q241. What is a defining adjective clause?
+A) A clause that always expresses reason
+B) A clause that provides essential information about a noun
+C) A clause that functions as an independent sentence
+D) A clause that always requires commas
+Answer: B) A clause that provides essential information about a noun
+Explanation: A defining adjective clause identifies the person or thing being discussed.
+
+Q242. What is a non-defining adjective clause?
+A) A clause expressing a condition
+B) A clause functioning as a subject
+C) A clause providing additional, non-essential information about a noun
+D) A clause that always begins with "that"
+Answer: C) A clause providing additional, non-essential information about a noun
+Explanation: A non-defining adjective clause adds information without identifying the noun.
+
+Q243. Which sentence contains a defining adjective clause?
+A) Patna, which is the capital of Bihar, is a historic city.
+B) My father, who is a doctor, works nearby.
+C) Ravi, who lives next door, is my friend.
+D) Students who work hard usually succeed.
+Answer: D) Students who work hard usually succeed.
+Explanation: The clause identifies the particular group of students being discussed.
+
+Q244. Which sentence contains a non-defining adjective clause?
+A) My bicycle, which I bought last year, needs repair.
+B) The bicycle that was stolen has been recovered.
+C) The student who answered correctly received a prize.
+D) The book that you lent me is useful.
+Answer: A) My bicycle, which I bought last year, needs repair.
+Explanation: The clause adds extra information and is separated by commas.
+
+Q245. Which punctuation mark normally separates a non-defining adjective clause from the main clause?
+A) Colon
+B) Comma
+C) Apostrophe
+D) Hyphen
+Answer: B) Comma
+Explanation: Non-defining adjective clauses are normally separated by commas.
+
+Q246. Choose the correctly punctuated sentence containing a non-defining adjective clause.
+A) Patna which is the capital of Bihar is a historic city.
+B) Patna which is the capital of Bihar, is a historic city.
+C) Patna, which is the capital of Bihar, is a historic city.
+D) Patna, which is the capital of Bihar is a historic city.
+Answer: C) Patna, which is the capital of Bihar, is a historic city.
+Explanation: Commas separate the non-essential information from the main clause.
+
+Q247. Which relative pronoun is not normally used in a non-defining adjective clause?
+A) Who
+B) Which
+C) Whose
+D) That
+Answer: D) That
+Explanation: "That" is normally used in defining relative clauses, not non-defining clauses.
+
+Q248. My brother, ___ lives in Delhi, is an engineer.
+A) Who
+B) That
+C) Which
+D) Whom
+Answer: A) Who
+Explanation: "Who" introduces a non-defining adjective clause referring to a person.
+
+Q249. The Taj Mahal, ___ is located in Agra, attracts many tourists.
+A) Who
+B) Which
+C) That
+D) Whom
+Answer: B) Which
+Explanation: "Which" introduces a non-defining adjective clause referring to a monument.
+
+Q250. Mr Sharma, ___ daughter is my friend, teaches mathematics.
+A) Who
+B) Whom
+C) Whose
+D) That
+Answer: C) Whose
+Explanation: "Whose" introduces a non-defining adjective clause expressing possession.
+
+Q251. In which sentence has the object relative pronoun been correctly omitted?
+A) The boy lives next door is my friend.
+B) The car stands outside is mine.
+C) The teacher teaches English is kind.
+D) The book I bought yesterday is useful.
+Answer: D) The book I bought yesterday is useful.
+Explanation: An object relative pronoun can often be omitted in a defining adjective clause.
+
+Q252. Which sentence requires a relative pronoun in the blank?
+A) The girl ___ won the race is my sister.
+B) The book ___ I read was interesting.
+C) The film ___ we watched was enjoyable.
+D) The pen ___ you gave me is useful.
+Answer: A) The girl ___ won the race is my sister.
+Explanation: A relative pronoun functioning as the subject of a clause cannot normally be omitted.
+
+Q253. Identify the adjective clause: "The movie we watched yesterday was entertaining."
+A) The movie
+B) We watched yesterday
+C) Was entertaining
+D) Yesterday
+Answer: B) We watched yesterday
+Explanation: The object relative pronoun "that" or "which" has been omitted.
+
+Q254. Which sentence contains an incorrectly omitted subject relative pronoun?
+A) The book I purchased is useful.
+B) The song we heard was beautiful.
+C) The boy won the competition is my brother.
+D) The dress she bought is expensive.
+Answer: C) The boy won the competition is my brother.
+Explanation: The correct sentence requires "who" or "that" before "won".
+
+Q255. Choose the correct adjective clause.
+A) The man which helped me
+B) The man whom helped me
+C) The man whose helped me
+D) The man who helped me
+Answer: D) The man who helped me
+Explanation: "Who" refers to a person and functions as the subject of the clause.
+
+Q256. Which sentence uses an adjective clause correctly?
+A) The house that we visited was beautiful.
+B) The house who we visited was beautiful.
+C) The house whom we visited was beautiful.
+D) The house whose we visited was beautiful.
+Answer: A) The house that we visited was beautiful.
+Explanation: "That" correctly introduces a defining adjective clause referring to a thing.
+
+Q257. Which sentence contains two adjective clauses?
+A) He left because he was tired.
+B) The boy who won the race received a medal that was made of gold.
+C) I know that she is honest.
+D) She smiled when she saw me.
+Answer: B) The boy who won the race received a medal that was made of gold.
+Explanation: The clauses modify the nouns "boy" and "medal" respectively.
+
+Q258. Identify the function of "who lives nearby" in "The woman who lives nearby is a doctor."
+A) Object of the main verb
+B) Adverb of place
+C) Modifier of the noun "woman"
+D) Subject complement
+Answer: C) Modifier of the noun "woman"
+Explanation: The adjective clause provides information about the woman.
+
+Q259. Which of the following is NOT an adjective clause?
+A) Who teaches English
+B) Which stands on the hill
+C) Whose father is a doctor
+D) Because he was absent
+Answer: D) Because he was absent
+Explanation: "Because he was absent" is an adverb clause of reason.
+
+Q260. Which statement about adjective clauses is correct?
+A) They modify nouns or pronouns and may be defining or non-defining.
+B) They always function as the subject.
+C) They always express conditions.
+D) They never contain verbs.
+Answer: A) They modify nouns or pronouns and may be defining or non-defining.
+Explanation: Adjective clauses provide essential or additional information about nouns and pronouns.
+
+Q261. What is an adverb clause?
+A) A clause that always functions as a noun
+B) A subordinate clause that performs an adverbial function
+C) A clause that always modifies a noun
+D) An independent clause
+Answer: B) A subordinate clause that performs an adverbial function
+Explanation: An adverb clause can express time, place, reason, condition, purpose, manner or other circumstances.
+
+Q262. Identify the adverb clause: "She smiled when she saw her mother."
+A) She smiled
+B) Her mother
+C) When she saw her mother
+D) She saw
+Answer: C) When she saw her mother
+Explanation: The adverb clause indicates when she smiled.
+
+Q263. Which sentence contains an adverb clause?
+A) I know that he is honest.
+B) The man who called is my uncle.
+C) What she said was true.
+D) He stayed home because he was ill.
+Answer: D) He stayed home because he was ill.
+Explanation: "Because he was ill" is an adverb clause expressing reason.
+
+Q264. Identify the adverb clause of time: "When the bell rang, the students left the classroom."
+A) When the bell rang
+B) The students left
+C) The classroom
+D) The students
+Answer: A) When the bell rang
+Explanation: The clause indicates the time of the main action.
+
+Q265. Identify the adverb clause: "I will call you after I reach home."
+A) I will call you
+B) After I reach home
+C) Reach home
+D) I will call
+Answer: B) After I reach home
+Explanation: The adverb clause indicates when the speaker will call.
+
+Q266. Wash your hands ___ you eat your meal.
+A) Although
+B) Unless
+C) Before
+D) Whereas
+Answer: C) Before
+Explanation: "Before" introduces an adverb clause of time.
+
+Q267. Identify the adverb clause of time: "She waited until the train arrived."
+A) She waited
+B) The train
+C) Waited
+D) Until the train arrived
+Answer: D) Until the train arrived
+Explanation: The clause indicates the time up to which she waited.
+
+Q268. ___ the sun rises, the birds begin to sing.
+A) When
+B) Unless
+C) Although
+D) Whereas
+Answer: A) When
+Explanation: "When" introduces an adverb clause indicating time.
+
+Q269. Identify the adverb clause: "While I was studying, my brother was playing."
+A) My brother was playing
+B) While I was studying
+C) My brother
+D) Was playing
+Answer: B) While I was studying
+Explanation: The clause expresses an action occurring simultaneously with another action.
+
+Q270. Which sentence contains an adverb clause of time?
+A) I know when he arrived.
+B) The day when he arrived was memorable.
+C) We welcomed him when he arrived.
+D) When he arrived remains uncertain.
+Answer: C) We welcomed him when he arrived.
+Explanation: "When he arrived" modifies the main action by indicating its time.
+
+Q271. Identify the adverb clause: "As soon as the rain stopped, we went outside."
+A) We went outside
+B) The rain
+C) Went outside
+D) As soon as the rain stopped
+Answer: D) As soon as the rain stopped
+Explanation: The clause indicates that the main action followed immediately.
+
+Q272. He has lived in Patna ___ he completed his education.
+A) Since
+B) Unless
+C) Although
+D) Whereas
+Answer: A) Since
+Explanation: "Since" introduces a time clause marking the beginning of a period.
+
+Q273. Identify the adverb clause of time: "Whenever she visits us, she brings chocolates."
+A) She brings chocolates
+B) Whenever she visits us
+C) Brings chocolates
+D) She visits
+Answer: B) Whenever she visits us
+Explanation: "Whenever" introduces a clause expressing repeated occasions.
+
+Q274. Choose the correct sentence.
+A) I will call you when I will reach home.
+B) I will call you when I reaching home.
+C) I will call you when I reach home.
+D) I will call you when I reaches home.
+Answer: C) I will call you when I reach home.
+Explanation: Future time clauses normally use the simple present tense rather than "will".
+
+Q275. Identify the adverb clause: "Once the examination ends, we will go on holiday."
+A) We will go on holiday
+B) The examination
+C) On holiday
+D) Once the examination ends
+Answer: D) Once the examination ends
+Explanation: The clause indicates when the holiday will begin.
+
+Q276. Identify the adverb clause of place: "You may sit wherever you like."
+A) Wherever you like
+B) You may sit
+C) May sit
+D) You like
+Answer: A) Wherever you like
+Explanation: The clause indicates the place where the person may sit.
+
+Q277. Which sentence contains an adverb clause of place?
+A) I know where she lives.
+B) You may go wherever you wish.
+C) The house where she lives is old.
+D) Where she lives remains unknown.
+Answer: B) You may go wherever you wish.
+Explanation: "Wherever you wish" modifies the verb "go" by indicating place.
+
+Q278. Put the books ___ you found them.
+A) Although
+B) Because
+C) Where
+D) Unless
+Answer: C) Where
+Explanation: "Where" introduces an adverb clause indicating location.
+
+Q279. Identify the adverb clause: "Wherever he travels, he makes new friends."
+A) He makes new friends
+B) New friends
+C) He travels
+D) Wherever he travels
+Answer: D) Wherever he travels
+Explanation: The clause expresses the places in which the main action occurs.
+
+Q280. Which conjunction commonly introduces an adverb clause of place?
+A) Wherever
+B) Although
+C) Because
+D) Unless
+Answer: A) Wherever
+Explanation: "Wherever" introduces a clause referring to any place.
+
+Q281. Identify the adverb clause of reason: "He stayed indoors because it was raining."
+A) He stayed indoors
+B) Because it was raining
+C) It was
+D) Stayed indoors
+Answer: B) Because it was raining
+Explanation: The clause explains why he stayed indoors.
+
+Q282. She did not attend school ___ she was unwell.
+A) Unless
+B) Although
+C) Because
+D) Wherever
+Answer: C) Because
+Explanation: "Because" introduces the reason for her absence.
+
+Q283. Identify the adverb clause: "Since you are tired, you should take some rest."
+A) You should take some rest
+B) Some rest
+C) You are
+D) Since you are tired
+Answer: D) Since you are tired
+Explanation: The clause explains the reason for the recommendation.
+
+Q284. ___ he was hungry, he ate a sandwich.
+A) As
+B) Unless
+C) Wherever
+D) Although
+Answer: A) As
+Explanation: "As" introduces an adverb clause expressing reason.
+
+Q285. Which sentence contains an adverb clause of reason?
+A) She left when the bell rang.
+B) She left because she was tired.
+C) She left although she was comfortable.
+D) She will leave if you ask her.
+Answer: B) She left because she was tired.
+Explanation: The clause explains the reason for leaving.
+
+Q286. Identify the adverb clause: "As the road was blocked, we took another route."
+A) We took another route
+B) Another route
+C) As the road was blocked
+D) The road
+Answer: C) As the road was blocked
+Explanation: The clause explains why another route was taken.
+
+Q287. Which of the following introduces an adverb clause of reason?
+A) Wherever
+B) Until
+C) Unless
+D) Because
+Answer: D) Because
+Explanation: "Because" introduces a clause stating the cause of an action.
+
+Q288. Identify the adverb clause: "Now that the work is complete, we can relax."
+A) Now that the work is complete
+B) We can relax
+C) The work
+D) Can relax
+Answer: A) Now that the work is complete
+Explanation: The clause expresses the circumstances that make relaxation possible.
+
+Q289. Choose the correct sentence.
+A) Because of he was ill, he stayed home.
+B) Because he was ill, he stayed home.
+C) Because he ill, he stayed home.
+D) Because of was ill, he stayed home.
+Answer: B) Because he was ill, he stayed home.
+Explanation: "Because" introduces a clause, while "because of" normally introduces a noun phrase.
+
+Q290. Identify the adverb clause of reason: "Seeing that nobody objected, the chairman approved the proposal."
+A) The chairman approved
+B) The proposal
+C) Seeing that nobody objected
+D) Approved the proposal
+Answer: C) Seeing that nobody objected
+Explanation: The clause provides the reason for approving the proposal.
+
+Q291. Identify the adverb clause of purpose: "She studies hard so that she may pass the examination."
+A) She studies hard
+B) The examination
+C) She may pass
+D) So that she may pass the examination
+Answer: D) So that she may pass the examination
+Explanation: The clause explains the purpose of studying hard.
+
+Q292. He spoke slowly ___ everyone could understand him.
+A) So that
+B) Although
+C) Unless
+D) Whereas
+Answer: A) So that
+Explanation: "So that" introduces a clause expressing purpose.
+
+Q293. Identify the adverb clause: "She saved money in order that she might buy a laptop."
+A) She saved money
+B) In order that she might buy a laptop
+C) A laptop
+D) She might buy
+Answer: B) In order that she might buy a laptop
+Explanation: The clause expresses the purpose of saving money.
+
+Q294. Which sentence contains an adverb clause of purpose?
+A) He rested because he was tired.
+B) He rested when he reached home.
+C) He worked hard so that he could support his family.
+D) He worked although he was ill.
+Answer: C) He worked hard so that he could support his family.
+Explanation: The clause explains the intended purpose of working hard.
+
+Q295. He whispered ___ nobody else would hear him.
+A) Although
+B) Whereas
+C) Unless
+D) So that
+Answer: D) So that
+Explanation: The conjunction introduces the intended purpose of whispering.
+
+Q296. Identify the adverb clause of purpose: "Walk carefully lest you should fall."
+A) Lest you should fall
+B) Walk carefully
+C) You should
+D) Should fall
+Answer: A) Lest you should fall
+Explanation: "Lest" introduces a clause expressing the purpose of preventing an undesirable event.
+
+Q297. She set an alarm ___ she would not oversleep.
+A) Although
+B) So that
+C) Whereas
+D) Unless
+Answer: B) So that
+Explanation: The clause expresses the purpose of setting the alarm.
+
+Q298. Which conjunction commonly introduces an adverb clause of purpose?
+A) Although
+B) Whenever
+C) In order that
+D) Whereas
+Answer: C) In order that
+Explanation: "In order that" introduces a clause expressing an intended objective.
+
+Q299. Identify the adverb clause of purpose: "The teacher repeated the explanation so that everyone could understand."
+A) The teacher repeated
+B) The explanation
+C) Everyone could understand
+D) So that everyone could understand
+Answer: D) So that everyone could understand
+Explanation: The clause states the purpose of repeating the explanation.
+
+Q300. Which sentence correctly uses an adverb clause of purpose?
+A) He exercised regularly so that he could improve his fitness.
+B) He exercised regularly although he could improve his fitness.
+C) He exercised regularly unless he could improve his fitness.
+D) He exercised regularly whereas he could improve his fitness.
+Answer: A) He exercised regularly so that he could improve his fitness.
+Explanation: The clause expresses the intended objective of exercising regularly.
+
