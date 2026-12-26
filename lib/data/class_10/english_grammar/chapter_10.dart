@@ -2474,3 +2474,1545 @@ Contrast Connectors: 40 MCQs
 Conditional Connectors: 40 MCQs
 Time Connectors: 20 MCQs
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 10: Sentence Connectors
+Set 3: Continued (Questions 215–300)
+
+TOPIC 3: CORRELATIVE CONJUNCTIONS
+(Remaining Questions)
+
+Q215. Neither my uncle _____ my aunt attended the wedding.
+A) or
+B) nor
+C) and
+D) but
+Answer: B) nor
+Explanation: "Neither ... nor" connects two negative alternatives.
+
+Q216. She is not only a good student _____ also an excellent athlete.
+A) and
+B) nor
+C) but
+D) or
+Answer: C) but
+Explanation: "Not only ... but also" connects two achievements with emphasis.
+
+Q217. I wonder _____ he will accept the invitation or refuse it.
+A) whether
+B) both
+C) neither
+D) although
+Answer: A) whether
+Explanation: "Whether ... or" introduces alternative possibilities.
+
+Q218. No sooner had the sun risen _____ the birds began to sing.
+A) when
+B) that
+C) but
+D) than
+Answer: D) than
+Explanation: "No sooner ... than" expresses immediate succession.
+
+Q219. Hardly had the examination begun _____ the lights went out.
+A) than
+B) when
+C) that
+D) nor
+Answer: B) when
+Explanation: "Hardly ... when" connects two events occurring in quick succession.
+
+Q220. The boy was so weak _____ he could not stand.
+A) than
+B) when
+C) that
+D) as
+Answer: C) that
+Explanation: "So ... that" introduces the result of a condition.
+
+Q221. It was such a hot day _____ nobody wanted to go outside.
+A) that
+B) than
+C) when
+D) nor
+Answer: A) that
+Explanation: "Such ... that" connects a situation with its result.
+
+Q222. My brother is as strong _____ my father.
+A) than
+B) that
+C) when
+D) as
+Answer: D) as
+Explanation: "As ... as" expresses equality in comparison.
+
+Q223. He would rather play cricket _____ watch a movie.
+A) when
+B) than
+C) that
+D) nor
+Answer: B) than
+Explanation: "Rather ... than" expresses preference.
+
+Q224. Which pair of conjunctions is incorrect?
+A) Both ... and
+B) Either ... or
+C) Neither ... or
+D) Not only ... but also
+Answer: C) Neither ... or
+Explanation: "Neither" must be paired with "nor".
+
+Q225. Choose the correct sentence.
+A) Both the boys and the girls participated.
+B) Both the boys or the girls participated.
+C) Both the boys nor the girls participated.
+D) Both the boys but the girls participated.
+Answer: A) Both the boys and the girls participated.
+Explanation: "Both ... and" includes two groups.
+
+Q226. Choose the correct sentence.
+A) She is either honest nor hardworking.
+B) She is either honest and hardworking.
+C) She is either honest but hardworking.
+D) She is either honest or dishonest.
+Answer: D) She is either honest or dishonest.
+Explanation: "Either ... or" presents two alternatives.
+
+Q227. Choose the correct sentence.
+A) No sooner had I arrived when he left.
+B) No sooner had I arrived than he left.
+C) No sooner had I arrived that he left.
+D) No sooner had I arrived nor he left.
+Answer: B) No sooner had I arrived than he left.
+Explanation: "No sooner" is correctly paired with "than".
+
+Q228. Which sentence contains a correlative conjunction?
+A) He stayed home because he was ill.
+B) She is poor but honest.
+C) Both Ravi and Mohan are present.
+D) I will call you when I arrive.
+Answer: C) Both Ravi and Mohan are present.
+Explanation: "Both ... and" is a correlative conjunction pair.
+
+Q229. Join the sentences: "He is intelligent. He is hardworking."
+A) He is not only intelligent but also hardworking.
+B) He is neither intelligent or hardworking.
+C) He is both intelligent nor hardworking.
+D) He is either intelligent and hardworking.
+Answer: A) He is not only intelligent but also hardworking.
+Explanation: "Not only ... but also" combines two positive qualities.
+
+Q230. Which correlative pair expresses two negative alternatives?
+A) Both ... and
+B) Either ... or
+C) Whether ... or
+D) Neither ... nor
+Answer: D) Neither ... nor
+Explanation: "Neither ... nor" indicates that both alternatives are negative.
+
+
+TOPIC 4: CAUSE AND EFFECT CONNECTORS (60 MCQs)
+
+Q231. He was absent from school _____ he was ill.
+A) although
+B) because
+C) unless
+D) whereas
+Answer: B) because
+Explanation: "Because" introduces the cause of his absence.
+
+Q232. It was raining heavily; _____, the match was cancelled.
+A) however
+B) nevertheless
+C) therefore
+D) otherwise
+Answer: C) therefore
+Explanation: "Therefore" introduces the logical result of heavy rain.
+
+Q233. She was hungry, _____ she prepared some food.
+A) so
+B) but
+C) yet
+D) nor
+Answer: A) so
+Explanation: "So" connects a cause with its effect.
+
+Q234. The school remained closed _____ heavy rainfall.
+A) although
+B) unless
+C) whereas
+D) because of
+Answer: D) because of
+Explanation: "Because of" introduces a reason followed by a noun phrase.
+
+Q235. _____ he was tired, he went to bed early.
+A) Although
+B) Since
+C) Unless
+D) Whereas
+Answer: B) Since
+Explanation: "Since" introduces the reason for going to bed early.
+
+Q236. The road was slippery; _____, several vehicles moved slowly.
+A) however
+B) nevertheless
+C) consequently
+D) otherwise
+Answer: C) consequently
+Explanation: "Consequently" introduces the effect of a situation.
+
+Q237. _____ the weather was bad, we cancelled our picnic.
+A) As
+B) Although
+C) Unless
+D) Whereas
+Answer: A) As
+Explanation: "As" introduces the cause of an action.
+
+Q238. The train was delayed _____ thick fog.
+A) although
+B) because
+C) whereas
+D) due to
+Answer: D) due to
+Explanation: "Due to" introduces the cause followed by a noun phrase.
+
+Q239. He worked sincerely; _____, he received a promotion.
+A) however
+B) hence
+C) nevertheless
+D) otherwise
+Answer: B) hence
+Explanation: "Hence" introduces a logical consequence.
+
+Q240. The crops failed _____ there was insufficient rainfall.
+A) although
+B) unless
+C) because
+D) whereas
+Answer: C) because
+Explanation: "Because" introduces the reason for crop failure.
+
+Q241. She practised regularly; _____, her performance improved.
+A) as a result
+B) however
+C) nevertheless
+D) otherwise
+Answer: A) as a result
+Explanation: "As a result" introduces the effect of regular practice.
+
+Q242. He could not buy the book _____ lack of money.
+A) although
+B) unless
+C) whereas
+D) owing to
+Answer: D) owing to
+Explanation: "Owing to" means "because of" and introduces a cause.
+
+Q243. The electricity went off, _____ the room became dark.
+A) but
+B) so
+C) yet
+D) nor
+Answer: B) so
+Explanation: Darkness was the result of the power failure.
+
+Q244. _____ she had completed her work, she decided to rest.
+A) Unless
+B) Although
+C) Since
+D) Whereas
+Answer: C) Since
+Explanation: "Since" introduces the reason for taking rest.
+
+Q245. The child was crying _____ he had lost his toy.
+A) because
+B) although
+C) unless
+D) whereas
+Answer: A) because
+Explanation: "Because" explains why the child was crying.
+
+Q246. The river overflowed _____ continuous rainfall.
+A) although
+B) unless
+C) whereas
+D) because of
+Answer: D) because of
+Explanation: "Because of" is followed by a noun phrase expressing a cause.
+
+Q247. He missed several classes; _____, he found the examination difficult.
+A) however
+B) consequently
+C) nevertheless
+D) otherwise
+Answer: B) consequently
+Explanation: "Consequently" introduces the result of missing classes.
+
+Q248. The shop was closed; _____, we could not purchase anything.
+A) however
+B) nevertheless
+C) therefore
+D) otherwise
+Answer: C) therefore
+Explanation: "Therefore" introduces the logical effect of the shop being closed.
+
+Q249. _____ the bus was late, I reached school late.
+A) As
+B) Although
+C) Unless
+D) Whereas
+Answer: A) As
+Explanation: "As" introduces the reason for arriving late.
+
+Q250. The flight was cancelled _____ bad weather.
+A) because
+B) although
+C) unless
+D) due to
+Answer: D) due to
+Explanation: "Due to" introduces a cause expressed as a noun phrase.
+
+Q251. She was thirsty, _____ she drank a glass of water.
+A) yet
+B) so
+C) but
+D) nor
+Answer: B) so
+Explanation: Drinking water was the result of being thirsty.
+
+Q252. He saved money regularly; _____, he was able to buy a bicycle.
+A) however
+B) nevertheless
+C) thus
+D) otherwise
+Answer: C) thus
+Explanation: "Thus" introduces a consequence of saving money.
+
+Q253. The plants died _____ they did not receive enough water.
+A) because
+B) although
+C) unless
+D) whereas
+Answer: A) because
+Explanation: "Because" explains the cause of the plants dying.
+
+Q254. The programme was postponed _____ unavoidable circumstances.
+A) although
+B) unless
+C) whereas
+D) owing to
+Answer: D) owing to
+Explanation: "Owing to" introduces the reason for postponement.
+
+Q255. _____ he was suffering from fever, he consulted a doctor.
+A) Although
+B) Since
+C) Unless
+D) Whereas
+Answer: B) Since
+Explanation: "Since" introduces the reason for consulting a doctor.
+
+Q256. The students prepared well; _____, they scored good marks.
+A) however
+B) nevertheless
+C) as a result
+D) otherwise
+Answer: C) as a result
+Explanation: "As a result" connects preparation with its positive effect.
+
+Q257. The ground was wet, _____ we did not play cricket.
+A) so
+B) yet
+C) nor
+D) but
+Answer: A) so
+Explanation: "So" introduces the effect of the wet ground.
+
+Q258. The factory remained closed _____ a shortage of electricity.
+A) although
+B) unless
+C) whereas
+D) because of
+Answer: D) because of
+Explanation: "Because of" introduces the cause of the closure.
+
+Q259. He did not understand the lesson _____ he was not paying attention.
+A) although
+B) because
+C) unless
+D) whereas
+Answer: B) because
+Explanation: "Because" explains the reason for his lack of understanding.
+
+Q260. The demand for umbrellas increased; _____, the shopkeeper ordered more.
+A) however
+B) nevertheless
+C) therefore
+D) otherwise
+Answer: C) therefore
+Explanation: "Therefore" introduces the logical consequence of increased demand.
+
+Q261. Which connector introduces a cause?
+A) Because
+B) Therefore
+C) Consequently
+D) Hence
+Answer: A) Because
+Explanation: "Because" introduces the reason for an action or situation.
+
+Q262. Which connector introduces an effect?
+A) Although
+B) Unless
+C) Because
+D) Consequently
+Answer: D) Consequently
+Explanation: "Consequently" introduces the result of a preceding situation.
+
+Q263. Which connector is followed by a noun phrase?
+A) Although
+B) Because of
+C) Unless
+D) When
+Answer: B) Because of
+Explanation: "Because of" is followed by a noun, pronoun or noun phrase.
+
+Q264. Which word has a meaning similar to "therefore"?
+A) However
+B) Although
+C) Hence
+D) Unless
+Answer: C) Hence
+Explanation: Both "therefore" and "hence" introduce logical consequences.
+
+Q265. Which connector means "as a consequence"?
+A) Consequently
+B) Although
+C) Whereas
+D) Nevertheless
+Answer: A) Consequently
+Explanation: "Consequently" means as a result or consequence.
+
+Q266. Which connector expresses a reason?
+A) Yet
+B) However
+C) Nevertheless
+D) Since
+Answer: D) Since
+Explanation: "Since" can introduce a clause explaining a reason.
+
+Q267. Choose the correct sentence.
+A) He was absent because of he was ill.
+B) He was absent because he was ill.
+C) He was absent because his illness.
+D) He was absent because of was ill.
+Answer: B) He was absent because he was ill.
+Explanation: "Because" is followed by a complete clause.
+
+Q268. Choose the correct sentence.
+A) The match was cancelled because heavy rain.
+B) The match was cancelled although of heavy rain.
+C) The match was cancelled because of heavy rain.
+D) The match was cancelled unless heavy rain.
+Answer: C) The match was cancelled because of heavy rain.
+Explanation: "Because of" is correctly followed by the noun phrase "heavy rain".
+
+Q269. Choose the correct sentence.
+A) It was cold, so we wore sweaters.
+B) Because it was cold, so we wore sweaters.
+C) It was cold, nor we wore sweaters.
+D) It was cold, unless we wore sweaters.
+Answer: A) It was cold, so we wore sweaters.
+Explanation: "So" correctly connects the cause with its effect.
+
+Q270. Choose the correct sentence.
+A) Because he was tired, so he slept.
+B) Because he was tired, but he slept.
+C) Because he was tired, nor he slept.
+D) Because he was tired, he slept.
+Answer: D) Because he was tired, he slept.
+Explanation: In standard English, "because" does not require "so" in the main clause.
+
+Q271. Identify the cause connector: "He failed because he did not study."
+A) Failed
+B) Because
+C) Study
+D) Did
+Answer: B) Because
+Explanation: "Because" introduces the cause of his failure.
+
+Q272. Identify the effect connector: "It was raining; therefore, we stayed indoors."
+A) Raining
+B) Stayed
+C) Therefore
+D) Indoors
+Answer: C) Therefore
+Explanation: "Therefore" introduces the effect of the rain.
+
+Q273. Identify the cause in the sentence: "She was late because she missed the bus."
+A) She missed the bus.
+B) She was late.
+C) She arrived early.
+D) She went to school.
+Answer: A) She missed the bus.
+Explanation: Missing the bus was the reason for being late.
+
+Q274. Identify the effect: "He studied hard, so he passed the examination."
+A) He studied hard.
+B) He attended school.
+C) He prepared notes.
+D) He passed the examination.
+Answer: D) He passed the examination.
+Explanation: Passing the examination was the result of studying hard.
+
+Q275. Join the sentences: "She was ill. She stayed at home."
+A) She stayed at home although she was ill.
+B) She stayed at home because she was ill.
+C) She stayed at home unless she was ill.
+D) She stayed at home whereas she was ill.
+Answer: B) She stayed at home because she was ill.
+Explanation: "Because" connects the action with its reason.
+
+Q276. Join the sentences: "The weather was bad. The flight was cancelled."
+A) The weather was bad, yet the flight was cancelled.
+B) The weather was bad, nor the flight was cancelled.
+C) The weather was bad, so the flight was cancelled.
+D) The weather was bad, unless the flight was cancelled.
+Answer: C) The weather was bad, so the flight was cancelled.
+Explanation: "So" connects bad weather with its consequence.
+
+Q277. Join the sentences: "He had no money. He could not buy food."
+A) Since he had no money, he could not buy food.
+B) Although he had no money, he could not buy food.
+C) Unless he had no money, he could not buy food.
+D) Whereas he had no money, he could not buy food.
+Answer: A) Since he had no money, he could not buy food.
+Explanation: "Since" introduces the reason for not buying food.
+
+Q278. Join the sentences: "The roads were flooded. Traffic was disrupted."
+A) The roads were flooded; however, traffic was disrupted.
+B) The roads were flooded; nevertheless, traffic was disrupted.
+C) The roads were flooded; otherwise, traffic was disrupted.
+D) The roads were flooded; consequently, traffic was disrupted.
+Answer: D) The roads were flooded; consequently, traffic was disrupted.
+Explanation: "Consequently" introduces the effect of flooded roads.
+
+Q279. The farmer was happy _____ he had harvested a good crop.
+A) although
+B) because
+C) unless
+D) whereas
+Answer: B) because
+Explanation: "Because" introduces the reason for his happiness.
+
+Q280. The price was too high; _____, I decided not to buy the shirt.
+A) however
+B) nevertheless
+C) therefore
+D) otherwise
+Answer: C) therefore
+Explanation: "Therefore" introduces the result of the high price.
+
+Q281. _____ the teacher was absent, the class was cancelled.
+A) As
+B) Although
+C) Unless
+D) Whereas
+Answer: A) As
+Explanation: "As" introduces the cause of the cancellation.
+
+Q282. Many trees fell _____ the strong winds.
+A) although
+B) unless
+C) whereas
+D) due to
+Answer: D) due to
+Explanation: "Due to" introduces the cause of the trees falling.
+
+Q283. He exercised regularly; _____, his health improved.
+A) however
+B) as a result
+C) nevertheless
+D) otherwise
+Answer: B) as a result
+Explanation: "As a result" introduces the effect of regular exercise.
+
+Q284. The students were making noise, _____ the teacher asked them to remain silent.
+A) yet
+B) nor
+C) so
+D) but
+Answer: C) so
+Explanation: "So" introduces the teacher's response to the noise.
+
+Q285. The journey was delayed _____ a mechanical problem.
+A) owing to
+B) although
+C) unless
+D) whereas
+Answer: A) owing to
+Explanation: "Owing to" introduces the reason for the delay.
+
+Q286. The village received sufficient rainfall; _____, the crops grew well.
+A) however
+B) nevertheless
+C) otherwise
+D) consequently
+Answer: D) consequently
+Explanation: "Consequently" introduces the positive effect of sufficient rainfall.
+
+Q287. Which sentence expresses a cause-and-effect relationship?
+A) He is poor but honest.
+B) He was tired, so he rested.
+C) She likes tea or coffee.
+D) Ram and Shyam are friends.
+Answer: B) He was tired, so he rested.
+Explanation: Being tired is the cause, and resting is the effect.
+
+Q288. Which sentence uses "because of" correctly?
+A) She stayed home because of she was sick.
+B) She stayed home because of was sick.
+C) She stayed home because of her illness.
+D) She stayed home because of she sick.
+Answer: C) She stayed home because of her illness.
+Explanation: "Because of" must be followed by a noun phrase.
+
+Q289. Which sentence uses "therefore" correctly?
+A) He was unwell; therefore, he took some rest.
+B) Therefore he was unwell because he rested.
+C) He therefore of illness rested.
+D) He was therefore because unwell.
+Answer: A) He was unwell; therefore, he took some rest.
+Explanation: "Therefore" introduces the logical consequence of being unwell.
+
+Q290. What is the main function of cause-and-effect connectors?
+A) To express comparison only
+B) To introduce alternative choices
+C) To express opposition only
+D) To connect reasons with their consequences
+Answer: D) To connect reasons with their consequences
+Explanation: Cause-and-effect connectors explain why something happens and what happens as a result.
+
+
+TOPIC 5: CONTRAST CONNECTORS
+(First 10 MCQs)
+
+Q291. He is poor _____ honest.
+A) so
+B) but
+C) because
+D) for
+Answer: B) but
+Explanation: "But" connects two contrasting qualities.
+
+Q292. _____ she was tired, she completed her work.
+A) Because
+B) Since
+C) Although
+D) Unless
+Answer: C) Although
+Explanation: "Although" introduces a contrast between tiredness and completing the work.
+
+Q293. He studied hard; _____, he could not pass the examination.
+A) however
+B) therefore
+C) consequently
+D) hence
+Answer: A) however
+Explanation: "However" introduces a result that contrasts with expectations.
+
+Q294. She attended school _____ her illness.
+A) because
+B) therefore
+C) consequently
+D) despite
+Answer: D) despite
+Explanation: "Despite" expresses contrast and is followed by a noun phrase.
+
+Q295. My brother likes mathematics, _____ I prefer history.
+A) because
+B) whereas
+C) therefore
+D) unless
+Answer: B) whereas
+Explanation: "Whereas" contrasts two different preferences.
+
+Q296. The task was difficult; _____, he completed it successfully.
+A) therefore
+B) consequently
+C) nevertheless
+D) hence
+Answer: C) nevertheless
+Explanation: "Nevertheless" means despite the difficulty mentioned.
+
+Q297. _____ the heavy rain, the players continued the match.
+A) In spite of
+B) Because
+C) Therefore
+D) Consequently
+Answer: A) In spite of
+Explanation: "In spite of" introduces a contrasting circumstance.
+
+Q298. She was very nervous, _____ she gave an excellent speech.
+A) so
+B) for
+C) nor
+D) yet
+Answer: D) yet
+Explanation: "Yet" expresses an unexpected contrast.
+
+Q299. _____ he is young, he is very responsible.
+A) Because
+B) Even though
+C) Unless
+D) Since
+Answer: B) Even though
+Explanation: "Even though" introduces a strong contrast or concession.
+
+Q300. Which of the following is a contrast connector?
+A) Therefore
+B) Consequently
+C) However
+D) Because
+Answer: C) However
+Explanation: "However" introduces an idea that contrasts with a previous statement.
+
+
+END OF SET 3
+
+Total MCQs Completed: 300/500
+Remaining MCQs: 200
+
+NEXT SET: QUESTIONS 301–400
+
+Contrast Connectors: 40 MCQs
+Conditional Connectors: 40 MCQs
+Time Connectors: 20 MCQs
+
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 10: Sentence Connectors
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 5: CONTRAST CONNECTORS
+(Remaining 40 MCQs)
+
+Q301. The house is old, _____ it is well maintained.
+A) so
+B) because
+C) but
+D) for
+Answer: C) but
+Explanation: "But" introduces a contrast between two facts.
+
+Q302. _____ the cold weather, the children enjoyed the picnic.
+A) Despite
+B) Therefore
+C) Consequently
+D) Although
+Answer: A) Despite
+Explanation: "Despite" introduces a contrasting circumstance followed by a noun phrase.
+
+Q303. The journey was long; _____, we enjoyed every moment.
+A) therefore
+B) consequently
+C) hence
+D) however
+Answer: D) however
+Explanation: "However" introduces an idea that contrasts with the preceding statement.
+
+Q304. _____ the food was expensive, it was not tasty.
+A) Because
+B) Although
+C) Unless
+D) Since
+Answer: B) Although
+Explanation: "Although" introduces a contrast between price and quality.
+
+Q305. The first question was easy, _____ the second was difficult.
+A) because
+B) therefore
+C) whereas
+D) unless
+Answer: C) whereas
+Explanation: "Whereas" contrasts two different facts.
+
+Q306. He continued his journey _____ the bad weather.
+A) in spite of
+B) although
+C) therefore
+D) consequently
+Answer: A) in spite of
+Explanation: "In spite of" introduces a difficulty that did not prevent an action.
+
+Q307. The team lacked experience; _____, it won the competition.
+A) therefore
+B) hence
+C) consequently
+D) nevertheless
+Answer: D) nevertheless
+Explanation: "Nevertheless" introduces an unexpected result.
+
+Q308. The dress was simple _____ elegant.
+A) so
+B) yet
+C) for
+D) because
+Answer: B) yet
+Explanation: "Yet" expresses contrast between two qualities.
+
+Q309. _____ he had very little time, he finished the assignment.
+A) Since
+B) Because
+C) Even though
+D) Unless
+Answer: C) Even though
+Explanation: "Even though" introduces a strong contrast.
+
+Q310. Riya enjoys outdoor games, _____ her sister prefers indoor games.
+A) while
+B) because
+C) therefore
+D) consequently
+Answer: A) while
+Explanation: "While" can contrast two different preferences.
+
+Q311. The road was rough; _____, we reached our destination safely.
+A) therefore
+B) consequently
+C) hence
+D) nonetheless
+Answer: D) nonetheless
+Explanation: "Nonetheless" means despite the situation already mentioned.
+
+Q312. _____ being inexperienced, she handled the situation well.
+A) Although
+B) Despite
+C) Because
+D) Unless
+Answer: B) Despite
+Explanation: "Despite" can be followed by an -ing form.
+
+Q313. He promised to help me, _____ he did not come.
+A) so
+B) for
+C) but
+D) because
+Answer: C) but
+Explanation: "But" contrasts the promise with the actual action.
+
+Q314. _____ the room was small, it was comfortable.
+A) Though
+B) Because
+C) Unless
+D) Since
+Answer: A) Though
+Explanation: "Though" introduces a contrasting fact.
+
+Q315. The product looks attractive; _____, its quality is poor.
+A) therefore
+B) consequently
+C) hence
+D) however
+Answer: D) however
+Explanation: "However" contrasts appearance with quality.
+
+Q316. He attended the ceremony _____ feeling unwell.
+A) although
+B) in spite of
+C) because
+D) whereas
+Answer: B) in spite of
+Explanation: "In spite of" can be followed by an -ing form.
+
+Q317. Some students prefer science, _____ others enjoy literature.
+A) because
+B) unless
+C) whereas
+D) therefore
+Answer: C) whereas
+Explanation: "Whereas" highlights differences between two groups.
+
+Q318. The instructions were complicated, _____ she understood them.
+A) yet
+B) so
+C) for
+D) because
+Answer: A) yet
+Explanation: "Yet" introduces an unexpected contrast.
+
+Q319. The village has limited resources; _____, its people are optimistic.
+A) therefore
+B) consequently
+C) hence
+D) nevertheless
+Answer: D) nevertheless
+Explanation: "Nevertheless" contrasts a difficulty with a positive situation.
+
+Q320. _____ the fact that he was busy, he helped his neighbour.
+A) Because
+B) Despite
+C) Although
+D) Unless
+Answer: B) Despite
+Explanation: "Despite the fact that" introduces a contrasting clause.
+
+Q321. Which connector expresses contrast?
+A) Therefore
+B) Consequently
+C) Nevertheless
+D) Because
+Answer: C) Nevertheless
+Explanation: "Nevertheless" introduces an unexpected or contrasting idea.
+
+Q322. Which expression has a meaning similar to "despite"?
+A) In spite of
+B) Because of
+C) Due to
+D) As a result of
+Answer: A) In spite of
+Explanation: Both expressions introduce contrasting circumstances.
+
+Q323. Which connector can replace "although"?
+A) Therefore
+B) Consequently
+C) Hence
+D) Though
+Answer: D) Though
+Explanation: "Though" and "although" both introduce concessive clauses.
+
+Q324. Which connector is commonly followed by a noun or an -ing form?
+A) Although
+B) Despite
+C) Whereas
+D) Even though
+Answer: B) Despite
+Explanation: "Despite" is followed by a noun, noun phrase or -ing form.
+
+Q325. Identify the contrast connector: "The car is old, but it runs well."
+A) Car
+B) Old
+C) But
+D) Well
+Answer: C) But
+Explanation: "But" connects two contrasting statements.
+
+Q326. Identify the connector: "Although it was late, we continued studying."
+A) Although
+B) Late
+C) Continued
+D) Studying
+Answer: A) Although
+Explanation: "Although" introduces a subordinate clause of concession.
+
+Q327. Which of the following is NOT a contrast connector?
+A) However
+B) Nevertheless
+C) Whereas
+D) Consequently
+Answer: D) Consequently
+Explanation: "Consequently" expresses a result rather than contrast.
+
+Q328. Which pair contains only contrast connectors?
+A) Because, since
+B) However, nevertheless
+C) Therefore, hence
+D) If, unless
+Answer: B) However, nevertheless
+Explanation: Both connectors introduce contrasting ideas.
+
+Q329. Choose the correct sentence.
+A) Despite he was tired, he worked.
+B) Despite of his tiredness, he worked.
+C) Despite his tiredness, he worked.
+D) Despite was tired, he worked.
+Answer: C) Despite his tiredness, he worked.
+Explanation: "Despite" is correctly followed by a noun phrase without "of".
+
+Q330. Choose the correct sentence.
+A) Although she was nervous, she spoke confidently.
+B) Although she was nervous, but she spoke confidently.
+C) Although of her nervousness, she spoke confidently.
+D) Although nervousness of she, she spoke confidently.
+Answer: A) Although she was nervous, she spoke confidently.
+Explanation: "Although" does not require "but" in the main clause.
+
+Q331. Choose the correct sentence.
+A) In spite his illness, he attended school.
+B) In spite of he was ill, he attended school.
+C) In spite of was ill, he attended school.
+D) In spite of his illness, he attended school.
+Answer: D) In spite of his illness, he attended school.
+Explanation: "In spite of" is correctly followed by a noun phrase.
+
+Q332. Join the sentences using a contrast connector: "The bag is cheap. It is durable."
+A) The bag is cheap because it is durable.
+B) The bag is cheap but durable.
+C) The bag is cheap, so it is durable.
+D) The bag is cheap, for it is durable.
+Answer: B) The bag is cheap but durable.
+Explanation: "But" contrasts low price with durability.
+
+Q333. Join the sentences: "She had a headache. She finished the test."
+A) She finished the test because she had a headache.
+B) She finished the test unless she had a headache.
+C) Although she had a headache, she finished the test.
+D) Since she had a headache, she finished the test.
+Answer: C) Although she had a headache, she finished the test.
+Explanation: "Although" shows that the headache did not prevent her from finishing.
+
+Q334. Join the sentences: "Amit prefers tea. Sumit prefers coffee."
+A) Amit prefers tea, whereas Sumit prefers coffee.
+B) Amit prefers tea because Sumit prefers coffee.
+C) Amit prefers tea unless Sumit prefers coffee.
+D) Amit prefers tea, therefore Sumit prefers coffee.
+Answer: A) Amit prefers tea, whereas Sumit prefers coffee.
+Explanation: "Whereas" contrasts two different preferences.
+
+Q335. The weather forecast predicted sunshine; _____, it rained all day.
+A) therefore
+B) consequently
+C) hence
+D) however
+Answer: D) however
+Explanation: "However" introduces a fact that contrasts with the prediction.
+
+Q336. _____ having limited money, the family helped others.
+A) Although
+B) Despite
+C) Unless
+D) Whereas
+Answer: B) Despite
+Explanation: "Despite" introduces a contrasting circumstance using an -ing form.
+
+Q337. The northern region is cold, _____ the southern region is warm.
+A) because
+B) unless
+C) whereas
+D) therefore
+Answer: C) whereas
+Explanation: "Whereas" contrasts the climates of two regions.
+
+Q338. _____ she disagreed with him, she listened politely.
+A) Even though
+B) Because of
+C) Therefore
+D) Consequently
+Answer: A) Even though
+Explanation: "Even though" expresses a strong contrast.
+
+Q339. The task appeared impossible; _____, the students completed it.
+A) therefore
+B) consequently
+C) hence
+D) nonetheless
+Answer: D) nonetheless
+Explanation: "Nonetheless" introduces an achievement despite a difficulty.
+
+Q340. What is the main function of contrast connectors?
+A) To introduce a cause
+B) To connect opposing or contrasting ideas
+C) To express time only
+D) To indicate possession
+Answer: B) To connect opposing or contrasting ideas
+Explanation: Contrast connectors show differences, opposition or unexpected results.
+
+
+TOPIC 6: CONDITIONAL CONNECTORS (40 MCQs)
+
+Q341. _____ you heat ice, it melts.
+A) Although
+B) Unless
+C) If
+D) Whereas
+Answer: C) If
+Explanation: "If" introduces a condition and its general result.
+
+Q342. You cannot enter the library _____ you have an identity card.
+A) unless
+B) although
+C) whereas
+D) because
+Answer: A) unless
+Explanation: "Unless" means "if not" and introduces a necessary condition.
+
+Q343. You may use my computer _____ you handle it carefully.
+A) although
+B) whereas
+C) because of
+D) provided that
+Answer: D) provided that
+Explanation: "Provided that" introduces a specific condition.
+
+Q344. Take a bottle of water _____ you become thirsty.
+A) whereas
+B) in case
+C) although
+D) therefore
+Answer: B) in case
+Explanation: "In case" introduces a possible situation requiring preparation.
+
+Q345. I will lend you the money _____ you promise to repay it.
+A) whereas
+B) although
+C) on condition that
+D) because of
+Answer: C) on condition that
+Explanation: "On condition that" introduces a requirement.
+
+Q346. You can stay here _____ you follow the rules.
+A) as long as
+B) although
+C) whereas
+D) despite
+Answer: A) as long as
+Explanation: "As long as" introduces a condition that must be fulfilled.
+
+Q347. _____ it rains tomorrow, we will cancel the picnic.
+A) Although
+B) Whereas
+C) Despite
+D) If
+Answer: D) If
+Explanation: "If" introduces a possible future condition.
+
+Q348. You will not improve _____ you practise regularly.
+A) although
+B) unless
+C) whereas
+D) because
+Answer: B) unless
+Explanation: Regular practice is a necessary condition for improvement.
+
+Q349. I will attend the programme _____ it rains.
+A) because of
+B) whereas
+C) even if
+D) therefore
+Answer: C) even if
+Explanation: "Even if" introduces a condition that will not change the decision.
+
+Q350. Keep a torch with you _____ the electricity goes off.
+A) in case
+B) whereas
+C) although
+D) therefore
+Answer: A) in case
+Explanation: "In case" expresses preparation for a possible event.
+
+Q351. You may participate _____ you complete the registration.
+A) despite
+B) whereas
+C) because of
+D) provided that
+Answer: D) provided that
+Explanation: Completing registration is a condition for participation.
+
+Q352. _____ you do not water the plants, they may die.
+A) Although
+B) If
+C) Whereas
+D) Despite
+Answer: B) If
+Explanation: "If" introduces the condition responsible for a possible result.
+
+Q353. We cannot finish the project _____ everyone cooperates.
+A) although
+B) whereas
+C) unless
+D) because
+Answer: C) unless
+Explanation: "Unless" introduces cooperation as a necessary condition.
+
+Q354. You can borrow these books _____ you return them on time.
+A) as long as
+B) although
+C) despite
+D) whereas
+Answer: A) as long as
+Explanation: Returning the books on time is a condition for borrowing them.
+
+Q355. _____ I had enough money, I would buy a new bicycle.
+A) Although
+B) Whereas
+C) Despite
+D) If
+Answer: D) If
+Explanation: "If" introduces an imaginary or hypothetical condition.
+
+Q356. She will not change her decision _____ you request her again.
+A) because of
+B) even if
+C) whereas
+D) therefore
+Answer: B) even if
+Explanation: "Even if" indicates that the condition will not affect the decision.
+
+Q357. Keep a copy of the document _____ you lose the original.
+A) although
+B) whereas
+C) in case
+D) consequently
+Answer: C) in case
+Explanation: "In case" introduces a possible future problem.
+
+Q358. _____ you mix red and blue paint, you generally get purple.
+A) If
+B) Unless
+C) Whereas
+D) Despite
+Answer: A) If
+Explanation: "If" introduces a condition with a general result.
+
+Q359. You will not receive the certificate _____ you attend all the required classes.
+A) although
+B) whereas
+C) because
+D) unless
+Answer: D) unless
+Explanation: Attending the required classes is a necessary condition.
+
+Q360. The teacher will allow you to leave early _____ you finish your work.
+A) despite
+B) provided that
+C) whereas
+D) because of
+Answer: B) provided that
+Explanation: "Provided that" introduces a condition for permission.
+
+Q361. Which connector introduces a condition?
+A) Therefore
+B) However
+C) If
+D) Consequently
+Answer: C) If
+Explanation: "If" introduces a condition on which another situation depends.
+
+Q362. Which connector means "if not"?
+A) Unless
+B) Although
+C) Whereas
+D) Since
+Answer: A) Unless
+Explanation: "Unless" introduces a negative condition.
+
+Q363. Which connector expresses preparation for a possible event?
+A) Therefore
+B) However
+C) Nevertheless
+D) In case
+Answer: D) In case
+Explanation: "In case" introduces a situation for which preparation is made.
+
+Q364. Which expression introduces a specific requirement?
+A) As a result
+B) Provided that
+C) In spite of
+D) Even though
+Answer: B) Provided that
+Explanation: "Provided that" means on the condition that something happens.
+
+Q365. Identify the conditional connector: "If you work sincerely, you will succeed."
+A) Work
+B) Sincerely
+C) If
+D) Succeed
+Answer: C) If
+Explanation: "If" introduces the condition for success.
+
+Q366. Identify the conditional clause: "Unless you hurry, you will miss the train."
+A) Unless you hurry
+B) You will miss the train
+C) The train
+D) Will miss
+Answer: A) Unless you hurry
+Explanation: The clause beginning with "unless" expresses a negative condition.
+
+Q367. Which of the following is NOT a conditional connector?
+A) If
+B) Unless
+C) Provided that
+D) However
+Answer: D) However
+Explanation: "However" expresses contrast, not a condition.
+
+Q368. Which pair contains only conditional connectors?
+A) Although, whereas
+B) If, unless
+C) Therefore, hence
+D) Before, after
+Answer: B) If, unless
+Explanation: Both "if" and "unless" introduce conditions.
+
+Q369. Choose the correct first conditional sentence.
+A) If you will study, you will pass.
+B) If you studied, you will passes.
+C) If you study, you will pass.
+D) If you studies, you will pass.
+Answer: C) If you study, you will pass.
+Explanation: The first conditional commonly uses the simple present in the if-clause and "will" in the main clause.
+
+Q370. Choose the sentence equivalent to "If you do not hurry, you will be late."
+A) Unless you hurry, you will be late.
+B) Unless you do not hurry, you will be late.
+C) Although you hurry, you will be late.
+D) Because you hurry, you will be late.
+Answer: A) Unless you hurry, you will be late.
+Explanation: "Unless you hurry" means "if you do not hurry".
+
+Q371. Choose the correct sentence.
+A) You may go provided that of you return early.
+B) You may go provided you will returning early.
+C) You may go provided that you returns early.
+D) You may go provided that you return early.
+Answer: D) You may go provided that you return early.
+Explanation: "Provided that" introduces a complete conditional clause.
+
+Q372. Choose the correct sentence.
+A) Take an umbrella in case of it rains.
+B) Take an umbrella in case it rains.
+C) Take an umbrella in case it raining.
+D) Take an umbrella in case of it raining will.
+Answer: B) Take an umbrella in case it rains.
+Explanation: "In case" can be followed by a clause containing a subject and verb.
+
+Q373. Rewrite using "unless": "If you do not exercise, you may become unfit."
+A) Unless you do not exercise, you may become unfit.
+B) Unless you exercise, you will remain fit.
+C) Unless you exercise, you may become unfit.
+D) Unless you become unfit, you may exercise.
+Answer: C) Unless you exercise, you may become unfit.
+Explanation: "Unless you exercise" means "if you do not exercise".
+
+Q374. Join the sentences: "Work hard. You will achieve your goal."
+A) If you work hard, you will achieve your goal.
+B) Unless you work hard, you will achieve your goal.
+C) Although you work hard, you will achieve your goal.
+D) Whereas you work hard, you will achieve your goal.
+Answer: A) If you work hard, you will achieve your goal.
+Explanation: "If" introduces hard work as a condition for achieving the goal.
+
+Q375. Join the sentences: "Obey the rules. Otherwise, you cannot participate."
+A) Although you obey the rules, you cannot participate.
+B) Because you obey the rules, you cannot participate.
+C) Whereas you obey the rules, you cannot participate.
+D) Unless you obey the rules, you cannot participate.
+Answer: D) Unless you obey the rules, you cannot participate.
+Explanation: "Unless" introduces a necessary condition for participation.
+
+Q376. _____ I were you, I would apologise.
+A) Although
+B) If
+C) Whereas
+D) Despite
+Answer: B) If
+Explanation: "If" introduces an imaginary situation.
+
+Q377. You may join the excursion _____ your parents give permission.
+A) although
+B) whereas
+C) provided that
+D) despite
+Answer: C) provided that
+Explanation: Parental permission is a condition for joining the excursion.
+
+Q378. I will continue practising _____ I do not win the competition.
+A) even if
+B) because of
+C) therefore
+D) whereas
+Answer: A) even if
+Explanation: "Even if" indicates that failure will not change the decision.
+
+Q379. Which sentence expresses a conditional relationship?
+A) He was tired, so he rested.
+B) She is young but responsible.
+C) He bought a pen and a book.
+D) If you save money, you can buy a bicycle.
+Answer: D) If you save money, you can buy a bicycle.
+Explanation: Saving money is presented as a condition for buying a bicycle.
+
+Q380. What is the main function of conditional connectors?
+A) To express contrast only
+B) To connect a condition with its possible result
+C) To indicate possession
+D) To join similar nouns only
+Answer: B) To connect a condition with its possible result
+Explanation: Conditional connectors show that an action or situation depends on a condition.
+
+
+TOPIC 7: TIME CONNECTORS
+(First 20 MCQs)
+
+Q381. The children ran outside _____ the bell rang.
+A) unless
+B) whereas
+C) when
+D) although
+Answer: C) when
+Explanation: "When" indicates the time at which an action happened.
+
+Q382. Brush your teeth _____ you go to bed.
+A) before
+B) although
+C) whereas
+D) unless
+Answer: A) before
+Explanation: "Before" indicates that one action should happen earlier than another.
+
+Q383. We visited the museum _____ we had finished our lunch.
+A) although
+B) unless
+C) whereas
+D) after
+Answer: D) after
+Explanation: "After" indicates that one action happened later than another.
+
+Q384. She was reading a newspaper _____ her husband was watching television.
+A) unless
+B) while
+C) because of
+D) although
+Answer: B) while
+Explanation: "While" connects two actions happening at the same time.
+
+Q385. Stay here _____ the doctor arrives.
+A) although
+B) whereas
+C) until
+D) because of
+Answer: C) until
+Explanation: "Until" indicates the point in time at which waiting ends.
+
+Q386. He has been working in this office _____ he completed his graduation.
+A) since
+B) unless
+C) whereas
+D) although
+Answer: A) since
+Explanation: "Since" introduces the starting point of a continuing action.
+
+Q387. I will send you a message _____ I receive the information.
+A) although
+B) whereas
+C) unless
+D) as soon as
+Answer: D) as soon as
+Explanation: "As soon as" indicates an immediate sequence of actions.
+
+Q388. _____ I visit my grandparents, they tell me interesting stories.
+A) Unless
+B) Whenever
+C) Whereas
+D) Despite
+Answer: B) Whenever
+Explanation: "Whenever" means every time that something happens.
+
+Q389. _____ the teacher arrived, the students had completed their work.
+A) Although
+B) Unless
+C) By the time
+D) Whereas
+Answer: C) By the time
+Explanation: "By the time" indicates that one action was completed before another event.
+
+Q390. The lights went out _____ we were having dinner.
+A) while
+B) unless
+C) whereas
+D) because of
+Answer: A) while
+Explanation: "While" introduces an action that was in progress when another event occurred.
+
+Q391. Read the instructions carefully _____ you answer the questions.
+A) although
+B) whereas
+C) because of
+D) before
+Answer: D) before
+Explanation: "Before" indicates the required order of actions.
+
+Q392. The players shook hands _____ the match ended.
+A) unless
+B) after
+C) whereas
+D) although
+Answer: B) after
+Explanation: "After" introduces an event that occurred earlier than the main action.
+
+Q393. Do not open the door _____ the teacher gives permission.
+A) although
+B) whereas
+C) until
+D) because of
+Answer: C) until
+Explanation: "Until" indicates the time before which the door should not be opened.
+
+Q394. She has known me _____ we were in primary school.
+A) since
+B) unless
+C) although
+D) whereas
+Answer: A) since
+Explanation: "Since" introduces the starting point of a continuing relationship.
+
+Q395. The audience became silent _____ the speaker entered the hall.
+A) unless
+B) although
+C) whereas
+D) as soon as
+Answer: D) as soon as
+Explanation: "As soon as" indicates that the audience became silent immediately.
+
+Q396. Which connector expresses simultaneous actions?
+A) Because
+B) While
+C) Unless
+D) Therefore
+Answer: B) While
+Explanation: "While" connects actions that occur at the same time.
+
+Q397. Which connector indicates the starting point of a continuing action?
+A) Although
+B) Whereas
+C) Since
+D) Unless
+Answer: C) Since
+Explanation: "Since" identifies when a continuing action or situation began.
+
+Q398. Which connector means "immediately after"?
+A) As soon as
+B) In spite of
+C) Provided that
+D) Because of
+Answer: A) As soon as
+Explanation: "As soon as" indicates that one event happens immediately after another.
+
+Q399. Which connector means "every time that"?
+A) Unless
+B) Although
+C) Whereas
+D) Whenever
+Answer: D) Whenever
+Explanation: "Whenever" introduces an event that happens repeatedly.
+
+Q400. Which of the following is a time connector?
+A) Therefore
+B) Before
+C) Nevertheless
+D) Consequently
+Answer: B) Before
+Explanation: "Before" establishes the chronological order of two actions.
+
+
+END OF SET 4
+
+Total MCQs in This Set: 100
+Total MCQs Completed: 400/500
+Remaining MCQs: 100
+
+NEXT SET: QUESTIONS 401–500
+
+Time Connectors: 20 MCQs
+Sentence Joining: 40 MCQs
+Mixed Connectors: 40 MCQs
+
