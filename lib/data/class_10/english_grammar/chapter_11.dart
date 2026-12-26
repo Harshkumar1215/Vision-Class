@@ -2988,33 +2988,863 @@ D) And
 Answer: C) Unless
 Explanation: "Unless" means "if not" and introduces a negative condition.
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 11: Parts of Speech
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
 
-END OF SET 4
+TOPIC 7: CONJUNCTIONS (REMAINING 30 MCQs)
 
-QUESTION BANK PROGRESS
+SUBORDINATING CONJUNCTIONS
 
-Nouns: 70/70
-Pronouns: 60/60
-Adjectives: 70/70
-Verbs: 70/70
-Adverbs: 60/60
-Prepositions: 50/50
-Conjunctions: 20/50
-Interjections: 0/30
-Mixed Identification: 0/40
+Q401. Wait here _____ I return.
+A) But
+B) Until
+C) Or
+D) Nor
+Answer: B) Until
+Explanation: "Until" introduces a time clause indicating how long an action continues.
 
-Total MCQs Completed: 400/500
-Remaining MCQs: 100
-Progress: 80%
+Q402. Wash your hands _____ you eat your food.
+A) Nor
+B) But
+C) Or
+D) Before
+Answer: D) Before
+Explanation: "Before" indicates that one action should happen earlier than another action.
 
-NEXT SET: QUESTIONS 401–500
+Q403. We went home _____ the meeting ended.
+A) After
+B) But
+C) Nor
+D) Or
+Answer: A) After
+Explanation: "After" introduces a time clause indicating that one action follows another.
 
-Topic 7: Conjunctions – Remaining 30 MCQs
-Topic 8: Interjections – 30 MCQs
-Topic 9: Mixed Identification – 40 MCQs
+Q404. The telephone rang _____ I was sleeping.
+A) But
+B) Or
+C) While
+D) Nor
+Answer: C) While
+Explanation: "While" indicates that two actions happen at the same time.
+
+Q405. Call me _____ you reach home.
+A) But
+B) When
+C) Nor
+D) Yet
+Answer: B) When
+Explanation: "When" introduces a subordinate clause referring to the time of an action.
+
+Q406. He has been happy _____ he got the job.
+A) But
+B) Or
+C) Nor
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces a time clause indicating the starting point of a continuing situation.
+
+Q407. Speak clearly _____ everyone can understand you.
+A) So that
+B) Even though
+C) Unless
+D) Whereas
+Answer: A) So that
+Explanation: "So that" introduces a clause expressing the purpose of an action.
+
+Q408. _____ it was raining heavily, they continued playing.
+A) Unless
+B) So that
+C) Even though
+D) Or
+Answer: C) Even though
+Explanation: "Even though" introduces a contrast between two situations.
+
+Q409. You may borrow my bicycle _____ you return it by evening.
+A) Whereas
+B) Provided that
+C) Although
+D) Nor
+Answer: B) Provided that
+Explanation: "Provided that" introduces a condition that must be fulfilled.
+
+Q410. She started crying _____ she heard the sad news.
+A) Unless
+B) Nor
+C) Whereas
+D) As soon as
+Answer: D) As soon as
+Explanation: "As soon as" indicates that one action happens immediately after another.
+
+Q411. Ravi likes cricket, _____ Mohan prefers football.
+A) Whereas
+B) Unless
+C) So that
+D) Until
+Answer: A) Whereas
+Explanation: "Whereas" is used to express a contrast between two facts or situations.
+
+Q412. Take an umbrella _____ it rains.
+A) Whereas
+B) Although
+C) In case
+D) Until
+Answer: C) In case
+Explanation: "In case" introduces a possible situation for which someone should prepare.
+
+Q413. Identify the subordinating conjunction: "As it was getting late, we went home."
+A) Getting
+B) As
+C) Went
+D) Home
+Answer: B) As
+Explanation: "As" introduces a subordinate clause explaining the reason for going home.
+
+Q414. Which conjunction introduces a clause of purpose?
+A) Although
+B) Whereas
+C) Unless
+D) So that
+Answer: D) So that
+Explanation: "So that" is used to explain the purpose of an action.
+
+Q415. Which sentence contains a subordinating conjunction?
+A) I stayed at home because I was sick.
+B) Ravi and Mohan are friends.
+C) She is poor but honest.
+D) Would you like tea or coffee?
+Answer: A) I stayed at home because I was sick.
+Explanation: "Because" introduces a dependent clause explaining the reason for staying at home.
+
+
+CORRELATIVE CONJUNCTIONS
+
+Q416. Which of the following is a pair of correlative conjunctions?
+A) Because – although
+B) Since – while
+C) Either – or
+D) Before – after
+Answer: C) Either – or
+Explanation: Correlative conjunctions work in pairs to connect grammatically related elements.
+
+Q417. _____ Ravi and Mohan are intelligent.
+A) Either
+B) Both
+C) Neither
+D) Whether
+Answer: B) Both
+Explanation: "Both ... and" connects two people or things and includes them equally.
+
+Q418. You can either stay here _____ go home.
+A) And
+B) Nor
+C) But
+D) Or
+Answer: D) Or
+Explanation: The correlative conjunction "either ... or" presents two alternatives.
+
+Q419. Neither Rohan _____ Sohan attended the meeting.
+A) Nor
+B) Or
+C) And
+D) But
+Answer: A) Nor
+Explanation: "Neither ... nor" connects two negative alternatives.
+
+Q420. She is not only intelligent _____ also hardworking.
+A) And
+B) Or
+C) But
+D) Nor
+Answer: C) But
+Explanation: "Not only ... but also" connects two ideas and emphasises the second one.
+
+Q421. I do not know whether he will come _____ not.
+A) Nor
+B) Or
+C) And
+D) But
+Answer: B) Or
+Explanation: "Whether ... or" introduces alternative possibilities.
+
+Q422. No sooner had the bell rung _____ the students rushed out.
+A) When
+B) Then
+C) That
+D) Than
+Answer: D) Than
+Explanation: The correct correlative structure is "no sooner ... than".
+
+Q423. Hardly had I reached the station _____ the train arrived.
+A) When
+B) Than
+C) That
+D) But
+Answer: A) When
+Explanation: The correct structure is "hardly ... when", indicating that two events happened almost immediately one after another.
+
+Q424. Scarcely had she entered the room _____ the lights went out.
+A) Than
+B) But
+C) When
+D) Or
+Answer: C) When
+Explanation: "Scarcely ... when" indicates that one event happened immediately after another.
+
+Q425. He is _____ honest nor hardworking.
+A) Either
+B) Neither
+C) Both
+D) Whether
+Answer: B) Neither
+Explanation: "Neither ... nor" indicates that both qualities are absent.
+
+Q426. Which sentence correctly uses correlative conjunctions?
+A) Either Ravi nor Mohan will come.
+B) Neither Ravi or Mohan will come.
+C) Both Ravi or Mohan will come.
+D) Either Ravi or Mohan will come.
+Answer: D) Either Ravi or Mohan will come.
+Explanation: "Either" must be paired with "or" when presenting two alternatives.
+
+Q427. Choose the correct sentence.
+A) She is both intelligent and kind.
+B) She is both intelligent or kind.
+C) She is both intelligent nor kind.
+D) She is both intelligent but kind.
+Answer: A) She is both intelligent and kind.
+Explanation: "Both ... and" is the correct correlative conjunction pair.
+
+Q428. Choose the correct sentence.
+A) Neither he or his brother came.
+B) Either he nor his brother came.
+C) Neither he nor his brother came.
+D) Both he nor his brother came.
+Answer: C) Neither he nor his brother came.
+Explanation: "Neither ... nor" is used to exclude both alternatives.
+
+Q429. Identify the conjunction pair: "She is not only a singer but also a dancer."
+A) Is – a
+B) Not only – but also
+C) Singer – dancer
+D) She – also
+Answer: B) Not only – but also
+Explanation: "Not only ... but also" is a pair of correlative conjunctions connecting two related ideas.
+
+Q430. Which sentence contains a correlative conjunction?
+A) He stayed home because he was ill.
+B) She is poor but honest.
+C) I will call you when I arrive.
+D) Both my brother and my sister are doctors.
+Answer: D) Both my brother and my sister are doctors.
+Explanation: "Both ... and" is a correlative conjunction pair connecting two subjects.
+
+
+TOPIC 8: INTERJECTIONS (30 MCQs)
+
+Q431. What is an interjection?
+A) A word expressing a sudden feeling or emotion
+B) A word describing a noun
+C) A word connecting two clauses
+D) A word showing position
+Answer: A) A word expressing a sudden feeling or emotion
+Explanation: An interjection expresses emotions such as joy, sorrow, surprise, approval or pain.
+
+Q432. Which of the following is an interjection?
+A) Beautiful
+B) Slowly
+C) Hurrah!
+D) Because
+Answer: C) Hurrah!
+Explanation: "Hurrah!" is an interjection expressing joy or excitement.
+
+Q433. Identify the interjection: "Alas! He is no more."
+A) He
+B) Alas
+C) Is
+D) More
+Answer: B) Alas
+Explanation: "Alas!" expresses sorrow, grief or disappointment.
+
+Q434. Identify the interjection: "Wow! What a beautiful painting!"
+A) Beautiful
+B) Painting
+C) What
+D) Wow
+Answer: D) Wow
+Explanation: "Wow!" expresses surprise, admiration or excitement.
+
+Q435. Which interjection expresses joy?
+A) Hurrah!
+B) Alas!
+C) Ouch!
+D) Hush!
+Answer: A) Hurrah!
+Explanation: "Hurrah!" is used to express happiness, celebration or excitement.
+
+Q436. Which interjection expresses sorrow?
+A) Bravo!
+B) Wow!
+C) Alas!
+D) Hurrah!
+Answer: C) Alas!
+Explanation: "Alas!" expresses sadness, sorrow or regret.
+
+Q437. Which interjection expresses physical pain?
+A) Hello!
+B) Ouch!
+C) Bravo!
+D) Hurrah!
+Answer: B) Ouch!
+Explanation: "Ouch!" is commonly used as an immediate expression of physical pain.
+
+Q438. Which interjection expresses praise or approval?
+A) Alas!
+B) Ouch!
+C) Hush!
+D) Bravo!
+Answer: D) Bravo!
+Explanation: "Bravo!" expresses praise or appreciation for a good performance or achievement.
+
+Q439. _____! We have won the match.
+A) Hurrah
+B) Alas
+C) Ouch
+D) Hush
+Answer: A) Hurrah
+Explanation: "Hurrah!" expresses happiness and excitement about winning.
+
+Q440. _____! The poor man has lost everything.
+A) Bravo
+B) Hurrah
+C) Alas
+D) Hello
+Answer: C) Alas
+Explanation: "Alas!" expresses sorrow or sympathy for an unfortunate situation.
+
+Q441. _____! You have performed brilliantly.
+A) Alas
+B) Bravo
+C) Ouch
+D) Hush
+Answer: B) Bravo
+Explanation: "Bravo!" is used to praise someone for an excellent performance.
+
+Q442. _____! I have hurt my finger.
+A) Hurrah
+B) Bravo
+C) Hello
+D) Ouch
+Answer: D) Ouch
+Explanation: "Ouch!" expresses sudden physical pain.
+
+Q443. _____! What a wonderful view!
+A) Wow
+B) Alas
+C) Ouch
+D) Hush
+Answer: A) Wow
+Explanation: "Wow!" expresses admiration or pleasant surprise.
+
+Q444. _____! The baby is sleeping. Please be quiet.
+A) Hurrah
+B) Bravo
+C) Hush
+D) Alas
+Answer: C) Hush
+Explanation: "Hush!" is used to request silence.
+
+Q445. _____! How are you today?
+A) Alas
+B) Hello
+C) Ouch
+D) Ugh
+Answer: B) Hello
+Explanation: "Hello!" is an interjection commonly used to greet someone.
+
+Q446. Which interjection is commonly used to express disgust?
+A) Hurrah!
+B) Bravo!
+C) Hello!
+D) Ugh!
+Answer: D) Ugh!
+Explanation: "Ugh!" expresses disgust or strong dislike.
+
+Q447. _____! This food smells terrible.
+A) Ugh
+B) Hurrah
+C) Bravo
+D) Hello
+Answer: A) Ugh
+Explanation: "Ugh!" expresses disgust at an unpleasant smell, taste or experience.
+
+Q448. Which interjection expresses relief?
+A) Alas!
+B) Ouch!
+C) Phew!
+D) Bravo!
+Answer: C) Phew!
+Explanation: "Phew!" is commonly used to express relief after a difficult or worrying situation.
+
+Q449. _____! We finally completed the difficult task.
+A) Alas
+B) Phew
+C) Ouch
+D) Hush
+Answer: B) Phew
+Explanation: "Phew!" expresses relief after completing a difficult task.
+
+Q450. Which interjection is used to attract someone's attention?
+A) Alas!
+B) Ouch!
+C) Phew!
+D) Hey!
+Answer: D) Hey!
+Explanation: "Hey!" is commonly used to attract someone's attention.
+
+Q451. _____! Wait for me.
+A) Hey
+B) Alas
+C) Bravo
+D) Ouch
+Answer: A) Hey
+Explanation: "Hey!" is used to attract the attention of another person.
+
+Q452. Identify the interjection: "Oh! I forgot my homework."
+A) I
+B) Forgot
+C) Oh
+D) Homework
+Answer: C) Oh
+Explanation: "Oh!" can express sudden realisation, surprise or disappointment.
+
+Q453. Identify the interjection: "Ah! Now I understand the problem."
+A) Understand
+B) Ah
+C) Now
+D) Problem
+Answer: B) Ah
+Explanation: "Ah!" expresses sudden understanding or realisation in this sentence.
+
+Q454. Which punctuation mark commonly follows a strong interjection?
+A) Question mark
+B) Semicolon
+C) Colon
+D) Exclamation mark
+Answer: D) Exclamation mark
+Explanation: An exclamation mark is commonly used after an interjection expressing strong emotion.
+
+Q455. Which sentence contains an interjection?
+A) Wow! This garden is beautiful.
+B) She sings beautifully.
+C) The book is on the table.
+D) Ravi and Mohan are friends.
+Answer: A) Wow! This garden is beautiful.
+Explanation: "Wow!" is an interjection expressing admiration.
+
+Q456. What emotion does "Alas!" express in the sentence "Alas! Our team lost the match"?
+A) Joy
+B) Approval
+C) Sorrow
+D) Relief
+Answer: C) Sorrow
+Explanation: "Alas!" expresses sadness or disappointment about losing the match.
+
+Q457. What emotion does "Bravo!" express in the sentence "Bravo! You have done well"?
+A) Fear
+B) Appreciation
+C) Sorrow
+D) Pain
+Answer: B) Appreciation
+Explanation: "Bravo!" expresses approval and appreciation for someone's achievement.
+
+Q458. Which interjection is commonly used to express a minor mistake?
+A) Hurrah!
+B) Bravo!
+C) Hush!
+D) Oops!
+Answer: D) Oops!
+Explanation: "Oops!" is used when someone makes or notices a small mistake.
+
+Q459. _____! I accidentally dropped my pencil.
+A) Oops
+B) Bravo
+C) Hurrah
+D) Hush
+Answer: A) Oops
+Explanation: "Oops!" expresses awareness of an accidental mistake.
+
+Q460. Which sentence uses an interjection expressing relief?
+A) Alas! He lost his wallet.
+B) Bravo! You played well.
+C) Phew! We reached safely.
+D) Ouch! My leg hurts.
+Answer: C) Phew! We reached safely.
+Explanation: "Phew!" expresses relief after reaching a destination safely.
+
+
+TOPIC 9: MIXED IDENTIFICATION (40 MCQs)
+
+Q461. Identify the part of speech of "honesty" in the sentence: "Honesty is the best policy."
+A) Adjective
+B) Noun
+C) Adverb
+D) Verb
+Answer: B) Noun
+Explanation: "Honesty" is an abstract noun naming the quality of being honest.
+
+Q462. Identify the part of speech of "she" in the sentence: "She is my sister."
+A) Noun
+B) Adjective
+C) Verb
+D) Pronoun
+Answer: D) Pronoun
+Explanation: "She" is a personal pronoun used in place of a noun referring to a female person.
+
+Q463. Identify the part of speech of "beautiful" in the sentence: "It is a beautiful garden."
+A) Adjective
+B) Adverb
+C) Noun
+D) Verb
+Answer: A) Adjective
+Explanation: "Beautiful" describes the noun "garden".
+
+Q464. Identify the part of speech of "runs" in the sentence: "The boy runs every morning."
+A) Noun
+B) Pronoun
+C) Verb
+D) Adjective
+Answer: C) Verb
+Explanation: "Runs" expresses an action performed by the boy.
+
+Q465. Identify the part of speech of "slowly" in the sentence: "The turtle moves slowly."
+A) Adjective
+B) Adverb
+C) Noun
+D) Pronoun
+Answer: B) Adverb
+Explanation: "Slowly" modifies the verb "moves" and describes the manner of movement.
+
+Q466. Identify the part of speech of "under" in the sentence: "The cat is under the chair."
+A) Conjunction
+B) Adjective
+C) Pronoun
+D) Preposition
+Answer: D) Preposition
+Explanation: "Under" shows the positional relationship between the cat and the chair.
+
+Q467. Identify the part of speech of "and" in the sentence: "Ravi and Rohan are brothers."
+A) Conjunction
+B) Preposition
+C) Adverb
+D) Pronoun
+Answer: A) Conjunction
+Explanation: "And" connects the two nouns "Ravi" and "Rohan".
+
+Q468. Identify the part of speech of "Hurrah" in the sentence: "Hurrah! We have won."
+A) Noun
+B) Adverb
+C) Interjection
+D) Adjective
+Answer: C) Interjection
+Explanation: "Hurrah!" expresses sudden joy and excitement.
+
+Q469. Identify the part of speech of "Patna" in the sentence: "Patna is the capital of Bihar."
+A) Pronoun
+B) Noun
+C) Adjective
+D) Adverb
+Answer: B) Noun
+Explanation: "Patna" is a proper noun because it names a specific city.
+
+Q470. Identify the part of speech of "they" in the sentence: "They are playing cricket."
+A) Noun
+B) Verb
+C) Adverb
+D) Pronoun
+Answer: D) Pronoun
+Explanation: "They" is a personal pronoun referring to people or things.
+
+Q471. Identify the part of speech of "red" in the sentence: "She bought a red dress."
+A) Adjective
+B) Noun
+C) Verb
+D) Adverb
+Answer: A) Adjective
+Explanation: "Red" describes the colour of the dress.
+
+Q472. Identify the part of speech of "writes" in the sentence: "He writes poems."
+A) Adverb
+B) Noun
+C) Verb
+D) Adjective
+Answer: C) Verb
+Explanation: "Writes" expresses the action performed by the subject.
+
+Q473. Identify the part of speech of "always" in the sentence: "She always speaks the truth."
+A) Adjective
+B) Adverb
+C) Preposition
+D) Noun
+Answer: B) Adverb
+Explanation: "Always" is an adverb of frequency indicating how often she speaks the truth.
+
+Q474. Identify the part of speech of "between" in the sentence: "The shop is between two houses."
+A) Adverb
+B) Conjunction
+C) Adjective
+D) Preposition
+Answer: D) Preposition
+Explanation: "Between" shows the positional relationship between the shop and the houses.
+
+Q475. Identify the part of speech of "because" in the sentence: "He stayed home because he was ill."
+A) Conjunction
+B) Preposition
+C) Pronoun
+D) Adjective
+Answer: A) Conjunction
+Explanation: "Because" connects the main clause with a subordinate clause expressing a reason.
+
+Q476. Identify the part of speech of "Alas" in the sentence: "Alas! The old man is dead."
+A) Adverb
+B) Adjective
+C) Interjection
+D) Noun
+Answer: C) Interjection
+Explanation: "Alas!" expresses sorrow or grief.
+
+Q477. Identify the part of speech of "water" in the sentence: "Water is essential for life."
+A) Verb
+B) Noun
+C) Adjective
+D) Adverb
+Answer: B) Noun
+Explanation: "Water" is a material and uncountable noun in this sentence.
+
+Q478. Identify the part of speech of "himself" in the sentence: "He injured himself."
+A) Adjective
+B) Noun
+C) Adverb
+D) Pronoun
+Answer: D) Pronoun
+Explanation: "Himself" is a reflexive pronoun referring back to the subject "he".
+
+Q479. Identify the part of speech of "five" in the sentence: "I have five pencils."
+A) Adjective
+B) Verb
+C) Adverb
+D) Pronoun
+Answer: A) Adjective
+Explanation: In traditional school grammar, "five" is a numeral adjective indicating the number of pencils.
+
+Q480. Identify the part of speech of "can" in the sentence: "She can dance."
+A) Noun
+B) Adjective
+C) Verb
+D) Pronoun
+Answer: C) Verb
+Explanation: "Can" is a modal auxiliary verb expressing ability.
+
+Q481. Identify the part of speech of "very" in the sentence: "The child is very happy."
+A) Adjective
+B) Adverb
+C) Noun
+D) Verb
+Answer: B) Adverb
+Explanation: "Very" modifies the adjective "happy" and indicates its degree.
+
+Q482. Identify the part of speech of "through" in the sentence: "The train passed through the tunnel."
+A) Conjunction
+B) Adjective
+C) Pronoun
+D) Preposition
+Answer: D) Preposition
+Explanation: "Through" indicates movement within and across an enclosed space.
+
+Q483. Identify the part of speech of "although" in the sentence: "Although he was tired, he continued working."
+A) Conjunction
+B) Preposition
+C) Adverb
+D) Interjection
+Answer: A) Conjunction
+Explanation: "Although" is a subordinating conjunction expressing contrast.
+
+Q484. Identify the part of speech of "Bravo" in the sentence: "Bravo! You have done a great job."
+A) Noun
+B) Adverb
+C) Interjection
+D) Verb
+Answer: C) Interjection
+Explanation: "Bravo!" expresses praise or appreciation.
+
+Q485. Identify the part of speech of "light" in the sentence: "This bag is light."
+A) Noun
+B) Adjective
+C) Verb
+D) Adverb
+Answer: B) Adjective
+Explanation: "Light" describes the weight of the bag.
+
+Q486. Identify the part of speech of "light" in the sentence: "Please light the candle."
+A) Noun
+B) Adjective
+C) Adverb
+D) Verb
+Answer: D) Verb
+Explanation: "Light" expresses the action of making the candle burn.
+
+Q487. Identify the part of speech of "light" in the sentence: "The light is very bright."
+A) Noun
+B) Adjective
+C) Verb
+D) Adverb
+Answer: A) Noun
+Explanation: "Light" names something that makes objects visible.
+
+Q488. Identify the part of speech of "fast" in the sentence: "He drives fast."
+A) Noun
+B) Adjective
+C) Adverb
+D) Pronoun
+Answer: C) Adverb
+Explanation: "Fast" modifies the verb "drives" and describes the manner of driving.
+
+Q489. Identify the part of speech of "fast" in the sentence: "This is a fast train."
+A) Adverb
+B) Adjective
+C) Verb
+D) Pronoun
+Answer: B) Adjective
+Explanation: "Fast" describes the speed of the train and modifies the noun "train".
+
+Q490. Identify the part of speech of "before" in the sentence: "He arrived before noon."
+A) Conjunction
+B) Adverb
+C) Adjective
+D) Preposition
+Answer: D) Preposition
+Explanation: "Before" is a preposition here because it is followed by the noun "noon".
+
+Q491. Identify the part of speech of "before" in the sentence: "Finish your work before you leave."
+A) Conjunction
+B) Preposition
+C) Noun
+D) Adjective
+Answer: A) Conjunction
+Explanation: "Before" introduces the subordinate clause "you leave".
+
+Q492. Identify the part of speech of "before" in the sentence: "I have seen this movie before."
+A) Preposition
+B) Conjunction
+C) Adverb
+D) Adjective
+Answer: C) Adverb
+Explanation: "Before" functions as an adverb of time meaning previously.
+
+Q493. Identify the part of speech of "this" in the sentence: "This is my favourite book."
+A) Adverb
+B) Pronoun
+C) Verb
+D) Preposition
+Answer: B) Pronoun
+Explanation: "This" is a demonstrative pronoun because it stands independently and points to something.
+
+Q494. Identify the part of speech of "this" in the sentence: "This book belongs to me."
+A) Pronoun
+B) Adverb
+C) Conjunction
+D) Adjective
+Answer: D) Adjective
+Explanation: In traditional grammar, "this" is a demonstrative adjective because it modifies the noun "book".
+
+Q495. Identify the part of speech of "well" in the sentence: "She sings well."
+A) Adverb
+B) Noun
+C) Adjective
+D) Pronoun
+Answer: A) Adverb
+Explanation: "Well" modifies the verb "sings" and describes how she sings.
+
+Q496. Identify the part of speech of "well" in the sentence: "The villagers draw water from the well."
+A) Adverb
+B) Verb
+C) Noun
+D) Adjective
+Answer: C) Noun
+Explanation: "Well" names a structure from which water is obtained.
+
+Q497. Identify the part of speech of "round" in the sentence: "The earth is round."
+A) Noun
+B) Adjective
+C) Adverb
+D) Conjunction
+Answer: B) Adjective
+Explanation: "Round" describes the shape of the earth.
+
+Q498. Identify the part of speech of "round" in the sentence: "The children ran round the playground."
+A) Noun
+B) Adjective
+C) Conjunction
+D) Preposition
+Answer: D) Preposition
+Explanation: "Round" shows movement around the playground and is followed by a noun phrase.
+
+Q499. How many traditional parts of speech are there in English grammar?
+A) Eight
+B) Six
+C) Seven
+D) Ten
+Answer: A) Eight
+Explanation: The eight traditional parts of speech are noun, pronoun, adjective, verb, adverb, preposition, conjunction and interjection.
+
+Q500. Which option correctly identifies the parts of speech of "Ravi", "writes" and "neatly" in the sentence: "Ravi writes neatly."
+A) Pronoun, adjective, noun
+B) Noun, adverb, verb
+C) Noun, verb, adverb
+D) Adjective, noun, preposition
+Answer: C) Noun, verb, adverb
+Explanation: "Ravi" is a proper noun, "writes" is a verb, and "neatly" is an adverb describing how Ravi writes.
+
+
+END OF SET 5
+
+CHAPTER 11: PARTS OF SPEECH
+FINAL QUESTION BANK SUMMARY
+
+Nouns:                 70/70
+Pronouns:              60/60
+Adjectives:            70/70
+Verbs:                 70/70
+Adverbs:               60/60
+Prepositions:          50/50
+Conjunctions:          50/50
+Interjections:         30/30
+Mixed Identification:  40/40
+--------------------------------
+Total MCQs:           500/500
+Remaining MCQs:         0
+Completion:           100%
+Status:               COMPLETED
+
+QUESTION BANK FEATURES
+
+- 500 Multiple Choice Questions
+- 2,000 Answer Options
+- 500 Correct Answers
+- 500 Simple English Explanations
+- All 8 Traditional Parts of Speech Covered
+- Topic-wise Classification
+- Continuous Question Numbering
+- Basic to Advanced Practice Questions
+- Bihar Board Class 10 Level
+- Copyable Plain-Text Format
 
 Note: These are original practice MCQs prepared
 according to Bihar Board Class 10 English Grammar
 level, not official previous-year board questions.
 Traditional school grammar classifications are used.
+Modern grammar may classify some traditional
+adjectives separately as determiners.
 
+CHAPTER 11 COMPLETED SUCCESSFULLY.
