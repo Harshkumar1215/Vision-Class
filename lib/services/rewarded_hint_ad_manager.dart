@@ -295,12 +295,7 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
     }
     if (_ad != null || _loading != null || _isShowing) return;
     if (_retryTimer?.isActive ?? false) return;
-    final allowed = await AdMobConsentManager.instance.canRequestAds().timeout(
-      const Duration(seconds: 8),
-      onTimeout: () => false,
-    );
-    if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
-    if (!allowed) {
+    if (!await AdMobConsentManager.instance.canRequestAds()) {
       _state = RewardedHintAdState.failed;
       return;
     }
@@ -318,7 +313,12 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
           ? RewardedHintAdOutcome.unavailable
           : RewardedHintAdOutcome.canceled;
     }
-    if (!await AdMobConsentManager.instance.canRequestAds()) {
+    final allowed = await AdMobConsentManager.instance.canRequestAds().timeout(
+      const Duration(seconds: 8),
+      onTimeout: () => false,
+    );
+    if (!isRequestActive()) return RewardedHintAdOutcome.canceled;
+    if (!allowed) {
       _state = RewardedHintAdState.failed;
       return RewardedHintAdOutcome.unavailable;
     }

@@ -390,6 +390,7 @@ void main() {
     await tester.tap(find.byKey(const ValueKey('fifty-fifty-hint')));
     await tester.pump();
     expect(find.text('Loading Ad...'), findsOneWidget);
+    expect(find.byKey(const ValueKey('hint-ad-cancel')), findsNothing);
 
     await tester.tap(find.text('Next'));
     await tester.pumpAndSettle();
