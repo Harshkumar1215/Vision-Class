@@ -805,3 +805,803 @@ D) I discovered; that my brother
 Answer: C) When I reached home; that my brother was sleeping
 Explanation: The first subordinate clause expresses time, while the second functions as the object of "discovered".  
 
+Q101. What is a noun clause?
+A) A clause that modifies an adjective
+B) A clause that functions like a noun
+C) A clause that always expresses time
+D) A clause that modifies a verb
+Answer: B) A clause that functions like a noun
+Explanation: A noun clause performs a noun-like grammatical function in a sentence.
+
+Q102. Identify the noun clause: "I know that he is honest."
+A) I know
+B) He is
+C) Honest
+D) That he is honest
+Answer: D) That he is honest
+Explanation: The noun clause functions as the object of "know".
+
+Q103. Identify the noun clause: "What she said was true."
+A) What she said
+B) Was true
+C) She said
+D) True
+Answer: A) What she said
+Explanation: The noun clause functions as the subject of the sentence.
+
+Q104. Which sentence contains a noun clause?
+A) He came when I called him.
+B) The boy who won is my friend.
+C) I believe that she is innocent.
+D) She left because she was tired.
+Answer: C) I believe that she is innocent.
+Explanation: "That she is innocent" functions as the object of "believe".
+
+Q105. Identify the noun clause: "She asked where I lived."
+A) She asked
+B) Where I lived
+C) I lived
+D) Where
+Answer: B) Where I lived
+Explanation: The noun clause expresses an indirect question.
+
+Q106. Identify the noun clause: "I wonder why he is absent."
+A) Why he is absent
+B) I wonder
+C) He is
+D) Absent
+Answer: A) Why he is absent
+Explanation: The clause functions as the complement of "wonder".
+
+Q107. Identify the noun clause: "Nobody knows when the train will arrive."
+A) Nobody knows
+B) The train
+C) Will arrive
+D) When the train will arrive
+Answer: D) When the train will arrive
+Explanation: The noun clause functions as the object of "knows".
+
+Q108. Identify the noun clause: "Tell me what you want."
+A) Tell me
+B) You want
+C) What you want
+D) What
+Answer: C) What you want
+Explanation: The noun clause expresses what the speaker wants to know.
+
+Q109. Identify the noun clause: "Whether he will come is uncertain."
+A) Is uncertain
+B) Whether he will come
+C) He will come
+D) Uncertain
+Answer: B) Whether he will come
+Explanation: The noun clause functions as the subject.
+
+Q110. Which word introduces the noun clause in "I hope that you will succeed"?
+A) That
+B) Hope
+C) Will
+D) Succeed
+Answer: A) That
+Explanation: "That" introduces the subordinate noun clause.
+
+Q111. I believe ___ he will pass the examination.
+A) Although
+B) Unless
+C) Because
+D) That
+Answer: D) That
+Explanation: "That" introduces a noun clause expressing the content of a belief.
+
+Q112. She asked me ___ I was ready.
+A) Because
+B) Although
+C) Whether
+D) Unless
+Answer: C) Whether
+Explanation: "Whether" introduces an indirect yes-or-no question.
+
+Q113. Nobody knows ___ the missing keys are.
+A) Where
+B) Although
+C) Because
+D) Unless
+Answer: A) Where
+Explanation: "Where" introduces a noun clause asking about location.
+
+Q114. I cannot understand ___ he refused the offer.
+A) Although
+B) Why
+C) Unless
+D) Despite
+Answer: B) Why
+Explanation: "Why" introduces a noun clause expressing an unknown reason.
+
+Q115. Please explain ___ this machine works.
+A) Because
+B) Unless
+C) Although
+D) How
+Answer: D) How
+Explanation: "How" introduces a noun clause describing a method or process.
+
+Q116. Do you know ___ won the competition?
+A) Whose
+B) Whom
+C) Who
+D) Because
+Answer: C) Who
+Explanation: "Who" functions as the subject of the noun clause.
+
+Q117. I do not know ___ book this is.
+A) Whose
+B) Who
+C) Whom
+D) Where
+Answer: A) Whose
+Explanation: "Whose" introduces an indirect question about possession.
+
+Q118. She told me ___ she had completed her work.
+A) Unless
+B) Although
+C) Despite
+D) That
+Answer: D) That
+Explanation: "That" introduces the content of her statement.
+
+Q119. We are uncertain ___ the shop is open or closed.
+A) Because
+B) Whether
+C) Although
+D) Unless
+Answer: B) Whether
+Explanation: "Whether" introduces alternatives in a noun clause.
+
+Q120. Can you tell me ___ the meeting begins?
+A) Although
+B) Because
+C) When
+D) Unless
+Answer: C) When
+Explanation: "When" introduces an indirect question about time.
+
+Q121. Which sentence contains a noun clause functioning as the subject?
+A) What he said surprised everyone.
+B) I know what he said.
+C) She explained what he said.
+D) They discussed what he said.
+Answer: A) What he said surprised everyone.
+Explanation: "What he said" is the subject of "surprised".
+
+Q122. Identify the subject noun clause: "That she passed the examination made us happy."
+A) Made us happy
+B) The examination
+C) She passed
+D) That she passed the examination
+Answer: D) That she passed the examination
+Explanation: The entire noun clause functions as the subject.
+
+Q123. Identify the function of "what you did" in "What you did was wrong."
+A) Adjective
+B) Subject
+C) Adverb of time
+D) Object of a preposition
+Answer: B) Subject
+Explanation: The noun clause is the subject of the sentence.
+
+Q124. Which sentence contains a noun clause as the subject?
+A) He knows where she lives.
+B) She asked why he left.
+C) Whether we win depends on our preparation.
+D) I believe that he is honest.
+Answer: C) Whether we win depends on our preparation.
+Explanation: "Whether we win" functions as the subject of "depends".
+
+Q125. Identify the noun clause: "Whoever wins the race will receive a medal."
+A) Whoever wins the race
+B) Will receive a medal
+C) The race
+D) A medal
+Answer: A) Whoever wins the race
+Explanation: The noun clause functions as the subject.
+
+Q126. Identify the subject in "What she needs is a little rest."
+A) A little rest
+B) Is
+C) She needs
+D) What she needs
+Answer: D) What she needs
+Explanation: The noun clause acts as the subject of the linking verb "is".
+
+Q127. Which clause functions as the subject in "How he escaped remains a mystery"?
+A) Remains a mystery
+B) How he escaped
+C) He escaped
+D) A mystery
+Answer: B) How he escaped
+Explanation: The noun clause identifies the matter that remains mysterious.
+
+Q128. Identify the noun clause: "Whatever you choose will be acceptable."
+A) Will be acceptable
+B) You choose
+C) Whatever you choose
+D) Acceptable
+Answer: C) Whatever you choose
+Explanation: The clause functions as the subject of the sentence.
+
+Q129. Identify the subject noun clause: "Why she resigned is unknown."
+A) Why she resigned
+B) Is unknown
+C) She resigned
+D) Unknown
+Answer: A) Why she resigned
+Explanation: The noun clause functions as the subject.
+
+Q130. Which sentence uses a noun clause as its subject?
+A) I understand how he feels.
+B) He knows why she cried.
+C) She asked when we would arrive.
+D) Where they went remains unknown.
+Answer: D) Where they went remains unknown.
+Explanation: "Where they went" is the subject of "remains".
+
+Q131. Identify the object noun clause: "She knows that I am busy."
+A) She knows
+B) That I am busy
+C) I am
+D) Busy
+Answer: B) That I am busy
+Explanation: The noun clause functions as the object of "knows".
+
+Q132. Identify the object of "understand" in "I understand what you mean."
+A) I
+B) Understand
+C) What you mean
+D) You
+Answer: C) What you mean
+Explanation: The entire noun clause functions as the object of the verb.
+
+Q133. Which sentence contains a noun clause as the object of a verb?
+A) He admitted that he was wrong.
+B) What she said was surprising.
+C) The problem is that we are late.
+D) Whoever arrives first will win.
+Answer: A) He admitted that he was wrong.
+Explanation: "That he was wrong" functions as the object of "admitted".
+
+Q134. Identify the noun clause: "The teacher explained why the answer was incorrect."
+A) The teacher explained
+B) The answer
+C) Was incorrect
+D) Why the answer was incorrect
+Answer: D) Why the answer was incorrect
+Explanation: The noun clause functions as the object of "explained".
+
+Q135. Identify the function of "that she is talented" in "Everyone agrees that she is talented."
+A) Subject
+B) Object of the verb
+C) Adverb of time
+D) Adjective clause
+Answer: B) Object of the verb
+Explanation: The noun clause expresses the content of everyone's agreement.
+
+Q136. Identify the noun clause: "He promised that he would return soon."
+A) That he would return soon
+B) He promised
+C) Would return
+D) Soon
+Answer: A) That he would return soon
+Explanation: The clause expresses the content of his promise.
+
+Q137. Which sentence contains a noun clause as the object?
+A) What he said was correct.
+B) The boy who came is my cousin.
+C) I remember where we met.
+D) He left because he was tired.
+Answer: C) I remember where we met.
+Explanation: "Where we met" functions as the object of "remember".
+
+Q138. Identify the noun clause: "She discovered that the door was unlocked."
+A) She discovered
+B) The door
+C) Was unlocked
+D) That the door was unlocked
+Answer: D) That the door was unlocked
+Explanation: The noun clause functions as the object of "discovered".
+
+Q139. Identify the object noun clause: "He asked whether the library was open."
+A) Whether the library was open
+B) He asked
+C) The library
+D) Was open
+Answer: A) Whether the library was open
+Explanation: The noun clause expresses the indirect question.
+
+Q140. Which clause functions as the object in "They discussed how they could improve the school"?
+A) They discussed
+B) How they could improve the school
+C) Improve the school
+D) The school
+Answer: B) How they could improve the school
+Explanation: The noun clause expresses the subject matter of their discussion.
+
+Q141. Identify the noun clause: "The truth is that he was absent."
+A) The truth
+B) He was
+C) That he was absent
+D) Is
+Answer: C) That he was absent
+Explanation: The noun clause functions as a subject complement.
+
+Q142. Which sentence contains a noun clause as a subject complement?
+A) I know that she is honest.
+B) What she said was correct.
+C) He left because he was tired.
+D) The problem is that we have no money.
+Answer: D) The problem is that we have no money.
+Explanation: The noun clause completes the meaning of the subject "the problem".
+
+Q143. Identify the function of "that everyone should cooperate" in "My suggestion is that everyone should cooperate."
+A) Subject complement
+B) Adverb of reason
+C) Object of a preposition
+D) Adjective clause
+Answer: A) Subject complement
+Explanation: The noun clause identifies the content of the suggestion.
+
+Q144. Identify the noun clause: "The question is whether he will agree."
+A) The question
+B) Whether he will agree
+C) He will
+D) Is
+Answer: B) Whether he will agree
+Explanation: The noun clause functions as a complement after "is".
+
+Q145. Identify the subject complement: "My hope is that you will succeed."
+A) My hope
+B) You will succeed
+C) Is
+D) That you will succeed
+Answer: D) That you will succeed
+Explanation: The noun clause explains what the speaker hopes for.
+
+Q146. Which sentence contains a noun clause after a linking verb?
+A) She knows what I want.
+B) What I want is expensive.
+C) The difficulty is that nobody understands us.
+D) He smiled when I arrived.
+Answer: C) The difficulty is that nobody understands us.
+Explanation: The noun clause follows the linking verb "is" and functions as a complement.
+
+Q147. Identify the noun clause: "This is what I wanted."
+A) What I wanted
+B) This is
+C) I wanted
+D) This
+Answer: A) What I wanted
+Explanation: The noun clause functions as a subject complement.
+
+Q148. Identify the complement in "The mystery is how he disappeared."
+A) The mystery
+B) How he disappeared
+C) He disappeared
+D) Is
+Answer: B) How he disappeared
+Explanation: The noun clause explains the nature of the mystery.
+
+Q149. Identify the noun clause: "The main issue is whether we have enough time."
+A) The main issue
+B) Enough time
+C) We have
+D) Whether we have enough time
+Answer: D) Whether we have enough time
+Explanation: The noun clause functions as the complement of the subject.
+
+Q150. Which sentence contains a noun clause as a subject complement?
+A) She explained why she was late.
+B) I understand what you mean.
+C) His concern is that the work may be delayed.
+D) Whatever you say will be recorded.
+Answer: C) His concern is that the work may be delayed.
+Explanation: The noun clause identifies the content of his concern.
+
+Q151. Identify the noun clause: "We talked about what happened yesterday."
+A) What happened yesterday
+B) We talked
+C) About
+D) Yesterday
+Answer: A) What happened yesterday
+Explanation: The noun clause functions as the object of the preposition "about".
+
+Q152. Identify the object of the preposition in "She is interested in how the system works."
+A) She
+B) Interested
+C) The system
+D) How the system works
+Answer: D) How the system works
+Explanation: The noun clause functions as the complement of the preposition "in".
+
+Q153. Which sentence contains a noun clause after a preposition?
+A) He knows that she is honest.
+B) It depends on whether you agree.
+C) What she said was true.
+D) The truth is that he failed.
+Answer: B) It depends on whether you agree.
+Explanation: "Whether you agree" follows the preposition "on".
+
+Q154. Identify the noun clause: "She was surprised at what he said."
+A) She was surprised
+B) At
+C) What he said
+D) He said
+Answer: C) What he said
+Explanation: The noun clause functions as the object of the preposition "at".
+
+Q155. Identify the noun clause: "I am satisfied with what you have done."
+A) What you have done
+B) I am satisfied
+C) With
+D) You have
+Answer: A) What you have done
+Explanation: The noun clause follows the preposition "with".
+
+Q156. Choose the correct sentence.
+A) I know where does he live.
+B) I know where he does lives.
+C) I know where is he live.
+D) I know where he lives.
+Answer: D) I know where he lives.
+Explanation: An indirect question normally uses statement word order.
+
+Q157. Choose the correct noun clause.
+A) Why did she leave
+B) Why she left
+C) Why does she left
+D) Why left she
+Answer: B) Why she left
+Explanation: An indirect question uses subject-verb order rather than question inversion.
+
+Q158. She asked me ___.
+A) Where was I going
+B) Where did I going
+C) Where I was going
+D) Where I going was
+Answer: C) Where I was going
+Explanation: The noun clause uses the statement word order "I was going".
+
+Q159. Choose the correct sentence.
+A) Do you know what he wants?
+B) Do you know what does he want?
+C) Do you know what he want does?
+D) Do you know what wants he?
+Answer: A) Do you know what he wants?
+Explanation: The embedded question uses normal statement word order.
+
+Q160. He asked ___.
+A) When would the train arrive
+B) When did the train arrives
+C) When the train arrive would
+D) When the train would arrive
+Answer: D) When the train would arrive
+Explanation: The subject precedes the auxiliary in an indirect question.
+
+Q161. Choose the correct noun clause to complete "I wonder ___".
+A) Where has she gone
+B) Where she has gone
+C) Where she gone has
+D) Where did she gone
+Answer: B) Where she has gone
+Explanation: The noun clause follows statement word order.
+
+Q162. Can you tell me ___?
+A) How much does this book cost
+B) How much this book cost does
+C) How much this book costs
+D) How much costs this book
+Answer: C) How much this book costs
+Explanation: The embedded question does not use auxiliary inversion.
+
+Q163. Choose the correct sentence.
+A) She asked whether I was tired.
+B) She asked whether was I tired.
+C) She asked whether I tired was.
+D) She asked whether did I tired.
+Answer: A) She asked whether I was tired.
+Explanation: "Whether I was tired" is a correctly formed indirect question.
+
+Q164. I do not know ___.
+A) What does she need
+B) What she need does
+C) What is she need
+D) What she needs
+Answer: D) What she needs
+Explanation: A noun clause expressing an indirect question uses statement word order.
+
+Q165. Tell me ___.
+A) Why are you crying
+B) Why you are crying
+C) Why do you crying
+D) Why you crying are
+Answer: B) Why you are crying
+Explanation: The subject "you" precedes the auxiliary "are".
+
+Q166. Which sentence contains a noun clause introduced by "that"?
+A) The book that I bought is useful.
+B) The boy that won is my friend.
+C) She said that she was tired.
+D) The house that we visited is old.
+Answer: C) She said that she was tired.
+Explanation: "That she was tired" functions as the object of "said".
+
+Q167. Which sentence contains a noun clause introduced by "when"?
+A) I know when the examination begins.
+B) I will call you when I arrive.
+C) When it rains, we stay indoors.
+D) She smiled when she saw me.
+Answer: A) I know when the examination begins.
+Explanation: The clause functions as the object of "know", not as an adverb of time.
+
+Q168. Which sentence contains a noun clause introduced by "where"?
+A) Sit where you like.
+B) The village where he lives is beautiful.
+C) Go where your teacher tells you.
+D) I wonder where he lives.
+Answer: D) I wonder where he lives.
+Explanation: The clause functions as the complement of "wonder".
+
+Q169. Which sentence contains a noun clause introduced by "who"?
+A) The boy who won is my brother.
+B) I know who won the race.
+C) The teacher who teaches English is kind.
+D) The man who called is my uncle.
+Answer: B) I know who won the race.
+Explanation: "Who won the race" functions as the object of "know".
+
+Q170. Which sentence contains a noun clause introduced by "if"?
+A) If it rains, we will stay home.
+B) If you study, you will pass.
+C) She asked if I needed help.
+D) If he comes, tell me.
+Answer: C) She asked if I needed help.
+Explanation: "If I needed help" expresses an indirect yes-or-no question.
+
+Q171. Which sentence contains a noun clause introduced by "why"?
+A) I understand why she was upset.
+B) The reason why she was upset is unknown.
+C) She left because she was upset.
+D) Although she was upset, she smiled.
+Answer: A) I understand why she was upset.
+Explanation: "Why she was upset" functions as the object of "understand".
+
+Q172. Identify the noun clause in "I am certain that he will return."
+A) I am
+B) Certain
+C) He will
+D) That he will return
+Answer: D) That he will return
+Explanation: The noun clause completes the meaning of the adjective "certain".
+
+Q173. Identify the noun clause in "The news that she had won delighted everyone."
+A) The news
+B) That she had won
+C) Delighted everyone
+D) She had
+Answer: B) That she had won
+Explanation: The noun clause expresses the content of the news.
+
+Q174. Identify the noun clause in "The fact that he was absent worried us."
+A) The fact
+B) Worried us
+C) That he was absent
+D) He was
+Answer: C) That he was absent
+Explanation: The noun clause explains the content of the fact.
+
+Q175. Which sentence contains a noun clause explaining the content of a belief?
+A) The belief that hard work brings success motivates him.
+B) The book that he bought motivates him.
+C) He works hard because he wants success.
+D) He works whenever he has time.
+Answer: A) The belief that hard work brings success motivates him.
+Explanation: The clause explains the content of the belief.
+
+Q176. Which sentence contains two noun clauses?
+A) She left because she was tired.
+B) The boy who came is my cousin.
+C) He arrived when the bell rang.
+D) I know what you want and why you want it.
+Answer: D) I know what you want and why you want it.
+Explanation: Both subordinate clauses function as objects of "know".
+
+Q177. In which sentence can the noun clause be replaced by "something" without changing its basic grammatical structure?
+A) He arrived when the bell rang.
+B) She knows what happened.
+C) The boy who came is tall.
+D) He stayed because it rained.
+Answer: B) She knows what happened.
+Explanation: "She knows something" demonstrates the noun-like function of the clause.
+
+Q178. Which of the following is NOT a noun clause?
+A) What he said
+B) Whether she agrees
+C) Because he was tired
+D) That she is honest
+Answer: C) Because he was tired
+Explanation: This is an adverb clause expressing reason.
+
+Q179. What grammatical functions can noun clauses perform?
+A) Subject, object and complement
+B) Only adverb of time
+C) Only adjective modifier
+D) Only coordinating conjunction
+Answer: A) Subject, object and complement
+Explanation: Noun clauses can perform several functions normally associated with nouns.
+
+Q180. Which statement about noun clauses is correct?
+A) They always modify nouns.
+B) They always express conditions.
+C) They never contain a verb.
+D) They can express statements, indirect questions or noun-like meanings.
+Answer: D) They can express statements, indirect questions or noun-like meanings.
+Explanation: Noun clauses have different structures but perform noun-like grammatical functions.
+
+Q181. What is an adjective clause?
+A) A clause that always expresses time
+B) A clause that functions as the subject
+C) A clause that modifies a noun or pronoun
+D) A clause that always expresses reason
+Answer: C) A clause that modifies a noun or pronoun
+Explanation: An adjective clause provides information about a noun or pronoun.
+
+Q182. An adjective clause is commonly known as a ___.
+A) Relative clause
+B) Main clause
+C) Conditional clause
+D) Noun clause
+Answer: A) Relative clause
+Explanation: Adjective clauses are commonly introduced by relative pronouns or relative adverbs.
+
+Q183. Identify the adjective clause: "The boy who won the prize is my brother."
+A) The boy
+B) Is my brother
+C) The prize
+D) Who won the prize
+Answer: D) Who won the prize
+Explanation: The clause modifies the noun "boy".
+
+Q184. Identify the adjective clause: "The book that you gave me is interesting."
+A) The book
+B) That you gave me
+C) Is interesting
+D) You gave
+Answer: B) That you gave me
+Explanation: The clause describes or identifies the book.
+
+Q185. Identify the adjective clause: "The girl who lives next door is my friend."
+A) Who lives next door
+B) The girl
+C) Is my friend
+D) Next door
+Answer: A) Who lives next door
+Explanation: The adjective clause modifies the noun "girl".
+
+Q186. Identify the adjective clause: "The house which stands on the hill is very old."
+A) The house
+B) Is very old
+C) Which stands on the hill
+D) On the hill
+Answer: C) Which stands on the hill
+Explanation: The clause provides information about the house.
+
+Q187. Which sentence contains an adjective clause?
+A) I know that he is honest.
+B) She left because she was tired.
+C) When he arrived, we welcomed him.
+D) The man who helped me is a doctor.
+Answer: D) The man who helped me is a doctor.
+Explanation: "Who helped me" modifies the noun "man".
+
+Q188. Identify the adjective clause: "The student whom the teacher praised received a medal."
+A) The student
+B) Whom the teacher praised
+C) Received a medal
+D) The teacher
+Answer: B) Whom the teacher praised
+Explanation: The adjective clause identifies the student.
+
+Q189. Identify the adjective clause: "The woman whose purse was lost reported the incident."
+A) Whose purse was lost
+B) The woman
+C) Reported the incident
+D) Her purse
+Answer: A) Whose purse was lost
+Explanation: The adjective clause modifies "woman" and expresses possession.
+
+Q190. Identify the adjective clause: "The school where I studied is famous."
+A) The school
+B) Is famous
+C) Where I studied
+D) I studied
+Answer: C) Where I studied
+Explanation: The clause modifies the noun "school".
+
+Q191. The man ___ helped me is my neighbour.
+A) Which
+B) Whose
+C) Whom
+D) Who
+Answer: D) Who
+Explanation: "Who" refers to a person and functions as the subject of the adjective clause.
+
+Q192. The bicycle ___ was stolen has been recovered.
+A) Which
+B) Whom
+C) Whose
+D) Where
+Answer: A) Which
+Explanation: "Which" introduces an adjective clause referring to a thing.
+
+Q193. The girl ___ father is a doctor studies in my class.
+A) Who
+B) Whose
+C) Whom
+D) Which
+Answer: B) Whose
+Explanation: "Whose" expresses possession in the adjective clause.
+
+Q194. The person to ___ I spoke was very helpful.
+A) Which
+B) Whose
+C) Whom
+D) Where
+Answer: C) Whom
+Explanation: "Whom" refers to a person and functions as the object of the preposition "to".
+
+Q195. This is the village ___ my grandfather was born.
+A) Who
+B) Whom
+C) Whose
+D) Where
+Answer: D) Where
+Explanation: "Where" introduces an adjective clause modifying a place.
+
+Q196. I remember the day ___ we first met.
+A) When
+B) Whom
+C) Whose
+D) Who
+Answer: A) When
+Explanation: "When" introduces an adjective clause modifying a noun referring to time.
+
+Q197. Tell me the reason ___ you were absent.
+A) Whom
+B) Which
+C) Why
+D) Whose
+Answer: C) Why
+Explanation: "Why" introduces an adjective clause modifying the noun "reason".
+
+Q198. The teacher ___ teaches us English is very kind.
+A) Whom
+B) Who
+C) Whose
+D) Where
+Answer: B) Who
+Explanation: "Who" functions as the subject of the adjective clause and refers to the teacher.
+
+Q199. The laptop ___ I purchased yesterday is expensive.
+A) Who
+B) Whom
+C) Whose
+D) That
+Answer: D) That
+Explanation: "That" introduces a defining adjective clause modifying "laptop".
+
+Q200. The boy ___ bicycle was damaged is my classmate.
+A) Whose
+B) Whom
+C) Which
+D) Where
+Answer: A) Whose
+Explanation: "Whose" indicates that the bicycle belongs to the boy.
+
