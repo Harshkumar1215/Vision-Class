@@ -33,7 +33,9 @@ void main() {
     expect(find.text('Home Ready'), findsOneWidget);
   });
 
-  testWidgets('saved Reduced Motion skips the splash animation', (tester) async {
+  testWidgets('saved Reduced Motion skips the splash animation', (
+    tester,
+  ) async {
     SharedPreferences.setMockInitialValues({
       'settings.vision_class_offline':
           '{"theme":"dark","reducedMotion":true,"vibration":false}',

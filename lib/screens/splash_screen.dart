@@ -28,7 +28,9 @@ class _SplashScreenState extends State<SplashScreen>
     duration: const Duration(milliseconds: 2800),
   );
   late final _logoScale = Tween<double>(begin: 0.78, end: 1).animate(
-    _animation.drive(CurveTween(curve: const Interval(0, 0.34, curve: Curves.easeOutBack))),
+    _animation.drive(
+      CurveTween(curve: const Interval(0, 0.34, curve: Curves.easeOutBack)),
+    ),
   );
   late final _brandReveal = _animation.drive(
     CurveTween(curve: const Interval(0.25, 0.58, curve: Curves.easeOut)),
@@ -43,7 +45,8 @@ class _SplashScreenState extends State<SplashScreen>
   Future<void> _openHome() async {
     await _initializeOfflineSession();
     if (!mounted) return;
-    final reduceMotion = MediaQuery.disableAnimationsOf(context) ||
+    final reduceMotion =
+        MediaQuery.disableAnimationsOf(context) ||
         VisionThemeController.instance.reducedMotion.value;
     if (!reduceMotion) {
       try {
@@ -106,13 +109,19 @@ class _SplashScreenState extends State<SplashScreen>
             builder: (context, constraints) {
               final orbitSize = math.min(
                 260.0,
-                math.min(constraints.maxWidth * 0.72, constraints.maxHeight * 0.43),
+                math.min(
+                  constraints.maxWidth * 0.72,
+                  constraints.maxHeight * 0.43,
+                ),
               );
               return SingleChildScrollView(
                 child: ConstrainedBox(
                   constraints: BoxConstraints(minHeight: constraints.maxHeight),
                   child: Padding(
-                    padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 24),
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 20,
+                      vertical: 24,
+                    ),
                     child: Column(
                       mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                       children: [
@@ -125,7 +134,11 @@ class _SplashScreenState extends State<SplashScreen>
                                 children: [
                                   Positioned.fill(
                                     child: RepaintBoundary(
-                                      child: CustomPaint(painter: _VisionOrbitPainter(_animation)),
+                                      child: CustomPaint(
+                                        painter: _VisionOrbitPainter(
+                                          _animation,
+                                        ),
+                                      ),
                                     ),
                                   ),
                                   ScaleTransition(
@@ -137,10 +150,15 @@ class _SplashScreenState extends State<SplashScreen>
                                       decoration: BoxDecoration(
                                         color: Colors.white,
                                         shape: BoxShape.circle,
-                                        border: Border.all(color: _gold, width: 1.5),
+                                        border: Border.all(
+                                          color: _gold,
+                                          width: 1.5,
+                                        ),
                                         boxShadow: [
                                           BoxShadow(
-                                            color: _sage.withValues(alpha: 0.25),
+                                            color: _sage.withValues(
+                                              alpha: 0.25,
+                                            ),
                                             blurRadius: 28,
                                             offset: const Offset(0, 10),
                                           ),
@@ -166,7 +184,10 @@ class _SplashScreenState extends State<SplashScreen>
                               opacity: _brandReveal,
                               child: SlideTransition(
                                 position: _brandReveal.drive(
-                                  Tween(begin: const Offset(0, 0.18), end: Offset.zero),
+                                  Tween(
+                                    begin: const Offset(0, 0.18),
+                                    end: Offset.zero,
+                                  ),
                                 ),
                                 child: const Column(
                                   children: [
@@ -192,7 +213,10 @@ class _SplashScreenState extends State<SplashScreen>
                                     Text(
                                       'Learn • Grow • Succeed',
                                       textAlign: TextAlign.center,
-                                      style: TextStyle(color: _sageText, letterSpacing: 1.4),
+                                      style: TextStyle(
+                                        color: _sageText,
+                                        letterSpacing: 1.4,
+                                      ),
                                     ),
                                   ],
                                 ),
@@ -206,10 +230,17 @@ class _SplashScreenState extends State<SplashScreen>
                             const Text(
                               'Your Vision. Your Future.',
                               textAlign: TextAlign.center,
-                              style: TextStyle(color: _navy, fontSize: 20, fontWeight: FontWeight.w700),
+                              style: TextStyle(
+                                color: _navy,
+                                fontSize: 20,
+                                fontWeight: FontWeight.w700,
+                              ),
                             ),
                             const SizedBox(height: 6),
-                            const Text('Bihar Board', style: TextStyle(color: _sageText)),
+                            const Text(
+                              'Bihar Board',
+                              style: TextStyle(color: _sageText),
+                            ),
                             const SizedBox(height: 22),
                             Container(
                               width: 110,
@@ -223,7 +254,9 @@ class _SplashScreenState extends State<SplashScreen>
                                 animation: _animation,
                                 child: const DecoratedBox(
                                   decoration: BoxDecoration(
-                                    gradient: LinearGradient(colors: [_navy, _sage, _gold]),
+                                    gradient: LinearGradient(
+                                      colors: [_navy, _sage, _gold],
+                                    ),
                                   ),
                                 ),
                                 builder: (context, child) => Align(
