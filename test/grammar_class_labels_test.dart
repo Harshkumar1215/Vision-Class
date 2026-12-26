@@ -39,7 +39,11 @@ void main() {
     expect(find.text('11', skipOffstage: false), findsNothing);
     expect(find.text('Practice Sets'), findsOneWidget);
     final lastSet = find.text('10');
-    await tester.scrollUntilVisible(lastSet, 200, scrollable: find.byType(Scrollable).first);
+    await tester.scrollUntilVisible(
+      lastSet,
+      200,
+      scrollable: find.byType(Scrollable).first,
+    );
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
 
