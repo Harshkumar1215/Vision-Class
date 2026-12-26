@@ -707,15 +707,16 @@ class _MemoryLearningStore extends LocalLearningStore {
   };
 
   @override
-  Future<void> recordAnswer({
+  Future<void> recordAnswerCounts({
     required int classNumber,
     required String subject,
     required String chapter,
-    required bool correct,
+    required int correctCount,
+    required int incorrectCount,
   }) async {}
 
   @override
-  Future<void> recordMistake(int classNumber, String questionId) async {}
+  Future<void> recordMistakes(int classNumber, List<String> questionIds) async {}
 
   @override
   Future<void> appendHistory(

@@ -21,11 +21,12 @@ class SettingsScreen extends StatefulWidget {
 class _SettingsScreenState extends State<SettingsScreen> {
   final _service = LocalLearningStore();
   Map<String, dynamic>? _values;
-  static Future<void> _pendingSave = Future.value();
+  static Future<void>? _pendingSave;
   bool _updatingData = false;
   bool _loadFailed = false;
   int? _selectedClass;
   int? _storageBytes;
+  int _storageRequest = 0;
   bool _storageFailed = false;
   bool _privacyOptionsRequired = false;
 
@@ -73,22 +74,30 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _loadStorage() async {
+    final request = ++_storageRequest;
     setState(() => _storageFailed = false);
     try {
       final grade = await _service.loadSelectedClass();
-      if (!mounted) return;
+      if (!mounted || request != _storageRequest) return;
       setState(() => _selectedClass = grade);
       final bytes = await _service.storageBytes(grade);
-      if (mounted) setState(() => _storageBytes = bytes);
+      if (mounted && request == _storageRequest) {
+        setState(() => _storageBytes = bytes);
+      }
     } catch (_) {
-      if (mounted) setState(() => _storageFailed = true);
+      if (mounted && request == _storageRequest) {
+        setState(() => _storageFailed = true);
+      }
     }
   }
 
   void _save() {
     final preferences = Map<String, dynamic>.of(_values!);
-    _pendingSave = _pendingSave.then((_) async {
+    final previous = _pendingSave;
+    late final Future<void> save;
+    save = Future<void>.microtask(() async {
       try {
+        await previous;
         await _service.saveSettings(preferences);
       } catch (_) {
         if (!mounted) return;
@@ -99,8 +108,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
             action: SnackBarAction(label: 'Retry', onPressed: _save),
           ),
         );
+      } finally {
+        if (identical(_pendingSave, save)) _pendingSave = null;
       }
     });
+    _pendingSave = save;
   }
 
   void _message(String message) {
@@ -184,10 +196,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   Widget build(BuildContext context) {
     final values = _values;
-    final canEditData =
-        _selectedClass != null &&
-        (_storageBytes != null || _storageFailed) &&
-        !_updatingData;
+    final canEditData = _selectedClass != null && !_updatingData;
     final storageBytes = _storageBytes;
     return Scaffold(
       appBar: AppBar(title: const Text('Application Settings')),
