@@ -157,8 +157,8 @@ List<VisionSubject> getSubjectsForClass(int classNum) {
     english,
     sanskrit,
     history,
-    geography,
     civics,
+    geography,
     economics,
     disaster,
   ];

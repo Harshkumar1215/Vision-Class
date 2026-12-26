@@ -216,6 +216,23 @@ void main() {
     expect(tester.takeException(), isNull);
   });
 
+  testWidgets('subject section includes banners at requested placements', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
+    );
+
+    expect(
+      find.byKey(const ValueKey('subject-banner-before-class10')),
+      findsOneWidget,
+    );
+    expect(
+      find.byKey(const ValueKey('subject-banner-between-civics-geography')),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('all subjects lists Hindi and Sanskrit grammar', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),

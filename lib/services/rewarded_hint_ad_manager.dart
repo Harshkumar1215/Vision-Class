@@ -28,6 +28,8 @@ class AdMobConfiguration {
       'ca-app-pub-6684577535342922/3056141113';
   static const examSectionBannerAdUnitId =
       'ca-app-pub-6684577535342922/1841105678';
+  static const subjectSectionBannerAdUnitId =
+      'ca-app-pub-6684577535342922/4724214497';
   static const examSectionNativeAdUnitId =
       'ca-app-pub-6684577535342922/2579472279';
   static const applicationSettingsNativeAdUnitId =
@@ -61,6 +63,8 @@ class AdMobConfiguration {
       kReleaseMode ? mistakeReviewBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeExamSectionBannerAdUnitId =>
       kReleaseMode ? examSectionBannerAdUnitId : testSettingsBannerAdUnitId;
+  static String get activeSubjectSectionBannerAdUnitId =>
+      kReleaseMode ? subjectSectionBannerAdUnitId : testSettingsBannerAdUnitId;
   static String get activeExamSectionNativeAdUnitId =>
       kReleaseMode ? examSectionNativeAdUnitId : testSettingsNativeAdUnitId;
   static String get activeApplicationSettingsNativeAdUnitId => kReleaseMode

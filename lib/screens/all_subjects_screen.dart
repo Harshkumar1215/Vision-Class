@@ -5,6 +5,8 @@ import '../design_system/vision_feedback.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import '../services/rewarded_hint_ad_manager.dart';
+import '../widgets/settings_ad_placements.dart';
 import 'english_chapter_list_screen.dart';
 import 'sanskrit_chapter_list_screen.dart';
 import 'math_chapter_list_screen.dart';
@@ -83,9 +85,14 @@ class AllSubjectsScreen extends StatelessWidget {
               ),
             ),
           const SizedBox(height: VisionSpacing.section),
+          InlineBannerAd(
+            key: const ValueKey('subject-banner-before-class10'),
+            adUnitId: AdMobConfiguration.activeSubjectSectionBannerAdUnitId,
+          ),
+          const SizedBox(height: VisionSpacing.section),
           const VisionSectionTitle('Class 10 Subjects'),
           const SizedBox(height: VisionSpacing.item),
-          for (final subject in subjects)
+          for (final subject in subjects) ...[
             _SubjectRow(
               title: '${subject.name} (${subject.hindiName})',
               subtitle: subject.id == 'english'
@@ -154,6 +161,12 @@ class AllSubjectsScreen extends StatelessWidget {
                 }
               },
             ),
+            if (subject.id == 'civics')
+              InlineBannerAd(
+                key: const ValueKey('subject-banner-between-civics-geography'),
+                adUnitId: AdMobConfiguration.activeSubjectSectionBannerAdUnitId,
+              ),
+          ],
         ],
       ),
     );
