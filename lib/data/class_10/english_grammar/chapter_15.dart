@@ -1619,4 +1619,817 @@ Explanation: Cover means to place something over an object, whereas uncover mean
 
 
  
- 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 15: Antonyms
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 3: VERB ANTONYMS
+(Remaining 50 MCQs)
+
+Q201. Choose the antonym of "Absorb".
+A) Soak
+B) Repel
+C) Consume
+D) Assimilate
+Answer: B) Repel
+Explanation: Absorb means to take something in, whereas repel means to drive it away.
+
+Q202. Choose the antonym of "Attract".
+A) Draw
+B) Entice
+C) Tempt
+D) Repel
+Answer: D) Repel
+Explanation: Attract means to draw towards oneself, whereas repel means to push away.
+
+Q203. Choose the antonym of "Awaken".
+A) Lull to sleep
+B) Arouse
+C) Wake
+D) Stir
+Answer: A) Lull to sleep
+Explanation: Awaken means to wake someone, whereas lull to sleep means to make someone fall asleep.
+
+Q204. Choose the antonym of "Bend".
+A) Curve
+B) Twist
+C) Straighten
+D) Flex
+Answer: C) Straighten
+Explanation: Bend means to make something curved, whereas straighten means to make it straight.
+
+Q205. Choose the antonym of "Bless".
+A) Honour
+B) Curse
+C) Praise
+D) Sanctify
+Answer: B) Curse
+Explanation: Bless means to wish someone well, whereas curse means to wish someone harm.
+
+Q206. Choose the antonym of "Capture".
+A) Seize
+B) Catch
+C) Release
+D) Arrest
+Answer: C) Release
+Explanation: Capture means to take someone or something prisoner, whereas release means to set free.
+
+Q207. Choose the antonym of "Cease".
+A) Continue
+B) Stop
+C) Halt
+D) Discontinue
+Answer: A) Continue
+Explanation: Cease means to stop, whereas continue means to keep going.
+
+Q208. Choose the antonym of "Compress".
+A) Squeeze
+B) Compact
+C) Condense
+D) Expand
+Answer: D) Expand
+Explanation: Compress means to reduce size by pressure, whereas expand means to increase size.
+
+Q209. Choose the antonym of "Confuse".
+A) Puzzle
+B) Clarify
+C) Bewilder
+D) Mislead
+Answer: B) Clarify
+Explanation: Confuse means to make something difficult to understand, whereas clarify means to make it clear.
+
+Q210. Choose the antonym of "Construct".
+A) Build
+B) Assemble
+C) Erect
+D) Demolish
+Answer: D) Demolish
+Explanation: Construct means to build something, whereas demolish means to tear it down.
+
+Q211. Choose the antonym of "Consume".
+A) Produce
+B) Use
+C) Devour
+D) Exhaust
+Answer: A) Produce
+Explanation: Consume means to use something up, whereas produce means to create or supply something.
+
+Q212. Choose the antonym of "Deteriorate".
+A) Decline
+B) Worsen
+C) Improve
+D) Decay
+Answer: C) Improve
+Explanation: Deteriorate means to become worse, whereas improve means to become better.
+
+Q213. Choose the antonym of "Discourage".
+A) Dissuade
+B) Encourage
+C) Deter
+D) Demotivate
+Answer: B) Encourage
+Explanation: Discourage means to reduce confidence, whereas encourage means to increase confidence.
+
+Q214. Choose the antonym of "Disperse".
+A) Gather
+B) Scatter
+C) Spread
+D) Distribute
+Answer: A) Gather
+Explanation: Disperse means to spread apart, whereas gather means to bring together.
+
+Q215. Choose the antonym of "Disturb".
+A) Interrupt
+B) Trouble
+C) Disrupt
+D) Soothe
+Answer: D) Soothe
+Explanation: Disturb means to upset someone, whereas soothe means to make someone calm.
+
+Q216. Choose the antonym of "Elevate".
+A) Raise
+B) Lift
+C) Lower
+D) Uplift
+Answer: C) Lower
+Explanation: Elevate means to raise something, whereas lower means to move it down.
+
+Q217. Choose the antonym of "Emerge".
+A) Submerge
+B) Appear
+C) Surface
+D) Arise
+Answer: A) Submerge
+Explanation: Emerge means to come out or rise to the surface, whereas submerge means to go beneath the surface.
+
+Q218. Choose the antonym of "Enrich".
+A) Improve
+B) Enhance
+C) Develop
+D) Impoverish
+Answer: D) Impoverish
+Explanation: Enrich means to make richer, whereas impoverish means to make poorer.
+
+Q219. Choose the antonym of "Establish".
+A) Found
+B) Abolish
+C) Institute
+D) Create
+Answer: B) Abolish
+Explanation: Establish means to set something up, whereas abolish means to officially end it.
+
+Q220. Choose the antonym of "Exhale".
+A) Breathe out
+B) Expel
+C) Inhale
+D) Emit
+Answer: C) Inhale
+Explanation: Exhale means to breathe out, whereas inhale means to breathe in.
+
+Q221. Choose the antonym of "Expose" in the sense of making something visible.
+A) Reveal
+B) Display
+C) Uncover
+D) Conceal
+Answer: D) Conceal
+Explanation: Expose means to make something visible, whereas conceal means to hide it.
+
+Q222. Choose the antonym of "Float".
+A) Sink
+B) Drift
+C) Glide
+D) Hover
+Answer: A) Sink
+Explanation: Float means to remain on the surface of a liquid, whereas sink means to go below it.
+
+Q223. Choose the antonym of "Freeze".
+A) Solidify
+B) Harden
+C) Melt
+D) Chill
+Answer: C) Melt
+Explanation: Freeze means to change into a solid through cooling, whereas melt means to change into a liquid.
+
+Q224. Choose the antonym of "Grant".
+A) Allow
+B) Refuse
+C) Award
+D) Provide
+Answer: B) Refuse
+Explanation: Grant means to give or allow something, whereas refuse means to decline to give or allow it.
+
+Q225. Choose the antonym of "Hasten".
+A) Delay
+B) Hurry
+C) Accelerate
+D) Quicken
+Answer: A) Delay
+Explanation: Hasten means to make something happen sooner, whereas delay means to make it happen later.
+
+Q226. Choose the antonym of "Heal".
+A) Cure
+B) Restore
+C) Recover
+D) Injure
+Answer: D) Injure
+Explanation: Heal means to restore health, whereas injure means to cause physical harm.
+
+Q227. Choose the antonym of "Hinder".
+A) Obstruct
+B) Facilitate
+C) Prevent
+D) Hamper
+Answer: B) Facilitate
+Explanation: Hinder means to make progress difficult, whereas facilitate means to make progress easier.
+
+Q228. Choose the antonym of "Import" as a verb.
+A) Purchase
+B) Acquire
+C) Export
+D) Receive
+Answer: C) Export
+Explanation: Import means to bring goods into a country, whereas export means to send goods out.
+
+Q229. Choose the antonym of "Insert".
+A) Remove
+B) Place
+C) Introduce
+D) Embed
+Answer: A) Remove
+Explanation: Insert means to put something inside, whereas remove means to take it out.
+
+Q230. Choose the antonym of "Intensify".
+A) Strengthen
+B) Increase
+C) Heighten
+D) Diminish
+Answer: D) Diminish
+Explanation: Intensify means to make something stronger, whereas diminish means to reduce its strength.
+
+Q231. Choose the antonym of "Lengthen".
+A) Extend
+B) Stretch
+C) Shorten
+D) Prolong
+Answer: C) Shorten
+Explanation: Lengthen means to make something longer, whereas shorten means to make it shorter.
+
+Q232. Choose the antonym of "Liberate".
+A) Free
+B) Imprison
+C) Release
+D) Rescue
+Answer: B) Imprison
+Explanation: Liberate means to set someone free, whereas imprison means to put someone in prison.
+
+Q233. Choose the antonym of "Magnify".
+A) Minimise
+B) Enlarge
+C) Increase
+D) Amplify
+Answer: A) Minimise
+Explanation: Magnify means to make something appear larger or more important, whereas minimise means to make it smaller or less important.
+
+Q234. Choose the antonym of "Mend".
+A) Repair
+B) Restore
+C) Fix
+D) Break
+Answer: D) Break
+Explanation: Mend means to repair something, whereas break means to damage it.
+
+Q235. Choose the antonym of "Occupy" in the context of a room.
+A) Inhabit
+B) Possess
+C) Vacate
+D) Fill
+Answer: C) Vacate
+Explanation: Occupy means to use or stay in a place, whereas vacate means to leave it empty.
+
+Q236. Choose the antonym of "Overestimate".
+A) Exaggerate
+B) Underestimate
+C) Overrate
+D) Magnify
+Answer: B) Underestimate
+Explanation: Overestimate means to judge something as greater than it is, whereas underestimate means to judge it as less than it is.
+
+Q237. Choose the antonym of "Participate".
+A) Abstain
+B) Join
+C) Engage
+D) Contribute
+Answer: A) Abstain
+Explanation: Participate means to take part, whereas abstain means to choose not to take part.
+
+Q238. Choose the antonym of "Promote" in the context of employment.
+A) Advance
+B) Elevate
+C) Upgrade
+D) Demote
+Answer: D) Demote
+Explanation: Promote means to raise someone to a higher position, whereas demote means to move someone to a lower position.
+
+Q239. Choose the antonym of "Purchase".
+A) Acquire
+B) Obtain
+C) Sell
+D) Buy
+Answer: C) Sell
+Explanation: Purchase means to buy something, whereas sell means to exchange something for money.
+
+Q240. Choose the antonym of "Resist".
+A) Oppose
+B) Yield
+C) Withstand
+D) Resist against
+Answer: B) Yield
+Explanation: Resist means to oppose pressure, whereas yield means to give way to it.
+
+Q241. Choose the antonym of "Retain".
+A) Discard
+B) Keep
+C) Preserve
+D) Maintain
+Answer: A) Discard
+Explanation: Retain means to keep something, whereas discard means to throw it away.
+
+Q242. Choose the antonym of "Satisfy".
+A) Please
+B) Fulfil
+C) Gratify
+D) Dissatisfy
+Answer: D) Dissatisfy
+Explanation: Satisfy means to fulfil expectations, whereas dissatisfy means to fail to fulfil them.
+
+Q243. Choose the antonym of "Simplify".
+A) Clarify
+B) Explain
+C) Complicate
+D) Ease
+Answer: C) Complicate
+Explanation: Simplify means to make something easier, whereas complicate means to make it more difficult.
+
+Q244. Choose the antonym of "Shrink".
+A) Contract
+B) Enlarge
+C) Reduce
+D) Diminish
+Answer: B) Enlarge
+Explanation: Shrink means to become smaller, whereas enlarge means to make or become larger.
+
+Q245. Choose the antonym of "Sow".
+A) Reap
+B) Plant
+C) Scatter seeds
+D) Cultivate
+Answer: A) Reap
+Explanation: Sow means to plant seeds, whereas reap means to harvest the resulting crops.
+
+Q246. Choose the antonym of "Surrender".
+A) Submit
+B) Yield
+C) Give in
+D) Resist
+Answer: D) Resist
+Explanation: Surrender means to give up resistance, whereas resist means to continue opposing.
+
+Q247. Choose the antonym of "Tolerate".
+A) Endure
+B) Bear
+C) Reject
+D) Accept
+Answer: C) Reject
+Explanation: Tolerate means to accept or endure something, whereas reject means to refuse to accept it.
+
+Q248. Choose the antonym of "Unite".
+A) Combine
+B) Divide
+C) Integrate
+D) Merge
+Answer: B) Divide
+Explanation: Unite means to bring together, whereas divide means to separate into parts.
+
+Q249. Choose the antonym of "Withdraw" in the context of money.
+A) Deposit
+B) Remove
+C) Extract
+D) Take out
+Answer: A) Deposit
+Explanation: Withdraw means to take money out of an account, whereas deposit means to put money into it.
+
+Q250. Choose the antonym of "Whisper".
+A) Murmur
+B) Mutter
+C) Speak softly
+D) Shout
+Answer: D) Shout
+Explanation: Whisper means to speak very quietly, whereas shout means to speak very loudly.
+
+
+TOPIC 4: ADJECTIVE ANTONYMS
+(First 50 MCQs)
+
+Q251. Choose the antonym of "Abundant".
+A) Plentiful
+B) Ample
+C) Scarce
+D) Numerous
+Answer: C) Scarce
+Explanation: Abundant means available in large quantities, whereas scarce means available in insufficient quantities.
+
+Q252. Choose the antonym of "Accurate".
+A) Inaccurate
+B) Correct
+C) Exact
+D) Precise
+Answer: A) Inaccurate
+Explanation: Accurate means free from errors, whereas inaccurate means containing errors.
+
+Q253. Choose the antonym of "Admirable".
+A) Praiseworthy
+B) Excellent
+C) Commendable
+D) Deplorable
+Answer: D) Deplorable
+Explanation: Admirable means deserving praise, whereas deplorable means deserving strong disapproval.
+
+Q254. Choose the antonym of "Alert".
+A) Attentive
+B) Inattentive
+C) Watchful
+D) Vigilant
+Answer: B) Inattentive
+Explanation: Alert means paying attention, whereas inattentive means failing to pay attention.
+
+Q255. Choose the antonym of "Ambitious".
+A) Aspiring
+B) Determined
+C) Unambitious
+D) Motivated
+Answer: C) Unambitious
+Explanation: Ambitious means having a strong desire to succeed, whereas unambitious means lacking such a desire.
+
+Q256. Choose the antonym of "Ample".
+A) Insufficient
+B) Plentiful
+C) Abundant
+D) Adequate
+Answer: A) Insufficient
+Explanation: Ample means more than enough, whereas insufficient means not enough.
+
+Q257. Choose the antonym of "Artificial".
+A) Synthetic
+B) Manufactured
+C) Man-made
+D) Natural
+Answer: D) Natural
+Explanation: Artificial means made by humans, whereas natural means occurring in nature.
+
+Q258. Choose the antonym of "Attractive".
+A) Charming
+B) Repulsive
+C) Appealing
+D) Pleasant
+Answer: B) Repulsive
+Explanation: Attractive means pleasing or appealing, whereas repulsive means causing strong dislike.
+
+Q259. Choose the antonym of "Awkward".
+A) Clumsy
+B) Ungraceful
+C) Graceful
+D) Uncomfortable
+Answer: C) Graceful
+Explanation: Awkward means lacking grace, whereas graceful means showing elegance in movement.
+
+Q260. Choose the antonym of "Beneficial".
+A) Harmful
+B) Helpful
+C) Advantageous
+D) Useful
+Answer: A) Harmful
+Explanation: Beneficial means producing good results, whereas harmful means causing damage.
+
+Q261. Choose the antonym of "Bold".
+A) Courageous
+B) Fearless
+C) Daring
+D) Timid
+Answer: D) Timid
+Explanation: Bold means showing confidence and courage, whereas timid means lacking confidence or courage.
+
+Q262. Choose the antonym of "Brief".
+A) Short
+B) Lengthy
+C) Concise
+D) Compact
+Answer: B) Lengthy
+Explanation: Brief means short in duration or length, whereas lengthy means long.
+
+Q263. Choose the antonym of "Broad".
+A) Narrow
+B) Wide
+C) Spacious
+D) Extensive
+Answer: A) Narrow
+Explanation: Broad means having great width, whereas narrow means having little width.
+
+Q264. Choose the antonym of "Calm".
+A) Peaceful
+B) Relaxed
+C) Agitated
+D) Composed
+Answer: C) Agitated
+Explanation: Calm means peaceful and relaxed, whereas agitated means disturbed or nervous.
+
+Q265. Choose the antonym of "Capable".
+A) Competent
+B) Skilled
+C) Able
+D) Incapable
+Answer: D) Incapable
+Explanation: Capable means having the ability to do something, whereas incapable means lacking that ability.
+
+Q266. Choose the antonym of "Cautious".
+A) Careful
+B) Reckless
+C) Watchful
+D) Prudent
+Answer: B) Reckless
+Explanation: Cautious means careful to avoid danger, whereas reckless means acting without sufficient care.
+
+Q267. Choose the antonym of "Cheerful".
+A) Gloomy
+B) Joyful
+C) Merry
+D) Happy
+Answer: A) Gloomy
+Explanation: Cheerful means noticeably happy, whereas gloomy means sad or depressed.
+
+Q268. Choose the antonym of "Civilised".
+A) Cultured
+B) Refined
+C) Uncivilised
+D) Polished
+Answer: C) Uncivilised
+Explanation: Civilised means behaving politely and responsibly, whereas uncivilised means lacking such behaviour.
+
+Q269. Choose the antonym of "Comfortable".
+A) Cosy
+B) Relaxed
+C) Pleasant
+D) Uncomfortable
+Answer: D) Uncomfortable
+Explanation: Comfortable means providing ease, whereas uncomfortable means causing discomfort.
+
+Q270. Choose the antonym of "Compulsory".
+A) Mandatory
+B) Optional
+C) Obligatory
+D) Required
+Answer: B) Optional
+Explanation: Compulsory means required, whereas optional means left to one's choice.
+
+Q271. Choose the antonym of "Conceited".
+A) Modest
+B) Arrogant
+C) Vain
+D) Proud
+Answer: A) Modest
+Explanation: Conceited means having excessive pride, whereas modest means not boasting about oneself.
+
+Q272. Choose the antonym of "Constant".
+A) Continuous
+B) Steady
+C) Variable
+D) Unchanging
+Answer: C) Variable
+Explanation: Constant means remaining unchanged, whereas variable means capable of changing.
+
+Q273. Choose the antonym of "Courteous".
+A) Polite
+B) Respectful
+C) Considerate
+D) Discourteous
+Answer: D) Discourteous
+Explanation: Courteous means showing good manners, whereas discourteous means showing bad manners.
+
+Q274. Choose the antonym of "Creative".
+A) Inventive
+B) Uncreative
+C) Imaginative
+D) Innovative
+Answer: B) Uncreative
+Explanation: Creative means capable of producing original ideas, whereas uncreative means lacking originality.
+
+Q275. Choose the antonym of "Credible".
+A) Unbelievable
+B) Believable
+C) Convincing
+D) Plausible
+Answer: A) Unbelievable
+Explanation: Credible means worthy of belief, whereas unbelievable means difficult or impossible to believe.
+
+Q276. Choose the antonym of "Dense" when referring to vegetation.
+A) Thick
+B) Compact
+C) Sparse
+D) Crowded
+Answer: C) Sparse
+Explanation: Dense means closely packed, whereas sparse means thinly distributed.
+
+Q277. Choose the antonym of "Dependent".
+A) Reliant
+B) Subordinate
+C) Supported
+D) Independent
+Answer: D) Independent
+Explanation: Dependent means relying on others, whereas independent means not relying on others.
+
+Q278. Choose the antonym of "Desirable".
+A) Attractive
+B) Undesirable
+C) Appealing
+D) Favourable
+Answer: B) Undesirable
+Explanation: Desirable means worth having, whereas undesirable means not wanted.
+
+Q279. Choose the antonym of "Diligent".
+A) Lazy
+B) Hardworking
+C) Industrious
+D) Dedicated
+Answer: A) Lazy
+Explanation: Diligent means working carefully and consistently, whereas lazy means unwilling to work.
+
+Q280. Choose the antonym of "Distinct".
+A) Clear
+B) Definite
+C) Indistinct
+D) Recognisable
+Answer: C) Indistinct
+Explanation: Distinct means clearly recognisable, whereas indistinct means unclear or difficult to recognise.
+
+Q281. Choose the antonym of "Durable".
+A) Lasting
+B) Sturdy
+C) Strong
+D) Fragile
+Answer: D) Fragile
+Explanation: Durable means able to withstand wear, whereas fragile means easily damaged or broken.
+
+Q282. Choose the antonym of "Economical".
+A) Thrifty
+B) Wasteful
+C) Frugal
+D) Cost-saving
+Answer: B) Wasteful
+Explanation: Economical means avoiding unnecessary expenditure, whereas wasteful means using more than necessary.
+
+Q283. Choose the antonym of "Efficient".
+A) Inefficient
+B) Effective
+C) Productive
+D) Competent
+Answer: A) Inefficient
+Explanation: Efficient means achieving results with little waste, whereas inefficient means wasting time or resources.
+
+Q284. Choose the antonym of "Elastic".
+A) Flexible
+B) Stretchable
+C) Inelastic
+D) Resilient
+Answer: C) Inelastic
+Explanation: Elastic means able to stretch and return to its original shape, whereas inelastic means lacking this ability.
+
+Q285. Choose the antonym of "Elegant".
+A) Stylish
+B) Graceful
+C) Refined
+D) Inelegant
+Answer: D) Inelegant
+Explanation: Elegant means graceful and stylish, whereas inelegant means lacking grace or style.
+
+Q286. Choose the antonym of "Energetic".
+A) Active
+B) Lethargic
+C) Lively
+D) Vigorous
+Answer: B) Lethargic
+Explanation: Energetic means full of energy, whereas lethargic means lacking energy.
+
+Q287. Choose the antonym of "Enormous".
+A) Tiny
+B) Huge
+C) Massive
+D) Immense
+Answer: A) Tiny
+Explanation: Enormous means extremely large, whereas tiny means extremely small.
+
+Q288. Choose the antonym of "Essential".
+A) Necessary
+B) Vital
+C) Unnecessary
+D) Indispensable
+Answer: C) Unnecessary
+Explanation: Essential means absolutely necessary, whereas unnecessary means not required.
+
+Q289. Choose the antonym of "Evident".
+A) Obvious
+B) Apparent
+C) Clear
+D) Obscure
+Answer: D) Obscure
+Explanation: Evident means easily understood or noticed, whereas obscure means unclear or difficult to understand.
+
+Q290. Choose the antonym of "External".
+A) Outer
+B) Internal
+C) Outward
+D) Exterior
+Answer: B) Internal
+Explanation: External means relating to the outside, whereas internal means relating to the inside.
+
+Q291. Choose the antonym of "Familiar".
+A) Unfamiliar
+B) Known
+C) Recognisable
+D) Acquainted
+Answer: A) Unfamiliar
+Explanation: Familiar means well known, whereas unfamiliar means not known or recognised.
+
+Q292. Choose the antonym of "Fertile" when referring to soil.
+A) Productive
+B) Rich
+C) Barren
+D) Fruitful
+Answer: C) Barren
+Explanation: Fertile soil supports plant growth, whereas barren soil produces little or no vegetation.
+
+Q293. Choose the antonym of "Flexible".
+A) Adaptable
+B) Elastic
+C) Pliable
+D) Rigid
+Answer: D) Rigid
+Explanation: Flexible means easily bent or changed, whereas rigid means stiff and difficult to change.
+
+Q294. Choose the antonym of "Fortunate".
+A) Lucky
+B) Unfortunate
+C) Blessed
+D) Favoured
+Answer: B) Unfortunate
+Explanation: Fortunate means having good luck, whereas unfortunate means having bad luck.
+
+Q295. Choose the antonym of "Frequent".
+A) Infrequent
+B) Regular
+C) Repeated
+D) Common
+Answer: A) Infrequent
+Explanation: Frequent means happening often, whereas infrequent means happening rarely.
+
+Q296. Choose the antonym of "Genuine".
+A) Authentic
+B) Real
+C) Fake
+D) Original
+Answer: C) Fake
+Explanation: Genuine means authentic or real, whereas fake means false or imitation.
+
+Q297. Choose the antonym of "Gentle".
+A) Mild
+B) Tender
+C) Soft
+D) Harsh
+Answer: D) Harsh
+Explanation: Gentle means mild and considerate, whereas harsh means severe or rough.
+
+Q298. Choose the antonym of "Grateful".
+A) Thankful
+B) Ungrateful
+C) Appreciative
+D) Obliged
+Answer: B) Ungrateful
+Explanation: Grateful means showing thankfulness, whereas ungrateful means failing to show thankfulness.
+
+Q299. Choose the antonym of "Guilty".
+A) Innocent
+B) Blameworthy
+C) Culpable
+D) Responsible for wrongdoing
+Answer: A) Innocent
+Explanation: Guilty means responsible for wrongdoing, whereas innocent means free from wrongdoing.
+
+Q300. Choose the antonym of "Humble".
+A) Modest
+B) Meek
+C) Arrogant
+D) Unassuming
+Answer: C) Arrogant
+Explanation: Humble means not having excessive pride, whereas arrogant means showing excessive self-importance.
+
+
+  
