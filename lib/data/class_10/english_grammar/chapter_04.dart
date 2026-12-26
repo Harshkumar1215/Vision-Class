@@ -805,3 +805,804 @@ C) Neither can express possibility.
 D) Both can express possibility, while "might" often sounds more tentative.
 Answer: D) Both can express possibility, while "might" often sounds more tentative.
 Explanation: "May" and "might" express possibility, but "might" frequently indicates greater uncertainty.
+
+Q101. The train ___ arrive late because of heavy fog.
+A) Might
+B) Mights
+C) Might to
+D) Is might
+Answer: A) Might
+Explanation: "Might" expresses an uncertain possibility.
+
+Q102. Which sentence correctly expresses formal permission?
+A) You may to enter the hall.
+B) You may enters the hall.
+C) You may enter the hall.
+D) You mays enter the hall.
+Answer: C) You may enter the hall.
+Explanation: "May" is followed by the base form of the verb.
+
+Q103. I cannot find my wallet. I ___ have left it at home.
+A) May has
+B) May
+C) May had
+D) May having
+Answer: B) May
+Explanation: "May have left" expresses a possible past action.
+
+Q104. Which sentence expresses a blessing?
+A) You must remain happy.
+B) Are you happy?
+C) You can remain happy.
+D) May you always remain happy!
+Answer: D) May you always remain happy!
+Explanation: "May" introduces a blessing or good wish.
+
+Q105. The examination ___ be postponed, but nothing has been confirmed.
+A) Might
+B) Must to
+C) Mights
+D) Might to
+Answer: A) Might
+Explanation: "Might" expresses uncertainty about a future event.
+
+Q106. Choose the correct sentence.
+A) She may be works.
+B) She may working.
+C) She may be working.
+D) She may is working.
+Answer: C) She may be working.
+Explanation: May + be + verb-ing expresses a possible ongoing action.
+
+Q107. ___ I have your attention, please?
+A) Must to
+B) May
+C) Ought
+D) Need to
+Answer: B) May
+Explanation: "May I" is used to ask politely for permission.
+
+Q108. He might ___ the answer to this question.
+A) Knows
+B) Knowing
+C) Knew
+D) Know
+Answer: D) Know
+Explanation: "Might" must be followed by the base form of the verb.
+
+Q109. Which sentence expresses uncertainty about a past event?
+A) She may have missed the train.
+B) She may miss the train tomorrow.
+C) She may leave now.
+D) May she succeed!
+Answer: A) She may have missed the train.
+Explanation: May have + past participle expresses past possibility.
+
+Q110. The teacher said, "You may not leave until the bell rings." What does "may not" express?
+A) Ability
+B) Past habit
+C) Prohibition
+D) Advice
+Answer: C) Prohibition
+Explanation: "May not" indicates that permission has not been granted.
+
+Q111. He ___ have misunderstood your instructions.
+A) Might has
+B) Might
+C) Might had
+D) Might having
+Answer: B) Might
+Explanation: "Might have misunderstood" expresses a possible past event.
+
+Q112. Choose the correct sentence.
+A) May you lives happily!
+B) May you living happily!
+C) May you to live happily!
+D) May you live happily!
+Answer: D) May you live happily!
+Explanation: "May" expressing a wish is followed by the base verb.
+
+Q113. She might not ___ the invitation.
+A) Accept
+B) Accepts
+C) Accepted
+D) Accepting
+Answer: A) Accept
+Explanation: "Might not" is followed by the base form of the verb.
+
+Q114. Which sentence uses "may" to express possibility?
+A) May I use your pen?
+B) May God bless you!
+C) The results may be announced tomorrow.
+D) You may leave now.
+Answer: C) The results may be announced tomorrow.
+Explanation: "May" indicates that the announcement is possible.
+
+Q115. Change into Indirect Speech: She said, "I may join the course."
+A) She said that she might joined the course.
+B) She said that she might join the course.
+C) She said that she must join the course.
+D) She said that she might to join the course.
+Answer: B) She said that she might join the course.
+Explanation: "May" generally changes to "might" in reported speech.
+
+Q116. Which sentence correctly expresses a hypothetical possibility?
+A) If I had a bicycle, I might travelled more.
+B) If I had a bicycle, I might to travel more.
+C) If I had a bicycle, I might travelling more.
+D) If I had a bicycle, I might travel more.
+Answer: D) If I had a bicycle, I might travel more.
+Explanation: "Might" expresses a possible result of an imagined condition.
+
+Q117. The missing documents ___ be inside the cupboard.
+A) May
+B) Mays
+C) May to
+D) Are may
+Answer: A) May
+Explanation: "May" expresses a possible present situation.
+
+Q118. Which sentence correctly uses "might have"?
+A) He might have wrote the letter.
+B) He might have write the letter.
+C) He might have written the letter.
+D) He might has written the letter.
+Answer: C) He might have written the letter.
+Explanation: "Might have" is followed by the past participle.
+
+Q119. Which modal is conventionally used at the beginning of a prayer?
+A) Could
+B) May
+C) Must
+D) Would
+Answer: B) May
+Explanation: "May" is commonly used to introduce prayers and blessings.
+
+Q120. Which statement about "may" and "might" is incorrect?
+A) Both can express possibility.
+B) May can express formal permission.
+C) Might can express hypothetical possibility.
+D) Both require "to" before the main verb.
+Answer: D) Both require "to" before the main verb.
+Explanation: Both "may" and "might" are followed by the bare infinitive.
+
+Q121. ___ I open the window for you?
+A) Shall
+B) Must to
+C) Ought
+D) Need to
+Answer: A) Shall
+Explanation: "Shall I" is commonly used to make an offer.
+
+Q122. You ___ respect your parents.
+A) Should respects
+B) Should to respect
+C) Should respect
+D) Should respecting
+Answer: C) Should respect
+Explanation: "Should" expresses advice or moral responsibility.
+
+Q123. Which modal is commonly used to give advice?
+A) Might
+B) Should
+C) Will
+D) Can
+Answer: B) Should
+Explanation: "Should" expresses recommendations and advice.
+
+Q124. ___ we go for a walk?
+A) Must to
+B) Ought
+C) Need to
+D) Shall
+Answer: D) Shall
+Explanation: "Shall we" is commonly used to make a suggestion.
+
+Q125. Students ___ revise their lessons regularly.
+A) Should
+B) Shoulds
+C) Should to
+D) Are should
+Answer: A) Should
+Explanation: "Should" expresses advice regarding regular study.
+
+Q126. Which sentence is grammatically correct?
+A) You should studies harder.
+B) You should to study harder.
+C) You should study harder.
+D) You should studying harder.
+Answer: C) You should study harder.
+Explanation: "Should" is followed by the base form of the verb.
+
+Q127. According to traditional school grammar, which modal is used with "I" and "we" to express simple futurity?
+A) Might
+B) Shall
+C) Could
+D) Must
+Answer: B) Shall
+Explanation: Traditional grammar uses "shall" with first-person subjects for simple futurity.
+
+Q128. You ___ not waste your valuable time.
+A) Should to
+B) Shoulds
+C) Are should
+D) Should
+Answer: D) Should
+Explanation: "Should not" expresses negative advice.
+
+Q129. Which sentence expresses a suggestion?
+A) Shall we visit the museum?
+B) He can visit the museum.
+C) She visited the museum.
+D) They must visit the museum.
+Answer: A) Shall we visit the museum?
+Explanation: "Shall we" introduces a suggestion involving the speaker and listener.
+
+Q130. You look tired. You ___ take some rest.
+A) Should takes
+B) Should taking
+C) Should take
+D) Should to take
+Answer: C) Should take
+Explanation: "Should" is used to recommend a suitable action.
+
+Q131. Which is the correct negative form of "should"?
+A) Do not should
+B) Should not
+C) Should not to
+D) Does not should
+Answer: B) Should not
+Explanation: The negative is formed by adding "not" after the modal.
+
+Q132. Which is the contracted form of "should not"?
+A) Shan't
+B) Couldn't
+C) Wouldn't
+D) Shouldn't
+Answer: D) Shouldn't
+Explanation: "Shouldn't" is the contraction of "should not".
+
+Q133. Which is the contracted form of "shall not"?
+A) Shan't
+B) Shouldn't
+C) Won't
+D) Can't
+Answer: A) Shan't
+Explanation: "Shan't" is the traditional contraction of "shall not".
+
+Q134. You ___ have informed me earlier.
+A) Should has
+B) Should had
+C) Should
+D) Should having
+Answer: C) Should
+Explanation: "Should have informed" expresses criticism of a past omission.
+
+Q135. Which sentence expresses regret about a past action?
+A) I shall study tomorrow.
+B) I should have studied harder.
+C) I can study English.
+D) I may study tonight.
+Answer: B) I should have studied harder.
+Explanation: "Should have + past participle" can express regret about an action not performed.
+
+Q136. Choose the correct question.
+A) Do we shall begin?
+B) Shall we begins?
+C) Shall we to begin?
+D) Shall we begin?
+Answer: D) Shall we begin?
+Explanation: A modal question follows modal + subject + base verb.
+
+Q137. ___ I carry your bag?
+A) Shall
+B) Ought
+C) Must to
+D) Need to
+Answer: A) Shall
+Explanation: "Shall I" is used to offer assistance.
+
+Q138. You ___ eat more fresh vegetables.
+A) Should eats
+B) Should eating
+C) Should eat
+D) Should to eat
+Answer: C) Should eat
+Explanation: "Should" expresses a recommendation.
+
+Q139. Which sentence expresses expectation?
+A) Shall I help you?
+B) The train should arrive soon.
+C) You must leave immediately.
+D) He could swim at five.
+Answer: B) The train should arrive soon.
+Explanation: "Should" can indicate an expected event.
+
+Q140. You should ___ honest in your dealings.
+A) Are
+B) Been
+C) Being
+D) Be
+Answer: D) Be
+Explanation: The base form "be" follows the modal "should".
+
+Q141. Which sentence gives negative advice?
+A) You should not tell lies.
+B) You may leave now.
+C) Shall we go outside?
+D) He can read English.
+Answer: A) You should not tell lies.
+Explanation: "Should not" advises someone against an action.
+
+Q142. We ___ help people in need.
+A) Should helping
+B) Should to help
+C) Should help
+D) Should helps
+Answer: C) Should help
+Explanation: "Should" expresses moral responsibility.
+
+Q143. ___ we start the discussion now?
+A) Ought
+B) Shall
+C) Must to
+D) Need to
+Answer: B) Shall
+Explanation: "Shall we" is used to suggest a joint action.
+
+Q144. Choose the correct sentence.
+A) He should has completed his homework.
+B) He should have complete his homework.
+C) He should had completed his homework.
+D) He should have completed his homework.
+Answer: D) He should have completed his homework.
+Explanation: The correct structure is should have + past participle.
+
+Q145. Children ___ obey reasonable school rules.
+A) Should
+B) Shoulds
+C) Should to
+D) Are should
+Answer: A) Should
+Explanation: "Should" expresses duty or appropriate behaviour.
+
+Q146. Which sentence expresses an offer?
+A) You should clean the room.
+B) He should arrive soon.
+C) Shall I bring you some water?
+D) They should study harder.
+Answer: C) Shall I bring you some water?
+Explanation: "Shall I" is commonly used to offer something.
+
+Q147. She should ___ more carefully.
+A) Drives
+B) Drive
+C) Drove
+D) Driving
+Answer: B) Drive
+Explanation: The base form of the verb follows "should".
+
+Q148. You ___ have spoken so rudely to your teacher.
+A) Should has not
+B) Should had not
+C) Should not having
+D) Should not
+Answer: D) Should not
+Explanation: "Should not have spoken" expresses criticism of a past action.
+
+Q149. Which sentence expresses past criticism?
+A) You should not have wasted your money.
+B) You shall receive your money.
+C) You can save money.
+D) You may borrow money.
+Answer: A) You should not have wasted your money.
+Explanation: "Should not have + past participle" criticises an undesirable past action.
+
+Q150. According to traditional school grammar, complete the sentence expressing simple futurity: "We ___ return tomorrow."
+A) Should to
+B) Shall to
+C) Shall
+D) Are shall
+Answer: C) Shall
+Explanation: "Shall" is traditionally used with "we" to express simple futurity.
+
+Q151. What ___ I do to improve my English?
+A) Should to
+B) Should
+C) Shoulds
+D) Am should
+Answer: B) Should
+Explanation: "Should" is used when asking for advice.
+
+Q152. Which sentence correctly asks for advice?
+A) What do I should do?
+B) What should I doing?
+C) What should I to do?
+D) What should I do?
+Answer: D) What should I do?
+Explanation: The question follows WH-word + modal + subject + base verb.
+
+Q153. You should ___ your promises.
+A) Keep
+B) Keeps
+C) Kept
+D) Keeping
+Answer: A) Keep
+Explanation: "Should" is followed by the bare infinitive.
+
+Q154. Which sentence expresses moral duty?
+A) It might rain tonight.
+B) She can sing well.
+C) We should respect the elderly.
+D) Shall I open the door?
+Answer: C) We should respect the elderly.
+Explanation: "Should" expresses moral responsibility.
+
+Q155. ___ I switch on the fan?
+A) Ought
+B) Shall
+C) Must to
+D) Need to
+Answer: B) Shall
+Explanation: "Shall I" is used to offer an action or seek the listener's preference.
+
+Q156. Which sentence is incorrect?
+A) You should exercise regularly.
+B) Shall we begin the lesson?
+C) He should be careful.
+D) She should to complete her work.
+Answer: D) She should to complete her work.
+Explanation: "Should" must not be followed by "to" before the main verb.
+
+Q157. The parcel was dispatched yesterday. It ___ arrive today.
+A) Should
+B) Shoulds
+C) Should to
+D) Is should
+Answer: A) Should
+Explanation: "Should" expresses an expected event.
+
+Q158. Choose the correct sentence.
+A) We shall goes tomorrow.
+B) We shall going tomorrow.
+C) We shall go tomorrow.
+D) We shall to go tomorrow.
+Answer: C) We shall go tomorrow.
+Explanation: "Shall" is followed by the base form of the verb.
+
+Q159. You ___ avoid unnecessary arguments.
+A) Should avoids
+B) Should avoid
+C) Should avoiding
+D) Should to avoid
+Answer: B) Should avoid
+Explanation: "Should" is used to give advice.
+
+Q160. Which sentence expresses a formal requirement?
+A) The applicant may sign the form.
+B) The applicant could sign the form.
+C) The applicant might sign the form.
+D) The applicant shall sign the form before submission.
+Answer: D) The applicant shall sign the form before submission.
+Explanation: "Shall" can express mandatory requirements in formal documents.
+
+Q161. He should have ___ the truth.
+A) Told
+B) Tell
+C) Tells
+D) Telling
+Answer: A) Told
+Explanation: "Should have" is followed by the past participle.
+
+Q162. ___ we invite our neighbours to the party?
+A) Should to
+B) Ought
+C) Shall
+D) Must to
+Answer: C) Shall
+Explanation: "Shall we" is used to propose a joint action.
+
+Q163. Which sentence expresses an expectation rather than advice?
+A) You should drink enough water.
+B) The results should be available by Monday.
+C) Students should respect their teachers.
+D) You should complete your homework.
+Answer: B) The results should be available by Monday.
+Explanation: "Should" indicates an expected outcome.
+
+Q164. She should not ___ so much time on unnecessary activities.
+A) Spends
+B) Spent
+C) Spending
+D) Spend
+Answer: D) Spend
+Explanation: "Should not" is followed by the base form of the verb.
+
+Q165. Which modal completes the formal offer: "___ I arrange a taxi for you?"
+A) Shall
+B) Ought
+C) Need to
+D) Must to
+Answer: A) Shall
+Explanation: "Shall I" is a conventional expression for making an offer.
+
+Q166. Choose the correct sentence.
+A) You should have went home earlier.
+B) You should has gone home earlier.
+C) You should have gone home earlier.
+D) You should had gone home earlier.
+Answer: C) You should have gone home earlier.
+Explanation: "Gone" is the past participle of "go".
+
+Q167. People ___ protect the environment.
+A) Should protects
+B) Should protect
+C) Should to protect
+D) Should protecting
+Answer: B) Should protect
+Explanation: "Should" expresses social and moral responsibility.
+
+Q168. Which sentence asks for a suggestion?
+A) He shall return tomorrow.
+B) You should eat properly.
+C) They should arrive soon.
+D) Where shall we meet?
+Answer: D) Where shall we meet?
+Explanation: "Shall we" is used to seek a suggestion about a joint action.
+
+Q169. What is the correct structure after "should"?
+A) Should + base verb
+B) Should + to-infinitive
+C) Should + past tense verb
+D) Should + verb-ing without an auxiliary
+Answer: A) Should + base verb
+Explanation: "Should" is a modal auxiliary followed by the bare infinitive.
+
+Q170. You should have ___ your assignment yesterday.
+A) Complete
+B) Completes
+C) Completed
+D) Completing
+Answer: C) Completed
+Explanation: Should have + past participle expresses an unfulfilled past obligation.
+
+Q171. Which sentence correctly expresses advice?
+A) You should to exercise daily.
+B) You should exercise daily.
+C) You should exercises daily.
+D) You should exercised daily.
+Answer: B) You should exercise daily.
+Explanation: "Should" is followed by the base verb.
+
+Q172. Choose the correct short answer: "Should I apologise?"
+A) Yes, you do should.
+B) Yes, you are should.
+C) Yes, you should to.
+D) Yes, you should.
+Answer: D) Yes, you should.
+Explanation: A short answer repeats the modal auxiliary.
+
+Q173. ___ I read the next paragraph aloud?
+A) Shall
+B) Ought
+C) Need to
+D) Must to
+Answer: A) Shall
+Explanation: "Shall I" is used to seek instructions or offer an action.
+
+Q174. Which sentence correctly expresses past regret?
+A) I should have spoke politely.
+B) I should has spoken politely.
+C) I should have spoken politely.
+D) I should had spoken politely.
+Answer: C) I should have spoken politely.
+Explanation: "Spoken" is the correct past participle after "should have".
+
+Q175. What does "should" express in the sentence "You should visit the library regularly"?
+A) Past ability
+B) Advice
+C) Formal permission
+D) Past habit
+Answer: B) Advice
+Explanation: "Should" recommends a beneficial action.
+
+Q176. Which sentence correctly uses "shall not"?
+A) I shall not to forget your kindness.
+B) I shall not forgot your kindness.
+C) I shall not forgetting your kindness.
+D) I shall not forget your kindness.
+Answer: D) I shall not forget your kindness.
+Explanation: "Shall not" is followed by the base verb.
+
+Q177. Which modal is most suitable for making a suggestion beginning with "we"?
+A) Shall
+B) Must to
+C) Ought
+D) Need to
+Answer: A) Shall
+Explanation: "Shall we" is a common structure for making suggestions.
+
+Q178. Choose the correct passive construction.
+A) The rules should followed.
+B) The rules should be follow.
+C) The rules should be followed.
+D) The rules should been followed.
+Answer: C) The rules should be followed.
+Explanation: The modal passive structure is should + be + past participle.
+
+Q179. What does "should have" commonly express?
+A) Present ability only
+B) Past regret, criticism or unfulfilled duty
+C) Formal permission only
+D) A definite future event
+Answer: B) Past regret, criticism or unfulfilled duty
+Explanation: "Should have + past participle" often refers to an action that was desirable but did not happen.
+
+Q180. Which statement about "shall" and "should" is correct?
+A) Both express only past ability.
+B) Both require "to" before the main verb.
+C) Neither can express a suggestion.
+D) Shall commonly expresses offers or suggestions, while should commonly expresses advice.
+Answer: D) Shall commonly expresses offers or suggestions, while should commonly expresses advice.
+Explanation: "Shall" and "should" have different common functions in modern English.
+
+Q181. I ___ visit my uncle tomorrow.
+A) Will
+B) Wills
+C) Will to
+D) Am will
+Answer: A) Will
+Explanation: "Will" is commonly used to express future actions.
+
+Q182. Which modal is commonly used to make a polite request?
+A) Must to
+B) Ought
+C) Would
+D) Need to
+Answer: C) Would
+Explanation: "Would you" is a polite way of making a request.
+
+Q183. She ___ complete her project next week.
+A) Will completes
+B) Will complete
+C) Will completing
+D) Will to complete
+Answer: B) Will complete
+Explanation: "Will" is followed by the base form of the verb.
+
+Q184. ___ you please close the door?
+A) Must to
+B) Ought
+C) Need to
+D) Would
+Answer: D) Would
+Explanation: "Would" is used to make polite requests.
+
+Q185. Which sentence expresses a future prediction?
+A) It will rain tomorrow.
+B) It rained yesterday.
+C) It is raining now.
+D) It used to rain frequently.
+Answer: A) It will rain tomorrow.
+Explanation: "Will" can express a prediction about the future.
+
+Q186. If I were rich, I ___ help poor people.
+A) Will helped
+B) Would helped
+C) Would help
+D) Would helping
+Answer: C) Would help
+Explanation: "Would" expresses the result of an imaginary condition.
+
+Q187. Which is the correct negative form of "will"?
+A) Does not will
+B) Will not
+C) Will not to
+D) Do not will
+Answer: B) Will not
+Explanation: The negative form is created by placing "not" after "will".
+
+Q188. Which is the contracted form of "will not"?
+A) Wouldn't
+B) Shan't
+C) Shouldn't
+D) Won't
+Answer: D) Won't
+Explanation: "Won't" is the contraction of "will not".
+
+Q189. Which is the contracted form of "would not"?
+A) Wouldn't
+B) Won't
+C) Couldn't
+D) Shouldn't
+Answer: A) Wouldn't
+Explanation: "Wouldn't" is the contraction of "would not".
+
+Q190. When we were children, we ___ play in the garden every evening.
+A) Will
+B) Would to
+C) Would
+D) Woulds
+Answer: C) Would
+Explanation: "Would" can describe repeated actions or habits in the past.
+
+Q191. Choose the correct sentence.
+A) He will comes tomorrow.
+B) He will come tomorrow.
+C) He will to come tomorrow.
+D) He will coming tomorrow.
+Answer: B) He will come tomorrow.
+Explanation: "Will" is followed by the bare infinitive.
+
+Q192. ___ you like a cup of tea?
+A) Must
+B) Ought
+C) Need
+D) Would
+Answer: D) Would
+Explanation: "Would you like" is used to make a polite offer.
+
+Q193. I promise that I ___ return your book tomorrow.
+A) Will
+B) Wills
+C) Will to
+D) Am will
+Answer: A) Will
+Explanation: "Will" expresses a promise or commitment.
+
+Q194. Which sentence expresses a hypothetical situation?
+A) I will visit Delhi tomorrow.
+B) I visited Delhi last year.
+C) I would visit Delhi if I had enough money.
+D) I am visiting Delhi now.
+Answer: C) I would visit Delhi if I had enough money.
+Explanation: "Would" expresses the result of an imagined condition.
+
+Q195. Change into Indirect Speech: He said, "I will help you."
+A) He said that he will helped me.
+B) He said that he would help me.
+C) He said that he would helped me.
+D) He said that he would to help me.
+Answer: B) He said that he would help me.
+Explanation: "Will" generally changes to "would" after a past reporting verb.
+
+Q196. Which sentence correctly expresses a polite preference?
+A) I would likes some coffee.
+B) I would liking some coffee.
+C) I would to like some coffee.
+D) I would like some coffee.
+Answer: D) I would like some coffee.
+Explanation: "Would like" politely expresses a desire or preference.
+
+Q197. She ___ be studying at this time tomorrow.
+A) Will
+B) Wills
+C) Will to
+D) Is will
+Answer: A) Will
+Explanation: Will + be + verb-ing forms the Future Continuous Tense.
+
+Q198. If you had invited me, I ___ have attended the party.
+A) Will
+B) Would has
+C) Would
+D) Would had
+Answer: C) Would
+Explanation: Would have + past participle expresses an unreal past result.
+
+Q199. Which sentence expresses a repeated past habit?
+A) He will walk every morning.
+B) My grandfather would walk every morning when he was young.
+C) He is walking now.
+D) He may walk tomorrow.
+Answer: B) My grandfather would walk every morning when he was young.
+Explanation: "Would" can describe repeated actions in the past.
+
+Q200. Which statement about "will" and "would" is correct?
+A) Both are followed by "to" before the main verb.
+B) Both express only present ability.
+C) Would is used only for future predictions.
+D) Will commonly expresses futurity, while would can express politeness, past habits and hypothetical situations.
+Answer: D) Will commonly expresses futurity, while would can express politeness, past habits and hypothetical situations.
+Explanation: "Will" and "would" are modal auxiliaries with several grammatical functions.
+
