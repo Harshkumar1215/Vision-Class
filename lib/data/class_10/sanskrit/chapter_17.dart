@@ -8,7 +8,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-001',
       question: "समासः — “राजपुत्रः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["कृष्णः सर्पः", "देवस्य आलयः", "राज्ञः पुत्रः", "दुःखेन पीडितः"],
+      options: [
+        "कृष्णः सर्पः",
+        "देवस्य आलयः",
+        "राज्ञः पुत्रः",
+        "दुःखेन पीडितः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -20,7 +25,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-003',
       question: "समासः — “गुरुपुत्रः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["विधिम् अनतिक्रम्य", "देवस्य आलयः", "शोकेन आकुलः", "गुरोः पुत्रः"],
+      options: [
+        "विधिम् अनतिक्रम्य",
+        "देवस्य आलयः",
+        "शोकेन आकुलः",
+        "गुरोः पुत्रः",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -56,7 +66,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-009',
       question: "समासः — “विद्यालयः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["दिनं दिनं प्रति", "शोकेन आकुलः", "सुखं च दुःखं च", "विद्यायाः आलयः"],
+      options: [
+        "दिनं दिनं प्रति",
+        "शोकेन आकुलः",
+        "सुखं च दुःखं च",
+        "विद्यायाः आलयः",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -68,7 +83,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-011',
       question: "समासः — “जलपात्रम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पुस्तकानाम् आलयः", "परिवारेण सह", "जले चरति इति", "जलस्य पात्रम्"],
+      options: [
+        "पुस्तकानाम् आलयः",
+        "परिवारेण सह",
+        "जले चरति इति",
+        "जलस्य पात्रम्",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -92,7 +112,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-015',
       question: "समासः — “पुस्तकालयः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पुस्तकानाम् आलयः", "ग्रामं गतः", "हस्तेन लिखितम्", "रामः च लक्ष्मणः च"],
+      options: [
+        "पुस्तकानाम् आलयः",
+        "ग्रामं गतः",
+        "हस्तेन लिखितम्",
+        "रामः च लक्ष्मणः च",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -104,7 +129,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-017',
       question: "समासः — “गङ्गाजलम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["महान् पुरुषः", "गङ्गायाः जलम्", "दिनं दिनं प्रति", "गृहे स्थितः"],
+      options: [
+        "महान् पुरुषः",
+        "गङ्गायाः जलम्",
+        "दिनं दिनं प्रति",
+        "गृहे स्थितः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -140,7 +170,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-023',
       question: "समासः — “स्वर्गप्राप्तः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["गुरोः पुत्रः", "माता च पिता च", "स्वर्गं प्राप्तः", "चत्वारः भुजाः यस्य सः"],
+      options: [
+        "गुरोः पुत्रः",
+        "माता च पिता च",
+        "स्वर्गं प्राप्तः",
+        "चत्वारः भुजाः यस्य सः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -164,7 +199,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-027',
       question: "समासः — “हस्तलिखितम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पङ्के जायते इति", "पुस्तकानाम् आलयः", "हस्तेन लिखितम्", "भयात् मुक्तः"],
+      options: [
+        "पङ्के जायते इति",
+        "पुस्तकानाम् आलयः",
+        "हस्तेन लिखितम्",
+        "भयात् मुक्तः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -176,7 +216,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-029',
       question: "समासः — “शोकाकुलः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["हस्तेन लिखितम्", "दिनं दिनं प्रति", "पीतम् अम्बरं यस्य सः", "शोकेन आकुलः"],
+      options: [
+        "हस्तेन लिखितम्",
+        "दिनं दिनं प्रति",
+        "पीतम् अम्बरं यस्य सः",
+        "शोकेन आकुलः",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -188,7 +233,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-031',
       question: "समासः — “धनहीनः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पुस्तकानाम् आलयः", "धनेन हीनः", "चोरात् भयम्", "त्रीणि नेत्राणि यस्य सः"],
+      options: [
+        "पुस्तकानाम् आलयः",
+        "धनेन हीनः",
+        "चोरात् भयम्",
+        "त्रीणि नेत्राणि यस्य सः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -200,7 +250,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-033',
       question: "समासः — “गुरुदक्षिणा” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["गुरवे दक्षिणा", "कुम्भं करोति इति", "पीतम् अम्बरं यस्य सः", "फलानि च पुष्पाणि च"],
+      options: [
+        "गुरवे दक्षिणा",
+        "कुम्भं करोति इति",
+        "पीतम् अम्बरं यस्य सः",
+        "फलानि च पुष्पाणि च",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -248,7 +303,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-041',
       question: "समासः — “गृहस्थितः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["जलस्य पात्रम्", "गुरवे दक्षिणा", "विधिम् अनतिक्रम्य", "गृहे स्थितः"],
+      options: [
+        "जलस्य पात्रम्",
+        "गुरवे दक्षिणा",
+        "विधिम् अनतिक्रम्य",
+        "गृहे स्थितः",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -260,7 +320,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-043',
       question: "समासः — “जलचरः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["ग्रामं गतः", "राज्ञः पुत्रः", "स्वर्गं प्राप्तः", "जले चरति इति"],
+      options: [
+        "ग्रामं गतः",
+        "राज्ञः पुत्रः",
+        "स्वर्गं प्राप्तः",
+        "जले चरति इति",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -272,7 +337,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-045',
       question: "समासः — “कुम्भकारः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["ग्रामं गतः", "कुम्भं करोति इति", "देवस्य आलयः", "विद्यायाः आलयः"],
+      options: [
+        "ग्रामं गतः",
+        "कुम्भं करोति इति",
+        "देवस्य आलयः",
+        "विद्यायाः आलयः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -284,7 +354,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-047',
       question: "समासः — “ग्रामवासी” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["गङ्गायाः जलम्", "ग्रामे वसति इति", "हरिः च हरः च", "देवस्य आलयः"],
+      options: [
+        "गङ्गायाः जलम्",
+        "ग्रामे वसति इति",
+        "हरिः च हरः च",
+        "देवस्य आलयः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -296,7 +371,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-049',
       question: "समासः — “पङ्कजम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["देवस्य आलयः", "पङ्के जायते इति", "गुरुः च शिष्यः च", "नीलं कमलम्"],
+      options: [
+        "देवस्य आलयः",
+        "पङ्के जायते इति",
+        "गुरुः च शिष्यः च",
+        "नीलं कमलम्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -308,7 +388,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-051',
       question: "समासः — “नीलकमलम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["राज्ञः पुत्रः", "रामः च लक्ष्मणः च", "नीलं कमलम्", "स्वर्गं प्राप्तः"],
+      options: [
+        "राज्ञः पुत्रः",
+        "रामः च लक्ष्मणः च",
+        "नीलं कमलम्",
+        "स्वर्गं प्राप्तः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -320,7 +405,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-053',
       question: "समासः — “महापुरुषः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["विधिम् अनतिक्रम्य", "महान् पुरुषः", "त्रीणि नेत्राणि यस्य सः", "गङ्गायाः समीपम्"],
+      options: [
+        "विधिम् अनतिक्रम्य",
+        "महान् पुरुषः",
+        "त्रीणि नेत्राणि यस्य सः",
+        "गङ्गायाः समीपम्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -332,7 +422,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-055',
       question: "समासः — “श्वेतवस्त्रम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["विधिम् अनतिक्रम्य", "शक्तिम् अनतिक्रम्य", "श्वेतं वस्त्रम्", "हरिः च हरः च"],
+      options: [
+        "विधिम् अनतिक्रम्य",
+        "शक्तिम् अनतिक्रम्य",
+        "श्वेतं वस्त्रम्",
+        "हरिः च हरः च",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -356,7 +451,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-059',
       question: "समासः — “रक्तपुष्पम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["सुखं च दुःखं च", "गृहस्य द्वारम्", "ग्रामे वसति इति", "रक्तं पुष्पम्"],
+      options: [
+        "सुखं च दुःखं च",
+        "गृहस्य द्वारम्",
+        "ग्रामे वसति इति",
+        "रक्तं पुष्पम्",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -368,7 +468,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-061',
       question: "समासः — “पीतवस्त्रम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["दिनं च रात्रिः च", "रक्तं पुष्पम्", "गङ्गायाः जलम्", "पीतं वस्त्रम्"],
+      options: [
+        "दिनं च रात्रिः च",
+        "रक्तं पुष्पम्",
+        "गङ्गायाः जलम्",
+        "पीतं वस्त्रम्",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -380,7 +485,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-063',
       question: "समासः — “त्रिनेत्रः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["महान् पुरुषः", "त्रीणि नेत्राणि यस्य सः", "फलस्य रसः", "ग्रामं गतः"],
+      options: [
+        "महान् पुरुषः",
+        "त्रीणि नेत्राणि यस्य सः",
+        "फलस्य रसः",
+        "ग्रामं गतः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -392,7 +502,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-065',
       question: "समासः — “दशाननः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["दश आननानि यस्य सः", "फलस्य रसः", "रामः च लक्ष्मणः च", "शक्तिम् अनतिक्रम्य"],
+      options: [
+        "दश आननानि यस्य सः",
+        "फलस्य रसः",
+        "रामः च लक्ष्मणः च",
+        "शक्तिम् अनतिक्रम्य",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -404,7 +519,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-067',
       question: "समासः — “लम्बोदरः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["धनेन हीनः", "लम्बम् उदरं यस्य सः", "देवस्य आलयः", "पीतं वस्त्रम्"],
+      options: [
+        "धनेन हीनः",
+        "लम्बम् उदरं यस्य सः",
+        "देवस्य आलयः",
+        "पीतं वस्त्रम्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -416,7 +536,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-069',
       question: "समासः — “चतुर्भुजः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["दिनं च रात्रिः च", "चत्वारः भुजाः यस्य सः", "नीलः कण्ठः यस्य सः", "विधिम् अनतिक्रम्य"],
+      options: [
+        "दिनं च रात्रिः च",
+        "चत्वारः भुजाः यस्य सः",
+        "नीलः कण्ठः यस्य सः",
+        "विधिम् अनतिक्रम्य",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -428,7 +553,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-071',
       question: "समासः — “नीलकण्ठः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पुस्तकानाम् आलयः", "नीलः कण्ठः यस्य सः", "ग्रामं गतः", "गृहे स्थितः"],
+      options: [
+        "पुस्तकानाम् आलयः",
+        "नीलः कण्ठः यस्य सः",
+        "ग्रामं गतः",
+        "गृहे स्थितः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -440,7 +570,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-073',
       question: "समासः — “पीताम्बरः” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["पीतम् अम्बरं यस्य सः", "गृहस्य द्वारम्", "गुरुः च शिष्यः च", "दिनं दिनं प्रति"],
+      options: [
+        "पीतम् अम्बरं यस्य सः",
+        "गृहस्य द्वारम्",
+        "गुरुः च शिष्यः च",
+        "दिनं दिनं प्रति",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -452,7 +587,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-075',
       question: "समासः — “प्रतिदिनम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["हरिः च हरः च", "विद्यायाः आलयः", "जलस्य पात्रम्", "दिनं दिनं प्रति"],
+      options: [
+        "हरिः च हरः च",
+        "विद्यायाः आलयः",
+        "जलस्य पात्रम्",
+        "दिनं दिनं प्रति",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -464,7 +604,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-077',
       question: "समासः — “उपगङ्गम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["विद्यायाः आलयः", "फलानि च पुष्पाणि च", "गङ्गायाः समीपम्", "भयस्य अभावः"],
+      options: [
+        "विद्यायाः आलयः",
+        "फलानि च पुष्पाणि च",
+        "गङ्गायाः समीपम्",
+        "भयस्य अभावः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -476,7 +621,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-079',
       question: "समासः — “सपरिवारम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["विद्यायाः आलयः", "परिवारेण सह", "गुरुः च शिष्यः च", "गङ्गायाः जलम्"],
+      options: [
+        "विद्यायाः आलयः",
+        "परिवारेण सह",
+        "गुरुः च शिष्यः च",
+        "गङ्गायाः जलम्",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -488,7 +638,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-081',
       question: "समासः — “यथाशक्ति” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["रक्तं पुष्पम्", "शक्तिम् अनतिक्रम्य", "पीतम् अम्बरं यस्य सः", "धनेन हीनः"],
+      options: [
+        "रक्तं पुष्पम्",
+        "शक्तिम् अनतिक्रम्य",
+        "पीतम् अम्बरं यस्य सः",
+        "धनेन हीनः",
+      ],
       correctIndex: 1,
     ),
     SanskritMcq(
@@ -512,7 +667,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-085',
       question: "समासः — “मातापितरौ” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["गुरवे दक्षिणा", "गुरुः च शिष्यः च", "माता च पिता च", "गङ्गायाः जलम्"],
+      options: [
+        "गुरवे दक्षिणा",
+        "गुरुः च शिष्यः च",
+        "माता च पिता च",
+        "गङ्गायाः जलम्",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -524,7 +684,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-087',
       question: "समासः — “रामलक्ष्मणौ” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["वने वासः", "दिनं दिनं प्रति", "रामः च लक्ष्मणः च", "त्रीणि नेत्राणि यस्य सः"],
+      options: [
+        "वने वासः",
+        "दिनं दिनं प्रति",
+        "रामः च लक्ष्मणः च",
+        "त्रीणि नेत्राणि यस्य सः",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
@@ -536,7 +701,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-089',
       question: "समासः — “सुखदुःखे” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["देवस्य आलयः", "गङ्गायाः जलम्", "चत्वारः भुजाः यस्य सः", "सुखं च दुःखं च"],
+      options: [
+        "देवस्य आलयः",
+        "गङ्गायाः जलम्",
+        "चत्वारः भुजाः यस्य सः",
+        "सुखं च दुःखं च",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -548,7 +718,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-091',
       question: "समासः — “दिनरात्रम्” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["दिनं च रात्रिः च", "पीतं वस्त्रम्", "विधिम् अनतिक्रम्य", "कुम्भं करोति इति"],
+      options: [
+        "दिनं च रात्रिः च",
+        "पीतं वस्त्रम्",
+        "विधिम् अनतिक्रम्य",
+        "कुम्भं करोति इति",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -560,7 +735,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-093',
       question: "समासः — “फलपुष्पाणि” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["फलानि च पुष्पाणि च", "धनेन हीनः", "फलस्य रसः", "जलस्य पात्रम्"],
+      options: [
+        "फलानि च पुष्पाणि च",
+        "धनेन हीनः",
+        "फलस्य रसः",
+        "जलस्य पात्रम्",
+      ],
       correctIndex: 0,
     ),
     SanskritMcq(
@@ -584,7 +764,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-097',
       question: "समासः — “गुरुशिष्यौ” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["शक्तिम् अनतिक्रम्य", "जलस्य पात्रम्", "पङ्के जायते इति", "गुरुः च शिष्यः च"],
+      options: [
+        "शक्तिम् अनतिक्रम्य",
+        "जलस्य पात्रम्",
+        "पङ्के जायते इति",
+        "गुरुः च शिष्यः च",
+      ],
       correctIndex: 3,
     ),
     SanskritMcq(
@@ -596,7 +781,12 @@ const sanskritChapter17 = SanskritChapter(
     SanskritMcq(
       id: 'BSEB-10-SAN-17-099',
       question: "समासः — “यथाविधि” इत्यस्य समासविग्रहम् चिनुत।",
-      options: ["त्रीणि नेत्राणि यस्य सः", "भयस्य अभावः", "विधिम् अनतिक्रम्य", "रक्तं पुष्पम्"],
+      options: [
+        "त्रीणि नेत्राणि यस्य सः",
+        "भयस्य अभावः",
+        "विधिम् अनतिक्रम्य",
+        "रक्तं पुष्पम्",
+      ],
       correctIndex: 2,
     ),
     SanskritMcq(
