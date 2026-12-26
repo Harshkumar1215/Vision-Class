@@ -6,9 +6,10 @@ import 'internet_connectivity_manager.dart';
 import 'no_internet_dialog.dart';
 
 class MandatoryConnectivityGate extends StatefulWidget {
-  const MandatoryConnectivityGate({super.key, required this.child});
+  const MandatoryConnectivityGate({super.key, required this.child, this.manager});
 
   final Widget child;
+  final InternetConnectivityManager? manager;
 
   @override
   State<MandatoryConnectivityGate> createState() =>
@@ -17,7 +18,7 @@ class MandatoryConnectivityGate extends StatefulWidget {
 
 class _MandatoryConnectivityGateState extends State<MandatoryConnectivityGate>
     with WidgetsBindingObserver {
-  final manager = InternetConnectivityManager.instance;
+  late final manager = widget.manager ?? InternetConnectivityManager.instance;
 
   @override
   void initState() {
@@ -29,6 +30,7 @@ class _MandatoryConnectivityGateState extends State<MandatoryConnectivityGate>
   @override
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
+    manager.pause();
     super.dispose();
   }
 
@@ -46,7 +48,7 @@ class _MandatoryConnectivityGateState extends State<MandatoryConnectivityGate>
   Widget build(BuildContext context) => ValueListenableBuilder<InternetStatus>(
     valueListenable: manager,
     builder: (context, status, _) {
-      final blocked = status != InternetStatus.connected;
+      final blocked = status == InternetStatus.disconnected;
       return PopScope(
         canPop: !blocked,
         child: Stack(

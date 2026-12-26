@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'connectivity/mandatory_connectivity_gate.dart';
 import 'design_system/theme_controller.dart';
 import 'design_system/vision_theme.dart';
 import 'screens/edit_profile_screen.dart';
@@ -35,7 +36,9 @@ class VisionClassApp extends StatelessWidget {
               data: media.copyWith(
                 disableAnimations: reduced || media.disableAnimations,
               ),
-              child: child!,
+              child: kIsWeb
+                  ? child!
+                  : MandatoryConnectivityGate(child: child!),
             );
           },
         ),

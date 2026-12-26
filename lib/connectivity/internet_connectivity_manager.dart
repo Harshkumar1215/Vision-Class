@@ -6,9 +6,13 @@ import 'package:material_ui/material_ui.dart';
 enum InternetStatus { checking, connected, disconnected }
 
 class InternetConnectivityManager extends ValueNotifier<InternetStatus> {
-  InternetConnectivityManager._() : super(InternetStatus.checking);
+  InternetConnectivityManager({Future<bool> Function()? probe})
+    : _probe = probe ?? _hasInternetAccess,
+      super(InternetStatus.checking);
 
-  static final instance = InternetConnectivityManager._();
+  static final instance = InternetConnectivityManager();
+
+  final Future<bool> Function() _probe;
 
   Timer? _timer;
   bool _checking = false;
@@ -43,7 +47,7 @@ class InternetConnectivityManager extends ValueNotifier<InternetStatus> {
       notifyListeners();
     }
 
-    final connected = await _hasInternetAccess();
+    final connected = await _probe();
     if (connected) {
       _consecutiveFailures = 0;
       value = InternetStatus.connected;
@@ -52,7 +56,7 @@ class InternetConnectivityManager extends ValueNotifier<InternetStatus> {
       // One quick confirmation avoids dialog flicker during network handover.
       if (_consecutiveFailures == 1 && value == InternetStatus.connected) {
         await Future<void>.delayed(const Duration(seconds: 2));
-        final confirmed = await _hasInternetAccess();
+        final confirmed = await _probe();
         if (confirmed) {
           _consecutiveFailures = 0;
           value = InternetStatus.connected;
@@ -69,24 +73,22 @@ class InternetConnectivityManager extends ValueNotifier<InternetStatus> {
     return value == InternetStatus.connected;
   }
 
-  Future<bool> _hasInternetAccess() async {
+  static Future<bool> _hasInternetAccess() async {
     const endpoints = <String>[
       'https://www.gstatic.com/generate_204',
       'https://www.google.com/generate_204',
     ];
     for (final endpoint in endpoints) {
       final client = HttpClient()
-        ..connectionTimeout = const Duration(seconds: 8);
+        ..connectionTimeout = const Duration(seconds: 4);
       try {
-        final request = await client
-            .getUrl(Uri.parse(endpoint))
-            .timeout(const Duration(seconds: 10));
-        request.followRedirects = false;
-        final response = await request.close().timeout(
-          const Duration(seconds: 12),
-        );
-        await response.drain<void>();
-        return response.statusCode >= 200 && response.statusCode < 500;
+        final status = await (() async {
+          final request = await client.getUrl(Uri.parse(endpoint));
+          request.followRedirects = false;
+          final response = await request.close();
+          return response.statusCode;
+        })().timeout(const Duration(seconds: 4));
+        if (status == HttpStatus.noContent) return true;
       } catch (_) {
         // Try the next lightweight endpoint.
       } finally {
