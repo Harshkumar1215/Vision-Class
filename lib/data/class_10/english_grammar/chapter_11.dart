@@ -1675,4 +1675,474 @@ C) They arrived yesterday.
 D) He bought a red shirt.
 Answer: D) He bought a red shirt.
 Explanation: "Red" is an adjective describing the colour of the shirt.
- 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 11: Parts of Speech
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 4: VERBS (70 MCQs)
+
+Q201. Which of the following is a verb?
+A) Happiness
+B) Beautiful
+C) Write
+D) Slowly
+Answer: C) Write
+Explanation: A verb expresses an action, occurrence or state of being. "Write" expresses an action.
+
+Q202. Identify the verb: "The boy plays cricket."
+A) Plays
+B) Boy
+C) The
+D) Cricket
+Answer: A) Plays
+Explanation: "Plays" expresses the action performed by the boy.
+
+Q203. Identify the verb: "She sings beautifully."
+A) She
+B) Beautifully
+C) Beautiful
+D) Sings
+Answer: D) Sings
+Explanation: "Sings" describes the action performed by the subject.
+
+Q204. Which of the following is an action verb?
+A) Beautiful
+B) Jump
+C) Happiness
+D) Slowly
+Answer: B) Jump
+Explanation: An action verb expresses a physical or mental action.
+
+Q205. Identify the main verb: "He is reading a newspaper."
+A) He
+B) Is
+C) Reading
+D) Newspaper
+Answer: C) Reading
+Explanation: "Reading" is the main verb expressing the action, while "is" is the helping verb.
+
+Q206. Identify the helping verb: "They are playing football."
+A) Are
+B) Playing
+C) They
+D) Football
+Answer: A) Are
+Explanation: "Are" helps the main verb form the Present Continuous Tense.
+
+Q207. Identify the auxiliary verb: "She has completed her homework."
+A) She
+B) Completed
+C) Homework
+D) Has
+Answer: D) Has
+Explanation: "Has" is an auxiliary verb used to form the Present Perfect Tense.
+
+Q208. Identify the main verb: "I have finished my work."
+A) Have
+B) Finished
+C) My
+D) Work
+Answer: B) Finished
+Explanation: "Finished" expresses the main action of the sentence.
+
+Q209. Which of the following is a modal auxiliary verb?
+A) Write
+B) Read
+C) Can
+D) Speak
+Answer: C) Can
+Explanation: "Can" is a modal auxiliary verb expressing ability, possibility or permission.
+
+Q210. She _____ swim very well.
+A) Can
+B) Has
+C) Is
+D) Does
+Answer: A) Can
+Explanation: The modal verb "can" expresses ability.
+
+Q211. You _____ obey the school rules.
+A) Are
+B) Have
+C) Were
+D) Must
+Answer: D) Must
+Explanation: "Must" expresses strong obligation or necessity.
+
+Q212. _____ I come in, Sir?
+A) Has
+B) May
+C) Does
+D) Am
+Answer: B) May
+Explanation: "May" is commonly used to ask for permission politely.
+
+Q213. You _____ respect your elders.
+A) Are
+B) Have
+C) Should
+D) Has
+Answer: C) Should
+Explanation: "Should" expresses advice or moral duty.
+
+Q214. When I was young, I _____ run very fast.
+A) Could
+B) Shall
+C) Must
+D) May
+Answer: A) Could
+Explanation: "Could" is used to express general ability in the past.
+
+Q215. Which modal verb expresses strong necessity?
+A) Might
+B) Could
+C) May
+D) Must
+Answer: D) Must
+Explanation: "Must" indicates that an action is necessary or compulsory.
+
+Q216. Which sentence contains a modal auxiliary verb?
+A) She sings a song.
+B) She can sing a song.
+C) She sang a song.
+D) She is singing a song.
+Answer: B) She can sing a song.
+Explanation: "Can" is a modal auxiliary verb that expresses ability.
+
+Q217. Identify the linking verb: "The soup tastes delicious."
+A) Soup
+B) Delicious
+C) Tastes
+D) The
+Answer: C) Tastes
+Explanation: "Tastes" connects the subject "soup" with its description "delicious".
+
+Q218. Identify the linking verb: "She became a doctor."
+A) Became
+B) She
+C) Doctor
+D) A
+Answer: A) Became
+Explanation: "Became" connects the subject with a description of her new state or identity.
+
+Q219. Which sentence contains a linking verb?
+A) He kicked the ball.
+B) She wrote a letter.
+C) They opened the door.
+D) The flowers smell sweet.
+Answer: D) The flowers smell sweet.
+Explanation: "Smell" connects the subject "flowers" with the adjective "sweet".
+
+Q220. Identify the linking verb: "The children are happy."
+A) Children
+B) Are
+C) Happy
+D) The
+Answer: B) Are
+Explanation: "Are" connects the subject with the adjective describing its state.
+
+Q221. What is a transitive verb?
+A) A verb that modifies a noun
+B) A verb that joins two clauses
+C) A verb that takes a direct object
+D) A verb that describes another verb
+Answer: C) A verb that takes a direct object
+Explanation: A transitive verb takes a direct object that receives or is affected by the action.
+
+Q222. Identify the transitive verb: "Ravi opened the door."
+A) Opened
+B) Ravi
+C) Door
+D) The
+Answer: A) Opened
+Explanation: "Opened" is transitive because it takes the direct object "the door".
+
+Q223. Which sentence contains a transitive verb?
+A) The baby sleeps.
+B) Birds fly.
+C) The sun shines.
+D) She bought a dress.
+Answer: D) She bought a dress.
+Explanation: "Bought" takes the direct object "a dress", so it is transitive.
+
+Q224. What is an intransitive verb?
+A) A verb that always takes two objects
+B) A verb that does not take a direct object
+C) A verb that describes a noun
+D) A verb that shows possession only
+Answer: B) A verb that does not take a direct object
+Explanation: An intransitive verb expresses an action without requiring a direct object.
+
+Q225. Identify the intransitive verb: "The baby cried loudly."
+A) Baby
+B) Loudly
+C) Cried
+D) The
+Answer: C) Cried
+Explanation: "Cried" does not take a direct object in this sentence.
+
+Q226. Which sentence contains an intransitive verb?
+A) The birds flew away.
+B) He wrote a letter.
+C) She bought a book.
+D) They repaired the car.
+Answer: A) The birds flew away.
+Explanation: "Flew" expresses an action without a direct object.
+
+Q227. Identify the direct object: "He kicked the football."
+A) He
+B) Kicked
+C) The
+D) Football
+Answer: D) Football
+Explanation: "Football" receives the action of the transitive verb "kicked".
+
+Q228. Identify the transitive verb: "My mother cooked dinner."
+A) Mother
+B) Cooked
+C) My
+D) Dinner
+Answer: B) Cooked
+Explanation: "Cooked" takes the direct object "dinner".
+
+Q229. In which sentence is "runs" used as a transitive verb?
+A) He runs every morning.
+B) The horse runs fast.
+C) She runs a business.
+D) The child runs outside.
+Answer: C) She runs a business.
+Explanation: "Runs" takes the direct object "a business" in this sentence.
+
+Q230. In which sentence is "reads" used as an intransitive verb?
+A) She reads every evening.
+B) She reads a newspaper.
+C) He reads a novel.
+D) Ravi reads a letter.
+Answer: A) She reads every evening.
+Explanation: "Reads" is used without a direct object in this sentence.
+
+
+REGULAR AND IRREGULAR VERBS
+
+Q231. Which of the following is a regular verb?
+A) Go
+B) Write
+C) Eat
+D) Play
+Answer: D) Play
+Explanation: Regular verbs form their past tense and past participle by adding d or ed.
+
+Q232. Which of the following is an irregular verb?
+A) Walk
+B) Speak
+C) Clean
+D) Open
+Answer: B) Speak
+Explanation: "Speak" has irregular verb forms: speak, spoke and spoken.
+
+Q233. What is the past form (V2) of "go"?
+A) Gone
+B) Going
+C) Went
+D) Goes
+Answer: C) Went
+Explanation: The three principal forms are go, went and gone.
+
+Q234. What is the past participle (V3) of "write"?
+A) Written
+B) Wrote
+C) Writing
+D) Writes
+Answer: A) Written
+Explanation: The three principal forms are write, wrote and written.
+
+Q235. What is the past form (V2) of "eat"?
+A) Eaten
+B) Eating
+C) Eats
+D) Ate
+Answer: D) Ate
+Explanation: The three principal forms are eat, ate and eaten.
+
+Q236. What is the past participle (V3) of "drink"?
+A) Drank
+B) Drunk
+C) Drinking
+D) Drinks
+Answer: B) Drunk
+Explanation: The three principal forms are drink, drank and drunk.
+
+Q237. What is the past form (V2) of "bring"?
+A) Bringed
+B) Bringing
+C) Brought
+D) Brings
+Answer: C) Brought
+Explanation: "Bring" is an irregular verb with the forms bring, brought and brought.
+
+Q238. What is the past participle (V3) of "see"?
+A) Seen
+B) Saw
+C) Seeing
+D) Sees
+Answer: A) Seen
+Explanation: The three principal forms are see, saw and seen.
+
+Q239. What is the past form (V2) of "take"?
+A) Taken
+B) Taking
+C) Taked
+D) Took
+Answer: D) Took
+Explanation: The three principal forms are take, took and taken.
+
+Q240. What is the past participle (V3) of "give"?
+A) Gave
+B) Given
+C) Giving
+D) Gived
+Answer: B) Given
+Explanation: The three principal forms are give, gave and given.
+
+Q241. What is the past form (V2) of "teach"?
+A) Teached
+B) Teaching
+C) Taught
+D) Teaches
+Answer: C) Taught
+Explanation: The three principal forms are teach, taught and taught.
+
+Q242. What is the past participle (V3) of "break"?
+A) Broken
+B) Broke
+C) Breaking
+D) Breaked
+Answer: A) Broken
+Explanation: The three principal forms are break, broke and broken.
+
+Q243. What is the past form (V2) of "catch"?
+A) Catched
+B) Catching
+C) Catches
+D) Caught
+Answer: D) Caught
+Explanation: The three principal forms are catch, caught and caught.
+
+Q244. What is the past participle (V3) of "choose"?
+A) Chose
+B) Chosen
+C) Choosing
+D) Choosed
+Answer: B) Chosen
+Explanation: The three principal forms are choose, chose and chosen.
+
+Q245. Which verb has the same V1, V2 and V3 forms?
+A) Speak
+B) Drink
+C) Cut
+D) Write
+Answer: C) Cut
+Explanation: The three principal forms of "cut" are cut, cut and cut.
+
+Q246. What is the past form (V2) of "study"?
+A) Studied
+B) Studyed
+C) Studying
+D) Studies
+Answer: A) Studied
+Explanation: When a regular verb ends in a consonant followed by y, we change y to i and add ed.
+
+Q247. What is the past form (V2) of "stop"?
+A) Stoped
+B) Stopping
+C) Stops
+D) Stopped
+Answer: D) Stopped
+Explanation: The final consonant p is doubled before adding ed.
+
+Q248. What is the past participle (V3) of "begin"?
+A) Began
+B) Begun
+C) Beginning
+D) Begined
+Answer: B) Begun
+Explanation: The three principal forms are begin, began and begun.
+
+Q249. What is the past form (V2) of "buy"?
+A) Buyed
+B) Buying
+C) Bought
+D) Buys
+Answer: C) Bought
+Explanation: The three principal forms are buy, bought and bought.
+
+Q250. What is the past participle (V3) of "fly"?
+A) Flown
+B) Flew
+C) Flying
+D) Flyed
+Answer: A) Flown
+Explanation: The three principal forms are fly, flew and flown.
+
+
+FINITE AND NON-FINITE VERBS
+
+Q251. What is a finite verb?
+A) A verb that always ends in ing
+B) A verb used only as a noun
+C) A verb that never shows tense
+D) A verb that can express tense or grammatical mood
+Answer: D) A verb that can express tense or grammatical mood
+Explanation: A finite verb is grammatically linked to its subject and can express tense or mood.
+
+Q252. Identify the finite verb: "She goes to school every day."
+A) She
+B) Goes
+C) School
+D) Every
+Answer: B) Goes
+Explanation: "Goes" expresses the present tense and agrees with the singular subject "she".
+
+Q253. Identify the non-finite verb: "He wants to learn English."
+A) He
+B) Wants
+C) To learn
+D) English
+Answer: C) To learn
+Explanation: "To learn" is a non-finite verb because it does not independently express tense or subject agreement.
+
+Q254. Which of the following is a to-infinitive?
+A) To play
+B) Played
+C) Plays
+D) Is playing
+Answer: A) To play
+Explanation: A to-infinitive consists of "to" followed by the base form of a verb.
+
+Q255. Identify the infinitive: "I like to read books."
+A) I
+B) Like
+C) Books
+D) To read
+Answer: D) To read
+Explanation: "To read" is an infinitive formed with to + base verb.
+
+Q256. Identify the gerund: "Swimming is good exercise."
+A) Is
+B) Swimming
+C) Good
+D) Exercise
+Answer: B) Swimming
+Explanation: A gerund is an ing form of a verb functioning like a noun.
+
+Q257. Which sentence contains a gerund?
+A) She is dancing.
+B) He was running.
+C) Reading improves knowledge.
+D) They are playing.
+Answer: C) Reading improves knowledge.
+Explanation: "Reading" functions as the subject of the sentence, making it a gerund.
+
+Q
+
