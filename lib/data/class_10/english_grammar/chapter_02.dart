@@ -2402,3 +2402,803 @@ C) Had the project been completed by them?
 D) Was the project being completed by them?
 Answer: C) Had the project been completed by them?
 Explanation: Had + subject + been + completed preserves the Past Perfect interrogative structure.
+
+Q301. Change into Passive Voice: Had she prepared dinner?
+A) Had dinner been prepared by her?
+B) Has dinner been prepared by her?
+C) Was dinner prepared by her?
+D) Was dinner being prepared by her?
+Answer: A) Had dinner been prepared by her?
+Explanation: Past Perfect interrogative passive uses Had + subject + been + V3?
+
+Q302. Change into Passive Voice: Had the teacher checked the notebooks?
+A) Were the notebooks checked by the teacher?
+B) Have the notebooks been checked by the teacher?
+C) Had the notebooks been checked by the teacher?
+D) Were the notebooks being checked by the teacher?
+Answer: C) Had the notebooks been checked by the teacher?
+Explanation: Had + subject + been + checked preserves the Past Perfect Tense.
+
+Q303. Change into Passive Voice: Will he write a letter?
+A) Is a letter written by him?
+B) Will a letter be written by him?
+C) Will a letter have been written by him?
+D) Was a letter written by him?
+Answer: B) Will a letter be written by him?
+Explanation: Simple Future interrogative passive uses Will + subject + be + V3?
+
+Q304. Change into Passive Voice: Will they organise the meeting?
+A) Is the meeting organised by them?
+B) Has the meeting been organised by them?
+C) Will the meeting have been organised by them?
+D) Will the meeting be organised by them?
+Answer: D) Will the meeting be organised by them?
+Explanation: The auxiliary "will" comes before the passive subject.
+
+Q305. Change into Passive Voice: Will she complete the assignment?
+A) Will the assignment be completed by her?
+B) Will the assignment have been completed by her?
+C) Is the assignment completed by her?
+D) Has the assignment been completed by her?
+Answer: A) Will the assignment be completed by her?
+Explanation: Will + subject + be + completed is the correct interrogative passive structure.
+
+Q306. Change into Passive Voice: Can you solve this problem?
+A) Could this problem be solved by you?
+B) Can this problem be solved by you?
+C) Can this problem solved by you?
+D) Is this problem solved by you?
+Answer: B) Can this problem be solved by you?
+Explanation: Modal interrogative passive uses Modal + subject + be + V3?
+
+Q307. Change into Passive Voice: Should we help the poor?
+A) Must the poor be helped by us?
+B) Should the poor helped by us?
+C) Should the poor be helped by us?
+D) Are the poor helped by us?
+Answer: C) Should the poor be helped by us?
+Explanation: The modal "should" remains unchanged and precedes the passive subject.
+
+Q308. Change into Passive Voice: Must he pay the bill?
+A) Should the bill be paid by him?
+B) Must the bill paid by him?
+C) Is the bill paid by him?
+D) Must the bill be paid by him?
+Answer: D) Must the bill be paid by him?
+Explanation: The correct structure is Must + subject + be + V3?
+
+Q309. Change into Passive Voice: Who wrote this poem?
+A) By whom was this poem written?
+B) By whom is this poem written?
+C) By whom has this poem been written?
+D) By whom had this poem been written?
+Answer: A) By whom was this poem written?
+Explanation: The interrogative subject "who" changes to "by whom" in the conventional passive transformation.
+
+Q310. Change into Passive Voice: Who teaches you English?
+A) By whom were you taught English?
+B) By whom are you taught English?
+C) By whom have you been taught English?
+D) By whom are you being taught English?
+Answer: B) By whom are you taught English?
+Explanation: Simple Present interrogative passive requires are + taught with the subject "you".
+
+Q311. Change into Passive Voice: Who broke the window?
+A) By whom is the window broken?
+B) By whom has the window been broken?
+C) By whom was the window broken?
+D) By whom had the window been broken?
+Answer: C) By whom was the window broken?
+Explanation: The Simple Past Tense requires was + broken in Passive Voice.
+
+Q312. Change into Passive Voice: Who will distribute the prizes?
+A) By whom are the prizes distributed?
+B) By whom were the prizes distributed?
+C) By whom have the prizes been distributed?
+D) By whom will the prizes be distributed?
+Answer: D) By whom will the prizes be distributed?
+Explanation: Simple Future interrogative passive uses will + subject + be + V3.
+
+Q313. Change into Passive Voice: Why did he punish the boy?
+A) Why was the boy punished by him?
+B) Why is the boy punished by him?
+C) Why has the boy been punished by him?
+D) Why had the boy been punished by him?
+Answer: A) Why was the boy punished by him?
+Explanation: The question word "why" remains unchanged, followed by the passive interrogative structure.
+
+Q314. Change into Passive Voice: When will they announce the results?
+A) When are the results announced by them?
+B) When will the results be announced by them?
+C) When were the results announced by them?
+D) When have the results been announced by them?
+Answer: B) When will the results be announced by them?
+Explanation: The structure is When + will + subject + be + V3?
+
+Q315. Change into Passive Voice: Where did you find the book?
+A) Where is the book found by you?
+B) Where has the book been found by you?
+C) Where was the book found by you?
+D) Where had the book been found by you?
+Answer: C) Where was the book found by you?
+Explanation: Simple Past interrogative passive uses was + subject + V3 after the question word.
+
+Q316. Change into Passive Voice: How did she solve the problem?
+A) How is the problem solved by her?
+B) How has the problem been solved by her?
+C) How had the problem been solved by her?
+D) How was the problem solved by her?
+Answer: D) How was the problem solved by her?
+Explanation: The question word "how" remains unchanged, and "did" is replaced by "was".
+
+Q317. Change into Passive Voice: What did he buy?
+A) What was bought by him?
+B) What is bought by him?
+C) What has been bought by him?
+D) What had been bought by him?
+Answer: A) What was bought by him?
+Explanation: The interrogative object "what" becomes the passive subject.
+
+Q318. Change into Passive Voice: Whom did you invite?
+A) Who is invited by you?
+B) Who was invited by you?
+C) Who has been invited by you?
+D) Who had been invited by you?
+Answer: B) Who was invited by you?
+Explanation: The object pronoun "whom" changes to the subject pronoun "who".
+
+Q319. Change into Active Voice: Was the letter written by Ravi?
+A) Does Ravi write the letter?
+B) Has Ravi written the letter?
+C) Did Ravi write the letter?
+D) Had Ravi written the letter?
+Answer: C) Did Ravi write the letter?
+Explanation: Simple Past active interrogative uses Did + subject + V1?
+
+Q320. Change into Active Voice: Has the work been completed by Sita?
+A) Did Sita complete the work?
+B) Does Sita complete the work?
+C) Had Sita completed the work?
+D) Has Sita completed the work?
+Answer: D) Has Sita completed the work?
+Explanation: Present Perfect active interrogative uses Has/Have + subject + V3?
+
+Q321. Change into Passive Voice: Open the door.
+A) Let the door be opened.
+B) Let the door opened.
+C) The door is opened.
+D) Let the door be opening.
+Answer: A) Let the door be opened.
+Explanation: Imperative Passive Voice commonly uses Let + object + be + V3.
+
+Q322. Change into Passive Voice: Close the window.
+A) Let the window closed.
+B) Let the window be closed.
+C) The window was closed.
+D) Let the window be closing.
+Answer: B) Let the window be closed.
+Explanation: An imperative command changes to Let + object + be + past participle.
+
+Q323. Change into Passive Voice: Write a letter.
+A) Let a letter written.
+B) A letter is written.
+C) Let a letter be written.
+D) Let a letter be writing.
+Answer: C) Let a letter be written.
+Explanation: The past participle of "write" is "written".
+
+Q324. Change into Passive Voice: Clean the room.
+A) Let the room cleaned.
+B) The room is cleaned.
+C) Let the room be cleaning.
+D) Let the room be cleaned.
+Answer: D) Let the room be cleaned.
+Explanation: The correct imperative passive structure is Let + object + be + cleaned.
+
+Q325. Change into Passive Voice: Bring a glass of water.
+A) Let a glass of water be brought.
+B) Let a glass of water brought.
+C) Let a glass of water be bringing.
+D) A glass of water was brought.
+Answer: A) Let a glass of water be brought.
+Explanation: The past participle of "bring" is "brought".
+
+Q326. Change into Passive Voice: Read this book.
+A) Let this book read.
+B) Let this book be read.
+C) Let this book be reading.
+D) This book is read.
+Answer: B) Let this book be read.
+Explanation: Imperative Passive Voice requires Let + object + be + V3.
+
+Q327. Change into Passive Voice: Complete your homework.
+A) Let your homework completed.
+B) Your homework is completed.
+C) Let your homework be completed.
+D) Let your homework be completing.
+Answer: C) Let your homework be completed.
+Explanation: The imperative command is preserved using "let" and "be".
+
+Q328. Change into Passive Voice: Follow the instructions.
+A) Let the instructions followed.
+B) The instructions are followed.
+C) Let the instructions be following.
+D) Let the instructions be followed.
+Answer: D) Let the instructions be followed.
+Explanation: The correct imperative passive form is Let + object + be + followed.
+
+Q329. Change into Passive Voice: Water the plants.
+A) Let the plants be watered.
+B) Let the plants watered.
+C) The plants are watered.
+D) Let the plants be watering.
+Answer: A) Let the plants be watered.
+Explanation: The active object "the plants" follows "let" in the passive construction.
+
+Q330. Change into Passive Voice: Switch off the lights.
+A) Let the lights switched off.
+B) Let the lights be switched off.
+C) Let the lights be switching off.
+D) The lights are switched off.
+Answer: B) Let the lights be switched off.
+Explanation: The phrasal verb "switch off" retains its particle in Passive Voice.
+
+Q331. Change into Passive Voice: Wash the clothes.
+A) Let the clothes washed.
+B) The clothes are washed.
+C) Let the clothes be washed.
+D) Let the clothes be washing.
+Answer: C) Let the clothes be washed.
+Explanation: Imperative Passive Voice uses Let + object + be + washed.
+
+Q332. Change into Passive Voice: Repair the bicycle.
+A) Let the bicycle repaired.
+B) The bicycle is repaired.
+C) Let the bicycle be repairing.
+D) Let the bicycle be repaired.
+Answer: D) Let the bicycle be repaired.
+Explanation: The base verb "repair" changes to its past participle "repaired".
+
+Q333. Change into Passive Voice: Plant more trees.
+A) Let more trees be planted.
+B) Let more trees planted.
+C) More trees are planted.
+D) Let more trees be planting.
+Answer: A) Let more trees be planted.
+Explanation: The imperative passive construction uses be + planted after the object.
+
+Q334. Change into Passive Voice: Answer the question.
+A) Let the question answered.
+B) Let the question be answered.
+C) Let the question be answering.
+D) The question is answered.
+Answer: B) Let the question be answered.
+Explanation: The command changes to Let + object + be + V3.
+
+Q335. Change into Passive Voice: Finish the work immediately.
+A) Let the work finished immediately.
+B) The work is finished immediately.
+C) Let the work be finished immediately.
+D) Let the work be finishing immediately.
+Answer: C) Let the work be finished immediately.
+Explanation: The adverb "immediately" is retained during voice transformation.
+
+Q336. Change into Passive Voice: Lock the gate.
+A) Let the gate locked.
+B) The gate is locked.
+C) Let the gate be locking.
+D) Let the gate be locked.
+Answer: D) Let the gate be locked.
+Explanation: Let + object + be + locked is the correct imperative passive structure.
+
+Q337. Change into Passive Voice: Send the parcel.
+A) Let the parcel be sent.
+B) Let the parcel sent.
+C) Let the parcel be sending.
+D) The parcel was sent.
+Answer: A) Let the parcel be sent.
+Explanation: The past participle of "send" is "sent".
+
+Q338. Change into Passive Voice: Keep your promises.
+A) Let your promises kept.
+B) Let your promises be kept.
+C) Let your promises be keeping.
+D) Your promises were kept.
+Answer: B) Let your promises be kept.
+Explanation: The past participle of "keep" is "kept".
+
+Q339. Change into Passive Voice: Protect the environment.
+A) Let the environment protected.
+B) The environment is protected.
+C) Let the environment be protected.
+D) Let the environment be protecting.
+Answer: C) Let the environment be protected.
+Explanation: The imperative command is transformed using Let + object + be + V3.
+
+Q340. Change into Passive Voice: Save water.
+A) Let water saved.
+B) Water is saved.
+C) Let water be saving.
+D) Let water be saved.
+Answer: D) Let water be saved.
+Explanation: The object "water" follows "let", followed by be + saved.
+
+Q341. Change into Passive Voice: Do not open the box.
+A) Let the box not be opened.
+B) Let the box not opened.
+C) The box is not opened.
+D) Let the box not be opening.
+Answer: A) Let the box not be opened.
+Explanation: Negative imperative passive uses Let + object + not + be + V3.
+
+Q342. Change into Passive Voice: Do not waste time.
+A) Let time not wasted.
+B) Let time not be wasted.
+C) Time is not wasted.
+D) Let time not be wasting.
+Answer: B) Let time not be wasted.
+Explanation: The negative word "not" is placed before "be".
+
+Q343. Change into Passive Voice: Do not touch the painting.
+A) Let the painting not touched.
+B) The painting is not touched.
+C) Let the painting not be touched.
+D) Let the painting not be touching.
+Answer: C) Let the painting not be touched.
+Explanation: A negative imperative uses Let + object + not be + past participle.
+
+Q344. Change into Passive Voice: Do not break the rules.
+A) Let the rules not broken.
+B) The rules are not broken.
+C) Let the rules not be breaking.
+D) Let the rules not be broken.
+Answer: D) Let the rules not be broken.
+Explanation: The past participle of "break" is "broken".
+
+Q345. Change into Passive Voice: Do not pluck the flowers.
+A) Let the flowers not be plucked.
+B) Let the flowers not plucked.
+C) The flowers are not plucked.
+D) Let the flowers not be plucking.
+Answer: A) Let the flowers not be plucked.
+Explanation: The negative command is preserved using "not be plucked".
+
+Q346. Change into Passive Voice: Do not disturb the patient.
+A) Let the patient not disturbed.
+B) Let the patient not be disturbed.
+C) The patient is not disturbed.
+D) Let the patient not be disturbing.
+Answer: B) Let the patient not be disturbed.
+Explanation: Negative imperative passive requires not be + V3.
+
+Q347. Change into Passive Voice: Do not cut the trees.
+A) Let the trees not cut.
+B) The trees are not cut.
+C) Let the trees not be cut.
+D) Let the trees not be cutting.
+Answer: C) Let the trees not be cut.
+Explanation: The past participle of "cut" is "cut".
+
+Q348. Change into Passive Voice: Do not spoil the books.
+A) Let the books not spoiled.
+B) The books are not spoiled.
+C) Let the books not be spoiling.
+D) Let the books not be spoiled.
+Answer: D) Let the books not be spoiled.
+Explanation: The correct negative imperative passive structure is Let + object + not be + V3.
+
+Q349. Change into Passive Voice: Do not forget the instructions.
+A) Let the instructions not be forgotten.
+B) Let the instructions not forgotten.
+C) The instructions are not forgotten.
+D) Let the instructions not be forgetting.
+Answer: A) Let the instructions not be forgotten.
+Explanation: The past participle of "forget" is "forgotten".
+
+Q350. Change into Passive Voice: Do not damage public property.
+A) Let public property not damaged.
+B) Let public property not be damaged.
+C) Public property is not damaged.
+D) Let public property not be damaging.
+Answer: B) Let public property not be damaged.
+Explanation: The negative command changes to Let + object + not be + damaged.
+
+Q351. Change into Passive Voice: Please help me.
+A) I am requested to help you.
+B) You are ordered to help me.
+C) You are requested to help me.
+D) You were requested to help me.
+Answer: C) You are requested to help me.
+Explanation: A polite imperative request is conventionally transformed using "You are requested to".
+
+Q352. Change into Passive Voice: Please open the window.
+A) You are ordered to open the window.
+B) You were requested to open the window.
+C) You are advised to open the window.
+D) You are requested to open the window.
+Answer: D) You are requested to open the window.
+Explanation: The expression "please" indicates a polite request.
+
+Q353. Change into Passive Voice: Kindly lend me your pen.
+A) You are requested to lend me your pen.
+B) You are ordered to lend me your pen.
+C) You were requested to lend me your pen.
+D) You are requested to borrow my pen.
+Answer: A) You are requested to lend me your pen.
+Explanation: "Kindly" indicates a request and is conventionally transformed using "You are requested to".
+
+Q354. Change into Passive Voice: Please wait outside.
+A) You are ordered to wait outside.
+B) You are requested to wait outside.
+C) You were requested to wait outside.
+D) You are forbidden to wait outside.
+Answer: B) You are requested to wait outside.
+Explanation: The polite request is expressed through the passive reporting construction "You are requested to".
+
+Q355. Change into Passive Voice: Kindly submit your application.
+A) You are ordered to submit your application.
+B) You were requested to submit your application.
+C) You are requested to submit your application.
+D) You are forbidden to submit your application.
+Answer: C) You are requested to submit your application.
+Explanation: The word "kindly" expresses a polite request.
+
+Q356. Change into Passive Voice: Please forgive me.
+A) You are ordered to forgive me.
+B) You were requested to forgive me.
+C) I am requested to forgive you.
+D) You are requested to forgive me.
+Answer: D) You are requested to forgive me.
+Explanation: A polite request is conventionally transformed using "You are requested to".
+
+Q357. Change into Passive Voice: Kindly give me some water.
+A) You are requested to give me some water.
+B) You are ordered to give me some water.
+C) You were requested to give me some water.
+D) I am requested to give you some water.
+Answer: A) You are requested to give me some water.
+Explanation: The expression "kindly" indicates a polite request.
+
+Q358. Change into Passive Voice: Please maintain silence.
+A) You are forbidden to maintain silence.
+B) You are requested to maintain silence.
+C) You were requested to maintain silence.
+D) You are requested to break the silence.
+Answer: B) You are requested to maintain silence.
+Explanation: A polite imperative can be expressed through "You are requested to".
+
+Q359. Change into Passive Voice: Kindly attend the meeting.
+A) You are ordered to attend the meeting.
+B) You were requested to attend the meeting.
+C) You are requested to attend the meeting.
+D) You are forbidden to attend the meeting.
+Answer: C) You are requested to attend the meeting.
+Explanation: The request is preserved using the passive reporting verb "requested".
+
+Q360. Change into Passive Voice: Please do not make noise.
+A) You are requested to make noise.
+B) You were requested not to make noise.
+C) You are ordered to make noise.
+D) You are requested not to make noise.
+Answer: D) You are requested not to make noise.
+Explanation: A negative polite request uses "You are requested not to" followed by the base verb.
+
+Q361. Change into Active Voice: Let the door be opened.
+A) Open the door.
+B) The door is open.
+C) The door was opened.
+D) You opened the door.
+Answer: A) Open the door.
+Explanation: Let + object + be + V3 changes to an imperative beginning with the base verb.
+
+Q362. Change into Active Voice: Let the room be cleaned.
+A) The room is cleaned.
+B) Clean the room.
+C) The room was cleaned.
+D) You cleaned the room.
+Answer: B) Clean the room.
+Explanation: The passive imperative changes to a direct command using V1.
+
+Q363. Change into Active Voice: Let the letter be written.
+A) The letter is written.
+B) You wrote the letter.
+C) Write the letter.
+D) The letter was written.
+Answer: C) Write the letter.
+Explanation: The past participle "written" changes to the base form "write".
+
+Q364. Change into Active Voice: Let the plants be watered.
+A) The plants are watered.
+B) You watered the plants.
+C) The plants were watered.
+D) Water the plants.
+Answer: D) Water the plants.
+Explanation: The passive imperative changes to the direct command "Water the plants".
+
+Q365. Change into Active Voice: Let the work be completed.
+A) Complete the work.
+B) The work is completed.
+C) You completed the work.
+D) The work was completed.
+Answer: A) Complete the work.
+Explanation: The active imperative begins with the base form of the verb.
+
+Q366. Change into Active Voice: Let the window not be broken.
+A) The window is not broken.
+B) Do not break the window.
+C) You did not break the window.
+D) The window was not broken.
+Answer: B) Do not break the window.
+Explanation: A negative passive imperative changes to Do not + V1 + object.
+
+Q367. Change into Active Voice: Let time not be wasted.
+A) Time is not wasted.
+B) You did not waste time.
+C) Do not waste time.
+D) Time was not wasted.
+Answer: C) Do not waste time.
+Explanation: The negative command is expressed using "Do not" followed by the base verb.
+
+Q368. Change into Active Voice: Let the flowers not be plucked.
+A) The flowers are not plucked.
+B) You did not pluck the flowers.
+C) The flowers were not plucked.
+D) Do not pluck the flowers.
+Answer: D) Do not pluck the flowers.
+Explanation: Negative imperative Active Voice uses Do not + pluck + object.
+
+Q369. Which is the conventional passive structure of an affirmative imperative sentence?
+A) Let + object + be + V3
+B) Let + object + V1
+C) Let + object + being + V2
+D) Let + object + been + V1
+Answer: A) Let + object + be + V3
+Explanation: Affirmative imperative passive constructions commonly use "let" followed by the object, "be", and the past participle.
+
+Q370. Which is the conventional passive structure of a negative imperative sentence?
+A) Let + object + not + V1
+B) Let + object + not + be + V3
+C) Let + object + not + been + V2
+D) Let + object + not + being + V1
+Answer: B) Let + object + not + be + V3
+Explanation: Negative imperative passive constructions commonly place "not" before "be".
+
+Q371. Change into Passive Voice: He does not write letters.
+A) Letters were not written by him.
+B) Letters have not been written by him.
+C) Letters are not written by him.
+D) Letters are not being written by him.
+Answer: C) Letters are not written by him.
+Explanation: Simple Present negative passive uses is/am/are + not + V3.
+
+Q372. Change into Passive Voice: She does not sing songs.
+A) Songs were not sung by her.
+B) Songs have not been sung by her.
+C) Songs are not being sung by her.
+D) Songs are not sung by her.
+Answer: D) Songs are not sung by her.
+Explanation: The plural passive subject "songs" requires are not + sung.
+
+Q373. Change into Passive Voice: They do not play football.
+A) Football is not played by them.
+B) Football was not played by them.
+C) Football has not been played by them.
+D) Football is not being played by them.
+Answer: A) Football is not played by them.
+Explanation: The singular passive subject "football" requires is not + V3.
+
+Q374. Change into Passive Voice: I do not like coffee.
+A) Coffee was not liked by me.
+B) Coffee is not liked by me.
+C) Coffee has not been liked by me.
+D) Coffee is not being liked by me.
+Answer: B) Coffee is not liked by me.
+Explanation: Simple Present negative passive requires is not + liked.
+
+Q375. Change into Passive Voice: The teacher does not punish the students.
+A) The students were not punished by the teacher.
+B) The students have not been punished by the teacher.
+C) The students are not punished by the teacher.
+D) The students are not being punished by the teacher.
+Answer: C) The students are not punished by the teacher.
+Explanation: The plural passive subject takes are not + punished.
+
+Q376. Change into Passive Voice: We do not waste water.
+A) Water was not wasted by us.
+B) Water has not been wasted by us.
+C) Water is not being wasted by us.
+D) Water is not wasted by us.
+Answer: D) Water is not wasted by us.
+Explanation: The Simple Present negative passive structure is is not + wasted.
+
+Q377. Change into Passive Voice: She is not preparing dinner.
+A) Dinner is not being prepared by her.
+B) Dinner is not prepared by her.
+C) Dinner was not being prepared by her.
+D) Dinner has not been prepared by her.
+Answer: A) Dinner is not being prepared by her.
+Explanation: Present Continuous negative passive uses is/am/are + not + being + V3.
+
+Q378. Change into Passive Voice: They are not building a house.
+A) A house is not built by them.
+B) A house is not being built by them.
+C) A house was not being built by them.
+D) A house has not been built by them.
+Answer: B) A house is not being built by them.
+Explanation: The singular passive subject requires is not being + built.
+
+Q379. Change into Passive Voice: He is not reading the book.
+A) The book is not read by him.
+B) The book was not being read by him.
+C) The book is not being read by him.
+D) The book has not been read by him.
+Answer: C) The book is not being read by him.
+Explanation: The word "being" preserves the Present Continuous Tense.
+
+Q380. Change into Passive Voice: The workers are not repairing the roads.
+A) The roads are not repaired by the workers.
+B) The roads were not being repaired by the workers.
+C) The roads have not been repaired by the workers.
+D) The roads are not being repaired by the workers.
+Answer: D) The roads are not being repaired by the workers.
+Explanation: The plural passive subject requires are not being + repaired.
+
+Q381. Change into Passive Voice: He has not completed the work.
+A) The work has not been completed by him.
+B) The work is not completed by him.
+C) The work was not completed by him.
+D) The work had not been completed by him.
+Answer: A) The work has not been completed by him.
+Explanation: Present Perfect negative passive uses has/have + not + been + V3.
+
+Q382. Change into Passive Voice: They have not submitted the assignments.
+A) The assignments are not submitted by them.
+B) The assignments have not been submitted by them.
+C) The assignments were not submitted by them.
+D) The assignments had not been submitted by them.
+Answer: B) The assignments have not been submitted by them.
+Explanation: The plural passive subject requires have not been + submitted.
+
+Q383. Change into Passive Voice: She has not washed the clothes.
+A) The clothes are not washed by her.
+B) The clothes were not washed by her.
+C) The clothes have not been washed by her.
+D) The clothes had not been washed by her.
+Answer: C) The clothes have not been washed by her.
+Explanation: "Has" changes to "have" because the new subject is plural.
+
+Q384. Change into Passive Voice: I have not received the letter.
+A) The letter is not received by me.
+B) The letter was not received by me.
+C) The letter had not been received by me.
+D) The letter has not been received by me.
+Answer: D) The letter has not been received by me.
+Explanation: The singular passive subject requires has not been + received.
+
+Q385. Change into Passive Voice: He did not write the letter.
+A) The letter was not written by him.
+B) The letter is not written by him.
+C) The letter has not been written by him.
+D) The letter had not been written by him.
+Answer: A) The letter was not written by him.
+Explanation: Simple Past negative passive uses was/were + not + V3.
+
+Q386. Change into Passive Voice: She did not buy the dress.
+A) The dress is not bought by her.
+B) The dress was not bought by her.
+C) The dress has not been bought by her.
+D) The dress had not been bought by her.
+Answer: B) The dress was not bought by her.
+Explanation: The past participle of "buy" is "bought".
+
+Q387. Change into Passive Voice: They did not invite the guests.
+A) The guests are not invited by them.
+B) The guests have not been invited by them.
+C) The guests were not invited by them.
+D) The guests had not been invited by them.
+Answer: C) The guests were not invited by them.
+Explanation: The plural passive subject requires were not + invited.
+
+Q388. Change into Passive Voice: The police did not catch the thief.
+A) The thief is not caught by the police.
+B) The thief has not been caught by the police.
+C) The thief had not been caught by the police.
+D) The thief was not caught by the police.
+Answer: D) The thief was not caught by the police.
+Explanation: Simple Past negative passive requires was not + caught.
+
+Q389. Change into Passive Voice: He was not repairing the machine.
+A) The machine was not being repaired by him.
+B) The machine was not repaired by him.
+C) The machine is not being repaired by him.
+D) The machine had not been repaired by him.
+Answer: A) The machine was not being repaired by him.
+Explanation: Past Continuous negative passive uses was/were + not + being + V3.
+
+Q390. Change into Passive Voice: They were not cleaning the rooms.
+A) The rooms were not cleaned by them.
+B) The rooms were not being cleaned by them.
+C) The rooms are not being cleaned by them.
+D) The rooms had not been cleaned by them.
+Answer: B) The rooms were not being cleaned by them.
+Explanation: The plural passive subject requires were not being + cleaned.
+
+Q391. Change into Passive Voice: She was not preparing the meal.
+A) The meal was not prepared by her.
+B) The meal is not being prepared by her.
+C) The meal was not being prepared by her.
+D) The meal had not been prepared by her.
+Answer: C) The meal was not being prepared by her.
+Explanation: Was not being + prepared preserves the Past Continuous Tense.
+
+Q392. Change into Passive Voice: He had not finished the project.
+A) The project was not finished by him.
+B) The project has not been finished by him.
+C) The project was not being finished by him.
+D) The project had not been finished by him.
+Answer: D) The project had not been finished by him.
+Explanation: Past Perfect negative passive uses had + not + been + V3.
+
+Q393. Change into Passive Voice: They had not delivered the goods.
+A) The goods had not been delivered by them.
+B) The goods were not delivered by them.
+C) The goods have not been delivered by them.
+D) The goods were not being delivered by them.
+Answer: A) The goods had not been delivered by them.
+Explanation: Had not been + delivered is the correct Past Perfect negative passive form.
+
+Q394. Change into Passive Voice: She had not written the report.
+A) The report was not written by her.
+B) The report had not been written by her.
+C) The report has not been written by her.
+D) The report was not being written by her.
+Answer: B) The report had not been written by her.
+Explanation: The past participle "written" follows "had not been".
+
+Q395. Change into Passive Voice: He will not attend the meeting.
+A) The meeting is not attended by him.
+B) The meeting was not attended by him.
+C) The meeting will not be attended by him.
+D) The meeting will not have been attended by him.
+Answer: C) The meeting will not be attended by him.
+Explanation: Simple Future negative passive uses will + not + be + V3.
+
+Q396. Change into Passive Voice: They will not complete the task.
+A) The task is not completed by them.
+B) The task was not completed by them.
+C) The task will not have been completed by them.
+D) The task will not be completed by them.
+Answer: D) The task will not be completed by them.
+Explanation: Will not be + completed preserves the Simple Future Tense.
+
+Q397. Change into Passive Voice: She will not accept the offer.
+A) The offer will not be accepted by her.
+B) The offer is not accepted by her.
+C) The offer was not accepted by her.
+D) The offer will not have been accepted by her.
+Answer: A) The offer will not be accepted by her.
+Explanation: The negative word "not" is placed after "will" and before "be".
+
+Q398. Change into Passive Voice: He cannot solve this problem.
+A) This problem could not be solved by him.
+B) This problem cannot be solved by him.
+C) This problem cannot solved by him.
+D) This problem is not solved by him.
+Answer: B) This problem cannot be solved by him.
+Explanation: Negative modal passive uses modal + not + be + V3.
+
+Q399. Change into Passive Voice: You should not waste food.
+A) Food must not be wasted by you.
+B) Food should not wasted by you.
+C) Food should not be wasted by you.
+D) Food is not wasted by you.
+Answer: C) Food should not be wasted by you.
+Explanation: Should not be + wasted preserves the original negative advice.
+
+Q400. Change into Passive Voice: We must not break the rules.
+A) The rules should not be broken by us.
+B) The rules must not broken by us.
+C) The rules are not broken by us.
+D) The rules must not be broken by us.
+Answer: D) The rules must not be broken by us.
+Explanation: The correct negative modal passive structure is must not be + past participle.
