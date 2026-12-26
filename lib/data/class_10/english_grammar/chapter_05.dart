@@ -805,3 +805,805 @@ D) Ramesh and Suresh was present.
 Answer: C) Ramesh and Suresh are brothers.
 Explanation: Two distinct subjects joined by "and" generally require a plural verb.
 
+Q101. The farmer and his son ___ working in the field.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: Two different people joined by "and" take a plural verb.
+
+Q102. The writer and editor, Mr. Verma, ___ received an award.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: Both titles refer to the same person, so a singular verb is required.
+
+Q103. Both the manager and the accountant ___ present today.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: Subjects joined by "both...and" take a plural verb.
+
+Q104. Health and education ___ important for national development.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: Two separate concepts joined by "and" take a plural verb.
+
+Q105. The horse and the donkey ___ standing near the fence.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: Two distinct animals form a plural subject.
+
+Q106. The principal and founder of the institution, Mrs. Sharma, ___ retiring this year.
+A) Are
+B) Is
+C) Am
+D) Were
+Answer: B) Is
+Explanation: Both descriptions refer to one person and require a singular verb.
+
+Q107. Reading and writing ___ essential language skills.
+A) Is
+B) Was
+C) Are
+D) Am
+Answer: C) Are
+Explanation: Reading and writing are two separate activities and take a plural verb.
+
+Q108. The table and the chairs ___ been repaired.
+A) Has
+B) Having
+C) Is
+D) Have
+Answer: D) Have
+Explanation: The compound subject takes the plural auxiliary "have".
+
+Q109. Both my cousins and my brother ___ interested in music.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: Subjects connected by "both...and" require a plural verb.
+
+Q110. The actor and director, who is the same person, ___ attending the ceremony.
+A) Is
+B) Are
+C) Am
+D) Were
+Answer: A) Is
+Explanation: Two descriptions of the same person take a singular verb.
+
+Q111. The police officer and the security guard ___ standing outside.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: Two distinct people joined by "and" form a plural subject.
+
+Q112. Milk and cereal ___ my usual breakfast.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The combination is treated as a single meal in this context.
+
+Q113. The laptop and the printer ___ working properly.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: Two separate objects joined by "and" take a plural verb.
+
+Q114. Poverty and unemployment ___ serious social problems.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: Two distinct social problems form a plural subject.
+
+Q115. Which sentence correctly uses a compound subject?
+A) My uncle and aunt is visiting us.
+B) My uncle and aunt has visited us.
+C) My uncle and aunt are visiting us.
+D) My uncle and aunt was visiting us.
+Answer: C) My uncle and aunt are visiting us.
+Explanation: Two people joined by "and" take a plural verb.
+
+Q116. Both the library and the laboratory ___ closed on Sundays.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "Both...and" connects two subjects and requires a plural verb.
+
+Q117. The poet and the novelist ___ written several books.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: The separate articles indicate two different people.
+
+Q118. The secretary and treasurer of the club, Mr. Singh, ___ resigned.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: Both positions are held by one person, so "has" is correct.
+
+Q119. Apples and oranges ___ rich in vitamins.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: Two different kinds of fruit form a plural subject.
+
+Q120. The teacher and the librarian ___ organising the competition.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: Two distinct people joined by "and" require a plural verb.
+
+Q121. Peace and prosperity ___ desirable goals.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: The sentence refers to two separate goals.
+
+Q122. The novelist and journalist, Ms. Roy, ___ published a new book.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: Both professions refer to the same individual.
+
+Q123. Both the father and the mother ___ responsible for their children.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: Subjects joined by "both...and" take a plural verb.
+
+Q124. The doors and windows ___ painted yesterday.
+A) Was
+B) Is
+C) Am
+D) Were
+Answer: D) Were
+Explanation: The plural compound subject requires "were" in the past tense.
+
+Q125. Which sentence contains incorrect subject-verb agreement?
+A) Ravi and Amit are classmates.
+B) The pen and the notebook is missing.
+C) Both girls have arrived.
+D) My father and mother are teachers.
+Answer: B) The pen and the notebook is missing.
+Explanation: Two separate objects joined by "and" require "are".
+
+Q126. The owner and founder of the company, Mr. Gupta, ___ an experienced businessman.
+A) Is
+B) Are
+C) Am
+D) Were
+Answer: A) Is
+Explanation: The compound description identifies one person.
+
+Q127. Science and technology ___ transformed modern life.
+A) Has
+B) Having
+C) Is
+D) Have
+Answer: D) Have
+Explanation: Two distinct fields joined by "and" take a plural verb.
+
+Q128. The knife and the fork ___ lying on the dining table.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: Two separate objects form a plural subject.
+
+Q129. Which compound subject takes a singular verb when referring to one combined meal?
+A) Bread and butter
+B) Ram and Mohan
+C) Books and notebooks
+D) Teachers and students
+Answer: A) Bread and butter
+Explanation: A compound subject representing a single combined idea can take a singular verb.
+
+Q130. Which rule generally applies to subjects joined by "and"?
+A) They always take a singular verb.
+B) They generally take a plural verb unless they represent one person, thing or idea.
+C) They never require a verb.
+D) They always take "has".
+Answer: B) They generally take a plural verb unless they represent one person, thing or idea.
+Explanation: Agreement depends on whether the compound subject represents separate entities or a single unit.
+
+Q131. Either Ram or Shyam ___ responsible for this mistake.
+A) Are
+B) Am
+C) Is
+D) Were
+Answer: C) Is
+Explanation: Two singular subjects joined by "either...or" take a singular verb.
+
+Q132. Neither the teacher nor the students ___ present yesterday.
+A) Was
+B) Is
+C) Am
+D) Were
+Answer: D) Were
+Explanation: The verb agrees with the nearer subject "students".
+
+Q133. Either the boys or their sister ___ going to the market.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The nearer subject "sister" is singular.
+
+Q134. Neither Rohan nor Mohan ___ completed the assignment.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: Both subjects are singular, so "has" is correct.
+
+Q135. Either the principal or the teachers ___ attending the conference.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: The verb agrees with the nearer plural subject "teachers".
+
+Q136. Neither the players nor the captain ___ ready for the match.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The nearer subject "captain" is singular.
+
+Q137. Either my father or my mother ___ coming to school.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: Both subjects joined by "either...or" are singular.
+
+Q138. Neither the books nor the notebook ___ on the desk.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The nearer subject "notebook" takes a singular verb.
+
+Q139. Either the manager or the employees ___ responsible for opening the office.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The verb agrees with the nearer plural subject "employees".
+
+Q140. Neither the dog nor the cat ___ hungry.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: Two singular subjects joined by "neither...nor" take a singular verb.
+
+Q141. Either you or I ___ responsible for the work.
+A) Am
+B) Is
+C) Are
+D) Has
+Answer: A) Am
+Explanation: The verb agrees with the nearer pronoun "I".
+
+Q142. Neither I nor you ___ at fault.
+A) Am
+B) Is
+C) Has
+D) Are
+Answer: D) Are
+Explanation: The nearer pronoun "you" takes "are".
+
+Q143. Either the doctor or the nurses ___ available at the hospital.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: The nearer subject "nurses" is plural.
+
+Q144. Neither the students nor the teacher ___ arrived yet.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The nearer subject "teacher" requires "has".
+
+Q145. Either the pen or the pencil ___ suitable for this task.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: Both alternatives are singular.
+
+Q146. Neither the mother nor her children ___ at home yesterday.
+A) Was
+B) Were
+C) Is
+D) Am
+Answer: B) Were
+Explanation: The nearer subject "children" takes the plural past-tense verb "were".
+
+Q147. Either the girls or their brother ___ won the competition.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The nearer subject "brother" is singular.
+
+Q148. Neither the principal nor the teachers ___ agreed to the proposal.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: The nearer plural subject "teachers" agrees with "have".
+
+Q149. Choose the correct sentence.
+A) Either Ravi or Amit is coming.
+B) Either Ravi or Amit are coming.
+C) Either Ravi or Amit have coming.
+D) Either Ravi or Amit am coming.
+Answer: A) Either Ravi or Amit is coming.
+Explanation: Two singular alternatives require a singular verb.
+
+Q150. Neither the windows nor the door ___ open.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The verb agrees with the nearer singular subject "door".
+
+Q151. Either the captain or the players ___ responsible for the decision.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: The nearer subject "players" requires a plural verb.
+
+Q152. Neither my uncle nor my aunt ___ visited us this year.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: Both subjects are singular and take "has".
+
+Q153. Either she or I ___ going to deliver the speech.
+A) Am
+B) Is
+C) Are
+D) Has
+Answer: A) Am
+Explanation: The verb agrees with the nearer subject "I".
+
+Q154. Neither you nor he ___ responsible for the delay.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The nearer pronoun "he" takes "is".
+
+Q155. Either the librarian or the assistants ___ the keys.
+A) Has
+B) Having
+C) Is having
+D) Have
+Answer: D) Have
+Explanation: The nearer subject "assistants" is plural.
+
+Q156. Neither the employees nor the manager ___ satisfied with the decision.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The singular subject "manager" is nearest to the verb.
+
+Q157. Either the bus or the train ___ available at this hour.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: Both alternative subjects are singular.
+
+Q158. Neither the boys nor the girls ___ completed the project.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: Both subjects are plural and require "have".
+
+Q159. Either my parents or my brother ___ attending the ceremony.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The nearer subject "brother" takes a singular verb.
+
+Q160. Which sentence is grammatically correct?
+A) Neither Ram nor Shyam are absent.
+B) Neither Ram nor Shyam have absent.
+C) Neither Ram nor Shyam is absent.
+D) Neither Ram nor Shyam am absent.
+Answer: C) Neither Ram nor Shyam is absent.
+Explanation: Two singular subjects joined by "neither...nor" take a singular verb.
+
+Q161. Either the shopkeeper or the customers ___ mistaken.
+A) Are
+B) Is
+C) Am
+D) Has
+Answer: A) Are
+Explanation: The nearer plural subject "customers" requires "are".
+
+Q162. Neither the children nor their father ___ watching television.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The nearer subject "father" is singular.
+
+Q163. Either the headmaster or the teachers ___ signed the documents.
+A) Has
+B) Having
+C) Is
+D) Have
+Answer: D) Have
+Explanation: The nearer plural subject "teachers" takes "have".
+
+Q164. Neither the pencils nor the eraser ___ missing.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The nearer subject "eraser" requires a singular verb.
+
+Q165. Either the sisters or their mother ___ preparing dinner.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The verb agrees with the nearer subject "mother".
+
+Q166. Neither the doctor nor the pharmacist ___ available yesterday.
+A) Were
+B) Was
+C) Are
+D) Am
+Answer: B) Was
+Explanation: Both subjects are singular, so the singular past-tense verb "was" is correct.
+
+Q167. Either the officers or the clerk ___ made the mistake.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: The nearer singular subject "clerk" takes "has".
+
+Q168. Neither the passengers nor the driver ___ injured in the accident.
+A) Were
+B) Are
+C) Was
+D) Am
+Answer: C) Was
+Explanation: The nearer subject "driver" is singular.
+
+Q169. Either the chair or the tables ___ to be moved.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: The nearer plural subject "tables" takes "have".
+
+Q170. Neither the teachers nor the students ___ willing to cancel the event.
+A) Is
+B) Are
+C) Am
+D) Has
+Answer: B) Are
+Explanation: Both subjects are plural and require "are".
+
+Q171. Either he or they ___ responsible for the arrangement.
+A) Is
+B) Am
+C) Has
+D) Are
+Answer: D) Are
+Explanation: The nearer pronoun "they" takes a plural verb.
+
+Q172. Neither they nor she ___ interested in the competition.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The nearer pronoun "she" requires "is".
+
+Q173. Either the engineer or the workers ___ completed the repairs.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: The nearer subject "workers" is plural.
+
+Q174. Neither the mobile phone nor the computer ___ working properly.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: Both alternative subjects are singular.
+
+Q175. Which sentence contains incorrect subject-verb agreement?
+A) Either Ravi or Mohan is present.
+B) Neither the teacher nor the students are ready.
+C) Either the girls or the boy is coming.
+D) Neither the boys nor their father are present.
+Answer: D) Neither the boys nor their father are present.
+Explanation: The nearer singular subject "father" requires "is".
+
+Q176. Either the football players or their coach ___ speaking to the reporters.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The nearer singular subject "coach" takes "is".
+
+Q177. Neither the owner nor the workers ___ received the notice.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: The verb agrees with the nearer plural subject "workers".
+
+Q178. Either the teacher or the student ___ the correct answer.
+A) Know
+B) Knows
+C) Knowing
+D) Have known
+Answer: B) Knows
+Explanation: Both subjects are singular, so "knows" is correct.
+
+Q179. Neither my brother nor my sisters ___ this television programme.
+A) Likes
+B) Liking
+C) Has liked
+D) Like
+Answer: D) Like
+Explanation: The nearer plural subject "sisters" takes the base verb "like".
+
+Q180. Which rule applies when subjects are joined by "either...or" or "neither...nor"?
+A) The verb always agrees with the first subject.
+B) The verb is always singular.
+C) The verb generally agrees with the subject nearer to it.
+D) The verb is always plural.
+Answer: C) The verb generally agrees with the subject nearer to it.
+Explanation: The proximity rule is generally applied to subjects joined by these correlative conjunctions.
+
+Q181. Each student ___ given a notebook yesterday.
+A) Was
+B) Were
+C) Are
+D) Am
+Answer: A) Was
+Explanation: "Each" treats the members of a group individually and takes a singular verb.
+
+Q182. Every child ___ the right to education.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Every child" is a singular subject and requires "has".
+
+Q183. Everyone ___ ready for the examination.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Everyone" is grammatically singular.
+
+Q184. Everybody ___ invited to the ceremony yesterday.
+A) Were
+B) Are
+C) Was
+D) Am
+Answer: C) Was
+Explanation: "Everybody" takes a singular verb.
+
+Q185. Each of the boys ___ a school uniform.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The subject "each" is singular despite the plural noun following "of".
+
+Q186. Every student ___ to follow the school rules.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Every student" requires a singular verb.
+
+Q187. Everyone in the classroom ___ completed the assignment.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Everyone" is a singular indefinite pronoun.
+
+Q188. Everybody ___ the importance of discipline.
+A) Know
+B) Knowing
+C) Knows
+D) Have known
+Answer: C) Knows
+Explanation: "Everybody" takes a third-person singular present-tense verb.
+
+Q189. Each of the books ___ a different cover.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The subject is "each", which requires a singular verb.
+
+Q190. Every teacher ___ responsible for maintaining discipline.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: "Every teacher" is grammatically singular.
+
+Q191. Each boy and each girl ___ given a certificate yesterday.
+A) Were
+B) Are
+C) Am
+D) Was
+Answer: D) Was
+Explanation: When "each" precedes both singular subjects, the traditional agreement rule requires a singular verb.
+
+Q192. Every man and every woman ___ entitled to equal rights.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: Repeated "every" treats the subjects individually and takes a singular verb.
+
+Q193. Everyone ___ to succeed in life.
+A) Wants
+B) Want
+C) Wanting
+D) Have wanted
+Answer: A) Wants
+Explanation: "Everyone" takes a singular present-tense verb.
+
+Q194. Each of the players ___ received a medal.
+A) Have
+B) Has
+C) Having
+D) Are
+Answer: B) Has
+Explanation: "Each of" followed by a plural noun takes a singular verb.
+
+Q195. Everybody ___ enjoying the cultural programme.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "Everybody" is grammatically singular.
+
+Q196. Every room in the building ___ a window.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The singular subject "every room" agrees with "has".
+
+Q197. Each of the questions ___ equally important.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The verb agrees with "each", not the plural noun "questions".
+
+Q198. Which sentence correctly uses "everyone"?
+A) Everyone are happy.
+B) Everyone is happy.
+C) Everyone am happy.
+D) Everyone have happy.
+Answer: B) Everyone is happy.
+Explanation: "Everyone" requires a singular verb.
+
+Q199. Every member of the committee ___ received the invitation.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Every member" is a singular subject.
+
+Q200. Everybody in the village ___ this story.
+A) Know
+B) Knowing
+C) Knows
+D) Have known
+Answer: C) Knows
+Explanation: "Everybody" takes the third-person singular verb "knows".
+
+
+
