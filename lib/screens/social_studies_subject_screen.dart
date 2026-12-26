@@ -92,19 +92,20 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                     child: Text('${i + 1}'.padLeft(2, '0')),
                   ),
                   title: Text(chapters[i]),
-                  subtitle: hindiTitle == 'इतिहास' && i == 0
+                  subtitle: hindiTitle == 'इतिहास'
                       ? Text(
-                          '${HistoryQuestionService.getQuestionsForChapter(10, 1).length} MCQs · 10 Sets',
+                          '${HistoryQuestionService.getQuestionsForChapter(10, i + 1).length} MCQs · '
+                          '${HistoryQuestionService.getPracticeSetsForChapter(10, i + 1).length} Sets',
                         )
                       : null,
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: hindiTitle == 'इतिहास' && i == 0
+                  onTap: hindiTitle == 'इतिहास'
                       ? () => Navigator.push(
                           context,
                           MaterialPageRoute(
                             builder: (_) => HistoryPracticeSetListScreen(
                               classNumber: 10,
-                              chapterNumber: 1,
+                              chapterNumber: i + 1,
                               chapterName: chapters[i],
                             ),
                           ),
