@@ -3259,4 +3259,817 @@ D) the Rain stopped. we went Outside.
 Answer: C) The rain stopped. We went outside.
 Explanation: Every new sentence begins with a capital letter.
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 17: Punctuation
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 8: CAPITALIZATION
+(Remaining 30 MCQs)
+
+Q401. Choose the correctly capitalized sentence.
+A) My cousin lives in australia.
+B) My cousin lives in Australia.
+C) my cousin lives in Australia.
+D) My Cousin Lives in australia.
+Answer: B) My cousin lives in Australia.
+Explanation: The name of a country begins with a capital letter.
+
+Q402. Choose the correct capitalization.
+A) We celebrate republic day in January.
+B) We celebrate Republic day in january.
+C) we celebrate Republic Day in January.
+D) We celebrate Republic Day in January.
+Answer: D) We celebrate Republic Day in January.
+Explanation: The names of national celebrations and months are capitalized.
+
+Q403. Which sentence correctly uses capital letters?
+A) The Bible is a sacred book.
+B) The bible is a sacred book.
+C) the Bible is a Sacred Book.
+D) The bible is a Sacred book.
+Answer: A) The Bible is a sacred book.
+Explanation: The names of sacred books are proper nouns and are capitalized.
+
+Q404. Choose the correctly capitalized sentence.
+A) My friend can speak japanese.
+B) my friend can speak Japanese.
+C) My friend can speak Japanese.
+D) My Friend can speak japanese.
+Answer: C) My friend can speak Japanese.
+Explanation: The names of languages always begin with capital letters.
+
+Q405. Which sentence is correctly capitalized?
+A) We visited bodh gaya last year.
+B) We visited Bodh Gaya last year.
+C) We visited Bodh gaya last Year.
+D) we visited bodh Gaya last year.
+Answer: B) We visited Bodh Gaya last year.
+Explanation: Both words in the geographical name Bodh Gaya are capitalized.
+
+Q406. Choose the correct capitalization.
+A) The earth's natural satellite is called the moon in everyday language.
+B) the earth's natural satellite is called the moon in everyday language.
+C) The earth's Natural Satellite is called the moon in everyday language.
+D) The earth's natural satellite Is called the moon in everyday Language.
+Answer: A) The earth's natural satellite is called the moon in everyday language.
+Explanation: The first word of a sentence is capitalized, while ordinary common nouns are generally lowercase.
+
+Q407. Choose the correctly capitalized sentence.
+A) My father reads the newspaper every Morning.
+B) my father reads the newspaper every morning.
+C) My Father Reads the Newspaper every morning.
+D) My father reads the newspaper every morning.
+Answer: D) My father reads the newspaper every morning.
+Explanation: Common nouns such as father, newspaper and morning do not normally require capital letters.
+
+Q408. Which sentence correctly uses capital letters?
+A) The sahara desert is in Africa.
+B) The Sahara desert is in africa.
+C) The Sahara Desert is in Africa.
+D) the Sahara Desert is in Africa.
+Answer: C) The Sahara Desert is in Africa.
+Explanation: The names of deserts and continents are proper nouns.
+
+Q409. Choose the correct capitalization.
+A) We are studying the history of india.
+B) We are studying the history of India.
+C) we are studying the History of India.
+D) We Are Studying the history of india.
+Answer: B) We are studying the history of India.
+Explanation: India is a proper noun, while history is an ordinary common noun.
+
+Q410. Which sentence is correctly capitalized?
+A) The examination will begin in March.
+B) The examination will begin in march.
+C) the examination will begin in March.
+D) The Examination will Begin in march.
+Answer: A) The examination will begin in March.
+Explanation: The names of months always begin with capital letters.
+
+Q411. Choose the correctly capitalized sentence.
+A) My grandfather was born in bihar.
+B) my grandfather was born in Bihar.
+C) My Grandfather was born in bihar.
+D) My grandfather was born in Bihar.
+Answer: D) My grandfather was born in Bihar.
+Explanation: Bihar is the name of a state and must be capitalized.
+
+Q412. Choose the correct capitalization.
+A) The united nations promotes international cooperation.
+B) The United nations promotes international cooperation.
+C) The United Nations promotes international cooperation.
+D) the United Nations promotes International Cooperation.
+Answer: C) The United Nations promotes international cooperation.
+Explanation: The official name of an international organization is capitalized.
+
+Q413. Which sentence correctly uses capital letters?
+A) We enjoy playing cricket in Winter.
+B) We enjoy playing cricket in winter.
+C) we enjoy playing Cricket in winter.
+D) We Enjoy Playing Cricket in Winter.
+Answer: B) We enjoy playing cricket in winter.
+Explanation: The names of games and seasons are generally written in lowercase.
+
+Q414. Choose the correctly capitalized sentence.
+A) Professor Verma teaches physics.
+B) professor Verma teaches physics.
+C) Professor verma teaches Physics.
+D) professor verma teaches physics.
+Answer: A) Professor Verma teaches physics.
+Explanation: A professional title before a person's name is capitalized.
+
+Q415. Which sentence correctly uses capitalization?
+A) My aunt visited sri lanka.
+B) My aunt visited Sri lanka.
+C) my aunt visited sri Lanka.
+D) My aunt visited Sri Lanka.
+Answer: D) My aunt visited Sri Lanka.
+Explanation: Both words in the name Sri Lanka begin with capital letters.
+
+Q416. Choose the correct capitalization.
+A) The bay of bengal lies east of India.
+B) The Bay Of bengal lies east of India.
+C) The Bay of Bengal lies east of India.
+D) the Bay of Bengal lies East of india.
+Answer: C) The Bay of Bengal lies east of India.
+Explanation: The main words in a geographical name are capitalized, but the connecting word of remains lowercase.
+
+Q417. Which sentence is correctly capitalized?
+A) My teacher asked me to read the ramayana.
+B) My teacher asked me to read the Ramayana.
+C) my Teacher asked me to read the Ramayana.
+D) My Teacher asked me to Read the ramayana.
+Answer: B) My teacher asked me to read the Ramayana.
+Explanation: The title of a sacred literary work begins with a capital letter.
+
+Q418. Choose the correctly capitalized sentence.
+A) We shall visit the museum on Friday.
+B) We shall visit the museum on friday.
+C) we shall visit the Museum on Friday.
+D) We Shall Visit the museum on friday.
+Answer: A) We shall visit the museum on Friday.
+Explanation: Friday is the name of a day and must be capitalized.
+
+Q419. Which sentence correctly uses capital letters?
+A) My friend is an american citizen.
+B) My Friend is an american Citizen.
+C) my friend is an American citizen.
+D) My friend is an American citizen.
+Answer: D) My friend is an American citizen.
+Explanation: Nationalities and adjectives derived from country names are capitalized.
+
+Q420. Choose the correct capitalization.
+A) The mount everest is very high.
+B) mount Everest is very high.
+C) Mount Everest is very high.
+D) Mount everest is very high.
+Answer: C) Mount Everest is very high.
+Explanation: Both words in the name Mount Everest are capitalized.
+
+Q421. Which sentence is correctly capitalized?
+A) She said, "we are going home."
+B) She said, "We are going home."
+C) she said, "We are going home."
+D) She Said, "we are going Home."
+Answer: B) She said, "We are going home."
+Explanation: A complete sentence in direct speech begins with a capital letter.
+
+Q422. Choose the correctly capitalized sentence.
+A) The French Revolution began in 1789.
+B) The french revolution began in 1789.
+C) the French revolution began in 1789.
+D) The French revolution Began in 1789.
+Answer: A) The French Revolution began in 1789.
+Explanation: The recognized names of major historical events are capitalized.
+
+Q423. Which sentence correctly uses capitalization?
+A) My favourite season is Autumn.
+B) my favourite season is autumn.
+C) My Favourite Season is autumn.
+D) My favourite season is autumn.
+Answer: D) My favourite season is autumn.
+Explanation: The names of seasons are generally written in lowercase.
+
+Q424. Choose the correct capitalization.
+A) We travelled from patna to ranchi.
+B) We travelled from Patna to ranchi.
+C) We travelled from Patna to Ranchi.
+D) we travelled from Patna to Ranchi.
+Answer: C) We travelled from Patna to Ranchi.
+Explanation: The names of cities are proper nouns and begin with capital letters.
+
+Q425. Which sentence is correctly capitalized?
+A) The prime minister addressed the nation on monday.
+B) The prime minister addressed the nation on Monday.
+C) the prime minister addressed the Nation on Monday.
+D) The prime Minister addressed the nation on monday.
+Answer: B) The prime minister addressed the nation on Monday.
+Explanation: A general job title may remain lowercase, but the name of a day is capitalized.
+
+Q426. Choose the correctly capitalized sentence.
+A) My grandmother speaks Bengali.
+B) My grandmother speaks bengali.
+C) my grandmother speaks Bengali.
+D) My Grandmother Speaks bengali.
+Answer: A) My grandmother speaks Bengali.
+Explanation: Bengali is the name of a language and must be capitalized.
+
+Q427. Which sentence correctly uses capital letters?
+A) The indian constitution came into effect in 1950.
+B) The Indian constitution came into Effect in 1950.
+C) the indian Constitution came into effect in 1950.
+D) The Constitution of India came into effect in 1950.
+Answer: D) The Constitution of India came into effect in 1950.
+Explanation: The main words in the official title of a national document are capitalized.
+
+Q428. Choose the correct capitalization.
+A) My brother and i are learning german.
+B) My brother and I are learning german.
+C) My brother and I are learning German.
+D) my brother and i are learning German.
+Answer: C) My brother and I are learning German.
+Explanation: The personal pronoun I and the names of languages must be capitalized.
+
+Q429. Which sentence is correctly capitalized?
+A) The sun rises in the East every morning.
+B) The sun rises in the east every morning.
+C) the Sun rises in the east every morning.
+D) The sun Rises in the East every Morning.
+Answer: B) The sun rises in the east every morning.
+Explanation: Ordinary compass directions are generally written in lowercase.
+
+Q430. Which statement about capitalization is correct?
+A) Proper nouns and the first word of a sentence begin with capital letters.
+B) Every common noun begins with a capital letter.
+C) All verbs must begin with capital letters.
+D) The personal pronoun I is always written in lowercase.
+Answer: A) Proper nouns and the first word of a sentence begin with capital letters.
+Explanation: Capitalization is required at the beginning of sentences and for proper nouns.
+
+
+TOPIC 9: MIXED PUNCTUATION
+(70 MCQs)
+
+Q431. Choose the correctly punctuated sentence.
+A) ravi where are you going.
+B) Ravi where are you going!
+C) Ravi, where are you going.
+D) Ravi, where are you going?
+Answer: D) Ravi, where are you going?
+Explanation: Ravi is capitalized, a comma marks direct address, and a question mark ends the question.
+
+Q432. Choose the correct punctuation.
+A) hurrah! We have won the match.
+B) Hurrah? We have won the match.
+C) Hurrah! We have won the match.
+D) Hurrah! we have won the match.
+Answer: C) Hurrah! We have won the match.
+Explanation: Hurrah expresses joy, and each new sentence begins with a capital letter.
+
+Q433. Which sentence is correctly punctuated?
+A) My sisters bag is on the table.
+B) My sister's bag is on the table.
+C) my sister's bag is on the table.
+D) My sister's bag is on the table?
+Answer: B) My sister's bag is on the table.
+Explanation: An apostrophe shows possession, and a full stop ends the statement.
+
+Q434. Choose the correctly punctuated direct speech.
+A) He said, "I am going to school."
+B) He said "i am going to school."
+C) he said, "I am going to school."
+D) He said, I am going to school.
+Answer: A) He said, "I am going to school."
+Explanation: A comma introduces direct speech, and quotation marks enclose the exact words.
+
+Q435. Which sentence uses punctuation correctly?
+A) I bought apples oranges and bananas?
+B) I bought, apples oranges and bananas.
+C) i bought apples, oranges and bananas.
+D) I bought apples, oranges and bananas.
+Answer: D) I bought apples, oranges and bananas.
+Explanation: Commas separate the items, and a full stop completes the statement.
+
+Q436. Choose the correct punctuation.
+A) What a wonderful day?
+B) what a wonderful day!
+C) What a wonderful day!
+D) What a wonderful day,
+Answer: C) What a wonderful day!
+Explanation: An exclamatory sentence begins with a capital letter and ends with an exclamation mark.
+
+Q437. Which sentence is correctly punctuated?
+A) Yes I can help you?
+B) Yes, I can help you.
+C) yes, i can help you.
+D) Yes I can, help you.
+Answer: B) Yes, I can help you.
+Explanation: A comma follows yes, and a full stop ends the statement.
+
+Q438. Choose the correctly punctuated sentence.
+A) She asked, "What is your name?"
+B) She asked "what is your name".
+C) She asked, What is your name?
+D) She asked, "What is your name".
+Answer: A) She asked, "What is your name?"
+Explanation: Direct speech is enclosed within quotation marks, with the question mark inside.
+
+Q439. Which sentence correctly uses an apostrophe and a question mark?
+A) Dont you know the answer.
+B) Do'nt you know the answer?
+C) Don't you know the answer.
+D) Don't you know the answer?
+Answer: D) Don't you know the answer?
+Explanation: Don't is a contraction, and a direct question ends with a question mark.
+
+Q440. Choose the correctly punctuated sentence.
+A) If you study hard you, will pass.
+B) if you study hard, you will pass.
+C) If you study hard, you will pass.
+D) If you study hard; you will pass.
+Answer: C) If you study hard, you will pass.
+Explanation: A comma separates an introductory conditional clause from the main clause.
+
+Q441. Which sentence is correctly punctuated?
+A) We need three things; food, water and shelter.
+B) We need three things: food, water and shelter.
+C) We need three things? food water and shelter.
+D) we need three things: food water and shelter.
+Answer: B) We need three things: food, water and shelter.
+Explanation: A colon introduces the list, and commas separate its items.
+
+Q442. Choose the correct punctuation.
+A) "Please help me," said the old man.
+B) "Please help me." said the old man.
+C) "please help me," said the old man.
+D) Please help me, said the old man.
+Answer: A) "Please help me," said the old man.
+Explanation: A comma separates the quoted request from the following reporting clause.
+
+Q443. Which sentence correctly uses punctuation?
+A) Alas? We have lost the match.
+B) alas! We have lost the match.
+C) Alas! we have lost the match.
+D) Alas! We have lost the match.
+Answer: D) Alas! We have lost the match.
+Explanation: Alas expresses sorrow, and the following sentence begins with a capital letter.
+
+Q444. Choose the correctly punctuated sentence.
+A) The childrens toys are expensive.
+B) The childrens' toys are expensive.
+C) The children's toys are expensive.
+D) the children's toys are expensive.
+Answer: C) The children's toys are expensive.
+Explanation: Children is an irregular plural noun and takes an apostrophe followed by s.
+
+Q445. Which sentence is correctly punctuated?
+A) He was tired, he continued working.
+B) He was tired; he continued working.
+C) he was tired; he continued working.
+D) He was; tired he continued working.
+Answer: B) He was tired; he continued working.
+Explanation: A semicolon joins two closely related independent clauses.
+
+Q446. Choose the correct punctuation.
+A) Mother, may I go outside?
+B) Mother may I go outside.
+C) mother, may i go outside?
+D) Mother; may I go outside!
+Answer: A) Mother, may I go outside?
+Explanation: A comma separates the person being addressed, and a question mark ends the request.
+
+Q447. Which sentence correctly uses capitalization and punctuation?
+A) We visited patna on Monday.
+B) we visited Patna on monday.
+C) We visited Patna on monday?
+D) We visited Patna on Monday.
+Answer: D) We visited Patna on Monday.
+Explanation: City names and days of the week are capitalized, and statements end with a full stop.
+
+Q448. Choose the correctly punctuated sentence.
+A) The teacher said, "Open your books".
+B) The teacher said, open your books.
+C) The teacher said, "Open your books."
+D) the teacher said, "open your books."
+Answer: C) The teacher said, "Open your books."
+Explanation: Direct speech is enclosed within quotation marks and begins with a capital letter.
+
+Q449. Which sentence correctly uses an apostrophe?
+A) Its a beautiful morning.
+B) It's a beautiful morning.
+C) Its' a beautiful morning.
+D) it's a beautiful morning?
+Answer: B) It's a beautiful morning.
+Explanation: It's is the contraction of it is, and the statement ends with a full stop.
+
+Q450. Choose the correct punctuation.
+A) How beautiful the flowers are!
+B) How beautiful the flowers are?
+C) how beautiful the flowers are!
+D) How beautiful, the flowers are.
+Answer: A) How beautiful the flowers are!
+Explanation: An exclamatory sentence expressing admiration ends with an exclamation mark.
+
+Q451. Which sentence is correctly punctuated?
+A) No I dont agree with you.
+B) No, I dont agree with you.
+C) no, I don't agree with you.
+D) No, I don't agree with you.
+Answer: D) No, I don't agree with you.
+Explanation: A comma follows no, and an apostrophe is used in the contraction don't.
+
+Q452. Choose the correctly punctuated sentence.
+A) Although it was raining; we went outside.
+B) although it was raining, we went outside.
+C) Although it was raining, we went outside.
+D) Although, it was raining we went outside.
+Answer: C) Although it was raining, we went outside.
+Explanation: A comma separates the introductory subordinate clause from the main clause.
+
+Q453. Which sentence correctly uses punctuation?
+A) "Where is my pen," asked Anita.
+B) "Where is my pen?" asked Anita.
+C) "Where is my pen"? asked Anita.
+D) Where is my pen? asked Anita.
+Answer: B) "Where is my pen?" asked Anita.
+Explanation: The question mark belongs to the quoted question and is placed inside the quotation marks.
+
+Q454. Choose the correct punctuation.
+A) The boys' uniforms are clean. (Several boys)
+B) The boy's uniforms are clean. (Several boys)
+C) The boys uniforms are clean. (Several boys)
+D) the boys' uniforms are clean. (Several boys)
+Answer: A) The boys' uniforms are clean. (Several boys)
+Explanation: An apostrophe follows the final s of a regular plural possessive noun.
+
+Q455. Which sentence is correctly punctuated?
+A) The bus was late, therefore, we missed the meeting.
+B) The bus was late therefore; we missed the meeting.
+C) the bus was late; therefore, we missed the meeting.
+D) The bus was late; therefore, we missed the meeting.
+Answer: D) The bus was late; therefore, we missed the meeting.
+Explanation: A semicolon precedes therefore, and a comma follows it when connecting independent clauses.
+
+Q456. Choose the correctly punctuated sentence.
+A) Wow? That is a beautiful painting.
+B) wow! That is a beautiful painting.
+C) Wow! That is a beautiful painting.
+D) Wow! that is a beautiful painting.
+Answer: C) Wow! That is a beautiful painting.
+Explanation: Wow expresses admiration, and the following sentence begins with a capital letter.
+
+Q457. Which sentence correctly uses punctuation?
+A) My favourite subjects are English Hindi and science.
+B) My favourite subjects are English, Hindi and science.
+C) my favourite subjects are english, hindi and science.
+D) My favourite subjects are; English, Hindi and science.
+Answer: B) My favourite subjects are English, Hindi and science.
+Explanation: Commas separate list items, and the names of languages are capitalized.
+
+Q458. Choose the correct punctuation.
+A) "I am ready," said Rohan.
+B) "i am ready," said Rohan.
+C) "I am ready." said Rohan.
+D) I am ready, said Rohan.
+Answer: A) "I am ready," said Rohan.
+Explanation: The quoted statement begins with a capital letter, and a comma precedes the reporting clause.
+
+Q459. Which sentence is correctly punctuated?
+A) Whats your favourite colour?
+B) What's your favourite colour.
+C) whats your favourite colour?
+D) What's your favourite colour?
+Answer: D) What's your favourite colour?
+Explanation: What's is the contraction of what is, and a direct question ends with a question mark.
+
+Q460. Choose the correctly punctuated sentence.
+A) The shop sells three fruits; apples, mangoes and oranges.
+B) The shop sells three fruits? apples mangoes and oranges.
+C) The shop sells three fruits: apples, mangoes and oranges.
+D) the shop sells three fruits: apples mangoes and oranges.
+Answer: C) The shop sells three fruits: apples, mangoes and oranges.
+Explanation: A colon introduces the list, and commas separate the names of fruits.
+
+Q461. Which sentence correctly uses punctuation?
+A) My uncle who lives in Delhi, is a doctor.
+B) My uncle, who lives in Delhi, is a doctor.
+C) My uncle, who lives in delhi is a doctor.
+D) my uncle who lives in Delhi is, a doctor.
+Answer: B) My uncle, who lives in Delhi, is a doctor.
+Explanation: Commas enclose the additional information, and Delhi is capitalized.
+
+Q462. Choose the correct punctuation.
+A) What an excellent performance!
+B) What an excellent performance?
+C) what an excellent performance!
+D) What, an excellent performance.
+Answer: A) What an excellent performance!
+Explanation: An exclamatory sentence begins with a capital letter and ends with an exclamation mark.
+
+Q463. Which sentence is correctly punctuated?
+A) She said, "i cannot attend the function."
+B) she said, "I cannot attend the function."
+C) She said I cannot attend the function.
+D) She said, "I cannot attend the function."
+Answer: D) She said, "I cannot attend the function."
+Explanation: Direct speech requires quotation marks and correct capitalization.
+
+Q464. Choose the correctly punctuated sentence.
+A) I dont know where he lives?
+B) I don't know where he lives?
+C) I don't know where he lives.
+D) i don't know where he lives.
+Answer: C) I don't know where he lives.
+Explanation: Don't requires an apostrophe, and an indirect question within a statement ends with a full stop.
+
+Q465. Which sentence correctly uses punctuation?
+A) The sun was shining, the birds were singing.
+B) The sun was shining; the birds were singing.
+C) the sun was shining; the birds were singing.
+D) The sun was; shining the birds were singing.
+Answer: B) The sun was shining; the birds were singing.
+Explanation: A semicolon separates two independent clauses without a conjunction.
+
+Q466. Choose the correct punctuation.
+A) Friends, let us begin our journey.
+B) Friends let us begin our journey?
+C) friends, let us begin our journey.
+D) Friends let us, begin our journey.
+Answer: A) Friends, let us begin our journey.
+Explanation: A comma separates the people being addressed from the suggestion.
+
+Q467. Which sentence is correctly punctuated?
+A) We celebrate diwali in India.
+B) we celebrate Diwali in india.
+C) We celebrate Diwali in india?
+D) We celebrate Diwali in India.
+Answer: D) We celebrate Diwali in India.
+Explanation: The names of festivals and countries are capitalized.
+
+Q468. Choose the correctly punctuated sentence.
+A) He asked, "Are you coming tomorrow".
+B) He asked, Are you coming tomorrow?
+C) He asked, "Are you coming tomorrow?"
+D) he asked, "are you coming tomorrow?"
+Answer: C) He asked, "Are you coming tomorrow?"
+Explanation: Quotation marks enclose the direct question, and the question mark appears inside them.
+
+Q469. Which sentence correctly uses punctuation?
+A) The womens dresses are beautiful.
+B) The women's dresses are beautiful.
+C) The womens' dresses are beautiful.
+D) the women's dresses are beautiful.
+Answer: B) The women's dresses are beautiful.
+Explanation: Women is an irregular plural noun and takes an apostrophe followed by s.
+
+Q470. Choose the correct punctuation.
+A) Bravo! You have done a great job.
+B) Bravo? You have done a great job.
+C) bravo! You have done a great job.
+D) Bravo! you have done a great job.
+Answer: A) Bravo! You have done a great job.
+Explanation: Bravo expresses praise, and a capital letter begins the following sentence.
+
+Q471. Which sentence is correctly punctuated?
+A) Before going to bed he, brushed his teeth.
+B) before going to bed, he brushed his teeth.
+C) Before going to bed; he brushed his teeth.
+D) Before going to bed, he brushed his teeth.
+Answer: D) Before going to bed, he brushed his teeth.
+Explanation: A comma separates the introductory phrase from the main clause.
+
+Q472. Choose the correctly punctuated sentence.
+A) The reason is simple; lack of practice.
+B) The reason is simple? lack of practice.
+C) The reason is simple: lack of practice.
+D) the reason is simple: lack of practice.
+Answer: C) The reason is simple: lack of practice.
+Explanation: A colon introduces an explanation of the preceding statement.
+
+Q473. Which sentence correctly uses punctuation?
+A) Your coming to the party, aren't you?
+B) You're coming to the party, aren't you?
+C) You're coming to the party, aren't you.
+D) youre coming to the party arent you?
+Answer: B) You're coming to the party, aren't you?
+Explanation: Apostrophes mark contractions, a comma introduces the question tag, and a question mark ends the sentence.
+
+Q474. Choose the correct punctuation.
+A) "What a beautiful garden!" exclaimed Meena.
+B) "What a beautiful garden"! exclaimed Meena.
+C) "what a beautiful garden!" exclaimed Meena.
+D) What a beautiful garden! exclaimed Meena.
+Answer: A) "What a beautiful garden!" exclaimed Meena.
+Explanation: The exclamation mark belongs to the quoted words and appears inside the quotation marks.
+
+Q475. Which sentence is correctly punctuated?
+A) We visited Delhi Agra and Jaipur.
+B) we visited Delhi, Agra and Jaipur.
+C) We visited delhi, agra and jaipur.
+D) We visited Delhi, Agra and Jaipur.
+Answer: D) We visited Delhi, Agra and Jaipur.
+Explanation: City names are capitalized, and commas separate them in a list.
+
+Q476. Choose the correctly punctuated sentence.
+A) She was ill, however, she attended school.
+B) She was ill however; she attended school.
+C) She was ill; however, she attended school.
+D) she was ill; however, she attended school.
+Answer: C) She was ill; however, she attended school.
+Explanation: A semicolon precedes however, and a comma follows it when joining independent clauses.
+
+Q477. Which sentence correctly uses punctuation?
+A) Its raining outside isnt it?
+B) It's raining outside, isn't it?
+C) It's raining outside, isn't it.
+D) its raining outside, isn't it?
+Answer: B) It's raining outside, isn't it?
+Explanation: Apostrophes mark contractions, a comma separates the question tag, and a question mark ends the sentence.
+
+Q478. Choose the correct punctuation.
+A) The principal said, "Be punctual."
+B) The principal said, "be punctual."
+C) the principal said, "Be punctual."
+D) The principal said Be punctual.
+Answer: A) The principal said, "Be punctual."
+Explanation: A comma introduces direct speech, and the quoted sentence begins with a capital letter.
+
+Q479. Which sentence is correctly punctuated?
+A) What a terrible accident?
+B) what a terrible accident!
+C) What a terrible, accident.
+D) What a terrible accident!
+Answer: D) What a terrible accident!
+Explanation: An exclamation mark expresses shock or sorrow.
+
+Q480. Choose the correctly punctuated sentence.
+A) My fathers friend lives in Mumbai.
+B) My father's friend lives in mumbai.
+C) My father's friend lives in Mumbai.
+D) my father's friend lives in Mumbai.
+Answer: C) My father's friend lives in Mumbai.
+Explanation: An apostrophe shows possession, and Mumbai is a proper noun.
+
+Q481. Which sentence correctly uses punctuation?
+A) Fortunately nobody, was hurt.
+B) Fortunately, nobody was hurt.
+C) fortunately, nobody was hurt.
+D) Fortunately; nobody was hurt.
+Answer: B) Fortunately, nobody was hurt.
+Explanation: A comma follows the introductory sentence adverb fortunately.
+
+Q482. Choose the correct punctuation.
+A) Did you hear him say, "I am ready"?
+B) Did you hear him say, "I am ready?"
+C) did you hear him say, "I am ready"?
+D) Did you hear him say, I am ready?
+Answer: A) Did you hear him say, "I am ready"?
+Explanation: The question mark belongs to the entire sentence and therefore appears outside the quotation marks.
+
+Q483. Which sentence is correctly punctuated?
+A) We have two options; wait or leave.
+B) We have two options? wait or leave.
+C) we have two options: wait or leave.
+D) We have two options: wait or leave.
+Answer: D) We have two options: wait or leave.
+Explanation: A colon introduces the two options mentioned in the first clause.
+
+Q484. Choose the correctly punctuated sentence.
+A) The girls hostel is near the school. (Several girls)
+B) The girl's hostel is near the school. (Several girls)
+C) The girls' hostel is near the school. (Several girls)
+D) the girls' hostel is near the school. (Several girls)
+Answer: C) The girls' hostel is near the school. (Several girls)
+Explanation: An apostrophe after the final s indicates plural possession.
+
+Q485. Which sentence correctly uses punctuation?
+A) Ouch? My foot hurts.
+B) Ouch! My foot hurts.
+C) ouch! My foot hurts.
+D) Ouch! my foot hurts.
+Answer: B) Ouch! My foot hurts.
+Explanation: Ouch expresses sudden pain and is followed by an exclamation mark.
+
+Q486. Choose the correct punctuation.
+A) "I believe," said Anita, "that honesty is important."
+B) "I believe" said Anita "that honesty is important."
+C) "I believe," said Anita "That honesty is important."
+D) I believe, said Anita, "that honesty is important."
+Answer: A) "I believe," said Anita, "that honesty is important."
+Explanation: Commas separate an interrupting reporting clause from the two parts of direct speech.
+
+Q487. Which sentence is correctly punctuated?
+A) The rain stopped, the children went outside.
+B) the rain stopped. The children went outside.
+C) The rain stopped. the children went outside.
+D) The rain stopped. The children went outside.
+Answer: D) The rain stopped. The children went outside.
+Explanation: Full stops separate complete sentences, and each sentence begins with a capital letter.
+
+Q488. Choose the correctly punctuated sentence.
+A) Where is Ravis notebook.
+B) Where is ravi's notebook?
+C) Where is Ravi's notebook?
+D) where is Ravi's notebook?
+Answer: C) Where is Ravi's notebook?
+Explanation: Ravi is capitalized, the apostrophe shows possession, and the question mark ends the question.
+
+Q489. Which sentence correctly uses punctuation?
+A) The meeting will begin at 9;30 a.m.
+B) The meeting will begin at 9:30 a.m.
+C) the meeting will begin at 9:30 a.m.
+D) The meeting will begin at 9,30 a.m.
+Answer: B) The meeting will begin at 9:30 a.m.
+Explanation: A colon is commonly used to separate hours from minutes.
+
+Q490. Choose the correct punctuation.
+A) Unless you hurry, you'll miss the train.
+B) Unless you hurry; you'll miss the train.
+C) Unless you hurry, youll miss the train.
+D) unless you hurry, you'll miss the train.
+Answer: A) Unless you hurry, you'll miss the train.
+Explanation: A comma separates the conditional clause, and an apostrophe marks the contraction you'll.
+
+Q491. Which sentence is correctly punctuated?
+A) The boy shouted, "Look"!
+B) The boy shouted Look!
+C) the boy shouted, "look!"
+D) The boy shouted, "Look!"
+Answer: D) The boy shouted, "Look!"
+Explanation: The exclamation mark belongs to the quoted command and appears inside the quotation marks.
+
+Q492. Choose the correctly punctuated sentence.
+A) My mother bought rice wheat sugar and salt.
+B) My mother bought, rice wheat sugar and salt.
+C) My mother bought rice, wheat, sugar and salt.
+D) my mother bought rice, wheat, sugar and salt.
+Answer: C) My mother bought rice, wheat, sugar and salt.
+Explanation: Commas separate the items in the list, and a full stop ends the statement.
+
+Q493. Which sentence correctly uses punctuation?
+A) He is my friend, we study together.
+B) He is my friend; we study together.
+C) he is my friend; we study together.
+D) He is; my friend we study together.
+Answer: B) He is my friend; we study together.
+Explanation: A semicolon connects two closely related independent clauses.
+
+Q494. Choose the correct punctuation.
+A) "How are you?" asked Mr Sharma.
+B) "How are you," asked Mr Sharma.
+C) "how are you?" asked Mr Sharma.
+D) "How are you"? asked Mr Sharma.
+Answer: A) "How are you?" asked Mr Sharma.
+Explanation: The direct question begins with a capital letter and retains its question mark inside the quotation marks.
+
+Q495. Which sentence is correctly punctuated?
+A) My brothers and i visited Nepal.
+B) My brothers and I visited nepal.
+C) my brothers and I visited Nepal.
+D) My brothers and I visited Nepal.
+Answer: D) My brothers and I visited Nepal.
+Explanation: The pronoun I and the name of a country must be capitalized.
+
+Q496. Choose the correctly punctuated sentence.
+A) Lets go to the park.
+B) Let's go to the park,
+C) Let's go to the park.
+D) lets go to the park.
+Answer: C) Let's go to the park.
+Explanation: Let's is the contraction of let us, and an ordinary suggestion can end with a full stop.
+
+Q497. Which sentence correctly uses punctuation?
+A) She has three hobbies; reading, painting and dancing.
+B) She has three hobbies: reading, painting and dancing.
+C) She has three hobbies? reading painting and dancing.
+D) she has three hobbies: reading painting and dancing.
+Answer: B) She has three hobbies: reading, painting and dancing.
+Explanation: A colon introduces the list, and commas separate the hobbies.
+
+Q498. Choose the correct punctuation.
+A) "I can't come today," said Riya.
+B) "I cant come today," said Riya.
+C) "I can't come today." said Riya.
+D) "i can't come today," said Riya.
+Answer: A) "I can't come today," said Riya.
+Explanation: Can't requires an apostrophe, and a comma separates the quoted statement from the reporting clause.
+
+Q499. Which sentence is correctly punctuated?
+A) Good morning students are you ready.
+B) good morning, students. Are you ready?
+C) Good morning, students. are you ready?
+D) Good morning, students. Are you ready?
+Answer: D) Good morning, students. Are you ready?
+Explanation: A comma marks direct address, a full stop separates the sentences, and a question mark ends the direct question.
+
+Q500. Choose the correctly punctuated sentence.
+A) The teacher said "Ravi have you completed your homework".
+B) the teacher said, "Ravi, have you completed your homework?"
+C) The teacher said, "Ravi, have you completed your homework?"
+D) The teacher said, "ravi have you completed your homework."
+Answer: C) The teacher said, "Ravi, have you completed your homework?"
+Explanation: The sentence uses correct capitalization, quotation marks, commas for direct speech and direct address, and a question mark.
+
+
  
