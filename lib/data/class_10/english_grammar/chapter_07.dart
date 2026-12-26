@@ -6413,4 +6413,804 @@ C) Catch
 D) Caught
 Answer: D) Caught
 Explanation: "Caught" is the past participle of "catch" used in the passive voice.
+Q301. She has ___ a beautiful picture.
+A) Drew
+B) Drawing
+C) Drawn
+D) Draws
+Answer: C) Drawn
+Explanation: "Drawn" is the past participle of "draw" used in the present perfect tense.
+
+Q302. The classroom was ___ by the students.
+A) Cleaned
+B) Cleaning
+C) Cleans
+D) Clean
+Answer: A) Cleaned
+Explanation: The passive voice requires a form of "be" followed by a past participle.
+
+Q303. He has ___ his breakfast.
+A) Eating
+B) Ate
+C) Eats
+D) Eaten
+Answer: D) Eaten
+Explanation: "Eaten" is the past participle of "eat".
+
+Q304. The invitation was ___ yesterday.
+A) Sending
+B) Sent
+C) Sends
+D) Send
+Answer: B) Sent
+Explanation: "Sent" is the past participle of "send" used in the passive voice.
+
+Q305. The birds have ___ away.
+A) Flown
+B) Flew
+C) Flying
+D) Flies
+Answer: A) Flown
+Explanation: "Flown" is the past participle of "fly".
+
+Q306. The national anthem was ___ by the students.
+A) Singing
+B) Sang
+C) Sung
+D) Sings
+Answer: C) Sung
+Explanation: "Sung" is the past participle of "sing".
+
+Q307. She had ___ her keys at home.
+A) Forgetting
+B) Forgot
+C) Forgets
+D) Forgotten
+Answer: D) Forgotten
+Explanation: The past perfect tense requires "had + past participle".
+
+Q308. The bridge was ___ last year.
+A) Building
+B) Built
+C) Builds
+D) Build
+Answer: B) Built
+Explanation: "Built" is the past participle of "build".
+
+Q309. He has ___ the truth.
+A) Told
+B) Telling
+C) Tells
+D) Tell
+Answer: A) Told
+Explanation: "Told" is the past participle of "tell".
+
+Q310. The match has been ___ because of heavy rain.
+A) Cancelling
+B) Cancels
+C) Cancelled
+D) Cancel
+Answer: C) Cancelled
+Explanation: The present perfect passive uses "has been + past participle".
+
+Q311. What is the past participle of "begin"?
+A) Beginning
+B) Begun
+C) Began
+D) Begins
+Answer: B) Begun
+Explanation: The three principal forms are begin, began and begun.
+
+Q312. What is the past participle of "take"?
+A) Took
+B) Taking
+C) Takes
+D) Taken
+Answer: D) Taken
+Explanation: "Taken" is the third form of the verb "take".
+
+Q313. Choose the past participle of "speak".
+A) Spoken
+B) Spoke
+C) Speaking
+D) Speaks
+Answer: A) Spoken
+Explanation: The principal forms are speak, spoke and spoken.
+
+Q314. What is the past participle of "choose"?
+A) Chose
+B) Choosing
+C) Chosen
+D) Chooses
+Answer: C) Chosen
+Explanation: "Chosen" is the past participle of "choose".
+
+Q315. Choose the past participle of "drink".
+A) Drank
+B) Drunk
+C) Drinking
+D) Drinks
+Answer: B) Drunk
+Explanation: The principal forms are drink, drank and drunk.
+
+Q316. What is the past participle of "drive"?
+A) Driven
+B) Drove
+C) Driving
+D) Drives
+Answer: A) Driven
+Explanation: "Driven" is the third form of the verb "drive".
+
+Q317. Choose the past participle of "swim".
+A) Swimming
+B) Swam
+C) Swims
+D) Swum
+Answer: D) Swum
+Explanation: The principal forms are swim, swam and swum.
+
+Q318. What is the past participle of "shake"?
+A) Shook
+B) Shaking
+C) Shaken
+D) Shakes
+Answer: C) Shaken
+Explanation: "Shaken" is the past participle of "shake".
+
+Q319. Choose the past participle of "wear".
+A) Wore
+B) Worn
+C) Wearing
+D) Wears
+Answer: B) Worn
+Explanation: The principal forms are wear, wore and worn.
+
+Q320. What is the past participle of "throw"?
+A) Thrown
+B) Threw
+C) Throwing
+D) Throws
+Answer: A) Thrown
+Explanation: "Thrown" is the third form of the verb "throw".
+
+Q321. Identify the past participle: "The stolen car was recovered."
+A) Car
+B) Was
+C) The
+D) Stolen
+Answer: D) Stolen
+Explanation: "Stolen" is a past participle modifying the noun "car".
+
+Q322. Which sentence contains a past participle modifying a noun?
+A) The boy is running.
+B) She enjoys reading.
+C) The broken toy was repaired.
+D) He wants to travel.
+Answer: C) The broken toy was repaired.
+Explanation: "Broken" is a past participle describing the toy.
+
+Q323. Identify the past participle: "She has completed the assignment."
+A) Completed
+B) Has
+C) Assignment
+D) She
+Answer: A) Completed
+Explanation: "Completed" combines with "has" to form the present perfect tense.
+
+Q324. Which sentence contains a past participial phrase?
+A) Walking slowly, he reached home.
+B) Surrounded by trees, the house looked beautiful.
+C) Reading books is useful.
+D) She decided to leave.
+Answer: B) Surrounded by trees, the house looked beautiful.
+Explanation: "Surrounded by trees" begins with a past participle.
+
+Q325. Which sentence correctly uses a past participle?
+A) He has wrote a poem.
+B) He has writing a poem.
+C) He has writes a poem.
+D) He has written a poem.
+Answer: D) He has written a poem.
+Explanation: The present perfect tense requires the past participle "written".
+
+Q326. Identify the function of "damaged" in "The damaged vehicle was repaired."
+A) Subject
+B) Finite verb
+C) Adjective-like modifier
+D) Object
+Answer: C) Adjective-like modifier
+Explanation: "Damaged" describes the condition of the vehicle.
+
+Q327. Which sentence uses a past participle in the passive voice?
+A) The letter was delivered yesterday.
+B) The postman delivers letters.
+C) The postman is delivering letters.
+D) The postman wants to deliver letters.
+Answer: A) The letter was delivered yesterday.
+Explanation: "Delivered" combines with "was" to form the passive voice.
+
+Q328. Which pair contains only past participles?
+A) Writing and speaking
+B) Wrote and spoke
+C) Write and speak
+D) Written and spoken
+Answer: D) Written and spoken
+Explanation: Both "written" and "spoken" are third forms of their respective verbs.
+
+Q329. Which statement about regular past participles is correct?
+A) They always end in -ing.
+B) They are generally formed by adding -ed or -d to the base verb.
+C) They always begin with "to".
+D) They always end in -s.
+Answer: B) They are generally formed by adding -ed or -d to the base verb.
+Explanation: Regular verbs form their past participles using standard -ed spelling rules.
+
+Q330. Which statement about past participles is correct?
+A) They can only function as subjects.
+B) They always indicate present time.
+C) They can form perfect tenses, passive constructions and adjective-like modifiers.
+D) They are always identical to present participles.
+Answer: C) They can form perfect tenses, passive constructions and adjective-like modifiers.
+Explanation: Past participles have several grammatical functions.
+
+Q331. ___ his homework, Ravi went outside to play.
+A) Has completed
+B) Having completed
+C) Had completed
+D) Completes
+Answer: B) Having completed
+Explanation: The perfect participle indicates that the homework was completed before Ravi went outside.
+
+Q332. ___ her breakfast, she left for school.
+A) Having eaten
+B) Has eaten
+C) Had eaten
+D) Eats
+Answer: A) Having eaten
+Explanation: "Having eaten" expresses an action completed before another action.
+
+Q333. ___ the examination, the students returned home.
+A) Have finished
+B) Had finished
+C) Finish
+D) Having finished
+Answer: D) Having finished
+Explanation: The perfect participle shows that the examination was finished before the students returned home.
+
+Q334. ___ the letter, he posted it.
+A) Has written
+B) Had written
+C) Having written
+D) Writes
+Answer: C) Having written
+Explanation: Writing the letter was completed before posting it.
+
+Q335. ___ the match, the players celebrated their victory.
+A) Having won
+B) Have won
+C) Had won
+D) Win
+Answer: A) Having won
+Explanation: The perfect participle expresses an earlier completed action.
+
+Q336. ___ the book, she returned it to the library.
+A) Has read
+B) Having read
+C) Had read
+D) Reads
+Answer: B) Having read
+Explanation: Reading the book occurred before returning it.
+
+Q337. ___ the door, he went to bed.
+A) Has locked
+B) Had locked
+C) Locks
+D) Having locked
+Answer: D) Having locked
+Explanation: The perfect participle indicates that locking the door preceded going to bed.
+
+Q338. ___ the work, the employees left the office.
+A) Have completed
+B) Had completed
+C) Having completed
+D) Complete
+Answer: C) Having completed
+Explanation: The work was completed before the employees left.
+
+Q339. ___ the truth, she apologised to her friend.
+A) Having discovered
+B) Has discovered
+C) Had discovered
+D) Discovers
+Answer: A) Having discovered
+Explanation: The perfect participle indicates an earlier discovery.
+
+Q340. ___ enough money, he bought a new bicycle.
+A) Has saved
+B) Had saved
+C) Saves
+D) Having saved
+Answer: D) Having saved
+Explanation: Saving the money was completed before buying the bicycle.
+
+Q341. ___ the instructions, the students began the experiment.
+A) Have understood
+B) Having understood
+C) Had understood
+D) Understand
+Answer: B) Having understood
+Explanation: Understanding the instructions preceded the experiment.
+
+Q342. ___ the room, she arranged the furniture.
+A) Has cleaned
+B) Had cleaned
+C) Having cleaned
+D) Cleans
+Answer: C) Having cleaned
+Explanation: The perfect participle shows that cleaning occurred before arranging the furniture.
+
+Q343. ___ the documents, the manager signed them.
+A) Having examined
+B) Has examined
+C) Had examined
+D) Examines
+Answer: A) Having examined
+Explanation: The documents were examined before they were signed.
+
+Q344. ___ the problem, the student submitted his answer.
+A) Has solved
+B) Had solved
+C) Solves
+D) Having solved
+Answer: D) Having solved
+Explanation: Solving the problem preceded submitting the answer.
+
+Q345. ___ the necessary materials, the workers started construction.
+A) Have collected
+B) Having collected
+C) Had collected
+D) Collect
+Answer: B) Having collected
+Explanation: Collecting the materials was completed before construction began.
+
+Q346. ___ the message, she immediately called her brother.
+A) Having received
+B) Has received
+C) Had received
+D) Receives
+Answer: A) Having received
+Explanation: The perfect participle indicates that receiving the message happened first.
+
+Q347. ___ the entire chapter, he attempted the questions.
+A) Has studied
+B) Had studied
+C) Studies
+D) Having studied
+Answer: D) Having studied
+Explanation: Studying the chapter preceded attempting the questions.
+
+Q348. ___ the destination, the tourists checked into a hotel.
+A) Have reached
+B) Had reached
+C) Having reached
+D) Reach
+Answer: C) Having reached
+Explanation: Reaching the destination occurred before checking into the hotel.
+
+Q349. ___ his mistake, he corrected it immediately.
+A) Having realised
+B) Has realised
+C) Had realised
+D) Realises
+Answer: A) Having realised
+Explanation: Realising the mistake preceded correcting it.
+
+Q350. ___ the tickets, they prepared for the journey.
+A) Have booked
+B) Having booked
+C) Had booked
+D) Book
+Answer: B) Having booked
+Explanation: Booking the tickets was completed before the preparation described.
+
+Q351. ___ by the principal, the students entered the auditorium.
+A) Having invited
+B) Have been invited
+C) Had been invited
+D) Having been invited
+Answer: D) Having been invited
+Explanation: "Having been invited" is a passive perfect participle expressing an earlier action.
+
+Q352. ___ about the danger, the villagers remained alert.
+A) Having been warned
+B) Having warned
+C) Have been warned
+D) Had been warned
+Answer: A) Having been warned
+Explanation: The villagers received the warning before remaining alert.
+
+Q353. ___ for the competition, she began her preparation.
+A) Having selected
+B) Has been selected
+C) Having been selected
+D) Had been selected
+Answer: C) Having been selected
+Explanation: The passive perfect participle indicates that she was selected earlier.
+
+Q354. ___ by the doctor, the patient returned home.
+A) Having examined
+B) Having been examined
+C) Has been examined
+D) Had been examined
+Answer: B) Having been examined
+Explanation: The patient was examined before returning home.
+
+Q355. ___ properly, the machine was ready for use.
+A) Having been repaired
+B) Having repaired
+C) Has been repaired
+D) Had been repaired
+Answer: A) Having been repaired
+Explanation: The passive perfect participle indicates that the repair was completed earlier.
+
+Q356. ___ by the committee, the proposal was implemented.
+A) Having approved
+B) Has been approved
+C) Had been approved
+D) Having been approved
+Answer: D) Having been approved
+Explanation: The proposal received approval before its implementation.
+
+Q357. ___ the necessary training, the employees performed their duties confidently.
+A) Have received
+B) Having received
+C) Had received
+D) Receive
+Answer: B) Having received
+Explanation: Receiving the training preceded performing the duties.
+
+Q358. ___ the instructions carefully, he made several mistakes.
+A) Has not read
+B) Had not read
+C) Not having read
+D) Does not read
+Answer: C) Not having read
+Explanation: "Not having read" is a negative perfect participle expressing an earlier omission.
+
+Q359. ___ enough sleep, she felt tired throughout the day.
+A) Not having had
+B) Has not had
+C) Had not had
+D) Does not have
+Answer: A) Not having had
+Explanation: The negative perfect participle explains the cause of her tiredness.
+
+Q360. ___ the required permission, they could not enter the building.
+A) Have not obtained
+B) Had not obtained
+C) Do not obtain
+D) Not having obtained
+Answer: D) Not having obtained
+Explanation: The negative perfect participle expresses an earlier failure to obtain permission.
+
+Q361. Identify the perfect participle: "Having finished dinner, he went for a walk."
+A) Finished dinner
+B) Having finished
+C) Went
+D) For a walk
+Answer: B) Having finished
+Explanation: A perfect participle is formed using "having + past participle".
+
+Q362. Which of the following is a perfect participle?
+A) Writing
+B) Written
+C) Having written
+D) To write
+Answer: C) Having written
+Explanation: "Having written" expresses an action completed before another action.
+
+Q363. What is the structure of an active perfect participle?
+A) Having + past participle
+B) Having + base verb
+C) Having + simple past
+D) Having + present participle
+Answer: A) Having + past participle
+Explanation: Active perfect participles are formed using "having" followed by the third form of a verb.
+
+Q364. What is the structure of a passive perfect participle?
+A) Having + base verb
+B) Having been + present participle
+C) Having + simple past
+D) Having been + past participle
+Answer: D) Having been + past participle
+Explanation: Passive perfect participles express earlier actions received by the subject.
+
+Q365. Which sentence correctly uses a perfect participle?
+A) Having wrote the letter, he posted it.
+B) Having written the letter, he posted it.
+C) Having write the letter, he posted it.
+D) Having writes the letter, he posted it.
+Answer: B) Having written the letter, he posted it.
+Explanation: "Having" must be followed by the past participle "written".
+
+Q366. Which sentence contains a passive perfect participle?
+A) Having completed the work, he rested.
+B) Completing the work, he smiled.
+C) Having been informed, he attended the meeting.
+D) He wanted to attend the meeting.
+Answer: C) Having been informed, he attended the meeting.
+Explanation: "Having been informed" is a passive perfect participle.
+
+Q367. Combine the sentences using a perfect participle: "She completed her homework. She watched television."
+A) Having completed her homework, she watched television.
+B) Having complete her homework, she watched television.
+C) Having completes her homework, she watched television.
+D) Having completing her homework, she watched television.
+Answer: A) Having completed her homework, she watched television.
+Explanation: The perfect participle combines two actions performed in sequence by the same subject.
+
+Q368. Which sentence contains a negative perfect participle?
+A) She did not attend the meeting.
+B) She decided not to attend the meeting.
+C) She regretted not attending the meeting.
+D) Not having received the invitation, she stayed home.
+Answer: D) Not having received the invitation, she stayed home.
+Explanation: "Not having received" is the negative form of a perfect participle.
+
+Q369. Which action occurred first in the sentence: "Having washed his hands, he ate lunch"?
+A) Eating lunch
+B) Washing his hands
+C) Both actions necessarily occurred simultaneously.
+D) Neither action occurred.
+Answer: B) Washing his hands
+Explanation: The perfect participle indicates that washing was completed before eating.
+
+Q370. What is the main function of a perfect participle?
+A) To indicate an action that must occur in the future
+B) To express subject-verb agreement
+C) To indicate an action completed before another action
+D) To form the simple present tense
+Answer: C) To indicate an action completed before another action
+Explanation: Perfect participles commonly establish the sequence of two related actions.
+
+Q371. Identify the non-finite verb: "She wants to learn French."
+A) Wants
+B) French
+C) She
+D) To learn
+Answer: D) To learn
+Explanation: "To learn" is a to-infinitive and does not independently express tense.
+
+Q372. Identify the non-finite verb: "He enjoys swimming."
+A) Swimming
+B) Enjoys
+C) He
+D) None
+Answer: A) Swimming
+Explanation: "Swimming" is a gerund functioning as the complement of "enjoys".
+
+Q373. Identify the non-finite verb: "The crying baby needs attention."
+A) Needs
+B) Baby
+C) Crying
+D) Attention
+Answer: C) Crying
+Explanation: "Crying" is a present participle modifying the noun "baby".
+
+Q374. Identify the non-finite verb modifying a noun: "The broken chair needs repair."
+A) Needs
+B) Broken
+C) Chair
+D) Repair
+Answer: B) Broken
+Explanation: "Broken" is a past participle describing the chair.
+
+Q375. Identify the perfect participle: "Having finished his work, he went home."
+A) Having finished
+B) Went
+C) Work
+D) Home
+Answer: A) Having finished
+Explanation: "Having finished" is a perfect participle indicating an earlier completed action.
+
+Q376. Identify the bare infinitive: "She can dance beautifully."
+A) Can
+B) She
+C) Beautifully
+D) Dance
+Answer: D) Dance
+Explanation: "Dance" is the bare infinitive following the modal auxiliary "can".
+
+Q377. Identify the finite verb: "He likes to read novels."
+A) To read
+B) Likes
+C) Novels
+D) Read
+Answer: B) Likes
+Explanation: "Likes" expresses present tense and agrees with the subject "he".
+
+Q378. Identify the finite verb: "Swimming improves physical fitness."
+A) Swimming
+B) Physical
+C) Improves
+D) Fitness
+Answer: C) Improves
+Explanation: "Improves" expresses present tense and agrees with the subject.
+
+Q379. What type of non-finite verb is "to travel"?
+A) To-infinitive
+B) Gerund
+C) Past participle
+D) Perfect participle
+Answer: A) To-infinitive
+Explanation: "To travel" consists of the infinitive marker "to" and the base verb.
+
+Q380. What type of non-finite verb is "reading" in "Reading is my hobby"?
+A) Bare infinitive
+B) Past participle
+C) Perfect participle
+D) Gerund
+Answer: D) Gerund
+Explanation: "Reading" functions as the subject of the sentence.
+
+Q381. Identify the type of non-finite verb in "The barking dog ran away."
+A) Gerund
+B) Present participle
+C) To-infinitive
+D) Perfect participle
+Answer: B) Present participle
+Explanation: "Barking" modifies the noun "dog".
+
+Q382. Identify the type of non-finite verb in "The stolen necklace was recovered."
+A) Gerund
+B) Bare infinitive
+C) Past participle
+D) Perfect participle
+Answer: C) Past participle
+Explanation: "Stolen" is the past participle of "steal" and modifies "necklace".
+
+Q383. What type of non-finite verb is "having arrived"?
+A) Perfect participle
+B) Simple infinitive
+C) Simple gerund
+D) Bare infinitive
+Answer: A) Perfect participle
+Explanation: "Having arrived" can function as a perfect participle expressing an earlier action.
+
+Q384. Identify the non-finite verb: "Let him speak."
+A) Let
+B) Him
+C) None
+D) Speak
+Answer: D) Speak
+Explanation: "Speak" is a bare infinitive following "let + object".
+
+Q385. Identify the gerund: "She is fond of dancing."
+A) Fond
+B) Dancing
+C) Is
+D) She
+Answer: B) Dancing
+Explanation: "Dancing" functions as the object of the preposition "of".
+
+Q386. Identify the present participle: "They are watching a movie."
+A) Are
+B) Movie
+C) Watching
+D) They
+Answer: C) Watching
+Explanation: "Watching" combines with "are" to form the present continuous tense.
+
+Q387. Identify the past participle: "He has taken the medicine."
+A) Taken
+B) Has
+C) Medicine
+D) He
+Answer: A) Taken
+Explanation: "Taken" is the past participle of "take".
+
+Q388. Identify the to-infinitive: "We decided to visit the museum."
+A) Decided
+B) Museum
+C) We
+D) To visit
+Answer: D) To visit
+Explanation: "To visit" is a non-finite verb following "decided".
+
+Q389. Identify the bare infinitive: "You must obey the rules."
+A) Must
+B) Obey
+C) Rules
+D) You
+Answer: B) Obey
+Explanation: The modal verb "must" is followed by the bare infinitive "obey".
+
+Q390. Identify the perfect participle: "Having lost his ticket, he could not enter."
+A) Could
+B) Enter
+C) Having lost
+D) Ticket
+Answer: C) Having lost
+Explanation: "Having lost" indicates an action completed before the main situation.
+
+Q391. Which sentence contains a gerund?
+A) Gardening gives me pleasure.
+B) She is watering the plants.
+C) The blooming flowers look beautiful.
+D) He wants to plant a tree.
+Answer: A) Gardening gives me pleasure.
+Explanation: "Gardening" functions as the subject of the sentence.
+
+Q392. Which sentence contains a to-infinitive?
+A) He can run fast.
+B) She enjoys cooking.
+C) The injured man recovered.
+D) They hope to succeed.
+Answer: D) They hope to succeed.
+Explanation: "To succeed" is a to-infinitive following "hope".
+
+Q393. Which sentence contains a present participle modifying a noun?
+A) Singing is enjoyable.
+B) The smiling child waved at us.
+C) She wants to sing.
+D) He enjoys singing.
+Answer: B) The smiling child waved at us.
+Explanation: "Smiling" describes the noun "child".
+
+Q394. Which sentence contains a past participle modifying a noun?
+A) The children are playing.
+B) He wants to sleep.
+C) The repaired bicycle works well.
+D) Swimming is enjoyable.
+Answer: C) The repaired bicycle works well.
+Explanation: "Repaired" is a past participle describing the bicycle.
+
+Q395. Which sentence contains a perfect participle?
+A) Having packed her bags, she left for the airport.
+B) She is packing her bags.
+C) She wants to pack her bags.
+D) She enjoys packing her bags.
+Answer: A) Having packed her bags, she left for the airport.
+Explanation: "Having packed" expresses an earlier completed action.
+
+Q396. Which sentence contains a bare infinitive?
+A) She hopes to win.
+B) He enjoys playing.
+C) The broken window was replaced.
+D) You should listen carefully.
+Answer: D) You should listen carefully.
+Explanation: "Listen" is the bare infinitive following "should".
+
+Q397. Identify the non-finite verb in "To exercise regularly is beneficial."
+A) Is
+B) To exercise
+C) Regularly
+D) Beneficial
+Answer: B) To exercise
+Explanation: "To exercise" is a to-infinitive forming part of the subject.
+
+Q398. Identify the type of non-finite verb in "He left without speaking."
+A) Past participle
+B) Bare infinitive
+C) Gerund
+D) Perfect participle
+Answer: C) Gerund
+Explanation: "Speaking" is a gerund following the preposition "without".
+
+Q399. Identify the non-finite verb modifying "man" in "The man standing near the gate is my uncle."
+A) Standing
+B) Is
+C) Gate
+D) Uncle
+Answer: A) Standing
+Explanation: "Standing" is a present participle describing the man.
+
+Q400. Identify the non-finite verb modifying "book" in "The book written by Premchand is famous."
+A) Is
+B) Famous
+C) Premchand
+D) Written
+Answer: D) Written
+Explanation: "Written" is a past participle introducing a phrase that modifies the noun "book".
+
 
