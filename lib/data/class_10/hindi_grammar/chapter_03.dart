@@ -1,8 +1,8 @@
-import '../hindi/question_bank/hindi_mcq.dart';
+import 'hindi_grammar_mcq.dart';
 
 // व्याकरण — शब्द-भेद, लिंग, वचन, कारक और काल
-const List<HindiMcq> chapter32Questions = [
-  HindiMcq(
+const List<HindiGrammarMcq> chapter32Questions = [
+  HindiGrammarMcq(
     id: "HIN32_001",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -14,7 +14,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। संबोधन: किसी को पुकारना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_002",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -26,7 +26,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_003",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -38,7 +38,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। चिड़िया: चिड़ियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_004",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -50,7 +50,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“लड़का” का सही मिलान “लड़के” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_005",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -62,7 +62,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_006",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -74,7 +74,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_007",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -86,7 +86,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_008",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -98,7 +98,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_009",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -110,7 +110,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“अपादान” का सही मिलान “अलगाव या स्रोत का बोध” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_010",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -122,7 +122,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_011",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -134,7 +134,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_012",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -146,7 +146,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। लेखक: लेखिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_013",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -158,7 +158,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ। कक्षा: कक्षाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_014",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -170,7 +170,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। नदी: नदियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_015",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -182,7 +182,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। कर्म: जिस पर कार्य का प्रभाव पड़ता है।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_016",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -194,7 +194,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़की: लड़कियाँ। चिड़िया: चिड़ियाँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_017",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -206,7 +206,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संप्रदान: जिसके लिए कोई काम किया जाए। संबोधन: किसी को पुकारना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_018",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -218,7 +218,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। बकरा: बकरी। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_019",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -230,7 +230,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_020",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -242,7 +242,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_021",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -254,7 +254,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ। रात: रातें।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_022",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -266,7 +266,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“कक्षा” का सही मिलान “कक्षाएँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_023",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -278,7 +278,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_024",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -290,7 +290,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। अपादान: अलगाव या स्रोत का बोध। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_025",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -302,7 +302,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। बच्चा: बच्चे।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_026",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -314,7 +314,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। मोर: मोरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_027",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -326,7 +326,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_028",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -338,7 +338,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। नदी: नदियाँ। चिड़िया: चिड़ियाँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_029",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -350,7 +350,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_030",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -362,7 +362,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए। संबंध: स्वामित्व या आपसी नाता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_031",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -374,7 +374,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_032",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -386,7 +386,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। बच्चा: बच्चे। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_033",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -398,7 +398,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। अध्यापक: अध्यापिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_034",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -410,7 +410,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। भाई: बहन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_035",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -422,7 +422,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। लेखक: लेखिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_036",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -434,7 +434,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_037",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -446,7 +446,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_038",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -458,7 +458,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। भाई: बहन। मोर: मोरनी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_039",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -470,7 +470,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। लेखक: लेखिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_040",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -482,7 +482,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“कर्ता” का सही मिलान “काम करने वाले का संबंध” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_041",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -494,7 +494,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_042",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -506,7 +506,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_043",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -518,7 +518,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कहानी: कहानियाँ। माला: मालाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_044",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -530,7 +530,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। संप्रदान: जिसके लिए कोई काम किया जाए। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_045",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -542,7 +542,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“घोड़ा” का सही मिलान “घोड़ी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_046",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -554,7 +554,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।। अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_047",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -566,7 +566,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_048",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -578,7 +578,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। मोर: मोरनी। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_049",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -590,7 +590,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_050",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -602,7 +602,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। सेवक: सेविका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_051",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -614,7 +614,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_052",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -626,7 +626,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। मोर: मोरनी। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_053",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -638,7 +638,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। पुत्र: पुत्री। लेखक: लेखिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_054",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -650,7 +650,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_055",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -662,7 +662,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़का: लड़के।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_056",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -674,7 +674,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। घोड़ा: घोड़ी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_057",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -686,7 +686,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। घोड़ा: घोड़ी। मोर: मोरनी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_058",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -698,7 +698,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_059",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -710,7 +710,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_060",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -722,7 +722,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_061",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -734,7 +734,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_062",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -746,7 +746,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_063",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -758,7 +758,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_064",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -770,7 +770,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। बकरा: बकरी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_065",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -782,7 +782,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_066",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -794,7 +794,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। कर्म: जिस पर कार्य का प्रभाव पड़ता है। संबोधन: किसी को पुकारना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_067",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -806,7 +806,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_068",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -818,7 +818,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। सेवक: सेविका। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_069",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -830,7 +830,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“चिड़िया” का सही मिलान “चिड़ियाँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_070",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -842,7 +842,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_071",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -854,7 +854,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_072",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -866,7 +866,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। अपादान: अलगाव या स्रोत का बोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_073",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -878,7 +878,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“सामान्य भविष्य” का सही मिलान “वह कल पढ़ेगा।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_074",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -890,7 +890,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_075",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -902,7 +902,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। बच्चा: बच्चे। लड़की: लड़कियाँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_076",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -914,7 +914,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_077",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -926,7 +926,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। पुत्र: पुत्री। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_078",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -938,7 +938,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_079",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -950,7 +950,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ। चिड़िया: चिड़ियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_080",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -962,7 +962,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। सेवक: सेविका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_081",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -974,7 +974,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। माला: मालाएँ। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_082",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -986,7 +986,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_083",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -998,7 +998,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नायक: नायिका।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_084",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1010,7 +1010,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। बकरा: बकरी। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_085",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1022,7 +1022,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_086",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1034,7 +1034,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“विस्मयादिबोधक” का सही मिलान “अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_087",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1046,7 +1046,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“कहानी” का सही मिलान “कहानियाँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_088",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1058,7 +1058,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कहानी: कहानियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_089",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1070,7 +1070,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। सेवक: सेविका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_090",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1082,7 +1082,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_091",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1094,7 +1094,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "रात: रातें।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_092",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1106,7 +1106,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_093",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1118,7 +1118,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "रात: रातें।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_094",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1130,7 +1130,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_095",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1142,7 +1142,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। लड़की: लड़कियाँ। माला: मालाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_096",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1154,7 +1154,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_097",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1166,7 +1166,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।। अपूर्ण भूत: वह उस समय पढ़ रहा था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_098",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1178,7 +1178,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। नदी: नदियाँ। लड़की: लड़कियाँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_099",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1190,7 +1190,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। अध्यापक: अध्यापिका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_100",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1202,7 +1202,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_101",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1214,7 +1214,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़की: लड़कियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_102",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1226,7 +1226,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“अध्यापक” का सही मिलान “अध्यापिका” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_103",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1238,7 +1238,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। अध्यापक: अध्यापिका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_104",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1250,7 +1250,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_105",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1262,7 +1262,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_106",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1274,7 +1274,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_107",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1286,7 +1286,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_108",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1298,7 +1298,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। शेर: शेरनी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_109",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1310,7 +1310,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_110",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1322,7 +1322,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_111",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1334,7 +1334,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“व्यक्तिवाचक संज्ञा” का सही मिलान “किसी विशेष व्यक्ति या स्थान का नाम” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_112",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1346,7 +1346,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_113",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1358,7 +1358,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। अपादान: अलगाव या स्रोत का बोध। संबंध: स्वामित्व या आपसी नाता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_114",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1370,7 +1370,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। चिड़िया: चिड़ियाँ। माला: मालाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_115",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1382,7 +1382,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_116",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1394,7 +1394,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। करण: काम करने का साधन। अपादान: अलगाव या स्रोत का बोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_117",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1406,7 +1406,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_118",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1418,7 +1418,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_119",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1430,7 +1430,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_120",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1442,7 +1442,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। लेखक: लेखिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_121",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1454,7 +1454,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_122",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1466,7 +1466,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। सेवक: सेविका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_123",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1478,7 +1478,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। बकरा: बकरी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_124",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1490,7 +1490,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कहानी: कहानियाँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_125",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1502,7 +1502,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। सेवक: सेविका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_126",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1514,7 +1514,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_127",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1526,7 +1526,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_128",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1538,7 +1538,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। चिड़िया: चिड़ियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_129",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1550,7 +1550,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_130",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1562,7 +1562,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_131",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1574,7 +1574,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_132",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1586,7 +1586,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "माला: मालाएँ। कक्षा: कक्षाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_133",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1598,7 +1598,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_134",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1610,7 +1610,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_135",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1622,7 +1622,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“सेवक” का सही मिलान “सेविका” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_136",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1634,7 +1634,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“अपूर्ण भूत” का सही मिलान “वह उस समय पढ़ रहा था।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_137",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1646,7 +1646,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_138",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1658,7 +1658,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_139",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1670,7 +1670,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_140",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1682,7 +1682,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। करण: काम करने का साधन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_141",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1694,7 +1694,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। शेर: शेरनी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_142",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1706,7 +1706,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“संज्ञा” का सही मिलान “व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_143",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1718,7 +1718,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_144",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1730,7 +1730,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_145",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1742,7 +1742,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_146",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1754,7 +1754,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_147",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1766,7 +1766,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_148",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1778,7 +1778,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_149",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1790,7 +1790,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। माला: मालाएँ। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_150",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1802,7 +1802,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। रात: रातें।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_151",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1814,7 +1814,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। मोर: मोरनी। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_152",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1826,7 +1826,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। चिड़िया: चिड़ियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_153",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1838,7 +1838,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अध्यापक: अध्यापिका। नायक: नायिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_154",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1850,7 +1850,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_155",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1862,7 +1862,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण भूत: वह पहले ही पढ़ चुका था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_156",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1874,7 +1874,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। अपूर्ण वर्तमान: वह अभी पढ़ रहा है।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_157",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1886,7 +1886,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_158",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1898,7 +1898,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_159",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1910,7 +1910,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_160",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1922,7 +1922,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संबोधन: किसी को पुकारना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_161",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1934,7 +1934,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_162",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1946,7 +1946,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_163",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1958,7 +1958,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_164",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1970,7 +1970,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_165",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1982,7 +1982,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। बकरा: बकरी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_166",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -1994,7 +1994,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_167",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2006,7 +2006,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_168",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2018,7 +2018,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“सामान्य वर्तमान” का सही मिलान “वह प्रतिदिन पढ़ता है।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_169",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2030,7 +2030,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“बच्चा” का सही मिलान “बच्चे” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_170",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2042,7 +2042,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_171",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2054,7 +2054,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। अध्यापक: अध्यापिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_172",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2066,7 +2066,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_173",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2078,7 +2078,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण भूत: वह पहले ही पढ़ चुका था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_174",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2090,7 +2090,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। सामान्य भूत: उसने कल पाठ पढ़ा।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_175",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2102,7 +2102,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। लड़की: लड़कियाँ। चिड़िया: चिड़ियाँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_176",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2114,7 +2114,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_177",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2126,7 +2126,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। चिड़िया: चिड़ियाँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_178",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2138,7 +2138,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_179",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2150,7 +2150,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। घोड़ा: घोड़ी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_180",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2162,7 +2162,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। कक्षा: कक्षाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_181",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2174,7 +2174,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_182",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2186,7 +2186,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_183",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2198,7 +2198,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_184",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2210,7 +2210,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। बच्चा: बच्चे।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_185",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2222,7 +2222,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_186",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2234,7 +2234,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_187",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2246,7 +2246,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“किताब” का सही मिलान “किताबें” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_188",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2258,7 +2258,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“क्रिया-विशेषण” का सही मिलान “क्रिया की विशेषता बताने वाला शब्द” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_189",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2270,7 +2270,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। भाई: बहन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_190",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2282,7 +2282,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संबंध: स्वामित्व या आपसी नाता।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_191",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2294,7 +2294,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_192",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2306,7 +2306,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। रात: रातें। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_193",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2318,7 +2318,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कक्षा: कक्षाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_194",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2330,7 +2330,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। सेवक: सेविका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_195",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2342,7 +2342,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। बच्चा: बच्चे। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_196",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2354,7 +2354,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। संबोधन: किसी को पुकारना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_197",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2366,7 +2366,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_198",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2378,7 +2378,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_199",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2390,7 +2390,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। करण: काम करने का साधन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_200",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2402,7 +2402,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_201",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2414,7 +2414,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_202",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2426,7 +2426,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_203",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2438,7 +2438,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_204",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2450,7 +2450,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। नदी: नदियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_205",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2462,7 +2462,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_206",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2474,7 +2474,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“भाववाचक संज्ञा” का सही मिलान “गुण, दशा या भाव का नाम” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_207",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2486,7 +2486,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। अपादान: अलगाव या स्रोत का बोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_208",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2498,7 +2498,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_209",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2510,7 +2510,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_210",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2522,7 +2522,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। अध्यापक: अध्यापिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_211",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2534,7 +2534,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_212",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2546,7 +2546,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_213",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2558,7 +2558,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। चिड़िया: चिड़ियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_214",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2570,7 +2570,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संबोधन: किसी को पुकारना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_215",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2582,7 +2582,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। अध्यापक: अध्यापिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_216",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2594,7 +2594,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“नायक” का सही मिलान “नायिका” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_217",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2606,7 +2606,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_218",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2618,7 +2618,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। चिड़िया: चिड़ियाँ। माला: मालाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_219",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2630,7 +2630,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_220",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2642,7 +2642,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_221",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2654,7 +2654,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_222",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2666,7 +2666,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_223",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2678,7 +2678,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। करण: काम करने का साधन। संबोधन: किसी को पुकारना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_224",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2690,7 +2690,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_225",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2702,7 +2702,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_226",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2714,7 +2714,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_227",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2726,7 +2726,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_228",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2738,7 +2738,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। सेवक: सेविका। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_229",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2750,7 +2750,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_230",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2762,7 +2762,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_231",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2774,7 +2774,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_232",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2786,7 +2786,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_233",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2798,7 +2798,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ। रात: रातें।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_234",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2810,7 +2810,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। संबंध: स्वामित्व या आपसी नाता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_235",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2822,7 +2822,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। कर्म: जिस पर कार्य का प्रभाव पड़ता है। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_236",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2834,7 +2834,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“अधिकरण” का सही मिलान “क्रिया का स्थान या आधार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_237",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2846,7 +2846,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। अपादान: अलगाव या स्रोत का बोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_238",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2858,7 +2858,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। घोड़ा: घोड़ी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_239",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2870,7 +2870,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। अध्यापक: अध्यापिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_240",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2882,7 +2882,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। मोर: मोरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_241",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2894,7 +2894,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। लड़की: लड़कियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_242",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2906,7 +2906,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। शेर: शेरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_243",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2918,7 +2918,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“भाई” का सही मिलान “बहन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_244",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2930,7 +2930,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_245",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2942,7 +2942,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_246",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2954,7 +2954,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_247",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2966,7 +2966,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_248",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2978,7 +2978,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। रात: रातें। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_249",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -2990,7 +2990,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_250",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3002,7 +3002,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“संबंध” का सही मिलान “स्वामित्व या आपसी नाता” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_251",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3014,7 +3014,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_252",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3026,7 +3026,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_253",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3038,7 +3038,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_254",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3050,7 +3050,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। बकरा: बकरी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_255",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3062,7 +3062,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संबंध: स्वामित्व या आपसी नाता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_256",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3074,7 +3074,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_257",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3086,7 +3086,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। माला: मालाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_258",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3098,7 +3098,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण वर्तमान: वह पाठ पढ़ चुका है।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_259",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3110,7 +3110,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_260",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3122,7 +3122,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“मोर” का सही मिलान “मोरनी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_261",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3134,7 +3134,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“सर्वनाम” का सही मिलान “संज्ञा के स्थान पर प्रयुक्त शब्द” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_262",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3146,7 +3146,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_263",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3158,7 +3158,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_264",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3170,7 +3170,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_265",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3182,7 +3182,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। सामान्य भूत: उसने कल पाठ पढ़ा।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_266",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3194,7 +3194,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_267",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3206,7 +3206,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_268",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3218,7 +3218,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“सामान्य भूत” का सही मिलान “उसने कल पाठ पढ़ा।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_269",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3230,7 +3230,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध। संबोधन: किसी को पुकारना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_270",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3242,7 +3242,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_271",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3254,7 +3254,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“नदी” का सही मिलान “नदियाँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_272",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3266,7 +3266,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। करण: काम करने का साधन। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_273",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3278,7 +3278,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_274",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3290,7 +3290,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। शेर: शेरनी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_275",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3302,7 +3302,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। माला: मालाएँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_276",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3314,7 +3314,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। शेर: शेरनी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_277",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3326,7 +3326,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। लेखक: लेखिका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_278",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3338,7 +3338,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ। चिड़िया: चिड़ियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_279",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3350,7 +3350,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_280",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3362,7 +3362,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। लड़की: लड़कियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_281",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3374,7 +3374,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_282",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3386,7 +3386,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नायक: नायिका।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_283",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3398,7 +3398,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। मोर: मोरनी। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_284",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3410,7 +3410,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“संप्रदान” का सही मिलान “जिसके लिए कोई काम किया जाए” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_285",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3422,7 +3422,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए। संबंध: स्वामित्व या आपसी नाता। संबोधन: किसी को पुकारना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_286",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3434,7 +3434,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“रात” का सही मिलान “रातें” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_287",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3446,7 +3446,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। लड़का: लड़के।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_288",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3458,7 +3458,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़का: लड़के।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_289",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3470,7 +3470,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_290",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3482,7 +3482,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“लड़की” का सही मिलान “लड़कियाँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_291",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3494,7 +3494,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“विशेषण” का सही मिलान “संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_292",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3506,7 +3506,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_293",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3518,7 +3518,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_294",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3530,7 +3530,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_295",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3542,7 +3542,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। मोर: मोरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_296",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3554,7 +3554,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। लेखक: लेखिका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_297",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3566,7 +3566,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। करण: काम करने का साधन। संबंध: स्वामित्व या आपसी नाता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_298",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3578,7 +3578,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_299",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3590,7 +3590,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_300",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3602,7 +3602,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_301",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3614,7 +3614,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_302",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3626,7 +3626,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_303",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3638,7 +3638,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए। अपादान: अलगाव या स्रोत का बोध। संबंध: स्वामित्व या आपसी नाता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_304",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3650,7 +3650,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अधिकरण: क्रिया का स्थान या आधार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_305",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3662,7 +3662,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“क्रिया” का सही मिलान “कार्य या स्थिति का बोध कराने वाला शब्द” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_306",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3674,7 +3674,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_307",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3686,7 +3686,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_308",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3698,7 +3698,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_309",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3710,7 +3710,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_310",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3722,7 +3722,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। बच्चा: बच्चे। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_311",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3734,7 +3734,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_312",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3746,7 +3746,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_313",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3758,7 +3758,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_314",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3770,7 +3770,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। घोड़ा: घोड़ी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_315",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3782,7 +3782,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“पुत्र” का सही मिलान “पुत्री” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_316",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3794,7 +3794,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_317",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3806,7 +3806,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। भाई: बहन। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_318",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3818,7 +3818,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कक्षा: कक्षाएँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_319",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3830,7 +3830,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। नदी: नदियाँ। बच्चा: बच्चे।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_320",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3842,7 +3842,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। लेखक: लेखिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_321",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3854,7 +3854,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_322",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3866,7 +3866,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। मोर: मोरनी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_323",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3878,7 +3878,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_324",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3890,7 +3890,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। चिड़िया: चिड़ियाँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_325",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3902,7 +3902,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। नायक: नायिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_326",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3914,7 +3914,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_327",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3926,7 +3926,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_328",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3938,7 +3938,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_329",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3950,7 +3950,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। माला: मालाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_330",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3962,7 +3962,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_331",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3974,7 +3974,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_332",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3986,7 +3986,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "माला: मालाएँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_333",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -3998,7 +3998,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“कर्म” का सही मिलान “जिस पर कार्य का प्रभाव पड़ता है” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_334",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4010,7 +4010,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_335",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4022,7 +4022,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका। लेखक: लेखिका। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_336",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4034,7 +4034,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संप्रदान: जिसके लिए कोई काम किया जाए। संबोधन: किसी को पुकारना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_337",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4046,7 +4046,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। मोर: मोरनी। शेर: शेरनी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_338",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4058,7 +4058,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। माला: मालाएँ। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_339",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4070,7 +4070,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। लेखक: लेखिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_340",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4082,7 +4082,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अधिकरण: क्रिया का स्थान या आधार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_341",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4094,7 +4094,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। शेर: शेरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_342",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4106,7 +4106,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“विद्वान” का सही मिलान “विदुषी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_343",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4118,7 +4118,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_344",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4130,7 +4130,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। संबंध: स्वामित्व या आपसी नाता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_345",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4142,7 +4142,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_346",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4154,7 +4154,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य भूत: उसने कल पाठ पढ़ा।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_347",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4166,7 +4166,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "रात: रातें। कक्षा: कक्षाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_348",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4178,7 +4178,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_349",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4190,7 +4190,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_350",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4202,7 +4202,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संबंध: स्वामित्व या आपसी नाता।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_351",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4214,7 +4214,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। कक्षा: कक्षाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_352",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4226,7 +4226,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अध्यापक: अध्यापिका।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_353",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4238,7 +4238,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सेवक: सेविका।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_354",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4250,7 +4250,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_355",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4262,7 +4262,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "चिड़िया: चिड़ियाँ। माला: मालाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_356",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4274,7 +4274,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। मोर: मोरनी। लेखक: लेखिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_357",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4286,7 +4286,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। सामान्य भूत: उसने कल पाठ पढ़ा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_358",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4298,7 +4298,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संप्रदान: जिसके लिए कोई काम किया जाए।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_359",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4310,7 +4310,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। बच्चा: बच्चे।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_360",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4322,7 +4322,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_361",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4334,7 +4334,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। बकरा: बकरी। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_362",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4346,7 +4346,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“राजा” का सही मिलान “रानी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_363",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4358,7 +4358,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संबंध: स्वामित्व या आपसी नाता। संबोधन: किसी को पुकारना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_364",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4370,7 +4370,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। पूर्ण वर्तमान: वह पाठ पढ़ चुका है।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_365",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4382,7 +4382,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_366",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4394,7 +4394,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। लड़का: लड़के।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_367",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4406,7 +4406,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। लड़की: लड़कियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_368",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4418,7 +4418,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_369",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4430,7 +4430,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नायक: नायिका। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_370",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4442,7 +4442,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "माला: मालाएँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_371",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4454,7 +4454,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_372",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4466,7 +4466,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। चिड़िया: चिड़ियाँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_373",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4478,7 +4478,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“शेर” का सही मिलान “शेरनी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_374",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4490,7 +4490,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नायक: नायिका। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_375",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4502,7 +4502,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_376",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4514,7 +4514,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_377",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4526,7 +4526,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। बकरा: बकरी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_378",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4538,7 +4538,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_379",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4550,7 +4550,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_380",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4562,7 +4562,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। नदी: नदियाँ। लड़का: लड़के।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_381",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4574,7 +4574,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। शेर: शेरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_382",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4586,7 +4586,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_383",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4598,7 +4598,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। लेखक: लेखिका। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_384",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4610,7 +4610,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विद्वान: विदुषी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_385",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4622,7 +4622,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध। संबंध: स्वामित्व या आपसी नाता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_386",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4634,7 +4634,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“संबोधन” का सही मिलान “किसी को पुकारना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_387",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4646,7 +4646,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“अपूर्ण वर्तमान” का सही मिलान “वह अभी पढ़ रहा है।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_388",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4658,7 +4658,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। चिड़िया: चिड़ियाँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_389",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4670,7 +4670,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_390",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4682,7 +4682,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। भाई: बहन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_391",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4694,7 +4694,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। सेवक: सेविका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_392",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4706,7 +4706,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_393",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4718,7 +4718,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। संप्रदान: जिसके लिए कोई काम किया जाए। अपादान: अलगाव या स्रोत का बोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_394",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4730,7 +4730,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्ता: काम करने वाले का संबंध। करण: काम करने का साधन। संबोधन: किसी को पुकारना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_395",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4742,7 +4742,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_396",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4754,7 +4754,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_397",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4766,7 +4766,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_398",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4778,7 +4778,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_399",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4790,7 +4790,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। संप्रदान: जिसके लिए कोई काम किया जाए। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_400",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4802,7 +4802,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। लेखक: लेखिका। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_401",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4814,7 +4814,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_402",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4826,7 +4826,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_403",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4838,7 +4838,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_404",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4850,7 +4850,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कक्षा: कक्षाएँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_405",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4862,7 +4862,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। सेवक: सेविका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_406",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4874,7 +4874,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_407",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4886,7 +4886,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“लेखक” का सही मिलान “लेखिका” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_408",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4898,7 +4898,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "राजा: रानी। भाई: बहन। लेखक: लेखिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_409",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4910,7 +4910,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_410",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4922,7 +4922,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। नायक: नायिका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_411",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4934,7 +4934,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अध्यापक: अध्यापिका। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_412",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4946,7 +4946,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_413",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4958,7 +4958,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_414",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4970,7 +4970,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। बकरा: बकरी। लेखक: लेखिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_415",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4982,7 +4982,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लेखक: लेखिका। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_416",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -4994,7 +4994,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। अध्यापक: अध्यापिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_417",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5006,7 +5006,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ। रात: रातें। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_418",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5018,7 +5018,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_419",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5030,7 +5030,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_420",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5042,7 +5042,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। रात: रातें।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_421",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5054,7 +5054,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। शेर: शेरनी। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_422",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5066,7 +5066,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_423",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5078,7 +5078,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। मोर: मोरनी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_424",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5090,7 +5090,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_425",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5102,7 +5102,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। लेखक: लेखिका। नायक: नायिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_426",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5114,7 +5114,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_427",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5126,7 +5126,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। शेर: शेरनी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_428",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5138,7 +5138,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_429",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5150,7 +5150,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपादान: अलगाव या स्रोत का बोध। संबोधन: किसी को पुकारना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_430",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5162,7 +5162,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_431",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5174,7 +5174,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। माला: मालाएँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_432",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5186,7 +5186,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अध्यापक: अध्यापिका।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_433",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5198,7 +5198,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_434",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5210,7 +5210,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। लड़का: लड़के।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_435",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5222,7 +5222,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_436",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5234,7 +5234,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_437",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5246,7 +5246,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "शेर: शेरनी। अध्यापक: अध्यापिका। विद्वान: विदुषी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_438",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5258,7 +5258,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़की: लड़कियाँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_439",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5270,7 +5270,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।। पूर्ण भूत: वह पहले ही पढ़ चुका था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_440",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5282,7 +5282,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“समुच्चयबोधक” का सही मिलान “शब्दों या उपवाक्यों को जोड़ने वाला अव्यय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_441",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5294,7 +5294,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_442",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5306,7 +5306,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अध्यापक: अध्यापिका। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_443",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5318,7 +5318,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कक्षा: कक्षाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_444",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5330,7 +5330,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।। पूर्ण भूत: वह पहले ही पढ़ चुका था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_445",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5342,7 +5342,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_446",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5354,7 +5354,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। बकरा: बकरी। अध्यापक: अध्यापिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_447",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5366,7 +5366,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। अपादान: अलगाव या स्रोत का बोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_448",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5378,7 +5378,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_449",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5390,7 +5390,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "रात: रातें। कक्षा: कक्षाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_450",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5402,7 +5402,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_451",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5414,7 +5414,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सामान्य वर्तमान: वह प्रतिदिन पढ़ता है।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_452",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5426,7 +5426,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विशेषण: संज्ञा या सर्वनाम की विशेषता बताने वाला शब्द। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_453",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5438,7 +5438,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। घोड़ा: घोड़ी। शेर: शेरनी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_454",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5450,7 +5450,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। लड़की: लड़कियाँ। कक्षा: कक्षाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_455",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5462,7 +5462,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_456",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5474,7 +5474,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“पूर्ण वर्तमान” का सही मिलान “वह पाठ पढ़ चुका है।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_457",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5486,7 +5486,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। लेखक: लेखिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_458",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5498,7 +5498,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "सर्वनाम: संज्ञा के स्थान पर प्रयुक्त शब्द।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_459",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5510,7 +5510,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। सामान्य भूत: उसने कल पाठ पढ़ा।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_460",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5522,7 +5522,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। कहानी: कहानियाँ। बच्चा: बच्चे।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_461",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5534,7 +5534,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "विद्वान: विदुषी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_462",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5546,7 +5546,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। बकरा: बकरी। लेखक: लेखिका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_463",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5558,7 +5558,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "घोड़ा: घोड़ी। मोर: मोरनी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_464",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5570,7 +5570,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "नदी: नदियाँ। कक्षा: कक्षाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_465",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5582,7 +5582,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। भाववाचक संज्ञा: गुण, दशा या भाव का नाम।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_466",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5594,7 +5594,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़की: लड़कियाँ। रात: रातें।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_467",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5606,7 +5606,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। बच्चा: बच्चे।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_468",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5618,7 +5618,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "भाई: बहन। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_469",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5630,7 +5630,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। व्यक्तिवाचक संज्ञा: किसी विशेष व्यक्ति या स्थान का नाम।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_470",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5642,7 +5642,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“जातिवाचक संज्ञा” का सही मिलान “समान जाति या वर्ग का सामान्य नाम” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_471",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5654,7 +5654,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। माला: मालाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_472",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5666,7 +5666,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण वर्तमान: वह अभी पढ़ रहा है।। अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_473",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5678,7 +5678,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_474",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5690,7 +5690,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“पूर्ण भूत” का सही मिलान “वह पहले ही पढ़ चुका था।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_475",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5702,7 +5702,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। नायक: नायिका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_476",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5714,7 +5714,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया: कार्य या स्थिति का बोध कराने वाला शब्द। क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_477",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5726,7 +5726,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बकरा: बकरी। विद्वान: विदुषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_478",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5738,7 +5738,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ। माला: मालाएँ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_479",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5750,7 +5750,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "किताब: किताबें। लड़का: लड़के। माला: मालाएँ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_480",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5762,7 +5762,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“माला” का सही मिलान “मालाएँ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_481",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5774,7 +5774,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“करण” का सही मिलान “काम करने का साधन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_482",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5786,7 +5786,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "लड़का: लड़के। कक्षा: कक्षाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_483",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5798,7 +5798,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण भूत: वह पहले ही पढ़ चुका था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_484",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5810,7 +5810,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "बच्चा: बच्चे। माला: मालाएँ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_485",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5822,7 +5822,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_486",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5834,7 +5834,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।। अपूर्ण भूत: वह उस समय पढ़ रहा था।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_487",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5846,7 +5846,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "मोर: मोरनी। विद्वान: विदुषी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_488",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5858,7 +5858,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पूर्ण वर्तमान: वह पाठ पढ़ चुका है।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_489",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5870,7 +5870,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। विस्मयादिबोधक: अचानक उत्पन्न भाव व्यक्त करने वाला अव्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_490",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5882,7 +5882,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "“बकरा” का सही मिलान “बकरी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_491",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5894,7 +5894,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "करण: काम करने का साधन। अधिकरण: क्रिया का स्थान या आधार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_492",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5906,7 +5906,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "क्रिया-विशेषण: क्रिया की विशेषता बताने वाला शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय। जातिवाचक संज्ञा: समान जाति या वर्ग का सामान्य नाम।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_493",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5918,7 +5918,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "माला: मालाएँ। रात: रातें।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_494",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5930,7 +5930,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कर्म: जिस पर कार्य का प्रभाव पड़ता है। संबोधन: किसी को पुकारना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_495",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5942,7 +5942,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "संज्ञा: व्यक्ति, वस्तु, स्थान या भाव के नाम का शब्द। समुच्चयबोधक: शब्दों या उपवाक्यों को जोड़ने वाला अव्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_496",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5954,7 +5954,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "अपूर्ण भूत: वह उस समय पढ़ रहा था।। सामान्य भविष्य: वह कल पढ़ेगा।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_497",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5966,7 +5966,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "कहानी: कहानियाँ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_498",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5978,7 +5978,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री। बकरा: बकरी। सेवक: सेविका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_499",
     chapterNumber: 32,
     section: "व्याकरण",
@@ -5990,7 +5990,7 @@ const List<HindiMcq> chapter32Questions = [
     explanation: "पुत्र: पुत्री।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN32_500",
     chapterNumber: 32,
     section: "व्याकरण",

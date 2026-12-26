@@ -1,8 +1,8 @@
-import '../hindi/question_bank/hindi_mcq.dart';
+import 'hindi_grammar_mcq.dart';
 
 // व्याकरण — वाक्य, मुहावरे, अलंकार और रस
-const List<HindiMcq> chapter34Questions = [
-  HindiMcq(
+const List<HindiGrammarMcq> chapter34Questions = [
+  HindiGrammarMcq(
     id: "HIN34_001",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -14,7 +14,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। कान भरना: किसी के विरुद्ध भड़काना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_002",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -26,7 +26,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_003",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -38,7 +38,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। अद्भुत: विस्मय। शांत: निर्वेद।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_004",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -50,7 +50,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_005",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -62,7 +62,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। करुण: शोक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_006",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -74,7 +74,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। कमर कसना: काम के लिए तैयार होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_007",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -86,7 +86,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_008",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -98,7 +98,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_009",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -110,7 +110,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_010",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -122,7 +122,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_011",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -134,7 +134,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_012",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -146,7 +146,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_013",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -158,7 +158,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_014",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -170,7 +170,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_015",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -182,7 +182,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। संदेहवाचक: शायद वह आज आए।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_016",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -194,7 +194,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_017",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -206,7 +206,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_018",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -218,7 +218,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_019",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -230,7 +230,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। निषेधवाचक: वह विद्यालय नहीं जाता।। संदेहवाचक: शायद वह आज आए।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_020",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -242,7 +242,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“उत्प्रेक्षा” का सही मिलान “उपमेय में उपमान की संभावना व्यक्त करना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_021",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -254,7 +254,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_022",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -266,7 +266,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ मलना: पछताना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_023",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -278,7 +278,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_024",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -290,7 +290,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। कमर कसना: काम के लिए तैयार होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_025",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -302,7 +302,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_026",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -314,7 +314,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_027",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -326,7 +326,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_028",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -338,7 +338,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_029",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -350,7 +350,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। वीर: उत्साह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_030",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -362,7 +362,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। करुण: शोक। रौद्र: क्रोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_031",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -374,7 +374,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_032",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -386,7 +386,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_033",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -398,7 +398,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_034",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -410,7 +410,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_035",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -422,7 +422,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_036",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -434,7 +434,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_037",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -446,7 +446,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। भयानक: भय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_038",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -458,7 +458,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_039",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -470,7 +470,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_040",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -482,7 +482,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास। वीर: उत्साह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_041",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -494,7 +494,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।। संदेहवाचक: शायद वह आज आए।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_042",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -506,7 +506,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“रंगे हाथ पकड़ा जाना” का सही मिलान “गलत काम करते हुए पकड़ा जाना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_043",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -518,7 +518,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_044",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -530,7 +530,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_045",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -542,7 +542,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_046",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -554,7 +554,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_047",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -566,7 +566,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। आसमान सिर पर उठाना: बहुत शोर करना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_048",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -578,7 +578,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। कमर कसना: काम के लिए तैयार होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_049",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -590,7 +590,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। हाथ मलना: पछताना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_050",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -602,7 +602,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_051",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -614,7 +614,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_052",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -626,7 +626,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_053",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -638,7 +638,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_054",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -650,7 +650,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। हाथ मलना: पछताना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_055",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -662,7 +662,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। अद्भुत: विस्मय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_056",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -674,7 +674,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_057",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -686,7 +686,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_058",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -698,7 +698,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_059",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -710,7 +710,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“बीभत्स” का सही मिलान “जुगुप्सा” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_060",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -722,7 +722,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_061",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -734,7 +734,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_062",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -746,7 +746,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_063",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -758,7 +758,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। भयानक: भय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_064",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -770,7 +770,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“कमर कसना” का सही मिलान “काम के लिए तैयार होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_065",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -782,7 +782,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ मलना: पछताना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_066",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -794,7 +794,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_067",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -806,7 +806,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_068",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -818,7 +818,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_069",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -830,7 +830,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_070",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -842,7 +842,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। संदेहवाचक: शायद वह आज आए।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_071",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -854,7 +854,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_072",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -866,7 +866,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_073",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -878,7 +878,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "बीभत्स: जुगुप्सा।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_074",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -890,7 +890,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“संकेतवाचक” का सही मिलान “यदि मेहनत करोगे तो सफल होगे।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_075",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -902,7 +902,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। पानी-पानी होना: बहुत लज्जित होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_076",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -914,7 +914,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आग बबूला होना: अत्यधिक क्रोधित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_077",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -926,7 +926,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। नाक कटना: अपमान होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_078",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -938,7 +938,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_079",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -950,7 +950,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“सिर पर कफन बाँधना” का सही मिलान “जोखिम के लिए दृढ़ संकल्प करना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_080",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -962,7 +962,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नाक कटना: अपमान होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_081",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -974,7 +974,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास। रौद्र: क्रोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_082",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -986,7 +986,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_083",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -998,7 +998,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_084",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1010,7 +1010,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_085",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1022,7 +1022,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_086",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1034,7 +1034,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। वीर: उत्साह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_087",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1046,7 +1046,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आँखें दिखाना: क्रोध से धमकाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_088",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1058,7 +1058,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“यमक” का सही मिलान “एक ही शब्द की आवृत्ति में भिन्न अर्थ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_089",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1070,7 +1070,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_090",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1082,7 +1082,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_091",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1094,7 +1094,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_092",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1106,7 +1106,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_093",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1118,7 +1118,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। प्रश्नवाचक: क्या वह विद्यालय जाता है?।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_094",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1130,7 +1130,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। शांत: निर्वेद।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_095",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1142,7 +1142,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_096",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1154,7 +1154,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“हाथ पर हाथ धरना” का सही मिलान “निष्क्रिय बैठे रहना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_097",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1166,7 +1166,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_098",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1178,7 +1178,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_099",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1190,7 +1190,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_100",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1202,7 +1202,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "पानी-पानी होना: बहुत लज्जित होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_101",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1214,7 +1214,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“करुण” का सही मिलान “शोक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_102",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1226,7 +1226,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। वीर: उत्साह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_103",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1238,7 +1238,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_104",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1250,7 +1250,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_105",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1262,7 +1262,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। आज्ञावाचक: विद्यालय जाओ।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_106",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1274,7 +1274,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_107",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1286,7 +1286,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। रूपक: उपमेय पर उपमान का सीधा आरोप। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_108",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1298,7 +1298,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_109",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1310,7 +1310,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_110",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1322,7 +1322,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_111",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1334,7 +1334,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_112",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1346,7 +1346,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_113",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1358,7 +1358,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_114",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1370,7 +1370,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_115",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1382,7 +1382,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। कमर कसना: काम के लिए तैयार होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_116",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1394,7 +1394,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। भयानक: भय। शांत: निर्वेद।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_117",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1406,7 +1406,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_118",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1418,7 +1418,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_119",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1430,7 +1430,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "टस से मस न होना: अपने स्थान या निर्णय से न हटना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_120",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1442,7 +1442,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "संदेहवाचक: शायद वह आज आए।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_121",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1454,7 +1454,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_122",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1466,7 +1466,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_123",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1478,7 +1478,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_124",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1490,7 +1490,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“आज्ञावाचक” का सही मिलान “विद्यालय जाओ।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_125",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1502,7 +1502,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_126",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1514,7 +1514,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_127",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1526,7 +1526,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। शांत: निर्वेद।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_128",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1538,7 +1538,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। करुण: शोक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_129",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1550,7 +1550,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_130",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1562,7 +1562,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। दाँत खट्टे करना: बुरी तरह हराना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_131",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1574,7 +1574,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!। संदेहवाचक: शायद वह आज आए।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_132",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1586,7 +1586,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“संदेहवाचक” का सही मिलान “शायद वह आज आए।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_133",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1598,7 +1598,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_134",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1610,7 +1610,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“उपमा” का सही मिलान “दो वस्तुओं के बीच समानता दिखाना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_135",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1622,7 +1622,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_136",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1634,7 +1634,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_137",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1646,7 +1646,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। आसमान सिर पर उठाना: बहुत शोर करना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_138",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1658,7 +1658,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_139",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1670,7 +1670,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_140",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1682,7 +1682,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_141",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1694,7 +1694,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_142",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1706,7 +1706,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_143",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1718,7 +1718,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“नाक कटना” का सही मिलान “अपमान होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_144",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1730,7 +1730,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_145",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1742,7 +1742,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_146",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1754,7 +1754,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_147",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1766,7 +1766,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_148",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1778,7 +1778,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_149",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1790,7 +1790,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_150",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1802,7 +1802,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप। अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_151",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1814,7 +1814,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आग बबूला होना: अत्यधिक क्रोधित होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_152",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1826,7 +1826,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_153",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1838,7 +1838,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_154",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1850,7 +1850,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_155",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1862,7 +1862,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_156",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1874,7 +1874,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नाक कटना: अपमान होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_157",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1886,7 +1886,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। कान भरना: किसी के विरुद्ध भड़काना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_158",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1898,7 +1898,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_159",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1910,7 +1910,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध। वीर: उत्साह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_160",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1922,7 +1922,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_161",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1934,7 +1934,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“मानवीकरण” का सही मिलान “निर्जीव या अमानव पर मानव गुण आरोपित करना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_162",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1946,7 +1946,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_163",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1958,7 +1958,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_164",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1970,7 +1970,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_165",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1982,7 +1982,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। आज्ञावाचक: विद्यालय जाओ।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_166",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -1994,7 +1994,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_167",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2006,7 +2006,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_168",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2018,7 +2018,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। शांत: निर्वेद।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_169",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2030,7 +2030,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। वीर: उत्साह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_170",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2042,7 +2042,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। करुण: शोक। रौद्र: क्रोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_171",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2054,7 +2054,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "पानी-पानी होना: बहुत लज्जित होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_172",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2066,7 +2066,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_173",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2078,7 +2078,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_174",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2090,7 +2090,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। दाँत खट्टे करना: बुरी तरह हराना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_175",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2102,7 +2102,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध। शांत: निर्वेद।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_176",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2114,7 +2114,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ मलना: पछताना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_177",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2126,7 +2126,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_178",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2138,7 +2138,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_179",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2150,7 +2150,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। इच्छावाचक: ईश्वर तुम्हें सफल करे।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_180",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2162,7 +2162,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_181",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2174,7 +2174,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। मुँह में पानी आना: खाने की इच्छा होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_182",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2186,7 +2186,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। वीर: उत्साह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_183",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2198,7 +2198,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अद्भुत: विस्मय। शांत: निर्वेद।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_184",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2210,7 +2210,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। हाथ मलना: पछताना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_185",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2222,7 +2222,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_186",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2234,7 +2234,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। संदेहवाचक: शायद वह आज आए।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_187",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2246,7 +2246,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_188",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2258,7 +2258,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। पानी-पानी होना: बहुत लज्जित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_189",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2270,7 +2270,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_190",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2282,7 +2282,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_191",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2294,7 +2294,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_192",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2306,7 +2306,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_193",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2318,7 +2318,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। भयानक: भय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_194",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2330,7 +2330,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_195",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2342,7 +2342,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_196",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2354,7 +2354,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_197",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2366,7 +2366,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“पानी-पानी होना” का सही मिलान “बहुत लज्जित होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_198",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2378,7 +2378,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_199",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2390,7 +2390,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“आसमान सिर पर उठाना” का सही मिलान “बहुत शोर करना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_200",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2402,7 +2402,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_201",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2414,7 +2414,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_202",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2426,7 +2426,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_203",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2438,7 +2438,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आँखें दिखाना: क्रोध से धमकाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_204",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2450,7 +2450,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_205",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2462,7 +2462,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "संदेहवाचक: शायद वह आज आए।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_206",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2474,7 +2474,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“टस से मस न होना” का सही मिलान “अपने स्थान या निर्णय से न हटना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_207",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2486,7 +2486,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_208",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2498,7 +2498,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_209",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2510,7 +2510,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_210",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2522,7 +2522,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_211",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2534,7 +2534,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_212",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2546,7 +2546,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। आज्ञावाचक: विद्यालय जाओ।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_213",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2558,7 +2558,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_214",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2570,7 +2570,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_215",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2582,7 +2582,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_216",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2594,7 +2594,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_217",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2606,7 +2606,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। कमर कसना: काम के लिए तैयार होना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_218",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2618,7 +2618,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "भयानक: भय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_219",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2630,7 +2630,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "संदेहवाचक: शायद वह आज आए।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_220",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2642,7 +2642,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ मलना: पछताना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_221",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2654,7 +2654,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_222",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2666,7 +2666,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_223",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2678,7 +2678,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_224",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2690,7 +2690,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“दाँत खट्टे करना” का सही मिलान “बुरी तरह हराना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_225",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2702,7 +2702,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।। संदेहवाचक: शायद वह आज आए।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_226",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2714,7 +2714,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_227",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2726,7 +2726,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। कान भरना: किसी के विरुद्ध भड़काना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_228",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2738,7 +2738,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_229",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2750,7 +2750,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“आँखों का तारा” का सही मिलान “बहुत प्यारा होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_230",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2762,7 +2762,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_231",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2774,7 +2774,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। आग बबूला होना: अत्यधिक क्रोधित होना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_232",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2786,7 +2786,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_233",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2798,7 +2798,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_234",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2810,7 +2810,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_235",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2822,7 +2822,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। भयानक: भय। अद्भुत: विस्मय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_236",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2834,7 +2834,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_237",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2846,7 +2846,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_238",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2858,7 +2858,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_239",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2870,7 +2870,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“शांत” का सही मिलान “निर्वेद” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_240",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2882,7 +2882,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_241",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2894,7 +2894,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_242",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2906,7 +2906,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_243",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2918,7 +2918,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। पानी-पानी होना: बहुत लज्जित होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_244",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2930,7 +2930,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। कमर कसना: काम के लिए तैयार होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_245",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2942,7 +2942,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_246",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2954,7 +2954,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_247",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2966,7 +2966,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_248",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2978,7 +2978,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_249",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -2990,7 +2990,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_250",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3002,7 +3002,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“वीर” का सही मिलान “उत्साह” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_251",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3014,7 +3014,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। बीभत्स: जुगुप्सा। अद्भुत: विस्मय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_252",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3026,7 +3026,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। नौ दो ग्यारह होना: भाग जाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_253",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3038,7 +3038,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_254",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3050,7 +3050,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_255",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3062,7 +3062,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। हाथ मलना: पछताना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_256",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3074,7 +3074,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ मलना: पछताना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_257",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3086,7 +3086,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“शृंगार” का सही मिलान “रति” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_258",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3098,7 +3098,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_259",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3110,7 +3110,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। नाक कटना: अपमान होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_260",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3122,7 +3122,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। बीभत्स: जुगुप्सा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_261",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3134,7 +3134,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_262",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3146,7 +3146,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। दाँत खट्टे करना: बुरी तरह हराना। कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_263",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3158,7 +3158,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_264",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3170,7 +3170,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_265",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3182,7 +3182,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। हाथ मलना: पछताना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_266",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3194,7 +3194,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_267",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3206,7 +3206,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_268",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3218,7 +3218,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आसमान सिर पर उठाना: बहुत शोर करना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_269",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3230,7 +3230,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_270",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3242,7 +3242,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_271",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3254,7 +3254,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। बीभत्स: जुगुप्सा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_272",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3266,7 +3266,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। मुँह में पानी आना: खाने की इच्छा होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_273",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3278,7 +3278,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। आग बबूला होना: अत्यधिक क्रोधित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_274",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3290,7 +3290,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "भयानक: भय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_275",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3302,7 +3302,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_276",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3314,7 +3314,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_277",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3326,7 +3326,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_278",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3338,7 +3338,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। करुण: शोक। बीभत्स: जुगुप्सा।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_279",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3350,7 +3350,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“विस्मयवाचक” का सही मिलान “वाह! कितना सुंदर दृश्य है!” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_280",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3362,7 +3362,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_281",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3374,7 +3374,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_282",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3386,7 +3386,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अद्भुत: विस्मय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_283",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3398,7 +3398,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“रूपक” का सही मिलान “उपमेय पर उपमान का सीधा आरोप” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_284",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3410,7 +3410,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_285",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3422,7 +3422,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_286",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3434,7 +3434,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_287",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3446,7 +3446,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_288",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3458,7 +3458,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_289",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3470,7 +3470,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आग बबूला होना: अत्यधिक क्रोधित होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_290",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3482,7 +3482,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_291",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3494,7 +3494,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“आँखें दिखाना” का सही मिलान “क्रोध से धमकाना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_292",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3506,7 +3506,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_293",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3518,7 +3518,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_294",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3530,7 +3530,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। हाथ मलना: पछताना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_295",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3542,7 +3542,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। रूपक: उपमेय पर उपमान का सीधा आरोप। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_296",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3554,7 +3554,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। आसमान सिर पर उठाना: बहुत शोर करना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_297",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3566,7 +3566,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“नौ दो ग्यारह होना” का सही मिलान “भाग जाना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_298",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3578,7 +3578,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अद्भुत: विस्मय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_299",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3590,7 +3590,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_300",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3602,7 +3602,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_301",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3614,7 +3614,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आसमान सिर पर उठाना: बहुत शोर करना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_302",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3626,7 +3626,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_303",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3638,7 +3638,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। दाँत खट्टे करना: बुरी तरह हराना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_304",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3650,7 +3650,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आसमान सिर पर उठाना: बहुत शोर करना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_305",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3662,7 +3662,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_306",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3674,7 +3674,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आग बबूला होना: अत्यधिक क्रोधित होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_307",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3686,7 +3686,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आग बबूला होना: अत्यधिक क्रोधित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_308",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3698,7 +3698,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। बीभत्स: जुगुप्सा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_309",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3710,7 +3710,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। मुँह में पानी आना: खाने की इच्छा होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_310",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3722,7 +3722,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_311",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3734,7 +3734,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_312",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3746,7 +3746,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_313",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3758,7 +3758,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_314",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3770,7 +3770,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। भयानक: भय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_315",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3782,7 +3782,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_316",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3794,7 +3794,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_317",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3806,7 +3806,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_318",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3818,7 +3818,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। कान भरना: किसी के विरुद्ध भड़काना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_319",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3830,7 +3830,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_320",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3842,7 +3842,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_321",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3854,7 +3854,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास। शांत: निर्वेद।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_322",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3866,7 +3866,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। बीभत्स: जुगुप्सा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_323",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3878,7 +3878,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_324",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3890,7 +3890,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शांत: निर्वेद।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_325",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3902,7 +3902,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_326",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3914,7 +3914,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। नौ दो ग्यारह होना: भाग जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_327",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3926,7 +3926,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। नौ दो ग्यारह होना: भाग जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_328",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3938,7 +3938,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_329",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3950,7 +3950,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। निषेधवाचक: वह विद्यालय नहीं जाता।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_330",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3962,7 +3962,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“अद्भुत” का सही मिलान “विस्मय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_331",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3974,7 +3974,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“भयानक” का सही मिलान “भय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_332",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3986,7 +3986,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। रूपक: उपमेय पर उपमान का सीधा आरोप। अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_333",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -3998,7 +3998,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_334",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4010,7 +4010,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_335",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4022,7 +4022,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। आज्ञावाचक: विद्यालय जाओ।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_336",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4034,7 +4034,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। संदेहवाचक: शायद वह आज आए।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_337",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4046,7 +4046,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। प्रश्नवाचक: क्या वह विद्यालय जाता है?। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_338",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4058,7 +4058,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“श्लेष” का सही मिलान “एक शब्द से एक से अधिक अर्थ का बोध” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_339",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4070,7 +4070,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“इच्छावाचक” का सही मिलान “ईश्वर तुम्हें सफल करे।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_340",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4082,7 +4082,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“अनुप्रास” का सही मिलान “समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_341",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4094,7 +4094,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। रौद्र: क्रोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_342",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4106,7 +4106,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "पानी-पानी होना: बहुत लज्जित होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_343",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4118,7 +4118,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_344",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4130,7 +4130,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_345",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4142,7 +4142,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_346",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4154,7 +4154,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_347",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4166,7 +4166,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। हाथ मलना: पछताना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_348",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4178,7 +4178,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_349",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4190,7 +4190,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। कान भरना: किसी के विरुद्ध भड़काना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_350",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4202,7 +4202,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_351",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4214,7 +4214,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_352",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4226,7 +4226,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_353",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4238,7 +4238,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_354",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4250,7 +4250,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। आसमान सिर पर उठाना: बहुत शोर करना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_355",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4262,7 +4262,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_356",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4274,7 +4274,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "भयानक: भय। बीभत्स: जुगुप्सा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_357",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4286,7 +4286,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ मलना: पछताना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_358",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4298,7 +4298,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_359",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4310,7 +4310,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_360",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4322,7 +4322,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। दाँत खट्टे करना: बुरी तरह हराना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_361",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4334,7 +4334,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "पानी-पानी होना: बहुत लज्जित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_362",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4346,7 +4346,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "बीभत्स: जुगुप्सा।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_363",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4358,7 +4358,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“कान भरना” का सही मिलान “किसी के विरुद्ध भड़काना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_364",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4370,7 +4370,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नौ दो ग्यारह होना: भाग जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_365",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4382,7 +4382,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। बीभत्स: जुगुप्सा। शांत: निर्वेद।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_366",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4394,7 +4394,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_367",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4406,7 +4406,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। करुण: शोक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_368",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4418,7 +4418,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_369",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4430,7 +4430,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_370",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4442,7 +4442,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_371",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4454,7 +4454,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_372",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4466,7 +4466,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। कान भरना: किसी के विरुद्ध भड़काना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_373",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4478,7 +4478,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_374",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4490,7 +4490,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_375",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4502,7 +4502,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“आग बबूला होना” का सही मिलान “अत्यधिक क्रोधित होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_376",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4514,7 +4514,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "पानी-पानी होना: बहुत लज्जित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_377",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4526,7 +4526,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। रौद्र: क्रोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_378",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4538,7 +4538,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। नाक कटना: अपमान होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_379",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4550,7 +4550,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_380",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4562,7 +4562,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। दाँत खट्टे करना: बुरी तरह हराना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_381",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4574,7 +4574,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_382",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4586,7 +4586,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_383",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4598,7 +4598,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप। अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_384",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4610,7 +4610,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_385",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4622,7 +4622,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध। अद्भुत: विस्मय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_386",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4634,7 +4634,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_387",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4646,7 +4646,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_388",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4658,7 +4658,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_389",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4670,7 +4670,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "बीभत्स: जुगुप्सा। शांत: निर्वेद।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_390",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4682,7 +4682,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“विधानवाचक” का सही मिलान “वह विद्यालय जाता है।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_391",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4694,7 +4694,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_392",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4706,7 +4706,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_393",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4718,7 +4718,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_394",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4730,7 +4730,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "बीभत्स: जुगुप्सा। अद्भुत: विस्मय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_395",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4742,7 +4742,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_396",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4754,7 +4754,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। कमर कसना: काम के लिए तैयार होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_397",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4766,7 +4766,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_398",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4778,7 +4778,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। रूपक: उपमेय पर उपमान का सीधा आरोप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_399",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4790,7 +4790,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_400",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4802,7 +4802,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_401",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4814,7 +4814,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। अद्भुत: विस्मय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_402",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4826,7 +4826,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। कान भरना: किसी के विरुद्ध भड़काना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_403",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4838,7 +4838,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_404",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4850,7 +4850,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_405",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4862,7 +4862,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_406",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4874,7 +4874,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_407",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4886,7 +4886,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_408",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4898,7 +4898,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_409",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4910,7 +4910,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_410",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4922,7 +4922,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_411",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4934,7 +4934,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अतिशयोक्ति: बात को बढ़ा-चढ़ाकर कहना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_412",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4946,7 +4946,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_413",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4958,7 +4958,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_414",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4970,7 +4970,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। कमर कसना: काम के लिए तैयार होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_415",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4982,7 +4982,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_416",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -4994,7 +4994,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। आँखें दिखाना: क्रोध से धमकाना। नाक कटना: अपमान होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_417",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5006,7 +5006,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_418",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5018,7 +5018,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_419",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5030,7 +5030,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रौद्र: क्रोध। वीर: उत्साह। भयानक: भय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_420",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5042,7 +5042,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_421",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5054,7 +5054,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_422",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5066,7 +5066,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_423",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5078,7 +5078,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आग बबूला होना: अत्यधिक क्रोधित होना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_424",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5090,7 +5090,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“प्रश्नवाचक” का सही मिलान “क्या वह विद्यालय जाता है?” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_425",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5102,7 +5102,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। कान भरना: किसी के विरुद्ध भड़काना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_426",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5114,7 +5114,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। दाँत खट्टे करना: बुरी तरह हराना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_427",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5126,7 +5126,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आसमान सिर पर उठाना: बहुत शोर करना। आग बबूला होना: अत्यधिक क्रोधित होना। टस से मस न होना: अपने स्थान या निर्णय से न हटना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_428",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5138,7 +5138,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। आग बबूला होना: अत्यधिक क्रोधित होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_429",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5150,7 +5150,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना। यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_430",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5162,7 +5162,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_431",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5174,7 +5174,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_432",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5186,7 +5186,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_433",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5198,7 +5198,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "इच्छावाचक: ईश्वर तुम्हें सफल करे।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_434",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5210,7 +5210,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_435",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5222,7 +5222,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। अद्भुत: विस्मय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_436",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5234,7 +5234,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "बीभत्स: जुगुप्सा। शांत: निर्वेद।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_437",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5246,7 +5246,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "निषेधवाचक: वह विद्यालय नहीं जाता।। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_438",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5258,7 +5258,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_439",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5270,7 +5270,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "प्रश्नवाचक: क्या वह विद्यालय जाता है?। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_440",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5282,7 +5282,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_441",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5294,7 +5294,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। कमर कसना: काम के लिए तैयार होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_442",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5306,7 +5306,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_443",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5318,7 +5318,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। आग बबूला होना: अत्यधिक क्रोधित होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_444",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5330,7 +5330,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। करुण: शोक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_445",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5342,7 +5342,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_446",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5354,7 +5354,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखें दिखाना: क्रोध से धमकाना। कान भरना: किसी के विरुद्ध भड़काना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_447",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5366,7 +5366,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_448",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5378,7 +5378,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_449",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5390,7 +5390,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। कमर कसना: काम के लिए तैयार होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_450",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5402,7 +5402,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। कमर कसना: काम के लिए तैयार होना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_451",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5414,7 +5414,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_452",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5426,7 +5426,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_453",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5438,7 +5438,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शांत: निर्वेद।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_454",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5450,7 +5450,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "वीर: उत्साह। बीभत्स: जुगुप्सा। शांत: निर्वेद।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_455",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5462,7 +5462,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“रौद्र” का सही मिलान “क्रोध” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_456",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5474,7 +5474,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना। आग बबूला होना: अत्यधिक क्रोधित होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_457",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5486,7 +5486,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“निषेधवाचक” का सही मिलान “वह विद्यालय नहीं जाता।” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_458",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5498,7 +5498,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "उपमा: दो वस्तुओं के बीच समानता दिखाना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_459",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5510,7 +5510,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "टस से मस न होना: अपने स्थान या निर्णय से न हटना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_460",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5522,7 +5522,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_461",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5534,7 +5534,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "श्लेष: एक शब्द से एक से अधिक अर्थ का बोध। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_462",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5546,7 +5546,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विस्मयवाचक: वाह! कितना सुंदर दृश्य है!। संदेहवाचक: शायद वह आज आए।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_463",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5558,7 +5558,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_464",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5570,7 +5570,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। अद्भुत: विस्मय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_465",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5582,7 +5582,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_466",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5594,7 +5594,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_467",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5606,7 +5606,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_468",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5618,7 +5618,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। इच्छावाचक: ईश्वर तुम्हें सफल करे।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_469",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5630,7 +5630,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आँखों का तारा: बहुत प्यारा होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_470",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5642,7 +5642,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। भयानक: भय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_471",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5654,7 +5654,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास। रौद्र: क्रोध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_472",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5666,7 +5666,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“अतिशयोक्ति” का सही मिलान “बात को बढ़ा-चढ़ाकर कहना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_473",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5678,7 +5678,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“हाथ मलना” का सही मिलान “पछताना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_474",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5690,7 +5690,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_475",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5702,7 +5702,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। विस्मयवाचक: वाह! कितना सुंदर दृश्य है!।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_476",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5714,7 +5714,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नौ दो ग्यारह होना: भाग जाना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_477",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5726,7 +5726,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "नाक कटना: अपमान होना। हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। कान भरना: किसी के विरुद्ध भड़काना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_478",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5738,7 +5738,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आज्ञावाचक: विद्यालय जाओ।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_479",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5750,7 +5750,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। कान भरना: किसी के विरुद्ध भड़काना। हाथ मलना: पछताना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_480",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5762,7 +5762,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रूपक: उपमेय पर उपमान का सीधा आरोप। मानवीकरण: निर्जीव या अमानव पर मानव गुण आरोपित करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_481",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5774,7 +5774,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "अनुप्रास: समान वर्ण की आवृत्ति से ध्वनि-सौंदर्य। उत्प्रेक्षा: उपमेय में उपमान की संभावना व्यक्त करना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_482",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5786,7 +5786,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "यमक: एक ही शब्द की आवृत्ति में भिन्न अर्थ। श्लेष: एक शब्द से एक से अधिक अर्थ का बोध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_483",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5798,7 +5798,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "दाँत खट्टे करना: बुरी तरह हराना। मुँह में पानी आना: खाने की इच्छा होना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_484",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5810,7 +5810,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“मुँह में पानी आना” का सही मिलान “खाने की इच्छा होना” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_485",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5822,7 +5822,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। बीभत्स: जुगुप्सा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_486",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5834,7 +5834,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "रंगे हाथ पकड़ा जाना: गलत काम करते हुए पकड़ा जाना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_487",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5846,7 +5846,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "आग बबूला होना: अत्यधिक क्रोधित होना। हाथ मलना: पछताना। सिर पर कफन बाँधना: जोखिम के लिए दृढ़ संकल्प करना।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_488",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5858,7 +5858,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। आसमान सिर पर उठाना: बहुत शोर करना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_489",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5870,7 +5870,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "“हास्य” का सही मिलान “हास” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_490",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5882,7 +5882,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। इच्छावाचक: ईश्वर तुम्हें सफल करे।।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_491",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5894,7 +5894,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_492",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5906,7 +5906,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "करुण: शोक। बीभत्स: जुगुप्सा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_493",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5918,7 +5918,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "विधानवाचक: वह विद्यालय जाता है।। संकेतवाचक: यदि मेहनत करोगे तो सफल होगे।।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_494",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5930,7 +5930,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हाथ पर हाथ धरना: निष्क्रिय बैठे रहना। मुँह में पानी आना: खाने की इच्छा होना।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_495",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5942,7 +5942,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "हास्य: हास।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_496",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5954,7 +5954,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "शृंगार: रति। हास्य: हास। भयानक: भय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_497",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5966,7 +5966,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कमर कसना: काम के लिए तैयार होना। पानी-पानी होना: बहुत लज्जित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_498",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5978,7 +5978,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "भयानक: भय। शांत: निर्वेद।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_499",
     chapterNumber: 34,
     section: "व्याकरण",
@@ -5990,7 +5990,7 @@ const List<HindiMcq> chapter34Questions = [
     explanation: "कान भरना: किसी के विरुद्ध भड़काना। आग बबूला होना: अत्यधिक क्रोधित होना।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN34_500",
     chapterNumber: 34,
     section: "व्याकरण",

@@ -1,8 +1,8 @@
-import '../hindi/question_bank/hindi_mcq.dart';
+import 'hindi_grammar_mcq.dart';
 
 // व्याकरण — शब्द-भंडार
-const List<HindiMcq> chapter33Questions = [
-  HindiMcq(
+const List<HindiGrammarMcq> chapter33Questions = [
+  HindiGrammarMcq(
     id: "HIN33_001",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -14,7 +14,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। माता: जननी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_002",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -26,7 +26,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। उदय: अस्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_003",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -38,7 +38,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन। राजा: नृप।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_004",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -50,7 +50,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। आरंभ: समाप्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_005",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -62,7 +62,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_006",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -74,7 +74,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ। जिसका कोई शत्रु न हो: अजातशत्रु। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_007",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -86,7 +86,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_008",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -98,7 +98,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_009",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -110,7 +110,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। मित्र: सखा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_010",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -122,7 +122,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो देखने योग्य हो: दर्शनीय। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_011",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -134,7 +134,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। सत्य: असत्य। अनुकूल: प्रतिकूल।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_012",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -146,7 +146,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_013",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -158,7 +158,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_014",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -170,7 +170,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार न माने: कृतघ्न।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_015",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -182,7 +182,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। जय: पराजय। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_016",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -194,7 +194,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“दिन” का सही मिलान “रात” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_017",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -206,7 +206,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व। घर: गृह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_018",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -218,7 +218,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। सुलभ: दुर्लभ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_019",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -230,7 +230,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। घोड़ा: अश्व।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_020",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -242,7 +242,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_021",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -254,7 +254,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो उपकार न माने” का सही मिलान “कृतघ्न” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_022",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -266,7 +266,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“आय” का सही मिलान “व्यय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_023",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -278,7 +278,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_024",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -290,7 +290,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अपना: पराया।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_025",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -302,7 +302,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी। स्वतंत्र: परतंत्र।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_026",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -314,7 +314,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। जल: नीर। वन: कानन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_027",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -326,7 +326,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_028",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -338,7 +338,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। सजीव: निर्जीव। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_029",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -350,7 +350,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो क्षमा करने योग्य हो: क्षम्य। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_030",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -362,7 +362,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। समुद्र: सागर। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_031",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -374,7 +374,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_032",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -386,7 +386,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जिसका कोई शत्रु न हो: अजातशत्रु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_033",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -398,7 +398,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_034",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -410,7 +410,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। उदय: अस्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_035",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -422,7 +422,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। उचित: अनुचित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_036",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -434,7 +434,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। घोड़ा: अश्व।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_037",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -446,7 +446,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_038",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -458,7 +458,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“कमल” का सही मिलान “पंकज” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_039",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -470,7 +470,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। जय: पराजय। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_040",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -482,7 +482,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। कोमल: कठोर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_041",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -494,7 +494,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। पर्वत: गिरि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_042",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -506,7 +506,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। राजा: नृप। मित्र: सखा।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_043",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -518,7 +518,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_044",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -530,7 +530,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। सत्य: असत्य। उन्नति: अवनति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_045",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -542,7 +542,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। सजीव: निर्जीव। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_046",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -554,7 +554,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। कोमल: कठोर। स्वतंत्र: परतंत्र।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_047",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -566,7 +566,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। स्थायी: अस्थायी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_048",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -578,7 +578,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। घोड़ा: अश्व।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_049",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -590,7 +590,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। न्याय: अन्याय। सजीव: निर्जीव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_050",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -602,7 +602,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_051",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -614,7 +614,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। वायु: पवन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_052",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -626,7 +626,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। वन: कानन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_053",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -638,7 +638,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। सजीव: निर्जीव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_054",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -650,7 +650,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। निर्माण: विनाश। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_055",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -662,7 +662,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। कमल: पंकज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_056",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -674,7 +674,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो देखने योग्य हो: दर्शनीय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_057",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -686,7 +686,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन। वन: कानन। समुद्र: सागर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_058",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -698,7 +698,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। उचित: अनुचित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_059",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -710,7 +710,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_060",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -722,7 +722,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे जीता न जा सके: अजेय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_061",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -734,7 +734,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। न्याय: अन्याय। आय: व्यय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_062",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -746,7 +746,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। आय: व्यय। स्थायी: अस्थायी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_063",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -758,7 +758,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्वतंत्र: परतंत्र।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_064",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -770,7 +770,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। सजीव: निर्जीव। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_065",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -782,7 +782,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_066",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -794,7 +794,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। अग्नि: अनल। पिता: जनक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_067",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -806,7 +806,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अनुकूल: प्रतिकूल। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_068",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -818,7 +818,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“हाथी” का सही मिलान “गज” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_069",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -830,7 +830,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसका कोई शत्रु न हो: अजातशत्रु।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_070",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -842,7 +842,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। आशा: निराशा। कोमल: कठोर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_071",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -854,7 +854,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_072",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -866,7 +866,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो ईश्वर में विश्वास करता हो: आस्तिक। जो उपकार न माने: कृतघ्न।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_073",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -878,7 +878,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। आरंभ: समाप्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_074",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -890,7 +890,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसका कोई शत्रु न हो: अजातशत्रु। जो उपकार मानता हो: कृतज्ञ। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_075",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -902,7 +902,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। सत्य: असत्य। आरंभ: समाप्ति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_076",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -914,7 +914,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो अपने देश से प्रेम करे” का सही मिलान “देशभक्त” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_077",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -926,7 +926,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। मित्र: सखा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_078",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -938,7 +938,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_079",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -950,7 +950,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो उपकार न माने: कृतघ्न।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_080",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -962,7 +962,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। न्याय: अन्याय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_081",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -974,7 +974,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो उपकार न माने: कृतघ्न।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_082",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -986,7 +986,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_083",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -998,7 +998,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। माता: जननी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_084",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1010,7 +1010,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अनुकूल: प्रतिकूल।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_085",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1022,7 +1022,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_086",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1034,7 +1034,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_087",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1046,7 +1046,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो ईश्वर में विश्वास न करता हो” का सही मिलान “नास्तिक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_088",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1058,7 +1058,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। सजीव: निर्जीव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_089",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1070,7 +1070,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। उन्नति: अवनति। कोमल: कठोर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_090",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1082,7 +1082,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो सब कुछ जानता हो: सर्वज्ञ। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_091",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1094,7 +1094,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_092",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1106,7 +1106,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो कम बोलता हो: मितभाषी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_093",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1118,7 +1118,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो उपकार न माने: कृतघ्न।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_094",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1130,7 +1130,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। कोमल: कठोर। स्वतंत्र: परतंत्र।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_095",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1142,7 +1142,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। जय: पराजय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_096",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1154,7 +1154,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो ईश्वर में विश्वास न करता हो: नास्तिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_097",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1166,7 +1166,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। समुद्र: सागर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_098",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1178,7 +1178,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_099",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1190,7 +1190,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। सुलभ: दुर्लभ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_100",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1202,7 +1202,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जय” का सही मिलान “पराजय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_101",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1214,7 +1214,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आदर: अनादर। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_102",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1226,7 +1226,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सुलभ: दुर्लभ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_103",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1238,7 +1238,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व। राजा: नृप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_104",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1250,7 +1250,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। आरंभ: समाप्ति। सजीव: निर्जीव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_105",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1262,7 +1262,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। उचित: अनुचित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_106",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1274,7 +1274,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी। जिसका कोई शत्रु न हो: अजातशत्रु। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_107",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1286,7 +1286,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज। घोड़ा: अश्व।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_108",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1298,7 +1298,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। जय: पराजय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_109",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1310,7 +1310,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। आकाश: गगन। घर: गृह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_110",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1322,7 +1322,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। अग्नि: अनल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_111",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1334,7 +1334,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। आकाश: गगन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_112",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1346,7 +1346,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। स्थायी: अस्थायी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_113",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1358,7 +1358,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_114",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1370,7 +1370,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। राजा: नृप।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_115",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1382,7 +1382,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जिसका कोई शत्रु न हो: अजातशत्रु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_116",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1394,7 +1394,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_117",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1406,7 +1406,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "मित्र: सखा।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_118",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1418,7 +1418,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_119",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1430,7 +1430,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। वन: कानन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_120",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1442,7 +1442,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_121",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1454,7 +1454,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। आय: व्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_122",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1466,7 +1466,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। उदय: अस्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_123",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1478,7 +1478,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। उचित: अनुचित। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_124",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1490,7 +1490,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ। जिसे जीता न जा सके: अजेय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_125",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1502,7 +1502,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_126",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1514,7 +1514,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। वायु: पवन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_127",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1526,7 +1526,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घर: गृह।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_128",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1538,7 +1538,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_129",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1550,7 +1550,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जिसे जीता न जा सके: अजेय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_130",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1562,7 +1562,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_131",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1574,7 +1574,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन। पर्वत: गिरि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_132",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1586,7 +1586,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। समुद्र: सागर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_133",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1598,7 +1598,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_134",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1610,7 +1610,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो सब कुछ जानता हो: सर्वज्ञ। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_135",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1622,7 +1622,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। कमल: पंकज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_136",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1634,7 +1634,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_137",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1646,7 +1646,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। कोमल: कठोर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_138",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1658,7 +1658,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त। जो देखने योग्य हो: दर्शनीय। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_139",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1670,7 +1670,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“मित्र” का सही मिलान “सखा” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_140",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1682,7 +1682,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_141",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1694,7 +1694,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“लाभ” का सही मिलान “हानि” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_142",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1706,7 +1706,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। आकाश: गगन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_143",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1718,7 +1718,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“अपना” का सही मिलान “पराया” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_144",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1730,7 +1730,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_145",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1742,7 +1742,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_146",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1754,7 +1754,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "मित्र: सखा।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_147",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1766,7 +1766,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। स्वतंत्र: परतंत्र।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_148",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1778,7 +1778,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“अग्नि” का सही मिलान “अनल” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_149",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1790,7 +1790,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो ईश्वर में विश्वास न करता हो: नास्तिक। जो उपकार मानता हो: कृतज्ञ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_150",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1802,7 +1802,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। जय: पराजय। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_151",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1814,7 +1814,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_152",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1826,7 +1826,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_153",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1838,7 +1838,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_154",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1850,7 +1850,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। उचित: अनुचित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_155",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1862,7 +1862,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। लाभ: हानि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_156",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1874,7 +1874,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो सब कुछ जानता हो: सर्वज्ञ। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_157",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1886,7 +1886,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पिता: जनक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_158",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1898,7 +1898,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। समुद्र: सागर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_159",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1910,7 +1910,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_160",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1922,7 +1922,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कोमल: कठोर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_161",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1934,7 +1934,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। स्वतंत्र: परतंत्र।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_162",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1946,7 +1946,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। हाथी: गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_163",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1958,7 +1958,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“पृथ्वी” का सही मिलान “वसुंधरा” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_164",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1970,7 +1970,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो सब कुछ जानता हो: सर्वज्ञ। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_165",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1982,7 +1982,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। जय: पराजय। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_166",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -1994,7 +1994,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पिता: जनक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_167",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2006,7 +2006,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। कमल: पंकज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_168",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2018,7 +2018,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_169",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2030,7 +2030,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। उचित: अनुचित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_170",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2042,7 +2042,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। स्थायी: अस्थायी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_171",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2054,7 +2054,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार न माने: कृतघ्न।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_172",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2066,7 +2066,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_173",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2078,7 +2078,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“उचित” का सही मिलान “अनुचित” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_174",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2090,7 +2090,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो उपकार मानता हो” का सही मिलान “कृतज्ञ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_175",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2102,7 +2102,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_176",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2114,7 +2114,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो देखने योग्य हो: दर्शनीय। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_177",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2126,7 +2126,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। जय: पराजय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_178",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2138,7 +2138,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार न माने: कृतघ्न। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_179",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2150,7 +2150,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो अपने देश से प्रेम करे: देशभक्त। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_180",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2162,7 +2162,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घर: गृह। पिता: जनक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_181",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2174,7 +2174,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। निर्माण: विनाश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_182",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2186,7 +2186,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“समुद्र” का सही मिलान “सागर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_183",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2198,7 +2198,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_184",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2210,7 +2210,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। स्थायी: अस्थायी। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_185",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2222,7 +2222,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ। जो देखने योग्य हो: दर्शनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_186",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2234,7 +2234,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। सजीव: निर्जीव। स्थायी: अस्थायी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_187",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2246,7 +2246,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसका कोई शत्रु न हो: अजातशत्रु। जो उपकार न माने: कृतघ्न। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_188",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2258,7 +2258,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“घोड़ा” का सही मिलान “अश्व” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_189",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2270,7 +2270,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_190",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2282,7 +2282,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_191",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2294,7 +2294,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। उन्नति: अवनति। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_192",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2306,7 +2306,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो देखने योग्य हो: दर्शनीय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_193",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2318,7 +2318,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ। जो अपने देश से प्रेम करे: देशभक्त। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_194",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2330,7 +2330,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। उचित: अनुचित। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_195",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2342,7 +2342,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_196",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2354,7 +2354,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_197",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2366,7 +2366,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। जल: नीर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_198",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2378,7 +2378,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो कभी न मरे” का सही मिलान “अमर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_199",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2390,7 +2390,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। कमल: पंकज। घोड़ा: अश्व।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_200",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2402,7 +2402,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_201",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2414,7 +2414,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_202",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2426,7 +2426,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_203",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2438,7 +2438,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन। मित्र: सखा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_204",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2450,7 +2450,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। आकाश: गगन। राजा: नृप।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_205",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2462,7 +2462,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। राजा: नृप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_206",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2474,7 +2474,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_207",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2486,7 +2486,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_208",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2498,7 +2498,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। अनुकूल: प्रतिकूल। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_209",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2510,7 +2510,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार न माने: कृतघ्न। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_210",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2522,7 +2522,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। कोमल: कठोर। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_211",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2534,7 +2534,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“राजा” का सही मिलान “नृप” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_212",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2546,7 +2546,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_213",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2558,7 +2558,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसकी तुलना न की जा सके: अतुलनीय। जिसे जीता न जा सके: अजेय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_214",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2570,7 +2570,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। जय: पराजय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_215",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2582,7 +2582,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“अनुकूल” का सही मिलान “प्रतिकूल” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_216",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2594,7 +2594,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अनुकूल: प्रतिकूल।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_217",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2606,7 +2606,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। पृथ्वी: वसुंधरा। घर: गृह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_218",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2618,7 +2618,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_219",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2630,7 +2630,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। जय: पराजय। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_220",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2642,7 +2642,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। घोड़ा: अश्व। पिता: जनक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_221",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2654,7 +2654,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“आदर” का सही मिलान “अनादर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_222",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2666,7 +2666,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो कम बोलता हो: मितभाषी। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_223",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2678,7 +2678,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। आय: व्यय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_224",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2690,7 +2690,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो क्षमा करने योग्य हो: क्षम्य। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_225",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2702,7 +2702,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। वन: कानन। राजा: नृप।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_226",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2714,7 +2714,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_227",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2726,7 +2726,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_228",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2738,7 +2738,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। उचित: अनुचित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_229",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2750,7 +2750,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। कमल: पंकज। घोड़ा: अश्व।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_230",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2762,7 +2762,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। पर्वत: गिरि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_231",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2774,7 +2774,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जिसे पढ़ना-लिखना न आता हो” का सही मिलान “निरक्षर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_232",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2786,7 +2786,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। जल: नीर। घोड़ा: अश्व।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_233",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2798,7 +2798,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_234",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2810,7 +2810,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। हाथी: गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_235",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2822,7 +2822,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। वन: कानन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_236",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2834,7 +2834,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। राजा: नृप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_237",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2846,7 +2846,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। आरंभ: समाप्ति। स्वतंत्र: परतंत्र।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_238",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2858,7 +2858,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_239",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2870,7 +2870,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_240",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2882,7 +2882,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। न्याय: अन्याय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_241",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2894,7 +2894,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। घोड़ा: अश्व।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_242",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2906,7 +2906,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो ईश्वर में विश्वास न करता हो: नास्तिक। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_243",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2918,7 +2918,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। स्थायी: अस्थायी।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_244",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2930,7 +2930,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। कोमल: कठोर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_245",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2942,7 +2942,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी। जिसे जीता न जा सके: अजेय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_246",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2954,7 +2954,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_247",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2966,7 +2966,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। घर: गृह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_248",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2978,7 +2978,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_249",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -2990,7 +2990,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। उदय: अस्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_250",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3002,7 +3002,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_251",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3014,7 +3014,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "निर्माण: विनाश। अनुकूल: प्रतिकूल। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_252",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3026,7 +3026,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_253",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3038,7 +3038,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन। पर्वत: गिरि। राजा: नृप।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_254",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3050,7 +3050,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। माता: जननी। पिता: जनक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_255",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3062,7 +3062,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। कोमल: कठोर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_256",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3074,7 +3074,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“वन” का सही मिलान “कानन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_257",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3086,7 +3086,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो ईश्वर में विश्वास करता हो: आस्तिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_258",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3098,7 +3098,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। न्याय: अन्याय। उन्नति: अवनति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_259",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3110,7 +3110,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। सत्य: असत्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_260",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3122,7 +3122,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो उपकार मानता हो: कृतज्ञ। जो उपकार न माने: कृतघ्न।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_261",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3134,7 +3134,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_262",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3146,7 +3146,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_263",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3158,7 +3158,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“कोमल” का सही मिलान “कठोर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_264",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3170,7 +3170,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "निर्माण: विनाश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_265",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3182,7 +3182,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्वतंत्र: परतंत्र।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_266",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3194,7 +3194,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। सजीव: निर्जीव। स्थायी: अस्थायी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_267",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3206,7 +3206,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "मित्र: सखा। माता: जननी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_268",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3218,7 +3218,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसका कोई शत्रु न हो: अजातशत्रु। जो अपने देश से प्रेम करे: देशभक्त। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_269",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3230,7 +3230,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_270",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3242,7 +3242,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। सजीव: निर्जीव। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_271",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3254,7 +3254,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो कम बोलता हो” का सही मिलान “मितभाषी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_272",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3266,7 +3266,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। वन: कानन। कमल: पंकज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_273",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3278,7 +3278,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "माता: जननी। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_274",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3290,7 +3290,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“सुलभ” का सही मिलान “दुर्लभ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_275",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3302,7 +3302,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो कम बोलता हो: मितभाषी। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_276",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3314,7 +3314,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_277",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3326,7 +3326,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_278",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3338,7 +3338,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। हाथी: गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_279",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3350,7 +3350,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। समुद्र: सागर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_280",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3362,7 +3362,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। जय: पराजय। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_281",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3374,7 +3374,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। हाथी: गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_282",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3386,7 +3386,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर। जो ईश्वर में विश्वास करता हो: आस्तिक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_283",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3398,7 +3398,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_284",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3410,7 +3410,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। सुलभ: दुर्लभ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_285",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3422,7 +3422,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_286",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3434,7 +3434,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। सजीव: निर्जीव। स्वतंत्र: परतंत्र।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_287",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3446,7 +3446,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_288",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3458,7 +3458,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज। राजा: नृप।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_289",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3470,7 +3470,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व। मित्र: सखा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_290",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3482,7 +3482,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित। निर्माण: विनाश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_291",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3494,7 +3494,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कभी न मरे: अमर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_292",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3506,7 +3506,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो देखने योग्य हो” का सही मिलान “दर्शनीय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_293",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3518,7 +3518,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो ईश्वर में विश्वास करता हो: आस्तिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_294",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3530,7 +3530,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“आरंभ” का सही मिलान “समाप्ति” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_295",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3542,7 +3542,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_296",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3554,7 +3554,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आदर: अनादर। उन्नति: अवनति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_297",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3566,7 +3566,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“आकाश” का सही मिलान “गगन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_298",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3578,7 +3578,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी। जो उपकार न माने: कृतघ्न।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_299",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3590,7 +3590,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति। सजीव: निर्जीव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_300",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3602,7 +3602,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_301",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3614,7 +3614,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आदर: अनादर। अनुकूल: प्रतिकूल।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_302",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3626,7 +3626,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_303",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3638,7 +3638,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो सब कुछ जानता हो” का सही मिलान “सर्वज्ञ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_304",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3650,7 +3650,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जिसकी तुलना न की जा सके” का सही मिलान “अतुलनीय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_305",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3662,7 +3662,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। समुद्र: सागर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_306",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3674,7 +3674,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उन्नति: अवनति। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_307",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3686,7 +3686,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। उदय: अस्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_308",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3698,7 +3698,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। स्थायी: अस्थायी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_309",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3710,7 +3710,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन। राजा: नृप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_310",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3722,7 +3722,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_311",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3734,7 +3734,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित। अनुकूल: प्रतिकूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_312",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3746,7 +3746,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। पृथ्वी: वसुंधरा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_313",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3758,7 +3758,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। अनुकूल: प्रतिकूल। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_314",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3770,7 +3770,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन। कमल: पंकज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_315",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3782,7 +3782,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। हाथी: गज। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_316",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3794,7 +3794,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। हाथी: गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_317",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3806,7 +3806,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“पर्वत” का सही मिलान “गिरि” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_318",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3818,7 +3818,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“स्थायी” का सही मिलान “अस्थायी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_319",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3830,7 +3830,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। जल: नीर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_320",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3842,7 +3842,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। उदय: अस्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_321",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3854,7 +3854,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। उन्नति: अवनति। आरंभ: समाप्ति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_322",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3866,7 +3866,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। मित्र: सखा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_323",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3878,7 +3878,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। राजा: नृप।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_324",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3890,7 +3890,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो उपकार न माने: कृतघ्न।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_325",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3902,7 +3902,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। वन: कानन। घर: गृह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_326",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3914,7 +3914,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_327",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3926,7 +3926,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन। हाथी: गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_328",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3938,7 +3938,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "माता: जननी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_329",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3950,7 +3950,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“सूर्य” का सही मिलान “रवि” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_330",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3962,7 +3962,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_331",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3974,7 +3974,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_332",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3986,7 +3986,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“उदय” का सही मिलान “अस्त” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_333",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -3998,7 +3998,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। कमल: पंकज। मित्र: सखा।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_334",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4010,7 +4010,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। कमल: पंकज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_335",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4022,7 +4022,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "माता: जननी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_336",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4034,7 +4034,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_337",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4046,7 +4046,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। घर: गृह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_338",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4058,7 +4058,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सुलभ: दुर्लभ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_339",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4070,7 +4070,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जिसे जीता न जा सके: अजेय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_340",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4082,7 +4082,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो उपकार न माने: कृतघ्न।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_341",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4094,7 +4094,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जिसे जीता न जा सके: अजेय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_342",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4106,7 +4106,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“आशा” का सही मिलान “निराशा” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_343",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4118,7 +4118,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। सजीव: निर्जीव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_344",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4130,7 +4130,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_345",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4142,7 +4142,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। हाथी: गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_346",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4154,7 +4154,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। घोड़ा: अश्व।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_347",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4166,7 +4166,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_348",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4178,7 +4178,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। हाथी: गज। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_349",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4190,7 +4190,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_350",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4202,7 +4202,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन। समुद्र: सागर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_351",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4214,7 +4214,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_352",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4226,7 +4226,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। घर: गृह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_353",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4238,7 +4238,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो कम बोलता हो: मितभाषी। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_354",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4250,7 +4250,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_355",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4262,7 +4262,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। स्वतंत्र: परतंत्र।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_356",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4274,7 +4274,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। कमल: पंकज। घर: गृह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_357",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4286,7 +4286,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार मानता हो: कृतज्ञ। जो देखने योग्य हो: दर्शनीय। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_358",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4298,7 +4298,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वन: कानन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_359",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4310,7 +4310,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। वन: कानन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_360",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4322,7 +4322,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। घोड़ा: अश्व।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_361",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4334,7 +4334,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। कमल: पंकज। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_362",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4346,7 +4346,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। कोमल: कठोर। स्वतंत्र: परतंत्र।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_363",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4358,7 +4358,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अपना: पराया। सुलभ: दुर्लभ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_364",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4370,7 +4370,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो कभी न मरे: अमर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_365",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4382,7 +4382,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_366",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4394,7 +4394,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। पर्वत: गिरि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_367",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4406,7 +4406,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_368",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4418,7 +4418,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आय: व्यय। उदय: अस्त।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_369",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4430,7 +4430,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“उन्नति” का सही मिलान “अवनति” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_370",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4442,7 +4442,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "राजा: नृप। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_371",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4454,7 +4454,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_372",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4466,7 +4466,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। आरंभ: समाप्ति। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_373",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4478,7 +4478,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। हाथी: गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_374",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4490,7 +4490,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आय: व्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_375",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4502,7 +4502,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_376",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4514,7 +4514,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी। स्वतंत्र: परतंत्र।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_377",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4526,7 +4526,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“माता” का सही मिलान “जननी” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_378",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4538,7 +4538,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_379",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4550,7 +4550,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो ईश्वर में विश्वास करता हो” का सही मिलान “आस्तिक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_380",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4562,7 +4562,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "राजा: नृप।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_381",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4574,7 +4574,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। वायु: पवन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_382",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4586,7 +4586,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_383",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4598,7 +4598,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_384",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4610,7 +4610,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“निर्माण” का सही मिलान “विनाश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_385",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4622,7 +4622,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_386",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4634,7 +4634,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“न्याय” का सही मिलान “अन्याय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_387",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4646,7 +4646,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_388",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4658,7 +4658,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "राजा: नृप। माता: जननी।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_389",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4670,7 +4670,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। आय: व्यय। आरंभ: समाप्ति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_390",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4682,7 +4682,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन। घर: गृह। मित्र: सखा।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_391",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4694,7 +4694,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्वतंत्र: परतंत्र। निर्माण: विनाश। सुलभ: दुर्लभ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_392",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4706,7 +4706,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। घर: गृह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_393",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4718,7 +4718,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। उचित: अनुचित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_394",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4730,7 +4730,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। वन: कानन। कमल: पंकज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_395",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4742,7 +4742,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“सत्य” का सही मिलान “असत्य” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_396",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4754,7 +4754,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। वन: कानन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_397",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4766,7 +4766,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। सजीव: निर्जीव। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_398",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4778,7 +4778,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। सजीव: निर्जीव। स्थायी: अस्थायी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_399",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4790,7 +4790,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। वायु: पवन। राजा: नृप।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_400",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4802,7 +4802,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“स्वतंत्र” का सही मिलान “परतंत्र” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_401",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4814,7 +4814,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_402",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4826,7 +4826,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_403",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4838,7 +4838,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। आशा: निराशा। उन्नति: अवनति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_404",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4850,7 +4850,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो उपकार न माने: कृतघ्न। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_405",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4862,7 +4862,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“सजीव” का सही मिलान “निर्जीव” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_406",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4874,7 +4874,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जय: पराजय। निर्माण: विनाश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_407",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4886,7 +4886,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_408",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4898,7 +4898,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। अनुकूल: प्रतिकूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_409",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4910,7 +4910,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_410",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4922,7 +4922,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो देखने योग्य हो: दर्शनीय। जो क्षमा करने योग्य हो: क्षम्य। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_411",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4934,7 +4934,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो सब कुछ जानता हो: सर्वज्ञ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_412",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4946,7 +4946,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। लाभ: हानि। जय: पराजय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_413",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4958,7 +4958,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त। जो देखने योग्य हो: दर्शनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_414",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4970,7 +4970,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त। जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_415",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4982,7 +4982,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। कोमल: कठोर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_416",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -4994,7 +4994,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जो क्षमा करने योग्य हो” का सही मिलान “क्षम्य” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_417",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5006,7 +5006,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। घोड़ा: अश्व। पिता: जनक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_418",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5018,7 +5018,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_419",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5030,7 +5030,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। समुद्र: सागर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_420",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5042,7 +5042,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कमल: पंकज। पिता: जनक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_421",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5054,7 +5054,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "निर्माण: विनाश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_422",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5066,7 +5066,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। उचित: अनुचित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_423",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5078,7 +5078,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कोमल: कठोर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_424",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5090,7 +5090,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“वायु” का सही मिलान “पवन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_425",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5102,7 +5102,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। आकाश: गगन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_426",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5114,7 +5114,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। अपना: पराया।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_427",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5126,7 +5126,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "राजा: नृप।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_428",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5138,7 +5138,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। सत्य: असत्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_429",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5150,7 +5150,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_430",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5162,7 +5162,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_431",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5174,7 +5174,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_432",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5186,7 +5186,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो सब कुछ जानता हो: सर्वज्ञ। जिसकी तुलना न की जा सके: अतुलनीय। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_433",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5198,7 +5198,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_434",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5210,7 +5210,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_435",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5222,7 +5222,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। वायु: पवन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_436",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5234,7 +5234,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर। घर: गृह। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_437",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5246,7 +5246,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। उन्नति: अवनति।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_438",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5258,7 +5258,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। घोड़ा: अश्व। घर: गृह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_439",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5270,7 +5270,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। जय: पराजय। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_440",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5282,7 +5282,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सजीव: निर्जीव। उचित: अनुचित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_441",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5294,7 +5294,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_442",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5306,7 +5306,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज। घोड़ा: अश्व। राजा: नृप।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_443",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5318,7 +5318,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी। जो उपकार मानता हो: कृतज्ञ। जिसे जीता न जा सके: अजेय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_444",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5330,7 +5330,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "राजा: नृप। पिता: जनक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_445",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5342,7 +5342,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। वायु: पवन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_446",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5354,7 +5354,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे जीता न जा सके: अजेय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_447",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5366,7 +5366,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। कोमल: कठोर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_448",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5378,7 +5378,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास करता हो: आस्तिक। जो उपकार मानता हो: कृतज्ञ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_449",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5390,7 +5390,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“पिता” का सही मिलान “जनक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_450",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5402,7 +5402,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। माता: जननी। पिता: जनक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_451",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5414,7 +5414,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_452",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5426,7 +5426,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_453",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5438,7 +5438,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अपना: पराया।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_454",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5450,7 +5450,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। आय: व्यय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_455",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5462,7 +5462,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। उन्नति: अवनति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_456",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5474,7 +5474,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसका कोई शत्रु न हो: अजातशत्रु।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_457",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5486,7 +5486,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "लाभ: हानि। उन्नति: अवनति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_458",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5498,7 +5498,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_459",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5510,7 +5510,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उदय: अस्त। कोमल: कठोर। अपना: पराया।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_460",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5522,7 +5522,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "वायु: पवन। घोड़ा: अश्व।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_461",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5534,7 +5534,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“घर” का सही मिलान “गृह” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_462",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5546,7 +5546,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आय: व्यय। उदय: अस्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_463",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5558,7 +5558,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आकाश: गगन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_464",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5570,7 +5570,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। जल: नीर। आकाश: गगन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_465",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5582,7 +5582,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "चंद्रमा: शशि। वायु: पवन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_466",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5594,7 +5594,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो कम बोलता हो: मितभाषी।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_467",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5606,7 +5606,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "स्थायी: अस्थायी।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_468",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5618,7 +5618,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_469",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5630,7 +5630,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जो अपने देश से प्रेम करे: देशभक्त।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_470",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5642,7 +5642,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पृथ्वी: वसुंधरा। पिता: जनक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_471",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5654,7 +5654,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सत्य: असत्य। आदर: अनादर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_472",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5666,7 +5666,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "समुद्र: सागर। हाथी: गज। मित्र: सखा।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_473",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5678,7 +5678,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। उचित: अनुचित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_474",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5690,7 +5690,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। आय: व्यय। कोमल: कठोर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_475",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5702,7 +5702,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जिसका कोई शत्रु न हो: अजातशत्रु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_476",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5714,7 +5714,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जल: नीर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_477",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5726,7 +5726,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "सूर्य: रवि। चंद्रमा: शशि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_478",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5738,7 +5738,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "दिन: रात। न्याय: अन्याय। उचित: अनुचित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_479",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5750,7 +5750,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज। मित्र: सखा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_480",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5762,7 +5762,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घर: गृह।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_481",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5774,7 +5774,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसे पढ़ना-लिखना न आता हो: निरक्षर। जिसे जीता न जा सके: अजेय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_482",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5786,7 +5786,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आरंभ: समाप्ति। उदय: अस्त।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_483",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5798,7 +5798,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आदर: अनादर। सजीव: निर्जीव। निर्माण: विनाश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_484",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5810,7 +5810,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जल” का सही मिलान “नीर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_485",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5822,7 +5822,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जिसकी तुलना न की जा सके: अतुलनीय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_486",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5834,7 +5834,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“चंद्रमा” का सही मिलान “शशि” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_487",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5846,7 +5846,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "उचित: अनुचित। स्वतंत्र: परतंत्र।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_488",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5858,7 +5858,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो ईश्वर में विश्वास न करता हो: नास्तिक। जो उपकार मानता हो: कृतज्ञ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_489",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5870,7 +5870,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "कोमल: कठोर। अपना: पराया।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_490",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5882,7 +5882,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "आशा: निराशा। उदय: अस्त। अनुकूल: प्रतिकूल।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_491",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5894,7 +5894,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो अपने देश से प्रेम करे: देशभक्त। जो क्षमा करने योग्य हो: क्षम्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_492",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5906,7 +5906,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जिसे जीता न जा सके” का सही मिलान “अजेय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_493",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5918,7 +5918,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "हाथी: गज। राजा: नृप।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_494",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5930,7 +5930,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "“जिसका कोई शत्रु न हो” का सही मिलान “अजातशत्रु” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_495",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5942,7 +5942,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "घोड़ा: अश्व। घर: गृह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_496",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5954,7 +5954,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "अग्नि: अनल। पर्वत: गिरि। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_497",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5966,7 +5966,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "जो देखने योग्य हो: दर्शनीय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_498",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5978,7 +5978,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "न्याय: अन्याय। कोमल: कठोर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_499",
     chapterNumber: 33,
     section: "व्याकरण",
@@ -5990,7 +5990,7 @@ const List<HindiMcq> chapter33Questions = [
     explanation: "पर्वत: गिरि। मित्र: सखा। माता: जननी।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN33_500",
     chapterNumber: 33,
     section: "व्याकरण",

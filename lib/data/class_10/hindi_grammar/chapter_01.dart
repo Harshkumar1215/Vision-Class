@@ -1,8 +1,8 @@
-import '../hindi/question_bank/hindi_mcq.dart';
+import 'hindi_grammar_mcq.dart';
 
 // व्याकरण — वर्ण, वर्तनी और संधि
-const List<HindiMcq> chapter30Questions = [
-  HindiMcq(
+const List<HindiGrammarMcq> chapter30Questions = [
+  HindiGrammarMcq(
     id: "HIN30_001",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -14,7 +14,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_002",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -26,7 +26,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_003",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -38,7 +38,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "त वर्ग का उच्चारण स्थान: दंत।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_004",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -50,7 +50,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_005",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -62,7 +62,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_006",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -74,7 +74,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। एकैक: एक + एक। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_007",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -86,7 +86,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_008",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -98,7 +98,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। महोत्सव: महा + उत्सव। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_009",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -110,7 +110,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_010",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -122,7 +122,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_011",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -134,7 +134,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। अन्वेषण: अनु + एषण। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_012",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -146,7 +146,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_013",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -158,7 +158,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "त वर्ग का उच्चारण स्थान: दंत।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_014",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -170,7 +170,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_015",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -182,7 +182,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_016",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -194,7 +194,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_017",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -206,7 +206,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_018",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -218,7 +218,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_019",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -230,7 +230,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_020",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -242,7 +242,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। च वर्ग का उच्चारण स्थान: तालु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_021",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -254,7 +254,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "क वर्ग का उच्चारण स्थान: कंठ। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_022",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -266,7 +266,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। लोकोक्ति: लोक + उक्ति।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_023",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -278,7 +278,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। प्रत्येक: प्रति + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_024",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -290,7 +290,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। इत्यादि: इति + आदि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_025",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -302,7 +302,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। देवालय: देव + आलय। मतैक्य: मत + ऐक्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_026",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -314,7 +314,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_027",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -326,7 +326,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_028",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -338,7 +338,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। दिग्गज: दिक् + गज। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_029",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -350,7 +350,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। इत्यादि: इति + आदि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_030",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -362,7 +362,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। प्रत्येक: प्रति + एक। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_031",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -374,7 +374,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_032",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -386,7 +386,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सज्जन: सत् + जन। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_033",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -398,7 +398,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_034",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -410,7 +410,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_035",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -422,7 +422,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। अन्वेषण: अनु + एषण। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_036",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -434,7 +434,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_037",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -446,7 +446,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अन्वेषण: अनु + एषण। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_038",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -458,7 +458,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अन्वेषण: अनु + एषण। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_039",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -470,7 +470,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। नरेश: नर + ईश। सदैव: सदा + एव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_040",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -482,7 +482,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। विसर्ग चिह्न: दो बिंदु जैसा ः। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_041",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -494,7 +494,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_042",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -506,7 +506,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_043",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -518,7 +518,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_044",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -530,7 +530,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_045",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -542,7 +542,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। महेश: महा + ईश। लोकोक्ति: लोक + उक्ति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_046",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -554,7 +554,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_047",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -566,7 +566,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_048",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -578,7 +578,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_049",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -590,7 +590,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_050",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -602,7 +602,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। नरेश: नर + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_051",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -614,7 +614,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_052",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -626,7 +626,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_053",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -638,7 +638,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। महेश: महा + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_054",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -650,7 +650,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। सदैव: सदा + एव। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_055",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -662,7 +662,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_056",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -674,7 +674,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_057",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -686,7 +686,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_058",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -698,7 +698,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_059",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -710,7 +710,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_060",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -722,7 +722,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_061",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -734,7 +734,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। स्वागत: सु + आगत। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_062",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -746,7 +746,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। महोत्सव: महा + उत्सव। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_063",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -758,7 +758,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। महोत्सव: महा + उत्सव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_064",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -770,7 +770,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। इत्यादि: इति + आदि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_065",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -782,7 +782,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। सदैव: सदा + एव। मतैक्य: मत + ऐक्य।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_066",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -794,7 +794,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_067",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -806,7 +806,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। महोत्सव: महा + उत्सव। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_068",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -818,7 +818,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_069",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -830,7 +830,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_070",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -842,7 +842,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विसर्ग चिह्न: दो बिंदु जैसा ः। क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_071",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -854,7 +854,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। लोकोक्ति: लोक + उक्ति। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_072",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -866,7 +866,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“इत्यादि” का सही मिलान “इति + आदि” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_073",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -878,7 +878,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। इत्यादि: इति + आदि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_074",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -890,7 +890,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। लोकोक्ति: लोक + उक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_075",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -902,7 +902,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_076",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -914,7 +914,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। गणेश: गण + ईश। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_077",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -926,7 +926,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_078",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -938,7 +938,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। परोपकार: पर + उपकार। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_079",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -950,7 +950,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“अत्यधिक” का सही मिलान “अति + अधिक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_080",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -962,7 +962,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। इत्यादि: इति + आदि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_081",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -974,7 +974,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_082",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -986,7 +986,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_083",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -998,7 +998,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“क वर्ग का उच्चारण स्थान” का सही मिलान “कंठ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_084",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1010,7 +1010,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“तल्लीन” का सही मिलान “तत् + लीन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_085",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1022,7 +1022,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_086",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1034,7 +1034,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_087",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1046,7 +1046,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "क वर्ग का उच्चारण स्थान: कंठ। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_088",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1058,7 +1058,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“स्वागत” का सही मिलान “सु + आगत” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_089",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1070,7 +1070,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_090",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1082,7 +1082,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। मतैक्य: मत + ऐक्य। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_091",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1094,7 +1094,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। लोकोक्ति: लोक + उक्ति। सदैव: सदा + एव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_092",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1106,7 +1106,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_093",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1118,7 +1118,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“प वर्ग का उच्चारण स्थान” का सही मिलान “ओष्ठ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_094",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1130,7 +1130,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। इत्यादि: इति + आदि। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_095",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1142,7 +1142,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। इत्यादि: इति + आदि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_096",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1154,7 +1154,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_097",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1166,7 +1166,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“विसर्ग चिह्न” का सही मिलान “दो बिंदु जैसा ः” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_098",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1178,7 +1178,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_099",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1190,7 +1190,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_100",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1202,7 +1202,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। देवालय: देव + आलय। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_101",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1214,7 +1214,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_102",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1226,7 +1226,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“निर्दोष” का सही मिलान “निः + दोष” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_103",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1238,7 +1238,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_104",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1250,7 +1250,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_105",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1262,7 +1262,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_106",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1274,7 +1274,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_107",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1286,7 +1286,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। सदैव: सदा + एव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_108",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1298,7 +1298,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। महेश: महा + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_109",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1310,7 +1310,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। प्रत्येक: प्रति + एक। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_110",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1322,7 +1322,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। परोपकार: पर + उपकार। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_111",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1334,7 +1334,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_112",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1346,7 +1346,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। सज्जन: सत् + जन। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_113",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1358,7 +1358,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_114",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1370,7 +1370,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। अत्यधिक: अति + अधिक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_115",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1382,7 +1382,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "त वर्ग का उच्चारण स्थान: दंत। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_116",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1394,7 +1394,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। लोकोक्ति: लोक + उक्ति।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_117",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1406,7 +1406,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। लोकोक्ति: लोक + उक्ति। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_118",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1418,7 +1418,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। सज्जन: सत् + जन। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_119",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1430,7 +1430,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_120",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1442,7 +1442,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। इत्यादि: इति + आदि। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_121",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1454,7 +1454,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_122",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1466,7 +1466,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_123",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1478,7 +1478,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_124",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1490,7 +1490,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। इत्यादि: इति + आदि। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_125",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1502,7 +1502,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। स्वागत: सु + आगत। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_126",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1514,7 +1514,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। नरेश: नर + ईश। स्वागत: सु + आगत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_127",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1526,7 +1526,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_128",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1538,7 +1538,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_129",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1550,7 +1550,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_130",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1562,7 +1562,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। दिग्गज: दिक् + गज। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_131",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1574,7 +1574,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। अन्वेषण: अनु + एषण। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_132",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1586,7 +1586,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। जगदीश: जगत् + ईश। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_133",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1598,7 +1598,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_134",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1610,7 +1610,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। इत्यादि: इति + आदि। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_135",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1622,7 +1622,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_136",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1634,7 +1634,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_137",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1646,7 +1646,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। महेश: महा + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_138",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1658,7 +1658,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_139",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1670,7 +1670,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_140",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1682,7 +1682,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“देवालय” का सही मिलान “देव + आलय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_141",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1694,7 +1694,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। लोकोक्ति: लोक + उक्ति। स्वागत: सु + आगत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_142",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1706,7 +1706,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_143",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1718,7 +1718,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“महोत्सव” का सही मिलान “महा + उत्सव” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_144",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1730,7 +1730,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_145",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1742,7 +1742,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। अत्यधिक: अति + अधिक। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_146",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1754,7 +1754,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_147",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1766,7 +1766,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। स्वागत: सु + आगत। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_148",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1778,7 +1778,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मनोरथ: मनः + रथ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_149",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1790,7 +1790,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_150",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1802,7 +1802,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। जगदीश: जगत् + ईश। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_151",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1814,7 +1814,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_152",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1826,7 +1826,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। महोत्सव: महा + उत्सव। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_153",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1838,7 +1838,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। गणेश: गण + ईश। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_154",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1850,7 +1850,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। गणेश: गण + ईश। इत्यादि: इति + आदि।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_155",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1862,7 +1862,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_156",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1874,7 +1874,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_157",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1886,7 +1886,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। ट वर्ग का उच्चारण स्थान: मूर्धा। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_158",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1898,7 +1898,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। प्रत्येक: प्रति + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_159",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1910,7 +1910,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_160",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1922,7 +1922,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। सज्जन: सत् + जन। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_161",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1934,7 +1934,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। लोकोक्ति: लोक + उक्ति। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_162",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1946,7 +1946,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_163",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1958,7 +1958,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_164",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1970,7 +1970,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। हिमालय: हिम + आलय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_165",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1982,7 +1982,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। स्वागत: सु + आगत। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_166",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -1994,7 +1994,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_167",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2006,7 +2006,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_168",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2018,7 +2018,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। च वर्ग का उच्चारण स्थान: तालु। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_169",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2030,7 +2030,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। परोपकार: पर + उपकार। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_170",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2042,7 +2042,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_171",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2054,7 +2054,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_172",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2066,7 +2066,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। सज्जन: सत् + जन। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_173",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2078,7 +2078,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_174",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2090,7 +2090,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_175",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2102,7 +2102,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_176",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2114,7 +2114,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अत्यधिक: अति + अधिक। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_177",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2126,7 +2126,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। गणेश: गण + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_178",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2138,7 +2138,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_179",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2150,7 +2150,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_180",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2162,7 +2162,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। च वर्ग का उच्चारण स्थान: तालु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_181",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2174,7 +2174,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। दिग्गज: दिक् + गज। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_182",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2186,7 +2186,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_183",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2198,7 +2198,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। परोपकार: पर + उपकार। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_184",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2210,7 +2210,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“महेश” का सही मिलान “महा + ईश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_185",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2222,7 +2222,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_186",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2234,7 +2234,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_187",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2246,7 +2246,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_188",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2258,7 +2258,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_189",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2270,7 +2270,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“च वर्ग का उच्चारण स्थान” का सही मिलान “तालु” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_190",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2282,7 +2282,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। क वर्ग का उच्चारण स्थान: कंठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_191",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2294,7 +2294,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_192",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2306,7 +2306,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_193",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2318,7 +2318,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। लोकोक्ति: लोक + उक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_194",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2330,7 +2330,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_195",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2342,7 +2342,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“लोकोक्ति” का सही मिलान “लोक + उक्ति” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_196",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2354,7 +2354,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। इत्यादि: इति + आदि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_197",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2366,7 +2366,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। सदैव: सदा + एव। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_198",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2378,7 +2378,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "वागीश: वाक् + ईश। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_199",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2390,7 +2390,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_200",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2402,7 +2402,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“अन्वेषण” का सही मिलान “अनु + एषण” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_201",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2414,7 +2414,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। लोकोक्ति: लोक + उक्ति। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_202",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2426,7 +2426,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“स्वर” का सही मिलान “जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_203",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2438,7 +2438,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_204",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2450,7 +2450,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। लोकोक्ति: लोक + उक्ति। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_205",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2462,7 +2462,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। सज्जन: सत् + जन। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_206",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2474,7 +2474,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। अन्वेषण: अनु + एषण। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_207",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2486,7 +2486,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_208",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2498,7 +2498,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। सदैव: सदा + एव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_209",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2510,7 +2510,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। सदैव: सदा + एव। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_210",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2522,7 +2522,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_211",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2534,7 +2534,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_212",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2546,7 +2546,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_213",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2558,7 +2558,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_214",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2570,7 +2570,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "च वर्ग का उच्चारण स्थान: तालु।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_215",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2582,7 +2582,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_216",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2594,7 +2594,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_217",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2606,7 +2606,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_218",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2618,7 +2618,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। परोपकार: पर + उपकार। इत्यादि: इति + आदि।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_219",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2630,7 +2630,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_220",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2642,7 +2642,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_221",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2654,7 +2654,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_222",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2666,7 +2666,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_223",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2678,7 +2678,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_224",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2690,7 +2690,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_225",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2702,7 +2702,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। च वर्ग का उच्चारण स्थान: तालु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_226",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2714,7 +2714,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। महोत्सव: महा + उत्सव। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_227",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2726,7 +2726,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_228",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2738,7 +2738,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_229",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2750,7 +2750,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। नरेश: नर + ईश। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_230",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2762,7 +2762,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_231",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2774,7 +2774,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_232",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2786,7 +2786,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। एकैक: एक + एक। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_233",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2798,7 +2798,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन। जगदीश: जगत् + ईश। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_234",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2810,7 +2810,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। एकैक: एक + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_235",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2822,7 +2822,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_236",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2834,7 +2834,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_237",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2846,7 +2846,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_238",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2858,7 +2858,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_239",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2870,7 +2870,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "ट वर्ग का उच्चारण स्थान: मूर्धा। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_240",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2882,7 +2882,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_241",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2894,7 +2894,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_242",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2906,7 +2906,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विसर्ग चिह्न: दो बिंदु जैसा ः। च वर्ग का उच्चारण स्थान: तालु। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_243",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2918,7 +2918,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_244",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2930,7 +2930,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_245",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2942,7 +2942,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। नरेश: नर + ईश। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_246",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2954,7 +2954,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_247",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2966,7 +2966,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_248",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2978,7 +2978,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_249",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -2990,7 +2990,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। प्रत्येक: प्रति + एक। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_250",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3002,7 +3002,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। लोकोक्ति: लोक + उक्ति। सदैव: सदा + एव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_251",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3014,7 +3014,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। लोकोक्ति: लोक + उक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_252",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3026,7 +3026,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_253",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3038,7 +3038,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_254",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3050,7 +3050,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। प्रत्येक: प्रति + एक। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_255",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3062,7 +3062,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_256",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3074,7 +3074,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_257",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3086,7 +3086,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_258",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3098,7 +3098,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_259",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3110,7 +3110,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_260",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3122,7 +3122,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। महोत्सव: महा + उत्सव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_261",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3134,7 +3134,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_262",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3146,7 +3146,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_263",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3158,7 +3158,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। प्रत्येक: प्रति + एक। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_264",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3170,7 +3170,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_265",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3182,7 +3182,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। लोकोक्ति: लोक + उक्ति। इत्यादि: इति + आदि।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_266",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3194,7 +3194,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "वागीश: वाक् + ईश। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_267",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3206,7 +3206,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_268",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3218,7 +3218,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“ट वर्ग का उच्चारण स्थान” का सही मिलान “मूर्धा” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_269",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3230,7 +3230,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_270",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3242,7 +3242,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। अन्वेषण: अनु + एषण। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_271",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3254,7 +3254,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_272",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3266,7 +3266,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। अत्यधिक: अति + अधिक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_273",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3278,7 +3278,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "च वर्ग का उच्चारण स्थान: तालु। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_274",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3290,7 +3290,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। अत्यधिक: अति + अधिक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_275",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3302,7 +3302,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। महेश: महा + ईश। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_276",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3314,7 +3314,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। महोत्सव: महा + उत्सव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_277",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3326,7 +3326,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। एकैक: एक + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_278",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3338,7 +3338,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“परोपकार” का सही मिलान “पर + उपकार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_279",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3350,7 +3350,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_280",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3362,7 +3362,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। स्वागत: सु + आगत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_281",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3374,7 +3374,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "वागीश: वाक् + ईश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_282",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3386,7 +3386,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“जगदीश” का सही मिलान “जगत् + ईश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_283",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3398,7 +3398,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_284",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3410,7 +3410,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“मतैक्य” का सही मिलान “मत + ऐक्य” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_285",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3422,7 +3422,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_286",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3434,7 +3434,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। नरेश: नर + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_287",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3446,7 +3446,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_288",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3458,7 +3458,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_289",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3470,7 +3470,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। त वर्ग का उच्चारण स्थान: दंत। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_290",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3482,7 +3482,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। इत्यादि: इति + आदि। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_291",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3494,7 +3494,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। दिग्गज: दिक् + गज। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_292",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3506,7 +3506,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। इत्यादि: इति + आदि।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_293",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3518,7 +3518,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_294",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3530,7 +3530,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_295",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3542,7 +3542,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। स्वागत: सु + आगत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_296",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3554,7 +3554,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_297",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3566,7 +3566,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_298",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3578,7 +3578,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_299",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3590,7 +3590,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_300",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3602,7 +3602,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_301",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3614,7 +3614,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। अन्वेषण: अनु + एषण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_302",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3626,7 +3626,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। च वर्ग का उच्चारण स्थान: तालु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_303",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3638,7 +3638,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। एकैक: एक + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_304",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3650,7 +3650,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_305",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3662,7 +3662,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। महोत्सव: महा + उत्सव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_306",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3674,7 +3674,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "च वर्ग का उच्चारण स्थान: तालु।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_307",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3686,7 +3686,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_308",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3698,7 +3698,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। प्रत्येक: प्रति + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_309",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3710,7 +3710,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। प्रत्येक: प्रति + एक। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_310",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3722,7 +3722,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। गणेश: गण + ईश। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_311",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3734,7 +3734,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_312",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3746,7 +3746,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। प्रत्येक: प्रति + एक। स्वागत: सु + आगत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_313",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3758,7 +3758,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_314",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3770,7 +3770,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_315",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3782,7 +3782,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। इत्यादि: इति + आदि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_316",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3794,7 +3794,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। अनुस्वार चिह्न: बिंदु (ं)।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_317",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3806,7 +3806,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_318",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3818,7 +3818,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। इत्यादि: इति + आदि। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_319",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3830,7 +3830,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। सदैव: सदा + एव। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_320",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3842,7 +3842,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। महेश: महा + ईश। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_321",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3854,7 +3854,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_322",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3866,7 +3866,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_323",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3878,7 +3878,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। महेश: महा + ईश। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_324",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3890,7 +3890,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। स्वागत: सु + आगत। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_325",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3902,7 +3902,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_326",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3914,7 +3914,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_327",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3926,7 +3926,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। सदैव: सदा + एव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_328",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3938,7 +3938,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। अनुनासिक चिह्न: चंद्रबिंदु (ँ)।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_329",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3950,7 +3950,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। सदैव: सदा + एव। अत्यधिक: अति + अधिक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_330",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3962,7 +3962,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। मतैक्य: मत + ऐक्य। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_331",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3974,7 +3974,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_332",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3986,7 +3986,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। स्वागत: सु + आगत। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_333",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -3998,7 +3998,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_334",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4010,7 +4010,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“नरेश” का सही मिलान “नर + ईश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_335",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4022,7 +4022,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_336",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4034,7 +4034,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_337",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4046,7 +4046,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_338",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4058,7 +4058,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_339",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4070,7 +4070,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। मतैक्य: मत + ऐक्य। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_340",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4082,7 +4082,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_341",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4094,7 +4094,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_342",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4106,7 +4106,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_343",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4118,7 +4118,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। एकैक: एक + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_344",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4130,7 +4130,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_345",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4142,7 +4142,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_346",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4154,7 +4154,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। सदैव: सदा + एव। अत्यधिक: अति + अधिक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_347",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4166,7 +4166,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_348",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4178,7 +4178,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_349",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4190,7 +4190,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“एकैक” का सही मिलान “एक + एक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_350",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4202,7 +4202,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। सदैव: सदा + एव। प्रत्येक: प्रति + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_351",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4214,7 +4214,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। सदैव: सदा + एव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_352",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4226,7 +4226,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। अत्यधिक: अति + अधिक। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_353",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4238,7 +4238,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_354",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4250,7 +4250,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_355",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4262,7 +4262,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)। ट वर्ग का उच्चारण स्थान: मूर्धा। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_356",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4274,7 +4274,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_357",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4286,7 +4286,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_358",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4298,7 +4298,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_359",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4310,7 +4310,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_360",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4322,7 +4322,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। देवालय: देव + आलय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_361",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4334,7 +4334,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“त वर्ग का उच्चारण स्थान” का सही मिलान “दंत” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_362",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4346,7 +4346,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। स्वागत: सु + आगत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_363",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4358,7 +4358,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। इत्यादि: इति + आदि। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_364",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4370,7 +4370,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। स्वागत: सु + आगत।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_365",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4382,7 +4382,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“विद्यालय” का सही मिलान “विद्या + आलय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_366",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4394,7 +4394,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“व्यंजन” का सही मिलान “जिनके पूर्ण उच्चारण में स्वर की सहायता होती है” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_367",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4406,7 +4406,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_368",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4418,7 +4418,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_369",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4430,7 +4430,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। नरेश: नर + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_370",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4442,7 +4442,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। सदैव: सदा + एव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_371",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4454,7 +4454,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुस्वार चिह्न: बिंदु (ं)।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_372",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4466,7 +4466,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_373",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4478,7 +4478,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_374",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4490,7 +4490,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। अनुनासिक चिह्न: चंद्रबिंदु (ँ)।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_375",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4502,7 +4502,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_376",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4514,7 +4514,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“प्रत्येक” का सही मिलान “प्रति + एक” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_377",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4526,7 +4526,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_378",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4538,7 +4538,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_379",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4550,7 +4550,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। तल्लीन: तत् + लीन। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_380",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4562,7 +4562,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_381",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4574,7 +4574,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। परोपकार: पर + उपकार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_382",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4586,7 +4586,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। गणेश: गण + ईश। परोपकार: पर + उपकार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_383",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4598,7 +4598,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "दिग्गज: दिक् + गज। जगदीश: जगत् + ईश। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_384",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4610,7 +4610,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_385",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4622,7 +4622,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विसर्ग चिह्न: दो बिंदु जैसा ः।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_386",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4634,7 +4634,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "वागीश: वाक् + ईश। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_387",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4646,7 +4646,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। लोकोक्ति: लोक + उक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_388",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4658,7 +4658,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। सज्जन: सत् + जन। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_389",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4670,7 +4670,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। स्वागत: सु + आगत। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_390",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4682,7 +4682,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। एकैक: एक + एक। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_391",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4694,7 +4694,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। स्वागत: सु + आगत। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_392",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4706,7 +4706,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "निर्दोष: निः + दोष।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_393",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4718,7 +4718,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_394",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4730,7 +4730,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। इत्यादि: इति + आदि। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_395",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4742,7 +4742,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। अनुनासिक चिह्न: चंद्रबिंदु (ँ)।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_396",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4754,7 +4754,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_397",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4766,7 +4766,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। दिग्गज: दिक् + गज।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_398",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4778,7 +4778,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_399",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4790,7 +4790,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। दिग्गज: दिक् + गज।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_400",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4802,7 +4802,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। मतैक्य: मत + ऐक्य। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_401",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4814,7 +4814,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। नरेश: नर + ईश। गणेश: गण + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_402",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4826,7 +4826,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। मतैक्य: मत + ऐक्य।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_403",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4838,7 +4838,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_404",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4850,7 +4850,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। नरेश: नर + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_405",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4862,7 +4862,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। परोपकार: पर + उपकार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_406",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4874,7 +4874,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_407",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4886,7 +4886,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_408",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4898,7 +4898,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। एकैक: एक + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_409",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4910,7 +4910,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_410",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4922,7 +4922,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_411",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4934,7 +4934,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_412",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4946,7 +4946,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। अन्वेषण: अनु + एषण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_413",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4958,7 +4958,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। एकैक: एक + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_414",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4970,7 +4970,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। तल्लीन: तत् + लीन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_415",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4982,7 +4982,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_416",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -4994,7 +4994,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_417",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5006,7 +5006,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। त वर्ग का उच्चारण स्थान: दंत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_418",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5018,7 +5018,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अनुनासिक चिह्न: चंद्रबिंदु (ँ)।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_419",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5030,7 +5030,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। लोकोक्ति: लोक + उक्ति। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_420",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5042,7 +5042,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। प्रत्येक: प्रति + एक। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_421",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5054,7 +5054,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। मनोरथ: मनः + रथ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_422",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5066,7 +5066,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। महोत्सव: महा + उत्सव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_423",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5078,7 +5078,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "ट वर्ग का उच्चारण स्थान: मूर्धा। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_424",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5090,7 +5090,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अन्वेषण: अनु + एषण। दिग्गज: दिक् + गज। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_425",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5102,7 +5102,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_426",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5114,7 +5114,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_427",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5126,7 +5126,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। इत्यादि: इति + आदि।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_428",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5138,7 +5138,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_429",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5150,7 +5150,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। प्रत्येक: प्रति + एक। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_430",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5162,7 +5162,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। सदैव: सदा + एव।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_431",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5174,7 +5174,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_432",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5186,7 +5186,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सज्जन: सत् + जन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_433",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5198,7 +5198,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। सज्जन: सत् + जन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_434",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5210,7 +5210,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। तल्लीन: तत् + लीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_435",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5222,7 +5222,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। निर्दोष: निः + दोष।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_436",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5234,7 +5234,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। दिग्गज: दिक् + गज। सज्जन: सत् + जन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_437",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5246,7 +5246,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_438",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5258,7 +5258,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_439",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5270,7 +5270,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। स्वागत: सु + आगत। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_440",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5282,7 +5282,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। महोत्सव: महा + उत्सव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_441",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5294,7 +5294,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“गणेश” का सही मिलान “गण + ईश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_442",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5306,7 +5306,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। मतैक्य: मत + ऐक्य।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_443",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5318,7 +5318,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। मतैक्य: मत + ऐक्य। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_444",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5330,7 +5330,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_445",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5342,7 +5342,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_446",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5354,7 +5354,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। परोपकार: पर + उपकार। स्वागत: सु + आगत।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_447",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5366,7 +5366,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। जगदीश: जगत् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_448",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5378,7 +5378,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। इत्यादि: इति + आदि। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_449",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5390,7 +5390,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। सदैव: सदा + एव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_450",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5402,7 +5402,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। सज्जन: सत् + जन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_451",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5414,7 +5414,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। गणेश: गण + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_452",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5426,7 +5426,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। स्वागत: सु + आगत। दिग्गज: दिक् + गज।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_453",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5438,7 +5438,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“हिमालय” का सही मिलान “हिम + आलय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_454",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5450,7 +5450,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“दिग्गज” का सही मिलान “दिक् + गज” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_455",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5462,7 +5462,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वागत: सु + आगत। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_456",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5474,7 +5474,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "वागीश: वाक् + ईश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_457",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5486,7 +5486,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मतैक्य: मत + ऐक्य।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_458",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5498,7 +5498,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“सज्जन” का सही मिलान “सत् + जन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_459",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5510,7 +5510,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“अनुनासिक चिह्न” का सही मिलान “चंद्रबिंदु (ँ)” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_460",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5522,7 +5522,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। परोपकार: पर + उपकार। महोत्सव: महा + उत्सव।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_461",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5534,7 +5534,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। मतैक्य: मत + ऐक्य। तल्लीन: तत् + लीन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_462",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5546,7 +5546,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“मनोरथ” का सही मिलान “मनः + रथ” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_463",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5558,7 +5558,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है। व्यंजन: जिनके पूर्ण उच्चारण में स्वर की सहायता होती है।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_464",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5570,7 +5570,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। सदैव: सदा + एव। वागीश: वाक् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_465",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5582,7 +5582,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। एकैक: एक + एक। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_466",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5594,7 +5594,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सज्जन: सत् + जन। वागीश: वाक् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_467",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5606,7 +5606,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। प्रत्येक: प्रति + एक। अन्वेषण: अनु + एषण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_468",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5618,7 +5618,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक। अत्यधिक: अति + अधिक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_469",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5630,7 +5630,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "प्रत्येक: प्रति + एक। इत्यादि: इति + आदि। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_470",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5642,7 +5642,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महोत्सव: महा + उत्सव। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_471",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5654,7 +5654,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सदैव: सदा + एव। वागीश: वाक् + ईश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_472",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5666,7 +5666,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। मनोरथ: मनः + रथ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_473",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5678,7 +5678,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। सदैव: सदा + एव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_474",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5690,7 +5690,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "देवालय: देव + आलय। जगदीश: जगत् + ईश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_475",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5702,7 +5702,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "इत्यादि: इति + आदि। स्वागत: सु + आगत।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_476",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5714,7 +5714,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "निर्दोष: निः + दोष।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_477",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5726,7 +5726,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "गणेश: गण + ईश। अन्वेषण: अनु + एषण। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_478",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5738,7 +5738,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विसर्ग चिह्न: दो बिंदु जैसा ः। प वर्ग का उच्चारण स्थान: ओष्ठ।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_479",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5750,7 +5750,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "विद्यालय: विद्या + आलय। एकैक: एक + एक।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_480",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5762,7 +5762,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "मनोरथ: मनः + रथ।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_481",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5774,7 +5774,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "तल्लीन: तत् + लीन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_482",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5786,7 +5786,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सज्जन: सत् + जन। निर्दोष: निः + दोष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_483",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5798,7 +5798,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "जगदीश: जगत् + ईश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_484",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5810,7 +5810,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“अनुस्वार चिह्न” का सही मिलान “बिंदु (ं)” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_485",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5822,7 +5822,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "स्वर: जिनका उच्चारण अन्य वर्ण की सहायता के बिना होता है।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_486",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5834,7 +5834,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“सदैव” का सही मिलान “सदा + एव” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_487",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5846,7 +5846,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। एकैक: एक + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_488",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5858,7 +5858,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। सदैव: सदा + एव। एकैक: एक + एक।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_489",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5870,7 +5870,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति। स्वागत: सु + आगत। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_490",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5882,7 +5882,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "अत्यधिक: अति + अधिक। प्रत्येक: प्रति + एक।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_491",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5894,7 +5894,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "क वर्ग का उच्चारण स्थान: कंठ। ट वर्ग का उच्चारण स्थान: मूर्धा।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_492",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5906,7 +5906,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "नरेश: नर + ईश। गणेश: गण + ईश। जगदीश: जगत् + ईश।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_493",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5918,7 +5918,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "हिमालय: हिम + आलय। सदैव: सदा + एव। निर्दोष: निः + दोष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_494",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5930,7 +5930,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "एकैक: एक + एक।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_495",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5942,7 +5942,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "लोकोक्ति: लोक + उक्ति।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_496",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5954,7 +5954,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "सज्जन: सत् + जन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_497",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5966,7 +5966,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "“वागीश” का सही मिलान “वाक् + ईश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_498",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5978,7 +5978,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "महेश: महा + ईश। सदैव: सदा + एव।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_499",
     chapterNumber: 30,
     section: "व्याकरण",
@@ -5990,7 +5990,7 @@ const List<HindiMcq> chapter30Questions = [
     explanation: "परोपकार: पर + उपकार। प्रत्येक: प्रति + एक। मनोरथ: मनः + रथ।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN30_500",
     chapterNumber: 30,
     section: "व्याकरण",

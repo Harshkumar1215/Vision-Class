@@ -1,8 +1,8 @@
-import '../hindi/question_bank/hindi_mcq.dart';
+import 'hindi_grammar_mcq.dart';
 
 // व्याकरण — समास, उपसर्ग और प्रत्यय
-const List<HindiMcq> chapter31Questions = [
-  HindiMcq(
+const List<HindiGrammarMcq> chapter31Questions = [
+  HindiGrammarMcq(
     id: "HIN31_001",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -14,7 +14,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। नीलकमल: नीला कमल। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_002",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -26,7 +26,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। दशानन: दस आनन हैं जिसके।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_003",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -38,7 +38,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। गुणवान: गुण + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_004",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -50,7 +50,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण। सुगंध: सु + गंध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_005",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -62,7 +62,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। बलवान: बल + वान। दुकानदार: दुकान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_006",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -74,7 +74,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। सुख-दुःख: सुख और दुःख।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_007",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -86,7 +86,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। दुर्गुण: दुर् + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_008",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -98,7 +98,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। दशानन: दस आनन हैं जिसके। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_009",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -110,7 +110,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। लंबोदर: लंबा उदर है जिसका। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_010",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -122,7 +122,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय। प्रतिकूल: प्रति + कूल। दुर्गुण: दुर् + गुण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_011",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -134,7 +134,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_012",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -146,7 +146,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। यथाशक्ति: शक्ति के अनुसार। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_013",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -158,7 +158,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_014",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -170,7 +170,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_015",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -182,7 +182,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "रसोईघर: रसोई के लिए घर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_016",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -194,7 +194,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "रसोईघर: रसोई के लिए घर। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_017",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -206,7 +206,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान। ईमानदार: ईमान + दार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_018",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -218,7 +218,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_019",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -230,7 +230,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“रसोईघर” का सही मिलान “रसोई के लिए घर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_020",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -242,7 +242,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_021",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -254,7 +254,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_022",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -266,7 +266,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। दयालु: दया + आलु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_023",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -278,7 +278,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_024",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -290,7 +290,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। अवगुण: अव + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_025",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -302,7 +302,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“सुख-दुःख” का सही मिलान “सुख और दुःख” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_026",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -314,7 +314,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_027",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -326,7 +326,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“कलाकार” का सही मिलान “कला + कार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_028",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -338,7 +338,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_029",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -350,7 +350,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। दशानन: दस आनन हैं जिसके।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_030",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -362,7 +362,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“अवगुण” का सही मिलान “अव + गुण” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_031",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -374,7 +374,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_032",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -386,7 +386,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। बलवान: बल + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_033",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -398,7 +398,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। रसोईघर: रसोई के लिए घर। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_034",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -410,7 +410,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। सुंदरता: सुंदर + ता। दयालु: दया + आलु।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_035",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -422,7 +422,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_036",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -434,7 +434,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“प्रतिदिन” का सही मिलान “हर दिन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_037",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -446,7 +446,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। अवगुण: अव + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_038",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -458,7 +458,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। धनवान: धन + वान। कलाकार: कला + कार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_039",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -470,7 +470,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_040",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -482,7 +482,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। नीलकमल: नीला कमल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_041",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -494,7 +494,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_042",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -506,7 +506,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दुकानदार: दुकान + दार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_043",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -518,7 +518,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“अनुशासन” का सही मिलान “अनु + शासन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_044",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -530,7 +530,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_045",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -542,7 +542,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। देशभक्ति: देश के प्रति भक्ति। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_046",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -554,7 +554,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_047",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -566,7 +566,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_048",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -578,7 +578,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“सुंदरता” का सही मिलान “सुंदर + ता” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_049",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -590,7 +590,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_050",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -602,7 +602,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। प्रतिदिन: हर दिन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_051",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -614,7 +614,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दयालु: दया + आलु। ईमानदार: ईमान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_052",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -626,7 +626,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। बलवान: बल + वान। दुकानदार: दुकान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_053",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -638,7 +638,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_054",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -650,7 +650,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दयालु: दया + आलु।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_055",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -662,7 +662,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण। प्रतिकूल: प्रति + कूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_056",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -674,7 +674,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“हस्तलिखित” का सही मिलान “हाथ से लिखित” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_057",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -686,7 +686,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_058",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -698,7 +698,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। बलवान: बल + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_059",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -710,7 +710,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_060",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -722,7 +722,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“गंगाजल” का सही मिलान “गंगा का जल” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_061",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -734,7 +734,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_062",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -746,7 +746,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथाशक्ति: शक्ति के अनुसार। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_063",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -758,7 +758,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। बलवान: बल + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_064",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -770,7 +770,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_065",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -782,7 +782,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। अवगुण: अव + गुण। प्रतिकूल: प्रति + कूल।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_066",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -794,7 +794,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दयालु: दया + आलु। ईमानदार: ईमान + दार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_067",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -806,7 +806,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। सुख-दुःख: सुख और दुःख। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_068",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -818,7 +818,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। अवगुण: अव + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_069",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -830,7 +830,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_070",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -842,7 +842,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "आजीवन: जीवन भर। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_071",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -854,7 +854,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_072",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -866,7 +866,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_073",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -878,7 +878,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "ईमानदार: ईमान + दार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_074",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -890,7 +890,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। गृहप्रवेश: गृह में प्रवेश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_075",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -902,7 +902,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_076",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -914,7 +914,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_077",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -926,7 +926,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_078",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -938,7 +938,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। प्रतिदिन: हर दिन। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_079",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -950,7 +950,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। अवगुण: अव + गुण। पराजय: परा + जय।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_080",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -962,7 +962,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_081",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -974,7 +974,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_082",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -986,7 +986,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_083",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -998,7 +998,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। पराजय: परा + जय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_084",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1010,7 +1010,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_085",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1022,7 +1022,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_086",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1034,7 +1034,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। लंबोदर: लंबा उदर है जिसका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_087",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1046,7 +1046,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“धनवान” का सही मिलान “धन + वान” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_088",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1058,7 +1058,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_089",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1070,7 +1070,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। नीलकमल: नीला कमल। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_090",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1082,7 +1082,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_091",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1094,7 +1094,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। दशानन: दस आनन हैं जिसके। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_092",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1106,7 +1106,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_093",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1118,7 +1118,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। प्रतिदिन: हर दिन। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_094",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1130,7 +1130,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_095",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1142,7 +1142,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। माता-पिता: माता और पिता। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_096",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1154,7 +1154,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_097",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1166,7 +1166,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_098",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1178,7 +1178,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_099",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1190,7 +1190,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। अपमान: अप + मान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_100",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1202,7 +1202,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। अभिमान: अभि + मान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_101",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1214,7 +1214,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। देशभक्ति: देश के प्रति भक्ति। महापुरुष: महान पुरुष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_102",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1226,7 +1226,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। पराजय: परा + जय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_103",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1238,7 +1238,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। महापुरुष: महान पुरुष। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_104",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1250,7 +1250,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। यथाशक्ति: शक्ति के अनुसार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_105",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1262,7 +1262,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_106",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1274,7 +1274,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_107",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1286,7 +1286,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_108",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1298,7 +1298,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। नीलकमल: नीला कमल। यथाशक्ति: शक्ति के अनुसार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_109",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1310,7 +1310,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। लंबोदर: लंबा उदर है जिसका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_110",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1322,7 +1322,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। अपमान: अप + मान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_111",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1334,7 +1334,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "रसोईघर: रसोई के लिए घर। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_112",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1346,7 +1346,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_113",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1358,7 +1358,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_114",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1370,7 +1370,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। महापुरुष: महान पुरुष। यथाशक्ति: शक्ति के अनुसार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_115",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1382,7 +1382,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_116",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1394,7 +1394,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। बलवान: बल + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_117",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1406,7 +1406,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। दशानन: दस आनन हैं जिसके।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_118",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1418,7 +1418,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_119",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1430,7 +1430,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_120",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1442,7 +1442,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "आजीवन: जीवन भर।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_121",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1454,7 +1454,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“यथासंभव” का सही मिलान “जितना संभव हो” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_122",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1466,7 +1466,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गंगाजल: गंगा का जल। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_123",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1478,7 +1478,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। प्रतिकूल: प्रति + कूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_124",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1490,7 +1490,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। माता-पिता: माता और पिता। पंचवटी: पाँच वटों का समूह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_125",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1502,7 +1502,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। सुख-दुःख: सुख और दुःख। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_126",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1514,7 +1514,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_127",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1526,7 +1526,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_128",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1538,7 +1538,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। महापुरुष: महान पुरुष। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_129",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1550,7 +1550,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_130",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1562,7 +1562,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_131",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1574,7 +1574,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“बलवान” का सही मिलान “बल + वान” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_132",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1586,7 +1586,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। दशानन: दस आनन हैं जिसके। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_133",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1598,7 +1598,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। धनवान: धन + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_134",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1610,7 +1610,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_135",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1622,7 +1622,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“मिठास” का सही मिलान “मीठा + आस” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_136",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1634,7 +1634,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय। प्रतिकूल: प्रति + कूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_137",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1646,7 +1646,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। सुख-दुःख: सुख और दुःख।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_138",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1658,7 +1658,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“प्रतिकूल” का सही मिलान “प्रति + कूल” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_139",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1670,7 +1670,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। धनहीन: धन से हीन। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_140",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1682,7 +1682,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_141",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1694,7 +1694,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान। दुकानदार: दुकान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_142",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1706,7 +1706,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“दयालु” का सही मिलान “दया + आलु” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_143",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1718,7 +1718,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। देशभक्ति: देश के प्रति भक्ति। पंचवटी: पाँच वटों का समूह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_144",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1730,7 +1730,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_145",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1742,7 +1742,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“धनहीन” का सही मिलान “धन से हीन” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_146",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1754,7 +1754,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "रसोईघर: रसोई के लिए घर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_147",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1766,7 +1766,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। प्रतिदिन: हर दिन। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_148",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1778,7 +1778,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_149",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1790,7 +1790,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। माता-पिता: माता और पिता। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_150",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1802,7 +1802,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। अभिमान: अभि + मान। सुगंध: सु + गंध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_151",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1814,7 +1814,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_152",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1826,7 +1826,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। दशानन: दस आनन हैं जिसके।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_153",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1838,7 +1838,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_154",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1850,7 +1850,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_155",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1862,7 +1862,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिकूल: प्रति + कूल। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_156",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1874,7 +1874,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। धनवान: धन + वान। बलवान: बल + वान।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_157",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1886,7 +1886,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। दशानन: दस आनन हैं जिसके। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_158",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1898,7 +1898,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_159",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1910,7 +1910,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_160",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1922,7 +1922,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_161",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1934,7 +1934,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। ईमानदार: ईमान + दार। दुकानदार: दुकान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_162",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1946,7 +1946,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। पंचवटी: पाँच वटों का समूह। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_163",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1958,7 +1958,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_164",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1970,7 +1970,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“मानवता” का सही मिलान “मानव + ता” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_165",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1982,7 +1982,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“ईमानदार” का सही मिलान “ईमान + दार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_166",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -1994,7 +1994,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“गृहप्रवेश” का सही मिलान “गृह में प्रवेश” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_167",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2006,7 +2006,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_168",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2018,7 +2018,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_169",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2030,7 +2030,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। यथाशक्ति: शक्ति के अनुसार। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_170",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2042,7 +2042,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। धनवान: धन + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_171",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2054,7 +2054,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_172",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2066,7 +2066,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_173",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2078,7 +2078,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथासंभव: जितना संभव हो। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_174",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2090,7 +2090,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_175",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2102,7 +2102,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_176",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2114,7 +2114,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। सुंदरता: सुंदर + ता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_177",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2126,7 +2126,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_178",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2138,7 +2138,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। महापुरुष: महान पुरुष। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_179",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2150,7 +2150,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_180",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2162,7 +2162,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। सुख-दुःख: सुख और दुःख। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_181",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2174,7 +2174,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। दशानन: दस आनन हैं जिसके।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_182",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2186,7 +2186,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_183",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2198,7 +2198,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। लंबोदर: लंबा उदर है जिसका। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_184",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2210,7 +2210,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_185",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2222,7 +2222,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। धनवान: धन + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_186",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2234,7 +2234,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_187",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2246,7 +2246,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“लंबोदर” का सही मिलान “लंबा उदर है जिसका” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_188",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2258,7 +2258,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“उपकार” का सही मिलान “उप + कार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_189",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2270,7 +2270,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_190",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2282,7 +2282,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_191",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2294,7 +2294,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_192",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2306,7 +2306,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_193",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2318,7 +2318,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। पंचवटी: पाँच वटों का समूह। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_194",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2330,7 +2330,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। यथाशक्ति: शक्ति के अनुसार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_195",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2342,7 +2342,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश। देशभक्ति: देश के प्रति भक्ति।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_196",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2354,7 +2354,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_197",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2366,7 +2366,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। प्रहार: प्र + हार। अपमान: अप + मान।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_198",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2378,7 +2378,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय। दुर्गुण: दुर् + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_199",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2390,7 +2390,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_200",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2402,7 +2402,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। दुकानदार: दुकान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_201",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2414,7 +2414,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_202",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2426,7 +2426,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“सुगंध” का सही मिलान “सु + गंध” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_203",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2438,7 +2438,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_204",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2450,7 +2450,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन। पंचवटी: पाँच वटों का समूह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_205",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2462,7 +2462,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। नीलकमल: नीला कमल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_206",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2474,7 +2474,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_207",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2486,7 +2486,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। दशानन: दस आनन हैं जिसके। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_208",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2498,7 +2498,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“नीलकमल” का सही मिलान “नीला कमल” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_209",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2510,7 +2510,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_210",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2522,7 +2522,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। माता-पिता: माता और पिता। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_211",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2534,7 +2534,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_212",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2546,7 +2546,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_213",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2558,7 +2558,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_214",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2570,7 +2570,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथाशक्ति: शक्ति के अनुसार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_215",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2582,7 +2582,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_216",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2594,7 +2594,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“माता-पिता” का सही मिलान “माता और पिता” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_217",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2606,7 +2606,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। दयालु: दया + आलु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_218",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2618,7 +2618,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। उपकार: उप + कार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_219",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2630,7 +2630,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुगंध: सु + गंध।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_220",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2642,7 +2642,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण। दुर्गुण: दुर् + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_221",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2654,7 +2654,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। देशभक्ति: देश के प्रति भक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_222",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2666,7 +2666,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_223",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2678,7 +2678,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_224",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2690,7 +2690,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। प्रतिदिन: हर दिन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_225",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2702,7 +2702,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। नीलकमल: नीला कमल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_226",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2714,7 +2714,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "कलाकार: कला + कार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_227",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2726,7 +2726,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_228",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2738,7 +2738,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_229",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2750,7 +2750,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। दशानन: दस आनन हैं जिसके।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_230",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2762,7 +2762,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। बलवान: बल + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_231",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2774,7 +2774,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_232",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2786,7 +2786,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_233",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2798,7 +2798,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_234",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2810,7 +2810,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। दयालु: दया + आलु। ईमानदार: ईमान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_235",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2822,7 +2822,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_236",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2834,7 +2834,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। देशभक्ति: देश के प्रति भक्ति। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_237",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2846,7 +2846,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। सुख-दुःख: सुख और दुःख। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_238",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2858,7 +2858,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_239",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2870,7 +2870,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। पंचवटी: पाँच वटों का समूह। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_240",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2882,7 +2882,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“गुणवान” का सही मिलान “गुण + वान” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_241",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2894,7 +2894,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। यथाशक्ति: शक्ति के अनुसार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_242",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2906,7 +2906,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। महापुरुष: महान पुरुष। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_243",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2918,7 +2918,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। प्रतिकूल: प्रति + कूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_244",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2930,7 +2930,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_245",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2942,7 +2942,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। पराजय: परा + जय।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_246",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2954,7 +2954,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। पराजय: परा + जय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_247",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2966,7 +2966,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_248",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2978,7 +2978,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। सुख-दुःख: सुख और दुःख।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_249",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -2990,7 +2990,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। आजीवन: जीवन भर। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_250",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3002,7 +3002,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। दुर्गुण: दुर् + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_251",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3014,7 +3014,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। सुख-दुःख: सुख और दुःख।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_252",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3026,7 +3026,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। दशानन: दस आनन हैं जिसके।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_253",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3038,7 +3038,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। यथासंभव: जितना संभव हो। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_254",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3050,7 +3050,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_255",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3062,7 +3062,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दुर्गुण: दुर् + गुण।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_256",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3074,7 +3074,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। नीलकमल: नीला कमल। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_257",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3086,7 +3086,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_258",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3098,7 +3098,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। उपकार: उप + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_259",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3110,7 +3110,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_260",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3122,7 +3122,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। महापुरुष: महान पुरुष। दशानन: दस आनन हैं जिसके।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_261",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3134,7 +3134,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। प्रतिदिन: हर दिन। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_262",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3146,7 +3146,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिकूल: प्रति + कूल।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_263",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3158,7 +3158,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। यथाशक्ति: शक्ति के अनुसार। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_264",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3170,7 +3170,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। सुख-दुःख: सुख और दुःख। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_265",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3182,7 +3182,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दयालु: दया + आलु। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_266",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3194,7 +3194,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_267",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3206,7 +3206,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। माता-पिता: माता और पिता। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_268",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3218,7 +3218,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। सुख-दुःख: सुख और दुःख। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_269",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3230,7 +3230,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। दुर्गुण: दुर् + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_270",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3242,7 +3242,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। प्रतिदिन: हर दिन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_271",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3254,7 +3254,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। माता-पिता: माता और पिता। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_272",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3266,7 +3266,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। नीलकमल: नीला कमल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_273",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3278,7 +3278,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "ईमानदार: ईमान + दार। दुकानदार: दुकान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_274",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3290,7 +3290,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान। कलाकार: कला + कार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_275",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3302,7 +3302,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_276",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3314,7 +3314,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। अवगुण: अव + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_277",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3326,7 +3326,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। दुर्गुण: दुर् + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_278",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3338,7 +3338,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_279",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3350,7 +3350,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। सुख-दुःख: सुख और दुःख। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_280",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3362,7 +3362,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“पराजय” का सही मिलान “परा + जय” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_281",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3374,7 +3374,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_282",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3386,7 +3386,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। धनवान: धन + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_283",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3398,7 +3398,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। अवगुण: अव + गुण।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_284",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3410,7 +3410,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_285",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3422,7 +3422,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_286",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3434,7 +3434,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_287",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3446,7 +3446,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। देशभक्ति: देश के प्रति भक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_288",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3458,7 +3458,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। प्रतिकूल: प्रति + कूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_289",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3470,7 +3470,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“पंचवटी” का सही मिलान “पाँच वटों का समूह” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_290",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3482,7 +3482,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। प्रतिकूल: प्रति + कूल। दुर्गुण: दुर् + गुण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_291",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3494,7 +3494,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दुर्गुण: दुर् + गुण।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_292",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3506,7 +3506,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। सुख-दुःख: सुख और दुःख।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_293",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3518,7 +3518,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। माता-पिता: माता और पिता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_294",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3530,7 +3530,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथासंभव: जितना संभव हो।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_295",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3542,7 +3542,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "आजीवन: जीवन भर।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_296",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3554,7 +3554,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। महापुरुष: महान पुरुष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_297",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3566,7 +3566,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। नीलकमल: नीला कमल। लंबोदर: लंबा उदर है जिसका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_298",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3578,7 +3578,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। पंचवटी: पाँच वटों का समूह। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_299",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3590,7 +3590,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। दयालु: दया + आलु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_300",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3602,7 +3602,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। बलवान: बल + वान। दयालु: दया + आलु।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_301",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3614,7 +3614,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_302",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3626,7 +3626,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“यथाशक्ति” का सही मिलान “शक्ति के अनुसार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_303",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3638,7 +3638,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_304",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3650,7 +3650,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। सुंदरता: सुंदर + ता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_305",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3662,7 +3662,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। ईमानदार: ईमान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_306",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3674,7 +3674,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_307",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3686,7 +3686,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_308",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3698,7 +3698,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_309",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3710,7 +3710,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_310",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3722,7 +3722,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिकूल: प्रति + कूल।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_311",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3734,7 +3734,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“दशानन” का सही मिलान “दस आनन हैं जिसके” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_312",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3746,7 +3746,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_313",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3758,7 +3758,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_314",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3770,7 +3770,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। लंबोदर: लंबा उदर है जिसका। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_315",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3782,7 +3782,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। बलवान: बल + वान। ईमानदार: ईमान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_316",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3794,7 +3794,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“दुकानदार” का सही मिलान “दुकान + दार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_317",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3806,7 +3806,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। महापुरुष: महान पुरुष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_318",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3818,7 +3818,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_319",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3830,7 +3830,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_320",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3842,7 +3842,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“दुर्गुण” का सही मिलान “दुर् + गुण” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_321",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3854,7 +3854,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। नीलकमल: नीला कमल। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_322",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3866,7 +3866,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_323",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3878,7 +3878,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। दुकानदार: दुकान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_324",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3890,7 +3890,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुगंध: सु + गंध। दुर्गुण: दुर् + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_325",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3902,7 +3902,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_326",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3914,7 +3914,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_327",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3926,7 +3926,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। देशभक्ति: देश के प्रति भक्ति।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_328",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3938,7 +3938,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। देशभक्ति: देश के प्रति भक्ति।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_329",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3950,7 +3950,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_330",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3962,7 +3962,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। गुणवान: गुण + वान। कलाकार: कला + कार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_331",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3974,7 +3974,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "कलाकार: कला + कार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_332",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3986,7 +3986,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। दयालु: दया + आलु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_333",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -3998,7 +3998,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। गुणवान: गुण + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_334",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4010,7 +4010,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_335",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4022,7 +4022,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। दुर्गुण: दुर् + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_336",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4034,7 +4034,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "हस्तलिखित: हाथ से लिखित।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_337",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4046,7 +4046,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। दयालु: दया + आलु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_338",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4058,7 +4058,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। प्रहार: प्र + हार। अवगुण: अव + गुण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_339",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4070,7 +4070,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। लंबोदर: लंबा उदर है जिसका। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_340",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4082,7 +4082,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_341",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4094,7 +4094,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। दशानन: दस आनन हैं जिसके।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_342",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4106,7 +4106,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। आजीवन: जीवन भर। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_343",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4118,7 +4118,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान। दयालु: दया + आलु।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_344",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4130,7 +4130,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। उपकार: उप + कार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_345",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4142,7 +4142,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। गुणवान: गुण + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_346",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4154,7 +4154,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। धनहीन: धन से हीन। महापुरुष: महान पुरुष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_347",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4166,7 +4166,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। सुख-दुःख: सुख और दुःख।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_348",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4178,7 +4178,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। दशानन: दस आनन हैं जिसके। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_349",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4190,7 +4190,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। यथाशक्ति: शक्ति के अनुसार। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_350",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4202,7 +4202,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_351",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4214,7 +4214,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। प्रतिदिन: हर दिन। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_352",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4226,7 +4226,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_353",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4238,7 +4238,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_354",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4250,7 +4250,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_355",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4262,7 +4262,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_356",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4274,7 +4274,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। दुकानदार: दुकान + दार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_357",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4286,7 +4286,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। महापुरुष: महान पुरुष। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_358",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4298,7 +4298,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। यथासंभव: जितना संभव हो। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_359",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4310,7 +4310,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। सुगंध: सु + गंध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_360",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4322,7 +4322,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_361",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4334,7 +4334,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। माता-पिता: माता और पिता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_362",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4346,7 +4346,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। माता-पिता: माता और पिता। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_363",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4358,7 +4358,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। बलवान: बल + वान। ईमानदार: ईमान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_364",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4370,7 +4370,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_365",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4382,7 +4382,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_366",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4394,7 +4394,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। दयालु: दया + आलु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_367",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4406,7 +4406,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_368",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4418,7 +4418,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। प्रहार: प्र + हार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_369",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4430,7 +4430,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथासंभव: जितना संभव हो।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_370",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4442,7 +4442,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। कलाकार: कला + कार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_371",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4454,7 +4454,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। यथाशक्ति: शक्ति के अनुसार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_372",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4466,7 +4466,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान। अपमान: अप + मान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_373",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4478,7 +4478,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश। दशानन: दस आनन हैं जिसके।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_374",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4490,7 +4490,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_375",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4502,7 +4502,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। दशानन: दस आनन हैं जिसके।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_376",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4514,7 +4514,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। पंचवटी: पाँच वटों का समूह। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_377",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4526,7 +4526,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। ईमानदार: ईमान + दार। कलाकार: कला + कार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_378",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4538,7 +4538,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। माता-पिता: माता और पिता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_379",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4550,7 +4550,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“महापुरुष” का सही मिलान “महान पुरुष” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_380",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4562,7 +4562,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दुकानदार: दुकान + दार। कलाकार: कला + कार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_381",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4574,7 +4574,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। प्रतिदिन: हर दिन। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_382",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4586,7 +4586,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_383",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4598,7 +4598,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। गृहप्रवेश: गृह में प्रवेश। पंचवटी: पाँच वटों का समूह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_384",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4610,7 +4610,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_385",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4622,7 +4622,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। यथाशक्ति: शक्ति के अनुसार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_386",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4634,7 +4634,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_387",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4646,7 +4646,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। नीलकमल: नीला कमल। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_388",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4658,7 +4658,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। अपमान: अप + मान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_389",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4670,7 +4670,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। प्रतिदिन: हर दिन। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_390",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4682,7 +4682,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_391",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4694,7 +4694,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“अपमान” का सही मिलान “अप + मान” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_392",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4706,7 +4706,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। सुंदरता: सुंदर + ता। बलवान: बल + वान।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_393",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4718,7 +4718,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“राजपुत्र” का सही मिलान “राजा का पुत्र” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_394",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4730,7 +4730,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "आजीवन: जीवन भर। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_395",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4742,7 +4742,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_396",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4754,7 +4754,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। यथाशक्ति: शक्ति के अनुसार। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_397",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4766,7 +4766,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_398",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4778,7 +4778,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अवगुण: अव + गुण। प्रतिकूल: प्रति + कूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_399",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4790,7 +4790,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। प्रतिकूल: प्रति + कूल।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_400",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4802,7 +4802,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_401",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4814,7 +4814,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। पंचवटी: पाँच वटों का समूह।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_402",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4826,7 +4826,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल। लंबोदर: लंबा उदर है जिसका।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_403",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4838,7 +4838,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। माता-पिता: माता और पिता।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_404",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4850,7 +4850,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_405",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4862,7 +4862,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। यथासंभव: जितना संभव हो।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_406",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4874,7 +4874,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। धनवान: धन + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_407",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4886,7 +4886,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_408",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4898,7 +4898,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। प्रतिकूल: प्रति + कूल। दुर्गुण: दुर् + गुण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_409",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4910,7 +4910,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। प्रतिकूल: प्रति + कूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_410",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4922,7 +4922,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_411",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4934,7 +4934,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_412",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4946,7 +4946,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दुकानदार: दुकान + दार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_413",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4958,7 +4958,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। दशानन: दस आनन हैं जिसके। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_414",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4970,7 +4970,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। प्रतिदिन: हर दिन।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_415",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4982,7 +4982,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_416",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -4994,7 +4994,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। माता-पिता: माता और पिता।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_417",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5006,7 +5006,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_418",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5018,7 +5018,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_419",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5030,7 +5030,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "बलवान: बल + वान। दयालु: दया + आलु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_420",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5042,7 +5042,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_421",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5054,7 +5054,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। कलाकार: कला + कार।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_422",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5066,7 +5066,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। प्रतिदिन: हर दिन।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_423",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5078,7 +5078,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। महापुरुष: महान पुरुष। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_424",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5090,7 +5090,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_425",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5102,7 +5102,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान। बलवान: बल + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_426",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5114,7 +5114,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_427",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5126,7 +5126,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। धनवान: धन + वान। दुकानदार: दुकान + दार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_428",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5138,7 +5138,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिकूल: प्रति + कूल। सुगंध: सु + गंध। दुर्गुण: दुर् + गुण।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_429",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5150,7 +5150,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। सुगंध: सु + गंध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_430",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5162,7 +5162,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन। आजीवन: जीवन भर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_431",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5174,7 +5174,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन। नीलकमल: नीला कमल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_432",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5186,7 +5186,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। दशानन: दस आनन हैं जिसके।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_433",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5198,7 +5198,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_434",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5210,7 +5210,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल। महापुरुष: महान पुरुष।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_435",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5222,7 +5222,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "यथाशक्ति: शक्ति के अनुसार। यथासंभव: जितना संभव हो। रसोईघर: रसोई के लिए घर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_436",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5234,7 +5234,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_437",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5246,7 +5246,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। अवगुण: अव + गुण।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_438",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5258,7 +5258,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दयालु: दया + आलु।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_439",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5270,7 +5270,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनहीन: धन से हीन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_440",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5282,7 +5282,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। लंबोदर: लंबा उदर है जिसका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_441",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5294,7 +5294,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। आजीवन: जीवन भर। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_442",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5306,7 +5306,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। सुगंध: सु + गंध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_443",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5318,7 +5318,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“प्रहार” का सही मिलान “प्र + हार” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_444",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5330,7 +5330,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। मानवता: मानव + ता। गुणवान: गुण + वान।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_445",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5342,7 +5342,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अभिमान: अभि + मान।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_446",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5354,7 +5354,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। धनहीन: धन से हीन। प्रतिदिन: हर दिन।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_447",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5366,7 +5366,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। लंबोदर: लंबा उदर है जिसका।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_448",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5378,7 +5378,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_449",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5390,7 +5390,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। महापुरुष: महान पुरुष। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_450",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5402,7 +5402,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“आजीवन” का सही मिलान “जीवन भर” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_451",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5414,7 +5414,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। पंचवटी: पाँच वटों का समूह। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_452",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5426,7 +5426,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुगंध: सु + गंध।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_453",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5438,7 +5438,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। रसोईघर: रसोई के लिए घर।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_454",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5450,7 +5450,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अपमान: अप + मान। सुगंध: सु + गंध।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_455",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5462,7 +5462,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_456",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5474,7 +5474,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। सुख-दुःख: सुख और दुःख।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_457",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5486,7 +5486,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_458",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5498,7 +5498,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन। उपकार: उप + कार। प्रतिकूल: प्रति + कूल।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_459",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5510,7 +5510,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_460",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5522,7 +5522,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "हस्तलिखित: हाथ से लिखित।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_461",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5534,7 +5534,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। महापुरुष: महान पुरुष।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_462",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5546,7 +5546,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_463",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5558,7 +5558,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_464",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5570,7 +5570,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "लंबोदर: लंबा उदर है जिसका। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_465",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5582,7 +5582,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। पंचवटी: पाँच वटों का समूह।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_466",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5594,7 +5594,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पंचवटी: पाँच वटों का समूह। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_467",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5606,7 +5606,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रतिदिन: हर दिन। आजीवन: जीवन भर। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_468",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5618,7 +5618,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। प्रहार: प्र + हार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_469",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5630,7 +5630,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। यथाशक्ति: शक्ति के अनुसार। आजीवन: जीवन भर।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_470",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5642,7 +5642,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गुणवान: गुण + वान। बलवान: बल + वान।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_471",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5654,7 +5654,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। लंबोदर: लंबा उदर है जिसका। यथाशक्ति: शक्ति के अनुसार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_472",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5666,7 +5666,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_473",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5678,7 +5678,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। यथासंभव: जितना संभव हो। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_474",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5690,7 +5690,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "राजपुत्र: राजा का पुत्र। नीलकमल: नीला कमल। माता-पिता: माता और पिता।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_475",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5702,7 +5702,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। पराजय: परा + जय।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_476",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5714,7 +5714,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। दयालु: दया + आलु।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_477",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5726,7 +5726,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुख-दुःख: सुख और दुःख। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_478",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5738,7 +5738,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "सुंदरता: सुंदर + ता। ईमानदार: ईमान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_479",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5750,7 +5750,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "अनुशासन: अनु + शासन।",
     kind: "reverse",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_480",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5762,7 +5762,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मिठास: मीठा + आस। गुणवान: गुण + वान।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_481",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5774,7 +5774,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“देशभक्ति” का सही मिलान “देश के प्रति भक्ति” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_482",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5786,7 +5786,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "प्रहार: प्र + हार। प्रतिकूल: प्रति + कूल।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_483",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5798,7 +5798,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "ईमानदार: ईमान + दार।",
     kind: "direct",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_484",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5810,7 +5810,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। माता-पिता: माता और पिता। यथासंभव: जितना संभव हो।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_485",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5822,7 +5822,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। यथासंभव: जितना संभव हो।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_486",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5834,7 +5834,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। धनहीन: धन से हीन। सुख-दुःख: सुख और दुःख।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_487",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5846,7 +5846,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। आजीवन: जीवन भर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_488",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5858,7 +5858,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "दशानन: दस आनन हैं जिसके। माता-पिता: माता और पिता। हस्तलिखित: हाथ से लिखित।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_489",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5870,7 +5870,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "देशभक्ति: देश के प्रति भक्ति। लंबोदर: लंबा उदर है जिसका। पंचवटी: पाँच वटों का समूह।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_490",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5882,7 +5882,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "महापुरुष: महान पुरुष। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_491",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5894,7 +5894,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "नीलकमल: नीला कमल। हस्तलिखित: हाथ से लिखित।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_492",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5906,7 +5906,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "उपकार: उप + कार। सुगंध: सु + गंध।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_493",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5918,7 +5918,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "धनवान: धन + वान। दुकानदार: दुकान + दार। कलाकार: कला + कार।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_494",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5930,7 +5930,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "पराजय: परा + जय। प्रतिकूल: प्रति + कूल। सुगंध: सु + गंध।",
     kind: "three_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_495",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5942,7 +5942,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "“अभिमान” का सही मिलान “अभि + मान” है; शेष दिए गए युग्म सही हैं।",
     kind: "incorrect_match",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_496",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5954,7 +5954,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गंगाजल: गंगा का जल। हस्तलिखित: हाथ से लिखित।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_497",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5966,7 +5966,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "माता-पिता: माता और पिता। रसोईघर: रसोई के लिए घर।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_498",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5978,7 +5978,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "मानवता: मानव + ता। ईमानदार: ईमान + दार।",
     kind: "statements",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_499",
     chapterNumber: 31,
     section: "व्याकरण",
@@ -5990,7 +5990,7 @@ const List<HindiMcq> chapter31Questions = [
     explanation: "गृहप्रवेश: गृह में प्रवेश। सुख-दुःख: सुख और दुःख।",
     kind: "paired",
   ),
-  HindiMcq(
+  HindiGrammarMcq(
     id: "HIN31_500",
     chapterNumber: 31,
     section: "व्याकरण",
