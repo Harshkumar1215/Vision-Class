@@ -21,16 +21,19 @@ class SettingsScreen extends StatefulWidget {
 class _SettingsScreenState extends State<SettingsScreen> {
   final _service = LocalLearningStore();
   Map<String, dynamic>? _values;
-  bool _saving = false;
+  static Future<void> _pendingSave = Future.value();
+  bool _updatingData = false;
   bool _loadFailed = false;
-  int? _registeredClass;
-  int _storageBytes = 0;
+  int? _selectedClass;
+  int? _storageBytes;
+  bool _storageFailed = false;
   bool _privacyOptionsRequired = false;
 
   @override
   void initState() {
     super.initState();
     _load();
+    unawaited(_loadStorage());
     unawaited(_loadPrivacyOptionsRequirement());
   }
 
@@ -56,44 +59,47 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _load() async {
     try {
-      await _readSettings();
+      final values = await _service.loadSettings();
+      if (!mounted) return;
+      VisionThemeController.instance.applyPreferences(values);
+      setState(() {
+        _values = values;
+        _loadFailed = false;
+      });
     } catch (_) {
       if (mounted) setState(() => _loadFailed = true);
     }
   }
 
-  Future<void> _readSettings() async {
-    final values = await _service.loadSettings();
-    VisionThemeController.instance.setTheme(
-      values['theme'] as String? ?? 'system',
-    );
-    final profile = await _service.loadCachedAccountProfile();
-    final registeredClass = profile?['selectedClass'] as int?;
-    final bytes = registeredClass == null
-        ? 0
-        : await _service.storageBytes(registeredClass);
-    if (mounted) {
-      setState(() {
-        _values = values;
-        _loadFailed = false;
-        _registeredClass = registeredClass;
-        _storageBytes = bytes;
-      });
+  Future<void> _loadStorage() async {
+    setState(() => _storageFailed = false);
+    try {
+      final grade = await _service.loadSelectedClass();
+      if (!mounted) return;
+      setState(() => _selectedClass = grade);
+      final bytes = await _service.storageBytes(grade);
+      if (mounted) setState(() => _storageBytes = bytes);
+    } catch (_) {
+      if (mounted) setState(() => _storageFailed = true);
     }
   }
 
-  Future<void> _save() async {
-    setState(() => _saving = true);
+  void _save() {
     final preferences = Map<String, dynamic>.of(_values!);
-    try {
-      await _service.saveSettings(preferences);
-      VisionThemeController.instance.applyPreferences(preferences);
-      _message('Settings saved.');
-    } catch (_) {
-      _message('Settings could not be saved. Try again.');
-    } finally {
-      if (mounted) setState(() => _saving = false);
-    }
+    _pendingSave = _pendingSave.then((_) async {
+      try {
+        await _service.saveSettings(preferences);
+      } catch (_) {
+        if (!mounted) return;
+        showVisionMessage(
+          context,
+          SnackBar(
+            content: const Text('Settings could not be saved.'),
+            action: SnackBarAction(label: 'Retry', onPressed: _save),
+          ),
+        );
+      }
+    });
   }
 
   void _message(String message) {
@@ -102,15 +108,15 @@ class _SettingsScreenState extends State<SettingsScreen> {
     }
   }
 
-  void _set(String key, Object value) => setState(() => _values![key] = value);
-
-  void _setTheme(String value) {
-    _set('theme', value);
+  void _set(String key, Object value) {
+    setState(() => _values![key] = value);
+    VisionThemeController.instance.applyPreferences(_values!);
+    _save();
   }
 
   Future<void> _clearLocalRecord(String record, String label) async {
-    final classNumber = _registeredClass;
-    if (classNumber == null) return;
+    final classNumber = _selectedClass;
+    if (classNumber == null || _updatingData) return;
     final confirmed = await showVisionDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
@@ -135,8 +141,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _resetLocalData() async {
-    final classNumber = _registeredClass;
-    if (classNumber == null) return;
+    final classNumber = _selectedClass;
+    if (classNumber == null || _updatingData) return;
     final confirmed = await showVisionDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
@@ -161,24 +167,24 @@ class _SettingsScreenState extends State<SettingsScreen> {
   }
 
   Future<void> _changeLocalData(Future<void> Function() change) async {
-    final grade = _registeredClass;
-    if (!mounted || _saving || grade == null) return;
-    setState(() => _saving = true);
+    if (!mounted || _updatingData) return;
+    setState(() => _updatingData = true);
     try {
       await change();
-      final bytes = await _service.storageBytes(grade);
-      if (mounted) setState(() => _storageBytes = bytes);
+      if (mounted) await _loadStorage();
       _message('Local learning data updated.');
     } catch (_) {
       _message('Could not update local learning data. Try again.');
     } finally {
-      if (mounted) setState(() => _saving = false);
+      if (mounted) setState(() => _updatingData = false);
     }
   }
 
   @override
   Widget build(BuildContext context) {
     final values = _values;
+    final canEditData = _selectedClass != null && !_updatingData;
+    final storageBytes = _storageBytes;
     return Scaffold(
       appBar: AppBar(title: const Text('Application Settings')),
       body: _loadFailed
@@ -233,7 +239,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                             child: Text('System Default'),
                           ),
                         ],
-                        onChanged: (value) => _setTheme(value ?? 'system'),
+                        onChanged: (value) => _set('theme', value ?? 'system'),
                       ),
                     ],
                   ),
@@ -262,7 +268,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       SwitchListTile(
                         title: const Text('Haptic Vibration'),
                         subtitle: const Text(
-                          'Vibrate device on button presses',
+                          'Vibrate when selecting answers and using hints',
                         ),
                         secondary: const Icon(Icons.vibration_outlined),
                         value: values['vibration'] as bool? ?? true,
@@ -295,35 +301,40 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         leading: const Icon(Icons.phone_android_outlined),
                         title: const Text('Device Storage Used'),
                         subtitle: Text(
-                          '${(_storageBytes / 1024).toStringAsFixed(1)} KB · Not synced to Firebase',
+                          _storageFailed
+                              ? 'Could not read storage. Tap to retry.'
+                              : storageBytes == null
+                              ? 'Calculating…'
+                              : '${(storageBytes / 1024).toStringAsFixed(1)} KB · Stored on this device',
                         ),
+                        onTap: _storageFailed ? _loadStorage : null,
                       ),
                       const Divider(),
                       ListTile(
                         leading: const Icon(Icons.history_outlined),
                         title: const Text('Clear Practice History'),
-                        onTap: () => _clearLocalRecord(
+                        onTap: canEditData ? () => _clearLocalRecord(
                           'practice_history',
                           'practice history',
-                        ),
+                        ) : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.bookmark_remove_outlined),
                         title: const Text('Clear Bookmarks'),
-                        onTap: () =>
-                            _clearLocalRecord('bookmarks', 'bookmarks'),
+                        onTap: canEditData ? () =>
+                            _clearLocalRecord('bookmarks', 'bookmarks') : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.restart_alt_rounded),
                         title: const Text('Reset Practice Progress'),
-                        onTap: () =>
-                            _clearLocalRecord('progress', 'practice progress'),
+                        onTap: canEditData ? () =>
+                            _clearLocalRecord('progress', 'practice progress') : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.delete_sweep_outlined),
                         title: const Text('Clear Mistake Records'),
-                        onTap: () =>
-                            _clearLocalRecord('mistakes', 'mistake records'),
+                        onTap: canEditData ? () =>
+                            _clearLocalRecord('mistakes', 'mistake records') : null,
                       ),
                       const Divider(),
                       ListTile(
@@ -335,19 +346,11 @@ class _SettingsScreenState extends State<SettingsScreen> {
                         subtitle: const Text(
                           'Data may also be lost if the app is uninstalled or phone data is cleared.',
                         ),
-                        onTap: _resetLocalData,
+                        onTap: canEditData ? _resetLocalData : null,
                       ),
                     ],
                   ),
                 ),
-                const SizedBox(height: VisionSpacing.section),
-                ElevatedButton(
-                  onPressed: _saving ? null : _save,
-                  child: Text(
-                    _saving ? 'Saving...' : 'Save Settings Preferences',
-                  ),
-                ),
-                const SizedBox(height: VisionSpacing.item),
                 const SizedBox(height: VisionSpacing.section),
                 InlineBannerAd(
                   key: const ValueKey('application-settings-banner-bottom'),
