@@ -3205,3 +3205,802 @@ C) Examine
 D) Follow
 Answer: D) Follow
 Explanation: Observe means to obey or follow rules, laws or customs.
+Q401. Choose the synonym of "Account" in the sentence: "The witness gave an account of the incident."
+A) Bank deposit
+B) Calculation
+C) Description
+D) Payment
+Answer: C) Description
+Explanation: Account refers to a description or report of an event.
+
+Q402. Choose the synonym of "Adopt" in the sentence: "The school adopted a new teaching method."
+A) Implemented
+B) Abandoned
+C) Rejected
+D) Questioned
+Answer: A) Implemented
+Explanation: Adopt means to accept and begin using a particular method.
+
+Q403. Choose the synonym of "Appeal" in the sentence: "The villagers appealed for assistance."
+A) Refused
+B) Complained
+C) Ordered
+D) Requested
+Answer: D) Requested
+Explanation: Appealed means earnestly requested something.
+
+Q404. Choose the synonym of "Attend" in the sentence: "The nurse attended to the patient."
+A) Ignored
+B) Cared for
+C) Visited casually
+D) Avoided
+Answer: B) Cared for
+Explanation: Attend to means to provide care or assistance.
+
+Q405. Choose the synonym of "Apply" in the sentence: "This rule applies to everyone."
+A) Concerns
+B) Requests
+C) Submits
+D) Spreads
+Answer: A) Concerns
+Explanation: Applies means that the rule is relevant to everyone.
+
+Q406. Choose the synonym of "Appreciate" in the sentence: "I appreciate your kindness."
+A) Ignore
+B) Criticise
+C) Value
+D) Reject
+Answer: C) Value
+Explanation: Appreciate means to recognise the worth or importance of something.
+
+Q407. Choose the synonym of "Arrest" in the sentence: "The medicine helped arrest the spread of the infection."
+A) Accelerate
+B) Encourage
+C) Increase
+D) Stop
+Answer: D) Stop
+Explanation: Arrest means to stop or prevent further progress in this context.
+
+Q408. Choose the synonym of "Balance" in the sentence: "The balance of the money will be paid tomorrow."
+A) Equality
+B) Remainder
+C) Weight
+D) Stability
+Answer: B) Remainder
+Explanation: Balance refers to the amount that remains unpaid.
+
+Q409. Choose the synonym of "Bound" in the sentence: "The train is bound for Patna."
+A) Restricted
+B) Tied
+C) Heading
+D) Returning
+Answer: C) Heading
+Explanation: Bound for means travelling towards a particular destination.
+
+Q410. Choose the synonym of "Capital" in the sentence: "The businessman invested his capital."
+A) Funds
+B) City
+C) Building
+D) Reputation
+Answer: A) Funds
+Explanation: Capital refers to money or financial resources used for investment.
+
+Q411. Choose the synonym of "Character" in the sentence: "Everyone admired his noble character."
+A) Letter
+B) Symbol
+C) Appearance
+D) Personality
+Answer: D) Personality
+Explanation: Character refers to a person's moral qualities and personality.
+
+Q412. Choose the synonym of "Check" in the sentence: "The government introduced measures to check inflation."
+A) Encourage
+B) Control
+C) Increase
+D) Ignore
+Answer: B) Control
+Explanation: Check means to control or limit the growth of something.
+
+Q413. Choose the synonym of "Conduct" in the sentence: "The teacher will conduct the examination."
+A) Attend
+B) Cancel
+C) Administer
+D) Avoid
+Answer: C) Administer
+Explanation: Conduct means to organise and carry out an activity.
+
+Q414. Choose the synonym of "Concern" in the sentence: "The child's health is a matter of concern."
+A) Worry
+B) Celebration
+C) Pleasure
+D) Satisfaction
+Answer: A) Worry
+Explanation: Concern refers to a feeling of anxiety or worry.
+
+Q415. Choose the synonym of "Current" in the sentence: "We discussed the current situation."
+A) Ancient
+B) Future
+C) Electrical
+D) Present
+Answer: D) Present
+Explanation: Current describes something existing or happening now.
+
+Q416. Choose the synonym of "Deliver" in the sentence: "The chief guest delivered a speech."
+A) Received
+B) Presented
+C) Purchased
+D) Collected
+Answer: B) Presented
+Explanation: Deliver means to present or give a speech.
+
+Q417. Choose the synonym of "Deposit" in the sentence: "He deposited money in the bank."
+A) Placed
+B) Borrowed
+C) Withdrawn
+D) Spent
+Answer: A) Placed
+Explanation: Deposited means placed money into a bank account.
+
+Q418. Choose the synonym of "Desert" in the sentence: "A true friend will never desert you."
+A) Support
+B) Encourage
+C) Abandon
+D) Accompany
+Answer: C) Abandon
+Explanation: Desert means to leave someone without support.
+
+Q419. Choose the synonym of "Digest" in the sentence: "The information was difficult to digest."
+A) Swallow
+B) Consume
+C) Prepare
+D) Understand
+Answer: D) Understand
+Explanation: Digest means to mentally absorb and understand information.
+
+Q420. Choose the synonym of "Discharge" in the sentence: "The hospital discharged the patient."
+A) Admitted
+B) Released
+C) Examined
+D) Injured
+Answer: B) Released
+Explanation: Discharged means officially allowed to leave the hospital.
+
+Q421. Choose the synonym of "Domestic" in the sentence: "The company focuses on domestic markets."
+A) Household
+B) International
+C) National
+D) Foreign
+Answer: C) National
+Explanation: Domestic refers to markets within one's own country.
+
+Q422. Choose the synonym of "Exercise" in the sentence: "Citizens should exercise their right to vote."
+A) Use
+B) Practise physically
+C) Abandon
+D) Forget
+Answer: A) Use
+Explanation: Exercise means to make use of a right or power.
+
+Q423. Choose the synonym of "Frame" in the sentence: "The committee framed new rules."
+A) Destroyed
+B) Rejected
+C) Displayed
+D) Formulated
+Answer: D) Formulated
+Explanation: Framed means created or formulated a set of rules.
+
+Q424. Choose the synonym of "Grant" in the sentence: "The principal granted him permission."
+A) Refused
+B) Gave
+C) Cancelled
+D) Requested
+Answer: B) Gave
+Explanation: Granted means formally gave or allowed something.
+
+Q425. Choose the synonym of "Hold" in the sentence: "The college will hold a cultural programme."
+A) Organise
+B) Carry
+C) Grasp
+D) Retain
+Answer: A) Organise
+Explanation: Hold means to organise or conduct an event.
+
+Q426. Choose the synonym of "Interest" in the sentence: "She showed great interest in science."
+A) Profit
+B) Income
+C) Enthusiasm
+D) Payment
+Answer: C) Enthusiasm
+Explanation: Interest refers to curiosity or enthusiasm towards a subject.
+
+Q427. Choose the synonym of "Matter" in the sentence: "We discussed an important matter."
+A) Material
+B) Substance
+C) Object
+D) Subject
+Answer: D) Subject
+Explanation: Matter refers to a subject or topic under discussion.
+
+Q428. Choose the synonym of "Reserve" in the sentence: "Please reserve a seat for me."
+A) Cancel
+B) Book
+C) Remove
+D) Occupy
+Answer: B) Book
+Explanation: Reserve means to arrange for something to be kept for future use.
+
+Q429. Choose the synonym of "Strike" in the sentence: "A brilliant idea struck him."
+A) Injured him
+B) Attacked him
+C) Occurred to him
+D) Frightened him
+Answer: C) Occurred to him
+Explanation: Struck means suddenly came into his mind.
+
+Q430. Choose the synonym of "Yield" in the sentence: "The fertile land yields abundant crops."
+A) Produces
+B) Surrenders
+C) Destroys
+D) Consumes
+Answer: A) Produces
+Explanation: Yield means to produce or provide something.
+
+Q431. Choose the synonym of "Civilisation".
+A) Wilderness
+B) Destruction
+C) Disorder
+D) Developed society
+Answer: D) Developed society
+Explanation: Civilisation refers to an organised and culturally developed human society.
+
+Q432. Choose the synonym of "Heritage".
+A) Innovation
+B) Legacy
+C) Accident
+D) Invention
+Answer: B) Legacy
+Explanation: Heritage and legacy refer to traditions, values or possessions inherited from the past.
+
+Q433. Choose the synonym of "Prosperity".
+A) Affluence
+B) Poverty
+C) Misfortune
+D) Suffering
+Answer: A) Affluence
+Explanation: Prosperity and affluence both refer to wealth and material success.
+
+Q434. Choose the synonym of "Adversity".
+A) Comfort
+B) Happiness
+C) Hardship
+D) Success
+Answer: C) Hardship
+Explanation: Adversity and hardship both refer to difficult or unfortunate circumstances.
+
+Q435. Choose the synonym of "Allegiance".
+A) Betrayal
+B) Rebellion
+C) Opposition
+D) Loyalty
+Answer: D) Loyalty
+Explanation: Allegiance means loyalty or commitment to a person, country or cause.
+
+Q436. Choose the synonym of "Amity".
+A) Enmity
+B) Friendship
+C) Hatred
+D) Conflict
+Answer: B) Friendship
+Explanation: Amity refers to friendly and peaceful relations.
+
+Q437. Choose the synonym of "Apprehension".
+A) Satisfaction
+B) Confidence
+C) Anxiety
+D) Delight
+Answer: C) Anxiety
+Explanation: Apprehension refers to anxiety or fear about a possible future event.
+
+Q438. Choose the synonym of "Benevolence".
+A) Kindness
+B) Cruelty
+C) Selfishness
+D) Hostility
+Answer: A) Kindness
+Explanation: Benevolence refers to kindness and a desire to help others.
+
+Q439. Choose the synonym of "Captivity".
+A) Independence
+B) Freedom
+C) Liberty
+D) Imprisonment
+Answer: D) Imprisonment
+Explanation: Captivity and imprisonment both refer to a state of being confined.
+
+Q440. Choose the synonym of "Contempt".
+A) Respect
+B) Scorn
+C) Admiration
+D) Affection
+Answer: B) Scorn
+Explanation: Contempt and scorn both express a strong lack of respect.
+
+Q441. Choose the synonym of "Courtesy".
+A) Politeness
+B) Rudeness
+C) Arrogance
+D) Harshness
+Answer: A) Politeness
+Explanation: Courtesy means polite and respectful behaviour.
+
+Q442. Choose the synonym of "Deception".
+A) Honesty
+B) Truthfulness
+C) Trickery
+D) Sincerity
+Answer: C) Trickery
+Explanation: Deception and trickery both involve misleading someone.
+
+Q443. Choose the synonym of "Despair".
+A) Confidence
+B) Optimism
+C) Hope
+D) Hopelessness
+Answer: D) Hopelessness
+Explanation: Despair refers to a complete or serious loss of hope.
+
+Q444. Choose the synonym of "Disgrace".
+A) Honour
+B) Shame
+C) Pride
+D) Glory
+Answer: B) Shame
+Explanation: Disgrace and shame both refer to a loss of respect or honour.
+
+Q445. Choose the synonym of "Distress".
+A) Happiness
+B) Comfort
+C) Suffering
+D) Pleasure
+Answer: C) Suffering
+Explanation: Distress refers to serious physical or emotional suffering.
+
+Q446. Choose the synonym of "Emancipation".
+A) Liberation
+B) Captivity
+C) Oppression
+D) Imprisonment
+Answer: A) Liberation
+Explanation: Emancipation and liberation both refer to being freed from restrictions or oppression.
+
+Q447. Choose the synonym of "Endurance".
+A) Weakness
+B) Impatience
+C) Exhaustion
+D) Stamina
+Answer: D) Stamina
+Explanation: Endurance and stamina both refer to the ability to continue despite difficulty or fatigue.
+
+Q448. Choose the synonym of "Esteem" when used as a noun.
+A) Hatred
+B) Respect
+C) Dislike
+D) Neglect
+Answer: B) Respect
+Explanation: Esteem refers to respect and admiration for someone.
+
+Q449. Choose the synonym of "Exile".
+A) Banishment
+B) Freedom
+C) Invitation
+D) Settlement
+Answer: A) Banishment
+Explanation: Exile and banishment both refer to being forced to live away from one's homeland.
+
+Q450. Choose the synonym of "Felicity".
+A) Grief
+B) Misery
+C) Happiness
+D) Anxiety
+Answer: C) Happiness
+Explanation: Felicity means intense happiness or a state of great pleasure.
+
+Q451. Choose the synonym of "Fidelity".
+A) Dishonesty
+B) Betrayal
+C) Disloyalty
+D) Faithfulness
+Answer: D) Faithfulness
+Explanation: Fidelity and faithfulness both refer to loyalty and commitment.
+
+Q452. Choose the synonym of "Fraternity".
+A) Rivalry
+B) Brotherhood
+C) Hostility
+D) Isolation
+Answer: B) Brotherhood
+Explanation: Fraternity refers to brotherhood and a feeling of mutual fellowship.
+
+Q453. Choose the synonym of "Gallantry".
+A) Cowardice
+B) Weakness
+C) Heroism
+D) Fear
+Answer: C) Heroism
+Explanation: Gallantry and heroism both refer to courageous and noble behaviour.
+
+Q454. Choose the synonym of "Glory".
+A) Honour
+B) Disgrace
+C) Shame
+D) Failure
+Answer: A) Honour
+Explanation: Glory refers to great honour, praise or admiration.
+
+Q455. Choose the synonym of "Gratitude".
+A) Anger
+B) Disappointment
+C) Indifference
+D) Thankfulness
+Answer: D) Thankfulness
+Explanation: Gratitude means appreciation for kindness or assistance received.
+
+Q456. Choose the synonym of "Humility".
+A) Pride
+B) Modesty
+C) Arrogance
+D) Vanity
+Answer: B) Modesty
+Explanation: Humility and modesty both refer to a lack of excessive pride.
+
+Q457. Choose the synonym of "Indignation".
+A) Resentment
+B) Satisfaction
+C) Pleasure
+D) Approval
+Answer: A) Resentment
+Explanation: Indignation refers to anger or resentment caused by perceived injustice.
+
+Q458. Choose the synonym of "Intellect".
+A) Emotion
+B) Weakness
+C) Intelligence
+D) Ignorance
+Answer: C) Intelligence
+Explanation: Intellect refers to the ability to think, reason and understand.
+
+Q459. Choose the synonym of "Magnanimity".
+A) Greed
+B) Cruelty
+C) Selfishness
+D) Generosity
+Answer: D) Generosity
+Explanation: Magnanimity refers to generosity, especially towards someone less powerful or an opponent.
+
+Q460. Choose the synonym of "Melancholy".
+A) Excitement
+B) Sadness
+C) Cheerfulness
+D) Pleasure
+Answer: B) Sadness
+Explanation: Melancholy refers to a deep or prolonged feeling of sadness.
+
+Q461. Choose the synonym of "Mercy".
+A) Cruelty
+B) Punishment
+C) Clemency
+D) Revenge
+Answer: C) Clemency
+Explanation: Mercy and clemency both refer to kindness or leniency towards someone who could be punished.
+
+Q462. Choose the synonym of "Misery".
+A) Wretchedness
+B) Comfort
+C) Delight
+D) Prosperity
+Answer: A) Wretchedness
+Explanation: Misery and wretchedness both describe extreme unhappiness or suffering.
+
+Q463. Choose the synonym of "Obligation".
+A) Freedom
+B) Recreation
+C) Choice
+D) Duty
+Answer: D) Duty
+Explanation: Obligation and duty both refer to something a person is required to do.
+
+Q464. Choose the synonym of "Oppression".
+A) Liberation
+B) Tyranny
+C) Equality
+D) Justice
+Answer: B) Tyranny
+Explanation: Oppression and tyranny both involve cruel or unjust exercise of power.
+
+Q465. Choose the synonym of "Perseverance".
+A) Persistence
+B) Laziness
+C) Negligence
+D) Indifference
+Answer: A) Persistence
+Explanation: Perseverance and persistence both refer to continuing despite difficulties.
+
+Q466. Choose the synonym of "Piety".
+A) Cruelty
+B) Dishonesty
+C) Religious devotion
+D) Disobedience
+Answer: C) Religious devotion
+Explanation: Piety refers to sincere religious devotion and reverence.
+
+Q467. Choose the synonym of "Poverty".
+A) Wealth
+B) Luxury
+C) Prosperity
+D) Destitution
+Answer: D) Destitution
+Explanation: Destitution refers to extreme poverty and a lack of basic necessities.
+
+Q468. Choose the synonym of "Prejudice".
+A) Fairness
+B) Bias
+C) Equality
+D) Justice
+Answer: B) Bias
+Explanation: Prejudice and bias both refer to unfair or preconceived opinions.
+
+Q469. Choose the synonym of "Privilege".
+A) Punishment
+B) Restriction
+C) Special right
+D) Burden
+Answer: C) Special right
+Explanation: A privilege is a special right or advantage available to a person or group.
+
+Q470. Choose the synonym of "Prudence".
+A) Caution
+B) Recklessness
+C) Carelessness
+D) Foolishness
+Answer: A) Caution
+Explanation: Prudence refers to careful judgement and avoidance of unnecessary risks.
+
+Q471. Choose the synonym of "Reconciliation".
+A) Conflict
+B) Disagreement
+C) Separation
+D) Restoration of harmony
+Answer: D) Restoration of harmony
+Explanation: Reconciliation means restoring friendly relations after a disagreement.
+
+Q472. Choose the synonym of "Reverence".
+A) Contempt
+B) Deep respect
+C) Hatred
+D) Disapproval
+Answer: B) Deep respect
+Explanation: Reverence refers to profound respect and admiration.
+
+Q473. Choose the synonym of "Sacrifice".
+A) Renunciation
+B) Acquisition
+C) Profit
+D) Reward
+Answer: A) Renunciation
+Explanation: Sacrifice and renunciation both involve giving up something valued.
+
+Q474. Choose the synonym of "Serenity".
+A) Confusion
+B) Violence
+C) Tranquillity
+D) Anxiety
+Answer: C) Tranquillity
+Explanation: Serenity and tranquillity both refer to a state of calmness and peace.
+
+Q475. Choose the synonym of "Sovereignty".
+A) Dependence
+B) Slavery
+C) Submission
+D) Supreme authority
+Answer: D) Supreme authority
+Explanation: Sovereignty refers to supreme power or independent governing authority.
+
+Q476. Choose the synonym of "Splendour".
+A) Dullness
+B) Magnificence
+C) Simplicity
+D) Poverty
+Answer: B) Magnificence
+Explanation: Splendour and magnificence both refer to impressive beauty or grandeur.
+
+Q477. Choose the synonym of "Subjugation".
+A) Freedom
+B) Liberation
+C) Domination
+D) Independence
+Answer: C) Domination
+Explanation: Subjugation means bringing people under control or domination.
+
+Q478. Choose the synonym of "Superstition".
+A) Irrational belief
+B) Scientific fact
+C) Logical reasoning
+D) Proven knowledge
+Answer: A) Irrational belief
+Explanation: Superstition refers to a belief not supported by rational evidence.
+
+Q479. Choose the synonym of "Tolerance".
+A) Hatred
+B) Discrimination
+C) Hostility
+D) Acceptance
+Answer: D) Acceptance
+Explanation: Tolerance involves accepting differences in opinions, beliefs or behaviour.
+
+Q480. Choose the synonym of "Tranquil".
+A) Disturbed
+B) Peaceful
+C) Noisy
+D) Violent
+Answer: B) Peaceful
+Explanation: Tranquil and peaceful both describe a state free from disturbance.
+
+Q481. Choose the synonym of "Tribulation".
+A) Affliction
+B) Celebration
+C) Prosperity
+D) Enjoyment
+Answer: A) Affliction
+Explanation: Tribulation and affliction both refer to suffering or serious trouble.
+
+Q482. Choose the synonym of "Virtue".
+A) Wickedness
+B) Corruption
+C) Goodness
+D) Dishonesty
+Answer: C) Goodness
+Explanation: Virtue refers to moral goodness and admirable qualities.
+
+Q483. Choose the synonym of "Vulnerability".
+A) Strength
+B) Security
+C) Protection
+D) Susceptibility
+Answer: D) Susceptibility
+Explanation: Vulnerability and susceptibility both describe the condition of being easily affected or harmed.
+
+Q484. Choose the synonym of "Zeal".
+A) Laziness
+B) Fervour
+C) Indifference
+D) Boredom
+Answer: B) Fervour
+Explanation: Zeal and fervour both refer to intense enthusiasm or passion.
+
+Q485. Choose the synonym of "Abhor".
+A) Admire
+B) Appreciate
+C) Detest
+D) Respect
+Answer: C) Detest
+Explanation: Abhor and detest both mean to hate something intensely.
+
+Q486. Choose the synonym of "Alleviate".
+A) Relieve
+B) Increase
+C) Intensify
+D) Aggravate
+Answer: A) Relieve
+Explanation: Alleviate and relieve both mean to reduce pain, suffering or difficulty.
+
+Q487. Choose the synonym of "Ameliorate".
+A) Worsen
+B) Destroy
+C) Damage
+D) Improve
+Answer: D) Improve
+Explanation: Ameliorate means to make a difficult or unpleasant situation better.
+
+Q488. Choose the synonym of "Bestow".
+A) Withdraw
+B) Confer
+C) Refuse
+D) Reject
+Answer: B) Confer
+Explanation: Bestow and confer both mean to formally give an honour, right or benefit.
+
+Q489. Choose the synonym of "Cherish".
+A) Treasure
+B) Neglect
+C) Abandon
+D) Despise
+Answer: A) Treasure
+Explanation: Cherish and treasure both mean to value or care deeply about something.
+
+Q490. Choose the synonym of "Deplore".
+A) Celebrate
+B) Approve
+C) Lament
+D) Admire
+Answer: C) Lament
+Explanation: Deplore and lament both involve expressing sorrow or regret about something.
+
+Q491. Choose the synonym of "Emanate".
+A) Disappear
+B) Conceal
+C) Absorb
+D) Originate
+Answer: D) Originate
+Explanation: Emanate means to come or originate from a particular source.
+
+Q492. Choose the synonym of "Enlighten".
+A) Confuse
+B) Inform
+C) Mislead
+D) Deceive
+Answer: B) Inform
+Explanation: Enlighten means to provide knowledge or improve someone's understanding.
+
+Q493. Choose the synonym of "Exalt".
+A) Insult
+B) Humiliate
+C) Glorify
+D) Condemn
+Answer: C) Glorify
+Explanation: Exalt and glorify both mean to praise or honour someone highly.
+
+Q494. Choose the synonym of "Flourish".
+A) Thrive
+B) Decline
+C) Deteriorate
+D) Fail
+Answer: A) Thrive
+Explanation: Flourish and thrive both mean to grow, develop or succeed.
+
+Q495. Choose the synonym of "Imbibe".
+A) Reject
+B) Release
+C) Discard
+D) Absorb
+Answer: D) Absorb
+Explanation: Imbibe can mean to absorb knowledge, ideas or values.
+
+Q496. Choose the synonym of "Inculcate".
+A) Erase
+B) Instil
+C) Remove
+D) Discourage
+Answer: B) Instil
+Explanation: Inculcate and instil both mean to establish ideas or values gradually in someone's mind.
+
+Q497. Choose the synonym of "Rejuvenate".
+A) Revitalise
+B) Exhaust
+C) Weaken
+D) Deteriorate
+Answer: A) Revitalise
+Explanation: Rejuvenate and revitalise both mean to restore energy, strength or freshness.
+
+Q498. Choose the synonym of "Renounce".
+A) Accept
+B) Acquire
+C) Relinquish
+D) Retain
+Answer: C) Relinquish
+Explanation: Renounce and relinquish both mean to give up something voluntarily.
+
+Q499. Choose the synonym of "Uplift".
+A) Depress
+B) Weaken
+C) Discourage
+D) Elevate
+Answer: D) Elevate
+Explanation: Uplift and elevate both mean to raise or improve someone's condition or spirits.
+
+Q500. Choose the synonym of "Venerate".
+A) Despise
+B) Revere
+C) Criticise
+D) Condemn
+Answer: B) Revere
+Explanation: Venerate and revere both mean to regard someone or something with profound respect.
