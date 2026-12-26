@@ -4814,3 +4814,803 @@ Explanation: A bare infinitive is the base form of a verb without the marker "to
 
 
 
+Q101. You need not ___ about the examination.
+A) Worry
+B) To worry
+C) Worried
+D) Worries
+Answer: A) Worry
+Explanation: When "need" functions as a modal auxiliary, it takes a bare infinitive.
+
+Q102. She dare not ___ against her parents.
+A) To speak
+B) Spoke
+C) Speaking
+D) Speak
+Answer: D) Speak
+Explanation: The modal expression "dare not" is followed by a bare infinitive.
+
+Q103. Why not ___ the teacher for help?
+A) To ask
+B) Ask
+C) Asked
+D) Asking
+Answer: B) Ask
+Explanation: The expression "why not" is followed by a bare infinitive when making a suggestion.
+
+Q104. The joke made everyone ___.
+A) To laugh
+B) Laughed
+C) Laugh
+D) Laughs
+Answer: C) Laugh
+Explanation: The active causative construction "make + object" takes a bare infinitive.
+
+Q105. Let us ___ the work together.
+A) Completing
+B) Completed
+C) To complete
+D) Complete
+Answer: D) Complete
+Explanation: "Let us" is followed by a bare infinitive.
+
+Q106. You had better ___ your mistake.
+A) Admit
+B) To admit
+C) Admitted
+D) Admitting
+Answer: A) Admit
+Explanation: "Had better" is followed by the base form of the verb.
+
+Q107. I would rather ___ than complain.
+A) To work
+B) Working
+C) Work
+D) Worked
+Answer: C) Work
+Explanation: "Would rather" takes a bare infinitive when expressing preference.
+
+Q108. She heard the telephone ___ twice.
+A) To ring
+B) Ring
+C) Rang
+D) Rings
+Answer: B) Ring
+Explanation: "Hear + object + bare infinitive" describes a complete perceived action.
+
+Q109. The coach made the players ___ harder.
+A) Practise
+B) To practise
+C) Practised
+D) Practises
+Answer: A) Practise
+Explanation: The verb "make" in an active causative construction takes a bare infinitive.
+
+Q110. You must not ___ the rules.
+A) Breaking
+B) To break
+C) Broke
+D) Break
+Answer: D) Break
+Explanation: The modal auxiliary "must" takes a bare infinitive even in negative sentences.
+
+Q111. Did she ___ the competition?
+A) Won
+B) Win
+C) Winning
+D) To win
+Answer: B) Win
+Explanation: The auxiliary "did" requires the base form of the main verb.
+
+Q112. He does not ___ coffee.
+A) Likes
+B) Liked
+C) Like
+D) To like
+Answer: C) Like
+Explanation: The auxiliary "does" is followed by the bare infinitive.
+
+Q113. The teacher let the student ___ the classroom.
+A) To leave
+B) Leaving
+C) Left
+D) Leave
+Answer: D) Leave
+Explanation: "Let + object" requires a bare infinitive.
+
+Q114. We watched the sun ___ below the horizon.
+A) Set
+B) To set
+C) Sets
+D) Had set
+Answer: A) Set
+Explanation: "Watch + object + bare infinitive" can describe a complete observed action.
+
+Q115. The news made her ___ happy.
+A) To feel
+B) Feel
+C) Felt
+D) Feels
+Answer: B) Feel
+Explanation: The active causative verb "made" is followed by an object and a bare infinitive.
+
+Q116. You had better not ___ late.
+A) Arriving
+B) To arrive
+C) Arrive
+D) Arrived
+Answer: C) Arrive
+Explanation: The negative expression "had better not" takes a bare infinitive.
+
+Q117. He would rather ___ the truth.
+A) Told
+B) Telling
+C) To tell
+D) Tell
+Answer: D) Tell
+Explanation: "Would rather" is followed by the bare infinitive.
+
+Q118. Can you ___ this problem?
+A) Solve
+B) To solve
+C) Solved
+D) Solving
+Answer: A) Solve
+Explanation: The modal verb "can" is followed by the base form of the verb.
+
+Q119. She may not ___ the meeting tomorrow.
+A) Attending
+B) Attended
+C) Attend
+D) To attend
+Answer: C) Attend
+Explanation: "May not" requires a bare infinitive.
+
+Q120. The child felt the ground ___ beneath his feet.
+A) To shake
+B) Shake
+C) Shook
+D) Shakes
+Answer: B) Shake
+Explanation: The perception verb "feel" can take an object followed by a bare infinitive.
+
+Q121. Which sentence contains a bare infinitive after a modal verb?
+A) She enjoys reading.
+B) He wants to travel.
+C) They are playing.
+D) She can swim.
+Answer: D) She can swim.
+Explanation: "Swim" is a bare infinitive following the modal auxiliary "can".
+
+Q122. Identify the bare infinitive: "You should respect your elders."
+A) Respect
+B) Should
+C) Elders
+D) Your
+Answer: A) Respect
+Explanation: "Respect" is the base form of the verb following "should".
+
+Q123. Which sentence correctly uses a bare infinitive?
+A) Let him to speak.
+B) Let him speaking.
+C) Let him speak.
+D) Let him speaks.
+Answer: C) Let him speak.
+Explanation: "Let + object" is followed by a bare infinitive.
+
+Q124. Which expression requires a bare infinitive?
+A) Decide
+B) Had better
+C) Promise
+D) Refuse
+Answer: B) Had better
+Explanation: "Had better" is followed by the base form of the verb without "to".
+
+Q125. Identify the incorrect sentence.
+A) He can to swim.
+B) She must study.
+C) They should work.
+D) We may leave.
+Answer: A) He can to swim.
+Explanation: The correct sentence is "He can swim" because "can" takes a bare infinitive.
+
+Q126. Which sentence correctly uses the causative verb "make"?
+A) She made me to wait.
+B) She made me waited.
+C) She made me waits.
+D) She made me wait.
+Answer: D) She made me wait.
+Explanation: The active construction "make + object" requires a bare infinitive.
+
+Q127. Which sentence correctly uses "would rather"?
+A) I would rather to sleep.
+B) I would rather sleep.
+C) I would rather sleeping.
+D) I would rather slept.
+Answer: B) I would rather sleep.
+Explanation: "Would rather" takes a bare infinitive.
+
+Q128. Identify the bare infinitive: "They might visit us tomorrow."
+A) Might
+B) Tomorrow
+C) Visit
+D) They
+Answer: C) Visit
+Explanation: "Visit" is the bare infinitive following the modal auxiliary "might".
+
+Q129. Which sentence uses a bare infinitive after a verb of perception?
+A) I saw him enter the room.
+B) I wanted him to enter the room.
+C) He decided to enter the room.
+D) He entered the room.
+Answer: A) I saw him enter the room.
+Explanation: "Enter" is a bare infinitive following "saw him".
+
+Q130. What is a bare infinitive?
+A) A verb ending in -ing
+B) A verb in the simple past tense
+C) A verb preceded by the infinitive marker "to"
+D) The base form of a verb used without the infinitive marker "to"
+Answer: D) The base form of a verb used without the infinitive marker "to"
+Explanation: A bare infinitive is a non-finite verb form without the marker "to".
+
+Q131. She enjoys ___ novels.
+A) To read
+B) Reading
+C) Read
+D) Reads
+Answer: B) Reading
+Explanation: The verb "enjoy" is followed by a gerund.
+
+Q132. He avoided ___ unnecessary mistakes.
+A) Making
+B) To make
+C) Made
+D) Makes
+Answer: A) Making
+Explanation: "Avoid" is followed by a gerund when referring to an action.
+
+Q133. The students finished ___ their assignments.
+A) To write
+B) Wrote
+C) Writes
+D) Writing
+Answer: D) Writing
+Explanation: The verb "finish" takes a gerund as its complement.
+
+Q134. She suggested ___ by train.
+A) To travel
+B) Travelled
+C) Travelling
+D) Travels
+Answer: C) Travelling
+Explanation: "Suggest" can be followed directly by a gerund.
+
+Q135. He admitted ___ the mistake.
+A) Making
+B) To make
+C) Made
+D) Makes
+Answer: A) Making
+Explanation: "Admit" can be followed by a gerund referring to an acknowledged action.
+
+Q136. Would you mind ___ the window?
+A) To open
+B) Opening
+C) Opened
+D) Opens
+Answer: B) Opening
+Explanation: The verb "mind" is followed by a gerund.
+
+Q137. They postponed ___ the meeting until Monday.
+A) To hold
+B) Held
+C) Holds
+D) Holding
+Answer: D) Holding
+Explanation: "Postpone" is followed by a gerund when referring to a delayed action.
+
+Q138. She considered ___ a new course.
+A) To join
+B) Joined
+C) Joining
+D) Joins
+Answer: C) Joining
+Explanation: The verb "consider" takes a gerund when discussing a possible action.
+
+Q139. He denied ___ the money.
+A) Taking
+B) To take
+C) Took
+D) Takes
+Answer: A) Taking
+Explanation: "Deny" can be followed by a gerund.
+
+Q140. The children kept ___ during the lesson.
+A) To talk
+B) Talked
+C) Talks
+D) Talking
+Answer: D) Talking
+Explanation: "Keep + gerund" indicates the continuation of an action.
+
+Q141. She practises ___ English every day.
+A) To speak
+B) Speaking
+C) Spoke
+D) Speaks
+Answer: B) Speaking
+Explanation: "Practise" is followed by a gerund when referring to an activity.
+
+Q142. He risked ___ his job.
+A) To lose
+B) Lost
+C) Losing
+D) Loses
+Answer: C) Losing
+Explanation: The verb "risk" takes a gerund when describing a possible negative consequence.
+
+Q143. I miss ___ with my old friends.
+A) Spending time
+B) To spend time
+C) Spent time
+D) Spends time
+Answer: A) Spending time
+Explanation: "Miss" can be followed by a gerund expressing an activity one longs for.
+
+Q144. She recommended ___ this book.
+A) To read
+B) Reads
+C) Read
+D) Reading
+Answer: D) Reading
+Explanation: "Recommend" can be followed directly by a gerund.
+
+Q145. He escaped ___ punished.
+A) To be
+B) Being
+C) Been
+D) Is
+Answer: B) Being
+Explanation: "Escape" can take a gerund, including the passive form "being punished".
+
+Q146. The teacher suggested ___ the chapter again.
+A) To revise
+B) Revised
+C) Revising
+D) Revises
+Answer: C) Revising
+Explanation: A gerund can follow "suggest" when proposing an activity.
+
+Q147. She cannot imagine ___ without electricity.
+A) Living
+B) To live
+C) Lived
+D) Lives
+Answer: A) Living
+Explanation: "Imagine" can be followed by a gerund.
+
+Q148. He gave up ___ junk food.
+A) To eat
+B) Ate
+C) Eats
+D) Eating
+Answer: D) Eating
+Explanation: The phrasal verb "give up" is followed by a gerund.
+
+Q149. The students discussed ___ a cultural programme.
+A) To organise
+B) Organising
+C) Organised
+D) Organises
+Answer: B) Organising
+Explanation: "Discuss" can be followed by a gerund expressing the subject of discussion.
+
+Q150. She resisted ___ the tempting sweets.
+A) To eat
+B) Ate
+C) Eating
+D) Eats
+Answer: C) Eating
+Explanation: The verb "resist" can be followed by a gerund.
+
+Q151. ___ is good for health.
+A) Swim
+B) Swam
+C) Swims
+D) Swimming
+Answer: D) Swimming
+Explanation: The gerund "swimming" functions as the subject of the sentence.
+
+Q152. ___ books improves vocabulary.
+A) Reading
+B) Reads
+C) Read
+D) Has read
+Answer: A) Reading
+Explanation: The gerund phrase "reading books" functions as the subject.
+
+Q153. ___ regularly helps students perform better.
+A) Studies
+B) Studied
+C) Studying
+D) Study
+Answer: C) Studying
+Explanation: The gerund "studying" functions as the subject of the sentence.
+
+Q154. Her favourite hobby is ___.
+A) Painted
+B) Painting
+C) Paints
+D) Paint
+Answer: B) Painting
+Explanation: The gerund "painting" functions as a subject complement.
+
+Q155. ___ too much sugar is unhealthy.
+A) Eating
+B) Eats
+C) Ate
+D) Eaten
+Answer: A) Eating
+Explanation: The gerund phrase "eating too much sugar" functions as the subject.
+
+Q156. ___ trees helps protect the environment.
+A) Plants
+B) Planted
+C) Plant
+D) Planting
+Answer: D) Planting
+Explanation: The gerund phrase "planting trees" acts as the subject.
+
+Q157. His favourite activity is ___ stamps.
+A) Collects
+B) Collecting
+C) Collected
+D) Collect
+Answer: B) Collecting
+Explanation: The gerund phrase "collecting stamps" identifies his favourite activity.
+
+Q158. ___ early in the morning is a healthy habit.
+A) Walks
+B) Walked
+C) Walking
+D) Walk
+Answer: C) Walking
+Explanation: The gerund phrase functions as the subject of the sentence.
+
+Q159. ___ lies destroys trust.
+A) Telling
+B) Tells
+C) Told
+D) Tell
+Answer: A) Telling
+Explanation: "Telling lies" is a gerund phrase functioning as the subject.
+
+Q160. ___ new languages requires patience.
+A) Learns
+B) Learned
+C) Learn
+D) Learning
+Answer: D) Learning
+Explanation: The gerund phrase "learning new languages" acts as the subject.
+
+Q161. She is fond of ___ songs.
+A) To sing
+B) Singing
+C) Sang
+D) Sings
+Answer: B) Singing
+Explanation: A verb following the preposition "of" normally takes the gerund form.
+
+Q162. He is interested in ___ computers.
+A) Learning about
+B) To learn about
+C) Learned about
+D) Learns about
+Answer: A) Learning about
+Explanation: The preposition "in" is followed by a gerund when introducing an activity.
+
+Q163. She is good at ___ pictures.
+A) To draw
+B) Drew
+C) Draws
+D) Drawing
+Answer: D) Drawing
+Explanation: A gerund follows the preposition "at" in this construction.
+
+Q164. He left without ___ goodbye.
+A) To say
+B) Said
+C) Saying
+D) Says
+Answer: C) Saying
+Explanation: The preposition "without" is followed by a gerund.
+
+Q165. She succeeded in ___ the examination.
+A) Passing
+B) To pass
+C) Passed
+D) Passes
+Answer: A) Passing
+Explanation: "Succeed in" is followed by a gerund when referring to an action.
+
+Q166. He insisted on ___ the bill.
+A) To pay
+B) Paying
+C) Paid
+D) Pays
+Answer: B) Paying
+Explanation: The preposition "on" in "insist on" takes a gerund.
+
+Q167. They are tired of ___ for the bus.
+A) To wait
+B) Waited
+C) Waits
+D) Waiting
+Answer: D) Waiting
+Explanation: A gerund follows the expression "tired of".
+
+Q168. She apologised for ___ late.
+A) To arrive
+B) Arrived
+C) Arriving
+D) Arrives
+Answer: C) Arriving
+Explanation: The preposition "for" is followed by a gerund.
+
+Q169. He prevented the child from ___ into the pond.
+A) Falling
+B) To fall
+C) Fell
+D) Falls
+Answer: A) Falling
+Explanation: "Prevent someone from" is followed by a gerund.
+
+Q170. We are looking forward to ___ you.
+A) Meet
+B) Met
+C) Meets
+D) Meeting
+Answer: D) Meeting
+Explanation: "To" is a preposition in "look forward to" and is followed by a gerund.
+
+Q171. She is accustomed to ___ early.
+A) Wake up
+B) Waking up
+C) Woke up
+D) Wakes up
+Answer: B) Waking up
+Explanation: "Accustomed to" contains a preposition followed by a gerund.
+
+Q172. He is afraid of ___ mistakes.
+A) To make
+B) Made
+C) Making
+D) Makes
+Answer: C) Making
+Explanation: A gerund follows the preposition "of".
+
+Q173. She is capable of ___ the work independently.
+A) Completing
+B) To complete
+C) Completed
+D) Completes
+Answer: A) Completing
+Explanation: "Capable of" is followed by a gerund when expressing ability.
+
+Q174. He is responsible for ___ the event.
+A) To organise
+B) Organised
+C) Organises
+D) Organising
+Answer: D) Organising
+Explanation: The preposition "for" takes a gerund in this construction.
+
+Q175. The students learned a lot by ___ questions.
+A) To ask
+B) Asking
+C) Asked
+D) Asks
+Answer: B) Asking
+Explanation: "By + gerund" expresses the method of performing an action.
+
+Q176. She thanked me for ___ her.
+A) To help
+B) Helped
+C) Helping
+D) Helps
+Answer: C) Helping
+Explanation: "Thank someone for" is followed by a gerund when expressing gratitude for an action.
+
+Q177. He went home after ___ his work.
+A) Finishing
+B) To finish
+C) Finished
+D) Finishes
+Answer: A) Finishing
+Explanation: The preposition "after" can be followed by a gerund.
+
+Q178. Wash your hands before ___ food.
+A) To eat
+B) Ate
+C) Eats
+D) Eating
+Answer: D) Eating
+Explanation: The preposition "before" can be followed by a gerund.
+
+Q179. Instead of ___ television, he completed his homework.
+A) To watch
+B) Watching
+C) Watched
+D) Watches
+Answer: B) Watching
+Explanation: The expression "instead of" is followed by a gerund.
+
+Q180. She is used to ___ long distances.
+A) Walk
+B) Walked
+C) Walking
+D) Walks
+Answer: C) Walking
+Explanation: "Be used to" means being accustomed to something and takes a gerund for an activity.
+
+Q181. It is no use ___ over spilt milk.
+A) Crying
+B) To crying
+C) Cried
+D) Cries
+Answer: A) Crying
+Explanation: The expression "it is no use" is commonly followed by a gerund.
+
+Q182. This book is worth ___.
+A) To read
+B) Read
+C) Reads
+D) Reading
+Answer: D) Reading
+Explanation: The adjective "worth" is followed by a gerund when referring to an action.
+
+Q183. She cannot help ___ at the funny joke.
+A) To laugh
+B) Laughing
+C) Laughed
+D) Laughs
+Answer: B) Laughing
+Explanation: "Cannot help + gerund" means being unable to avoid an action.
+
+Q184. He had difficulty ___ the question.
+A) To understand
+B) Understood
+C) Understanding
+D) Understands
+Answer: C) Understanding
+Explanation: "Have difficulty" can be followed by a gerund.
+
+Q185. There is no point in ___ about the past.
+A) Worrying
+B) To worry
+C) Worried
+D) Worries
+Answer: A) Worrying
+Explanation: The expression "no point in" is followed by a gerund.
+
+Q186. She spends two hours ___ every evening.
+A) To study
+B) Studied
+C) Studies
+D) Studying
+Answer: D) Studying
+Explanation: "Spend time + gerund" describes how someone uses their time.
+
+Q187. The children had fun ___ in the park.
+A) To play
+B) Playing
+C) Played
+D) Plays
+Answer: B) Playing
+Explanation: "Have fun" can be followed by a gerund describing an enjoyable activity.
+
+Q188. He is busy ___ his examination notes.
+A) To prepare
+B) Prepared
+C) Preparing
+D) Prepares
+Answer: C) Preparing
+Explanation: The adjective "busy" can be followed by an -ing form describing an activity.
+
+Q189. She feels like ___ a cup of coffee.
+A) Having
+B) To have
+C) Had
+D) Has
+Answer: A) Having
+Explanation: "Feel like" is followed by a gerund when expressing a desire.
+
+Q190. The students had trouble ___ the difficult passage.
+A) To translate
+B) Translated
+C) Translates
+D) Translating
+Answer: D) Translating
+Explanation: "Have trouble" can be followed by a gerund.
+
+Q191. He stopped ___ because it was harmful to his health.
+A) To smoke
+B) Smoking
+C) Smoked
+D) Smokes
+Answer: B) Smoking
+Explanation: "Stop smoking" means discontinuing the activity of smoking.
+
+Q192. I remember ___ him at the conference last year.
+A) To meet
+B) Met
+C) Meeting
+D) Meets
+Answer: C) Meeting
+Explanation: "Remember + gerund" refers to recalling a past experience.
+
+Q193. She regrets ___ those unkind words yesterday.
+A) Saying
+B) To say
+C) Said
+D) Says
+Answer: A) Saying
+Explanation: "Regret + gerund" expresses regret about a past action.
+
+Q194. He tried ___ the computer to see whether it would solve the problem.
+A) To restarting
+B) Restarted
+C) Restarts
+D) Restarting
+Answer: D) Restarting
+Explanation: "Try + gerund" describes testing a possible method or solution.
+
+Q195. I will never forget ___ the Taj Mahal for the first time.
+A) To see
+B) Seeing
+C) Saw
+D) Sees
+Answer: B) Seeing
+Explanation: "Forget + gerund" refers to losing the memory of a past experience.
+
+Q196. Identify the gerund: "Reading improves our knowledge."
+A) Improves
+B) Knowledge
+C) Reading
+D) Our
+Answer: C) Reading
+Explanation: "Reading" is a gerund because it functions as the subject.
+
+Q197. Which sentence contains a gerund functioning as the subject?
+A) Dancing is an enjoyable activity.
+B) She is dancing on the stage.
+C) The dancing girl smiled.
+D) They were dancing yesterday.
+Answer: A) Dancing is an enjoyable activity.
+Explanation: "Dancing" functions as a noun-like subject in this sentence.
+
+Q198. Which sentence contains a gerund as the object of a verb?
+A) He is playing cricket.
+B) The playing children were happy.
+C) Playing cricket is enjoyable.
+D) He enjoys playing cricket.
+Answer: D) He enjoys playing cricket.
+Explanation: "Playing cricket" functions as the complement of the verb "enjoys".
+
+Q199. Identify the gerund in the sentence: "She is interested in painting."
+A) Interested
+B) Painting
+C) Is
+D) In
+Answer: B) Painting
+Explanation: "Painting" is a gerund functioning as the object of the preposition "in".
+
+Q200. Which statement about a gerund is correct?
+A) It is always preceded by "to".
+B) It always expresses past tense.
+C) It is an -ing verb form that performs a noun-like function.
+D) It always functions as an adjective.
+Answer: C) It is an -ing verb form that performs a noun-like function.
+Explanation: A gerund can function as a subject, object, complement or object of a preposition.
+
