@@ -807,4 +807,817 @@ Answer: D) Writing
 Explanation: The final silent e of "write" is removed before adding ing.
 
 
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 16: Spelling Correction
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 1: CHOOSE THE CORRECT SPELLING
+(REMAINING 50 MCQs)
+
+Q101. Choose the correctly spelt word.
+A) Abscence
+B) Absance
+C) Absence
+D) Absense
+Answer: C) Absence
+Explanation: "Absence" is correctly spelt with the ending ence.
+
+Q102. Choose the correctly spelt word.
+A) Accident
+B) Acident
+C) Accidant
+D) Accedent
+Answer: A) Accident
+Explanation: "Accident" contains double c and ends in ent.
+
+Q103. Choose the correctly spelt word.
+A) Adress
+B) Addres
+C) Adddress
+D) Address
+Answer: D) Address
+Explanation: "Address" contains double d and double s.
+
+Q104. Choose the correctly spelt word.
+A) Advertisment
+B) Advertisement
+C) Advertiesment
+D) Advertisament
+Answer: B) Advertisement
+Explanation: "Advertisement" is formed by adding ment to "advertise".
+
+Q105. Choose the correctly spelt word.
+A) Agriculture
+B) Agricultur
+C) Agricalture
+D) Agricultare
+Answer: A) Agriculture
+Explanation: The correct spelling is A-G-R-I-C-U-L-T-U-R-E.
+
+Q106. Choose the correctly spelt word.
+A) Amature
+B) Amatuer
+C) Amatere
+D) Amateur
+Answer: D) Amateur
+Explanation: "Amateur" is correctly spelt with the ending teur.
+
+Q107. Choose the correctly spelt word.
+A) Ancester
+B) Ancesstor
+C) Ancestor
+D) Ancistar
+Answer: C) Ancestor
+Explanation: "Ancestor" is correctly spelt with the ending stor.
+
+Q108. Choose the correctly spelt word.
+A) Aniversary
+B) Anniversary
+C) Anniversery
+D) Annivarsary
+Answer: B) Anniversary
+Explanation: "Anniversary" contains double n and ends in ary.
+
+Q109. Choose the correctly spelt word.
+A) Appearence
+B) Apearance
+C) Apperance
+D) Appearance
+Answer: D) Appearance
+Explanation: "Appearance" contains double p and ends in ance.
+
+Q110. Choose the correctly spelt word.
+A) Argument
+B) Arguement
+C) Argumant
+D) Argement
+Answer: A) Argument
+Explanation: The final e of "argue" is removed before adding ment.
+
+Q111. Choose the correctly spelt word.
+A) Artifical
+B) Artifficial
+C) Artificial
+D) Artifisial
+Answer: C) Artificial
+Explanation: "Artificial" is correctly spelt with the ending ficial.
+
+Q112. Choose the correctly spelt word.
+A) Athalete
+B) Athlete
+C) Athelete
+D) Athleet
+Answer: B) Athlete
+Explanation: The correct spelling is A-T-H-L-E-T-E.
+
+Q113. Choose the correctly spelt word.
+A) Attendance
+B) Attendence
+C) Atendance
+D) Attandance
+Answer: A) Attendance
+Explanation: "Attendance" contains double t and ends in ance.
+
+Q114. Choose the correctly spelt word.
+A) Autharity
+B) Authoraty
+C) Authoritty
+D) Authority
+Answer: D) Authority
+Explanation: "Authority" is correctly spelt with the ending ority.
+
+Q115. Choose the correctly spelt word.
+A) Awfull
+B) Awful
+C) Aweful
+D) Awfell
+Answer: B) Awful
+Explanation: "Awful" contains one l at the end and no e after w.
+
+Q116. Choose the correctly spelt word.
+A) Balence
+B) Ballance
+C) Balance
+D) Balancce
+Answer: C) Balance
+Explanation: "Balance" contains one l and ends in ance.
+
+Q117. Choose the correctly spelt word.
+A) Boundary
+B) Boundry
+C) Boundery
+D) Boundarry
+Answer: A) Boundary
+Explanation: "Boundary" is correctly spelt with the ending dary.
+
+Q118. Choose the correctly spelt word.
+A) Breth
+B) Breaath
+C) Breathh
+D) Breath
+Answer: D) Breath
+Explanation: "Breath" is a noun containing the vowel combination ea.
+
+Q119. Choose the correctly spelt word.
+A) Bulding
+B) Buidling
+C) Building
+D) Buildding
+Answer: C) Building
+Explanation: "Building" is formed by adding ing to "build".
+
+Q120. Choose the correctly spelt word.
+A) Canditate
+B) Candidate
+C) Candidete
+D) Candidatte
+Answer: B) Candidate
+Explanation: The correct spelling is C-A-N-D-I-D-A-T-E.
+
+Q121. Choose the correctly spelt word.
+A) Certificate
+B) Certificete
+C) Certifikate
+D) Certifficate
+Answer: A) Certificate
+Explanation: "Certificate" is correctly spelt with the ending ficate.
+
+Q122. Choose the correctly spelt word.
+A) Charecter
+B) Charactor
+C) Charracter
+D) Character
+Answer: D) Character
+Explanation: "Character" begins with ch and ends in acter.
+
+Q123. Choose the correctly spelt word.
+A) Choclate
+B) Chocolate
+C) Chocollate
+D) Chocolatte
+Answer: B) Chocolate
+Explanation: The correct spelling is C-H-O-C-O-L-A-T-E.
+
+Q124. Choose the correctly spelt word.
+A) Circumstence
+B) Circumstanc
+C) Circumstance
+D) Circumstancee
+Answer: C) Circumstance
+Explanation: "Circumstance" is correctly spelt with the ending stance.
+
+Q125. Choose the correctly spelt word.
+A) Comfortable
+B) Comforteble
+C) Comfertable
+D) Comfortabel
+Answer: A) Comfortable
+Explanation: "Comfortable" is formed by adding able to "comfort".
+
+Q126. Choose the correctly spelt word.
+A) Comersial
+B) Commerciall
+C) Commerical
+D) Commercial
+Answer: D) Commercial
+Explanation: "Commercial" contains double m and ends in cial.
+
+Q127. Choose the correctly spelt word.
+A) Confidance
+B) Confidense
+C) Confidence
+D) Confiddence
+Answer: C) Confidence
+Explanation: "Confidence" is correctly spelt with the ending ence.
+
+Q128. Choose the correctly spelt word.
+A) Congratulationn
+B) Congratulation
+C) Congratulasion
+D) Congretulation
+Answer: B) Congratulation
+Explanation: "Congratulation" is correctly spelt with the ending lation.
+
+Q129. Choose the correctly spelt word.
+A) Conveniance
+B) Convinience
+C) Conveniense
+D) Convenience
+Answer: D) Convenience
+Explanation: "Convenience" contains the ending nience.
+
+Q130. Choose the correctly spelt word.
+A) Conversation
+B) Conversasion
+C) Conversetion
+D) Convarsation
+Answer: A) Conversation
+Explanation: "Conversation" is correctly spelt with the ending sation.
+
+Q131. Choose the correctly spelt word.
+A) Cretaive
+B) Creative
+C) Creativ
+D) Creattive
+Answer: B) Creative
+Explanation: "Creative" is correctly spelt with the ending tive.
+
+Q132. Choose the correctly spelt word.
+A) Delisious
+B) Deliceous
+C) Delicious
+D) Delicius
+Answer: C) Delicious
+Explanation: "Delicious" is correctly spelt with the ending cious.
+
+Q133. Choose the correctly spelt word.
+A) Democracy
+B) Democrasy
+C) Democrecy
+D) Demmocracy
+Answer: A) Democracy
+Explanation: "Democracy" is correctly spelt with the ending cracy.
+
+Q134. Choose the correctly spelt word.
+A) Disapointment
+B) Dissappointment
+C) Disappointmant
+D) Disappointment
+Answer: D) Disappointment
+Explanation: "Disappointment" contains one s and double p.
+
+Q135. Choose the correctly spelt word.
+A) Diseese
+B) Disese
+C) Disease
+D) Disaese
+Answer: C) Disease
+Explanation: The correct spelling is D-I-S-E-A-S-E.
+
+Q136. Choose the correctly spelt word.
+A) Distence
+B) Distance
+C) Distanse
+D) Distannce
+Answer: B) Distance
+Explanation: "Distance" is correctly spelt with the ending ance.
+
+Q137. Choose the correctly spelt word.
+A) Economy
+B) Econommy
+C) Econamy
+D) Econnomy
+Answer: A) Economy
+Explanation: The correct spelling is E-C-O-N-O-M-Y.
+
+Q138. Choose the correctly spelt word.
+A) Efficiant
+B) Eficient
+C) Effisient
+D) Efficient
+Answer: D) Efficient
+Explanation: "Efficient" contains double f and ends in cient.
+
+Q139. Choose the correctly spelt word.
+A) Eligable
+B) Eligible
+C) Ellegible
+D) Eligibel
+Answer: B) Eligible
+Explanation: "Eligible" is correctly spelt with the ending ible.
+
+Q140. Choose the correctly spelt word.
+A) Encorage
+B) Encourege
+C) Encourage
+D) Encourrage
+Answer: C) Encourage
+Explanation: "Encourage" is correctly spelt with the vowel combination ou.
+
+Q141. Choose the correctly spelt word.
+A) Entertainment
+B) Entertainmant
+C) Entertenment
+D) Entertainnment
+Answer: A) Entertainment
+Explanation: "Entertainment" is formed by adding ment to "entertain".
+
+Q142. Choose the correctly spelt word.
+A) Enthusiam
+B) Enthusiasum
+C) Enthuseasm
+D) Enthusiasm
+Answer: D) Enthusiasm
+Explanation: "Enthusiasm" is correctly spelt with the ending siasm.
+
+Q143. Choose the correctly spelt word.
+A) Essensial
+B) Esential
+C) Essential
+D) Essentail
+Answer: C) Essential
+Explanation: "Essential" contains double s and ends in tial.
+
+Q144. Choose the correctly spelt word.
+A) Exagerate
+B) Exaggerate
+C) Exagerrate
+D) Exaggerete
+Answer: B) Exaggerate
+Explanation: "Exaggerate" contains double g and one r.
+
+Q145. Choose the correctly spelt word.
+A) Existense
+B) Existance
+C) Exsistence
+D) Existence
+Answer: D) Existence
+Explanation: "Existence" is correctly spelt with the ending ence.
+
+Q146. Choose the correctly spelt word.
+A) Extraordinary
+B) Extraordinery
+C) Extraordenary
+D) Extrordinary
+Answer: A) Extraordinary
+Explanation: "Extraordinary" combines "extra" and "ordinary".
+
+Q147. Choose the correctly spelt word.
+A) Fascinate
+B) Fashinate
+C) Facinate
+D) Fascinnate
+Answer: A) Fascinate
+Explanation: "Fascinate" contains the letter sequence sci.
+
+Q148. Choose the correctly spelt word.
+A) Faverite
+B) Favouritte
+C) Favourite
+D) Favourate
+Answer: C) Favourite
+Explanation: "Favourite" is the standard British English spelling.
+
+Q149. Choose the correctly spelt word.
+A) Finantial
+B) Financial
+C) Financiel
+D) Finencial
+Answer: B) Financial
+Explanation: "Financial" is correctly spelt with the ending cial.
+
+Q150. Choose the correctly spelt word.
+A) Fundamantal
+B) Fundemental
+C) Fundamentel
+D) Fundamental
+Answer: D) Fundamental
+Explanation: "Fundamental" is correctly spelt with the ending mental.
+
+
+TOPIC 2: IDENTIFY THE INCORRECT SPELLING
+(FIRST 50 OUT OF 100 MCQs)
+
+Q151. Identify the incorrectly spelt word.
+A) Teacher
+B) Student
+C) Principel
+D) Classroom
+Answer: C) Principel
+Explanation: The correct spelling is "Principal", referring to the head of a school.
+
+Q152. Identify the incorrectly spelt word.
+A) Hospitel
+B) Doctor
+C) Nurse
+D) Patient
+Answer: A) Hospitel
+Explanation: The correct spelling is "Hospital".
+
+Q153. Identify the incorrectly spelt word.
+A) Mountain
+B) Valley
+C) Forest
+D) Rivver
+Answer: D) Rivver
+Explanation: The correct spelling is "River", with one v.
+
+Q154. Identify the incorrectly spelt word.
+A) January
+B) Febuary
+C) March
+D) April
+Answer: B) Febuary
+Explanation: The correct spelling is "February", with an r after b.
+
+Q155. Identify the incorrectly spelt word.
+A) Octobar
+B) September
+C) November
+D) December
+Answer: A) Octobar
+Explanation: The correct spelling is "October".
+
+Q156. Identify the incorrectly spelt word.
+A) Monday
+B) Tuesday
+C) Thursday
+D) Wensday
+Answer: D) Wensday
+Explanation: The correct spelling is "Wednesday".
+
+Q157. Identify the incorrectly spelt word.
+A) English
+B) Hindi
+C) Mathamatics
+D) Science
+Answer: C) Mathamatics
+Explanation: The correct spelling is "Mathematics".
+
+Q158. Identify the incorrectly spelt word.
+A) History
+B) Geograpy
+C) Physics
+D) Chemistry
+Answer: B) Geograpy
+Explanation: The correct spelling is "Geography", ending in graphy.
+
+Q159. Identify the incorrectly spelt word.
+A) Mother
+B) Father
+C) Brother
+D) Sistter
+Answer: D) Sistter
+Explanation: The correct spelling is "Sister", with one t.
+
+Q160. Identify the incorrectly spelt word.
+A) Familey
+B) Parents
+C) Children
+D) Relatives
+Answer: A) Familey
+Explanation: The correct spelling is "Family".
+
+Q161. Identify the incorrectly spelt word.
+A) Elephant
+B) Lion
+C) Girrafe
+D) Tiger
+Answer: C) Girrafe
+Explanation: The correct spelling is "Giraffe", with one r and double f.
+
+Q162. Identify the incorrectly spelt word.
+A) Peacock
+B) Piegon
+C) Parrot
+D) Sparrow
+Answer: B) Piegon
+Explanation: The correct spelling is "Pigeon".
+
+Q163. Identify the incorrectly spelt word.
+A) Pineappel
+B) Mango
+C) Banana
+D) Orange
+Answer: A) Pineappel
+Explanation: The correct spelling is "Pineapple".
+
+Q164. Identify the incorrectly spelt word.
+A) Potato
+B) Tomato
+C) Carrot
+D) Cabage
+Answer: D) Cabage
+Explanation: The correct spelling is "Cabbage", with double b.
+
+Q165. Identify the incorrectly spelt word.
+A) Cricket
+B) Badmintton
+C) Football
+D) Hockey
+Answer: B) Badmintton
+Explanation: The correct spelling is "Badminton", with one t.
+
+Q166. Identify the incorrectly spelt word.
+A) Swimming
+B) Running
+C) Jumpimg
+D) Walking
+Answer: C) Jumpimg
+Explanation: The correct spelling is "Jumping".
+
+Q167. Identify the incorrectly spelt word.
+A) Honnest
+B) Brave
+C) Clever
+D) Polite
+Answer: A) Honnest
+Explanation: The correct spelling is "Honest", with one n.
+
+Q168. Identify the incorrectly spelt word.
+A) Kindness
+B) Goodness
+C) Sadness
+D) Happyness
+Answer: D) Happyness
+Explanation: The correct spelling is "Happiness". The y changes to i before adding ness.
+
+Q169. Identify the incorrectly spelt word.
+A) Quickly
+B) Slowly
+C) Carefuly
+D) Politely
+Answer: C) Carefuly
+Explanation: The correct spelling is "Carefully", with double l.
+
+Q170. Identify the incorrectly spelt word.
+A) Yesterday
+B) Tommorow
+C) Today
+D) Tonight
+Answer: B) Tommorow
+Explanation: The correct spelling is "Tomorrow", with one m and double r.
+
+Q171. Identify the incorrectly spelt word.
+A) Alwayes
+B) Often
+C) Sometimes
+D) Never
+Answer: A) Alwayes
+Explanation: The correct spelling is "Always".
+
+Q172. Identify the incorrectly spelt word.
+A) Morning
+B) Afternoon
+C) Evening
+D) Midnite
+Answer: D) Midnite
+Explanation: The standard spelling is "Midnight".
+
+Q173. Identify the incorrectly spelt word.
+A) Summer
+B) Wintter
+C) Spring
+D) Autumn
+Answer: B) Wintter
+Explanation: The correct spelling is "Winter", with one t.
+
+Q174. Identify the incorrectly spelt word.
+A) Sunshine
+B) Rainfall
+C) Thundar
+D) Rainbow
+Answer: C) Thundar
+Explanation: The correct spelling is "Thunder".
+
+Q175. Identify the incorrectly spelt word.
+A) Wether
+B) Climate
+C) Season
+D) Temperature
+Answer: A) Wether
+Explanation: In the context of atmospheric conditions, the correct spelling is "Weather". "Wether" has a different meaning.
+
+Q176. Identify the incorrectly spelt word.
+A) Nation
+B) Country
+C) Capital
+D) Citizan
+Answer: D) Citizan
+Explanation: The correct spelling is "Citizen".
+
+Q177. Identify the incorrectly spelt word.
+A) Freedom
+B) Justice
+C) Equalitty
+D) Liberty
+Answer: C) Equalitty
+Explanation: The correct spelling is "Equality", with one t.
+
+Q178. Identify the incorrectly spelt word.
+A) President
+B) Ministor
+C) Governor
+D) Officer
+Answer: B) Ministor
+Explanation: The correct spelling is "Minister".
+
+Q179. Identify the incorrectly spelt word.
+A) Constitutionn
+B) Democracy
+C) Parliament
+D) Government
+Answer: A) Constitutionn
+Explanation: The correct spelling is "Constitution", with one n at the end.
+
+Q180. Identify the incorrectly spelt word.
+A) Education
+B) Examination
+C) Admission
+D) Registrasion
+Answer: D) Registrasion
+Explanation: The correct spelling is "Registration".
+
+Q181. Identify the incorrectly spelt word.
+A) Notebook
+B) Textboook
+C) Pencil
+D) Eraser
+Answer: B) Textboook
+Explanation: The correct spelling is "Textbook", with double o.
+
+Q182. Identify the incorrectly spelt word.
+A) Blackboard
+B) Classroom
+C) Librery
+D) Laboratory
+Answer: C) Librery
+Explanation: The correct spelling is "Library", ending in ary.
+
+Q183. Identify the incorrectly spelt word.
+A) Scholarship
+B) Attendance
+C) Certificate
+D) Syllabuss
+Answer: D) Syllabuss
+Explanation: The correct spelling is "Syllabus", with one s at the end.
+
+Q184. Identify the incorrectly spelt word.
+A) Assigment
+B) Homework
+C) Project
+D) Practical
+Answer: A) Assigment
+Explanation: The correct spelling is "Assignment", with n before ment.
+
+Q185. Identify the incorrectly spelt word.
+A) Computer
+B) Keyboard
+C) Moniter
+D) Printer
+Answer: C) Moniter
+Explanation: The correct spelling is "Monitor".
+
+Q186. Identify the incorrectly spelt word.
+A) Internet
+B) Softwere
+C) Website
+D) Hardware
+Answer: B) Softwere
+Explanation: The correct spelling is "Software".
+
+Q187. Identify the incorrectly spelt word.
+A) Technolagy
+B) Information
+C) Communication
+D) Innovation
+Answer: A) Technolagy
+Explanation: The correct spelling is "Technology", ending in ology.
+
+Q188. Identify the incorrectly spelt word.
+A) Mobile
+B) Telephone
+C) Television
+D) Cammera
+Answer: D) Cammera
+Explanation: The correct spelling is "Camera", with one m.
+
+Q189. Identify the incorrectly spelt word.
+A) Railway
+B) Airplain
+C) Bicycle
+D) Motorcycle
+Answer: B) Airplain
+Explanation: The correct spelling is "Aeroplane" in British English or "Airplane" in American English.
+
+Q190. Identify the incorrectly spelt word.
+A) Journey
+B) Passenger
+C) Luggagge
+D) Station
+Answer: C) Luggagge
+Explanation: The correct spelling is "Luggage", with double g after u.
+
+Q191. Identify the incorrectly spelt word.
+A) Vechicle
+B) Transport
+C) Traffic
+D) Highway
+Answer: A) Vechicle
+Explanation: The correct spelling is "Vehicle".
+
+Q192. Identify the incorrectly spelt word.
+A) Breakfast
+B) Lunch
+C) Dinner
+D) Snakcs
+Answer: D) Snakcs
+Explanation: The correct spelling is "Snacks".
+
+Q193. Identify the incorrectly spelt word.
+A) Kitchen
+B) Bedroom
+C) Bathrom
+D) Balcony
+Answer: C) Bathrom
+Explanation: The correct spelling is "Bathroom", with double o.
+
+Q194. Identify the incorrectly spelt word.
+A) Furniture
+B) Cupbord
+C) Window
+D) Curtain
+Answer: B) Cupbord
+Explanation: The correct spelling is "Cupboard".
+
+Q195. Identify the incorrectly spelt word.
+A) Blankett
+B) Pillow
+C) Mattress
+D) Bedsheet
+Answer: A) Blankett
+Explanation: The correct spelling is "Blanket", with one t at the end.
+
+Q196. Identify the incorrectly spelt word.
+A) Festival
+B) Celebration
+C) Decoration
+D) Ceremoney
+Answer: D) Ceremoney
+Explanation: The correct spelling is "Ceremony".
+
+Q197. Identify the incorrectly spelt word.
+A) Birthday
+B) Aniversary
+C) Marriage
+D) Wedding
+Answer: B) Aniversary
+Explanation: The correct spelling is "Anniversary", with double n.
+
+Q198. Identify the incorrectly spelt word.
+A) Invitation
+B) Reception
+C) Congratulasion
+D) Function
+Answer: C) Congratulasion
+Explanation: The correct spelling is "Congratulation", ending in tion.
+
+Q199. Identify the incorrectly spelt word.
+A) Acheivement
+B) Success
+C) Progress
+D) Victory
+Answer: A) Acheivement
+Explanation: The correct spelling is "Achievement", with ie after h.
+
+Q200. Identify the incorrectly spelt word.
+A) Responsibility
+B) Opportunity
+C) Possibility
+D) Probablity
+Answer: D) Probablity
+Explanation: The correct spelling is "Probability", containing the ending bility.
+
+
  
