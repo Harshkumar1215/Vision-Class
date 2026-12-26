@@ -19,6 +19,11 @@ import '../data/class_10/geography/chapter_03.dart' as geography03;
 import '../data/class_10/geography/chapter_04.dart' as geography04;
 import '../data/class_10/geography/chapter_05.dart' as geography05;
 import '../data/class_10/geography/chapter_06.dart' as geography06;
+import '../data/class_10/political_science/chapter_01.dart' as politics01;
+import '../data/class_10/political_science/chapter_02.dart' as politics02;
+import '../data/class_10/political_science/chapter_03.dart' as politics03;
+import '../data/class_10/political_science/chapter_04.dart' as politics04;
+import '../data/class_10/political_science/chapter_05.dart' as politics05;
 import '../services/history_question_service.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
@@ -64,6 +69,14 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     economics07.chapter07Questions,
   ];
 
+  static const _politicalScienceQuestions = [
+    politics01.chapter01Questions,
+    politics02.chapter02Questions,
+    politics03.chapter03Questions,
+    politics04.chapter04Questions,
+    politics05.chapter05Questions,
+  ];
+
   List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
     'इतिहास' => [
       for (final question in HistoryQuestionService.getQuestionsForChapter(
@@ -100,6 +113,16 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     ],
     'अर्थशास्त्र' => [
       for (final question in _economicsQuestions[index])
+        MCQQuestion(
+          id: question.id,
+          question: question.question,
+          options: question.options,
+          correctIndex: question.correctIndex,
+          explanation: question.explanation,
+        ),
+    ],
+    'राजनीति विज्ञान' => [
+      for (final question in _politicalScienceQuestions[index])
         MCQQuestion(
           id: question.id,
           question: question.question,

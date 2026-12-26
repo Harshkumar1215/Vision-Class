@@ -6,6 +6,32 @@ import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
+  testWidgets('Political Science opens the available Chapter 1 questions', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: SocialStudiesSubjectScreen(
+          title: 'Political Science',
+          hindiTitle: 'राजनीति विज्ञान',
+        ),
+      ),
+    );
+    expect(find.text('400 MCQs · 8 Sets'), findsOneWidget);
+    await tester.tap(find.text('लोकतंत्र में सत्ता की साझेदारी'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(50));
+    expect(quiz.questions.first.id, 'BSEB-10-POL-01-101');
+    expect(
+      find.text('लोकतंत्र में सामाजिक विभिन्नताओं का समाधान करने का सर्वोत्तम तरीका क्या है?'),
+      findsOneWidget,
+    );
+  });
+
   testWidgets('Economics chapter opens its first practice set', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(
