@@ -1,4 +1,4 @@
-import '../hindi_mcq.dart';
+import '../hindi/question_bank/hindi_mcq.dart';
 
 // व्याकरण — समास, उपसर्ग और प्रत्यय
 const List<HindiMcq> chapter31Questions = [

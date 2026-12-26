@@ -1,4 +1,4 @@
-import '../hindi_mcq.dart';
+import '../hindi/question_bank/hindi_mcq.dart';
 
 // व्याकरण — वर्ण, वर्तनी और संधि
 const List<HindiMcq> chapter30Questions = [

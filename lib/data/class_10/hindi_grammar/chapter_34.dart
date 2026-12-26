@@ -1,4 +1,4 @@
-import '../hindi_mcq.dart';
+import '../hindi/question_bank/hindi_mcq.dart';
 
 // व्याकरण — वाक्य, मुहावरे, अलंकार और रस
 const List<HindiMcq> chapter34Questions = [

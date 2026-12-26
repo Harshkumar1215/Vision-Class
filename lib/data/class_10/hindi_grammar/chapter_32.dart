@@ -1,4 +1,4 @@
-import '../hindi_mcq.dart';
+import '../hindi/question_bank/hindi_mcq.dart';
 
 // व्याकरण — शब्द-भेद, लिंग, वचन, कारक और काल
 const List<HindiMcq> chapter32Questions = [
