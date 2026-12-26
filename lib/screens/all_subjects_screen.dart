@@ -121,7 +121,9 @@ class AllSubjectsScreen extends StatelessWidget {
                 } else if (subject.id == 'english') {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(builder: (_) => const EnglishChapterListScreen()),
+                    MaterialPageRoute(
+                      builder: (_) => const EnglishChapterListScreen(),
+                    ),
                   );
                 } else if ({
                   'history',
