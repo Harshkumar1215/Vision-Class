@@ -5614,3 +5614,803 @@ D) It always functions as an adjective.
 Answer: C) It is an -ing verb form that performs a noun-like function.
 Explanation: A gerund can function as a subject, object, complement or object of a preposition.
 
+Q201. Which sentence contains a gerund as a subject complement?
+A) She is singing a song.
+B) Her favourite hobby is singing.
+C) The singing girl is my sister.
+D) They were singing together.
+Answer: B) Her favourite hobby is singing.
+Explanation: "Singing" identifies the subject's favourite hobby and functions as a complement.
+
+Q202. Identify the gerund: "He dislikes travelling alone."
+A) He
+B) Dislikes
+C) Alone
+D) Travelling
+Answer: D) Travelling
+Explanation: "Travelling" functions as the complement of the verb "dislikes".
+
+Q203. Which sentence correctly uses a gerund after a preposition?
+A) She is interested in learning French.
+B) She is interested in learn French.
+C) She is interested in learned French.
+D) She is interested in to learn French.
+Answer: A) She is interested in learning French.
+Explanation: A gerund normally follows a preposition when expressing an action.
+
+Q204. Identify the gerund phrase: "Helping poor people is a noble act."
+A) A noble act
+B) Poor people
+C) Helping poor people
+D) Is a noble act
+Answer: C) Helping poor people
+Explanation: The entire gerund phrase functions as the subject of the sentence.
+
+Q205. Which sentence contains a negative gerund?
+A) She decided not to go.
+B) He regretted not attending the meeting.
+C) They did not attend the meeting.
+D) She was not present.
+Answer: B) He regretted not attending the meeting.
+Explanation: "Not attending" is a negative gerund construction.
+
+Q206. She objected to ___ unfairly.
+A) Being treated
+B) Be treated
+C) Been treated
+D) Is treated
+Answer: A) Being treated
+Explanation: "Being treated" is a passive gerund following the preposition "to".
+
+Q207. He admitted ___ the window before the teacher arrived.
+A) To have broken
+B) Has broken
+C) Had broken
+D) Having broken
+Answer: D) Having broken
+Explanation: The perfect gerund "having broken" refers to an earlier completed action.
+
+Q208. Which sentence contains a gerund rather than a present participle?
+A) The crying baby needs attention.
+B) She is writing a letter.
+C) Writing letters improves communication skills.
+D) The shining stars looked beautiful.
+Answer: C) Writing letters improves communication skills.
+Explanation: "Writing letters" functions as the subject and therefore has a gerund function.
+
+Q209. Identify the function of "swimming" in the sentence: "He enjoys swimming."
+A) Adjective
+B) Object of the verb
+C) Finite verb
+D) Adverb of time
+Answer: B) Object of the verb
+Explanation: "Swimming" functions as the gerund complement of "enjoys".
+
+Q210. Which statement correctly distinguishes a gerund from a present participle?
+A) A gerund has a noun-like function, while a present participle can modify a noun or form a continuous tense.
+B) A gerund always ends in -ed.
+C) A present participle always functions as a noun.
+D) A gerund is always a finite verb.
+Answer: A) A gerund has a noun-like function, while a present participle can modify a noun or form a continuous tense.
+Explanation: Both forms end in -ing, but their grammatical functions differ.
+
+Q211. The ___ baby needs milk.
+A) Cried
+B) To cry
+C) Crying
+D) Cries
+Answer: C) Crying
+Explanation: The present participle "crying" describes the baby.
+
+Q212. The ___ sun looked beautiful.
+A) Rose
+B) Risen
+C) Rises
+D) Rising
+Answer: D) Rising
+Explanation: "Rising" describes the sun while it is moving upwards.
+
+Q213. The ___ children were enjoying themselves.
+A) Playing
+B) Played
+C) Plays
+D) To play
+Answer: A) Playing
+Explanation: The present participle "playing" modifies the noun "children".
+
+Q214. We watched the ___ birds.
+A) Flew
+B) Flying
+C) Flies
+D) To fly
+Answer: B) Flying
+Explanation: "Flying" describes the birds engaged in flight.
+
+Q215. The ___ water was too hot to touch.
+A) Boils
+B) To boil
+C) Boiling
+D) Boil
+Answer: C) Boiling
+Explanation: The present participle "boiling" describes water undergoing boiling.
+
+Q216. The ___ leaves covered the ground.
+A) Falls
+B) Fell
+C) To fall
+D) Falling
+Answer: D) Falling
+Explanation: "Falling" describes leaves in the process of falling.
+
+Q217. The ___ girl greeted her teacher.
+A) Smiling
+B) Smiled
+C) Smiles
+D) To smile
+Answer: A) Smiling
+Explanation: The present participle "smiling" modifies the noun "girl".
+
+Q218. The ___ stars illuminated the night sky.
+A) Shone
+B) Shining
+C) Shines
+D) To shine
+Answer: B) Shining
+Explanation: "Shining" describes the stars giving off light.
+
+Q219. The ___ dog frightened the little boy.
+A) Barked
+B) Barks
+C) Barking
+D) To bark
+Answer: C) Barking
+Explanation: The present participle "barking" describes the dog's ongoing action.
+
+Q220. The ___ train approached the station.
+A) Approached
+B) Approaches
+C) To approach
+D) Approaching
+Answer: D) Approaching
+Explanation: "Approaching" describes the train moving towards a place.
+
+Q221. The ___ river flows through the valley.
+A) Flowing
+B) Flowed
+C) Flows
+D) To flow
+Answer: A) Flowing
+Explanation: The present participle "flowing" modifies the noun "river".
+
+Q222. The ___ woman entered the room.
+A) Laughed
+B) Laughing
+C) Laughs
+D) To laugh
+Answer: B) Laughing
+Explanation: "Laughing" describes the woman's action.
+
+Q223. The ___ candle gave us some light.
+A) Burnt
+B) Burns
+C) Burning
+D) To burn
+Answer: C) Burning
+Explanation: "Burning" describes a candle that is currently producing a flame.
+
+Q224. The ___ horse attracted everyone's attention.
+A) Ran
+B) Runs
+C) To run
+D) Running
+Answer: D) Running
+Explanation: The present participle "running" describes the horse in motion.
+
+Q225. The ___ audience welcomed the performers.
+A) Clapping
+B) Clapped
+C) Claps
+D) To clap
+Answer: A) Clapping
+Explanation: "Clapping" modifies the noun "audience".
+
+Q226. ___ the police officer, the boy stopped running.
+A) Seen
+B) Seeing
+C) Saw
+D) Sees
+Answer: B) Seeing
+Explanation: The present participle introduces an action connected with the main action.
+
+Q227. ___ along the road, I met an old friend.
+A) Walked
+B) Walks
+C) Walking
+D) To walked
+Answer: C) Walking
+Explanation: "Walking" describes an action occurring when another action happened.
+
+Q228. ___ the doorbell, she opened the door.
+A) Heard
+B) Hears
+C) Hear
+D) Hearing
+Answer: D) Hearing
+Explanation: The present participle phrase explains the circumstances of her action.
+
+Q229. ___ tired, he decided to rest.
+A) Feeling
+B) Felt
+C) Feels
+D) Feel
+Answer: A) Feeling
+Explanation: "Feeling tired" is a participial phrase expressing the reason for resting.
+
+Q230. ___ the answer, the student raised his hand.
+A) Known
+B) Knowing
+C) Knew
+D) Knows
+Answer: B) Knowing
+Explanation: The present participle "knowing" explains why the student raised his hand.
+
+Q231. ___ the situation, she offered her assistance.
+A) Understood
+B) Understands
+C) Understanding
+D) Understand
+Answer: C) Understanding
+Explanation: "Understanding" introduces a participial phrase expressing reason.
+
+Q232. ___ the mountain, the tourists admired the scenery.
+A) Climbed
+B) Climbs
+C) Climb
+D) Climbing
+Answer: D) Climbing
+Explanation: "Climbing" describes an action occurring alongside the main action.
+
+Q233. ___ in the garden, the children found a butterfly.
+A) Playing
+B) Played
+C) Plays
+D) Play
+Answer: A) Playing
+Explanation: The present participle describes what the children were doing.
+
+Q234. ___ the newspaper, my father drank his tea.
+A) Read
+B) Reading
+C) Reads
+D) Has read
+Answer: B) Reading
+Explanation: "Reading" describes an action occurring simultaneously with drinking tea.
+
+Q235. ___ for the bus, she checked her phone.
+A) Waited
+B) Waits
+C) Waiting
+D) Wait
+Answer: C) Waiting
+Explanation: The present participle phrase indicates the circumstances of the main action.
+
+Q236. ___ the beautiful flowers, she smiled.
+A) Admired
+B) Admires
+C) Admire
+D) Admiring
+Answer: D) Admiring
+Explanation: "Admiring" describes an action connected with smiling.
+
+Q237. ___ the instructions carefully, he assembled the furniture.
+A) Following
+B) Followed
+C) Follows
+D) Follow
+Answer: A) Following
+Explanation: The present participle phrase describes how he assembled the furniture.
+
+Q238. ___ to music, she completed her homework.
+A) Listened
+B) Listening
+C) Listens
+D) Listen
+Answer: B) Listening
+Explanation: "Listening" describes an action occurring alongside the main action.
+
+Q239. ___ the road, the old man held his grandson's hand.
+A) Crossed
+B) Crosses
+C) Crossing
+D) Cross
+Answer: C) Crossing
+Explanation: The present participle describes an ongoing action.
+
+Q240. ___ hungry, the children asked for food.
+A) Been
+B) Are
+C) Were
+D) Being
+Answer: D) Being
+Explanation: "Being hungry" is a participial phrase expressing reason.
+
+Q241. She is ___ a letter.
+A) Writing
+B) Written
+C) Wrote
+D) Writes
+Answer: A) Writing
+Explanation: The present continuous tense uses "is + present participle".
+
+Q242. They were ___ football yesterday.
+A) Played
+B) Playing
+C) Plays
+D) Play
+Answer: B) Playing
+Explanation: The past continuous tense uses "were + present participle".
+
+Q243. He has been ___ for two hours.
+A) Studied
+B) Studies
+C) Studying
+D) Study
+Answer: C) Studying
+Explanation: The present perfect continuous tense uses "has been + present participle".
+
+Q244. We will be ___ tomorrow morning.
+A) Travelled
+B) Travels
+C) Travel
+D) Travelling
+Answer: D) Travelling
+Explanation: The future continuous tense uses "will be + present participle".
+
+Q245. The birds are ___ in the sky.
+A) Flying
+B) Flown
+C) Flew
+D) Flies
+Answer: A) Flying
+Explanation: "Flying" is the present participle used in the continuous tense.
+
+Q246. The baby was ___ peacefully.
+A) Slept
+B) Sleeping
+C) Sleeps
+D) Sleep
+Answer: B) Sleeping
+Explanation: The past continuous tense requires a present participle after "was".
+
+Q247. She had been ___ for several hours.
+A) Worked
+B) Works
+C) Working
+D) Work
+Answer: C) Working
+Explanation: The past perfect continuous tense uses "had been + present participle".
+
+Q248. The students are ___ for their examination.
+A) Prepared
+B) Prepares
+C) Prepare
+D) Preparing
+Answer: D) Preparing
+Explanation: "Preparing" is the present participle in the present continuous tense.
+
+Q249. The teacher was ___ the lesson.
+A) Explaining
+B) Explained
+C) Explains
+D) Explain
+Answer: A) Explaining
+Explanation: "Explaining" combines with "was" to form the past continuous tense.
+
+Q250. The workers have been ___ the road.
+A) Repaired
+B) Repairing
+C) Repairs
+D) Repair
+Answer: B) Repairing
+Explanation: "Repairing" is the present participle in the present perfect continuous tense.
+
+Q251. Identify the present participle: "The dancing girl won the competition."
+A) Won
+B) Competition
+C) Dancing
+D) Girl
+Answer: C) Dancing
+Explanation: "Dancing" modifies the noun "girl".
+
+Q252. Which of the following is a present participle?
+A) Written
+B) To write
+C) Wrote
+D) Writing
+Answer: D) Writing
+Explanation: The present participle is formed using the -ing form of a verb.
+
+Q253. Identify the present participle: "The barking dog woke everyone."
+A) Barking
+B) Woke
+C) Everyone
+D) Dog
+Answer: A) Barking
+Explanation: "Barking" describes the noun "dog".
+
+Q254. Which sentence contains a present participle modifying a noun?
+A) Swimming is good exercise.
+B) The sleeping child looks peaceful.
+C) He enjoys reading.
+D) She wants to travel.
+Answer: B) The sleeping child looks peaceful.
+Explanation: "Sleeping" modifies the noun "child".
+
+Q255. Identify the present participle: "She was cooking dinner."
+A) Was
+B) Dinner
+C) Cooking
+D) She
+Answer: C) Cooking
+Explanation: "Cooking" forms the continuous tense with the auxiliary "was".
+
+Q256. Which sentence contains a participial phrase expressing reason?
+A) He wants to sleep.
+B) Sleeping is necessary.
+C) She enjoys sleeping.
+D) Feeling tired, he went to bed.
+Answer: D) Feeling tired, he went to bed.
+Explanation: "Feeling tired" explains why he went to bed.
+
+Q257. Which is the correct present participle of "run"?
+A) Running
+B) Runing
+C) Runned
+D) Ran
+Answer: A) Running
+Explanation: The final consonant is doubled before adding -ing to "run".
+
+Q258. Which is the correct present participle of "make"?
+A) Makeing
+B) Making
+C) Makking
+D) Made
+Answer: B) Making
+Explanation: The final silent "e" is removed before adding -ing.
+
+Q259. Which is the correct present participle of "lie"?
+A) Lieing
+B) Lied
+C) Lying
+D) Lieng
+Answer: C) Lying
+Explanation: The ending "ie" changes to "y" before adding -ing.
+
+Q260. Which is the correct present participle of "sit"?
+A) Siting
+B) Sat
+C) Sitted
+D) Sitting
+Answer: D) Sitting
+Explanation: The final consonant is doubled before adding -ing.
+
+Q261. Which sentence correctly uses a present participle?
+A) The crying child called for his mother.
+B) The cryed child called for his mother.
+C) The cries child called for his mother.
+D) The to cry child called for his mother.
+Answer: A) The crying child called for his mother.
+Explanation: "Crying" is a present participle describing the child.
+
+Q262. Identify the participial phrase: "Walking through the park, she found a coin."
+A) She found
+B) Walking through the park
+C) A coin
+D) Found a coin
+Answer: B) Walking through the park
+Explanation: The phrase begins with the present participle "walking".
+
+Q263. Which sentence contains a present participle in a continuous tense?
+A) Reading is useful.
+B) He enjoys reading.
+C) She is reading a novel.
+D) Her hobby is reading.
+Answer: C) She is reading a novel.
+Explanation: "Reading" combines with "is" to form the present continuous tense.
+
+Q264. Identify the function of "shining" in "The shining stars looked beautiful."
+A) Subject
+B) Finite verb
+C) Object
+D) Adjective-like modifier
+Answer: D) Adjective-like modifier
+Explanation: The present participle "shining" describes the stars.
+
+Q265. Which sentence contains a correctly placed participial phrase?
+A) Walking to school, Ravi met his friend.
+B) Walking to school, Ravi's bag became heavy.
+C) Walking to school, the rain started.
+D) Walking to school, the bell rang.
+Answer: A) Walking to school, Ravi met his friend.
+Explanation: Ravi is the person performing the action of walking.
+
+Q266. Choose the present participle of "begin".
+A) Begining
+B) Beginning
+C) Began
+D) Begun
+Answer: B) Beginning
+Explanation: The final consonant is doubled before adding -ing.
+
+Q267. Choose the present participle of "die".
+A) Dieing
+B) Died
+C) Dying
+D) Dies
+Answer: C) Dying
+Explanation: The ending "ie" changes to "y" before adding -ing.
+
+Q268. Which sentence uses a present participle to describe simultaneous actions?
+A) He decided to read.
+B) He enjoys reading.
+C) Reading improves knowledge.
+D) Reading a book, he listened to music.
+Answer: D) Reading a book, he listened to music.
+Explanation: The participial phrase describes an action occurring alongside listening.
+
+Q269. What is the usual ending of a present participle?
+A) -ing
+B) -ed
+C) -en
+D) -s
+Answer: A) -ing
+Explanation: Present participles are formed by adding -ing with appropriate spelling changes.
+
+Q270. Which statement about present participles is correct?
+A) They always indicate present time.
+B) They can modify nouns and help form continuous tenses.
+C) They always function as subjects.
+D) They must be preceded by "to".
+Answer: B) They can modify nouns and help form continuous tenses.
+Explanation: Present participles have adjective-like and verbal functions.
+
+Q271. The ___ window needs replacement.
+A) Breaking
+B) Broke
+C) Broken
+D) Breaks
+Answer: C) Broken
+Explanation: The past participle "broken" describes the condition of the window.
+
+Q272. The ___ letter was lying on the desk.
+A) Writing
+B) Wrote
+C) Writes
+D) Written
+Answer: D) Written
+Explanation: "Written" is the past participle of "write" and modifies "letter".
+
+Q273. The ___ leaves were collected by the gardener.
+A) Fallen
+B) Fell
+C) Falls
+D) Fall
+Answer: A) Fallen
+Explanation: "Fallen" describes leaves that have already fallen.
+
+Q274. The ___ door prevented us from entering.
+A) Locking
+B) Locked
+C) Locks
+D) Lock
+Answer: B) Locked
+Explanation: The past participle "locked" describes the condition of the door.
+
+Q275. The ___ glass was removed from the floor.
+A) Breaking
+B) Broke
+C) Broken
+D) Breaks
+Answer: C) Broken
+Explanation: "Broken" describes glass that has been damaged.
+
+Q276. The ___ soldiers received medical treatment.
+A) Injuring
+B) Injures
+C) Injure
+D) Injured
+Answer: D) Injured
+Explanation: The past participle "injured" describes the condition of the soldiers.
+
+Q277. The ___ clothes were kept in the cupboard.
+A) Washed
+B) Washing
+C) Washes
+D) Wash
+Answer: A) Washed
+Explanation: "Washed" describes clothes that have already been cleaned.
+
+Q278. The ___ chair was sent for repair.
+A) Damaging
+B) Damaged
+C) Damages
+D) Damage
+Answer: B) Damaged
+Explanation: The past participle "damaged" describes the condition of the chair.
+
+Q279. The ___ vegetables were served for dinner.
+A) Cooking
+B) Cooks
+C) Cooked
+D) Cook
+Answer: C) Cooked
+Explanation: "Cooked" describes vegetables that have undergone cooking.
+
+Q280. The ___ bicycle was recovered by the police.
+A) Stealing
+B) Stole
+C) Steals
+D) Stolen
+Answer: D) Stolen
+Explanation: "Stolen" is the past participle of "steal".
+
+Q281. The ___ students waited for their results.
+A) Worried
+B) Worries
+C) Worry
+D) To worry
+Answer: A) Worried
+Explanation: The past participle "worried" describes the students' emotional condition.
+
+Q282. The ___ money was returned to its owner.
+A) Losing
+B) Lost
+C) Loses
+D) Lose
+Answer: B) Lost
+Explanation: "Lost" is the past participle of "lose" and modifies "money".
+
+Q283. The ___ tree blocked the road.
+A) Falls
+B) Fell
+C) Fallen
+D) Fall
+Answer: C) Fallen
+Explanation: "Fallen" describes a tree that has already fallen.
+
+Q284. The ___ documents were submitted to the office.
+A) Signing
+B) Signs
+C) Sign
+D) Signed
+Answer: D) Signed
+Explanation: The past participle "signed" describes documents bearing signatures.
+
+Q285. The ___ child was taken to the hospital.
+A) Frightened
+B) Frightens
+C) Frighten
+D) To frighten
+Answer: A) Frightened
+Explanation: "Frightened" describes the child's emotional state.
+
+Q286. ___ by the noise, the baby began to cry.
+A) Frightening
+B) Frightened
+C) Frightens
+D) Frighten
+Answer: B) Frightened
+Explanation: The past participle phrase explains the cause of the baby's reaction.
+
+Q287. ___ by his performance, the teacher praised him.
+A) Impressing
+B) Impresses
+C) Impressed
+D) Impress
+Answer: C) Impressed
+Explanation: "Impressed" describes the teacher's reaction to the performance.
+
+Q288. ___ by the long journey, the travellers rested.
+A) Tiring
+B) Tires
+C) Tire
+D) Tired
+Answer: D) Tired
+Explanation: The past participle phrase describes the travellers' condition.
+
+Q289. ___ in simple language, the book is easy to understand.
+A) Written
+B) Writing
+C) Wrote
+D) Writes
+Answer: A) Written
+Explanation: "Written in simple language" is a past participial phrase modifying the book.
+
+Q290. ___ in 1990, the building is still in good condition.
+A) Building
+B) Built
+C) Builds
+D) Build
+Answer: B) Built
+Explanation: The past participle "built" introduces a phrase describing the building.
+
+Q291. ___ by the unexpected news, she remained silent.
+A) Shocking
+B) Shocks
+C) Shocked
+D) Shock
+Answer: C) Shocked
+Explanation: "Shocked" describes her reaction to the news.
+
+Q292. ___ by tall mountains, the village looks beautiful.
+A) Surrounding
+B) Surrounds
+C) Surround
+D) Surrounded
+Answer: D) Surrounded
+Explanation: The past participle phrase describes the village's geographical setting.
+
+Q293. ___ with his examination results, he thanked his teachers.
+A) Pleased
+B) Pleases
+C) Please
+D) To please
+Answer: A) Pleased
+Explanation: "Pleased" describes his emotional condition.
+
+Q294. ___ by the heavy rain, the match was postponed.
+A) Affecting
+B) Affected
+C) Affects
+D) Affect
+Answer: B) Affected
+Explanation: The past participle phrase explains the circumstances of the postponement.
+
+Q295. ___ in a small village, she understood rural life well.
+A) Raising
+B) Raises
+C) Raised
+D) Raise
+Answer: C) Raised
+Explanation: "Raised" is a past participle describing her upbringing.
+
+Q296. She has ___ her homework.
+A) Completing
+B) Completes
+C) Complete
+D) Completed
+Answer: D) Completed
+Explanation: The present perfect tense uses "has + past participle".
+
+Q297. He had ___ the letter before dinner.
+A) Written
+B) Writing
+C) Wrote
+D) Writes
+Answer: A) Written
+Explanation: The past perfect tense uses "had + past participle".
+
+Q298. The work was ___ yesterday.
+A) Finishing
+B) Finished
+C) Finishes
+D) Finish
+Answer: B) Finished
+Explanation: The passive voice uses a form of "be" followed by a past participle.
+
+Q299. They have ___ the match.
+A) Winning
+B) Wins
+C) Won
+D) Win
+Answer: C) Won
+Explanation: "Won" is the past participle of "win" used in the present perfect tense.
+
+Q300. The thief was ___ by the police.
+A) Catching
+B) Catches
+C) Catch
+D) Caught
+Answer: D) Caught
+Explanation: "Caught" is the past participle of "catch" used in the passive voice.
+
