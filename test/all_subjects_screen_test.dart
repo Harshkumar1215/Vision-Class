@@ -1,11 +1,48 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:vision_class/data/class_10/english_grammar/english_grammar_question_bank.dart';
 import 'package:vision_class/screens/all_subjects_screen.dart';
 import 'package:vision_class/screens/history_chapter_list_screen.dart';
 import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
+  testWidgets('English Grammar opens a chapter and its first practice set', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
+    );
+    final english = find.text('English Grammar');
+    await tester.scrollUntilVisible(english, 150);
+    await tester.tap(english);
+    await tester.pumpAndSettle();
+    expect(find.text('9226 MCQs across 18 chapters'), findsOneWidget);
+
+    await tester.tap(find.text('Tenses'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+    expect(find.text('He _____ to school every day.'), findsOneWidget);
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(50));
+    expect(quiz.questions.first.correctIndex, 1);
+  });
+
+  test('English Grammar records have unique IDs and valid answers', () {
+    final questions = class10EnglishGrammarChapters.expand((chapter) => chapter.$2);
+    expect(questions, hasLength(9226));
+    expect(questions.map((question) => question.id).toSet(), hasLength(9226));
+    expect(
+      questions.every(
+        (question) => question.options.length == 4 &&
+            question.correctIndex >= 0 &&
+            question.correctIndex < question.options.length,
+      ),
+      isTrue,
+    );
+  });
+
   testWidgets('Political Science opens the available Chapter 1 questions', (
     tester,
   ) async {
