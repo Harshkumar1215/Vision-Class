@@ -3209,3 +3209,803 @@ Answer: D) Is
 Explanation: An infinitive phrase functioning as the subject generally takes a singular verb.
 
 
+Q401. Economics ___ an interesting subject.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: Economics is the name of an academic subject and takes a singular verb.
+
+Q402. The United States ___ a federal republic.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The name of a country is treated as a singular subject.
+
+Q403. The Arabian Nights ___ a famous collection of stories.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The title of a literary work takes a singular verb.
+
+Q404. Two-thirds of the land ___ covered with trees.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The fraction refers to the uncountable noun "land" and takes a singular verb.
+
+Q405. Two-thirds of the workers ___ completed their tasks.
+A) Have
+B) Has
+C) Having
+D) Is
+Answer: A) Have
+Explanation: The fraction refers to the plural noun "workers".
+
+Q406. The cattle in the field ___ healthy.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: Cattle is a plural noun and requires a plural verb.
+
+Q407. Measles ___ an infectious disease.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The name of the disease "measles" takes a singular verb.
+
+Q408. The captain, accompanied by his players, ___ arrived.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: The verb agrees with the main singular subject "captain".
+
+Q409. Here ___ the documents you requested.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: The subject "documents" is plural and follows the verb.
+
+Q410. Here ___ your admission letter.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The following subject "admission letter" is singular.
+
+Q411. The proceeds from the exhibition ___ donated to charity yesterday.
+A) Was
+B) Is
+C) Am
+D) Were
+Answer: D) Were
+Explanation: "Proceeds" is a plural noun and takes a plural verb.
+
+Q412. Statistics ___ a branch of mathematics.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: Statistics takes a singular verb when referring to an academic discipline.
+
+Q413. The statistics in this report ___ inaccurate.
+A) Are
+B) Is
+C) Am
+D) Was
+Answer: A) Are
+Explanation: Statistics takes a plural verb when referring to numerical data.
+
+Q414. The means of transport available in this village ___ limited.
+A) Is
+B) Are
+C) Am
+D) Has
+Answer: B) Are
+Explanation: "Means" refers to multiple methods of transport in this context.
+
+Q415. A means of communication ___ necessary in an emergency.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: "A means" refers to one method and takes a singular verb.
+
+Q416. She is one of the students who ___ won scholarships.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: The relative pronoun "who" refers to the plural noun "students".
+
+Q417. She is the only one of the students who ___ won a scholarship.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: "The only one" identifies a single student and requires a singular verb.
+
+Q418. What he says ___ true.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: A noun clause functioning as a single subject generally takes a singular verb.
+
+Q419. Five kilograms of flour ___ enough for this recipe.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: A measurement of weight treated as one quantity takes a singular verb.
+
+Q420. The introduction to these chapters ___ very informative.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The verb agrees with the singular head noun "introduction".
+
+Q421. Identify the incorrect part of the sentence: The boy / are playing / in the garden / today.
+A) The boy
+B) Are playing
+C) In the garden
+D) Today
+Answer: B) Are playing
+Explanation: The singular subject "boy" requires "is playing".
+
+Q422. Identify the incorrect part: My parents / lives / in a small village / near Patna.
+A) Lives
+B) My parents
+C) In a small village
+D) Near Patna
+Answer: A) Lives
+Explanation: The plural subject "parents" requires "live".
+
+Q423. Identify the incorrect part: Each of the students / in our class / has received / their certificates.
+A) Each of the students
+B) In our class
+C) Has received
+D) No subject-verb agreement error
+Answer: D) No subject-verb agreement error
+Explanation: The singular subject "each" correctly takes "has".
+
+Q424. Identify the incorrect part: The news / about the examination / are / surprising.
+A) The news
+B) About the examination
+C) Are
+D) Surprising
+Answer: C) Are
+Explanation: "News" is grammatically singular and requires "is".
+
+Q425. Identify the incorrect part: Neither the teacher nor the students / was present / at the meeting / yesterday.
+A) Was present
+B) Neither the teacher nor the students
+C) At the meeting
+D) Yesterday
+Answer: A) Was present
+Explanation: The nearer subject "students" is plural and requires "were present".
+
+Q426. Identify the incorrect part: The furniture / in this room / are / very expensive.
+A) The furniture
+B) In this room
+C) Very expensive
+D) Are
+Answer: D) Are
+Explanation: "Furniture" is uncountable and takes the singular verb "is".
+
+Q427. Identify the incorrect part: Ramesh and Suresh / has completed / their homework / on time.
+A) Ramesh and Suresh
+B) Has completed
+C) Their homework
+D) On time
+Answer: B) Has completed
+Explanation: Two distinct subjects joined by "and" require "have completed".
+
+Q428. Identify the incorrect part: Everyone / in the classroom / are listening / carefully.
+A) Everyone
+B) In the classroom
+C) Are listening
+D) Carefully
+Answer: C) Are listening
+Explanation: "Everyone" is singular and requires "is listening".
+
+Q429. Identify the incorrect part: The police / is investigating / the matter / carefully.
+A) Is investigating
+B) The police
+C) The matter
+D) Carefully
+Answer: A) Is investigating
+Explanation: "Police" takes a plural verb, so "are investigating" is correct.
+
+Q430. Identify the incorrect part: A number of students / from this school / has participated / in the competition.
+A) A number of students
+B) From this school
+C) In the competition
+D) Has participated
+Answer: D) Has participated
+Explanation: "A number of" followed by a plural noun requires "have participated".
+
+Q431. Identify the incorrect part: The number of applicants / have increased / considerably / this year.
+A) The number of applicants
+B) Have increased
+C) Considerably
+D) This year
+Answer: B) Have increased
+Explanation: "The number of" refers to a single total and requires "has increased".
+
+Q432. Identify the incorrect part: Mathematics / is / my favourite subject / at school.
+A) Mathematics
+B) Is
+C) My favourite subject
+D) No error
+Answer: D) No error
+Explanation: Mathematics is an academic subject and correctly takes "is".
+
+Q433. Identify the incorrect part: One of my friends / are working / in a hospital / in Delhi.
+A) Are working
+B) One of my friends
+C) In a hospital
+D) In Delhi
+Answer: A) Are working
+Explanation: The subject "one" is singular and requires "is working".
+
+Q434. Identify the incorrect part: The scissors / on the table / is / very sharp.
+A) The scissors
+B) On the table
+C) Is
+D) Very sharp
+Answer: C) Is
+Explanation: "Scissors" is a plural-only noun and requires "are".
+
+Q435. Identify the incorrect part: A pair of shoes / are lying / near the door / of my room.
+A) A pair of shoes
+B) Are lying
+C) Near the door
+D) Of my room
+Answer: B) Are lying
+Explanation: The singular head noun "pair" requires "is lying".
+
+Q436. Identify the incorrect part: Nobody / in this village / know / the answer.
+A) Nobody
+B) In this village
+C) The answer
+D) Know
+Answer: D) Know
+Explanation: "Nobody" is singular and requires "knows".
+
+Q437. Identify the incorrect part: Every child / have / the right / to education.
+A) Have
+B) Every child
+C) The right
+D) To education
+Answer: A) Have
+Explanation: "Every child" requires the singular verb "has".
+
+Q438. Identify the incorrect part: The teacher, along with his students, / are going / to the museum / tomorrow.
+A) The teacher, along with his students
+B) To the museum
+C) Are going
+D) Tomorrow
+Answer: C) Are going
+Explanation: The main subject "teacher" is singular and requires "is going".
+
+Q439. Identify the incorrect part: There / is / many books / in the library.
+A) There
+B) Is
+C) Many books
+D) In the library
+Answer: B) Is
+Explanation: The following subject "many books" is plural and requires "are".
+
+Q440. Identify the incorrect part: The cattle / is grazing / in the field / near the river.
+A) The cattle
+B) In the field
+C) Near the river
+D) Is grazing
+Answer: D) Is grazing
+Explanation: "Cattle" takes a plural verb, so "are grazing" is correct.
+
+Q441. Identify the incorrect part: Five hundred rupees / are / enough / for this purchase.
+A) Are
+B) Five hundred rupees
+C) Enough
+D) For this purchase
+Answer: A) Are
+Explanation: A sum of money treated as one amount requires "is".
+
+Q442. Identify the incorrect part: The information / provided by the officer / were / accurate.
+A) The information
+B) Provided by the officer
+C) Were
+D) Accurate
+Answer: C) Were
+Explanation: "Information" is uncountable and requires "was".
+
+Q443. Identify the incorrect part: Both Ravi and Amit / is preparing / for their examination / sincerely.
+A) Both Ravi and Amit
+B) Is preparing
+C) For their examination
+D) Sincerely
+Answer: B) Is preparing
+Explanation: Subjects joined by "both...and" require a plural verb.
+
+Q444. Identify the incorrect part: Either the manager or the workers / has signed / the documents / already.
+A) Either the manager or the workers
+B) The documents
+C) Already
+D) Has signed
+Answer: D) Has signed
+Explanation: The nearer subject "workers" requires "have signed".
+
+Q445. Identify the incorrect part: The quality of these products / are / better than before / this year.
+A) Are
+B) The quality of these products
+C) Better than before
+D) This year
+Answer: A) Are
+Explanation: The singular head noun "quality" requires "is".
+
+Q446. Identify the incorrect part: The children / plays / in the park / every evening.
+A) The children
+B) In the park
+C) Plays
+D) Every evening
+Answer: C) Plays
+Explanation: The plural subject "children" requires "play".
+
+Q447. Identify the incorrect part: Much of the work / have been completed / by the employees / already.
+A) Much of the work
+B) Have been completed
+C) By the employees
+D) Already
+Answer: B) Have been completed
+Explanation: "Work" is uncountable and requires "has been completed".
+
+Q448. Identify the incorrect part: Several of the candidates / has qualified / for the interview / this year.
+A) Several of the candidates
+B) For the interview
+C) This year
+D) Has qualified
+Answer: D) Has qualified
+Explanation: "Several" is plural and requires "have qualified".
+
+Q449. Identify the incorrect part: The rich / is not always / satisfied / with their wealth.
+A) Is not always
+B) The rich
+C) Satisfied
+D) With their wealth
+Answer: A) Is not always
+Explanation: "The rich" refers to rich people collectively and requires "are not always".
+
+Q450. Identify the incorrect part: Reading books / improve / our knowledge / and vocabulary.
+A) Reading books
+B) Our knowledge
+C) Improve
+D) And vocabulary
+Answer: C) Improve
+Explanation: The gerund phrase "reading books" takes the singular verb "improves".
+
+Q451. Identify the incorrect part: The committee / has submitted / its final report / to the authorities.
+A) The committee
+B) Has submitted
+C) Its final report
+D) No error
+Answer: D) No error
+Explanation: The committee is treated as a single unit and correctly takes "has".
+
+Q452. Identify the incorrect part: The trousers / is hanging / in the cupboard / upstairs.
+A) The trousers
+B) Is hanging
+C) In the cupboard
+D) Upstairs
+Answer: B) Is hanging
+Explanation: "Trousers" is plural and requires "are hanging".
+
+Q453. Identify the incorrect part: More than one student / have received / an award / this year.
+A) Have received
+B) More than one student
+C) An award
+D) This year
+Answer: A) Have received
+Explanation: "More than one" followed by a singular noun generally takes "has received".
+
+Q454. Identify the incorrect part: My brother / do not like / spicy food / at all.
+A) My brother
+B) Spicy food
+C) Do not like
+D) At all
+Answer: C) Do not like
+Explanation: A third-person singular subject requires "does not like".
+
+Q455. Identify the incorrect part: The luggage / have arrived / at the railway station / safely.
+A) The luggage
+B) Have arrived
+C) At the railway station
+D) Safely
+Answer: B) Have arrived
+Explanation: "Luggage" is uncountable and requires "has arrived".
+
+Q456. Identify the incorrect part: Neither of the two boys / are ready / for the examination / today.
+A) Neither of the two boys
+B) For the examination
+C) Today
+D) Are ready
+Answer: D) Are ready
+Explanation: In traditional formal school grammar, "neither of" takes the singular verb "is".
+
+Q457. Identify the incorrect part: The prices of vegetables / has increased / during the winter / season.
+A) Has increased
+B) The prices of vegetables
+C) During the winter
+D) Season
+Answer: A) Has increased
+Explanation: The plural head noun "prices" requires "have increased".
+
+Q458. Identify the incorrect part: All of the water / in this tank / have been used / already.
+A) All of the water
+B) In this tank
+C) Have been used
+D) Already
+Answer: C) Have been used
+Explanation: "Water" is uncountable and requires "has been used".
+
+Q459. Identify the incorrect part: The students / each has / a separate desk / in the classroom.
+A) The students
+B) Each has
+C) A separate desk
+D) In the classroom
+Answer: B) Each has
+Explanation: The verb agrees with the plural subject "students", so "each have" is correct.
+
+Q460. Identify the incorrect part: Two hours / is / sufficient to complete / this assignment.
+A) Two hours
+B) Is
+C) Sufficient to complete
+D) No error
+Answer: D) No error
+Explanation: A period of time considered one duration correctly takes a singular verb.
+
+Q461. The list of selected candidates ___ displayed on the notice board.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular head noun "list" determines the verb.
+
+Q462. Neither the children nor their mother ___ at home.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: The nearer subject "mother" is singular.
+
+Q463. Every student and every teacher ___ required to attend the assembly.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: Repeated "every" treats the subjects individually and requires a singular verb.
+
+Q464. The books on the upper shelf ___ covered with dust.
+A) Is
+B) Am
+C) Has
+D) Are
+Answer: D) Are
+Explanation: The main subject "books" is plural.
+
+Q465. A bouquet of flowers ___ placed on the table yesterday.
+A) Was
+B) Were
+C) Are
+D) Am
+Answer: A) Was
+Explanation: The singular head noun "bouquet" requires "was".
+
+Q466. Which sentence has correct subject-verb agreement?
+A) The equipment are expensive.
+B) The news are surprising.
+C) The furniture is comfortable.
+D) The luggage have arrived.
+Answer: C) The furniture is comfortable.
+Explanation: "Furniture" is an uncountable noun and takes a singular verb.
+
+Q467. The poet and the musician ___ invited to the festival yesterday.
+A) Was
+B) Were
+C) Is
+D) Am
+Answer: B) Were
+Explanation: Two distinct people joined by "and" require a plural verb.
+
+Q468. One of these machines ___ not working properly.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The main subject "one" is singular.
+
+Q469. Choose the correct sentence.
+A) Neither the teacher nor the boys are absent.
+B) Neither the teacher nor the boys is absent.
+C) Neither the teacher nor the boys am absent.
+D) Neither the teacher nor the boys has absent.
+Answer: A) Neither the teacher nor the boys are absent.
+Explanation: The verb agrees with the nearer plural subject "boys".
+
+Q470. Most of the furniture ___ already been sold.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Furniture" is uncountable and requires a singular verb.
+
+Q471. The students, as well as their teacher, ___ going on a picnic.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: The verb agrees with the main plural subject "students".
+
+Q472. There ___ a large number of people waiting outside.
+A) Is
+B) Am
+C) Was
+D) Are
+Answer: D) Are
+Explanation: "A large number of people" refers to multiple individuals and takes a plural verb.
+
+Q473. The pair of spectacles ___ lying beside the newspaper.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The singular head noun "pair" requires "is".
+
+Q474. Somebody in the neighbourhood ___ playing loud music.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "Somebody" is a singular indefinite pronoun.
+
+Q475. Neither the bus driver nor the passengers ___ injured yesterday.
+A) Was
+B) Were
+C) Is
+D) Am
+Answer: B) Were
+Explanation: The nearer subject "passengers" is plural.
+
+Q476. Which sentence contains incorrect subject-verb agreement?
+A) The police are on duty.
+B) Mathematics is difficult.
+C) Each student has a notebook.
+D) The children is playing outside.
+Answer: D) The children is playing outside.
+Explanation: The plural subject "children" requires "are playing".
+
+Q477. The cost of these books ___ increased recently.
+A) Has
+B) Have
+C) Having
+D) Are
+Answer: A) Has
+Explanation: The singular head noun "cost" determines the verb.
+
+Q478. All of the participants ___ received their certificates.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: "All" refers to the plural noun "participants".
+
+Q479. The manager, together with his assistants, ___ inspecting the office.
+A) Are
+B) Is
+C) Am
+D) Have
+Answer: B) Is
+Explanation: The main subject "manager" is singular.
+
+Q480. The results of the examination ___ announced yesterday.
+A) Was
+B) Is
+C) Am
+D) Were
+Answer: D) Were
+Explanation: The plural head noun "results" requires "were".
+
+Q481. Swimming in the morning ___ good for health.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: A gerund phrase functioning as one subject takes a singular verb.
+
+Q482. Neither of these two methods ___ effective according to the traditional agreement rule.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: In formal school grammar, "neither of" generally takes a singular verb.
+
+Q483. The members of the family ___ planning their holidays separately.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: The plural subject "members" requires "are".
+
+Q484. A great deal of money ___ been spent on this project.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "A great deal of money" refers to an uncountable quantity and takes a singular verb.
+
+Q485. Which sentence correctly uses "a number of"?
+A) A number of students are absent.
+B) A number of students is absent.
+C) A number of students has absent.
+D) A number of students am absent.
+Answer: A) A number of students are absent.
+Explanation: "A number of" followed by a plural noun requires a plural verb.
+
+Q486. The number of vehicles on this road ___ increasing.
+A) Are
+B) Am
+C) Is
+D) Have
+Answer: C) Is
+Explanation: "The number of" refers to one total and takes a singular verb.
+
+Q487. Both of these questions ___ difficult.
+A) Is
+B) Are
+C) Am
+D) Was
+Answer: B) Are
+Explanation: "Both" refers to two things and requires a plural verb.
+
+Q488. Every one of the players ___ received a medal.
+A) Have
+B) Having
+C) Are
+D) Has
+Answer: D) Has
+Explanation: "Every one" is grammatically singular.
+
+Q489. The sound of the bells ___ pleasant.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: The main subject "sound" is singular.
+
+Q490. The leaves of this tree ___ turning yellow.
+A) Is
+B) Am
+C) Are
+D) Was
+Answer: C) Are
+Explanation: The plural head noun "leaves" requires "are".
+
+Q491. Choose the correct sentence.
+A) She do not understand the lesson.
+B) She does not understand the lesson.
+C) She does not understands the lesson.
+D) She do not understands the lesson.
+Answer: B) She does not understand the lesson.
+Explanation: A third-person singular subject takes "does", followed by the base verb.
+
+Q492. Either my cousins or my sister ___ responsible for arranging the party.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: The nearer subject "sister" is singular.
+
+Q493. The equipment in these laboratories ___ regularly inspected.
+A) Is
+B) Are
+C) Am
+D) Have
+Answer: A) Is
+Explanation: "Equipment" is uncountable and requires singular agreement.
+
+Q494. Many a traveller ___ visited this historical monument.
+A) Have
+B) Having
+C) Has
+D) Are
+Answer: C) Has
+Explanation: "Many a" followed by a singular noun requires a singular verb.
+
+Q495. The majority of the voters ___ supported the proposal.
+A) Has
+B) Have
+C) Having
+D) Is
+Answer: B) Have
+Explanation: The majority refers to individual voters in this context and takes a plural verb.
+
+Q496. Twenty minutes ___ enough to reach the railway station.
+A) Are
+B) Am
+C) Have
+D) Is
+Answer: D) Is
+Explanation: A period of time treated as one duration takes a singular verb.
+
+Q497. Which sentence correctly applies subject-verb agreement?
+A) The principal, along with the teachers, is present.
+B) The principal, along with the teachers, are present.
+C) The principal, along with the teachers, am present.
+D) The principal, along with the teachers, have present.
+Answer: A) The principal, along with the teachers, is present.
+Explanation: The verb agrees with the main singular subject "principal".
+
+Q498. Some of the oranges ___ fallen from the basket.
+A) Has
+B) Having
+C) Have
+D) Is
+Answer: C) Have
+Explanation: "Some" refers to the plural noun "oranges".
+
+Q499. Which sentence contains no subject-verb agreement error?
+A) Everyone have completed the work.
+B) Each of the girls has received a prize.
+C) The police is investigating the case.
+D) The furniture are expensive.
+Answer: B) Each of the girls has received a prize.
+Explanation: The singular subject "each" correctly takes "has".
+
+Q500. Which statement correctly describes subject-verb agreement?
+A) The verb always agrees with the nearest noun.
+B) All subjects ending in "s" take plural verbs.
+C) Every compound subject takes a singular verb.
+D) A verb agrees with its subject in person and number according to the applicable grammatical rules.
+Answer: D) A verb agrees with its subject in person and number according to the applicable grammatical rules.
+Explanation: Subject-verb agreement depends on the grammatical person, number, structure and meaning of the subject.
+
