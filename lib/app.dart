@@ -36,9 +36,7 @@ class VisionClassApp extends StatelessWidget {
               data: media.copyWith(
                 disableAnimations: reduced || media.disableAnimations,
               ),
-              child: kIsWeb
-                  ? child!
-                  : MandatoryConnectivityGate(child: child!),
+              child: kIsWeb ? child! : MandatoryConnectivityGate(child: child!),
             );
           },
         ),

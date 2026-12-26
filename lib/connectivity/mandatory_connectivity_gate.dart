@@ -6,7 +6,11 @@ import 'internet_connectivity_manager.dart';
 import 'no_internet_dialog.dart';
 
 class MandatoryConnectivityGate extends StatefulWidget {
-  const MandatoryConnectivityGate({super.key, required this.child, this.manager});
+  const MandatoryConnectivityGate({
+    super.key,
+    required this.child,
+    this.manager,
+  });
 
   final Widget child;
   final InternetConnectivityManager? manager;
