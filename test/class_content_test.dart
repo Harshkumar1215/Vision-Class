@@ -32,27 +32,42 @@ void main() {
   });
 
   for (var chapter = 1; chapter <= 8; chapter++) {
-  test('Class 10 History chapter $chapter provides 500 questions in 10 sets', () {
-    final questions = HistoryQuestionService.getQuestionsForChapter(10, chapter);
-    final sets = HistoryQuestionService.getPracticeSetsForChapter(10, chapter);
+    test(
+      'Class 10 History chapter $chapter provides 500 questions in 10 sets',
+      () {
+        final questions = HistoryQuestionService.getQuestionsForChapter(
+          10,
+          chapter,
+        );
+        final sets = HistoryQuestionService.getPracticeSetsForChapter(
+          10,
+          chapter,
+        );
 
-    expect(questions, hasLength(500));
-    expect(sets, hasLength(10));
-    expect(sets.every((set) => set.length == 50), isTrue);
-    expect(
-      questions.every(
-        (question) =>
-            question.chapterNumber == chapter &&
-            question.options.length == 4 &&
-            question.correctIndex >= 0 &&
-            question.correctIndex < question.options.length &&
-            question.answer == question.options[question.correctIndex],
-      ),
-      isTrue,
+        expect(questions, hasLength(500));
+        expect(sets, hasLength(10));
+        expect(sets.every((set) => set.length == 50), isTrue);
+        expect(
+          questions.every(
+            (question) =>
+                question.chapterNumber == chapter &&
+                question.options.length == 4 &&
+                question.correctIndex >= 0 &&
+                question.correctIndex < question.options.length &&
+                question.answer == question.options[question.correctIndex],
+          ),
+          isTrue,
+        );
+        expect(
+          questions.map((question) => question.id).toSet(),
+          hasLength(500),
+        );
+        expect(
+          HistoryQuestionService.getQuestionsForChapter(9, chapter),
+          isEmpty,
+        );
+        expect(HistoryQuestionService.getQuestionsForChapter(10, 9), isEmpty);
+      },
     );
-    expect(questions.map((question) => question.id).toSet(), hasLength(500));
-    expect(HistoryQuestionService.getQuestionsForChapter(9, chapter), isEmpty);
-    expect(HistoryQuestionService.getQuestionsForChapter(10, 9), isEmpty);
-  });
   }
 }
