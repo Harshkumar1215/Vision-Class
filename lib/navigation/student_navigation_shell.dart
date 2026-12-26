@@ -6,7 +6,6 @@ import '../design_system/vision_spacing.dart';
 import '../screens/home_screen.dart';
 import '../screens/student_home_page.dart';
 import '../screens/all_subjects_screen.dart';
-import '../screens/practice/grammar_curriculum_screen.dart';
 import '../screens/exam/exam_information_screens.dart';
 import '../services/rewarded_hint_ad_manager.dart';
 import '../widgets/settings_ad_placements.dart';
@@ -105,102 +104,6 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
   }
 }
 
-class _PracticeNavigationPage extends StatelessWidget {
-  const _PracticeNavigationPage({required this.selectedClass});
-
-  final int selectedClass;
-
-  @override
-  Widget build(BuildContext context) => Scaffold(
-    appBar: AppBar(
-      title: const Text('MCQ Practice Hub'),
-      actions: [
-        IconButton(
-          onPressed: () => Navigator.pushNamed(context, '/student/bookmarks'),
-          icon: const Icon(Icons.bookmark_outline),
-          tooltip: 'Bookmarks',
-        ),
-      ],
-    ),
-    body: VisionScreenBody(
-      children: [
-        const VisionPremiumBanner(
-          title: 'Chapter & Subject Practice',
-          description: 'Untimed practice mode with instant answers, detailed explanations, and offline availability.',
-          icon: Icons.menu_book_rounded,
-        ),
-        const SizedBox(height: VisionSpacing.section),
-        const VisionSectionTitle('Practice Modes'),
-        const SizedBox(height: VisionSpacing.item),
-        _NavigationCardTile(
-          title: 'All Subjects',
-          subtitle:
-              'Browse subjects and chapter practice for Class $selectedClass',
-          icon: Icons.grid_view_rounded,
-          onTap: () => Navigator.push(
-            context,
-            MaterialPageRoute(
-              builder: (_) => AllSubjectsScreen(selectedClass: selectedClass),
-            ),
-          ),
-          accentColor: VisionColors.royalBlue,
-        ),
-        const SizedBox(height: VisionSpacing.section),
-        _NavigationCardTile(
-          title: 'Subject Practice Sets',
-          subtitle: 'Practice questions across chapters in one subject',
-          icon: Icons.library_books_outlined,
-          route: '/student/subject-sets',
-          accentColor: VisionColors.purple,
-        ),
-        const SizedBox(height: VisionSpacing.section),
-        const VisionSectionTitle('Grammar'),
-        const SizedBox(height: VisionSpacing.item),
-        for (final curriculum in GrammarCurriculum.values)
-          _NavigationCardTile(
-            title: curriculum.title,
-            subtitle: 'Browse shared grammar topics and practice sets',
-            icon: Icons.translate_outlined,
-            accentColor: VisionColors.royalBlue,
-            onTap: () => Navigator.push(
-              context,
-              MaterialPageRoute(
-                builder: (_) => GrammarCurriculumScreen(
-                  selectedClass: selectedClass,
-                  curriculum: curriculum,
-                ),
-              ),
-            ),
-          ),
-        const SizedBox(height: VisionSpacing.section),
-        const VisionSectionTitle('Revision & Review'),
-        const SizedBox(height: VisionSpacing.item),
-        const _NavigationCardTile(
-          title: 'Incorrect Questions Practice',
-          subtitle: 'Target weak areas and practice past missed questions',
-          icon: Icons.build_circle_outlined,
-          route: '/student/incorrect-practice',
-          accentColor: VisionColors.orange,
-        ),
-        const _NavigationCardTile(
-          title: 'Bookmarked Questions',
-          subtitle: 'Saved important questions for quick revision',
-          icon: Icons.bookmark_added_outlined,
-          route: '/student/bookmarks',
-          accentColor: VisionColors.goldenYellow,
-        ),
-        const _NavigationCardTile(
-          title: 'Practice History',
-          subtitle: 'Review accuracy, attempt counts & completion logs',
-          icon: Icons.history_rounded,
-          route: '/student/practice-history',
-          accentColor: VisionColors.royalBlue,
-        ),
-      ],
-    ),
-  );
-}
-
 class _ProfileNavigationPage extends StatelessWidget {
   const _ProfileNavigationPage({
     required this.isSelected,
@@ -237,23 +140,21 @@ class _NavigationCardTile extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.icon,
-    this.route,
-    this.onTap,
+    required this.onTap,
     required this.accentColor,
   });
 
   final String title;
   final String subtitle;
   final IconData icon;
-  final String? route;
-  final VoidCallback? onTap;
+  final VoidCallback onTap;
   final Color accentColor;
 
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.only(bottom: VisionSpacing.item),
     child: VisionCard(
-      onTap: onTap ?? () => Navigator.pushNamed(context, route!),
+      onTap: onTap,
       child: Row(
         children: [
           Container(

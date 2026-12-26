@@ -194,10 +194,7 @@ class LocalLearningStore {
 
   Future<Map<String, dynamic>> loadSettings() async {
     final prefs = await SharedPreferences.getInstance();
-    return {
-      ...defaultSettings,
-      ...?_readProfilePreferences(prefs, 'settings'),
-    };
+    return {...defaultSettings, ...?_readProfilePreferences(prefs, 'settings')};
   }
 
   Future<void> saveSettings(Map<String, dynamic> values) async {
@@ -226,7 +223,8 @@ class LocalLearningStore {
     String prefix,
   ) {
     final uid = prefs.getString('offline_uid') ?? _defaultOfflineUid;
-    final raw = prefs.getString('$prefix.$uid') ??
+    final raw =
+        prefs.getString('$prefix.$uid') ??
         (uid == _defaultOfflineUid
             ? prefs.getString('$prefix.$_legacyPreferenceSuffix')
             : null);

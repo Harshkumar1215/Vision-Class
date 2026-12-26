@@ -1,15 +1,14 @@
 import 'package:material_ui/material_ui.dart';
-
-import '../../design_system/practice_sets_gui.dart';
-import '../../design_system/vision_components.dart';
-
-import '../../services/local_learning_store.dart';
-
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
+import '../../design_system/practice_sets_gui.dart';
+import '../../design_system/vision_components.dart';
+import '../../services/hindi_question_service.dart';
+import '../../services/local_learning_store.dart';
 import '../../services/math_question_service.dart';
 import '../../services/science_question_service.dart';
-import '../../services/hindi_question_service.dart';
+import 'grammar_curriculum_screen.dart';
 import 'mcq_practice_page.dart';
 
 class PracticeCollectionsScreen extends StatefulWidget {
@@ -42,6 +41,20 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   }
 
   Map<String, Iterable<MCQQuestion> Function()> _banks(int grade) => {
+    if (grade == 10 && widget.record != null)
+      GrammarCurriculum.sanskrit.title: () sync* {
+        for (final (_, questions) in class10SanskritGrammarChapters) {
+          for (final question in questions) {
+            yield MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            );
+          }
+        }
+      },
     'Mathematics (गणित)': () sync* {
       for (final chapter in MathQuestionService.getMathChapters(grade)) {
         for (final q in MathQuestionService.getQuestionsForChapter(
@@ -107,7 +120,8 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
           classNumber: grade,
           setNumber: set,
           questions: questions,
-          showClassLabel: _showClassLabel,
+          showClassLabel:
+              _showClassLabel && subject != GrammarCurriculum.sanskrit.title,
         ),
       ),
     );

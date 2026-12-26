@@ -4,10 +4,6 @@ import 'dart:ui';
 import 'package:material_ui/material_ui.dart';
 
 import '../design_system/vision_colors.dart';
-import '../design_system/vision_feedback.dart';
-
-import 'math_chapter_list_screen.dart';
-import 'science_chapter_list_screen.dart';
 
 // =====================================================
 // VISION CLASS - SIGNATURE LIQUID GLASS THEME

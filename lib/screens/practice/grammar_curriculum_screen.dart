@@ -1,24 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
-import '../../data/class_10/sanskrit_grammar/chapter_01.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_02.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_03.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_04.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_05.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_06.dart';
-import '../../data/class_10/sanskrit_grammar/chapter_07.dart';
+import '../../data/class_10/sanskrit_grammar/sanskrit_grammar_question_bank.dart';
 import '../../design_system/vision_components.dart';
 import 'mcq_practice_page.dart';
-
-const _sanskritChapters = [
-  (Class10SanskritGrammarCh01.title, Class10SanskritGrammarCh01.questions),
-  (Class10SanskritGrammarCh02.title, Class10SanskritGrammarCh02.questions),
-  (Class10SanskritGrammarCh03.title, Class10SanskritGrammarCh03.questions),
-  (Class10SanskritGrammarCh04.title, Class10SanskritGrammarCh04.questions),
-  (Class10SanskritGrammarCh05.title, Class10SanskritGrammarCh05.questions),
-  (Class10SanskritGrammarCh06.title, Class10SanskritGrammarCh06.questions),
-  (Class10SanskritGrammarCh07.title, Class10SanskritGrammarCh07.questions),
-];
 
 enum GrammarCurriculum {
   sanskrit('Sanskrit Grammar', [
@@ -156,7 +140,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
     const setSize = 100;
     return [
       const VisionSectionTitle('Chapter Practice'),
-      for (final (title, questions) in _sanskritChapters)
+      for (final (title, questions) in class10SanskritGrammarChapters)
         ExpansionTile(
           title: Text(title),
           subtitle: Text('${questions.length} MCQs'),
