@@ -1,95 +1,85 @@
 import 'english_grammar_mcq.dart';
 
 class Class10EnglishGrammarCh02 {
-  static const String title = 'Verbs, Adverbs & Tenses';
+  static const String title = 'Pronouns';
 
   static const List<String> topics = [
-    'Verbs: Transitive & Intransitive',
-    'Adverbs & Types of Adverbs',
-    'Present, Past & Future Tenses',
-    'Perfect & Continuous Forms',
+    'Personal & Possessive Pronouns',
+    'Demonstrative & Relative Pronouns',
+    'Reflexive & Emphatic Pronouns',
+    'Indefinite & Interrogative Pronouns',
   ];
 
   static const questions = <EnglishGrammarMcq>[
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-001",
-      question: "Identify the tense: 'They have been playing cricket since morning.'",
-      options: [
-        "Present Continuous",
-        "Present Perfect Continuous",
-        "Past Perfect Continuous",
-        "Future Continuous"
-      ],
-      correctIndex: 1,
-      explanation: "Structure 'have + been + verb-ing' indicates Present Perfect Continuous Tense.",
+      question: "Which pronoun completes the sentence: 'This book belongs to Rohan; it is ______.'",
+      options: ["his", "him", "he", "himself"],
+      correctIndex: 0,
+      explanation: "'His' is a possessive pronoun showing ownership.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-002",
-      question: "Fill in the blank with the correct verb form: 'The sun ______ in the east.'",
-      options: ["rise", "rises", "is rising", "rose"],
+      question: "Identify the Relative Pronoun: 'The man who came yesterday was a doctor.'",
+      options: ["The", "who", "came", "was"],
       correctIndex: 1,
-      explanation: "Universal truths are expressed in Simple Present Tense using singular verb form 'rises'.",
+      explanation: "'Who' introduces a relative clause modifying 'The man'.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-003",
-      question: "Choose the appropriate adverb: 'She sang ______ at the concert.'",
-      options: ["beautiful", "beautifully", "beauty", "beautify"],
+      question: "Fill in the blank: 'She hurt ______ while playing tennis.'",
+      options: ["her", "herself", "hers", "she"],
       correctIndex: 1,
-      explanation: "'Beautifully' is an adverb of manner modifying the verb 'sang'.",
+      explanation: "'Herself' is a reflexive pronoun used when the action turns back on the subject.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-004",
-      question: "Fill in the blank: 'When I reached the station, the train ______.'",
-      options: ["had left", "has left", "left", "was leaving"],
+      question: "Which of the following is a Demonstrative Pronoun?",
+      options: ["This", "Each", "Myself", "Whom"],
       correctIndex: 0,
-      explanation: "When two past actions occur sequentially, the earlier completed action uses Past Perfect Tense ('had left').",
+      explanation: "'This', 'That', 'These', and 'Those' are demonstrative pronouns used to point out objects.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-005",
-      question: "Which of the following contains an Intransitive Verb?",
-      options: [
-        "He reads a newspaper.",
-        "The baby slept peacefully.",
-        "She wrote a letter.",
-        "They ate mangoes."
-      ],
-      correctIndex: 1,
-      explanation: "'Slept' does not require a direct object, so it is an intransitive verb.",
+      question: "Fill in the blank: '______ of the two boys won the prize.'",
+      options: ["Either", "Any", "Every", "All"],
+      correctIndex: 0,
+      explanation: "'Either' is used to refer to one of two persons or things.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-006",
-      question: "Identify the adverb in: 'He seldom comes late to school.'",
-      options: ["He", "seldom", "comes", "school"],
+      question: "Identify the Emphatic Pronoun: 'I myself solved the entire paper.'",
+      options: ["I", "myself", "solved", "entire"],
       correctIndex: 1,
-      explanation: "'Seldom' is an adverb of frequency modifying the verb 'comes'.",
+      explanation: "'Myself' places emphasis on the pronoun 'I' right after it.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-007",
-      question: "Fill in the correct tense: 'By next year, I ______ my graduation.'",
-      options: ["will complete", "will have completed", "completed", "have completed"],
-      correctIndex: 1,
-      explanation: "'By next year' signals a future completed action, requiring Future Perfect Tense ('will have completed').",
+      question: "Fill in the blank: 'The student ______ score is highest will get a scholarship.'",
+      options: ["who", "whom", "whose", "which"],
+      correctIndex: 2,
+      explanation: "'Whose' is the possessive relative pronoun indicating ownership of the score.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-008",
-      question: "Choose the correct option: 'Look! The bus ______.'",
-      options: ["comes", "is coming", "came", "has come"],
-      correctIndex: 1,
-      explanation: "'Look!' draws attention to an ongoing action at the moment of speech, requiring Present Continuous Tense ('is coming').",
+      question: "Which of the following is an Interrogative Pronoun?",
+      options: ["What", "Their", "Himself", "Those"],
+      correctIndex: 0,
+      explanation: "'What' is used to ask a question, making it an interrogative pronoun.",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-009",
-      question: "Fill in the blank: 'If you work hard, you ______ the exam.'",
-      options: ["pass", "will pass", "passed", "would pass"],
+      question: "Fill in the blank: 'Let you and ______ complete the project together.'",
+      options: ["I", "me", "myself", "mine"],
       correctIndex: 1,
-      explanation: "First conditional structure: 'If + Simple Present, Simple Future (will + base verb)'.",
+      explanation: "'Let' is followed by the objective case pronoun ('me').",
     ),
     EnglishGrammarMcq(
       id: "BSEB-10-ENG-02-010",
-      question: "Select the correct form: 'Neither Ramesh nor his friends ______ present yesterday.'",
-      options: ["was", "were", "is", "are"],
-      correctIndex: 1,
-      explanation: "When subjects are joined by 'neither... nor', the verb agrees with the closer subject ('friends' -> plural 'were').",
+      question: "Identify the Indefinite Pronoun: 'Somebody has left their umbrella behind.'",
+      options: ["Somebody", "left", "umbrella", "behind"],
+      correctIndex: 0,
+      explanation: "'Somebody' refers to an unspecified person, so it is an indefinite pronoun.",
     ),
   ];
 }
