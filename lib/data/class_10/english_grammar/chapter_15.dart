@@ -3247,4 +3247,817 @@ D) Disresponsible
 Answer: C) Irresponsible
 Explanation: The prefix "ir-" forms irresponsible, meaning not showing proper responsibility.
  
+ BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 15: Antonyms
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 6: PREFIX-BASED ANTONYMS
+(Remaining 30 MCQs)
+
+Q401. Choose the correct antonym of "Relevant".
+A) Inrelevant
+B) Irrelevant
+C) Disrelevant
+D) Imrelevant
+Answer: B) Irrelevant
+Explanation: The prefix "ir-" forms irrelevant, meaning not related to the subject.
+
+Q402. Choose the correct antonym of "Reversible".
+A) Disreversible
+B) Inreversible
+C) Imreversible
+D) Irreversible
+Answer: D) Irreversible
+Explanation: Irreversible means incapable of being reversed.
+
+Q403. Choose the correct antonym of "Resistible".
+A) Irresistible
+B) Inresistible
+C) Disresistible
+D) Imresistible
+Answer: A) Irresistible
+Explanation: The prefix "ir-" forms irresistible, meaning impossible to resist.
+
+Q404. Choose the correct antonym of "Replaceable".
+A) Inreplaceable
+B) Disreplaceable
+C) Irreplaceable
+D) Imreplaceable
+Answer: C) Irreplaceable
+Explanation: Irreplaceable means incapable of being replaced.
+
+Q405. Choose the correct antonym of "Respectful".
+A) Irrespectful
+B) Disrespectful
+C) Imrespectful
+D) Inrespectful
+Answer: B) Disrespectful
+Explanation: The prefix "dis-" forms disrespectful, meaning showing a lack of respect.
+
+Q406. Choose the correct antonym of "Similar".
+A) Dissimilar
+B) Imsimilar
+C) Ilsimilar
+D) Irsimilar
+Answer: A) Dissimilar
+Explanation: Dissimilar means different or not alike.
+
+Q407. Choose the correct antonym of "Satisfied".
+A) Insatisfied
+B) Imsatisfied
+C) Ilsatisfied
+D) Dissatisfied
+Answer: D) Dissatisfied
+Explanation: Dissatisfied means unhappy with a result or situation.
+
+Q408. Choose the correct antonym of "Trust".
+A) Intrust
+B) Imtrust
+C) Distrust
+D) Iltrust
+Answer: C) Distrust
+Explanation: Distrust means to lack confidence or trust in someone.
+
+Q409. Choose the correct antonym of "Like" as a verb.
+A) Unlike
+B) Dislike
+C) Inlike
+D) Imlike
+Answer: B) Dislike
+Explanation: Dislike means to find someone or something unpleasant.
+
+Q410. Choose the correct antonym of "Organised".
+A) Imorganised
+B) Ilorganised
+C) Irorganised
+D) Disorganised
+Answer: D) Disorganised
+Explanation: Disorganised means lacking proper order or arrangement.
+
+Q411. Choose the correct antonym of "Continue".
+A) Discontinue
+B) Incontinue
+C) Imcontinue
+D) Ilcontinue
+Answer: A) Discontinue
+Explanation: Discontinue means to stop an activity or process.
+
+Q412. Choose the correct antonym of "Qualified".
+A) Imqualified
+B) Ilqualified
+C) Unqualified
+D) Irqualified
+Answer: C) Unqualified
+Explanation: Unqualified means lacking the necessary qualifications.
+
+Q413. Choose the correct antonym of "Worthy".
+A) Inworthy
+B) Unworthy
+C) Disworthy
+D) Imworthy
+Answer: B) Unworthy
+Explanation: Unworthy means not deserving respect or attention.
+
+Q414. Choose the correct antonym of "Predictable".
+A) Unpredictable
+B) Impredictable
+C) Dispredictable
+D) Ilpredictable
+Answer: A) Unpredictable
+Explanation: Unpredictable means difficult or impossible to predict.
+
+Q415. Choose the correct antonym of "Recognisable".
+A) Inrecognisable
+B) Disrecognisable
+C) Imrecognisable
+D) Unrecognisable
+Answer: D) Unrecognisable
+Explanation: Unrecognisable means impossible or difficult to recognise.
+
+Q416. Choose the correct antonym of "Acceptable".
+A) Disacceptable
+B) Imacceptable
+C) Unacceptable
+D) Ilacceptable
+Answer: C) Unacceptable
+Explanation: Unacceptable means not satisfactory or permissible.
+
+Q417. Choose the correct antonym of "Avoidable".
+A) Inavoidable
+B) Unavoidable
+C) Disavoidable
+D) Imavoidable
+Answer: B) Unavoidable
+Explanation: Unavoidable means impossible to avoid.
+
+Q418. Choose the correct antonym of "Bearable".
+A) Disbearable
+B) Inbearable
+C) Imbearable
+D) Unbearable
+Answer: D) Unbearable
+Explanation: Unbearable means too unpleasant or difficult to tolerate.
+
+Q419. Choose the correct antonym of "Certain" using the appropriate negative prefix.
+A) Uncertain
+B) Imcertain
+C) Ilcertain
+D) Ircertain
+Answer: A) Uncertain
+Explanation: The prefix "un-" expresses doubt or lack of certainty.
+
+Q420. Choose the correct antonym of "Compatible".
+A) Discompatible
+B) Imcompatible
+C) Incompatible
+D) Ilcompatible
+Answer: C) Incompatible
+Explanation: Incompatible means unable to exist or work together successfully.
+
+Q421. Choose the correct antonym of "Consistent".
+A) Disconsistent
+B) Inconsistent
+C) Imconsistent
+D) Ilconsistent
+Answer: B) Inconsistent
+Explanation: Inconsistent means not remaining uniform or constant.
+
+Q422. Choose the correct antonym of "Convenient".
+A) Inconvenient
+B) Disconvenient
+C) Imconvenient
+D) Ilconvenient
+Answer: A) Inconvenient
+Explanation: Inconvenient means causing difficulty or discomfort.
+
+Q423. Choose the correct antonym of "Curable".
+A) Discurable
+B) Imcurable
+C) Ilcurable
+D) Incurable
+Answer: D) Incurable
+Explanation: Incurable means incapable of being cured.
+
+Q424. Choose the correct antonym of "Definite".
+A) Disdefinite
+B) Imdefinite
+C) Indefinite
+D) Ildefinite
+Answer: C) Indefinite
+Explanation: Indefinite means not clearly fixed or determined.
+
+Q425. Choose the correct antonym of "Sensitive".
+A) Dissensitive
+B) Insensitive
+C) Imsensitive
+D) Ilsensitive
+Answer: B) Insensitive
+Explanation: Insensitive means lacking sensitivity or awareness of others' feelings.
+
+Q426. Choose the correct antonym of "Accessible".
+A) Disaccessible
+B) Imaccessible
+C) Ilaccessible
+D) Inaccessible
+Answer: D) Inaccessible
+Explanation: Inaccessible means difficult or impossible to reach.
+
+Q427. Choose the correct antonym of "Personal" when describing an attitude or manner.
+A) Impersonal
+B) Inpersonal
+C) Dispersonal
+D) Ilpersonal
+Answer: A) Impersonal
+Explanation: Impersonal means lacking personal feelings or individual attention.
+
+Q428. Choose the correct antonym of "Perceptible".
+A) Inperceptible
+B) Disperceptible
+C) Imperceptible
+D) Ilperceptible
+Answer: C) Imperceptible
+Explanation: Imperceptible means too slight to be noticed.
+
+Q429. Choose the correct antonym of "Penetrable".
+A) Inpenetrable
+B) Impenetrable
+C) Dispenetrable
+D) Ilpenetrable
+Answer: B) Impenetrable
+Explanation: Impenetrable means impossible to pass through or enter.
+
+Q430. Choose the correct antonym of "Movable".
+A) Inmovable
+B) Dismovable
+C) Ilmovable
+D) Immovable
+Answer: D) Immovable
+Explanation: Immovable means incapable of being moved.
+
+
+TOPIC 7: CONTEXT AND TEXTBOOK VOCABULARY
+(70 MCQs)
+
+Q431. Choose the antonym of "Ancient" in the sentence: "India has an ancient civilisation."
+A) Historic
+B) Old
+C) Modern
+D) Traditional
+Answer: C) Modern
+Explanation: Ancient refers to the distant past, whereas modern refers to recent times.
+
+Q432. Choose the antonym of "Liberty" in the sentence: "Every individual deserves liberty."
+A) Freedom
+B) Slavery
+C) Independence
+D) Autonomy
+Answer: B) Slavery
+Explanation: Liberty means freedom, whereas slavery means being deprived of freedom.
+
+Q433. Choose the antonym of "Civilisation" in the sense of cultured social behaviour.
+A) Culture
+B) Refinement
+C) Development
+D) Barbarism
+Answer: D) Barbarism
+Explanation: Civilisation suggests cultured social behaviour, whereas barbarism suggests cruel or uncivilised behaviour.
+
+Q434. Choose the antonym of "Spiritual" in the sentence: "He believed in spiritual values."
+A) Material
+B) Religious
+C) Sacred
+D) Divine
+Answer: A) Material
+Explanation: Spiritual relates to the soul or spirit, whereas material relates to physical possessions.
+
+Q435. Choose the antonym of "Moral" in the sentence: "We should follow moral principles."
+A) Ethical
+B) Virtuous
+C) Immoral
+D) Righteous
+Answer: C) Immoral
+Explanation: Moral means following principles of right conduct, whereas immoral means violating them.
+
+Q436. Choose the antonym of "Contentment" in the sentence: "Simple living brings contentment."
+A) Satisfaction
+B) Dissatisfaction
+C) Happiness
+D) Fulfilment
+Answer: B) Dissatisfaction
+Explanation: Contentment means being satisfied, whereas dissatisfaction means being unhappy with a situation.
+
+Q437. Choose the antonym of "Virtue" in the sentence: "Truthfulness is a great virtue."
+A) Goodness
+B) Merit
+C) Morality
+D) Vice
+Answer: D) Vice
+Explanation: Virtue means a good moral quality, whereas vice means a bad moral habit or quality.
+
+Q438. Choose the antonym of "Ignorant" in the sentence: "Education prevents people from remaining ignorant."
+A) Knowledgeable
+B) Uneducated
+C) Uninformed
+D) Unaware
+Answer: A) Knowledgeable
+Explanation: Ignorant means lacking knowledge, whereas knowledgeable means having considerable knowledge.
+
+Q439. Choose the antonym of "Prosperity" in the sentence: "Education contributes to national prosperity."
+A) Wealth
+B) Success
+C) Poverty
+D) Affluence
+Answer: C) Poverty
+Explanation: Prosperity means economic success, whereas poverty means a lack of financial resources.
+
+Q440. Choose the antonym of "Selfish" in the sentence: "A selfish person thinks only of personal benefit."
+A) Greedy
+B) Selfless
+C) Self-centred
+D) Miserly
+Answer: B) Selfless
+Explanation: Selfish means caring mainly about oneself, whereas selfless means caring about others.
+
+Q441. Choose the antonym of "Cruel" in the sentence: "The cruel ruler mistreated his subjects."
+A) Harsh
+B) Merciless
+C) Ruthless
+D) Compassionate
+Answer: D) Compassionate
+Explanation: Cruel means causing suffering without sympathy, whereas compassionate means showing concern for others.
+
+Q442. Choose the antonym of "Oppression" in the sentence: "The people struggled against oppression."
+A) Liberation
+B) Tyranny
+C) Domination
+D) Persecution
+Answer: A) Liberation
+Explanation: Oppression means unjust control, whereas liberation means being freed from such control.
+
+Q443. Choose the antonym of "Independent" in the sentence: "India became an independent nation."
+A) Sovereign
+B) Autonomous
+C) Dependent
+D) Free
+Answer: C) Dependent
+Explanation: Independent means free from outside control, whereas dependent means relying on another authority.
+
+Q444. Choose the antonym of "Violent" in the sentence: "The protest became violent."
+A) Aggressive
+B) Peaceful
+C) Fierce
+D) Destructive
+Answer: B) Peaceful
+Explanation: Violent means involving physical force or harm, whereas peaceful means free from violence.
+
+Q445. Choose the antonym of "Discrimination" in the context of social treatment.
+A) Prejudice
+B) Bias
+C) Unfairness
+D) Equal treatment
+Answer: D) Equal treatment
+Explanation: Discrimination involves unfair treatment, whereas equal treatment gives people the same consideration.
+
+Q446. Choose the antonym of "Superior" in the sentence: "No person is naturally superior to another."
+A) Inferior
+B) Higher
+C) Greater
+D) Better
+Answer: A) Inferior
+Explanation: Superior means higher in status or quality, whereas inferior means lower.
+
+Q447. Choose the antonym of "Tolerance" in the sentence: "Tolerance promotes social harmony."
+A) Patience
+B) Acceptance
+C) Intolerance
+D) Understanding
+Answer: C) Intolerance
+Explanation: Tolerance means accepting differences, whereas intolerance means refusing to accept differences.
+
+Q448. Choose the antonym of "Despair" in the sentence: "The unfortunate incident filled him with despair."
+A) Sadness
+B) Hope
+C) Misery
+D) Hopelessness
+Answer: B) Hope
+Explanation: Despair means losing hope, whereas hope means expecting a positive outcome.
+
+Q449. Choose the antonym of "Misery" in the sentence: "The poor family lived in misery."
+A) Suffering
+B) Distress
+C) Unhappiness
+D) Happiness
+Answer: D) Happiness
+Explanation: Misery means great suffering or unhappiness, whereas happiness means pleasure or joy.
+
+Q450. Choose the antonym of "Sorrowful" in the sentence: "The woman looked sorrowful."
+A) Joyful
+B) Unhappy
+C) Gloomy
+D) Miserable
+Answer: A) Joyful
+Explanation: Sorrowful means full of sadness, whereas joyful means full of happiness.
+
+Q451. Choose the antonym of "Affection" in the sentence: "The mother showed great affection towards her child."
+A) Fondness
+B) Love
+C) Hatred
+D) Attachment
+Answer: C) Hatred
+Explanation: Affection means feelings of love, whereas hatred means intense dislike.
+
+Q452. Choose the antonym of "Admiration" in the sentence: "His achievements earned everyone's admiration."
+A) Appreciation
+B) Contempt
+C) Respect
+D) Esteem
+Answer: B) Contempt
+Explanation: Admiration means respect or approval, whereas contempt means strong disrespect.
+
+Q453. Choose the antonym of "Sacred" in the sentence: "The temple is considered a sacred place."
+A) Holy
+B) Divine
+C) Religious
+D) Profane
+Answer: D) Profane
+Explanation: Sacred means holy or religiously important, whereas profane means not sacred.
+
+Q454. Choose the antonym of "Eternal" in the sentence: "The poet speaks of eternal beauty."
+A) Temporary
+B) Everlasting
+C) Endless
+D) Permanent
+Answer: A) Temporary
+Explanation: Eternal means lasting forever, whereas temporary means lasting for a limited time.
+
+Q455. Choose the antonym of "Fragile" in the sentence: "The vase is extremely fragile."
+A) Delicate
+B) Breakable
+C) Sturdy
+D) Brittle
+Answer: C) Sturdy
+Explanation: Fragile means easily broken, whereas sturdy means strong and firmly built.
+
+Q456. Choose the antonym of "Vast" in the sentence: "The country has vast agricultural lands."
+A) Extensive
+B) Limited
+C) Immense
+D) Enormous
+Answer: B) Limited
+Explanation: Vast means very large in extent, whereas limited means restricted in extent.
+
+Q457. Choose the antonym of "Arid" in the sentence: "Few plants grow in the arid region."
+A) Dry
+B) Waterless
+C) Parched
+D) Moist
+Answer: D) Moist
+Explanation: Arid means extremely dry, whereas moist means containing moisture.
+
+Q458. Choose the antonym of "Barren" in the sentence: "The farmer tried to cultivate barren land."
+A) Fertile
+B) Unproductive
+C) Sterile
+D) Infertile
+Answer: A) Fertile
+Explanation: Barren land produces little or nothing, whereas fertile land supports plant growth.
+
+Q459. Choose the antonym of "Polluted" in the sentence: "The river became polluted."
+A) Contaminated
+B) Dirty
+C) Unpolluted
+D) Impure
+Answer: C) Unpolluted
+Explanation: Polluted means contaminated by harmful substances, whereas unpolluted means free from pollution.
+
+Q460. Choose the antonym of "Artificial" in the sentence: "The garden contains artificial flowers."
+A) Synthetic
+B) Natural
+C) Manufactured
+D) Imitation
+Answer: B) Natural
+Explanation: Artificial means made by humans, whereas natural means occurring in nature.
+
+Q461. Choose the antonym of "Tranquil" in the sentence: "The village was tranquil."
+A) Calm
+B) Peaceful
+C) Serene
+D) Turbulent
+Answer: D) Turbulent
+Explanation: Tranquil means calm and peaceful, whereas turbulent means disturbed or unsettled.
+
+Q462. Choose the antonym of "Solitary" in the sentence: "He led a solitary life."
+A) Social
+B) Lonely
+C) Isolated
+D) Secluded
+Answer: A) Social
+Explanation: Solitary means spending time alone, whereas social means interacting with others.
+
+Q463. Choose the antonym of "Crowded" in the sentence: "The railway platform was crowded."
+A) Packed
+B) Congested
+C) Empty
+D) Overfilled
+Answer: C) Empty
+Explanation: Crowded means full of people, whereas empty means containing no people.
+
+Q464. Choose the antonym of "Remote" in the sentence: "They lived in a remote village."
+A) Distant
+B) Nearby
+C) Faraway
+D) Isolated
+Answer: B) Nearby
+Explanation: Remote means situated far away, whereas nearby means situated close.
+
+Q465. Choose the antonym of "Steep" in the sentence: "The travellers climbed a steep slope."
+A) Sharp
+B) Abrupt
+C) Precipitous
+D) Gentle
+Answer: D) Gentle
+Explanation: A steep slope rises sharply, whereas a gentle slope rises gradually.
+
+Q466. Choose the antonym of "Radiant" in the sentence: "The radiant sunlight filled the room."
+A) Dim
+B) Brilliant
+C) Shining
+D) Glowing
+Answer: A) Dim
+Explanation: Radiant means shining brightly, whereas dim means giving little light.
+
+Q467. Choose the antonym of "Gloom" in the sentence: "The room was filled with gloom."
+A) Darkness
+B) Dimness
+C) Brightness
+D) Shadow
+Answer: C) Brightness
+Explanation: Gloom refers to darkness or poor light, whereas brightness refers to strong light.
+
+Q468. Choose the antonym of "Concealed" in the sentence: "The treasure remained concealed."
+A) Hidden
+B) Exposed
+C) Covered
+D) Secret
+Answer: B) Exposed
+Explanation: Concealed means hidden from view, whereas exposed means uncovered or visible.
+
+Q469. Choose the antonym of "Obscure" in the sentence: "The meaning of the poem was obscure."
+A) Vague
+B) Unclear
+C) Confusing
+D) Clear
+Answer: D) Clear
+Explanation: Obscure means difficult to understand, whereas clear means easy to understand.
+
+Q470. Choose the antonym of "Explicit" in the sentence: "The instructions were explicit."
+A) Implicit
+B) Definite
+C) Direct
+D) Express
+Answer: A) Implicit
+Explanation: Explicit means clearly stated, whereas implicit means suggested without being directly stated.
+
+Q471. Choose the antonym of "Concise" in the sentence: "The writer gave a concise explanation."
+A) Brief
+B) Short
+C) Wordy
+D) Compact
+Answer: C) Wordy
+Explanation: Concise means expressing ideas in few words, whereas wordy means using too many words.
+
+Q472. Choose the antonym of "Literal" in the sentence: "The student understood the literal meaning."
+A) Exact
+B) Figurative
+C) Direct
+D) Word-for-word
+Answer: B) Figurative
+Explanation: Literal refers to the ordinary meaning of words, whereas figurative refers to a non-literal meaning.
+
+Q473. Choose the antonym of "Objective" in the sentence: "The journalist presented an objective report."
+A) Neutral
+B) Unbiased
+C) Impartial
+D) Subjective
+Answer: D) Subjective
+Explanation: Objective means based on facts, whereas subjective means influenced by personal opinions.
+
+Q474. Choose the antonym of "Abstract" in the sentence: "Freedom is an abstract concept."
+A) Concrete
+B) Theoretical
+C) Conceptual
+D) Intangible
+Answer: A) Concrete
+Explanation: Abstract refers to ideas, whereas concrete refers to things that can be physically experienced.
+
+Q475. Choose the antonym of "Authentic" in the sentence: "The museum displayed an authentic painting."
+A) Original
+B) Genuine
+C) Counterfeit
+D) Real
+Answer: C) Counterfeit
+Explanation: Authentic means genuine, whereas counterfeit means falsely made to appear genuine.
+
+Q476. Choose the antonym of "Reliable" in the sentence: "He is a reliable source of information."
+A) Dependable
+B) Unreliable
+C) Trustworthy
+D) Credible
+Answer: B) Unreliable
+Explanation: Reliable means worthy of trust, whereas unreliable means not worthy of trust.
+
+Q477. Choose the antonym of "Rural" in the sentence: "The government introduced a rural development programme."
+A) Agricultural
+B) Countryside
+C) Village-based
+D) Urban
+Answer: D) Urban
+Explanation: Rural relates to villages and the countryside, whereas urban relates to towns and cities.
+
+Q478. Choose the antonym of "Native" in the sentence: "The region contains many native plant species."
+A) Foreign
+B) Indigenous
+C) Local
+D) Original
+Answer: A) Foreign
+Explanation: Native means originating in a particular region, whereas foreign means originating elsewhere.
+
+Q479. Choose the antonym of "Traditional" in the sentence: "The villagers followed traditional farming methods."
+A) Conventional
+B) Customary
+C) Modern
+D) Established
+Answer: C) Modern
+Explanation: Traditional means following long-established practices, whereas modern means using recent methods.
+
+Q480. Choose the antonym of "Conservative" in the sentence: "He held conservative views on social reform."
+A) Traditional
+B) Progressive
+C) Conventional
+D) Orthodox
+Answer: B) Progressive
+Explanation: Conservative views favour established practices, whereas progressive views favour reform and change.
+
+Q481. Choose the antonym of "Complicated" in the sentence: "The teacher explained a complicated problem."
+A) Complex
+B) Difficult
+C) Intricate
+D) Simple
+Answer: D) Simple
+Explanation: Complicated means difficult to understand, whereas simple means easy to understand.
+
+Q482. Choose the antonym of "Abnormal" in the sentence: "The doctor noticed an abnormal condition."
+A) Normal
+B) Unusual
+C) Irregular
+D) Atypical
+Answer: A) Normal
+Explanation: Abnormal means different from what is usual, whereas normal means following the usual pattern.
+
+Q483. Choose the antonym of "Rigid" in the sentence: "The school followed a rigid timetable."
+A) Strict
+B) Fixed
+C) Flexible
+D) Inflexible
+Answer: C) Flexible
+Explanation: Rigid means difficult to change, whereas flexible means capable of being adjusted.
+
+Q484. Choose the antonym of "Lenient" in the sentence: "The teacher was lenient towards the students."
+A) Tolerant
+B) Strict
+C) Forgiving
+D) Merciful
+Answer: B) Strict
+Explanation: Lenient means not very strict, whereas strict means demanding obedience to rules.
+
+Q485. Choose the antonym of "Reckless" in the sentence: "The reckless driver ignored the traffic rules."
+A) Careless
+B) Rash
+C) Irresponsible
+D) Cautious
+Answer: D) Cautious
+Explanation: Reckless means acting without proper care, whereas cautious means acting carefully.
+
+Q486. Choose the antonym of "Timid" in the sentence: "The timid child hesitated to speak."
+A) Bold
+B) Shy
+C) Fearful
+D) Nervous
+Answer: A) Bold
+Explanation: Timid means lacking confidence or courage, whereas bold means showing confidence or courage.
+
+Q487. Choose the antonym of "Vigorous" in the sentence: "The athlete performed vigorous exercises."
+A) Energetic
+B) Strenuous
+C) Gentle
+D) Intense
+Answer: C) Gentle
+Explanation: Vigorous means requiring considerable energy, whereas gentle means involving little force or effort.
+
+Q488. Choose the antonym of "Industrious" in the sentence: "The industrious student completed every assignment."
+A) Hardworking
+B) Idle
+C) Diligent
+D) Productive
+Answer: B) Idle
+Explanation: Industrious means hardworking, whereas idle means not working or being active.
+
+Q489. Choose the antonym of "Neglect" in the sentence: "We should never neglect our responsibilities."
+A) Ignore
+B) Overlook
+C) Disregard
+D) Attend to
+Answer: D) Attend to
+Explanation: Neglect means to fail to give proper attention, whereas attend to means to give necessary attention.
+
+Q490. Choose the antonym of "Abandon" in the sentence: "The owner decided to abandon the project."
+A) Continue
+B) Quit
+C) Desert
+D) Give up
+Answer: A) Continue
+Explanation: Abandon means to give up something, whereas continue means to carry on with it.
+
+Q491. Choose the antonym of "Conserve" in the sentence: "We must conserve natural resources."
+A) Preserve
+B) Protect
+C) Waste
+D) Save
+Answer: C) Waste
+Explanation: Conserve means to use resources carefully, whereas waste means to use them unnecessarily.
+
+Q492. Choose the antonym of "Restrict" in the sentence: "The authorities decided to restrict public access."
+A) Limit
+B) Allow
+C) Control
+D) Prohibit
+Answer: B) Allow
+Explanation: Restrict means to limit access, whereas allow means to permit access.
+
+Q493. Choose the antonym of "Suppress" in the sentence: "The ruler attempted to suppress public opinion."
+A) Silence
+B) Restrain
+C) Stifle
+D) Encourage
+Answer: D) Encourage
+Explanation: Suppress means to prevent expression, whereas encourage means to support expression.
+
+Q494. Choose the antonym of "Condemn" in the sentence: "The committee decided to condemn his conduct."
+A) Praise
+B) Criticise
+C) Denounce
+D) Disapprove
+Answer: A) Praise
+Explanation: Condemn means to express strong disapproval, whereas praise means to express approval.
+
+Q495. Choose the antonym of "Exaggerate" in the sentence: "Do not exaggerate the importance of the incident."
+A) Overstate
+B) Magnify
+C) Understate
+D) Amplify
+Answer: C) Understate
+Explanation: Exaggerate means to describe something as greater than it is, whereas understate means to describe it as less important than it is.
+
+Q496. Choose the antonym of "Awareness" in the sentence: "Education creates awareness about social issues."
+A) Understanding
+B) Unawareness
+C) Knowledge
+D) Consciousness
+Answer: B) Unawareness
+Explanation: Awareness means having knowledge of something, whereas unawareness means lacking such knowledge.
+
+Q497. Choose the antonym of "Cooperation" in the sentence: "Cooperation is necessary for collective progress."
+A) Collaboration
+B) Coordination
+C) Partnership
+D) Non-cooperation
+Answer: D) Non-cooperation
+Explanation: Cooperation means working together, whereas non-cooperation means refusing to work together.
+
+Q498. Choose the antonym of "Stability" in the sentence: "Economic stability is important for development."
+A) Instability
+B) Balance
+C) Steadiness
+D) Security
+Answer: A) Instability
+Explanation: Stability means remaining steady, whereas instability means lacking steadiness.
+
+Q499. Choose the antonym of "Triumph" in the sentence: "The team's triumph delighted everyone."
+A) Victory
+B) Success
+C) Defeat
+D) Achievement
+Answer: C) Defeat
+Explanation: Triumph means a great victory, whereas defeat means failure to win.
+
+Q500. Choose the antonym of "Immortality" in the sentence: "The poet reflects upon the idea of immortality."
+A) Eternity
+B) Mortality
+C) Everlasting existence
+D) Deathlessness
+Answer: B) Mortality
+Explanation: Immortality means the ability to live forever, whereas mortality means being subject to death.
+
+
  
