@@ -806,3 +806,803 @@ Answer: C) Their use depends on the initial sound of the following word.
 Explanation: The choice between "a" and "an" depends on pronunciation rather than spelling.
 
 
+Q101. I bought a novel yesterday. ___ novel is about friendship.
+A) An
+B) A
+C) The
+D) No article
+Answer: C) The
+Explanation: "The" refers to the novel already mentioned.
+
+Q102. He is ___ FBI officer.
+A) An
+B) A
+C) The
+D) No article
+Answer: A) An
+Explanation: The abbreviation "FBI" begins with the vowel sound /ef/.
+
+Q103. She wants to become ___ professional photographer.
+A) An
+B) No article
+C) The
+D) A
+Answer: D) A
+Explanation: "Professional" begins with a consonant sound.
+
+Q104. ___ United Kingdom consists of four countries.
+A) An
+B) The
+C) A
+D) No article
+Answer: B) The
+Explanation: The United Kingdom conventionally takes the definite article.
+
+Q105. He suffered ___ injury during the match.
+A) An
+B) A
+C) No article
+D) Some
+Answer: A) An
+Explanation: "Injury" begins with a vowel sound.
+
+Q106. She is learning to play ___ violin.
+A) An
+B) A
+C) The
+D) Many
+Answer: C) The
+Explanation: The definite article is traditionally used before musical instruments after "play".
+
+Q107. He is ___ European researcher.
+A) An
+B) A
+C) No article
+D) Many
+Answer: B) A
+Explanation: "European" begins with the consonant sound /y/.
+
+Q108. ___ North Pole is located in the Arctic region.
+A) A
+B) An
+C) No article
+D) The
+Answer: D) The
+Explanation: The definite article is used before the names of geographical poles.
+
+Q109. She gave ___ emotional speech.
+A) An
+B) A
+C) No article
+D) Many
+Answer: A) An
+Explanation: "Emotional" begins with a vowel sound.
+
+Q110. He earns ₹500 ___ day.
+A) An
+B) The
+C) A
+D) No article
+Answer: C) A
+Explanation: "A" can express a rate or frequency meaning "per".
+
+Q111. ___ Quran is the sacred book of Islam.
+A) A
+B) The
+C) An
+D) No article
+Answer: B) The
+Explanation: The name Quran conventionally takes the definite article.
+
+Q112. She bought ___ eight-year-old horse.
+A) A
+B) No article
+C) Many
+D) An
+Answer: D) An
+Explanation: "Eight" begins with a vowel sound.
+
+Q113. He is ___ well-known author.
+A) A
+B) An
+C) No article
+D) Many
+Answer: A) A
+Explanation: "Well-known" begins with a consonant sound.
+
+Q114. ___ more carefully you work, the fewer mistakes you make.
+A) A
+B) An
+C) The
+D) No article
+Answer: C) The
+Explanation: The comparative construction "the...the" expresses proportional change.
+
+Q115. She is ___ S.D.O. in this district.
+A) A
+B) An
+C) No article
+D) Many
+Answer: B) An
+Explanation: The abbreviation "S.D.O." begins with the vowel sound /es/.
+
+Q116. ___ Persian Gulf lies in Western Asia.
+A) A
+B) An
+C) No article
+D) The
+Answer: D) The
+Explanation: The definite article is used before the names of major gulfs.
+
+Q117. Which sentence uses the correct article?
+A) He is a historian.
+B) He is an historian.
+C) He is historian.
+D) He is many historian.
+Answer: A) He is a historian.
+Explanation: In standard pronunciation, the initial "h" in "historian" is pronounced.
+
+Q118. Which sentence contains an incorrect article?
+A) She is an artist.
+B) He is a useful person.
+C) He is an one-eyed man.
+D) She is a university student.
+Answer: C) He is an one-eyed man.
+Explanation: "One-eyed" begins with the consonant sound /w/ and requires "a".
+
+Q119. Which article identifies a particular person or object known to the speaker and listener?
+A) A
+B) The
+C) An
+D) No article
+Answer: B) The
+Explanation: "The" is the definite article and identifies a specific referent.
+
+Q120. Which of the following expressions is grammatically correct?
+A) An useful instrument
+B) A honest employee
+C) An European country
+D) An unusual experience
+Answer: D) An unusual experience
+Explanation: "Unusual" begins with a vowel sound and requires "an".
+
+Q121. ___ India is a democratic country.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: Most country names do not require an article.
+
+Q122. She speaks ___ English fluently.
+A) No article
+B) The
+C) An
+D) A
+Answer: A) No article
+Explanation: Articles are generally omitted before the names of languages.
+
+Q123. We usually have ___ breakfast at eight o'clock.
+A) A
+B) An
+C) The
+D) No article
+Answer: D) No article
+Explanation: Articles are generally omitted before the names of ordinary meals.
+
+Q124. He goes to ___ school every morning to study.
+A) The
+B) A
+C) No article
+D) An
+Answer: C) No article
+Explanation: "School" takes no article when referring to its usual educational purpose.
+
+Q125. ___ honesty is an important moral quality.
+A) No article
+B) The
+C) A
+D) An
+Answer: A) No article
+Explanation: Abstract nouns used in a general sense do not require an article.
+
+Q126. My brother plays ___ cricket every Sunday.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: Articles are omitted before the names of sports.
+
+Q127. She lives in ___ Patna.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: The names of cities generally do not take articles.
+
+Q128. ___ gold is a precious metal.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Material nouns used in a general sense take no article.
+
+Q129. He goes to ___ bed at ten o'clock every night.
+A) No article
+B) The
+C) A
+D) An
+Answer: A) No article
+Explanation: The expression "go to bed" does not require an article.
+
+Q130. We travelled to Delhi by ___ train.
+A) A
+B) The
+C) An
+D) No article
+Answer: D) No article
+Explanation: Articles are omitted in expressions such as "by train".
+
+Q131. ___ Mount Everest is located in the Himalayas.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: Individual mountain names generally do not require articles.
+
+Q132. She is studying ___ mathematics.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Articles are generally omitted before academic subjects.
+
+Q133. ___ water is necessary for survival.
+A) No article
+B) A
+C) An
+D) The
+Answer: A) No article
+Explanation: Uncountable nouns used in a general sense take no article.
+
+Q134. They play ___ football after school.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: The names of games and sports normally take no article.
+
+Q135. My sister studies ___ history at college.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: "History" as an academic subject requires no article.
+
+Q136. ___ happiness cannot always be bought with money.
+A) The
+B) A
+C) No article
+D) An
+Answer: C) No article
+Explanation: Abstract nouns referring to general ideas do not require articles.
+
+Q137. We shall meet on ___ Monday.
+A) No article
+B) The
+C) A
+D) An
+Answer: A) No article
+Explanation: Names of days generally take no article.
+
+Q138. She went ___ home after completing her work.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: The expression "go home" does not require an article.
+
+Q139. ___ Bihar is a state in eastern India.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: Names of states generally do not require articles.
+
+Q140. He usually has ___ lunch at school.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Articles are normally omitted before ordinary meals.
+
+Q141. ___ silver is used in making ornaments.
+A) No article
+B) A
+C) An
+D) The
+Answer: A) No article
+Explanation: Material nouns used generally do not take articles.
+
+Q142. She travels to work by ___ bus.
+A) A
+B) The
+C) An
+D) No article
+Answer: D) No article
+Explanation: No article is used in the expression "by bus".
+
+Q143. ___ December is the last month of the year.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: Names of months generally do not take articles.
+
+Q144. He speaks ___ Hindi at home.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Names of languages generally require no article.
+
+Q145. ___ children need love and care.
+A) No article
+B) A
+C) An
+D) The
+Answer: A) No article
+Explanation: Plural countable nouns used in a general sense take no article.
+
+Q146. She goes to ___ church every Sunday to worship.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: No article is used when "church" refers to its usual religious purpose.
+
+Q147. He is learning ___ French.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: Articles are omitted before language names.
+
+Q148. ___ iron is widely used in construction.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Material nouns used generally require no article.
+
+Q149. We reached the village before ___ sunset.
+A) No article
+B) A
+C) An
+D) Many
+Answer: A) No article
+Explanation: The expression "before sunset" normally takes no article.
+
+Q150. He is still at ___ work.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: "At work" is a fixed expression without an article.
+
+Q151. ___ education plays an important role in society.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: "Education" is used here as a general abstract concept.
+
+Q152. My grandfather enjoys playing ___ chess.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: Names of games generally take no article.
+
+Q153. They travelled across the city on ___ foot.
+A) No article
+B) The
+C) A
+D) An
+Answer: A) No article
+Explanation: "On foot" is a fixed expression without an article.
+
+Q154. ___ Asia is the largest continent.
+A) The
+B) A
+C) An
+D) No article
+Answer: D) No article
+Explanation: Names of continents generally do not take articles.
+
+Q155. The prisoner was sent to ___ prison to serve his sentence.
+A) The
+B) No article
+C) A
+D) An
+Answer: B) No article
+Explanation: "Prison" takes no article when referring to its usual institutional purpose.
+
+Q156. ___ milk contains important nutrients.
+A) A
+B) The
+C) No article
+D) An
+Answer: C) No article
+Explanation: "Milk" is an uncountable noun used in a general sense.
+
+Q157. Which sentence correctly omits the article?
+A) She speaks Bengali fluently.
+B) She speaks a Bengali fluently.
+C) She speaks an Bengali fluently.
+D) She speaks the Bengali fluently.
+Answer: A) She speaks Bengali fluently.
+Explanation: Language names generally take no article.
+
+Q158. Which sentence contains an unnecessary article?
+A) He goes to school every day.
+B) She travels by train.
+C) They play hockey.
+D) He speaks the Hindi fluently.
+Answer: D) He speaks the Hindi fluently.
+Explanation: The article "the" is unnecessary before the language name "Hindi".
+
+Q159. Which expression correctly omits the article?
+A) By a bus
+B) By air
+C) By an air
+D) By the air
+Answer: B) By air
+Explanation: Expressions describing modes of transport generally omit articles after "by".
+
+Q160. When are articles generally omitted before plural countable nouns?
+A) When referring to a previously mentioned group
+B) When identifying a particular group
+C) When referring to things or people in a general sense
+D) When the nouns follow a superlative adjective
+Answer: C) When referring to things or people in a general sense
+Explanation: General plural nouns normally do not require articles.
+
+Q161. ___ book in my hand belongs to Ravi.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" refers to a singular object near the speaker.
+
+Q162. ___ mountains in the distance are covered with snow.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" refers to plural objects far from the speaker.
+
+Q163. ___ pencils here on my desk are new.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" refers to plural objects near the speaker.
+
+Q164. Look at ___ bird sitting on the distant tree.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" refers to a singular object at a distance.
+
+Q165. ___ mobile phone I am holding is mine.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" is used before a nearby singular noun.
+
+Q166. Can you see ___ stars far above us?
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" identifies distant plural objects.
+
+Q167. ___ flowers beside me are beautiful.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" is used before nearby plural nouns.
+
+Q168. ___ building across the river is a hospital.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" identifies a distant singular building.
+
+Q169. ___ chair beside me is comfortable.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" refers to a nearby singular object.
+
+Q170. ___ houses on the opposite hill belong to farmers.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" is used for plural objects at a distance.
+
+Q171. ___ mangoes in my basket are ripe.
+A) This
+B) These
+C) That
+D) Much
+Answer: B) These
+Explanation: "These" refers to nearby plural countable nouns.
+
+Q172. Who owns ___ bicycle parked over there?
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" refers to a distant singular bicycle.
+
+Q173. ___ notebook here is for my English homework.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" is appropriate for a singular object near the speaker.
+
+Q174. ___ birds flying far above the mountains are migrating.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" refers to distant plural objects or animals.
+
+Q175. ___ shoes I am holding are too small.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" is used for plural objects close to the speaker.
+
+Q176. Look at ___ ship on the distant horizon.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" identifies a singular object far away.
+
+Q177. ___ glass of water beside me is cold.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" modifies a nearby singular noun.
+
+Q178. ___ trees at the far end of the field are very tall.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" refers to distant plural nouns.
+
+Q179. ___ photographs in my hands were taken yesterday.
+A) This
+B) These
+C) That
+D) Much
+Answer: B) These
+Explanation: "These" refers to plural objects near the speaker.
+
+Q180. ___ man standing across the street is my uncle.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" is used before a singular noun at a distance.
+
+Q181. Which demonstrative determiner refers to a nearby singular noun?
+A) This
+B) Those
+C) These
+D) Many
+Answer: A) This
+Explanation: "This" identifies one person or thing near the speaker.
+
+Q182. Which demonstrative determiner refers to distant plural nouns?
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" identifies multiple people or things at a distance.
+
+Q183. ___ apples here on the table are fresh.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" agrees with the plural noun "apples" and indicates nearness.
+
+Q184. ___ temple on the distant hill is very old.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" identifies a distant singular object.
+
+Q185. Which sentence correctly uses a demonstrative determiner?
+A) This pen is mine.
+B) These pen is mine.
+C) Those pen is mine.
+D) This pens are mine.
+Answer: A) This pen is mine.
+Explanation: "This" agrees with the singular noun "pen".
+
+Q186. Which sentence contains an incorrect demonstrative determiner?
+A) These books are interesting.
+B) That house is beautiful.
+C) This flowers are fresh.
+D) Those students are intelligent.
+Answer: C) This flowers are fresh.
+Explanation: The plural noun "flowers" requires "these" or "those".
+
+Q187. ___ documents here in my folder are important.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" refers to nearby plural documents.
+
+Q188. ___ cloud far above the mountain looks dark.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" refers to a distant singular cloud.
+
+Q189. ___ room we are standing in is our classroom.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" identifies the singular room where the speaker is present.
+
+Q190. ___ children playing at the far end of the park are my neighbours.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" identifies distant plural people.
+
+Q191. ___ coins in my palm are very old.
+A) That
+B) These
+C) This
+D) Much
+Answer: B) These
+Explanation: "These" is used for nearby plural objects.
+
+Q192. ___ bridge visible far across the valley was built recently.
+A) These
+B) Those
+C) Many
+D) That
+Answer: D) That
+Explanation: "That" refers to a distant singular bridge.
+
+Q193. ___ cup beside my plate is empty.
+A) This
+B) These
+C) Those
+D) Many
+Answer: A) This
+Explanation: "This" modifies a nearby singular countable noun.
+
+Q194. ___ shops on the opposite side of the road are closed.
+A) This
+B) That
+C) Those
+D) Much
+Answer: C) Those
+Explanation: "Those" refers to plural objects located away from the speaker.
+
+Q195. Which is the plural form of the demonstrative determiner "this"?
+A) That
+B) These
+C) Those
+D) It
+Answer: B) These
+Explanation: "These" is the plural form of "this".
+
+Q196. Which is the plural form of the demonstrative determiner "that"?
+A) This
+B) These
+C) They
+D) Those
+Answer: D) Those
+Explanation: "Those" is the plural form of "that".
+
+Q197. Identify the demonstrative determiner in the sentence: "These students are preparing for the examination."
+A) These
+B) Students
+C) Preparing
+D) Examination
+Answer: A) These
+Explanation: "These" identifies the particular group of students.
+
+Q198. Identify the demonstrative determiner in the sentence: "That painting is very expensive."
+A) Painting
+B) Very
+C) That
+D) Expensive
+Answer: C) That
+Explanation: "That" identifies a particular painting.
+
+Q199. Which sentence correctly refers to several nearby objects?
+A) This books are new.
+B) These books are new.
+C) That books are new.
+D) These book is new.
+Answer: B) These books are new.
+Explanation: "These" agrees with the plural noun "books" and indicates nearness.
+
+Q200. Which statement about demonstrative determiners is correct?
+A) "This" and "that" are used only with plural nouns.
+B) "These" and "those" are used only with singular nouns.
+C) All demonstrative determiners indicate the same distance.
+D) "This" and "that" indicate singular nouns, while "these" and "those" indicate plural nouns.
+Answer: D) "This" and "that" indicate singular nouns, while "these" and "those" indicate plural nouns.
+Explanation: Demonstrative determiners indicate number and relative distance from the speaker.
+
