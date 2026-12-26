@@ -2432,4 +2432,819 @@ Answer: C) Arrogant
 Explanation: Humble means not having excessive pride, whereas arrogant means showing excessive self-importance.
 
 
-  
+  BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 15: Antonyms
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 4: ADJECTIVE ANTONYMS
+(Remaining 30 MCQs)
+
+Q301. Choose the antonym of "Hostile".
+A) Aggressive
+B) Friendly
+C) Unfriendly
+D) Antagonistic
+Answer: B) Friendly
+Explanation: Hostile means showing opposition or dislike, whereas friendly means showing kindness.
+
+Q302. Choose the antonym of "Horizontal".
+A) Flat
+B) Level
+C) Parallel to the ground
+D) Vertical
+Answer: D) Vertical
+Explanation: Horizontal means parallel to the ground, whereas vertical means upright.
+
+Q303. Choose the antonym of "Hollow".
+A) Solid
+B) Empty
+C) Vacant
+D) Unfilled
+Answer: A) Solid
+Explanation: Hollow means having an empty space inside, whereas solid means having no hollow space.
+
+Q304. Choose the antonym of "Immense".
+A) Huge
+B) Vast
+C) Tiny
+D) Enormous
+Answer: C) Tiny
+Explanation: Immense means extremely large, whereas tiny means extremely small.
+
+Q305. Choose the antonym of "Immortal".
+A) Eternal
+B) Mortal
+C) Everlasting
+D) Deathless
+Answer: B) Mortal
+Explanation: Immortal means living forever, whereas mortal means subject to death.
+
+Q306. Choose the antonym of "Intelligent".
+A) Foolish
+B) Bright
+C) Clever
+D) Brilliant
+Answer: A) Foolish
+Explanation: Intelligent means showing understanding, whereas foolish means lacking good judgement.
+
+Q307. Choose the antonym of "Intentional".
+A) Deliberate
+B) Planned
+C) Purposeful
+D) Accidental
+Answer: D) Accidental
+Explanation: Intentional means done on purpose, whereas accidental means happening unintentionally.
+
+Q308. Choose the antonym of "Junior".
+A) Younger
+B) Subordinate
+C) Senior
+D) Lower-ranking
+Answer: C) Senior
+Explanation: Junior means lower in age or rank, whereas senior means higher in age or rank.
+
+Q309. Choose the antonym of "Liberal" in the sense of willingness to spend.
+A) Generous
+B) Miserly
+C) Open-handed
+D) Giving
+Answer: B) Miserly
+Explanation: Liberal means generous in giving, whereas miserly means unwilling to spend or give.
+
+Q310. Choose the antonym of "Logical".
+A) Rational
+B) Reasonable
+C) Sensible
+D) Illogical
+Answer: D) Illogical
+Explanation: Logical means based on sound reasoning, whereas illogical means lacking sound reasoning.
+
+Q311. Choose the antonym of "Loyal".
+A) Disloyal
+B) Faithful
+C) Devoted
+D) Trustworthy
+Answer: A) Disloyal
+Explanation: Loyal means remaining faithful, whereas disloyal means failing to remain faithful.
+
+Q312. Choose the antonym of "Mature".
+A) Developed
+B) Grown-up
+C) Immature
+D) Adult
+Answer: C) Immature
+Explanation: Mature means fully developed, whereas immature means not fully developed.
+
+Q313. Choose the antonym of "Meagre".
+A) Insufficient
+B) Abundant
+C) Scanty
+D) Limited
+Answer: B) Abundant
+Explanation: Meagre means very small or insufficient in quantity, whereas abundant means plentiful.
+
+Q314. Choose the antonym of "Merciful".
+A) Merciless
+B) Compassionate
+C) Forgiving
+D) Sympathetic
+Answer: A) Merciless
+Explanation: Merciful means showing compassion, whereas merciless means showing no mercy.
+
+Q315. Choose the antonym of "Mild".
+A) Gentle
+B) Moderate
+C) Soft
+D) Severe
+Answer: D) Severe
+Explanation: Mild means not very strong or serious, whereas severe means very strong or serious.
+
+Q316. Choose the antonym of "Mobile".
+A) Movable
+B) Portable
+C) Stationary
+D) Transportable
+Answer: C) Stationary
+Explanation: Mobile means capable of moving, whereas stationary means remaining in one place.
+
+Q317. Choose the antonym of "Obedient".
+A) Dutiful
+B) Disobedient
+C) Compliant
+D) Submissive
+Answer: B) Disobedient
+Explanation: Obedient means following instructions, whereas disobedient means refusing to follow them.
+
+Q318. Choose the antonym of "Optimistic".
+A) Hopeful
+B) Positive
+C) Confident
+D) Pessimistic
+Answer: D) Pessimistic
+Explanation: Optimistic means expecting good results, whereas pessimistic means expecting bad results.
+
+Q319. Choose the antonym of "Ordinary".
+A) Extraordinary
+B) Normal
+C) Usual
+D) Common
+Answer: A) Extraordinary
+Explanation: Ordinary means usual or normal, whereas extraordinary means highly unusual or remarkable.
+
+Q320. Choose the antonym of "Partial" when referring to fairness.
+A) Biased
+B) Prejudiced
+C) Impartial
+D) One-sided
+Answer: C) Impartial
+Explanation: Partial means favouring one side unfairly, whereas impartial means treating all sides fairly.
+
+Q321. Choose the antonym of "Passive".
+A) Inactive
+B) Active
+C) Unresponsive
+D) Idle
+Answer: B) Active
+Explanation: Passive means not taking an active part, whereas active means taking action.
+
+Q322. Choose the antonym of "Precious".
+A) Worthless
+B) Valuable
+C) Costly
+D) Treasured
+Answer: A) Worthless
+Explanation: Precious means highly valuable, whereas worthless means having no value.
+
+Q323. Choose the antonym of "Primitive".
+A) Ancient
+B) Basic
+C) Rudimentary
+D) Advanced
+Answer: D) Advanced
+Explanation: Primitive means belonging to an early stage of development, whereas advanced means highly developed.
+
+Q324. Choose the antonym of "Prosperous".
+A) Wealthy
+B) Flourishing
+C) Impoverished
+D) Affluent
+Answer: C) Impoverished
+Explanation: Prosperous means financially successful, whereas impoverished means extremely poor.
+
+Q325. Choose the antonym of "Rational".
+A) Logical
+B) Irrational
+C) Reasonable
+D) Sensible
+Answer: B) Irrational
+Explanation: Rational means based on reason, whereas irrational means not based on reason.
+
+Q326. Choose the antonym of "Reluctant".
+A) Hesitant
+B) Unwilling
+C) Doubtful
+D) Willing
+Answer: D) Willing
+Explanation: Reluctant means unwilling to do something, whereas willing means ready to do it.
+
+Q327. Choose the antonym of "Sour".
+A) Sweet
+B) Acidic
+C) Tart
+D) Tangy
+Answer: A) Sweet
+Explanation: Sour describes an acidic taste, whereas sweet describes a sugary taste.
+
+Q328. Choose the antonym of "Transparent".
+A) Clear
+B) See-through
+C) Opaque
+D) Translucent
+Answer: C) Opaque
+Explanation: Transparent means allowing light to pass through clearly, whereas opaque means not allowing light to pass through.
+
+Q329. Choose the antonym of "Vacant".
+A) Empty
+B) Occupied
+C) Unfilled
+D) Available
+Answer: B) Occupied
+Explanation: Vacant means empty or unused, whereas occupied means being used or filled.
+
+Q330. Choose the antonym of "Voluntary".
+A) Willing
+B) Optional
+C) Unforced
+D) Compulsory
+Answer: D) Compulsory
+Explanation: Voluntary means done by choice, whereas compulsory means required.
+
+
+TOPIC 5: ADVERB ANTONYMS (40 MCQs)
+
+Q331. Choose the antonym of "Quickly".
+A) Rapidly
+B) Swiftly
+C) Slowly
+D) Speedily
+Answer: C) Slowly
+Explanation: Quickly means at a high speed, whereas slowly means at a low speed.
+
+Q332. Choose the antonym of "Carefully".
+A) Carelessly
+B) Cautiously
+C) Attentively
+D) Thoroughly
+Answer: A) Carelessly
+Explanation: Carefully means with proper attention, whereas carelessly means without proper attention.
+
+Q333. Choose the antonym of "Honestly".
+A) Truthfully
+B) Sincerely
+C) Frankly
+D) Dishonestly
+Answer: D) Dishonestly
+Explanation: Honestly means in a truthful manner, whereas dishonestly means in a deceitful manner.
+
+Q334. Choose the antonym of "Politely".
+A) Respectfully
+B) Rudely
+C) Courteously
+D) Kindly
+Answer: B) Rudely
+Explanation: Politely means with good manners, whereas rudely means with bad manners.
+
+Q335. Choose the antonym of "Bravely".
+A) Courageously
+B) Boldly
+C) Cowardly
+D) Fearlessly
+Answer: C) Cowardly
+Explanation: Bravely means with courage, whereas cowardly means in a manner lacking courage.
+
+Q336. Choose the antonym of "Loudly".
+A) Quietly
+B) Noisily
+C) Boisterously
+D) Thunderously
+Answer: A) Quietly
+Explanation: Loudly means with considerable sound, whereas quietly means with little sound.
+
+Q337. Choose the antonym of "Happily".
+A) Cheerfully
+B) Joyfully
+C) Merrily
+D) Sadly
+Answer: D) Sadly
+Explanation: Happily means with happiness, whereas sadly means with sadness.
+
+Q338. Choose the antonym of "Frequently".
+A) Often
+B) Rarely
+C) Regularly
+D) Repeatedly
+Answer: B) Rarely
+Explanation: Frequently means happening often, whereas rarely means happening very seldom.
+
+Q339. Choose the antonym of "Certainly".
+A) Definitely
+B) Surely
+C) Doubtfully
+D) Undoubtedly
+Answer: C) Doubtfully
+Explanation: Certainly means without doubt, whereas doubtfully means with doubt.
+
+Q340. Choose the antonym of "Correctly".
+A) Incorrectly
+B) Accurately
+C) Properly
+D) Precisely
+Answer: A) Incorrectly
+Explanation: Correctly means without error, whereas incorrectly means with error.
+
+Q341. Choose the antonym of "Clearly".
+A) Plainly
+B) Obviously
+C) Distinctly
+D) Vaguely
+Answer: D) Vaguely
+Explanation: Clearly means in an easily understood manner, whereas vaguely means in an unclear manner.
+
+Q342. Choose the antonym of "Easily".
+A) Effortlessly
+B) With difficulty
+C) Readily
+D) Smoothly
+Answer: B) With difficulty
+Explanation: Easily means without much effort, whereas with difficulty means requiring considerable effort.
+
+Q343. Choose the antonym of "Completely".
+A) Partially
+B) Entirely
+C) Fully
+D) Totally
+Answer: A) Partially
+Explanation: Completely means entirely, whereas partially means only to some extent.
+
+Q344. Choose the antonym of "Gradually".
+A) Progressively
+B) Steadily
+C) Suddenly
+D) Slowly
+Answer: C) Suddenly
+Explanation: Gradually means happening little by little, whereas suddenly means happening unexpectedly or quickly.
+
+Q345. Choose the antonym of "Generously".
+A) Freely
+B) Liberally
+C) Charitably
+D) Stingily
+Answer: D) Stingily
+Explanation: Generously means giving freely, whereas stingily means giving unwillingly or in very small amounts.
+
+Q346. Choose the antonym of "Gently".
+A) Softly
+B) Harshly
+C) Tenderly
+D) Mildly
+Answer: B) Harshly
+Explanation: Gently means in a mild manner, whereas harshly means in a severe or rough manner.
+
+Q347. Choose the antonym of "Patiently".
+A) Impatiently
+B) Calmly
+C) Tolerantly
+D) Perseveringly
+Answer: A) Impatiently
+Explanation: Patiently means waiting calmly, whereas impatiently means showing difficulty in waiting.
+
+Q348. Choose the antonym of "Wisely".
+A) Sensibly
+B) Intelligently
+C) Foolishly
+D) Prudently
+Answer: C) Foolishly
+Explanation: Wisely means with good judgement, whereas foolishly means without good judgement.
+
+Q349. Choose the antonym of "Willingly".
+A) Readily
+B) Gladly
+C) Voluntarily
+D) Reluctantly
+Answer: D) Reluctantly
+Explanation: Willingly means with readiness, whereas reluctantly means with unwillingness.
+
+Q350. Choose the antonym of "Successfully".
+A) Effectively
+B) Unsuccessfully
+C) Triumphantly
+D) Victoriously
+Answer: B) Unsuccessfully
+Explanation: Successfully means achieving the intended result, whereas unsuccessfully means failing to achieve it.
+
+Q351. Choose the antonym of "Forward".
+A) Backward
+B) Ahead
+C) Onward
+D) Forth
+Answer: A) Backward
+Explanation: Forward means towards the front, whereas backward means towards the rear.
+
+Q352. Choose the antonym of "Upstairs".
+A) Above
+B) Upward
+C) Downstairs
+D) On the upper floor
+Answer: C) Downstairs
+Explanation: Upstairs means on or towards an upper floor, whereas downstairs means on or towards a lower floor.
+
+Q353. Choose the antonym of "Indoors".
+A) Inside
+B) Within the building
+C) Under cover
+D) Outdoors
+Answer: D) Outdoors
+Explanation: Indoors means inside a building, whereas outdoors means outside a building.
+
+Q354. Choose the antonym of "Here".
+A) Nearby
+B) There
+C) At this place
+D) Close by
+Answer: B) There
+Explanation: Here refers to the present location, whereas there refers to another location.
+
+Q355. Choose the antonym of "Together".
+A) Apart
+B) Jointly
+C) Collectively
+D) Unitedly
+Answer: A) Apart
+Explanation: Together means with one another, whereas apart means separately.
+
+Q356. Choose the antonym of "Everywhere".
+A) In all places
+B) Universally
+C) Nowhere
+D) All around
+Answer: C) Nowhere
+Explanation: Everywhere means in all places, whereas nowhere means in no place.
+
+Q357. Choose the antonym of "Recently".
+A) Lately
+B) Not long ago
+C) A short time ago
+D) Long ago
+Answer: D) Long ago
+Explanation: Recently means a short time ago, whereas long ago refers to the distant past.
+
+Q358. Choose the antonym of "Temporarily".
+A) Briefly
+B) Permanently
+C) Provisionally
+D) For a short time
+Answer: B) Permanently
+Explanation: Temporarily means for a limited period, whereas permanently means for an indefinite period.
+
+Q359. Choose the antonym of "Naturally" in the sense of occurring without human intervention.
+A) Artificially
+B) Spontaneously
+C) Organically
+D) By nature
+Answer: A) Artificially
+Explanation: Naturally means occurring through natural processes, whereas artificially means occurring through human intervention.
+
+Q360. Choose the antonym of "Publicly".
+A) Openly
+B) In public
+C) Privately
+D) Before everyone
+Answer: C) Privately
+Explanation: Publicly means openly before others, whereas privately means away from public attention.
+
+Q361. Choose the antonym of "Secretly".
+A) Covertly
+B) Privately
+C) Stealthily
+D) Openly
+Answer: D) Openly
+Explanation: Secretly means without others knowing, whereas openly means without concealment.
+
+Q362. Choose the antonym of "Directly" when referring to a route.
+A) Straight
+B) Indirectly
+C) Without a detour
+D) By the shortest route
+Answer: B) Indirectly
+Explanation: Directly means without an intermediate route, whereas indirectly means through another route.
+
+Q363. Choose the antonym of "Equally".
+A) Unequally
+B) Uniformly
+C) Evenly
+D) Identically
+Answer: A) Unequally
+Explanation: Equally means in equal amounts, whereas unequally means in different amounts.
+
+Q364. Choose the antonym of "Properly".
+A) Appropriately
+B) Suitably
+C) Improperly
+D) Correctly
+Answer: C) Improperly
+Explanation: Properly means in a suitable manner, whereas improperly means in an unsuitable manner.
+
+Q365. Choose the antonym of "Regularly".
+A) Routinely
+B) Consistently
+C) Systematically
+D) Irregularly
+Answer: D) Irregularly
+Explanation: Regularly means according to a fixed pattern, whereas irregularly means without a fixed pattern.
+
+Q366. Choose the antonym of "Efficiently".
+A) Productively
+B) Inefficiently
+C) Competently
+D) Economically
+Answer: B) Inefficiently
+Explanation: Efficiently means with little waste of resources, whereas inefficiently means with unnecessary waste.
+
+Q367. Choose the antonym of "Deeply" when referring to understanding.
+A) Superficially
+B) Profoundly
+C) Thoroughly
+D) Intensely
+Answer: A) Superficially
+Explanation: Deeply means with considerable understanding, whereas superficially means without examining something thoroughly.
+
+Q368. Choose the antonym of "Intentionally".
+A) Deliberately
+B) Knowingly
+C) Accidentally
+D) Purposefully
+Answer: C) Accidentally
+Explanation: Intentionally means on purpose, whereas accidentally means without intention.
+
+Q369. Choose the antonym of "Actively".
+A) Energetically
+B) Vigorously
+C) Dynamically
+D) Passively
+Answer: D) Passively
+Explanation: Actively means taking an energetic part, whereas passively means without taking an active part.
+
+Q370. Choose the antonym of "Peacefully".
+A) Calmly
+B) Violently
+C) Quietly
+D) Tranquilly
+Answer: B) Violently
+Explanation: Peacefully means without violence or disturbance, whereas violently means with violent force.
+
+
+TOPIC 6: PREFIX-BASED ANTONYMS
+(First 30 MCQs)
+
+Q371. Choose the correct antonym of "Able" using a prefix.
+A) Disable
+B) Inable
+C) Unable
+D) Ilable
+Answer: C) Unable
+Explanation: The prefix "un-" changes able into unable, meaning not able.
+
+Q372. Choose the correct antonym of "Known".
+A) Unknown
+B) Disknown
+C) Imknown
+D) Ilknown
+Answer: A) Unknown
+Explanation: The prefix "un-" forms unknown, meaning not known.
+
+Q373. Choose the correct antonym of "Fair".
+A) Infair
+B) Disfair
+C) Imfair
+D) Unfair
+Answer: D) Unfair
+Explanation: The prefix "un-" forms unfair, meaning not fair or just.
+
+Q374. Choose the correct antonym of "Lucky".
+A) Inlucky
+B) Unlucky
+C) Dislucky
+D) Illucky
+Answer: B) Unlucky
+Explanation: The prefix "un-" changes lucky into unlucky, meaning having bad luck.
+
+Q375. Choose the correct antonym of "Married".
+A) Dismarried
+B) Inmarried
+C) Unmarried
+D) Immarried
+Answer: C) Unmarried
+Explanation: The prefix "un-" forms unmarried, meaning not married.
+
+Q376. Choose the correct antonym of "Certain".
+A) Uncertain
+B) Incertain
+C) Discertain
+D) Imcertain
+Answer: A) Uncertain
+Explanation: The prefix "un-" forms uncertain, meaning not sure.
+
+Q377. Choose the correct antonym of "Aware".
+A) Disaware
+B) Inaware
+C) Imaware
+D) Unaware
+Answer: D) Unaware
+Explanation: The prefix "un-" forms unaware, meaning having no knowledge of something.
+
+Q378. Choose the correct antonym of "Believable".
+A) Disbelievable
+B) Unbelievable
+C) Inbelievable
+D) Imbelievable
+Answer: B) Unbelievable
+Explanation: The prefix "un-" forms unbelievable, meaning difficult or impossible to believe.
+
+Q379. Choose the correct antonym of "Expected".
+A) Disexpected
+B) Inexpected
+C) Unexpected
+D) Imexpected
+Answer: C) Unexpected
+Explanation: The prefix "un-" forms unexpected, meaning not anticipated.
+
+Q380. Choose the correct antonym of "Forgivable".
+A) Unforgivable
+B) Disforgivable
+C) Inforgivable
+D) Imforgivable
+Answer: A) Unforgivable
+Explanation: The prefix "un-" forms unforgivable, meaning too serious to be forgiven.
+
+Q381. Choose the correct antonym of "Adequate".
+A) Unadequate
+B) Disadequate
+C) Imadequate
+D) Inadequate
+Answer: D) Inadequate
+Explanation: The prefix "in-" forms inadequate, meaning insufficient.
+
+Q382. Choose the correct antonym of "Complete".
+A) Discomplete
+B) Incomplete
+C) Ilcomplete
+D) Imcomplete
+Answer: B) Incomplete
+Explanation: The prefix "in-" forms incomplete, meaning not finished or whole.
+
+Q383. Choose the correct antonym of "Direct".
+A) Indirect
+B) Undirect
+C) Disdirect
+D) Imdirect
+Answer: A) Indirect
+Explanation: The prefix "in-" forms indirect, meaning not direct.
+
+Q384. Choose the correct antonym of "Effective".
+A) Diseffective
+B) Uneffective
+C) Ineffective
+D) Imeffective
+Answer: C) Ineffective
+Explanation: The prefix "in-" forms ineffective, meaning not producing the desired result.
+
+Q385. Choose the correct antonym of "Formal".
+A) Unformal
+B) Disformal
+C) Imformal
+D) Informal
+Answer: D) Informal
+Explanation: The prefix "in-" forms informal, meaning not formal.
+
+Q386. Choose the correct antonym of "Secure".
+A) Dissecure
+B) Insecure
+C) Imsecure
+D) Ilsecure
+Answer: B) Insecure
+Explanation: The prefix "in-" forms insecure, meaning not secure or confident.
+
+Q387. Choose the correct antonym of "Sufficient".
+A) Insufficient
+B) Unsufficient
+C) Dissufficient
+D) Imsufficient
+Answer: A) Insufficient
+Explanation: The prefix "in-" forms insufficient, meaning not enough.
+
+Q388. Choose the correct antonym of "Tolerant".
+A) Untolerant
+B) Distolerant
+C) Intolerant
+D) Imtolerant
+Answer: C) Intolerant
+Explanation: The prefix "in-" forms intolerant, meaning unwilling to accept differences.
+
+Q389. Choose the correct antonym of "Valid".
+A) Disvalid
+B) Unvalid
+C) Imvalid
+D) Invalid
+Answer: D) Invalid
+Explanation: The prefix "in-" forms invalid, meaning not legally or logically acceptable.
+
+Q390. Choose the correct antonym of "Decent".
+A) Disdecent
+B) Indecent
+C) Imdecent
+D) Ildecent
+Answer: B) Indecent
+Explanation: The prefix "in-" forms indecent, meaning not acceptable according to standards of decency.
+
+Q391. Choose the correct antonym of "Moral".
+A) Immoral
+B) Inmoral
+C) Dismoral
+D) Ilmoral
+Answer: A) Immoral
+Explanation: The prefix "im-" forms immoral, meaning contrary to moral principles.
+
+Q392. Choose the correct antonym of "Modest".
+A) Inmodest
+B) Dismodest
+C) Immodest
+D) Ilmodest
+Answer: C) Immodest
+Explanation: The prefix "im-" forms immodest, meaning lacking modesty.
+
+Q393. Choose the correct antonym of "Mobile".
+A) Inmobile
+B) Dismobile
+C) Ilmobile
+D) Immobile
+Answer: D) Immobile
+Explanation: The prefix "im-" forms immobile, meaning unable to move.
+
+Q394. Choose the correct antonym of "Practical".
+A) Inpractical
+B) Impractical
+C) Dispractical
+D) Ilpractical
+Answer: B) Impractical
+Explanation: The prefix "im-" forms impractical, meaning not practical or suitable for actual use.
+
+Q395. Choose the correct antonym of "Pure".
+A) Impure
+B) Inpure
+C) Disp ure
+D) Ilpure
+Answer: A) Impure
+Explanation: The prefix "im-" forms impure, meaning not pure.
+
+Q396. Choose the correct antonym of "Probable".
+A) Inprobable
+B) Disprobable
+C) Improbable
+D) Ilprobable
+Answer: C) Improbable
+Explanation: The prefix "im-" forms improbable, meaning unlikely to happen.
+
+Q397. Choose the correct antonym of "Legible".
+A) Inlegible
+B) Dislegible
+C) Imlegible
+D) Illegible
+Answer: D) Illegible
+Explanation: The prefix "il-" forms illegible, meaning difficult or impossible to read.
+
+Q398. Choose the correct antonym of "Literate".
+A) Inliterate
+B) Illiterate
+C) Imliterate
+D) Disliterate
+Answer: B) Illiterate
+Explanation: The prefix "il-" forms illiterate, meaning unable to read or write.
+
+Q399. Choose the correct antonym of "Legitimate".
+A) Illegitimate
+B) Inlegitimate
+C) Imlegitimate
+D) Dislegitimate
+Answer: A) Illegitimate
+Explanation: The prefix "il-" forms illegitimate, meaning not lawful or authorised.
+
+Q400. Choose the correct antonym of "Responsible".
+A) Inresponsible
+B) Imresponsible
+C) Irresponsible
+D) Disresponsible
+Answer: C) Irresponsible
+Explanation: The prefix "ir-" forms irresponsible, meaning not showing proper responsibility.
+ 
+ 
