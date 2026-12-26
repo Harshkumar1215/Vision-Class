@@ -4,6 +4,7 @@ import 'dart:math';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 
+import '../../design_system/theme_controller.dart';
 import '../../design_system/vision_colors.dart';
 import '../../design_system/vision_feedback.dart';
 
@@ -413,6 +414,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       _answers[question.id] = index;
       _skipped.remove(question.id);
     });
+    unawaited(_playSelectionFeedback());
     unawaited(_saveLocalState());
   }
 
@@ -580,7 +582,7 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
       if (mounted) setState(() => _hintJustUnlocked = false);
     });
 
-    unawaited(_playHintFeedback());
+    unawaited(_playSelectionFeedback());
     unawaited(_saveLocalState());
     final isHindi = Localizations.localeOf(context).languageCode == 'hi';
     showVisionMessage(
@@ -595,12 +597,10 @@ class _MCQPracticePageState extends State<MCQPracticePage> {
     );
   }
 
-  Future<void> _playHintFeedback() async {
+  Future<void> _playSelectionFeedback() async {
+    if (!VisionThemeController.instance.vibrationEnabled) return;
     try {
-      final settings = await _localStore.loadSettings();
-      if (settings['vibration'] == true) {
-        await HapticFeedback.selectionClick();
-      }
+      await HapticFeedback.selectionClick();
     } catch (_) {
       // Haptics are optional and must not interrupt practice.
     }

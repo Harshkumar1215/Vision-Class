@@ -27,13 +27,9 @@ class StudentNavigationShell extends StatefulWidget {
 }
 
 class _StudentNavigationShellState extends State<StudentNavigationShell> {
-  late int _index = widget.initialIndex;
+  late int _index = widget.initialIndex.clamp(0, 3);
+  late final _visitedTabs = <int>{_index};
   bool _applicationSettingsOpen = false;
-
-  @override
-  void initState() {
-    super.initState();
-  }
 
   List<Widget> get _pages => [
     StudentHomeScreen(
@@ -67,13 +63,14 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         'settings' => 3,
         _ => _index,
       };
+      _visitedTabs.add(_index);
     });
   }
 
   @override
   Widget build(BuildContext context) {
     final pages = _pages;
-    if (_index >= pages.length) _index = 0;
+    _visitedTabs.add(_index);
     final isDark = Theme.of(context).brightness == Brightness.dark;
 
     String currentTabId = 'home';
@@ -91,7 +88,16 @@ class _StudentNavigationShellState extends State<StudentNavigationShell> {
         if (!didPop && _index != 0) setState(() => _index = 0);
       },
       child: Scaffold(
-        body: IndexedStack(index: _index, children: pages),
+        body: IndexedStack(
+          index: _index,
+          children: [
+            for (final (index, page) in pages.indexed)
+              if (_visitedTabs.contains(index))
+                TickerMode(enabled: _index == index, child: page)
+              else
+                const SizedBox.shrink(),
+          ],
+        ),
         bottomNavigationBar: GlassBottomNavigation(
           isDark: isDark,
           isSubjectsVisible: true,

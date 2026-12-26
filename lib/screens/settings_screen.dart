@@ -59,6 +59,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
 
   Future<void> _load() async {
     try {
+      await _pendingSave;
       final values = await _service.loadSettings();
       if (!mounted) return;
       VisionThemeController.instance.applyPreferences(values);
@@ -183,7 +184,10 @@ class _SettingsScreenState extends State<SettingsScreen> {
   @override
   Widget build(BuildContext context) {
     final values = _values;
-    final canEditData = _selectedClass != null && !_updatingData;
+    final canEditData =
+        _selectedClass != null &&
+        (_storageBytes != null || _storageFailed) &&
+        !_updatingData;
     final storageBytes = _storageBytes;
     return Scaffold(
       appBar: AppBar(title: const Text('Application Settings')),
