@@ -36,6 +36,10 @@ void main() {
     expect(find.text('VISION CLASS'), findsOneWidget);
     expect(find.text('Learn • Grow • Succeed'), findsOneWidget);
     expect(find.text('Home Ready'), findsNothing);
+    expect(
+      tester.getCenter(find.text('VISION CLASS')).dx,
+      tester.getCenter(find.byType(SplashScreen)).dx,
+    );
 
     await tester.pump(const Duration(milliseconds: 1));
     await tester.pumpAndSettle();
