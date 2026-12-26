@@ -4,7 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:vision_class/data/class_10/sanskrit_grammar/chapter_02.dart';
+import 'package:vision_class/data/class_10/sanskrit_grammar/chapter_01.dart';
 import 'package:vision_class/screens/practice/practice_collections_screen.dart';
 import 'package:vision_class/services/local_learning_store.dart';
 
@@ -27,7 +27,7 @@ void main() {
         await tester.runAsync(() => directory.delete(recursive: true));
       });
 
-      final question = Class10SanskritGrammarCh02.questions.last;
+      final question = Class10SanskritGrammarCh01.questions.last;
       final store = LocalLearningStore();
       await tester.runAsync(() async {
         if (record == 'bookmarks') {
