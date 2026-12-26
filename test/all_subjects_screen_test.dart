@@ -96,6 +96,17 @@ void main() {
 
     expect(find.text('Hindi Grammar'), findsOneWidget);
     expect(find.text('Sanskrit Grammar'), findsOneWidget);
-    expect(find.text('Grammar topics & practice sets'), findsNWidgets(2));
+    expect(find.text('Grammar topics & practice sets'), findsOneWidget);
+
+    await tester.tap(find.text('Hindi Grammar'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Study Topics'), findsNothing);
+    expect(find.text('Open practice sets'), findsNothing);
+    expect(find.text('2500 MCQs · 5 units'), findsOneWidget);
+    await tester.tap(find.text('वर्ण, वर्तनी और संधि'));
+    await tester.pumpAndSettle();
+
+    expect(find.text('Start Practice'), findsWidgets);
   });
 }
