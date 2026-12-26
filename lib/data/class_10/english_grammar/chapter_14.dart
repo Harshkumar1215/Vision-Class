@@ -2405,3 +2405,803 @@ C) Temporary
 D) Delicate
 Answer: B) Long-lasting
 Explanation: Durable and long-lasting both describe something capable of remaining in good condition for a long time.
+
+Q301. Choose the synonym of "Eager".
+A) Reluctant
+B) Indifferent
+C) Keen
+D) Unwilling
+Answer: C) Keen
+Explanation: Eager and keen both describe someone showing strong interest or enthusiasm.
+
+Q302. Choose the synonym of "Elegant".
+A) Graceful
+B) Awkward
+C) Unattractive
+D) Clumsy
+Answer: A) Graceful
+Explanation: Elegant and graceful both describe something pleasing in style or movement.
+
+Q303. Choose the synonym of "Enormous".
+A) Tiny
+B) Limited
+C) Narrow
+D) Immense
+Answer: D) Immense
+Explanation: Enormous and immense both describe something extremely large.
+
+Q304. Choose the synonym of "Essential".
+A) Optional
+B) Necessary
+C) Unimportant
+D) Unnecessary
+Answer: B) Necessary
+Explanation: Essential and necessary both describe something that is required.
+
+Q305. Choose the synonym of "Exceptional".
+A) Outstanding
+B) Ordinary
+C) Common
+D) Average
+Answer: A) Outstanding
+Explanation: Exceptional and outstanding both describe something remarkably good.
+
+Q306. Choose the synonym of "Explicit".
+A) Vague
+B) Hidden
+C) Uncertain
+D) Clear
+Answer: D) Clear
+Explanation: Explicit and clear both describe something expressed without ambiguity.
+
+Q307. Choose the synonym of "Flexible".
+A) Rigid
+B) Adaptable
+C) Fixed
+D) Stiff
+Answer: B) Adaptable
+Explanation: Flexible and adaptable both describe something capable of adjusting to changes.
+
+Q308. Choose the synonym of "Fortunate".
+A) Unlucky
+B) Miserable
+C) Lucky
+D) Unfortunate
+Answer: C) Lucky
+Explanation: Fortunate and lucky both describe someone experiencing favourable circumstances.
+
+Q309. Choose the synonym of "Generous".
+A) Charitable
+B) Greedy
+C) Selfish
+D) Miserly
+Answer: A) Charitable
+Explanation: Generous and charitable both describe someone willing to give or help others.
+
+Q310. Choose the synonym of "Gloomy".
+A) Cheerful
+B) Bright
+C) Joyful
+D) Depressing
+Answer: D) Depressing
+Explanation: Gloomy and depressing both describe something that causes sadness.
+
+Q311. Choose the synonym of "Humble".
+A) Arrogant
+B) Modest
+C) Proud
+D) Boastful
+Answer: B) Modest
+Explanation: Humble and modest both describe someone who does not exaggerate their importance.
+
+Q312. Choose the synonym of "Idle".
+A) Busy
+B) Productive
+C) Inactive
+D) Energetic
+Answer: C) Inactive
+Explanation: Idle and inactive both describe someone or something not engaged in activity.
+
+Q313. Choose the synonym of "Immense".
+A) Vast
+B) Tiny
+C) Narrow
+D) Limited
+Answer: A) Vast
+Explanation: Immense and vast both describe something extremely large.
+
+Q314. Choose the synonym of "Impartial".
+A) Biased
+B) Prejudiced
+C) Unfair
+D) Unbiased
+Answer: D) Unbiased
+Explanation: Impartial and unbiased both describe someone who does not unfairly favour one side.
+
+Q315. Choose the synonym of "Innocent".
+A) Guilty
+B) Blameless
+C) Dishonest
+D) Corrupt
+Answer: B) Blameless
+Explanation: Innocent and blameless both describe someone free from guilt or responsibility for wrongdoing.
+
+Q316. Choose the synonym of "Jealous".
+A) Contented
+B) Satisfied
+C) Envious
+D) Generous
+Answer: C) Envious
+Explanation: Jealous and envious can both describe resentment of another person's advantages.
+
+Q317. Choose the synonym of "Loyal".
+A) Faithful
+B) Treacherous
+C) Unreliable
+D) Dishonest
+Answer: A) Faithful
+Explanation: Loyal and faithful both describe someone who remains devoted or committed.
+
+Q318. Choose the synonym of "Magnificent".
+A) Ordinary
+B) Unpleasant
+C) Inferior
+D) Splendid
+Answer: D) Splendid
+Explanation: Magnificent and splendid both describe something extremely impressive or beautiful.
+
+Q319. Choose the synonym of "Mature".
+A) Childish
+B) Fully developed
+C) Immature
+D) Inexperienced
+Answer: B) Fully developed
+Explanation: Mature describes someone or something that has reached full development.
+
+Q320. Choose the synonym of "Miserable".
+A) Joyful
+B) Cheerful
+C) Wretched
+D) Delighted
+Answer: C) Wretched
+Explanation: Miserable and wretched both describe a state of extreme unhappiness.
+
+Q321. Choose the synonym of "Obedient".
+A) Dutiful
+B) Rebellious
+C) Disobedient
+D) Defiant
+Answer: A) Dutiful
+Explanation: Obedient and dutiful both describe someone who follows instructions or fulfils obligations.
+
+Q322. Choose the synonym of "Obvious".
+A) Hidden
+B) Doubtful
+C) Unclear
+D) Evident
+Answer: D) Evident
+Explanation: Obvious and evident both describe something easily understood or recognised.
+
+Q323. Choose the synonym of "Patient".
+A) Restless
+B) Tolerant
+C) Impulsive
+D) Irritable
+Answer: B) Tolerant
+Explanation: Patient and tolerant both describe someone capable of calmly enduring difficulties.
+
+Q324. Choose the synonym of "Permanent".
+A) Temporary
+B) Brief
+C) Enduring
+D) Momentary
+Answer: C) Enduring
+Explanation: Permanent and enduring both describe something that lasts for a long time.
+
+Q325. Choose the synonym of "Precious".
+A) Valuable
+B) Worthless
+C) Cheap
+D) Insignificant
+Answer: A) Valuable
+Explanation: Precious and valuable both describe something possessing considerable worth.
+
+Q326. Choose the synonym of "Rapid".
+A) Gradual
+B) Slow
+C) Delayed
+D) Swift
+Answer: D) Swift
+Explanation: Rapid and swift both describe something happening or moving quickly.
+
+Q327. Choose the synonym of "Rare".
+A) Frequent
+B) Uncommon
+C) Ordinary
+D) Regular
+Answer: B) Uncommon
+Explanation: Rare and uncommon both describe something not frequently found.
+
+Q328. Choose the synonym of "Reliable".
+A) Careless
+B) Uncertain
+C) Dependable
+D) Dishonest
+Answer: C) Dependable
+Explanation: Reliable and dependable both describe someone or something that can be trusted.
+
+Q329. Choose the synonym of "Rigid".
+A) Inflexible
+B) Elastic
+C) Adaptable
+D) Soft
+Answer: A) Inflexible
+Explanation: Rigid and inflexible both describe something that cannot easily bend or change.
+
+Q330. Choose the synonym of "Sincere".
+A) Deceptive
+B) Insincere
+C) Artificial
+D) Earnest
+Answer: D) Earnest
+Explanation: Sincere and earnest both describe genuine and serious feelings or intentions.
+
+Q331. Choose the synonym of "Abroad".
+A) Indoors
+B) Overseas
+C) Nearby
+D) Locally
+Answer: B) Overseas
+Explanation: Abroad and overseas both refer to being in or travelling to a foreign country.
+
+Q332. Choose the synonym of "Abruptly".
+A) Gradually
+B) Regularly
+C) Patiently
+D) Suddenly
+Answer: D) Suddenly
+Explanation: Abruptly and suddenly both describe something happening unexpectedly or without warning.
+
+Q333. Choose the synonym of "Absolutely".
+A) Completely
+B) Partially
+C) Slightly
+D) Barely
+Answer: A) Completely
+Explanation: Absolutely and completely both indicate a total or full degree.
+
+Q334. Choose the synonym of "Accidentally".
+A) Deliberately
+B) Intentionally
+C) Unintentionally
+D) Purposely
+Answer: C) Unintentionally
+Explanation: Accidentally and unintentionally both describe something happening without deliberate intention.
+
+Q335. Choose the synonym of "Actually".
+A) Apparently
+B) In fact
+C) Possibly
+D) Imaginarily
+Answer: B) In fact
+Explanation: Actually and in fact both introduce something that is true or real.
+
+Q336. Choose the synonym of "Apparently".
+A) Certainly
+B) Secretly
+C) Deliberately
+D) Seemingly
+Answer: D) Seemingly
+Explanation: Apparently and seemingly both indicate how something appears to be.
+
+Q337. Choose the synonym of "Approximately".
+A) Roughly
+B) Exactly
+C) Precisely
+D) Completely
+Answer: A) Roughly
+Explanation: Approximately and roughly both indicate an estimated amount or number.
+
+Q338. Choose the synonym of "Boldly".
+A) Fearfully
+B) Nervously
+C) Courageously
+D) Hesitantly
+Answer: C) Courageously
+Explanation: Boldly and courageously both describe an action performed with courage.
+
+Q339. Choose the synonym of "Briefly".
+A) At length
+B) In short
+C) Permanently
+D) Repeatedly
+Answer: B) In short
+Explanation: Briefly and in short both indicate something expressed in a few words.
+
+Q340. Choose the synonym of "Carefully".
+A) Recklessly
+B) Negligently
+C) Casually
+D) Cautiously
+Answer: D) Cautiously
+Explanation: Carefully and cautiously both describe an action performed with attention to possible risks.
+
+Q341. Choose the synonym of "Certainly".
+A) Definitely
+B) Possibly
+C) Doubtfully
+D) Perhaps
+Answer: A) Definitely
+Explanation: Certainly and definitely both express confidence or certainty.
+
+Q342. Choose the synonym of "Clearly".
+A) Vaguely
+B) Confusingly
+C) Plainly
+D) Doubtfully
+Answer: C) Plainly
+Explanation: Clearly and plainly both describe something expressed in an understandable manner.
+
+Q343. Choose the synonym of "Constantly".
+A) Rarely
+B) Continually
+C) Occasionally
+D) Seldom
+Answer: B) Continually
+Explanation: Constantly and continually both describe something occurring repeatedly or without interruption.
+
+Q344. Choose the synonym of "Correctly".
+A) Wrongly
+B) Falsely
+C) Improperly
+D) Accurately
+Answer: D) Accurately
+Explanation: Correctly and accurately both describe something done without error.
+
+Q345. Choose the synonym of "Deliberately".
+A) Intentionally
+B) Accidentally
+C) Unknowingly
+D) Unexpectedly
+Answer: A) Intentionally
+Explanation: Deliberately and intentionally both describe an action performed on purpose.
+
+Q346. Choose the synonym of "Eagerly".
+A) Reluctantly
+B) Unwillingly
+C) Enthusiastically
+D) Indifferently
+Answer: C) Enthusiastically
+Explanation: Eagerly and enthusiastically both describe an action performed with strong interest.
+
+Q347. Choose the synonym of "Eventually".
+A) Immediately
+B) Ultimately
+C) Initially
+D) Previously
+Answer: B) Ultimately
+Explanation: Eventually and ultimately both indicate something happening in the end.
+
+Q348. Choose the synonym of "Exactly".
+A) Roughly
+B) Approximately
+C) Nearly
+D) Precisely
+Answer: D) Precisely
+Explanation: Exactly and precisely both indicate complete accuracy.
+
+Q349. Choose the synonym of "Extremely".
+A) Exceedingly
+B) Slightly
+C) Barely
+D) Moderately
+Answer: A) Exceedingly
+Explanation: Extremely and exceedingly both indicate a very high degree.
+
+Q350. Choose the synonym of "Finally".
+A) Initially
+B) Earlier
+C) At last
+D) Beforehand
+Answer: C) At last
+Explanation: Finally and at last both indicate something happening after a period of time.
+
+Q351. Choose the synonym of "Fortunately".
+A) Sadly
+B) Luckily
+C) Unluckily
+D) Unfortunately
+Answer: B) Luckily
+Explanation: Fortunately and luckily both indicate a favourable outcome.
+
+Q352. Choose the synonym of "Frequently".
+A) Never
+B) Seldom
+C) Rarely
+D) Often
+Answer: D) Often
+Explanation: Frequently and often both describe something happening many times.
+
+Q353. Choose the synonym of "Generally".
+A) Usually
+B) Never
+C) Exceptionally
+D) Rarely
+Answer: A) Usually
+Explanation: Generally and usually both describe what happens in most cases.
+
+Q354. Choose the synonym of "Gently".
+A) Violently
+B) Harshly
+C) Softly
+D) Roughly
+Answer: C) Softly
+Explanation: Gently and softly both describe an action performed with little force.
+
+Q355. Choose the synonym of "Gladly".
+A) Sadly
+B) Willingly
+C) Reluctantly
+D) Angrily
+Answer: B) Willingly
+Explanation: Gladly and willingly both describe an action performed without reluctance.
+
+Q356. Choose the synonym of "Gradually".
+A) Instantly
+B) Abruptly
+C) Immediately
+D) Little by little
+Answer: D) Little by little
+Explanation: Gradually and little by little both describe change occurring in small stages.
+
+Q357. Choose the synonym of "Hardly".
+A) Scarcely
+B) Completely
+C) Fully
+D) Certainly
+Answer: A) Scarcely
+Explanation: Hardly and scarcely both indicate that something happens only to a very limited extent.
+
+Q358. Choose the synonym of "Immediately".
+A) Eventually
+B) Later
+C) Instantly
+D) Gradually
+Answer: C) Instantly
+Explanation: Immediately and instantly both describe something happening without delay.
+
+Q359. Choose the synonym of "Merely".
+A) Entirely
+B) Only
+C) Greatly
+D) Excessively
+Answer: B) Only
+Explanation: Merely and only both indicate a limited amount or significance.
+
+Q360. Choose the synonym of "Naturally".
+A) Artificially
+B) Unusually
+C) Unexpectedly
+D) Normally
+Answer: D) Normally
+Explanation: Naturally and normally can both describe something occurring in an ordinary or expected manner.
+
+Q361. Choose the synonym of "Occasionally".
+A) Sometimes
+B) Always
+C) Constantly
+D) Never
+Answer: A) Sometimes
+Explanation: Occasionally and sometimes both describe something happening from time to time.
+
+Q362. Choose the synonym of "Perhaps".
+A) Certainly
+B) Definitely
+C) Maybe
+D) Surely
+Answer: C) Maybe
+Explanation: Perhaps and maybe both express possibility or uncertainty.
+
+Q363. Choose the synonym of "Previously".
+A) Afterwards
+B) Earlier
+C) Later
+D) Subsequently
+Answer: B) Earlier
+Explanation: Previously and earlier both refer to a time before the present or another event.
+
+Q364. Choose the synonym of "Promptly".
+A) Lazily
+B) Slowly
+C) Belatedly
+D) Without delay
+Answer: D) Without delay
+Explanation: Promptly means doing something quickly and without unnecessary delay.
+
+Q365. Choose the synonym of "Quietly".
+A) Silently
+B) Loudly
+C) Noisily
+D) Violently
+Answer: A) Silently
+Explanation: Quietly and silently both describe an action performed with little or no sound.
+
+Q366. Choose the synonym of "Rapidly".
+A) Slowly
+B) Gradually
+C) Swiftly
+D) Lazily
+Answer: C) Swiftly
+Explanation: Rapidly and swiftly both describe something happening at great speed.
+
+Q367. Choose the synonym of "Rarely".
+A) Frequently
+B) Seldom
+C) Regularly
+D) Often
+Answer: B) Seldom
+Explanation: Rarely and seldom both describe something that does not happen often.
+
+Q368. Choose the synonym of "Reluctantly".
+A) Cheerfully
+B) Eagerly
+C) Enthusiastically
+D) Unwillingly
+Answer: D) Unwillingly
+Explanation: Reluctantly and unwillingly both describe an action performed without desire or enthusiasm.
+
+Q369. Choose the synonym of "Shortly" when referring to future time.
+A) Soon
+B) Yesterday
+C) Previously
+D) Long ago
+Answer: A) Soon
+Explanation: Shortly and soon both indicate something happening after a brief period.
+
+Q370. Choose the synonym of "Truly".
+A) Falsely
+B) Artificially
+C) Genuinely
+D) Dishonestly
+Answer: C) Genuinely
+Explanation: Truly and genuinely both indicate something real, sincere or authentic.
+
+Q371. Choose the synonym of "Bright" in the sentence: "Ravi is a bright student."
+A) Shining
+B) Intelligent
+C) Colourful
+D) Radiant
+Answer: B) Intelligent
+Explanation: In this context, bright describes a student with good intellectual ability.
+
+Q372. Choose the synonym of "Light" in the sentence: "She carried a light bag."
+A) Glowing
+B) Pale
+C) Heavy
+D) Lightweight
+Answer: D) Lightweight
+Explanation: Here, light means having little weight.
+
+Q373. Choose the synonym of "Hard" in the sentence: "The examination was hard."
+A) Difficult
+B) Solid
+C) Rigid
+D) Firm
+Answer: A) Difficult
+Explanation: Hard describes an examination that is difficult to complete.
+
+Q374. Choose the synonym of "Fair" in the sentence: "The judge made a fair decision."
+A) Pale
+B) Beautiful
+C) Just
+D) Ordinary
+Answer: C) Just
+Explanation: Fair means impartial and morally right in this context.
+
+Q375. Choose the synonym of "Fine" in the sentence: "The weather is fine today."
+A) Expensive
+B) Pleasant
+C) Narrow
+D) Delicate
+Answer: B) Pleasant
+Explanation: Fine describes pleasant or favourable weather.
+
+Q376. Choose the synonym of "Sharp" in the sentence: "She has a sharp mind."
+A) Pointed
+B) Rough
+C) Bitter
+D) Keen
+Answer: D) Keen
+Explanation: A sharp mind is a keen or highly perceptive mind.
+
+Q377. Choose the synonym of "Cold" in the sentence: "He gave me a cold reception."
+A) Unfriendly
+B) Freezing
+C) Chilly
+D) Cool
+Answer: A) Unfriendly
+Explanation: Cold describes a reception lacking warmth or friendliness.
+
+Q378. Choose the synonym of "Warm" in the sentence: "The guests received a warm welcome."
+A) Heated
+B) Boiling
+C) Cordial
+D) Burning
+Answer: C) Cordial
+Explanation: Warm describes a friendly and sincere welcome.
+
+Q379. Choose the synonym of "Sound" in the sentence: "The doctor gave him sound advice."
+A) Loud
+B) Sensible
+C) Musical
+D) Noisy
+Answer: B) Sensible
+Explanation: Sound advice means advice based on good judgement.
+
+Q380. Choose the synonym of "Grave" in the sentence: "The country faced a grave crisis."
+A) Ordinary
+B) Minor
+C) Pleasant
+D) Serious
+Answer: D) Serious
+Explanation: Grave describes a situation of great seriousness or concern.
+
+Q381. Choose the synonym of "Novel" in the sentence: "The scientist proposed a novel idea."
+A) Original
+B) Traditional
+C) Outdated
+D) Common
+Answer: A) Original
+Explanation: Novel describes something new and original.
+
+Q382. Choose the synonym of "Tender" in the sentence: "The mother gave her child a tender smile."
+A) Harsh
+B) Strict
+C) Affectionate
+D) Cruel
+Answer: C) Affectionate
+Explanation: Tender expresses gentleness, love and affection in this context.
+
+Q383. Choose the synonym of "Firm" in the sentence: "She remained firm in her decision."
+A) Soft
+B) Resolute
+C) Fragile
+D) Uncertain
+Answer: B) Resolute
+Explanation: Firm describes someone determined and unwilling to change a decision easily.
+
+Q384. Choose the synonym of "Plain" in the sentence: "He explained the matter in plain language."
+A) Decorative
+B) Complex
+C) Difficult
+D) Simple
+Answer: D) Simple
+Explanation: Plain language means language that is simple and easy to understand.
+
+Q385. Choose the synonym of "Fresh" in the sentence: "We need a fresh approach to this problem."
+A) New
+B) Stale
+C) Ancient
+D) Traditional
+Answer: A) New
+Explanation: Fresh means new or different in this context.
+
+Q386. Choose the synonym of "Close" in the sentence: "They are close friends."
+A) Nearby
+B) Shut
+C) Intimate
+D) Distant
+Answer: C) Intimate
+Explanation: Close describes a strong and personal relationship between friends.
+
+Q387. Choose the synonym of "Mean" in the sentence: "It was mean of him to insult the child."
+A) Average
+B) Unkind
+C) Moderate
+D) Ordinary
+Answer: B) Unkind
+Explanation: Mean describes behaviour that is unkind or unpleasant.
+
+Q388. Choose the synonym of "Clear" in the sentence: "The instructions were clear."
+A) Transparent
+B) Colourless
+C) Empty
+D) Understandable
+Answer: D) Understandable
+Explanation: Clear instructions are easy to understand.
+
+Q389. Choose the synonym of "Heavy" in the sentence: "There was heavy rainfall last night."
+A) Intense
+B) Weighty
+C) Solid
+D) Light
+Answer: A) Intense
+Explanation: Heavy rainfall means rainfall occurring in large amounts or with great intensity.
+
+Q390. Choose the synonym of "Sweet" in the sentence: "She has a sweet voice."
+A) Sugary
+B) Bitter
+C) Melodious
+D) Sour
+Answer: C) Melodious
+Explanation: Sweet describes a voice that is pleasant and musical.
+
+Q391. Choose the synonym of "Run" in the sentence: "He runs a small business."
+A) Race
+B) Manage
+C) Escape
+D) Sprint
+Answer: B) Manage
+Explanation: Run means to manage or operate a business in this context.
+
+Q392. Choose the synonym of "Break" in the sentence: "The students took a short break."
+A) Damage
+B) Fracture
+C) Crack
+D) Pause
+Answer: D) Pause
+Explanation: A break is a temporary pause in an activity.
+
+Q393. Choose the synonym of "Bear" in the sentence: "She could not bear the pain."
+A) Endure
+B) Carry
+C) Produce
+D) Deliver
+Answer: A) Endure
+Explanation: Bear means to tolerate or endure something unpleasant.
+
+Q394. Choose the synonym of "Draw" in the sentence: "We must draw a conclusion from the evidence."
+A) Sketch
+B) Paint
+C) Derive
+D) Pull
+Answer: C) Derive
+Explanation: Draw means to derive or reach a conclusion through reasoning.
+
+Q395. Choose the synonym of "Issue" in the sentence: "Pollution is a serious issue."
+A) Edition
+B) Problem
+C) Publication
+D) Distribution
+Answer: B) Problem
+Explanation: Issue refers to a matter of concern or a problem requiring attention.
+
+Q396. Choose the synonym of "Charge" in the sentence: "The shopkeeper charged me fifty rupees."
+A) Accused
+B) Attacked
+C) Energised
+D) Asked me to pay
+Answer: D) Asked me to pay
+Explanation: Charge means to ask someone to pay a particular amount of money.
+
+Q397. Choose the synonym of "Raise" in the sentence: "The government decided to raise taxes."
+A) Increase
+B) Lift
+C) Collect
+D) Remove
+Answer: A) Increase
+Explanation: Raise means to increase the amount or level of taxation.
+
+Q398. Choose the synonym of "Address" in the sentence: "The principal addressed the students."
+A) Located
+B) Questioned
+C) Spoke to
+D) Visited
+Answer: C) Spoke to
+Explanation: Address means to speak formally to a person or group.
+
+Q399. Choose the synonym of "Maintain" in the sentence: "The school maintains high academic standards."
+A) Abandons
+B) Upholds
+C) Reduces
+D) Questions
+Answer: B) Upholds
+Explanation: Maintain means to preserve or uphold an existing standard.
+
+Q400. Choose the synonym of "Observe" in the sentence: "Everyone must observe the school rules."
+A) Watch
+B) Notice
+C) Examine
+D) Follow
+Answer: D) Follow
+Explanation: Observe means to obey or follow rules, laws or customs.
