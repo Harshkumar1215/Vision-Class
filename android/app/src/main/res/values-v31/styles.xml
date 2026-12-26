@@ -2,6 +2,6 @@
 <resources>
     <style name="LaunchTheme" parent="@style/VisionLaunchBase">
         <item name="android:windowSplashScreenBackground">@color/splash_background</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/vision_splash_icon</item>
     </style>
 </resources>
