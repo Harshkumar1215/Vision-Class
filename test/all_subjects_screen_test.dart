@@ -27,7 +27,9 @@ void main() {
     expect(quiz.questions, hasLength(50));
     expect(quiz.questions.first.id, 'BSEB-10-POL-01-101');
     expect(
-      find.text('लोकतंत्र में सामाजिक विभिन्नताओं का समाधान करने का सर्वोत्तम तरीका क्या है?'),
+      find.text(
+        'लोकतंत्र में सामाजिक विभिन्नताओं का समाधान करने का सर्वोत्तम तरीका क्या है?',
+      ),
       findsOneWidget,
     );
   });
