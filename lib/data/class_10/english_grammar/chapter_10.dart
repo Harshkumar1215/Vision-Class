@@ -4016,3 +4016,832 @@ Time Connectors: 20 MCQs
 Sentence Joining: 40 MCQs
 Mixed Connectors: 40 MCQs
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 10: Sentence Connectors
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+TOPIC 7: TIME CONNECTORS
+(Remaining 20 MCQs)
+
+Q401. The farmers returned home _____ the sun had set.
+A) although
+B) after
+C) unless
+D) whereas
+Answer: B) after
+Explanation: "After" indicates that one action occurred later than another.
+
+Q402. Check your answers _____ you submit your examination paper.
+A) before
+B) although
+C) whereas
+D) unless
+Answer: A) before
+Explanation: "Before" indicates that checking must happen earlier than submission.
+
+Q403. The telephone rang _____ I was taking a bath.
+A) unless
+B) whereas
+C) while
+D) despite
+Answer: C) while
+Explanation: "While" introduces an action that was already in progress.
+
+Q404. The shop will remain open _____ the last customer leaves.
+A) although
+B) whereas
+C) because of
+D) until
+Answer: D) until
+Explanation: "Until" indicates the time at which an action or situation ends.
+
+Q405. I have not seen him _____ he left our village.
+A) since
+B) unless
+C) although
+D) whereas
+Answer: A) since
+Explanation: "Since" introduces the starting point of a continuing situation.
+
+Q406. The students rushed towards the playground _____ the lunch break began.
+A) although
+B) unless
+C) as soon as
+D) whereas
+Answer: C) as soon as
+Explanation: "As soon as" indicates that one action happened immediately after another.
+
+Q407. _____ I hear this song, I remember my childhood.
+A) Unless
+B) Whenever
+C) Whereas
+D) Despite
+Answer: B) Whenever
+Explanation: "Whenever" means every time that something happens.
+
+Q408. _____ we reached the cinema, the film had already started.
+A) Although
+B) Unless
+C) Whereas
+D) By the time
+Answer: D) By the time
+Explanation: "By the time" indicates that an action had already occurred before another event.
+
+Q409. The children clapped _____ the magician appeared on the stage.
+A) when
+B) unless
+C) despite
+D) whereas
+Answer: A) when
+Explanation: "When" introduces the time at which the children clapped.
+
+Q410. She listened to music _____ she was cleaning her room.
+A) unless
+B) although
+C) while
+D) therefore
+Answer: C) while
+Explanation: "While" connects two actions happening simultaneously.
+
+Q411. Which connector indicates the ending point of an action?
+A) Because
+B) Until
+C) Although
+D) Whereas
+Answer: B) Until
+Explanation: "Until" indicates how long an action or situation continues.
+
+Q412. Which connector indicates that an action happens earlier than another?
+A) However
+B) Consequently
+C) Therefore
+D) Before
+Answer: D) Before
+Explanation: "Before" establishes the earlier position of an action in time.
+
+Q413. Identify the time connector: "We went outside after the rain stopped."
+A) After
+B) Outside
+C) Rain
+D) Stopped
+Answer: A) After
+Explanation: "After" connects two events according to their sequence.
+
+Q414. Identify the time clause: "I will call you when the meeting ends."
+A) I will call you
+B) The meeting
+C) When the meeting ends
+D) Will call
+Answer: C) When the meeting ends
+Explanation: The clause beginning with "when" indicates the time of the future action.
+
+Q415. Choose the correct sentence.
+A) I will wait until of you return.
+B) I will wait until you return.
+C) I will wait until you returning.
+D) I will wait until you returns.
+Answer: B) I will wait until you return.
+Explanation: "Until" introduces a complete time clause.
+
+Q416. Choose the correct sentence.
+A) She has lived here since of she was born.
+B) She has lived here since she born.
+C) She has lived here since she is born.
+D) She has lived here since she was born.
+Answer: D) She has lived here since she was born.
+Explanation: "Since" introduces the past starting point of a continuing situation.
+
+Q417. Join the sentences: "The rain stopped. Then we went outside."
+A) We went outside after the rain stopped.
+B) We went outside unless the rain stopped.
+C) We went outside whereas the rain stopped.
+D) We went outside despite the rain stopped.
+Answer: A) We went outside after the rain stopped.
+Explanation: "After" indicates the correct sequence of events.
+
+Q418. Join the sentences: "I was writing a letter. My sister was reading a book."
+A) I was writing a letter unless my sister was reading a book.
+B) I was writing a letter therefore my sister was reading a book.
+C) I was writing a letter while my sister was reading a book.
+D) I was writing a letter despite my sister was reading a book.
+Answer: C) I was writing a letter while my sister was reading a book.
+Explanation: "While" connects two simultaneous actions.
+
+Q419. Which pair contains only time connectors?
+A) Because, since
+B) Before, after
+C) Although, whereas
+D) If, unless
+Answer: B) Before, after
+Explanation: Both "before" and "after" indicate the chronological order of actions.
+
+Q420. What is the main function of time connectors?
+A) To express possession
+B) To introduce reasons only
+C) To express opposition only
+D) To establish the timing or sequence of events
+Answer: D) To establish the timing or sequence of events
+Explanation: Time connectors explain when events happen and how they relate in time.
+
+
+TOPIC 8: SENTENCE JOINING (40 MCQs)
+
+Q421. Join the sentences: "Ravi plays cricket. Ravi plays football."
+A) Ravi plays cricket and football.
+B) Ravi plays cricket nor football.
+C) Ravi plays cricket because football.
+D) Ravi plays cricket therefore football.
+Answer: A) Ravi plays cricket and football.
+Explanation: "And" joins two related activities.
+
+Q422. Join the sentences: "The man was old. He was energetic."
+A) The man was old, so he was energetic.
+B) The man was old, for he was energetic.
+C) The man was old but energetic.
+D) The man was old nor energetic.
+Answer: C) The man was old but energetic.
+Explanation: "But" introduces a contrast between age and energy.
+
+Q423. Join the sentences: "She was thirsty. She drank some juice."
+A) She was thirsty, yet she drank some juice.
+B) She was thirsty, so she drank some juice.
+C) She was thirsty, nor she drank some juice.
+D) She was thirsty, but she drank some juice.
+Answer: B) She was thirsty, so she drank some juice.
+Explanation: "So" connects thirst with its result.
+
+Q424. Join the sentences: "You may take the red pen. You may take the blue pen."
+A) You may take the red pen nor the blue pen.
+B) You may take the red pen because the blue pen.
+C) You may take the red pen so the blue pen.
+D) You may take the red pen or the blue pen.
+Answer: D) You may take the red pen or the blue pen.
+Explanation: "Or" presents two alternative choices.
+
+Q425. Join the sentences: "He missed the train. He arrived late at the station."
+A) He missed the train because he arrived late at the station.
+B) He missed the train although he arrived late at the station.
+C) He missed the train unless he arrived late at the station.
+D) He missed the train whereas he arrived late at the station.
+Answer: A) He missed the train because he arrived late at the station.
+Explanation: "Because" introduces the reason for missing the train.
+
+Q426. Join the sentences: "She was frightened. She entered the dark room."
+A) She entered the dark room because she was frightened.
+B) She entered the dark room unless she was frightened.
+C) Although she was frightened, she entered the dark room.
+D) Since she was frightened, she entered the dark room.
+Answer: C) Although she was frightened, she entered the dark room.
+Explanation: "Although" introduces a difficulty that did not prevent the action.
+
+Q427. Join the sentences: "Complete your assignment. Then you may watch television."
+A) You may watch television although you complete your assignment.
+B) You may watch television after you complete your assignment.
+C) You may watch television whereas you complete your assignment.
+D) You may watch television despite you complete your assignment.
+Answer: B) You may watch television after you complete your assignment.
+Explanation: "After" indicates the correct order of actions.
+
+Q428. Join the sentences: "Save money. You will be able to buy a laptop."
+A) Although you save money, you will be able to buy a laptop.
+B) Unless you save money, you will be able to buy a laptop.
+C) Whereas you save money, you will be able to buy a laptop.
+D) If you save money, you will be able to buy a laptop.
+Answer: D) If you save money, you will be able to buy a laptop.
+Explanation: "If" introduces a condition for buying a laptop.
+
+Q429. Join the sentences: "He does not eat meat. He does not eat fish."
+A) He eats neither meat nor fish.
+B) He eats either meat and fish.
+C) He eats both meat nor fish.
+D) He eats neither meat or fish.
+Answer: A) He eats neither meat nor fish.
+Explanation: "Neither ... nor" combines two negative alternatives.
+
+Q430. Join the sentences: "She is a talented singer. She is a skilled painter."
+A) She is either a talented singer and a skilled painter.
+B) She is neither a talented singer or a skilled painter.
+C) She is not only a talented singer but also a skilled painter.
+D) She is both a talented singer nor a skilled painter.
+Answer: C) She is not only a talented singer but also a skilled painter.
+Explanation: "Not only ... but also" combines two qualities with emphasis.
+
+Q431. Join the sentences: "The weather was extremely hot. We stayed indoors."
+A) The weather was extremely hot; however, we stayed indoors.
+B) The weather was extremely hot; therefore, we stayed indoors.
+C) The weather was extremely hot; nevertheless, we stayed indoors.
+D) The weather was extremely hot; otherwise, we stayed indoors.
+Answer: B) The weather was extremely hot; therefore, we stayed indoors.
+Explanation: "Therefore" introduces the result of the hot weather.
+
+Q432. Join the sentences: "He was inexperienced. He performed well."
+A) He performed well because of his inexperience.
+B) He performed well unless he was inexperienced.
+C) He performed well therefore his inexperience.
+D) Despite his inexperience, he performed well.
+Answer: D) Despite his inexperience, he performed well.
+Explanation: "Despite" introduces a difficulty that did not prevent success.
+
+Q433. Join the sentences: "The teacher entered. Immediately, the students became silent."
+A) As soon as the teacher entered, the students became silent.
+B) Unless the teacher entered, the students became silent.
+C) Although the teacher entered, the students became silent.
+D) Whereas the teacher entered, the students became silent.
+Answer: A) As soon as the teacher entered, the students became silent.
+Explanation: "As soon as" indicates an immediate sequence of events.
+
+Q434. Join the sentences: "You must carry your ticket. Otherwise, you cannot board the train."
+A) Although you carry your ticket, you cannot board the train.
+B) Because you carry your ticket, you cannot board the train.
+C) Unless you carry your ticket, you cannot board the train.
+D) Whereas you carry your ticket, you cannot board the train.
+Answer: C) Unless you carry your ticket, you cannot board the train.
+Explanation: "Unless" introduces a necessary condition for boarding the train.
+
+Q435. Join the sentences: "Anita likes reading. Sunita likes dancing."
+A) Anita likes reading because Sunita likes dancing.
+B) Anita likes reading, whereas Sunita likes dancing.
+C) Anita likes reading unless Sunita likes dancing.
+D) Anita likes reading therefore Sunita likes dancing.
+Answer: B) Anita likes reading, whereas Sunita likes dancing.
+Explanation: "Whereas" contrasts two different interests.
+
+Q436. Join the sentences: "The road was flooded. The bus service was suspended."
+A) The road was flooded; nevertheless, the bus service was suspended.
+B) The road was flooded; however, the bus service was suspended.
+C) The road was flooded; otherwise, the bus service was suspended.
+D) The road was flooded; consequently, the bus service was suspended.
+Answer: D) The road was flooded; consequently, the bus service was suspended.
+Explanation: "Consequently" introduces the effect of the flooded road.
+
+Q437. Join the sentences: "He finished his dinner. Then he went to bed."
+A) He went to bed after he finished his dinner.
+B) He went to bed unless he finished his dinner.
+C) He went to bed whereas he finished his dinner.
+D) He went to bed despite he finished his dinner.
+Answer: A) He went to bed after he finished his dinner.
+Explanation: "After" establishes the sequence of the two actions.
+
+Q438. Join the sentences: "The boy was very tired. He could not walk."
+A) The boy was such tired that he could not walk.
+B) The boy was so tired than he could not walk.
+C) The boy was so tired that he could not walk.
+D) The boy was as tired than he could not walk.
+Answer: C) The boy was so tired that he could not walk.
+Explanation: "So ... that" connects the degree of tiredness with its result.
+
+Q439. Join the sentences: "It was a very interesting lecture. Everyone listened attentively."
+A) It was so an interesting lecture that everyone listened attentively.
+B) It was such an interesting lecture that everyone listened attentively.
+C) It was such an interesting lecture than everyone listened attentively.
+D) It was such an interesting lecture when everyone listened attentively.
+Answer: B) It was such an interesting lecture that everyone listened attentively.
+Explanation: "Such ... that" expresses the result of a particular quality.
+
+Q440. Join the sentences: "The train arrived. Immediately, the passengers stood up."
+A) No sooner had the train arrived when the passengers stood up.
+B) No sooner had the train arrived that the passengers stood up.
+C) No sooner had the train arrived but the passengers stood up.
+D) No sooner had the train arrived than the passengers stood up.
+Answer: D) No sooner had the train arrived than the passengers stood up.
+Explanation: "No sooner ... than" expresses immediate succession.
+
+Q441. Join the sentences: "She opened the window. Immediately, a bird flew inside."
+A) Hardly had she opened the window when a bird flew inside.
+B) Hardly had she opened the window than a bird flew inside.
+C) Hardly had she opened the window that a bird flew inside.
+D) Hardly had she opened the window nor a bird flew inside.
+Answer: A) Hardly had she opened the window when a bird flew inside.
+Explanation: "Hardly ... when" connects two events occurring in quick succession.
+
+Q442. Join the sentences: "My father attended the function. My mother attended the function."
+A) Either my father and my mother attended the function.
+B) Neither my father or my mother attended the function.
+C) Both my father and my mother attended the function.
+D) Both my father nor my mother attended the function.
+Answer: C) Both my father and my mother attended the function.
+Explanation: "Both ... and" includes two people in the same statement.
+
+Q443. Join the sentences: "You can stay here. You can return home."
+A) You can neither stay here or return home.
+B) You can either stay here or return home.
+C) You can either stay here nor return home.
+D) You can both stay here or return home.
+Answer: B) You can either stay here or return home.
+Explanation: "Either ... or" presents two alternative actions.
+
+Q444. Join the sentences: "He had a fever. He attended the examination."
+A) He attended the examination because of his fever.
+B) He attended the examination therefore his fever.
+C) He attended the examination unless his fever.
+D) He attended the examination in spite of his fever.
+Answer: D) He attended the examination in spite of his fever.
+Explanation: "In spite of" introduces a circumstance that did not prevent an action.
+
+Q445. Join the sentences: "The child was crying. He had lost his favourite toy."
+A) The child was crying because he had lost his favourite toy.
+B) The child was crying although he had lost his favourite toy.
+C) The child was crying unless he had lost his favourite toy.
+D) The child was crying whereas he had lost his favourite toy.
+Answer: A) The child was crying because he had lost his favourite toy.
+Explanation: "Because" explains the reason for the child's crying.
+
+Q446. Join the sentences: "She worked hard. She could support her family."
+A) She worked hard unless she could support her family.
+B) She worked hard whereas she could support her family.
+C) She worked hard so that she could support her family.
+D) She worked hard although of supporting her family.
+Answer: C) She worked hard so that she could support her family.
+Explanation: "So that" expresses the purpose of working hard.
+
+Q447. Join the sentences: "He spoke softly. He did not want to disturb the baby."
+A) He spoke softly whereas he would not disturb the baby.
+B) He spoke softly so that he would not disturb the baby.
+C) He spoke softly unless he would not disturb the baby.
+D) He spoke softly despite he would not disturb the baby.
+Answer: B) He spoke softly so that he would not disturb the baby.
+Explanation: "So that" introduces the purpose of speaking softly.
+
+Q448. Join the sentences: "The bag was expensive. I purchased it."
+A) The bag was expensive, so I purchased it.
+B) The bag was expensive, for I purchased it.
+C) The bag was expensive, nor I purchased it.
+D) The bag was expensive, yet I purchased it.
+Answer: D) The bag was expensive, yet I purchased it.
+Explanation: "Yet" introduces an unexpected contrast.
+
+Q449. Join the sentences: "The electricity failed. The computer stopped working."
+A) The electricity failed, so the computer stopped working.
+B) The electricity failed, yet the computer stopped working.
+C) The electricity failed, nor the computer stopped working.
+D) The electricity failed, unless the computer stopped working.
+Answer: A) The electricity failed, so the computer stopped working.
+Explanation: "So" connects the power failure with its effect.
+
+Q450. Join the sentences: "The shopkeeper reduced the prices. Sales increased."
+A) The shopkeeper reduced the prices; however, sales increased.
+B) The shopkeeper reduced the prices; nevertheless, sales increased.
+C) The shopkeeper reduced the prices; as a result, sales increased.
+D) The shopkeeper reduced the prices; otherwise, sales increased.
+Answer: C) The shopkeeper reduced the prices; as a result, sales increased.
+Explanation: "As a result" introduces the effect of reducing prices.
+
+Q451. Join the sentences: "I will help you. You must tell me the truth."
+A) I will help you despite you tell me the truth.
+B) I will help you provided that you tell me the truth.
+C) I will help you whereas you tell me the truth.
+D) I will help you because of you tell me the truth.
+Answer: B) I will help you provided that you tell me the truth.
+Explanation: "Provided that" introduces a condition for receiving help.
+
+Q452. Join the sentences: "Carry some extra money. You might need it."
+A) Carry some extra money although you might need it.
+B) Carry some extra money whereas you might need it.
+C) Carry some extra money therefore you might need it.
+D) Carry some extra money in case you need it.
+Answer: D) Carry some extra money in case you need it.
+Explanation: "In case" introduces a possible situation requiring preparation.
+
+Q453. Join the sentences: "She will continue studying. She may feel tired."
+A) She will continue studying even if she feels tired.
+B) She will continue studying because of she feels tired.
+C) She will continue studying therefore she feels tired.
+D) She will continue studying whereas of she feels tired.
+Answer: A) She will continue studying even if she feels tired.
+Explanation: "Even if" indicates that a possible difficulty will not change the decision.
+
+Q454. Join the sentences: "The examination ended. The students left the hall."
+A) The students left the hall unless the examination ended.
+B) The students left the hall whereas the examination ended.
+C) The students left the hall when the examination ended.
+D) The students left the hall despite the examination ended.
+Answer: C) The students left the hall when the examination ended.
+Explanation: "When" connects an action with the time at which it happened.
+
+Q455. Join the sentences: "I moved to Patna in 2020. I have lived here ever since."
+A) I have lived here unless I moved to Patna in 2020.
+B) I have lived here since I moved to Patna in 2020.
+C) I have lived here although I moved to Patna in 2020.
+D) I have lived here whereas I moved to Patna in 2020.
+Answer: B) I have lived here since I moved to Patna in 2020.
+Explanation: "Since" introduces the starting point of a continuing situation.
+
+Q456. Join the sentences: "The question was difficult. She answered it correctly."
+A) The question was difficult; therefore, she answered it correctly.
+B) The question was difficult; consequently, she answered it correctly.
+C) The question was difficult; hence, she answered it correctly.
+D) The question was difficult; nevertheless, she answered it correctly.
+Answer: D) The question was difficult; nevertheless, she answered it correctly.
+Explanation: "Nevertheless" introduces an unexpected achievement despite a difficulty.
+
+Q457. Join the sentences: "He did not have a pen. He did not have a pencil."
+A) He had neither a pen nor a pencil.
+B) He had either a pen nor a pencil.
+C) He had both a pen or a pencil.
+D) He had neither a pen and a pencil.
+Answer: A) He had neither a pen nor a pencil.
+Explanation: "Neither ... nor" combines two negative statements.
+
+Q458. Join the sentences: "The village is small. The village is beautiful."
+A) The village is small because beautiful.
+B) The village is small therefore beautiful.
+C) The village is small but beautiful.
+D) The village is small unless beautiful.
+Answer: C) The village is small but beautiful.
+Explanation: "But" introduces a contrast between size and beauty.
+
+Q459. Join the sentences: "He was absent. His name was not announced."
+A) Although he was absent, his name was not announced.
+B) Since he was absent, his name was not announced.
+C) Unless he was absent, his name was not announced.
+D) Whereas he was absent, his name was not announced.
+Answer: B) Since he was absent, his name was not announced.
+Explanation: "Since" introduces the reason for not announcing his name.
+
+Q460. Join the sentences: "The water was very hot. Nobody could touch it."
+A) The water was such hot that nobody could touch it.
+B) The water was so hot than nobody could touch it.
+C) The water was as hot that nobody could touch it.
+D) The water was so hot that nobody could touch it.
+Answer: D) The water was so hot that nobody could touch it.
+Explanation: "So ... that" expresses the result of excessive heat.
+
+
+TOPIC 9: MIXED CONNECTORS (40 MCQs)
+
+Q461. He bought a notebook _____ a geometry box.
+A) and
+B) unless
+C) because
+D) although
+Answer: A) and
+Explanation: "And" connects two related objects.
+
+Q462. _____ the sun was shining, the weather was cold.
+A) Because
+B) Unless
+C) Although
+D) Therefore
+Answer: C) Although
+Explanation: "Although" introduces a contrast between sunshine and cold weather.
+
+Q463. You cannot solve this problem _____ you understand the formula.
+A) whereas
+B) unless
+C) despite
+D) therefore
+Answer: B) unless
+Explanation: "Unless" introduces a necessary condition.
+
+Q464. The bus broke down; _____, we reached school late.
+A) however
+B) nevertheless
+C) otherwise
+D) consequently
+Answer: D) consequently
+Explanation: "Consequently" introduces the result of the bus breaking down.
+
+Q465. She has been learning English _____ she joined this school.
+A) since
+B) unless
+C) whereas
+D) although
+Answer: A) since
+Explanation: "Since" introduces the starting point of a continuing action.
+
+Q466. He is not only punctual _____ also disciplined.
+A) and
+B) nor
+C) but
+D) or
+Answer: C) but
+Explanation: "Not only ... but also" connects two positive qualities.
+
+Q467. The match was postponed _____ continuous rainfall.
+A) although
+B) due to
+C) whereas
+D) unless
+Answer: B) due to
+Explanation: "Due to" introduces the cause of postponement.
+
+Q468. _____ you finish your work, you may leave the office.
+A) Whereas
+B) Despite
+C) Because of
+D) Once
+Answer: D) Once
+Explanation: "Once" introduces an event that must be completed before another action.
+
+Q469. The man was wealthy; _____, he lived modestly.
+A) however
+B) therefore
+C) consequently
+D) hence
+Answer: A) however
+Explanation: "However" introduces a contrast between wealth and lifestyle.
+
+Q470. You may choose _____ the science stream or the commerce stream.
+A) both
+B) neither
+C) either
+D) although
+Answer: C) either
+Explanation: "Either ... or" presents two alternatives.
+
+Q471. He studied regularly _____ he could improve his grades.
+A) unless
+B) so that
+C) whereas
+D) despite
+Answer: B) so that
+Explanation: "So that" introduces the purpose of studying regularly.
+
+Q472. The children continued playing _____ the darkness.
+A) although
+B) whereas
+C) because
+D) despite
+Answer: D) despite
+Explanation: "Despite" introduces a circumstance that did not prevent an action.
+
+Q473. _____ you press this button, the machine starts.
+A) If
+B) Unless
+C) Whereas
+D) Despite
+Answer: A) If
+Explanation: "If" introduces a condition and its result.
+
+Q474. No sooner had the guests arrived _____ dinner was served.
+A) when
+B) that
+C) than
+D) nor
+Answer: C) than
+Explanation: "No sooner" is correctly paired with "than".
+
+Q475. The teacher explained the lesson _____ the students took notes.
+A) unless
+B) while
+C) despite
+D) because of
+Answer: B) while
+Explanation: "While" connects actions happening at the same time.
+
+Q476. She was feeling unwell, _____ she decided to take some rest.
+A) yet
+B) nor
+C) but
+D) so
+Answer: D) so
+Explanation: "So" introduces the result of feeling unwell.
+
+Q477. Neither the captain _____ the players were satisfied with the result.
+A) nor
+B) or
+C) and
+D) but
+Answer: A) nor
+Explanation: "Neither ... nor" connects two negative alternatives.
+
+Q478. You must leave now; _____, you will miss the last bus.
+A) therefore
+B) nevertheless
+C) otherwise
+D) moreover
+Answer: C) otherwise
+Explanation: "Otherwise" introduces the consequence of not following an instruction.
+
+Q479. The school has a large library. _____, it has a modern computer laboratory.
+A) However
+B) Moreover
+C) Otherwise
+D) Nevertheless
+Answer: B) Moreover
+Explanation: "Moreover" adds related information to a preceding statement.
+
+Q480. He was unable to attend the class _____ his illness.
+A) although
+B) whereas
+C) unless
+D) because of
+Answer: D) because of
+Explanation: "Because of" introduces a reason followed by a noun phrase.
+
+Q481. Which connector is used to add information?
+A) Furthermore
+B) Unless
+C) Although
+D) Otherwise
+Answer: A) Furthermore
+Explanation: "Furthermore" introduces additional related information.
+
+Q482. Which connector introduces an example?
+A) Therefore
+B) Nevertheless
+C) For example
+D) Unless
+Answer: C) For example
+Explanation: "For example" introduces an illustration of a general statement.
+
+Q483. Which connector expresses a consequence?
+A) Although
+B) Thus
+C) Unless
+D) Whereas
+Answer: B) Thus
+Explanation: "Thus" introduces a logical result or consequence.
+
+Q484. Which connector introduces an alternative action if a condition is not fulfilled?
+A) Moreover
+B) Furthermore
+C) Similarly
+D) Otherwise
+Answer: D) Otherwise
+Explanation: "Otherwise" introduces what may happen if a preceding condition or instruction is not fulfilled.
+
+Q485. Which connector expresses similarity?
+A) Similarly
+B) However
+C) Despite
+D) Unless
+Answer: A) Similarly
+Explanation: "Similarly" introduces a comparable idea or situation.
+
+Q486. Which connector is commonly used to introduce a conclusion?
+A) Whereas
+B) Unless
+C) In conclusion
+D) Although
+Answer: C) In conclusion
+Explanation: "In conclusion" introduces the final summary of a discussion.
+
+Q487. Choose the correct sentence.
+A) Because of he was ill, he stayed home.
+B) Because he was ill, he stayed home.
+C) Because he was ill, so he stayed home.
+D) Because of was ill, he stayed home.
+Answer: B) Because he was ill, he stayed home.
+Explanation: "Because" introduces a complete clause without requiring "so".
+
+Q488. Choose the correct sentence.
+A) Despite of the rain, we went outside.
+B) Despite it was raining, we went outside.
+C) Despite was raining, we went outside.
+D) Despite the rain, we went outside.
+Answer: D) Despite the rain, we went outside.
+Explanation: "Despite" is followed by a noun phrase without "of".
+
+Q489. Choose the correct sentence.
+A) Although the road was narrow, the bus passed safely.
+B) Although the road was narrow, but the bus passed safely.
+C) Although of the narrow road, the bus passed safely.
+D) Although the road narrow, the bus passed safely.
+Answer: A) Although the road was narrow, the bus passed safely.
+Explanation: "Although" introduces a concessive clause without requiring "but".
+
+Q490. Choose the correct sentence.
+A) Either Ravi nor Mohan will represent the school.
+B) Either Ravi and Mohan will represent the school.
+C) Either Ravi or Mohan will represent the school.
+D) Either Ravi but Mohan will represent the school.
+Answer: C) Either Ravi or Mohan will represent the school.
+Explanation: "Either" is correctly paired with "or".
+
+Q491. Identify the type of connector used in: "He was hungry, so he ate some bread."
+A) Contrast
+B) Cause and effect
+C) Condition
+D) Time
+Answer: B) Cause and effect
+Explanation: "So" connects the cause of hunger with the action of eating.
+
+Q492. Identify the type of connector used in: "Unless you practise, you cannot improve."
+A) Addition
+B) Contrast
+C) Time
+D) Condition
+Answer: D) Condition
+Explanation: "Unless" introduces a negative condition.
+
+Q493. Identify the type of connector used in: "She smiled when she received the gift."
+A) Time
+B) Contrast
+C) Addition
+D) Condition
+Answer: A) Time
+Explanation: "When" indicates the time at which she smiled.
+
+Q494. Identify the type of connector used in: "He was tired; however, he continued working."
+A) Cause
+B) Addition
+C) Contrast
+D) Condition
+Answer: C) Contrast
+Explanation: "However" introduces a statement that contrasts with the preceding one.
+
+Q495. Identify the type of conjunction: "Both English and Hindi are important."
+A) Subordinating conjunction
+B) Correlative conjunction
+C) Time connector
+D) Cause connector
+Answer: B) Correlative conjunction
+Explanation: "Both ... and" is a correlative conjunction pair.
+
+Q496. Identify the coordinating conjunction: "She wanted to go outside, but it was raining."
+A) Wanted
+B) Outside
+C) Raining
+D) But
+Answer: D) But
+Explanation: "But" is a coordinating conjunction expressing contrast.
+
+Q497. Identify the subordinating conjunction: "We stayed indoors because it was raining."
+A) Because
+B) Stayed
+C) Indoors
+D) Raining
+Answer: A) Because
+Explanation: "Because" introduces a subordinate clause expressing reason.
+
+Q498. Which sentence uses an additive connector correctly?
+A) The room is spacious. Unless, it is well ventilated.
+B) The room is spacious. Otherwise, it is well ventilated.
+C) The room is spacious. Moreover, it is well ventilated.
+D) The room is spacious. Despite, it is well ventilated.
+Answer: C) The room is spacious. Moreover, it is well ventilated.
+Explanation: "Moreover" adds another positive feature of the room.
+
+Q499. Which sentence uses a connector of purpose?
+A) She stayed home because she was ill.
+B) She saved money so that she could buy a computer.
+C) She went home after the meeting ended.
+D) She was tired, but she continued working.
+Answer: B) She saved money so that she could buy a computer.
+Explanation: "So that" introduces the purpose of saving money.
+
+Q500. What is the main purpose of sentence connectors in English grammar?
+A) To replace all nouns in a sentence
+B) To change every sentence into a question
+C) To remove verbs from sentences
+D) To connect words, clauses and ideas logically
+Answer: D) To connect words, clauses and ideas logically
+Explanation: Sentence connectors establish meaningful relationships between words, clauses and sentences.
+
+
+END OF SET 5
+
+CHAPTER 10: SENTENCE CONNECTORS – COMPLETED
+
+Total MCQs in This Set: 100
+Total MCQs Completed: 500/500
+Remaining MCQs: 0
+
+All Questions Include:
+- Four Multiple Choice Options
+- Correct Answer
+- Simple English Explanation
+- Class 10 Level Grammar Practice
+
