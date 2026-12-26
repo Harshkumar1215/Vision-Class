@@ -2405,3 +2405,1483 @@ D) He exercised regularly whereas he could improve his fitness.
 Answer: A) He exercised regularly so that he could improve his fitness.
 Explanation: The clause expresses the intended objective of exercising regularly.
 
+Q216. Which noun is modified by the adjective clause in "The river which flows through the city is polluted"?
+A) River
+B) City
+C) Flows
+D) Polluted
+Answer: A) River
+Explanation: "Which flows through the city" modifies the noun "river".
+
+Q217. Identify the adjective clause: "The woman who sells vegetables is hardworking."
+A) The woman
+B) Who sells vegetables
+C) Is hardworking
+D) Sells vegetables
+Answer: B) Who sells vegetables
+Explanation: The clause provides information about the woman.
+
+Q218. Identify the antecedent of "whose" in "The student whose notebook is missing looks worried."
+A) Notebook
+B) Missing
+C) Student
+D) Worried
+Answer: C) Student
+Explanation: The relative pronoun "whose" refers to the student.
+
+Q219. Identify the adjective clause: "The hotel where we stayed was comfortable."
+A) The hotel
+B) Was comfortable
+C) We stayed
+D) Where we stayed
+Answer: D) Where we stayed
+Explanation: The adjective clause modifies the noun "hotel".
+
+Q220. Which noun is modified by "when India became independent" in "1947 was the year when India became independent"?
+A) India
+B) Year
+C) Independent
+D) Became
+Answer: B) Year
+Explanation: The adjective clause provides information about the year.
+
+Q221. Which sentence contains a defining adjective clause?
+A) The students who completed the assignment may leave.
+B) My father, who is a doctor, works here.
+C) Patna, which is the capital of Bihar, is a historic city.
+D) Ravi, who is my cousin, lives nearby.
+Answer: A) The students who completed the assignment may leave.
+Explanation: The defining clause identifies which students may leave.
+
+Q222. Which sentence contains a non-defining adjective clause?
+A) The book that I purchased is useful.
+B) The man who called me is my uncle.
+C) The house where she lives is beautiful.
+D) My sister, who lives in Delhi, is a teacher.
+Answer: D) My sister, who lives in Delhi, is a teacher.
+Explanation: The clause adds extra information and is separated by commas.
+
+Q223. A defining adjective clause provides ___ information.
+A) Unnecessary
+B) Unrelated
+C) Essential
+D) Contradictory
+Answer: C) Essential
+Explanation: A defining clause identifies the particular person or thing being discussed.
+
+Q224. A non-defining adjective clause is usually separated by ___.
+A) Commas
+B) Apostrophes
+C) Question marks
+D) Hyphens
+Answer: A) Commas
+Explanation: Commas separate additional, non-essential information from the main clause.
+
+Q225. Which relative pronoun is generally not used in non-defining adjective clauses?
+A) Who
+B) That
+C) Which
+D) Whose
+Answer: B) That
+Explanation: "That" is used in defining relative clauses, not standard non-defining relative clauses.
+
+Q226. Choose the correctly punctuated sentence.
+A) My father who is a doctor, works here.
+B) My father, who is a doctor works here.
+C) My father who, is a doctor works here.
+D) My father, who is a doctor, works here.
+Answer: D) My father, who is a doctor, works here.
+Explanation: The non-defining adjective clause is enclosed by commas.
+
+Q227. Identify the non-defining adjective clause: "The Ganga, which is a major river, flows through Bihar."
+A) The Ganga
+B) Flows through Bihar
+C) Which is a major river
+D) A major river
+Answer: C) Which is a major river
+Explanation: The clause adds supplementary information about the Ganga.
+
+Q228. Which sentence uses a defining adjective clause correctly?
+A) The people who live nearby are friendly.
+B) The people which live nearby are friendly.
+C) The people whom lives nearby are friendly.
+D) The people whose live nearby are friendly.
+Answer: A) The people who live nearby are friendly.
+Explanation: "Who" correctly introduces a defining clause referring to people.
+
+Q229. Choose the correct non-defining adjective clause.
+A) My uncle, that lives in Mumbai, is visiting us.
+B) My uncle, which lives in Mumbai, is visiting us.
+C) My uncle, whom lives in Mumbai, is visiting us.
+D) My uncle, who lives in Mumbai, is visiting us.
+Answer: D) My uncle, who lives in Mumbai, is visiting us.
+Explanation: "Who" is appropriate for a person in a non-defining clause.
+
+Q230. Which sentence correctly uses "which" in a non-defining adjective clause?
+A) My bicycle which, is new needs repair.
+B) My bicycle, which is new, needs repair.
+C) My bicycle, that is new, needs repair.
+D) My bicycle, who is new, needs repair.
+Answer: B) My bicycle, which is new, needs repair.
+Explanation: "Which" refers to the bicycle, and commas enclose the additional information.
+
+Q231. Combine the sentences using an adjective clause: "I met a boy. He was very intelligent."
+A) I met a boy because he was intelligent.
+B) I met a boy when he was intelligent.
+C) I met a boy who was very intelligent.
+D) I met a boy although he was intelligent.
+Answer: C) I met a boy who was very intelligent.
+Explanation: "Who was very intelligent" modifies the noun "boy".
+
+Q232. Combine the sentences: "This is the book. I borrowed it yesterday."
+A) This is the book that I borrowed yesterday.
+B) This is the book who I borrowed yesterday.
+C) This is the book whose I borrowed yesterday.
+D) This is the book where I borrowed yesterday.
+Answer: A) This is the book that I borrowed yesterday.
+Explanation: "That" introduces an adjective clause modifying "book".
+
+Q233. Combine the sentences: "The girl is my friend. Her mother is a teacher."
+A) The girl whom mother is a teacher is my friend.
+B) The girl which mother is a teacher is my friend.
+C) The girl who mother is a teacher is my friend.
+D) The girl whose mother is a teacher is my friend.
+Answer: D) The girl whose mother is a teacher is my friend.
+Explanation: "Whose" expresses possession or relationship.
+
+Q234. Combine the sentences: "This is the park. We play here every evening."
+A) This is the park who we play every evening.
+B) This is the park where we play every evening.
+C) This is the park whose we play every evening.
+D) This is the park whom we play every evening.
+Answer: B) This is the park where we play every evening.
+Explanation: "Where" introduces an adjective clause describing the park.
+
+Q235. Combine the sentences: "I remember the day. We visited Bodh Gaya on that day."
+A) I remember the day who we visited Bodh Gaya.
+B) I remember the day whose we visited Bodh Gaya.
+C) I remember the day when we visited Bodh Gaya.
+D) I remember the day whom we visited Bodh Gaya.
+Answer: C) I remember the day when we visited Bodh Gaya.
+Explanation: "When" introduces an adjective clause referring to time.
+
+Q236. Combine the sentences: "The man is a famous writer. You met him yesterday."
+A) The man whom you met yesterday is a famous writer.
+B) The man which you met yesterday is a famous writer.
+C) The man whose you met yesterday is a famous writer.
+D) The man where you met yesterday is a famous writer.
+Answer: A) The man whom you met yesterday is a famous writer.
+Explanation: "Whom" functions as the object of "met".
+
+Q237. Combine the sentences: "The watch is expensive. It belongs to my father."
+A) The watch who belongs to my father is expensive.
+B) The watch whose belongs to my father is expensive.
+C) The watch whom belongs to my father is expensive.
+D) The watch which belongs to my father is expensive.
+Answer: D) The watch which belongs to my father is expensive.
+Explanation: "Which" introduces an adjective clause referring to the watch.
+
+Q238. Combine the sentences: "The woman is a nurse. She helped us."
+A) The woman which helped us is a nurse.
+B) The woman who helped us is a nurse.
+C) The woman whom helped us is a nurse.
+D) The woman whose helped us is a nurse.
+Answer: B) The woman who helped us is a nurse.
+Explanation: "Who" functions as the subject of the adjective clause.
+
+Q239. Combine the sentences: "The boy received a prize. His painting was excellent."
+A) The boy which painting was excellent received a prize.
+B) The boy whom painting was excellent received a prize.
+C) The boy whose painting was excellent received a prize.
+D) The boy where painting was excellent received a prize.
+Answer: C) The boy whose painting was excellent received a prize.
+Explanation: "Whose" connects the painting to its owner.
+
+Q240. Combine the sentences: "This is the reason. He refused the offer for this reason."
+A) This is the reason why he refused the offer.
+B) This is the reason who he refused the offer.
+C) This is the reason whom he refused the offer.
+D) This is the reason whose he refused the offer.
+Answer: A) This is the reason why he refused the offer.
+Explanation: "Why" introduces an adjective clause modifying "reason".
+
+Q241. In which sentence can the relative pronoun be omitted?
+A) The boy who won the race is happy.
+B) The dog which barked is mine.
+C) The teacher who teaches us is kind.
+D) The book that I bought is useful.
+Answer: D) The book that I bought is useful.
+Explanation: An object relative pronoun can often be omitted in a defining adjective clause.
+
+Q242. Which sentence correctly omits an object relative pronoun?
+A) The man helped me is my uncle.
+B) The dress I bought yesterday is beautiful.
+C) The dog barked all night belongs to me.
+D) The boy won the race is my friend.
+Answer: B) The dress I bought yesterday is beautiful.
+Explanation: The object relative pronoun "that" or "which" has been correctly omitted.
+
+Q243. Which relative pronoun cannot be omitted in "The woman who teaches us is kind"?
+A) Us
+B) The
+C) Who
+D) Is
+Answer: C) Who
+Explanation: A subject relative pronoun cannot normally be omitted.
+
+Q244. Identify the adjective clause in "The food we ordered was delicious."
+A) We ordered
+B) The food
+C) Was delicious
+D) Delicious
+Answer: A) We ordered
+Explanation: The object relative pronoun is omitted, but the clause still modifies "food".
+
+Q245. Which sentence contains an adjective clause without an explicit relative pronoun?
+A) She knows what I want.
+B) He left because he was tired.
+C) The boy who came is my cousin.
+D) The movie we watched was interesting.
+Answer: D) The movie we watched was interesting.
+Explanation: "We watched" is an adjective clause with an omitted object relative pronoun.
+
+Q246. Choose the correct sentence.
+A) The man which lives here is a doctor.
+B) The man who lives here is a doctor.
+C) The man whom lives here is a doctor.
+D) The man whose lives here is a doctor.
+Answer: B) The man who lives here is a doctor.
+Explanation: "Who" is the correct subject relative pronoun for a person.
+
+Q247. Choose the correct adjective clause.
+A) The house who stands there is ours.
+B) The house whom stands there is ours.
+C) The house which stands there is ours.
+D) The house whose stands there is ours.
+Answer: C) The house which stands there is ours.
+Explanation: "Which" correctly refers to a thing.
+
+Q248. Identify the incorrect sentence.
+A) The girl which won the prize is my sister.
+B) The boy who came is my friend.
+C) The book that I read was interesting.
+D) The house where he lives is old.
+Answer: A) The girl which won the prize is my sister.
+Explanation: "Who" or "that" should be used instead of "which" for the girl.
+
+Q249. Choose the correct sentence.
+A) The student whom bag was lost complained.
+B) The student which bag was lost complained.
+C) The student who bag was lost complained.
+D) The student whose bag was lost complained.
+Answer: D) The student whose bag was lost complained.
+Explanation: "Whose" is the correct possessive relative pronoun.
+
+Q250. Choose the correct adjective clause.
+A) The school whom I studied is famous.
+B) The school where I studied is famous.
+C) The school whose I studied is famous.
+D) The school who I studied is famous.
+Answer: B) The school where I studied is famous.
+Explanation: "Where" introduces a relative clause referring to a place.
+
+Q251. Which sentence contains an adjective clause rather than a noun clause?
+A) I know what he wants.
+B) She believes that he is honest.
+C) The pen that you gave me is lost.
+D) What she said was correct.
+Answer: C) The pen that you gave me is lost.
+Explanation: "That you gave me" modifies the noun "pen".
+
+Q252. Which sentence contains an adjective clause rather than an adverb clause?
+A) The village where I grew up is peaceful.
+B) Sit wherever you like.
+C) He left when the bell rang.
+D) She stayed because it was raining.
+Answer: A) The village where I grew up is peaceful.
+Explanation: "Where I grew up" modifies the noun "village".
+
+Q253. Identify the function of "who won the scholarship" in "The student who won the scholarship is intelligent."
+A) Subject of the main clause
+B) Adverb of reason
+C) Object of the main verb
+D) Modifier of the noun "student"
+Answer: D) Modifier of the noun "student"
+Explanation: The adjective clause describes the student.
+
+Q254. Which sentence contains two adjective clauses?
+A) She knows that he came when it rained.
+B) The boy who won the race received a medal that was made of gold.
+C) He came because I called him.
+D) What she said surprised everyone.
+Answer: B) The boy who won the race received a medal that was made of gold.
+Explanation: The two adjective clauses modify "boy" and "medal".
+
+Q255. Identify the adjective clause: "Anyone who breaks the rules will be punished."
+A) Anyone
+B) Will be punished
+C) Who breaks the rules
+D) The rules
+Answer: C) Who breaks the rules
+Explanation: The adjective clause modifies the pronoun "anyone".
+
+Q256. Which adjective clause expresses possession?
+A) Whose father works abroad
+B) Who works abroad
+C) Which was purchased yesterday
+D) Where we stayed
+Answer: A) Whose father works abroad
+Explanation: "Whose" indicates a possessive relationship.
+
+Q257. Which relative adverb introduces an adjective clause of time?
+A) Where
+B) Why
+C) Who
+D) When
+Answer: D) When
+Explanation: "When" introduces relative clauses modifying nouns referring to time.
+
+Q258. Which relative adverb introduces an adjective clause referring to place?
+A) Why
+B) Where
+C) When
+D) Whom
+Answer: B) Where
+Explanation: "Where" introduces adjective clauses describing places.
+
+Q259. Which statement about adjective clauses is incorrect?
+A) They modify nouns or pronouns.
+B) They may begin with relative pronouns.
+C) They always function as the subject of the main clause.
+D) They may provide essential or additional information.
+Answer: C) They always function as the subject of the main clause.
+Explanation: Adjective clauses function as modifiers rather than as the subject itself.
+
+Q260. What is the primary function of an adjective clause?
+A) To describe or identify a noun or pronoun
+B) To express the main action independently
+C) To join two independent clauses
+D) To function only as an object
+Answer: A) To describe or identify a noun or pronoun
+Explanation: Adjective clauses perform a modifying function similar to adjectives.
+
+Q261. What is an adverb clause?
+A) A clause that always functions as a noun
+B) A clause that modifies only a noun
+C) An independent clause
+D) A subordinate clause that performs an adverbial function
+Answer: D) A subordinate clause that performs an adverbial function
+Explanation: An adverb clause expresses circumstances such as time, reason, condition or manner.
+
+Q262. Identify the adverb clause: "She smiled when she saw her friend."
+A) She smiled
+B) When she saw her friend
+C) Her friend
+D) She saw
+Answer: B) When she saw her friend
+Explanation: The clause indicates when she smiled.
+
+Q263. Identify the adverb clause: "He stayed at home because he was ill."
+A) He stayed at home
+B) At home
+C) Because he was ill
+D) He stayed
+Answer: C) Because he was ill
+Explanation: The clause explains the reason for staying at home.
+
+Q264. Identify the adverb clause: "If you study regularly, you will pass."
+A) If you study regularly
+B) You will pass
+C) Study regularly
+D) You will
+Answer: A) If you study regularly
+Explanation: The clause expresses a condition.
+
+Q265. Identify the adverb clause: "Although he was tired, he continued working."
+A) He continued working
+B) Continued working
+C) He was tired
+D) Although he was tired
+Answer: D) Although he was tired
+Explanation: The clause expresses concession.
+
+Q266. Identify the adverb clause: "She spoke slowly so that everyone could understand."
+A) She spoke slowly
+B) So that everyone could understand
+C) Everyone
+D) Could understand
+Answer: B) So that everyone could understand
+Explanation: The clause expresses the purpose of speaking slowly.
+
+Q267. Identify the adverb clause: "You may sit wherever you like."
+A) You may sit
+B) May sit
+C) Wherever you like
+D) You may
+Answer: C) Wherever you like
+Explanation: The clause indicates the place where the person may sit.
+
+Q268. Identify the adverb clause: "He behaved as if he were the owner."
+A) As if he were the owner
+B) He behaved
+C) The owner
+D) He were
+Answer: A) As if he were the owner
+Explanation: The clause describes the manner of his behaviour.
+
+Q269. Identify the adverb clause: "She was so weak that she could not stand."
+A) She was so weak
+B) She was
+C) Could not stand
+D) That she could not stand
+Answer: D) That she could not stand
+Explanation: The clause expresses the result of her weakness.
+
+Q270. Identify the adverb clause: "He runs faster than I do."
+A) He runs
+B) Than I do
+C) Faster
+D) I do
+Answer: B) Than I do
+Explanation: The clause expresses comparison.
+
+Q271. Which sentence contains an adverb clause of time?
+A) I know that he is honest.
+B) The boy who came is my brother.
+C) We went outside after the rain stopped.
+D) What she said was true.
+Answer: C) We went outside after the rain stopped.
+Explanation: "After the rain stopped" indicates when the action occurred.
+
+Q272. I will call you ___ I reach home.
+A) When
+B) Whose
+C) Whom
+D) Which
+Answer: A) When
+Explanation: "When" introduces an adverb clause of time.
+
+Q273. Wait here ___ the teacher arrives.
+A) Although
+B) Whose
+C) Whereas
+D) Until
+Answer: D) Until
+Explanation: "Until" indicates the ending point of the waiting period.
+
+Q274. Wash your hands ___ you eat your food.
+A) Whom
+B) Before
+C) Whose
+D) Which
+Answer: B) Before
+Explanation: "Before" introduces a clause indicating the sequence of actions.
+
+Q275. The children went outside ___ the rain had stopped.
+A) Whose
+B) Whereas
+C) After
+D) Whom
+Answer: C) After
+Explanation: "After" introduces a clause expressing time.
+
+Q276. ___ my mother was cooking, I was doing my homework.
+A) While
+B) Whom
+C) Which
+D) Whose
+Answer: A) While
+Explanation: "While" introduces an adverb clause expressing simultaneous actions.
+
+Q277. ___ the bell rang, the students rushed outside.
+A) Whose
+B) Whom
+C) Which
+D) As soon as
+Answer: D) As soon as
+Explanation: "As soon as" indicates that one action immediately followed another.
+
+Q278. He has lived here ___ he was a child.
+A) Unless
+B) Since
+C) Whereas
+D) Although
+Answer: B) Since
+Explanation: "Since" introduces a clause indicating the starting point of a period.
+
+Q279. ___ I visit my grandmother, she prepares sweets for me.
+A) Whom
+B) Which
+C) Whenever
+D) Whose
+Answer: C) Whenever
+Explanation: "Whenever" introduces a time clause describing a repeated action.
+
+Q280. Identify the adverb clause of time: "Once the examination ends, we will go on holiday."
+A) Once the examination ends
+B) We will go on holiday
+C) The examination
+D) On holiday
+Answer: A) Once the examination ends
+Explanation: The clause indicates when the holiday will begin.
+
+Q281. Which sentence contains an adverb clause of reason?
+A) She came when I called her.
+B) If it rains, we will stay home.
+C) Although he was tired, he worked.
+D) He missed school because he was ill.
+Answer: D) He missed school because he was ill.
+Explanation: "Because he was ill" explains the reason for missing school.
+
+Q282. She stayed indoors ___ it was raining heavily.
+A) Whom
+B) Because
+C) Whose
+D) Which
+Answer: B) Because
+Explanation: "Because" introduces an adverb clause of reason.
+
+Q283. ___ he was hungry, he ate some bread.
+A) Whose
+B) Which
+C) Since
+D) Whom
+Answer: C) Since
+Explanation: "Since" introduces the reason for eating.
+
+Q284. ___ the weather was pleasant, we decided to go for a walk.
+A) As
+B) Whom
+C) Whose
+D) Which
+Answer: A) As
+Explanation: "As" introduces a clause explaining the reason for the decision.
+
+Q285. Identify the reason clause: "The match was cancelled because the ground was wet."
+A) The match
+B) Was cancelled
+C) The ground
+D) Because the ground was wet
+Answer: D) Because the ground was wet
+Explanation: The clause explains why the match was cancelled.
+
+Q286. Which question is answered by an adverb clause of reason?
+A) Where?
+B) Why?
+C) When?
+D) How many?
+Answer: B) Why?
+Explanation: An adverb clause of reason explains why something happens.
+
+Q287. Which sentence contains an adverb clause of reason introduced by "since"?
+A) I have lived here since I was born.
+B) She has been studying since the sun rose.
+C) Since you are unwell, you should rest.
+D) He has worked here since he graduated.
+Answer: C) Since you are unwell, you should rest.
+Explanation: "Since" expresses the reason for the recommendation.
+
+Q288. Choose the correct sentence containing an adverb clause of reason.
+A) She was absent because she had a fever.
+B) She was absent because of a fever.
+C) She was absent due to illness.
+D) She was absent owing to illness.
+Answer: A) She was absent because she had a fever.
+Explanation: The clause contains a subject and a finite verb, unlike the phrases in the other options.
+
+Q289. Which of the following is an adverb clause of reason?
+A) In the morning
+B) Because of heavy rain
+C) Due to illness
+D) Because the roads were flooded
+Answer: D) Because the roads were flooded
+Explanation: It contains a subject and finite verb and explains a reason.
+
+Q290. Identify the adverb clause in "As nobody answered the door, I returned home."
+A) I returned home
+B) As nobody answered the door
+C) Nobody
+D) The door
+Answer: B) As nobody answered the door
+Explanation: The clause explains why the speaker returned home.
+
+Q291. Which sentence contains an adverb clause of purpose?
+A) He left because he was tired.
+B) He came when I called him.
+C) He studied hard so that he might pass.
+D) He failed although he worked hard.
+Answer: C) He studied hard so that he might pass.
+Explanation: The subordinate clause expresses the purpose of studying hard.
+
+Q292. She saved money ___ she could buy a bicycle.
+A) So that
+B) Whom
+C) Whose
+D) Which
+Answer: A) So that
+Explanation: "So that" introduces an adverb clause of purpose.
+
+Q293. He spoke clearly ___ everyone might understand him.
+A) Although
+B) Whereas
+C) Unless
+D) In order that
+Answer: D) In order that
+Explanation: "In order that" introduces a clause expressing purpose.
+
+Q294. Identify the purpose clause: "The teacher repeated the explanation so that the students could understand."
+A) The teacher repeated the explanation
+B) So that the students could understand
+C) The explanation
+D) The students
+Answer: B) So that the students could understand
+Explanation: The clause explains the purpose of repeating the explanation.
+
+Q295. Which sentence contains an adverb clause rather than an infinitive phrase of purpose?
+A) He went to the market to buy vegetables.
+B) She studied hard to pass the examination.
+C) He spoke loudly so that everyone could hear him.
+D) They came here to meet us.
+Answer: C) He spoke loudly so that everyone could hear him.
+Explanation: The purpose clause contains a subject and a finite verb.
+
+Q296. She set an alarm ___ she might wake up early.
+A) So that
+B) Whose
+C) Whereas
+D) Although
+Answer: A) So that
+Explanation: The clause expresses the intended purpose of setting the alarm.
+
+Q297. Which question does an adverb clause of purpose answer?
+A) When did the action happen?
+B) Where did the action happen?
+C) Who performed the action?
+D) For what purpose was the action performed?
+Answer: D) For what purpose was the action performed?
+Explanation: A purpose clause expresses the intended aim of an action.
+
+Q298. Identify the adverb clause of purpose: "He worked overtime in order that he could support his family."
+A) He worked overtime
+B) In order that he could support his family
+C) His family
+D) Worked overtime
+Answer: B) In order that he could support his family
+Explanation: The clause expresses the purpose of working overtime.
+
+Q299. Which conjunction commonly introduces an adverb clause of purpose?
+A) Although
+B) Whereas
+C) So that
+D) Unless
+Answer: C) So that
+Explanation: "So that" commonly introduces a clause describing an intended result or purpose.
+
+Q300. Choose the sentence containing an adverb clause of purpose.
+A) She closed the window so that the room would remain warm.
+B) She closed the window because it was cold.
+C) She closed the window when it started raining.
+D) She closed the window although the room was hot.
+Answer: A) She closed the window so that the room would remain warm.
+Explanation: The subordinate clause explains the intended purpose of closing the window.
+
+Q301. Identify the adverb clause of result: "He was so tired that he fell asleep immediately."
+A) He was so tired
+B) That he fell asleep immediately
+C) He was
+D) Fell asleep
+Answer: B) That he fell asleep immediately
+Explanation: The clause expresses the result of his tiredness.
+
+Q302. It was such a beautiful painting ___ everyone admired it.
+A) Although
+B) Unless
+C) Whereas
+D) That
+Answer: D) That
+Explanation: The construction "such ... that" introduces a clause of result.
+
+Q303. Which sentence contains an adverb clause of result?
+A) She was so happy that she began to dance.
+B) She danced because she was happy.
+C) She danced when the music started.
+D) She danced although she was tired.
+Answer: A) She was so happy that she began to dance.
+Explanation: The clause describes the result of her happiness.
+
+Q304. The box was so heavy ___ nobody could lift it.
+A) Unless
+B) Although
+C) That
+D) Whereas
+Answer: C) That
+Explanation: The construction "so ... that" expresses a result.
+
+Q305. Identify the result clause: "It was such a difficult question that nobody could answer it."
+A) It was such a difficult question
+B) That nobody could answer it
+C) A difficult question
+D) Nobody
+Answer: B) That nobody could answer it
+Explanation: The clause expresses the consequence of the question's difficulty.
+
+Q306. Which construction commonly introduces an adverb clause of result?
+A) So ... that
+B) Even though
+C) As long as
+D) As if
+Answer: A) So ... that
+Explanation: "So ... that" connects a degree or intensity with its consequence.
+
+Q307. The weather was so cold that the lake froze. What does the subordinate clause express?
+A) Time
+B) Purpose
+C) Condition
+D) Result
+Answer: D) Result
+Explanation: The freezing of the lake was the result of the cold weather.
+
+Q308. Identify the adverb clause of concession: "Although she was ill, she attended the examination."
+A) She attended the examination
+B) The examination
+C) Although she was ill
+D) She was
+Answer: C) Although she was ill
+Explanation: The clause introduces a circumstance that contrasts with the main action.
+
+Q309. ___ he was inexperienced, he performed the task successfully.
+A) Because
+B) Although
+C) Until
+D) Wherever
+Answer: B) Although
+Explanation: "Although" introduces an adverb clause of concession.
+
+Q310. Which sentence contains an adverb clause of concession?
+A) Even though it was raining, they continued playing.
+B) They played because the weather was pleasant.
+C) They played when the teacher arrived.
+D) They played wherever they found space.
+Answer: A) Even though it was raining, they continued playing.
+Explanation: The subordinate clause expresses a contrast with the main action.
+
+Q311. Identify the concessive clause: "Though he is wealthy, he lives simply."
+A) He lives simply
+B) He lives
+C) Simply
+D) Though he is wealthy
+Answer: D) Though he is wealthy
+Explanation: The clause expresses a contrast between wealth and a simple lifestyle.
+
+Q312. ___ difficult the task may be, we will complete it.
+A) Because
+B) Unless
+C) However
+D) Until
+Answer: C) However
+Explanation: "However difficult" introduces a concessive clause.
+
+Q313. Which conjunction introduces an adverb clause of concession?
+A) Even though
+B) So that
+C) As soon as
+D) Provided that
+Answer: A) Even though
+Explanation: "Even though" introduces a circumstance that contrasts with the main statement.
+
+Q314. Choose the correct sentence.
+A) Although he was tired, but he continued working.
+B) Although he was tired, he continued working.
+C) Although he tired, he continued working.
+D) Although was tired, he continued working.
+Answer: B) Although he was tired, he continued working.
+Explanation: In standard English, "although" does not require a coordinating "but" in the main clause.
+
+Q315. Identify the adverb clause of manner: "Do as your teacher instructs you."
+A) Do
+B) Your teacher
+C) Instructs you
+D) As your teacher instructs you
+Answer: D) As your teacher instructs you
+Explanation: The clause explains how the action should be performed.
+
+Q316. He talks ___ he knows everything.
+A) Because of
+B) Despite
+C) As if
+D) In spite of
+Answer: C) As if
+Explanation: "As if" introduces an adverb clause of manner.
+
+Q317. Which sentence contains an adverb clause of manner?
+A) She arranged the flowers as her mother had shown her.
+B) She arranged the flowers because she liked them.
+C) She arranged the flowers when she arrived.
+D) She arranged the flowers although she was tired.
+Answer: A) She arranged the flowers as her mother had shown her.
+Explanation: The clause describes the manner in which the flowers were arranged.
+
+Q318. Identify the manner clause: "He looked at me as though he had seen a ghost."
+A) He looked at me
+B) He looked
+C) A ghost
+D) As though he had seen a ghost
+Answer: D) As though he had seen a ghost
+Explanation: The clause describes the manner of his expression.
+
+Q319. Complete the sentence with a conjunction of manner: "You should complete the work ___ I have instructed you."
+A) Because
+B) As
+C) Although
+D) Unless
+Answer: B) As
+Explanation: "As" indicates the manner in which the work should be completed.
+
+Q320. Which question does an adverb clause of manner usually answer?
+A) When?
+B) Where?
+C) How?
+D) Why?
+Answer: C) How?
+Explanation: An adverb clause of manner explains how an action is performed.
+
+Q321. Identify the adverb clause of comparison: "Ravi is taller than Mohan is."
+A) Than Mohan is
+B) Ravi is taller
+C) Mohan
+D) Ravi
+Answer: A) Than Mohan is
+Explanation: The clause compares the heights of Ravi and Mohan.
+
+Q322. She sings better ___ I do.
+A) Although
+B) Because
+C) Unless
+D) Than
+Answer: D) Than
+Explanation: "Than" introduces a comparative clause after a comparative adjective or adverb.
+
+Q323. Which sentence contains an adverb clause of comparison?
+A) He runs when the whistle blows.
+B) He runs faster than his brother does.
+C) He runs because he enjoys exercise.
+D) He runs wherever he finds space.
+Answer: B) He runs faster than his brother does.
+Explanation: The clause compares the running speeds of two people.
+
+Q324. She is as intelligent ___ her sister is.
+A) Than
+B) Because
+C) As
+D) Unless
+Answer: C) As
+Explanation: The construction "as ... as" expresses comparison of equality.
+
+Q325. Identify the comparative clause: "The examination was easier than we had expected."
+A) Than we had expected
+B) The examination
+C) Was easier
+D) We had
+Answer: A) Than we had expected
+Explanation: The clause compares the actual difficulty with the expected difficulty.
+
+Q326. He does not work as efficiently ___ his colleague does.
+A) Than
+B) Although
+C) Because
+D) As
+Answer: D) As
+Explanation: The second "as" introduces a clause of comparison.
+
+Q327. Identify the adverb clause of condition: "If you practise regularly, you will improve."
+A) You will improve
+B) If you practise regularly
+C) Practise regularly
+D) You will
+Answer: B) If you practise regularly
+Explanation: The clause states the condition necessary for improvement.
+
+Q328. You cannot succeed ___ you make an effort.
+A) Because
+B) Whereas
+C) Unless
+D) Although
+Answer: C) Unless
+Explanation: "Unless" means "if not" and introduces a negative condition.
+
+Q329. Which sentence contains an adverb clause of condition?
+A) You may borrow my bicycle provided that you return it safely.
+B) You may borrow my bicycle because I trust you.
+C) You may borrow my bicycle when I return.
+D) You may borrow my bicycle although it is old.
+Answer: A) You may borrow my bicycle provided that you return it safely.
+Explanation: The clause establishes a condition for borrowing the bicycle.
+
+Q330. Identify the conditional adverb clause: "As long as you remain honest, I will trust you."
+A) I will trust you
+B) You remain
+C) I will
+D) As long as you remain honest
+Answer: D) As long as you remain honest
+Explanation: "As long as" introduces a condition.
+
+Q331. Which sentence contains an adverb clause of contrast?
+A) Ravi studied because he wanted good marks.
+B) Ravi enjoys mathematics, whereas Mohan prefers history.
+C) Ravi studied when he reached home.
+D) Ravi studied so that he could pass.
+Answer: B) Ravi enjoys mathematics, whereas Mohan prefers history.
+Explanation: "Whereas" introduces a clause contrasting two preferences.
+
+Q332. Identify the contrast clause: "While my brother enjoys cricket, I prefer football."
+A) I prefer football
+B) My brother
+C) While my brother enjoys cricket
+D) I prefer
+Answer: C) While my brother enjoys cricket
+Explanation: "While" introduces a contrast between the preferences of two people.
+
+Q333. Which sentence contains an adverb clause of place?
+A) Wherever you find shade, you may rest.
+B) I know where he lives.
+C) The village where he lives is beautiful.
+D) Where he went remains unknown.
+Answer: A) Wherever you find shade, you may rest.
+Explanation: The clause indicates where the person may rest.
+
+Q334. Identify the type of adverb clause in "He waited until the shop opened."
+A) Reason
+B) Purpose
+C) Comparison
+D) Time
+Answer: D) Time
+Explanation: The clause specifies the ending point of the waiting period.
+
+Q335. Identify the type of adverb clause in "She worked hard so that she could win the scholarship."
+A) Result
+B) Purpose
+C) Place
+D) Concession
+Answer: B) Purpose
+Explanation: The clause expresses the intended objective of working hard.
+
+Q336. Identify the type of adverb clause in "He was so excited that he could not sleep."
+A) Condition
+B) Reason
+C) Result
+D) Manner
+Answer: C) Result
+Explanation: The inability to sleep was the result of his excitement.
+
+Q337. Identify the type of adverb clause in "Although the road was rough, we continued our journey."
+A) Concession
+B) Time
+C) Purpose
+D) Place
+Answer: A) Concession
+Explanation: The clause introduces a difficulty that did not prevent the journey.
+
+Q338. Identify the type of adverb clause in "She behaves as if she were a queen."
+A) Time
+B) Reason
+C) Condition
+D) Manner
+Answer: D) Manner
+Explanation: The clause describes how she behaves.
+
+Q339. Identify the type of adverb clause in "He is stronger than I am."
+A) Purpose
+B) Comparison
+C) Concession
+D) Result
+Answer: B) Comparison
+Explanation: The clause compares the strength of two people.
+
+Q340. Which statement about adverb clauses is correct?
+A) They always function as nouns.
+B) They only modify nouns.
+C) They can express time, reason, purpose, condition, manner and other circumstances.
+D) They always stand independently.
+Answer: C) They can express time, reason, purpose, condition, manner and other circumstances.
+Explanation: Adverb clauses perform different adverbial functions within sentences.
+
+Q341. What is a relative clause?
+A) A clause that always expresses reason
+B) A clause that always functions independently
+C) A clause without a grammatical function
+D) A clause that commonly provides information about a noun or pronoun
+Answer: D) A clause that commonly provides information about a noun or pronoun
+Explanation: Relative clauses commonly modify an antecedent and begin with a relative word.
+
+Q342. Which of the following is a relative pronoun?
+A) Who
+B) Because
+C) Although
+D) Unless
+Answer: A) Who
+Explanation: "Who" introduces relative clauses referring to people.
+
+Q343. What is an antecedent in a relative clause?
+A) The main verb
+B) A subordinating conjunction
+C) The noun or pronoun to which the relative word refers
+D) The final punctuation mark
+Answer: C) The noun or pronoun to which the relative word refers
+Explanation: An antecedent is the word or expression identified or described by the relative clause.
+
+Q344. Identify the relative clause: "The scientist who invented this device received an award."
+A) The scientist
+B) Who invented this device
+C) Received an award
+D) This device
+Answer: B) Who invented this device
+Explanation: The relative clause modifies the noun "scientist".
+
+Q345. Identify the antecedent of "which" in "The bridge which crosses the river is old."
+A) Bridge
+B) River
+C) Crosses
+D) Old
+Answer: A) Bridge
+Explanation: "Which" refers to the bridge.
+
+Q346. The author ___ wrote this novel is famous.
+A) Which
+B) Whose
+C) Whom
+D) Who
+Answer: D) Who
+Explanation: "Who" refers to a person and functions as the subject of the relative clause.
+
+Q347. The computer ___ stopped working has been repaired.
+A) Whom
+B) Which
+C) Who
+D) Where
+Answer: B) Which
+Explanation: "Which" introduces a relative clause referring to a thing.
+
+Q348. The musician ___ songs are popular will perform tonight.
+A) Whom
+B) Who
+C) Whose
+D) Which
+Answer: C) Whose
+Explanation: "Whose" expresses the relationship between the musician and the songs.
+
+Q349. The gentleman to ___ you sent the invitation has arrived.
+A) Whom
+B) Which
+C) Whose
+D) That
+Answer: A) Whom
+Explanation: "Whom" functions as the object of the preposition "to".
+
+Q350. The museum ___ we saw the ancient sculptures is nearby.
+A) Whom
+B) Whose
+C) Who
+D) Where
+Answer: D) Where
+Explanation: "Where" introduces a relative clause referring to a place.
+
+Q351. Sunday is the day ___ we usually visit our grandparents.
+A) Whom
+B) When
+C) Whose
+D) Who
+Answer: B) When
+Explanation: "When" introduces a relative clause modifying a noun referring to time.
+
+Q352. I understand the reason ___ she refused the invitation.
+A) Whose
+B) Whom
+C) Why
+D) Who
+Answer: C) Why
+Explanation: "Why" introduces a relative clause modifying the noun "reason".
+
+Q353. Which relative pronoun expresses possession?
+A) Whose
+B) Whom
+C) Which
+D) Who
+Answer: A) Whose
+Explanation: "Whose" indicates possession or association.
+
+Q354. Which relative pronoun can refer to both people and things in defining relative clauses?
+A) Whom
+B) Who
+C) Where
+D) That
+Answer: D) That
+Explanation: "That" can introduce defining relative clauses referring to people or things.
+
+Q355. Identify the relative pronoun functioning as the subject: "The boy who found the wallet returned it."
+A) Wallet
+B) Who
+C) It
+D) Boy
+Answer: B) Who
+Explanation: "Who" is the subject of the verb "found".
+
+Q356. Identify the relative pronoun functioning as the object: "The woman whom we invited arrived early."
+A) Woman
+B) We
+C) Whom
+D) Early
+Answer: C) Whom
+Explanation: "Whom" functions as the object of the verb "invited".
+
+Q357. Which sentence uses a relative pronoun as the subject of its clause?
+A) The dog that chased the cat belongs to me.
+B) The book that I borrowed is useful.
+C) The person whom I met was friendly.
+D) The song which she sang was beautiful.
+Answer: A) The dog that chased the cat belongs to me.
+Explanation: "That" is the subject of the verb "chased".
+
+Q358. Which sentence uses a relative pronoun as the object of its clause?
+A) The man who called is my uncle.
+B) The bird which sings is beautiful.
+C) The car that stands outside is mine.
+D) The photograph that she took is beautiful.
+Answer: D) The photograph that she took is beautiful.
+Explanation: "That" functions as the object of the verb "took".
+
+Q359. The company for ___ he works is expanding.
+A) Who
+B) Which
+C) Whose
+D) That
+Answer: B) Which
+Explanation: "Which" follows the preposition "for" and refers to the company.
+
+Q360. The friend with ___ I travelled lives in Patna.
+A) Which
+B) That
+C) Whom
+D) Whose
+Answer: C) Whom
+Explanation: "Whom" is the formal object relative pronoun following a preposition.
+
+Q361. Which sentence correctly uses a preposition before a relative pronoun?
+A) The room in which we stayed was spacious.
+B) The room in that we stayed was spacious.
+C) The room in who we stayed was spacious.
+D) The room in whose we stayed was spacious.
+Answer: A) The room in which we stayed was spacious.
+Explanation: "Which" can follow a preposition when referring to a thing or place.
+
+Q362. Choose the correct sentence.
+A) The person to which I spoke was polite.
+B) The person to that I spoke was polite.
+C) The person to whose I spoke was polite.
+D) The person to whom I spoke was polite.
+Answer: D) The person to whom I spoke was polite.
+Explanation: "Whom" correctly follows the preposition "to" when referring to a person.
+
+Q363. Which sentence contains a defining relative clause?
+A) My mother, who is a teacher, works nearby.
+B) The workers who arrived early received instructions.
+C) Delhi, which is India's capital, is a large city.
+D) Ravi, who is my cousin, lives here.
+Answer: B) The workers who arrived early received instructions.
+Explanation: The relative clause identifies which workers received instructions.
+
+Q364. Which sentence contains a non-defining relative clause?
+A) The pen that I bought is blue.
+B) The man who repaired the car is experienced.
+C) My grandfather, who is eighty years old, walks daily.
+D) The students who passed received certificates.
+Answer: C) My grandfather, who is eighty years old, walks daily.
+Explanation: The relative clause adds supplementary information about the grandfather.
+
+Q365. Which relative clause is restrictive?
+A) Who submitted their forms, in "Students who submitted their forms may enter."
+B) Who lives nearby, in "Ravi, who lives nearby, is my cousin."
+C) Which is new, in "My laptop, which is new, works well."
+D) Who is a doctor, in "My father, who is a doctor, works here."
+Answer: A) Who submitted their forms, in "Students who submitted their forms may enter."
+Explanation: The restrictive clause identifies a particular group of students.
+
+Q366. Which relative clause is non-restrictive?
+A) That I purchased, in "The shirt that I purchased is blue."
+B) Who won, in "The player who won received a trophy."
+C) Which was missing, in "The file which was missing has been found."
+D) Which is very old, in "This temple, which is very old, attracts visitors."
+Answer: D) Which is very old, in "This temple, which is very old, attracts visitors."
+Explanation: The clause provides additional information about an already identified temple.
+
+Q367. My aunt, ___ lives in Kolkata, is visiting us tomorrow.
+A) That
+B) Who
+C) Which
+D) Whom
+Answer: B) Who
+Explanation: "Who" introduces a non-defining relative clause referring to a person.
+
+Q368. The Red Fort, ___ is situated in Delhi, is a historic monument.
+A) That
+B) Whom
+C) Which
+D) Who
+Answer: C) Which
+Explanation: "Which" introduces a non-defining relative clause referring to the monument.
+
+Q369. Choose the correctly punctuated sentence.
+A) My bicycle, which is five years old, still works well.
+B) My bicycle which, is five years old still works well.
+C) My bicycle, which is five years old still works well.
+D) My bicycle which is five years old, still works well.
+Answer: A) My bicycle, which is five years old, still works well.
+Explanation: A non-defining relative clause is separated by commas.
+
+Q370. Which sentence incorrectly uses "that" in a non-defining relative clause?
+A) The car that I bought is expensive.
+B) The boy that won the race is my friend.
+C) The house that stands nearby is empty.
+D) My laptop, that I bought yesterday, is expensive.
+Answer: D) My laptop, that I bought yesterday, is expensive.
+Explanation: "Which" should replace "that" in this non-defining relative clause.
+
+Q371. In which sentence can the relative pronoun be omitted?
+A) The girl who teaches music is my sister.
+B) The novel which I read was interesting.
+C) The train that arrives at noon is late.
+D) The man who lives here is a doctor.
+Answer: B) The novel which I read was interesting.
+Explanation: "Which" functions as the object of "read" and can be omitted in a defining clause.
+
+Q372. Which sentence correctly omits a relative pronoun?
+A) The man lives here is my friend.
+B) The bird sings every morning is beautiful.
+C) The gift you gave me is precious.
+D) The bus arrives at six is crowded.
+Answer: C) The gift you gave me is precious.
+Explanation: The omitted relative pronoun is the object of "gave".
+
+Q373. Identify the relative clause: "The vegetables we purchased were fresh."
+A) We purchased
+B) The vegetables
+C) Were fresh
+D) Fresh
+Answer: A) We purchased
+Explanation: The object relative pronoun has been omitted from the defining clause.
+
+Q374. In which sentence must the relative pronoun be retained?
+A) The book that I read was useful.
+B) The film which we watched was enjoyable.
+C) The bag that she purchased was expensive.
+D) The woman who teaches us is kind.
+Answer: D) The woman who teaches us is kind.
+Explanation: "Who" is the subject of the relative clause and cannot normally be omitted.
+
+Q375. Combine the sentences: "The man is my neighbour. His dog is missing."
+A) The man whom dog is missing is my neighbour.
+B) The man whose dog is missing is my neighbour.
+C) The man which dog is missing is my neighbour.
+D) The man who dog is missing is my neighbour.
+Answer: B) The man whose dog is missing is my neighbour.
+Explanation: "Whose" connects the dog with its owner.
+
+Q376. Combine the sentences: "The chair is broken. I was sitting on it."
+A) The chair who I was sitting on is broken.
+B) The chair whom I was sitting on is broken.
+C) The chair on which I was sitting is broken.
+D) The chair whose I was sitting on is broken.
+Answer: C) The chair on which I was sitting is broken.
+Explanation: "On which" introduces a relative clause describing the chair.
+
+Q377. Combine the sentences: "The student received a scholarship. She scored the highest marks."
+A) The student who scored the highest marks received a scholarship.
+B) The student whom scored the highest marks received a scholarship.
+C) The student whose scored the highest marks received a scholarship.
+D) The student which scored the highest marks received a scholarship.
+Answer: A) The student who scored the highest marks received a scholarship.
+Explanation: "Who" functions as the subject of the relative clause.
+
+Q378. Combine the sentences: "This is the library. We study here every day."
+A) This is the library whom we study every day.
+B) This is the library whose we study every day.
+C) This is the library who we study every day.
+D) This is the library where we study every day.
+Answer: D) This is the library where we study every day.
+Explanation: "Where" introduces a relative clause referring to a place.
+
+Q379. Choose the correct relative clause to complete "The bicycle ___ belongs to my brother."
+A) Who is standing outside
+B) Which is parked outside
+C) Whom is parked outside
+D) Whose is parked outside
+Answer: B) Which is parked outside
+Explanation: "Which" refers to the bicycle and acts as the subject of the relative clause.
+
+Q380. Identify the incorrect sentence.
+A) The girl who won the competition is happy.
+B) The house which we visited was beautiful.
+C) The boy whom helped me is my cousin.
+D) The man whose car was damaged complained.
+Answer: C) The boy whom helped me is my cousin.
+Explanation: "Who" should replace "whom" because the relative pronoun is the subject.
+
+Q381. Choose the correct sentence.
+A) The students who work hard deserve appreciation.
+B) The students which work hard deserve appreciation.
+C) The students whom work hard deserve appreciation.
+D) The students whose work hard deserve appreciation.
+Answer: A) The students who work hard deserve appreciation.
+Explanation: "Who" refers to the students and functions as the subject.
+
+Q382. Which sentence uses correct subject-verb agreement in the relative clause?
+A) The boys who plays cricket are my friends.
+B) The boys who playing cricket are my friends.
+C) The boys who has played cricket are my friends.
+D) The boys who play cricket are my friends.
+Answer: D) The boys who play cricket are my friends.
+Explanation: The relative clause takes the plural verb "play" because its antecedent is "boys".
+
+Q383. Choose the correct sentence.
+A) The girl who sing beautifully is my sister.
+B) The girl who sings beautifully is my sister.
+C) The girl who singing beautifully is my sister.
+D) The girl who have sung beautifully is my sister.
+Answer: B) The girl who sings beautifully is my sister.
+Explanation: The singular antecedent "girl" requires the singular present-tense verb "sings".
+
+Q384. Which sentence contains a relative clause referring to an entire preceding statement?
+A) The book which I bought is useful.
+B) The boy who came is my brother.
+C) He missed the train, which upset him.
+D) The house where I live is old.
+Answer: C) He missed the train, which upset him.
+Explanation: "Which upset him" refers to the event of missing the train.
+
+Q385. Identify the relative clause in "She passed the examination, which delighted her parents."
+A) Which delighted her parents
+B) She passed
+C) The examination
+D) Her parents
+Answer: A) Which delighted her parents
+Explanation: The relative clause comments on the preceding event.
+
+Q386. Which sentence contains two relative clauses?
+A) She believes that he is honest.
+B) He arrived when the bell rang.
+C) He stayed because it was raining.
+D) The woman who teaches us owns a car that runs on electricity.
+Answer: D) The woman who teaches us owns a car that runs on electricity.
+Explanation: The relative clauses modify "woman" and "car".
+
+Q387. Which sentence contains a relative clause rather than an indirect question?
+A) I wonder where she lives.
+B) The town where she lives is peaceful.
+C) I know where she lives.
+D) She asked where I lived.
+Answer: B) The town where she lives is peaceful.
+Explanation: The clause modifies the antecedent "town".
+
+Q388. Which sentence contains a relative clause introduced by "that" rather than a noun clause?
+A) He said that he was tired.
+B) She believes that he is honest.
+C) The bicycle that he repaired works well.
+D) I hope that she will come.
+Answer: C) The bicycle that he repaired works well.
+Explanation: "That he repaired" modifies the noun "bicycle".
+
+Q389. Which statement about relative clauses is correct?
+A) They may provide essential or supplementary information.
+B) They always begin with "because".
+C) They always express conditions.
+D) They cannot modify pronouns.
+Answer: A) They may provide essential or supplementary information.
+Explanation: Relative clauses may be defining or non-defining.
+
+Q390. What is the main difference between defining and non-defining relative clauses?
+A) Defining clauses never contain verbs.
+B) Non-defining clauses always begin with "that".
+C) Defining clauses always express time.
+D) Defining clauses identify their antecedents, while non-defining clauses add supplementary information.
+Answer: D) Defining clauses identify their antecedents, while non-defining clauses add supplementary information.
+Explanation: Defining clauses restrict reference, while non-defining clauses provide additional details.
+
+Q391. What is a conditional clause?
+A) A clause that always describes a noun
+B) A clause that expresses a condition
+C) A clause that always expresses time
+D) A clause that always functions independently
+Answer: B) A clause that expresses a condition
+Explanation: A conditional clause states a condition associated with a result or consequence.
+
+Q392. Which conjunction commonly introduces a conditional clause?
+A) Although
+B) Whereas
+C) If
+D) Because
+Answer: C) If
+Explanation: "If" commonly introduces clauses expressing conditions.
+
+Q393. Identify the conditional clause: "If you work hard, you will succeed."
+A) If you work hard
+B) You will succeed
+C) Work hard
+D) You will
+Answer: A) If you work hard
+Explanation: The clause states the condition for success.
+
+Q394. How many commonly taught basic types of conditional sentences are there?
+A) One
+B) Two
+C) Three
+D) Four
+Answer: D) Four
+Explanation: The four basic types are zero, first, second and third conditionals.
+
+Q395. Which conditional type expresses general truths and scientific facts?
+A) First conditional
+B) Zero conditional
+C) Second conditional
+D) Third conditional
+Answer: B) Zero conditional
+Explanation: The zero conditional describes general facts and predictable results.
+
+Q396. If you heat ice sufficiently, it ___.
+A) Melted
+B) Would melt
+C) Melts
+D) Had melted
+Answer: C) Melts
+Explanation: The zero conditional commonly uses the simple present tense in both clauses.
+
+Q397. If plants do not receive enough water, they eventually ___.
+A) Die
+B) Died
+C) Had died
+D) Would have died
+Answer: A) Die
+Explanation: The zero conditional expresses a general biological fact.
+
+Q398. Which sentence is an example of the zero conditional?
+A) If it rains tomorrow, we will stay home.
+B) If I were rich, I would travel.
+C) If she had studied, she would have passed.
+D) If water reaches its freezing point under normal conditions, it freezes.
+Answer: D) If water reaches its freezing point under normal conditions, it freezes.
+Explanation: The sentence expresses a general scientific relationship.
+
+Q399. What is the usual structure of the zero conditional?
+A) If + past perfect, would have + past participle
+B) If + simple present, simple present
+C) If + simple past, would + base verb
+D) If + simple present, will + base verb
+Answer: B) If + simple present, simple present
+Explanation: The zero conditional commonly uses the present simple in both clauses.
+
+Q400. If you mix red and yellow paint, you generally ___ orange.
+A) Got
+B) Would have got
+C) Get
+D) Had got
+Answer: C) Get
+Explanation: The zero conditional expresses a generally predictable result.
+
