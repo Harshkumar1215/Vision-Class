@@ -805,4 +805,1603 @@ D) Protect
 Answer: C) Desert
 Explanation: Abandon and desert both mean to leave someone or something behind.
 
+Q101. Choose the synonym of "Ability".
+A) Weakness
+B) Failure
+C) Capability
+D) Difficulty
+Answer: C) Capability
+Explanation: Ability and capability both refer to the power or skill to do something.
 
+Q102. Choose the synonym of "Achievement".
+A) Accomplishment
+B) Defeat
+C) Obstacle
+D) Mistake
+Answer: A) Accomplishment
+Explanation: Achievement and accomplishment both refer to something successfully completed.
+
+Q103. Choose the synonym of "Advice".
+A) Punishment
+B) Complaint
+C) Argument
+D) Guidance
+Answer: D) Guidance
+Explanation: Advice and guidance both refer to recommendations that help someone make decisions.
+
+Q104. Choose the synonym of "Aid".
+A) Opposition
+B) Assistance
+C) Damage
+D) Resistance
+Answer: B) Assistance
+Explanation: Aid and assistance both mean help or support.
+
+Q105. Choose the synonym of "Ambition".
+A) Aspiration
+B) Laziness
+C) Fear
+D) Confusion
+Answer: A) Aspiration
+Explanation: Ambition and aspiration both refer to a strong desire to achieve something.
+
+Q106. Choose the synonym of "Anger".
+A) Patience
+B) Happiness
+C) Rage
+D) Sympathy
+Answer: C) Rage
+Explanation: Rage refers to intense anger.
+
+Q107. Choose the synonym of "Appearance".
+A) Character
+B) Knowledge
+C) Behaviour
+D) Look
+Answer: D) Look
+Explanation: Appearance and look both refer to the outward aspect of someone or something.
+
+Q108. Choose the synonym of "Argument".
+A) Agreement
+B) Dispute
+C) Friendship
+D) Cooperation
+Answer: B) Dispute
+Explanation: Argument and dispute both refer to a disagreement.
+
+Q109. Choose the synonym of "Arrival".
+A) Departure
+B) Exit
+C) Advent
+D) Absence
+Answer: C) Advent
+Explanation: Advent means the arrival or beginning of something significant.
+
+Q110. Choose the synonym of "Attempt".
+A) Effort
+B) Failure
+C) Refusal
+D) Delay
+Answer: A) Effort
+Explanation: Attempt and effort both refer to trying to accomplish something.
+
+Q111. Choose the synonym of "Beauty".
+A) Weakness
+B) Ugliness
+C) Roughness
+D) Loveliness
+Answer: D) Loveliness
+Explanation: Beauty and loveliness both describe the quality of being attractive or pleasing.
+
+Q112. Choose the synonym of "Behaviour".
+A) Wealth
+B) Conduct
+C) Appearance
+D) Education
+Answer: B) Conduct
+Explanation: Behaviour and conduct both refer to the way a person acts.
+
+Q113. Choose the synonym of "Belief".
+A) Doubt
+B) Suspicion
+C) Faith
+D) Confusion
+Answer: C) Faith
+Explanation: Belief and faith both refer to trust or acceptance of something as true.
+
+Q114. Choose the synonym of "Benefit".
+A) Advantage
+B) Disadvantage
+C) Damage
+D) Loss
+Answer: A) Advantage
+Explanation: Benefit and advantage both refer to something favourable or helpful.
+
+Q115. Choose the synonym of "Bravery".
+A) Cowardice
+B) Courage
+C) Fear
+D) Weakness
+Answer: B) Courage
+Explanation: Bravery and courage both refer to the ability to face danger or difficulty.
+
+Q116. Choose the synonym of "Calamity".
+A) Celebration
+B) Opportunity
+C) Achievement
+D) Disaster
+Answer: D) Disaster
+Explanation: Calamity and disaster both refer to events causing serious damage or suffering.
+
+Q117. Choose the synonym of "Care".
+A) Attention
+B) Neglect
+C) Ignorance
+D) Hatred
+Answer: A) Attention
+Explanation: Care and attention can both refer to careful consideration.
+
+Q118. Choose the synonym of "Cause".
+A) Result
+B) Effect
+C) Reason
+D) Conclusion
+Answer: C) Reason
+Explanation: Cause and reason both refer to why something happens.
+
+Q119. Choose the synonym of "Challenge".
+A) Comfort
+B) Reward
+C) Relaxation
+D) Test
+Answer: D) Test
+Explanation: Challenge and test can both refer to something that examines one's ability.
+
+Q120. Choose the synonym of "Chance".
+A) Failure
+B) Opportunity
+C) Restriction
+D) Punishment
+Answer: B) Opportunity
+Explanation: Chance and opportunity both refer to a possibility of doing something.
+
+Q121. Choose the synonym of "Charity".
+A) Generosity
+B) Cruelty
+C) Selfishness
+D) Greed
+Answer: A) Generosity
+Explanation: Charity and generosity both involve a willingness to help or give to others.
+
+Q122. Choose the synonym of "Choice".
+A) Command
+B) Restriction
+C) Option
+D) Obligation
+Answer: C) Option
+Explanation: Choice and option both refer to an available alternative.
+
+Q123. Choose the synonym of "Comfort".
+A) Pain
+B) Suffering
+C) Trouble
+D) Ease
+Answer: D) Ease
+Explanation: Comfort and ease both refer to a state of physical or mental relaxation.
+
+Q124. Choose the synonym of "Compassion".
+A) Hatred
+B) Sympathy
+C) Anger
+D) Jealousy
+Answer: B) Sympathy
+Explanation: Compassion and sympathy both involve concern for another person's suffering.
+
+Q125. Choose the synonym of "Competition".
+A) Cooperation
+B) Agreement
+C) Contest
+D) Friendship
+Answer: C) Contest
+Explanation: Competition and contest both refer to an event in which participants compete.
+
+Q126. Choose the synonym of "Confusion".
+A) Bewilderment
+B) Clarity
+C) Certainty
+D) Confidence
+Answer: A) Bewilderment
+Explanation: Confusion and bewilderment both refer to a state of being unable to understand something.
+
+Q127. Choose the synonym of "Conflict".
+A) Harmony
+B) Peace
+C) Agreement
+D) Clash
+Answer: D) Clash
+Explanation: Conflict and clash both refer to serious disagreement or opposition.
+
+Q128. Choose the synonym of "Consequence".
+A) Cause
+B) Outcome
+C) Beginning
+D) Reason
+Answer: B) Outcome
+Explanation: Consequence and outcome both refer to the result of an action or event.
+
+Q129. Choose the synonym of "Contentment".
+A) Satisfaction
+B) Anxiety
+C) Anger
+D) Disappointment
+Answer: A) Satisfaction
+Explanation: Contentment and satisfaction both refer to a feeling of being pleased with one's situation.
+
+Q130. Choose the synonym of "Custom".
+A) Innovation
+B) Exception
+C) Tradition
+D) Accident
+Answer: C) Tradition
+Explanation: Custom and tradition both refer to established social practices.
+
+Q131. Choose the synonym of "Damage".
+A) Protection
+B) Improvement
+C) Recovery
+D) Harm
+Answer: D) Harm
+Explanation: Damage and harm both refer to injury or destruction.
+
+Q132. Choose the synonym of "Decision".
+A) Doubt
+B) Resolution
+C) Confusion
+D) Question
+Answer: B) Resolution
+Explanation: Decision and resolution both refer to a firm choice or determination.
+
+Q133. Choose the synonym of "Defeat".
+A) Triumph
+B) Achievement
+C) Loss
+D) Victory
+Answer: C) Loss
+Explanation: Defeat and loss both refer to failure to win a competition or struggle.
+
+Q134. Choose the synonym of "Delight".
+A) Pleasure
+B) Grief
+C) Pain
+D) Fear
+Answer: A) Pleasure
+Explanation: Delight and pleasure both refer to feelings of enjoyment.
+
+Q135. Choose the synonym of "Demonstration".
+A) Concealment
+B) Silence
+C) Refusal
+D) Exhibition
+Answer: D) Exhibition
+Explanation: Demonstration and exhibition can both refer to a public display or presentation.
+
+Q136. Choose the synonym of "Destruction".
+A) Construction
+B) Ruin
+C) Creation
+D) Development
+Answer: B) Ruin
+Explanation: Destruction and ruin both refer to severe damage or the act of destroying something.
+
+Q137. Choose the synonym of "Devotion".
+A) Dedication
+B) Neglect
+C) Disinterest
+D) Carelessness
+Answer: A) Dedication
+Explanation: Devotion and dedication both refer to strong commitment to a person, purpose or activity.
+
+Q138. Choose the synonym of "Dignity".
+A) Shame
+B) Disgrace
+C) Honour
+D) Humiliation
+Answer: C) Honour
+Explanation: Dignity and honour both relate to worthiness of respect.
+
+Q139. Choose the synonym of "Discipline".
+A) Disorder
+B) Negligence
+C) Rebellion
+D) Self-control
+Answer: D) Self-control
+Explanation: Discipline and self-control both involve regulating one's behaviour.
+
+Q140. Choose the synonym of "Disease".
+A) Fitness
+B) Illness
+C) Strength
+D) Recovery
+Answer: B) Illness
+Explanation: Disease and illness both refer to conditions affecting health.
+
+Q141. Choose the synonym of "Duty".
+A) Pleasure
+B) Freedom
+C) Responsibility
+D) Leisure
+Answer: C) Responsibility
+Explanation: Duty and responsibility both refer to something a person is expected or required to do.
+
+Q142. Choose the synonym of "Education".
+A) Learning
+B) Ignorance
+C) Neglect
+D) Illiteracy
+Answer: A) Learning
+Explanation: Education and learning both involve acquiring knowledge and skills.
+
+Q143. Choose the synonym of "Emotion".
+A) Thought
+B) Habit
+C) Action
+D) Feeling
+Answer: D) Feeling
+Explanation: Emotion and feeling both refer to an affective or emotional experience.
+
+Q144. Choose the synonym of "Encouragement".
+A) Discouragement
+B) Motivation
+C) Criticism
+D) Opposition
+Answer: B) Motivation
+Explanation: Encouragement and motivation both help inspire someone to take action.
+
+Q145. Choose the synonym of "Equality".
+A) Parity
+B) Inequality
+C) Discrimination
+D) Injustice
+Answer: A) Parity
+Explanation: Equality and parity both refer to a state of being equal.
+
+Q146. Choose the synonym of "Evidence".
+A) Rumour
+B) Doubt
+C) Proof
+D) Fiction
+Answer: C) Proof
+Explanation: Evidence and proof both refer to information supporting the truth of a claim.
+
+Q147. Choose the synonym of "Excitement".
+A) Boredom
+B) Sadness
+C) Indifference
+D) Enthusiasm
+Answer: D) Enthusiasm
+Explanation: Excitement and enthusiasm both refer to strong feelings of interest or eagerness.
+
+Q148. Choose the synonym of "Expense".
+A) Profit
+B) Expenditure
+C) Income
+D) Savings
+Answer: B) Expenditure
+Explanation: Expense and expenditure both refer to money spent.
+
+Q149. Choose the synonym of "Expert".
+A) Beginner
+B) Amateur
+C) Specialist
+D) Learner
+Answer: C) Specialist
+Explanation: Expert and specialist both refer to someone with advanced knowledge or skill in a particular field.
+
+Q150. Choose the synonym of "Fame".
+A) Renown
+B) Shame
+C) Obscurity
+D) Failure
+Answer: A) Renown
+Explanation: Fame and renown both refer to the state of being widely known.
+
+Q151. Choose the synonym of "Fault".
+A) Merit
+B) Strength
+C) Virtue
+D) Defect
+Answer: D) Defect
+Explanation: Fault and defect both refer to an imperfection or flaw.
+
+Q152. Choose the synonym of "Fortune" in the sense of chance.
+A) Labour
+B) Luck
+C) Poverty
+D) Effort
+Answer: B) Luck
+Explanation: Fortune and luck both refer to circumstances influenced by chance.
+
+Q153. Choose the synonym of "Grief".
+A) Sorrow
+B) Happiness
+C) Excitement
+D) Satisfaction
+Answer: A) Sorrow
+Explanation: Grief and sorrow both refer to deep sadness.
+
+Q154. Choose the synonym of "Habit".
+A) Exception
+B) Accident
+C) Routine
+D) Surprise
+Answer: C) Routine
+Explanation: Habit and routine both refer to regularly repeated behaviour.
+
+Q155. Choose the synonym of "Hatred".
+A) Affection
+B) Friendship
+C) Kindness
+D) Hostility
+Answer: D) Hostility
+Explanation: Hatred and hostility both involve strong negative feelings towards someone or something.
+
+Q156. Choose the synonym of "Honesty".
+A) Deception
+B) Integrity
+C) Fraud
+D) Dishonour
+Answer: B) Integrity
+Explanation: Honesty and integrity both involve truthfulness and strong moral principles.
+
+Q157. Choose the synonym of "Hope".
+A) Despair
+B) Doubt
+C) Optimism
+D) Fear
+Answer: C) Optimism
+Explanation: Hope and optimism both involve positive expectations about the future.
+
+Q158. Choose the synonym of "Humour".
+A) Wit
+B) Sorrow
+C) Anger
+D) Seriousness
+Answer: A) Wit
+Explanation: Humour and wit both relate to the ability to amuse others.
+
+Q159. Choose the synonym of "Idea".
+A) Object
+B) Action
+C) Habit
+D) Concept
+Answer: D) Concept
+Explanation: Idea and concept both refer to a thought or mental representation.
+
+Q160. Choose the synonym of "Ignorance".
+A) Wisdom
+B) Unawareness
+C) Intelligence
+D) Knowledge
+Answer: B) Unawareness
+Explanation: Ignorance and unawareness both refer to a lack of knowledge or understanding.
+
+Q161. Choose the synonym of "Importance".
+A) Significance
+B) Worthlessness
+C) Weakness
+D) Failure
+Answer: A) Significance
+Explanation: Importance and significance both refer to the value or relevance of something.
+
+Q162. Choose the synonym of "Income".
+A) Expense
+B) Debt
+C) Earnings
+D) Loss
+Answer: C) Earnings
+Explanation: Income and earnings both refer to money received through work or other activities.
+
+Q163. Choose the synonym of "Industry" in the sense of hard work.
+A) Laziness
+B) Negligence
+C) Idleness
+D) Diligence
+Answer: D) Diligence
+Explanation: Industry and diligence both refer to careful and persistent effort.
+
+Q164. Choose the synonym of "Injury".
+A) Recovery
+B) Wound
+C) Fitness
+D) Cure
+Answer: B) Wound
+Explanation: Injury and wound both refer to physical harm to the body.
+
+Q165. Choose the synonym of "Intention".
+A) Accident
+B) Result
+C) Purpose
+D) Failure
+Answer: C) Purpose
+Explanation: Intention and purpose both refer to an aim behind an action.
+
+Q166. Choose the synonym of "Justice".
+A) Fairness
+B) Cruelty
+C) Inequality
+D) Dishonesty
+Answer: A) Fairness
+Explanation: Justice and fairness both involve treating people impartially and appropriately.
+
+Q167. Choose the synonym of "Knowledge".
+A) Ignorance
+B) Confusion
+C) Illiteracy
+D) Understanding
+Answer: D) Understanding
+Explanation: Knowledge and understanding both involve awareness or comprehension of information.
+
+Q168. Choose the synonym of "Leadership".
+A) Obedience
+B) Guidance
+C) Dependence
+D) Weakness
+Answer: B) Guidance
+Explanation: Leadership and guidance both involve directing or supporting others.
+
+Q169. Choose the synonym of "Patience".
+A) Forbearance
+B) Impulsiveness
+C) Anger
+D) Restlessness
+Answer: A) Forbearance
+Explanation: Patience and forbearance both refer to the ability to tolerate difficulty calmly.
+
+Q170. Choose the synonym of "Wisdom".
+A) Foolishness
+B) Ignorance
+C) Sagacity
+D) Carelessness
+Answer: C) Sagacity
+Explanation: Wisdom and sagacity both refer to sound judgement and deep understanding.
+
+Q171. Choose the synonym of "Accept".
+A) Reject
+B) Refuse
+C) Deny
+D) Receive
+Answer: D) Receive
+Explanation: Accept and receive can both mean to take something that is offered.
+
+Q172. Choose the synonym of "Accomplish".
+A) Fail
+B) Achieve
+C) Prevent
+D) Neglect
+Answer: B) Achieve
+Explanation: Accomplish and achieve both mean to complete something successfully.
+
+Q173. Choose the synonym of "Accumulate".
+A) Gather
+B) Scatter
+C) Distribute
+D) Waste
+Answer: A) Gather
+Explanation: Accumulate and gather both mean to collect things together.
+
+Q174. Choose the synonym of "Admire".
+A) Despise
+B) Ignore
+C) Esteem
+D) Criticise
+Answer: C) Esteem
+Explanation: Admire and esteem both mean to regard someone or something with respect.
+
+Q175. Choose the synonym of "Admit".
+A) Deny
+B) Reject
+C) Conceal
+D) Confess
+Answer: D) Confess
+Explanation: Admit and confess both mean to acknowledge something as true, especially a mistake.
+
+Q176. Choose the synonym of "Adopt".
+A) Abandon
+B) Embrace
+C) Reject
+D) Oppose
+Answer: B) Embrace
+Explanation: Adopt and embrace can both mean to accept and begin using an idea or practice.
+
+Q177. Choose the synonym of "Advise".
+A) Mislead
+B) Ignore
+C) Counsel
+D) Confuse
+Answer: C) Counsel
+Explanation: Advise and counsel both mean to offer recommendations or guidance.
+
+Q178. Choose the synonym of "Affirm".
+A) Confirm
+B) Deny
+C) Dispute
+D) Reject
+Answer: A) Confirm
+Explanation: Affirm and confirm both mean to state or establish that something is true.
+
+Q179. Choose the synonym of "Alter".
+A) Preserve
+B) Maintain
+C) Retain
+D) Modify
+Answer: D) Modify
+Explanation: Alter and modify both mean to change something.
+
+Q180. Choose the synonym of "Announce".
+A) Conceal
+B) Declare
+C) Hide
+D) Suppress
+Answer: B) Declare
+Explanation: Announce and declare both mean to make something publicly known.
+
+Q181. Choose the synonym of "Apologise".
+A) Express regret
+B) Express anger
+C) Offer criticism
+D) Make a demand
+Answer: A) Express regret
+Explanation: Apologise means to express regret for a mistake or wrongdoing.
+
+Q182. Choose the synonym of "Approve".
+A) Reject
+B) Condemn
+C) Endorse
+D) Oppose
+Answer: C) Endorse
+Explanation: Approve and endorse both mean to express support or acceptance.
+
+Q183. Choose the synonym of "Arrange".
+A) Scatter
+B) Disturb
+C) Disorganise
+D) Organise
+Answer: D) Organise
+Explanation: Arrange and organise both mean to put things into a proper order.
+
+Q184. Choose the synonym of "Ascend".
+A) Descend
+B) Climb
+C) Fall
+D) Drop
+Answer: B) Climb
+Explanation: Ascend and climb both mean to move upwards.
+
+Q185. Choose the synonym of "Assure".
+A) Alarm
+B) Frighten
+C) Reassure
+D) Confuse
+Answer: C) Reassure
+Explanation: Assure and reassure both mean to give someone confidence or reduce doubt.
+
+Q186. Choose the synonym of "Avoid".
+A) Evade
+B) Approach
+C) Confront
+D) Accept
+Answer: A) Evade
+Explanation: Avoid and evade both mean to keep away from something.
+
+Q187. Choose the synonym of "Banish".
+A) Welcome
+B) Admit
+C) Invite
+D) Expel
+Answer: D) Expel
+Explanation: Banish and expel both mean to force someone to leave a place.
+
+Q188. Choose the synonym of "Beg".
+A) Command
+B) Plead
+C) Refuse
+D) Order
+Answer: B) Plead
+Explanation: Beg and plead both mean to ask for something earnestly.
+
+Q189. Choose the synonym of "Blame".
+A) Accuse
+B) Praise
+C) Appreciate
+D) Reward
+Answer: A) Accuse
+Explanation: Blame and accuse both involve holding someone responsible for wrongdoing.
+
+Q190. Choose the synonym of "Boost".
+A) Reduce
+B) Weaken
+C) Increase
+D) Decrease
+Answer: C) Increase
+Explanation: Boost and increase both mean to raise the amount, level or strength of something.
+
+Q191. Choose the synonym of "Capture".
+A) Release
+B) Free
+C) Liberate
+D) Seize
+Answer: D) Seize
+Explanation: Capture and seize both mean to take possession or control of something.
+
+Q192. Choose the synonym of "Cease".
+A) Continue
+B) Discontinue
+C) Begin
+D) Resume
+Answer: B) Discontinue
+Explanation: Cease and discontinue both mean to stop an activity.
+
+Q193. Choose the synonym of "Celebrate".
+A) Mourn
+B) Regret
+C) Rejoice
+D) Complain
+Answer: C) Rejoice
+Explanation: Celebrate and rejoice both involve expressing happiness about something.
+
+Q194. Choose the synonym of "Clarify".
+A) Explain
+B) Confuse
+C) Complicate
+D) Conceal
+Answer: A) Explain
+Explanation: Clarify and explain both mean to make something easier to understand.
+
+Q195. Choose the synonym of "Collect".
+A) Disperse
+B) Scatter
+C) Separate
+D) Assemble
+Answer: D) Assemble
+Explanation: Collect and assemble both mean to bring things together.
+
+Q196. Choose the synonym of "Combine".
+A) Divide
+B) Unite
+C) Separate
+D) Disconnect
+Answer: B) Unite
+Explanation: Combine and unite both mean to join things together.
+
+Q197. Choose the synonym of "Commence".
+A) Initiate
+B) Complete
+C) Terminate
+D) Suspend
+Answer: A) Initiate
+Explanation: Commence and initiate both mean to begin something.
+
+Q198. Choose the synonym of "Compel".
+A) Request
+B) Release
+C) Force
+D) Permit
+Answer: C) Force
+Explanation: Compel and force both mean to make someone do something.
+
+Q199. Choose the synonym of "Comprehend".
+A) Misunderstand
+B) Forget
+C) Ignore
+D) Understand
+Answer: D) Understand
+Explanation: Comprehend and understand both mean to grasp the meaning of something.
+
+Q200. Choose the synonym of "Conceal".
+A) Reveal
+B) Hide
+C) Display
+D) Expose
+Answer: B) Hide
+Explanation: Conceal and hide both mean to keep something out of sight or prevent it from becoming known.
+
+
+Q201. Choose the synonym of "Conclude".
+A) Begin
+B) Continue
+C) Finish
+D) Extend
+Answer: C) Finish
+Explanation: Conclude and finish both mean to bring something to an end.
+
+Q202. Choose the synonym of "Condemn".
+A) Denounce
+B) Approve
+C) Admire
+D) Encourage
+Answer: A) Denounce
+Explanation: Condemn and denounce both mean to express strong disapproval.
+
+Q203. Choose the synonym of "Confess".
+A) Deny
+B) Hide
+C) Dispute
+D) Acknowledge
+Answer: D) Acknowledge
+Explanation: Confess and acknowledge both mean to admit something as true.
+
+Q204. Choose the synonym of "Confuse".
+A) Explain
+B) Puzzle
+C) Clarify
+D) Simplify
+Answer: B) Puzzle
+Explanation: Confuse and puzzle both mean to make someone unable to understand something clearly.
+
+Q205. Choose the synonym of "Conquer".
+A) Overcome
+B) Surrender
+C) Submit
+D) Withdraw
+Answer: A) Overcome
+Explanation: Conquer and overcome both mean to defeat or successfully deal with something.
+
+Q206. Choose the synonym of "Consider".
+A) Ignore
+B) Neglect
+C) Contemplate
+D) Forget
+Answer: C) Contemplate
+Explanation: Consider and contemplate both mean to think carefully about something.
+
+Q207. Choose the synonym of "Construct".
+A) Destroy
+B) Demolish
+C) Damage
+D) Build
+Answer: D) Build
+Explanation: Construct and build both mean to create something by assembling materials.
+
+Q208. Choose the synonym of "Consume".
+A) Preserve
+B) Use up
+C) Produce
+D) Store
+Answer: B) Use up
+Explanation: Consume means to use something until it is exhausted.
+
+Q209. Choose the synonym of "Continue".
+A) Proceed
+B) Cease
+C) Interrupt
+D) Abandon
+Answer: A) Proceed
+Explanation: Continue and proceed both mean to carry on with an activity.
+
+Q210. Choose the synonym of "Convince".
+A) Confuse
+B) Discourage
+C) Persuade
+D) Mislead
+Answer: C) Persuade
+Explanation: Convince and persuade both involve causing someone to accept an idea or belief.
+
+Q211. Choose the synonym of "Cooperate".
+A) Compete
+B) Oppose
+C) Disagree
+D) Collaborate
+Answer: D) Collaborate
+Explanation: Cooperate and collaborate both mean to work together.
+
+Q212. Choose the synonym of "Correct" when used as a verb.
+A) Damage
+B) Rectify
+C) Confuse
+D) Complicate
+Answer: B) Rectify
+Explanation: Correct and rectify both mean to put something right.
+
+Q213. Choose the synonym of "Create".
+A) Produce
+B) Destroy
+C) Remove
+D) Eliminate
+Answer: A) Produce
+Explanation: Create and produce both mean to bring something into existence.
+
+Q214. Choose the synonym of "Criticise".
+A) Praise
+B) Appreciate
+C) Censure
+D) Reward
+Answer: C) Censure
+Explanation: Criticise and censure both involve expressing disapproval.
+
+Q215. Choose the synonym of "Decline" in the sense of refusing an offer.
+A) Accept
+B) Receive
+C) Welcome
+D) Reject
+Answer: D) Reject
+Explanation: Decline and reject both mean to refuse something offered.
+
+Q216. Choose the synonym of "Decorate".
+A) Damage
+B) Adorn
+C) Remove
+D) Destroy
+Answer: B) Adorn
+Explanation: Decorate and adorn both mean to make something more attractive.
+
+Q217. Choose the synonym of "Decrease".
+A) Reduce
+B) Expand
+C) Enlarge
+D) Multiply
+Answer: A) Reduce
+Explanation: Decrease and reduce both mean to make something smaller in amount or size.
+
+Q218. Choose the synonym of "Delay".
+A) Advance
+B) Accelerate
+C) Postpone
+D) Complete
+Answer: C) Postpone
+Explanation: Delay and postpone both mean to put something off until a later time.
+
+Q219. Choose the synonym of "Delete".
+A) Insert
+B) Include
+C) Preserve
+D) Erase
+Answer: D) Erase
+Explanation: Delete and erase both mean to remove written or recorded information.
+
+Q220. Choose the synonym of "Demand".
+A) Offer
+B) Require
+C) Surrender
+D) Donate
+Answer: B) Require
+Explanation: Demand and require can both mean to insist that something is necessary.
+
+Q221. Choose the synonym of "Depart".
+A) Leave
+B) Arrive
+C) Enter
+D) Remain
+Answer: A) Leave
+Explanation: Depart and leave both mean to go away from a place.
+
+Q222. Choose the synonym of "Destroy".
+A) Preserve
+B) Construct
+C) Demolish
+D) Repair
+Answer: C) Demolish
+Explanation: Destroy and demolish both mean to cause something to cease to exist or function.
+
+Q223. Choose the synonym of "Detect".
+A) Conceal
+B) Ignore
+C) Overlook
+D) Discover
+Answer: D) Discover
+Explanation: Detect and discover both mean to find or become aware of something.
+
+Q224. Choose the synonym of "Determine".
+A) Hesitate
+B) Decide
+C) Doubt
+D) Confuse
+Answer: B) Decide
+Explanation: Determine and decide both mean to reach a conclusion or make a choice.
+
+Q225. Choose the synonym of "Develop".
+A) Evolve
+B) Decline
+C) Deteriorate
+D) Disappear
+Answer: A) Evolve
+Explanation: Develop and evolve both mean to change or grow gradually.
+
+Q226. Choose the synonym of "Diminish".
+A) Increase
+B) Expand
+C) Lessen
+D) Strengthen
+Answer: C) Lessen
+Explanation: Diminish and lessen both mean to reduce the size, amount or importance of something.
+
+Q227. Choose the synonym of "Disclose".
+A) Hide
+B) Suppress
+C) Conceal
+D) Reveal
+Answer: D) Reveal
+Explanation: Disclose and reveal both mean to make previously hidden information known.
+
+Q228. Choose the synonym of "Discourage".
+A) Inspire
+B) Deter
+C) Motivate
+D) Encourage
+Answer: B) Deter
+Explanation: Discourage and deter both mean to make someone less willing to do something.
+
+Q229. Choose the synonym of "Distribute".
+A) Dispense
+B) Collect
+C) Gather
+D) Accumulate
+Answer: A) Dispense
+Explanation: Distribute and dispense both mean to give things out to people.
+
+Q230. Choose the synonym of "Donate".
+A) Borrow
+B) Receive
+C) Contribute
+D) Withhold
+Answer: C) Contribute
+Explanation: Donate and contribute both mean to give something to support a person or cause.
+
+Q231. Choose the synonym of "Educate".
+A) Mislead
+B) Confuse
+C) Neglect
+D) Teach
+Answer: D) Teach
+Explanation: Educate and teach both mean to provide knowledge or instruction.
+
+Q232. Choose the synonym of "Eliminate".
+A) Include
+B) Remove
+C) Preserve
+D) Introduce
+Answer: B) Remove
+Explanation: Eliminate and remove both mean to get rid of something.
+
+Q233. Choose the synonym of "Encourage".
+A) Inspire
+B) Prevent
+C) Oppose
+D) Discourage
+Answer: A) Inspire
+Explanation: Encourage and inspire both mean to give someone confidence or motivation.
+
+Q234. Choose the synonym of "Endure".
+A) Escape
+B) Avoid
+C) Tolerate
+D) Reject
+Answer: C) Tolerate
+Explanation: Endure and tolerate both mean to bear something unpleasant or difficult.
+
+Q235. Choose the synonym of "Enlarge".
+A) Shrink
+B) Reduce
+C) Compress
+D) Expand
+Answer: D) Expand
+Explanation: Enlarge and expand both mean to increase the size of something.
+
+Q236. Choose the synonym of "Establish".
+A) Destroy
+B) Found
+C) Abolish
+D) Close
+Answer: B) Found
+Explanation: Establish and found both mean to set up an institution or organisation.
+
+Q237. Choose the synonym of "Examine".
+A) Inspect
+B) Ignore
+C) Neglect
+D) Overlook
+Answer: A) Inspect
+Explanation: Examine and inspect both mean to look at something carefully.
+
+Q238. Choose the synonym of "Exchange".
+A) Retain
+B) Preserve
+C) Swap
+D) Store
+Answer: C) Swap
+Explanation: Exchange and swap both mean to give one thing in return for another.
+
+Q239. Choose the synonym of "Exclude".
+A) Include
+B) Admit
+C) Accept
+D) Omit
+Answer: D) Omit
+Explanation: Exclude and omit both mean to leave something or someone out.
+
+Q240. Choose the synonym of "Exhaust" in the sense of making someone tired.
+A) Refresh
+B) Weary
+C) Energise
+D) Strengthen
+Answer: B) Weary
+Explanation: Exhaust and weary both mean to make someone tired.
+
+Q241. Choose the synonym of "Explore".
+A) Investigate
+B) Ignore
+C) Conceal
+D) Avoid
+Answer: A) Investigate
+Explanation: Explore and investigate both mean to examine something to gain information.
+
+Q242. Choose the synonym of "Forgive".
+A) Punish
+B) Condemn
+C) Pardon
+D) Blame
+Answer: C) Pardon
+Explanation: Forgive and pardon both mean to excuse someone for an offence or mistake.
+
+Q243. Choose the synonym of "Gather".
+A) Scatter
+B) Disperse
+C) Separate
+D) Amass
+Answer: D) Amass
+Explanation: Gather and amass both mean to collect things together.
+
+Q244. Choose the synonym of "Govern".
+A) Obey
+B) Rule
+C) Follow
+D) Submit
+Answer: B) Rule
+Explanation: Govern and rule both mean to exercise authority over a country or group.
+
+Q245. Choose the synonym of "Hesitate".
+A) Waver
+B) Decide
+C) Proceed
+D) Rush
+Answer: A) Waver
+Explanation: Hesitate and waver both indicate uncertainty before taking action.
+
+Q246. Choose the synonym of "Improve".
+A) Damage
+B) Worsen
+C) Enhance
+D) Weaken
+Answer: C) Enhance
+Explanation: Improve and enhance both mean to make something better.
+
+Q247. Choose the synonym of "Interrupt".
+A) Continue
+B) Resume
+C) Maintain
+D) Disrupt
+Answer: D) Disrupt
+Explanation: Interrupt and disrupt both mean to break the continuity of an activity.
+
+Q248. Choose the synonym of "Maintain".
+A) Abandon
+B) Preserve
+C) Destroy
+D) Neglect
+Answer: B) Preserve
+Explanation: Maintain and preserve both mean to keep something in an existing condition.
+
+Q249. Choose the synonym of "Obtain".
+A) Acquire
+B) Lose
+C) Surrender
+D) Discard
+Answer: A) Acquire
+Explanation: Obtain and acquire both mean to gain possession of something.
+
+Q250. Choose the synonym of "Prevent".
+A) Permit
+B) Encourage
+C) Hinder
+D) Allow
+Answer: C) Hinder
+Explanation: Prevent and hinder both involve stopping or obstructing an action.
+
+Q251. Choose the synonym of "Abundant".
+A) Scarce
+B) Limited
+C) Insufficient
+D) Plentiful
+Answer: D) Plentiful
+Explanation: Abundant and plentiful both describe something available in large quantities.
+
+Q252. Choose the synonym of "Accurate".
+A) Incorrect
+B) Precise
+C) Doubtful
+D) False
+Answer: B) Precise
+Explanation: Accurate and precise both describe something exact or carefully measured.
+
+Q253. Choose the synonym of "Active".
+A) Energetic
+B) Idle
+C) Lazy
+D) Inactive
+Answer: A) Energetic
+Explanation: Active and energetic both describe someone showing considerable activity or energy.
+
+Q254. Choose the synonym of "Adequate".
+A) Insufficient
+B) Excessive
+C) Sufficient
+D) Incomplete
+Answer: C) Sufficient
+Explanation: Adequate and sufficient both mean enough for a particular purpose.
+
+Q255. Choose the synonym of "Adorable".
+A) Unpleasant
+B) Hateful
+C) Repulsive
+D) Lovable
+Answer: D) Lovable
+Explanation: Adorable and lovable both describe someone or something inspiring affection.
+
+Q256. Choose the synonym of "Adventurous".
+A) Timid
+B) Daring
+C) Fearful
+D) Cautious
+Answer: B) Daring
+Explanation: Adventurous and daring both describe a willingness to undertake challenging experiences.
+
+Q257. Choose the synonym of "Affluent".
+A) Prosperous
+B) Poor
+C) Needy
+D) Bankrupt
+Answer: A) Prosperous
+Explanation: Affluent and prosperous both describe someone possessing considerable wealth.
+
+Q258. Choose the synonym of "Aggressive".
+A) Peaceful
+B) Gentle
+C) Hostile
+D) Friendly
+Answer: C) Hostile
+Explanation: Aggressive and hostile can both describe unfriendly or confrontational behaviour.
+
+Q259. Choose the synonym of "Alert".
+A) Sleepy
+B) Careless
+C) Unaware
+D) Watchful
+Answer: D) Watchful
+Explanation: Alert and watchful both describe someone who is attentive and aware.
+
+Q260. Choose the synonym of "Ambitious".
+A) Lazy
+B) Aspiring
+C) Indifferent
+D) Unmotivated
+Answer: B) Aspiring
+Explanation: Ambitious and aspiring both describe someone eager to achieve success.
+
+Q261. Choose the synonym of "Ample".
+A) Abundant
+B) Scarce
+C) Insufficient
+D) Meagre
+Answer: A) Abundant
+Explanation: Ample and abundant both describe something available in generous quantities.
+
+Q262. Choose the synonym of "Ancient".
+A) Recent
+B) Modern
+C) Age-old
+D) Contemporary
+Answer: C) Age-old
+Explanation: Ancient and age-old both describe something that has existed for a very long time.
+
+Q263. Choose the synonym of "Anxious".
+A) Relaxed
+B) Calm
+C) Carefree
+D) Worried
+Answer: D) Worried
+Explanation: Anxious and worried both describe feelings of concern or nervousness.
+
+Q264. Choose the synonym of "Appropriate".
+A) Unsuitable
+B) Suitable
+C) Incorrect
+D) Improper
+Answer: B) Suitable
+Explanation: Appropriate and suitable both describe something fitting a particular situation.
+
+Q265. Choose the synonym of "Artificial".
+A) Synthetic
+B) Natural
+C) Genuine
+D) Authentic
+Answer: A) Synthetic
+Explanation: Artificial and synthetic both describe something made rather than naturally occurring.
+
+Q266. Choose the synonym of "Awful".
+A) Wonderful
+B) Excellent
+C) Terrible
+D) Pleasant
+Answer: C) Terrible
+Explanation: Awful and terrible both describe something extremely unpleasant or bad.
+
+Q267. Choose the synonym of "Barren".
+A) Fertile
+B) Productive
+C) Rich
+D) Infertile
+Answer: D) Infertile
+Explanation: Barren and infertile both describe land unable to produce much vegetation.
+
+Q268. Choose the synonym of "Bashful".
+A) Confident
+B) Shy
+C) Bold
+D) Outspoken
+Answer: B) Shy
+Explanation: Bashful and shy both describe someone who feels uncomfortable in social situations.
+
+Q269. Choose the synonym of "Bitter" when describing taste.
+A) Acrid
+B) Sweet
+C) Sugary
+D) Mild
+Answer: A) Acrid
+Explanation: Acrid describes a sharp, unpleasant and often bitter taste.
+
+Q270. Choose the synonym of "Bold".
+A) Timid
+B) Fearful
+C) Fearless
+D) Cowardly
+Answer: C) Fearless
+Explanation: Bold and fearless both describe someone who shows courage.
+
+Q271. Choose the synonym of "Brief".
+A) Lengthy
+B) Detailed
+C) Extended
+D) Concise
+Answer: D) Concise
+Explanation: Brief and concise both describe something expressed in relatively few words.
+
+Q272. Choose the synonym of "Bright" when describing light.
+A) Dim
+B) Luminous
+C) Dark
+D) Dull
+Answer: B) Luminous
+Explanation: Bright and luminous both describe something giving or reflecting considerable light.
+
+Q273. Choose the synonym of "Broad".
+A) Wide
+B) Narrow
+C) Thin
+D) Limited
+Answer: A) Wide
+Explanation: Broad and wide both describe something extending considerably from side to side.
+
+Q274. Choose the synonym of "Calm".
+A) Nervous
+B) Disturbed
+C) Tranquil
+D) Agitated
+Answer: C) Tranquil
+Explanation: Calm and tranquil both describe a peaceful state without disturbance.
+
+Q275. Choose the synonym of "Careful".
+A) Reckless
+B) Negligent
+C) Careless
+D) Cautious
+Answer: D) Cautious
+Explanation: Careful and cautious both describe someone who takes steps to avoid mistakes or danger.
+
+Q276. Choose the synonym of "Careless".
+A) Attentive
+B) Negligent
+C) Watchful
+D) Responsible
+Answer: B) Negligent
+Explanation: Careless and negligent both describe a lack of proper attention or care.
+
+Q277. Choose the synonym of "Certain".
+A) Definite
+B) Doubtful
+C) Unclear
+D) Uncertain
+Answer: A) Definite
+Explanation: Certain and definite both indicate an absence of uncertainty.
+
+Q278. Choose the synonym of "Cheerful".
+A) Miserable
+B) Gloomy
+C) Merry
+D) Depressed
+Answer: C) Merry
+Explanation: Cheerful and merry both describe a happy and lively mood.
+
+Q279. Choose the synonym of "Civilised".
+A) Barbaric
+B) Uncultured
+C) Savage
+D) Cultured
+Answer: D) Cultured
+Explanation: Civilised and cultured can both describe refined social behaviour.
+
+Q280. Choose the synonym of "Coarse".
+A) Smooth
+B) Rough
+C) Delicate
+D) Fine
+Answer: B) Rough
+Explanation: Coarse and rough both describe an uneven or unpleasant texture.
+
+Q281. Choose the synonym of "Common".
+A) Ordinary
+B) Rare
+C) Exceptional
+D) Unusual
+Answer: A) Ordinary
+Explanation: Common and ordinary both describe something frequently encountered or not unusual.
+
+Q282. Choose the synonym of "Complex".
+A) Simple
+B) Straightforward
+C) Complicated
+D) Easy
+Answer: C) Complicated
+Explanation: Complex and complicated both describe something containing many interconnected parts.
+
+Q283. Choose the synonym of "Confident".
+A) Nervous
+B) Doubtful
+C) Insecure
+D) Self-assured
+Answer: D) Self-assured
+Explanation: Confident and self-assured both describe someone who believes in their abilities.
+
+Q284. Choose the synonym of "Considerate".
+A) Selfish
+B) Thoughtful
+C) Careless
+D) Cruel
+Answer: B) Thoughtful
+Explanation: Considerate and thoughtful both describe someone attentive to the feelings and needs of others.
+
+Q285. Choose the synonym of "Constant".
+A) Continuous
+B) Occasional
+C) Temporary
+D) Irregular
+Answer: A) Continuous
+Explanation: Constant and continuous can both describe something that continues without interruption.
+
+Q286. Choose the synonym of "Convenient".
+A) Troublesome
+B) Difficult
+C) Practical
+D) Inconvenient
+Answer: C) Practical
+Explanation: Convenient and practical both describe something suitable and easy to use.
+
+Q287. Choose the synonym of "Cowardly".
+A) Courageous
+B) Fearless
+C) Heroic
+D) Timid
+Answer: D) Timid
+Explanation: Cowardly and timid both suggest fearfulness or a lack of courage.
+
+Q288. Choose the synonym of "Curious".
+A) Indifferent
+B) Inquisitive
+C) Uninterested
+D) Careless
+Answer: B) Inquisitive
+Explanation: Curious and inquisitive both describe someone eager to learn or discover information.
+
+Q289. Choose the synonym of "Dangerous".
+A) Hazardous
+B) Harmless
+C) Safe
+D) Secure
+Answer: A) Hazardous
+Explanation: Dangerous and hazardous both describe something capable of causing harm.
+
+Q290. Choose the synonym of "Decent".
+A) Improper
+B) Vulgar
+C) Respectable
+D) Shameful
+Answer: C) Respectable
+Explanation: Decent and respectable both describe something socially or morally acceptable.
+
+Q291. Choose the synonym of "Delicate".
+A) Tough
+B) Strong
+C) Durable
+D) Fragile
+Answer: D) Fragile
+Explanation: Delicate and fragile both describe something easily damaged or broken.
+
+Q292. Choose the synonym of "Delicious".
+A) Tasteless
+B) Delectable
+C) Unpleasant
+D) Bitter
+Answer: B) Delectable
+Explanation: Delicious and delectable both describe something extremely pleasing to the taste.
+
+Q293. Choose the synonym of "Dense".
+A) Thick
+B) Sparse
+C) Thin
+D) Scattered
+Answer: A) Thick
+Explanation: Dense and thick both describe something closely packed together.
+
+Q294. Choose the synonym of "Desperate".
+A) Hopeful
+B) Optimistic
+C) Hopeless
+D) Confident
+Answer: C) Hopeless
+Explanation: Desperate can describe a situation in which there appears to be little or no hope.
+
+Q295. Choose the synonym of "Determined".
+A) Indecisive
+B) Uncertain
+C) Hesitant
+D) Resolute
+Answer: D) Resolute
+Explanation: Determined and resolute both describe someone firmly committed to achieving an objective.
+
+Q296. Choose the synonym of "Diligent".
+A) Idle
+B) Industrious
+C) Careless
+D) Lazy
+Answer: B) Industrious
+Explanation: Diligent and industrious both describe someone who works hard and carefully.
+
+Q297. Choose the synonym of "Distinct".
+A) Separate
+B) Identical
+C) Similar
+D) Indistinguishable
+Answer: A) Separate
+Explanation: Distinct and separate both describe things that are individually different or apart.
+
+Q298. Choose the synonym of "Domestic".
+A) International
+B) Foreign
+C) Household
+D) Overseas
+Answer: C) Household
+Explanation: Domestic and household can both describe matters relating to the home.
+
+Q299. Choose the synonym of "Doubtful".
+A) Certain
+B) Confident
+C) Definite
+D) Dubious
+Answer: D) Dubious
+Explanation: Doubtful and dubious both describe uncertainty about something.
+
+Q300. Choose the synonym of "Durable".
+A) Fragile
+B) Long-lasting
+C) Temporary
+D) Delicate
+Answer: B) Long-lasting
+Explanation: Durable and long-lasting both describe something capable of remaining in good condition for a long time.
