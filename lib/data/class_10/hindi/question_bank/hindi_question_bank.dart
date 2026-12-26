@@ -28,11 +28,11 @@ import 'chapters/chapter_26.dart';
 import 'chapters/chapter_27.dart';
 import 'chapters/chapter_28.dart';
 import 'chapters/chapter_29.dart';
-import '../../hindi_grammar/chapter_30.dart';
-import '../../hindi_grammar/chapter_31.dart';
-import '../../hindi_grammar/chapter_32.dart';
-import '../../hindi_grammar/chapter_33.dart';
-import '../../hindi_grammar/chapter_34.dart';
+import '../../hindi_grammar/chapter_01.dart';
+import '../../hindi_grammar/chapter_02.dart';
+import '../../hindi_grammar/chapter_03.dart';
+import '../../hindi_grammar/chapter_04.dart';
+import '../../hindi_grammar/chapter_05.dart';
 
 export 'hindi_mcq.dart';
 export 'chapters/chapter_01.dart';
@@ -64,11 +64,11 @@ export 'chapters/chapter_26.dart';
 export 'chapters/chapter_27.dart';
 export 'chapters/chapter_28.dart';
 export 'chapters/chapter_29.dart';
-export '../../hindi_grammar/chapter_30.dart';
-export '../../hindi_grammar/chapter_31.dart';
-export '../../hindi_grammar/chapter_32.dart';
-export '../../hindi_grammar/chapter_33.dart';
-export '../../hindi_grammar/chapter_34.dart';
+export '../../hindi_grammar/chapter_01.dart';
+export '../../hindi_grammar/chapter_02.dart';
+export '../../hindi_grammar/chapter_03.dart';
+export '../../hindi_grammar/chapter_04.dart';
+export '../../hindi_grammar/chapter_05.dart';
 
 const Map<int, String> chapterTitles = {
   1: "श्रम विभाजन और जाति प्रथा",
