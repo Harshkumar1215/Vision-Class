@@ -48,7 +48,7 @@ class HindiChapterListScreen extends StatelessWidget {
                   ? 'Hindi grammar chapters are not available yet.'
                   : 'Literature chapters for this class are not available yet.',
             ),
-          for (final chapter in chapters)
+          for (final (index, chapter) in chapters.indexed)
             Padding(
               padding: const EdgeInsets.only(bottom: VisionSpacing.item),
               child: VisionCard(
@@ -74,7 +74,9 @@ class HindiChapterListScreen extends StatelessWidget {
                       ),
                       child: Center(
                         child: Text(
-                          '${chapter['chapterNumber']}',
+                          grammarOnly
+                              ? '${index + 1}'
+                              : '${chapter['chapterNumber']}',
                           style: const TextStyle(
                             color: VisionColors.crimsonRed,
                             fontWeight: FontWeight.bold,
