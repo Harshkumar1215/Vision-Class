@@ -811,3 +811,817 @@ Answer: C) The thief had run away before the police arrived.
 Explanation: Had run away expresses an action completed before another past action.
 
  
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 18: Hindi to English Translation
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 2: PAST TENSE TRANSLATION
+(Remaining 40 MCQs)
+
+Q101. Translate into English: मैंने कल एक कविता लिखी।
+A) I write a poem every day.
+B) I am writing a poem.
+C) I wrote a poem yesterday.
+D) I will write a poem tomorrow.
+Answer: C) I wrote a poem yesterday.
+Explanation: Wrote is the simple past form of write.
+
+Q102. Translate into English: वह बगीचे में फूल तोड़ रही थी।
+A) She was picking flowers in the garden.
+B) She picks flowers in the garden.
+C) She is picking flowers in the garden.
+D) She will pick flowers in the garden.
+Answer: A) She was picking flowers in the garden.
+Explanation: Was + verb-ing expresses an ongoing action in the past.
+
+Q103. Translate into English: उसने अपना पुराना घर बेच दिया।
+A) He sells his old house.
+B) He is selling his old house.
+C) He will sell his old house.
+D) He sold his old house.
+Answer: D) He sold his old house.
+Explanation: Sold is the simple past form of sell.
+
+Q104. Translate into English: सूरज निकलने से पहले हम उठ चुके थे।
+A) We get up before sunrise.
+B) We had got up before the sun rose.
+C) We are getting up before sunrise.
+D) We will get up before sunrise.
+Answer: B) We had got up before the sun rose.
+Explanation: The past perfect tense expresses an action completed before another past action.
+
+Q105. Translate into English: कल बहुत ठंड थी।
+A) It was very cold yesterday.
+B) It is very cold today.
+C) It will be very cold tomorrow.
+D) It has been cold since yesterday.
+Answer: A) It was very cold yesterday.
+Explanation: Was describes a past condition.
+
+Q106. Translate into English: वे सड़क पार कर रहे थे।
+A) They cross the road.
+B) They are crossing the road.
+C) They were crossing the road.
+D) They will cross the road.
+Answer: C) They were crossing the road.
+Explanation: Were crossing expresses an action in progress in the past.
+
+Q107. Translate into English: मेरे दादाजी ने मुझे एक कहानी सुनाई।
+A) My grandfather tells me a story.
+B) My grandfather told me a story.
+C) My grandfather is telling me a story.
+D) My grandfather will tell me a story.
+Answer: B) My grandfather told me a story.
+Explanation: Told is the simple past form of tell.
+
+Q108. Translate into English: जब डॉक्टर आया, रोगी दो घंटे से दर्द में था।
+A) The patient is in pain.
+B) The patient will be in pain for two hours.
+C) The patient has been in pain for two hours.
+D) The patient had been in pain for two hours when the doctor arrived.
+Answer: D) The patient had been in pain for two hours when the doctor arrived.
+Explanation: The past perfect tense describes a state continuing up to a past event.
+
+Q109. Translate into English: उसने दरवाजा खोला।
+A) She opens the door.
+B) She opened the door.
+C) She is opening the door.
+D) She will open the door.
+Answer: B) She opened the door.
+Explanation: Opened is the simple past form of open.
+
+Q110. Translate into English: मैं उस समय संगीत सुन रहा था।
+A) I listen to music.
+B) I am listening to music.
+C) I will listen to music.
+D) I was listening to music at that time.
+Answer: D) I was listening to music at that time.
+Explanation: The past continuous tense describes an ongoing action at a particular past time.
+
+Q111. Translate into English: उसने मुझे रास्ता दिखाया।
+A) He showed me the way.
+B) He shows me the way.
+C) He is showing me the way.
+D) He will show me the way.
+Answer: A) He showed me the way.
+Explanation: Showed is the simple past form of show.
+
+Q112. Translate into English: वर्षा शुरू होने से पहले किसान घर लौट चुके थे।
+A) The farmers return home before it rains.
+B) The farmers are returning home.
+C) The farmers had returned home before it started raining.
+D) The farmers will return home before it rains.
+Answer: C) The farmers had returned home before it started raining.
+Explanation: Had returned expresses the earlier of two past actions.
+
+Q113. Translate into English: हमने कल संग्रहालय का दौरा किया।
+A) We visit the museum every day.
+B) We are visiting the museum.
+C) We will visit the museum tomorrow.
+D) We visited the museum yesterday.
+Answer: D) We visited the museum yesterday.
+Explanation: Yesterday indicates a completed action in the past.
+
+Q114. Translate into English: वह कपड़े धो रही थी।
+A) She washes clothes.
+B) She was washing clothes.
+C) She is washing clothes.
+D) She will wash clothes.
+Answer: B) She was washing clothes.
+Explanation: Was washing is the past continuous form.
+
+Q115. Translate into English: मैंने अपना मोबाइल मेज पर रखा।
+A) I keep my mobile phone on the table every day.
+B) I am putting my mobile phone on the table.
+C) I put my mobile phone on the table.
+D) I will put my mobile phone on the table.
+Answer: C) I put my mobile phone on the table.
+Explanation: Put has the same form in the present and simple past tenses.
+
+Q116. Translate into English: वह बचपन में बहुत शरारती था।
+A) He was very naughty in his childhood.
+B) He is very naughty now.
+C) He will be very naughty.
+D) He has become very naughty.
+Answer: A) He was very naughty in his childhood.
+Explanation: Was expresses a state in the past.
+
+Q117. Translate into English: जब मैं पहुँचा, वे तीन घंटे से काम कर रहे थे।
+A) They have been working for three hours.
+B) They had been working for three hours when I arrived.
+C) They work for three hours every day.
+D) They will work for three hours.
+Answer: B) They had been working for three hours when I arrived.
+Explanation: The past perfect continuous tense expresses an action continuing before a past event.
+
+Q118. Translate into English: उसने प्रतियोगिता में प्रथम पुरस्कार प्राप्त किया।
+A) She receives the first prize.
+B) She is receiving the first prize.
+C) She will receive the first prize.
+D) She received the first prize in the competition.
+Answer: D) She received the first prize in the competition.
+Explanation: Received expresses a completed action in the past.
+
+Q119. Translate into English: बच्चे कहानी सुन रहे थे।
+A) The children were listening to a story.
+B) The children listen to stories.
+C) The children are listening to a story.
+D) The children will listen to a story.
+Answer: A) The children were listening to a story.
+Explanation: Were listening expresses an ongoing past action.
+
+Q120. Translate into English: मेरे पिता कल बाजार गए थे।
+A) My father goes to the market every day.
+B) My father is going to the market.
+C) My father went to the market yesterday.
+D) My father will go to the market tomorrow.
+Answer: C) My father went to the market yesterday.
+Explanation: Went is the simple past form of go.
+
+Q121. Translate into English: उसने गलती स्वीकार की।
+A) He accepts his mistake.
+B) He admitted his mistake.
+C) He is admitting his mistake.
+D) He will admit his mistake.
+Answer: B) He admitted his mistake.
+Explanation: Admitted expresses a completed past action.
+
+Q122. Translate into English: मेहमानों के आने से पहले माँ खाना बना चुकी थीं।
+A) Mother had cooked the food before the guests arrived.
+B) Mother cooks food before the guests arrive.
+C) Mother is cooking food.
+D) Mother will cook food before the guests arrive.
+Answer: A) Mother had cooked the food before the guests arrived.
+Explanation: The past perfect tense shows that cooking was completed before the guests arrived.
+
+Q123. Translate into English: हम कल शाम पार्क में टहल रहे थे।
+A) We walk in the park every evening.
+B) We are walking in the park.
+C) We will walk in the park tomorrow.
+D) We were walking in the park yesterday evening.
+Answer: D) We were walking in the park yesterday evening.
+Explanation: Were walking expresses an action in progress in the past.
+
+Q124. Translate into English: उसने मुझे अपना पता बताया।
+A) She tells me her address.
+B) She is telling me her address.
+C) She told me her address.
+D) She will tell me her address.
+Answer: C) She told me her address.
+Explanation: Told is the simple past form of tell.
+
+Q125. Translate into English: मैंने अपनी गलती सुधार ली।
+A) I corrected my mistake.
+B) I correct my mistake.
+C) I am correcting my mistake.
+D) I will correct my mistake.
+Answer: A) I corrected my mistake.
+Explanation: Corrected expresses a completed action in the simple past tense.
+
+Q126. Translate into English: जब शिक्षक आए, छात्र बातें कर रहे थे।
+A) The students talk when the teacher comes.
+B) The students are talking now.
+C) The students will talk when the teacher comes.
+D) The students were talking when the teacher arrived.
+Answer: D) The students were talking when the teacher arrived.
+Explanation: The past continuous tense describes an ongoing action when another past event occurred.
+
+Q127. Translate into English: उसने पिछले सप्ताह अपना कमरा रंगा।
+A) He paints his room every week.
+B) He painted his room last week.
+C) He is painting his room this week.
+D) He will paint his room next week.
+Answer: B) He painted his room last week.
+Explanation: Last week indicates a definite past time.
+
+Q128. Translate into English: फिल्म शुरू होने से पहले हम सिनेमा हॉल पहुँच चुके थे।
+A) We reach the cinema before the film starts.
+B) We are reaching the cinema.
+C) We had reached the cinema before the film started.
+D) We will reach the cinema before the film starts.
+Answer: C) We had reached the cinema before the film started.
+Explanation: Had reached expresses an action completed before another past action.
+
+Q129. Translate into English: वह कल बहुत थका हुआ था।
+A) He is very tired today.
+B) He will be very tired tomorrow.
+C) He has been tired since yesterday.
+D) He was very tired yesterday.
+Answer: D) He was very tired yesterday.
+Explanation: Was describes a condition in the past.
+
+Q130. Translate into English: मैंने दुकान से कुछ फल खरीदे।
+A) I bought some fruit from the shop.
+B) I buy some fruit from the shop every day.
+C) I am buying some fruit from the shop.
+D) I will buy some fruit from the shop.
+Answer: A) I bought some fruit from the shop.
+Explanation: Bought is the simple past form of buy.
+
+Q131. Translate into English: जब घंटी बजी, वह अपना गृहकार्य कर रही थी।
+A) She does her homework when the bell rings.
+B) She was doing her homework when the bell rang.
+C) She is doing her homework now.
+D) She will do her homework when the bell rings.
+Answer: B) She was doing her homework when the bell rang.
+Explanation: Was doing describes an ongoing action interrupted by another past event.
+
+Q132. Translate into English: उसने पिछले वर्ष अंग्रेजी सीखी।
+A) He learns English every year.
+B) He is learning English this year.
+C) He learnt English last year.
+D) He will learn English next year.
+Answer: C) He learnt English last year.
+Explanation: Learnt is a standard British English past form of learn.
+
+Q133. Translate into English: जब बारिश रुकी, हम दो घंटे से घर के अंदर बैठे थे।
+A) We had been sitting indoors for two hours when the rain stopped.
+B) We have been sitting indoors for two hours.
+C) We sit indoors for two hours every day.
+D) We will sit indoors for two hours.
+Answer: A) We had been sitting indoors for two hours when the rain stopped.
+Explanation: Had been sitting expresses an action continuing before a past event.
+
+Q134. Translate into English: मैंने कल अपने मित्र से मुलाकात की।
+A) I meet my friend every day.
+B) I am meeting my friend today.
+C) I will meet my friend tomorrow.
+D) I met my friend yesterday.
+Answer: D) I met my friend yesterday.
+Explanation: Met is the simple past form of meet.
+
+Q135. Translate into English: पक्षी पेड़ पर बैठे हुए थे।
+A) The birds are sitting in the tree.
+B) The birds sit in the tree every day.
+C) The birds were sitting in the tree.
+D) The birds will sit in the tree.
+Answer: C) The birds were sitting in the tree.
+Explanation: Were sitting describes an ongoing situation in the past.
+
+Q136. Translate into English: उसने मेरी पुस्तक लौटा दी।
+A) He returns my book.
+B) He returned my book.
+C) He is returning my book.
+D) He will return my book.
+Answer: B) He returned my book.
+Explanation: Returned expresses a completed past action.
+
+Q137. Translate into English: दुकान बंद होने से पहले उसने सामान खरीद लिया था।
+A) She buys the goods before the shop closes.
+B) She is buying the goods.
+C) She will buy the goods before the shop closes.
+D) She had bought the goods before the shop closed.
+Answer: D) She had bought the goods before the shop closed.
+Explanation: The past perfect tense expresses an action completed before a later past event.
+
+Q138. Translate into English: मैंने बचपन में बहुत क्रिकेट खेला।
+A) I played a lot of cricket in my childhood.
+B) I play a lot of cricket now.
+C) I am playing cricket.
+D) I will play a lot of cricket.
+Answer: A) I played a lot of cricket in my childhood.
+Explanation: The simple past tense describes an activity performed during a past period.
+
+Q139. Translate into English: कल इस समय हम यात्रा कर रहे थे।
+A) We travel at this time every day.
+B) We are travelling now.
+C) We were travelling at this time yesterday.
+D) We will travel at this time tomorrow.
+Answer: C) We were travelling at this time yesterday.
+Explanation: The past continuous tense describes an action in progress at a specified past time.
+
+Q140. Translate into English: जब परीक्षा समाप्त हुई, छात्र तीन घंटे से लिख रहे थे।
+A) The students have been writing for three hours.
+B) The students had been writing for three hours when the examination ended.
+C) The students write for three hours every day.
+D) The students will write for three hours.
+Answer: B) The students had been writing for three hours when the examination ended.
+Explanation: The past perfect continuous tense expresses an action continuing up to a past event.
+
+
+TOPIC 3: FUTURE TENSE TRANSLATION
+(60 MCQs)
+
+Q141. Translate into English: मैं कल स्कूल जाऊँगा।
+A) I went to school yesterday.
+B) I go to school every day.
+C) I am going to school now.
+D) I will go to school tomorrow.
+Answer: D) I will go to school tomorrow.
+Explanation: Will + base form expresses a future action.
+
+Q142. Translate into English: वह अगले सप्ताह दिल्ली जाएगी।
+A) She will go to Delhi next week.
+B) She went to Delhi last week.
+C) She goes to Delhi every week.
+D) She has gone to Delhi.
+Answer: A) She will go to Delhi next week.
+Explanation: Next week indicates future time.
+
+Q143. Translate into English: बच्चे कल इस समय मैदान में खेल रहे होंगे।
+A) The children played in the field yesterday.
+B) The children are playing in the field now.
+C) The children will be playing in the field at this time tomorrow.
+D) The children have played in the field.
+Answer: C) The children will be playing in the field at this time tomorrow.
+Explanation: Will be + verb-ing forms the future continuous tense.
+
+Q144. Translate into English: मैं शाम तक अपना गृहकार्य पूरा कर चुका होऊँगा।
+A) I complete my homework every evening.
+B) I will have completed my homework by evening.
+C) I completed my homework yesterday.
+D) I am completing my homework now.
+Answer: B) I will have completed my homework by evening.
+Explanation: The future perfect tense expresses an action completed by a specified future time.
+
+Q145. Translate into English: हम अगले महीने नया घर खरीदेंगे।
+A) We will buy a new house next month.
+B) We bought a new house last month.
+C) We buy a new house every month.
+D) We have bought a new house.
+Answer: A) We will buy a new house next month.
+Explanation: Will buy expresses an action planned for the future.
+
+Q146. Translate into English: वह कल तुम्हारी सहायता करेगा।
+A) He helps you every day.
+B) He helped you yesterday.
+C) He is helping you now.
+D) He will help you tomorrow.
+Answer: D) He will help you tomorrow.
+Explanation: The simple future tense expresses an action that will happen later.
+
+Q147. Translate into English: कल सुबह आठ बजे मैं पढ़ रहा होऊँगा।
+A) I studied at eight yesterday morning.
+B) I will be studying at eight tomorrow morning.
+C) I study at eight every morning.
+D) I have been studying since eight.
+Answer: B) I will be studying at eight tomorrow morning.
+Explanation: The future continuous tense expresses an action in progress at a future time.
+
+Q148. Translate into English: ट्रेन दस बजे तक स्टेशन पहुँच चुकी होगी।
+A) The train reaches the station at ten.
+B) The train reached the station at ten.
+C) The train will have reached the station by ten.
+D) The train is reaching the station now.
+Answer: C) The train will have reached the station by ten.
+Explanation: Will have reached expresses completion before or by a future time.
+
+Q149. Translate into English: मैं तुम्हें कल फोन करूँगा।
+A) I called you yesterday.
+B) I call you every day.
+C) I am calling you now.
+D) I will call you tomorrow.
+Answer: D) I will call you tomorrow.
+Explanation: Will call expresses a future action.
+
+Q150. Translate into English: अगले महीने तक वह यहाँ पाँच वर्षों से काम कर रहा होगा।
+A) By next month, he will have been working here for five years.
+B) He worked here for five years.
+C) He has been working here for five years.
+D) He is working here now.
+Answer: A) By next month, he will have been working here for five years.
+Explanation: The future perfect continuous tense expresses duration up to a future point.
+
+Q151. Translate into English: मेरी बहन कल एक पत्र लिखेगी।
+A) My sister writes a letter every day.
+B) My sister will write a letter tomorrow.
+C) My sister wrote a letter yesterday.
+D) My sister is writing a letter now.
+Answer: B) My sister will write a letter tomorrow.
+Explanation: Will write expresses a future action.
+
+Q152. Translate into English: हम अगले रविवार पिकनिक पर जाएँगे।
+A) We went on a picnic last Sunday.
+B) We go on a picnic every Sunday.
+C) We will go on a picnic next Sunday.
+D) We have gone on a picnic.
+Answer: C) We will go on a picnic next Sunday.
+Explanation: Next Sunday indicates a future time.
+
+Q153. Translate into English: वह शाम सात बजे खाना बना रही होगी।
+A) She will be cooking at seven in the evening.
+B) She cooked at seven yesterday evening.
+C) She cooks at seven every evening.
+D) She has cooked the food.
+Answer: A) She will be cooking at seven in the evening.
+Explanation: Will be cooking expresses an action in progress at a future time.
+
+Q154. Translate into English: वे अगले शुक्रवार तक परियोजना पूरी कर चुके होंगे।
+A) They complete the project every Friday.
+B) They completed the project last Friday.
+C) They are completing the project now.
+D) They will have completed the project by next Friday.
+Answer: D) They will have completed the project by next Friday.
+Explanation: The future perfect tense expresses completion by a future deadline.
+
+Q155. Translate into English: मैं अगले वर्ष कॉलेज में प्रवेश लूँगा।
+A) I took admission to college last year.
+B) I am studying in college now.
+C) I will take admission to college next year.
+D) I have completed college.
+Answer: C) I will take admission to college next year.
+Explanation: Will take expresses an intended future action.
+
+Q156. Translate into English: शिक्षक कल नया पाठ पढ़ाएँगे।
+A) The teacher taught a new lesson yesterday.
+B) The teacher will teach a new lesson tomorrow.
+C) The teacher teaches a new lesson every day.
+D) The teacher is teaching a new lesson now.
+Answer: B) The teacher will teach a new lesson tomorrow.
+Explanation: Will teach is the simple future form of teach.
+
+Q157. Translate into English: कल दोपहर हम यात्रा कर रहे होंगे।
+A) We will be travelling tomorrow afternoon.
+B) We travelled yesterday afternoon.
+C) We are travelling now.
+D) We travel every afternoon.
+Answer: A) We will be travelling tomorrow afternoon.
+Explanation: Will be travelling expresses an ongoing future action.
+
+Q158. Translate into English: वह अगले महीने तक यह पुस्तक पढ़ चुकी होगी।
+A) She reads this book every month.
+B) She read this book last month.
+C) She is reading this book now.
+D) She will have read this book by next month.
+Answer: D) She will have read this book by next month.
+Explanation: Will have read expresses completion by a future time.
+
+Q159. Translate into English: मैं तुम्हारे जन्मदिन पर आऊँगा।
+A) I came to your birthday party.
+B) I come to your birthday party every year.
+C) I will come on your birthday.
+D) I am attending your birthday party now.
+Answer: C) I will come on your birthday.
+Explanation: Will come expresses a future intention.
+
+Q160. Translate into English: अगले जून तक मैं यहाँ तीन वर्षों से रह रहा होऊँगा।
+A) I lived here for three years.
+B) By next June, I will have been living here for three years.
+C) I have been living here for three years.
+D) I am living here now.
+Answer: B) By next June, I will have been living here for three years.
+Explanation: The future perfect continuous tense expresses duration up to a specified future point.
+
+Q161. Translate into English: किसान अगले महीने फसल काटेंगे।
+A) The farmers will harvest the crops next month.
+B) The farmers harvested the crops last month.
+C) The farmers are harvesting the crops now.
+D) The farmers have harvested the crops.
+Answer: A) The farmers will harvest the crops next month.
+Explanation: Will harvest expresses an action expected in the future.
+
+Q162. Translate into English: वह कल इस समय परीक्षा दे रही होगी।
+A) She took the examination yesterday.
+B) She takes examinations regularly.
+C) She will be taking the examination at this time tomorrow.
+D) She has taken the examination.
+Answer: C) She will be taking the examination at this time tomorrow.
+Explanation: The future continuous tense expresses an action in progress at a particular future time.
+
+Q163. Translate into English: हम समय पर वहाँ पहुँचेंगे।
+A) We reached there on time.
+B) We reach there on time every day.
+C) We have reached there on time.
+D) We will get there on time.
+Answer: D) We will get there on time.
+Explanation: Will get expresses a future arrival.
+
+Q164. Translate into English: वह सोमवार तक अपना काम समाप्त कर चुका होगा।
+A) He finishes his work every Monday.
+B) He will have finished his work by Monday.
+C) He finished his work last Monday.
+D) He is finishing his work now.
+Answer: B) He will have finished his work by Monday.
+Explanation: Will have finished expresses completion by a future deadline.
+
+Q165. Translate into English: मैं तुम्हें एक सुंदर उपहार दूँगा।
+A) I will give you a beautiful gift.
+B) I gave you a beautiful gift.
+C) I give you gifts every year.
+D) I am giving you a gift now.
+Answer: A) I will give you a beautiful gift.
+Explanation: Will give expresses a future action or promise.
+
+Q166. Translate into English: बच्चे कल चिड़ियाघर जाएँगे।
+A) The children went to the zoo yesterday.
+B) The children go to the zoo every day.
+C) The children are visiting the zoo now.
+D) The children will go to the zoo tomorrow.
+Answer: D) The children will go to the zoo tomorrow.
+Explanation: Will go expresses a future visit.
+
+Q167. Translate into English: रात दस बजे वह सो रही होगी।
+A) She slept at ten last night.
+B) She sleeps at ten every night.
+C) She will be sleeping at ten tonight.
+D) She has slept for ten hours.
+Answer: C) She will be sleeping at ten tonight.
+Explanation: Will be sleeping expresses an action in progress at a future time.
+
+Q168. Translate into English: अगले सप्ताह तक मजदूर सड़क बना चुके होंगे।
+A) The workers build roads every week.
+B) The workers will have built the road by next week.
+C) The workers built the road last week.
+D) The workers are building the road now.
+Answer: B) The workers will have built the road by next week.
+Explanation: The future perfect tense expresses an action completed by a future point.
+
+Q169. Translate into English: मैं अगले महीने तैरना सीखूँगा।
+A) I learnt to swim last month.
+B) I am learning to swim now.
+C) I will learn to swim next month.
+D) I have learnt to swim.
+Answer: C) I will learn to swim next month.
+Explanation: Will learn expresses a future intention.
+
+Q170. Translate into English: अगले दिसंबर तक वह इस विद्यालय में दस वर्षों से पढ़ा रहा होगा।
+A) By next December, he will have been teaching in this school for ten years.
+B) He taught in this school for ten years.
+C) He has been teaching in this school for ten years.
+D) He is teaching in this school now.
+Answer: A) By next December, he will have been teaching in this school for ten years.
+Explanation: The future perfect continuous tense expresses the duration of teaching up to a future date.
+
+Q171. Translate into English: हम कल एक नया खेल खेलेंगे।
+A) We played a new game yesterday.
+B) We will play a new game tomorrow.
+C) We play a new game every day.
+D) We are playing a new game now.
+Answer: B) We will play a new game tomorrow.
+Explanation: Will play expresses a future action.
+
+Q172. Translate into English: वह अगले रविवार अपने मित्रों से मिलेगी।
+A) She met her friends last Sunday.
+B) She meets her friends every Sunday.
+C) She is meeting her friends now.
+D) She will meet her friends next Sunday.
+Answer: D) She will meet her friends next Sunday.
+Explanation: Will meet expresses a future meeting.
+
+Q173. Translate into English: कल शाम छह बजे मैं टीवी देख रहा होऊँगा।
+A) I will be watching television at six tomorrow evening.
+B) I watched television at six yesterday evening.
+C) I watch television at six every evening.
+D) I have watched television.
+Answer: A) I will be watching television at six tomorrow evening.
+Explanation: Will be watching is the future continuous form.
+
+Q174. Translate into English: वह तुम्हारे आने से पहले खाना खा चुका होगा।
+A) He eats before you arrive.
+B) He ate before you arrived.
+C) He will have eaten before you arrive.
+D) He is eating now.
+Answer: C) He will have eaten before you arrive.
+Explanation: The future perfect tense expresses an action completed before another future action.
+
+Q175. Translate into English: मैं भविष्य में डॉक्टर बनूँगा।
+A) I was a doctor.
+B) I am a doctor.
+C) I have become a doctor.
+D) I will become a doctor in the future.
+Answer: D) I will become a doctor in the future.
+Explanation: Will become expresses a future ambition.
+
+Q176. Translate into English: वे अगले महीने एक नई दुकान खोलेंगे।
+A) They opened a new shop last month.
+B) They will open a new shop next month.
+C) They are closing their shop now.
+D) They have opened a new shop.
+Answer: B) They will open a new shop next month.
+Explanation: Will open expresses an action planned for the future.
+
+Q177. Translate into English: कल इस समय हम नदी में तैर रहे होंगे।
+A) We swam in the river yesterday.
+B) We swim in the river every day.
+C) We will be swimming in the river at this time tomorrow.
+D) We are swimming in the river now.
+Answer: C) We will be swimming in the river at this time tomorrow.
+Explanation: The future continuous tense describes an ongoing future activity.
+
+Q178. Translate into English: वर्ष के अंत तक मैं यह पाठ्यक्रम पूरा कर चुका होऊँगा।
+A) I will have completed this course by the end of the year.
+B) I completed this course last year.
+C) I am completing this course now.
+D) I complete this course every year.
+Answer: A) I will have completed this course by the end of the year.
+Explanation: Will have completed expresses completion by a future deadline.
+
+Q179. Translate into English: वह कल अपनी माँ के साथ बाजार जाएगा।
+A) He went to the market with his mother yesterday.
+B) He will go to the market with his mother tomorrow.
+C) He goes to the market with his mother every day.
+D) He has gone to the market with his mother.
+Answer: B) He will go to the market with his mother tomorrow.
+Explanation: Will go expresses a future action.
+
+Q180. Translate into English: शाम पाँच बजे तक हम चार घंटे से काम कर रहे होंगे।
+A) We worked for four hours yesterday.
+B) We have been working for four hours.
+C) We work for four hours every day.
+D) By five in the evening, we will have been working for four hours.
+Answer: D) By five in the evening, we will have been working for four hours.
+Explanation: The future perfect continuous tense expresses the duration of an action up to a future time.
+
+Q181. Translate into English: मैं अगले सप्ताह तुम्हें पत्र भेजूँगा।
+A) I sent you a letter last week.
+B) I send you a letter every week.
+C) I will send you a letter next week.
+D) I have sent you a letter.
+Answer: C) I will send you a letter next week.
+Explanation: Will send expresses a future action.
+
+Q182. Translate into English: वह कल एक नई कविता सुनाएगी।
+A) She will recite a new poem tomorrow.
+B) She recited a new poem yesterday.
+C) She recites a new poem every day.
+D) She is reciting a new poem now.
+Answer: A) She will recite a new poem tomorrow.
+Explanation: Will recite expresses an action that will happen in the future.
+
+Q183. Translate into English: कल सुबह नौ बजे डॉक्टर रोगियों की जाँच कर रहा होगा।
+A) The doctor examined patients yesterday morning.
+B) The doctor examines patients every morning.
+C) The doctor has examined the patients.
+D) The doctor will be examining patients at nine tomorrow morning.
+Answer: D) The doctor will be examining patients at nine tomorrow morning.
+Explanation: Will be examining expresses an action in progress at a future time.
+
+Q184. Translate into English: अगले वर्ष तक वे पुल बना चुके होंगे।
+A) They built the bridge last year.
+B) They will have built the bridge by next year.
+C) They are building the bridge now.
+D) They build bridges every year.
+Answer: B) They will have built the bridge by next year.
+Explanation: The future perfect tense expresses completion by a specified future time.
+
+Q185. Translate into English: हम अपने देश की सेवा करेंगे।
+A) We will serve our country.
+B) We served our country.
+C) We are serving our country now.
+D) We have served our country.
+Answer: A) We will serve our country.
+Explanation: Will serve expresses a future commitment.
+
+Q186. Translate into English: वह कल अपनी पुस्तक वापस करेगी।
+A) She returned her book yesterday.
+B) She returns her book every day.
+C) She will return her book tomorrow.
+D) She has returned her book.
+Answer: C) She will return her book tomorrow.
+Explanation: Will return expresses a future action.
+
+Q187. Translate into English: कल शाम बच्चे नृत्य का अभ्यास कर रहे होंगे।
+A) The children practised dancing yesterday evening.
+B) The children will be practising dancing tomorrow evening.
+C) The children practise dancing every evening.
+D) The children have practised dancing.
+Answer: B) The children will be practising dancing tomorrow evening.
+Explanation: Will be practising expresses an action in progress in the future.
+
+Q188. Translate into English: मैं तुम्हारे लौटने से पहले घर साफ कर चुका होऊँगा।
+A) I clean the house before you return.
+B) I cleaned the house before you returned.
+C) I am cleaning the house now.
+D) I will have cleaned the house before you return.
+Answer: D) I will have cleaned the house before you return.
+Explanation: The future perfect tense expresses completion before another future action.
+
+Q189. Translate into English: वह अगले महीने प्रतियोगिता में भाग लेगा।
+A) He took part in the competition last month.
+B) He takes part in competitions regularly.
+C) He will take part in the competition next month.
+D) He has taken part in the competition.
+Answer: C) He will take part in the competition next month.
+Explanation: Will take part expresses future participation.
+
+Q190. Translate into English: अगले सोमवार तक वह दो सप्ताह से इस परियोजना पर काम कर रही होगी।
+A) By next Monday, she will have been working on this project for two weeks.
+B) She worked on this project for two weeks.
+C) She has been working on this project for two weeks.
+D) She is working on this project now.
+Answer: A) By next Monday, she will have been working on this project for two weeks.
+Explanation: The future perfect continuous tense expresses an action continuing up to a future point.
+
+Q191. Translate into English: मैं कल सुबह जल्दी उठूँगा।
+A) I got up early yesterday morning.
+B) I will get up early tomorrow morning.
+C) I get up early every morning.
+D) I have got up early.
+Answer: B) I will get up early tomorrow morning.
+Explanation: Will get up expresses a future action.
+
+Q192. Translate into English: मेरे पिता अगले सप्ताह नई कार खरीदेंगे।
+A) My father bought a new car last week.
+B) My father buys a new car every week.
+C) My father has bought a new car.
+D) My father will buy a new car next week.
+Answer: D) My father will buy a new car next week.
+Explanation: Will buy expresses a planned future purchase.
+
+Q193. Translate into English: कल दोपहर मैं पुस्तकालय में पढ़ रहा होऊँगा।
+A) I studied in the library yesterday afternoon.
+B) I study in the library every afternoon.
+C) I will be studying in the library tomorrow afternoon.
+D) I have studied in the library.
+Answer: C) I will be studying in the library tomorrow afternoon.
+Explanation: The future continuous tense describes an action in progress at a future time.
+
+Q194. Translate into English: रात तक बारिश रुक चुकी होगी।
+A) The rain will have stopped by nightfall.
+B) The rain stopped last night.
+C) The rain stops every night.
+D) The rain is stopping now.
+Answer: A) The rain will have stopped by nightfall.
+Explanation: Will have stopped expresses an action completed by a future time.
+
+Q195. Translate into English: हम अगले वर्ष एक नया व्यवसाय शुरू करेंगे।
+A) We started a new business last year.
+B) We are starting a new business now.
+C) We have started a new business.
+D) We will start a new business next year.
+Answer: D) We will start a new business next year.
+Explanation: Will start expresses a future plan.
+
+Q196. Translate into English: वह कल इस समय अपने पिता से बात कर रही होगी।
+A) She talked to her father yesterday.
+B) She will be talking to her father at this time tomorrow.
+C) She talks to her father every day.
+D) She has talked to her father.
+Answer: B) She will be talking to her father at this time tomorrow.
+Explanation: Will be talking expresses an action in progress at a future time.
+
+Q197. Translate into English: अगले महीने तक छात्र अपना पाठ्यक्रम पूरा कर चुके होंगे।
+A) The students will have completed their syllabus by next month.
+B) The students completed their syllabus last month.
+C) The students are completing their syllabus now.
+D) The students complete their syllabus every month.
+Answer: A) The students will have completed their syllabus by next month.
+Explanation: The future perfect tense expresses completion before or by a future deadline.
+
+Q198. Translate into English: मैं अगले रविवार अपने दादा-दादी से मिलने जाऊँगा।
+A) I visited my grandparents last Sunday.
+B) I visit my grandparents every Sunday.
+C) I will visit my grandparents next Sunday.
+D) I have visited my grandparents.
+Answer: C) I will visit my grandparents next Sunday.
+Explanation: Will visit expresses a future visit.
+
+Q199. Translate into English: अगले साल तक हम इस शहर में छह वर्षों से रह रहे होंगे।
+A) We lived in this city for six years.
+B) We have been living in this city for six years.
+C) We are living in this city now.
+D) By next year, we will have been living in this city for six years.
+Answer: D) By next year, we will have been living in this city for six years.
+Explanation: The future perfect continuous tense expresses the duration of an action up to a future point.
+
+Q200. Translate into English: जब तुम घर पहुँचोगे, मैं अपना काम पूरा कर चुका होऊँगा।
+A) I completed my work when you reached home.
+B) I will have completed my work by the time you reach home.
+C) I complete my work when you reach home every day.
+D) I am completing my work now.
+Answer: B) I will have completed my work by the time you reach home.
+Explanation: The future perfect tense expresses an action completed before another future action. The time clause uses the simple present tense.
+
+
+ 
