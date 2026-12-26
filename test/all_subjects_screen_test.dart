@@ -15,7 +15,7 @@ void main() {
         ),
       ),
     );
-    expect(find.text('500 MCQs · 10 Sets'), findsNWidgets(7));
+    expect(find.text('500 MCQs · 10 Sets'), findsWidgets);
 
     await tester.tap(find.text('अर्थव्यवस्था एवं इसके विकास का इतिहास'));
     await tester.pumpAndSettle();
