@@ -107,7 +107,11 @@ class GrammarCurriculumScreen extends StatelessWidget {
         children: [
           VisionPremiumBanner(
             title: curriculum.title,
-            description: 'Shared grammar study outline',
+            description:
+                curriculum == GrammarCurriculum.sanskrit && selectedClass == 10
+                ? '$class10SanskritGrammarQuestionCount MCQs across '
+                      '${class10SanskritGrammarChapters.length} chapters'
+                : 'Shared grammar study outline',
             icon: Icons.translate_outlined,
           ),
           const SizedBox(height: 16),

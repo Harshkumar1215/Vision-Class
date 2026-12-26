@@ -15,3 +15,9 @@ const class10SanskritGrammarChapters = [
   (Class10SanskritGrammarCh06.title, Class10SanskritGrammarCh06.questions),
   (Class10SanskritGrammarCh07.title, Class10SanskritGrammarCh07.questions),
 ];
+
+final int class10SanskritGrammarQuestionCount =
+    class10SanskritGrammarChapters.fold<int>(
+      0,
+      (total, chapter) => total + chapter.$2.length,
+    );
