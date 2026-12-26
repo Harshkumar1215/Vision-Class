@@ -39,7 +39,7 @@ $targets = @(
 
 $utf8NoBom = [System.Text.UTF8Encoding]::new($false)
 foreach ($target in $targets) {
-  $fullPath = Join-Path $PSScriptRoot $target
+  $fullPath = Join-Path (Get-Location) $target
   $lines = [System.IO.File]::ReadAllLines($fullPath)
   $repaired = foreach ($line in $lines) { Repair-Line $line }
   [System.IO.File]::WriteAllLines($fullPath, $repaired, $utf8NoBom)
