@@ -2407,3 +2407,803 @@ Answer: C) "Some" is common in affirmative sentences and offers, while "any" is 
 Explanation: Their usage depends on sentence structure, meaning and communicative purpose.
 
 
+Q301. How ___ students are present in the classroom?
+A) Much
+B) Many
+C) Little
+D) Any
+Answer: B) Many
+Explanation: "Many" is used with plural countable nouns.
+
+Q302. How ___ water do you drink every day?
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Much" is used with uncountable nouns.
+
+Q303. There are too ___ vehicles on this road.
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Vehicles" is a plural countable noun.
+
+Q304. She does not have ___ patience.
+A) Many
+B) Few
+C) Much
+D) Several
+Answer: C) Much
+Explanation: "Patience" is an uncountable noun.
+
+Q305. How ___ books have you read this month?
+A) Many
+B) Much
+C) Little
+D) Any
+Answer: A) Many
+Explanation: "Books" is a plural countable noun.
+
+Q306. He spends too ___ money on clothes.
+A) Many
+B) Few
+C) Several
+D) Much
+Answer: D) Much
+Explanation: "Money" is uncountable and takes "much".
+
+Q307. How ___ chairs are required for the meeting?
+A) Much
+B) Many
+C) Little
+D) Any
+Answer: B) Many
+Explanation: "Chairs" can be counted individually.
+
+Q308. There is too ___ noise in this classroom.
+A) Many
+B) Few
+C) Much
+D) Several
+Answer: C) Much
+Explanation: "Noise" is used as an uncountable noun here.
+
+Q309. How ___ sugar do you need?
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Sugar" is an uncountable noun.
+
+Q310. He made too ___ mistakes in the examination.
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Mistakes" is a plural countable noun.
+
+Q311. How ___ information did you collect?
+A) Many
+B) Much
+C) Few
+D) Several
+Answer: B) Much
+Explanation: "Information" is uncountable.
+
+Q312. How ___ people attended the ceremony?
+A) Much
+B) Little
+C) Many
+D) Any
+Answer: C) Many
+Explanation: "People" is a plural countable noun.
+
+Q313. We do not have ___ time to waste.
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Time" is uncountable in this context.
+
+Q314. How ___ questions did the teacher ask?
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Questions" is a plural countable noun.
+
+Q315. There is too ___ traffic on the highway.
+A) Many
+B) Much
+C) Few
+D) Several
+Answer: B) Much
+Explanation: "Traffic" is an uncountable noun.
+
+Q316. How ___ oranges are in the basket?
+A) Much
+B) Little
+C) Many
+D) Any
+Answer: C) Many
+Explanation: "Oranges" can be counted individually.
+
+Q317. She has too ___ homework to complete tonight.
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Homework" is an uncountable noun.
+
+Q318. How ___ villages are there in this district?
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Villages" is a plural countable noun.
+
+Q319. How ___ milk is required for this recipe?
+A) Many
+B) Much
+C) Few
+D) Several
+Answer: B) Much
+Explanation: "Milk" is uncountable.
+
+Q320. There are too ___ advertisements on this website.
+A) Much
+B) Little
+C) Many
+D) Any
+Answer: C) Many
+Explanation: "Advertisements" is a plural countable noun.
+
+Q321. How ___ luggage are you carrying?
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Luggage" is an uncountable noun.
+
+Q322. How ___ languages can you speak?
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Languages" is a plural countable noun.
+
+Q323. He does not have ___ experience in teaching.
+A) Many
+B) Much
+C) Few
+D) Several
+Answer: B) Much
+Explanation: "Experience" refers to accumulated knowledge or skill and is uncountable here.
+
+Q324. How ___ trees were planted yesterday?
+A) Much
+B) Little
+C) Many
+D) Any
+Answer: C) Many
+Explanation: "Trees" is a plural countable noun.
+
+Q325. There is too ___ dust on the furniture.
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Dust" is uncountable.
+
+Q326. How ___ players are there on your team?
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Players" can be counted individually.
+
+Q327. She does not eat ___ rice.
+A) Many
+B) Much
+C) Few
+D) Several
+Answer: B) Much
+Explanation: "Rice" is an uncountable noun.
+
+Q328. How ___ photographs did you take?
+A) Much
+B) Little
+C) Many
+D) Any
+Answer: C) Many
+Explanation: "Photographs" is a plural countable noun.
+
+Q329. How ___ furniture did they purchase?
+A) Much
+B) Many
+C) Few
+D) Several
+Answer: A) Much
+Explanation: "Furniture" is uncountable.
+
+Q330. There are too ___ passengers on the bus.
+A) Much
+B) Little
+C) Any
+D) Many
+Answer: D) Many
+Explanation: "Passengers" is a plural countable noun.
+
+Q331. Which sentence correctly uses "much"?
+A) How much students are present?
+B) How much money do you need?
+C) How much books did you buy?
+D) How much chairs are required?
+Answer: B) How much money do you need?
+Explanation: "Money" is uncountable and correctly takes "much".
+
+Q332. Which sentence correctly uses "many"?
+A) How many water do you drink?
+B) How many sugar do you need?
+C) How many friends do you have?
+D) How many furniture did you buy?
+Answer: C) How many friends do you have?
+Explanation: "Friends" is a plural countable noun.
+
+Q333. Which noun can correctly follow "much"?
+A) Knowledge
+B) Students
+C) Pencils
+D) Houses
+Answer: A) Knowledge
+Explanation: "Knowledge" is an uncountable noun.
+
+Q334. Which noun can correctly follow "many"?
+A) Water
+B) Information
+C) Advice
+D) Suggestions
+Answer: D) Suggestions
+Explanation: "Suggestions" is a plural countable noun.
+
+Q335. Identify the incorrect expression.
+A) Much patience
+B) Many furniture
+C) Many workers
+D) Much information
+Answer: B) Many furniture
+Explanation: "Furniture" is uncountable and requires "much".
+
+Q336. Identify the correct expression.
+A) Much children
+B) Many milk
+C) Many opportunities
+D) Much pencils
+Answer: C) Many opportunities
+Explanation: "Opportunities" is a plural countable noun.
+
+Q337. How ___ pieces of advice did he give you?
+A) Many
+B) Much
+C) Little
+D) Any
+Answer: A) Many
+Explanation: The head noun "pieces" is plural and countable.
+
+Q338. How ___ progress have you made?
+A) Many
+B) Few
+C) Several
+D) Much
+Answer: D) Much
+Explanation: "Progress" is an uncountable noun.
+
+Q339. Which sentence contains an incorrect determiner?
+A) There are many trees.
+B) She has many knowledge.
+C) He does not have much money.
+D) How many students are present?
+Answer: B) She has many knowledge.
+Explanation: "Knowledge" is uncountable and cannot take "many".
+
+Q340. What is the main difference between "much" and "many"?
+A) Both are used only with singular countable nouns.
+B) "Much" is used with plural countable nouns.
+C) "Much" modifies uncountable nouns, while "many" modifies plural countable nouns.
+D) Both are used exclusively before proper nouns.
+Answer: C) "Much" modifies uncountable nouns, while "many" modifies plural countable nouns.
+Explanation: Their use depends on whether the noun is countable or uncountable.
+
+Q341. He has ___ friends in this city and often feels lonely.
+A) Few
+B) A few
+C) The few
+D) Much
+Answer: A) Few
+Explanation: "Few" means hardly any and expresses a negative sense.
+
+Q342. I have ___ friends who can help me, so I am not worried.
+A) Little
+B) Much
+C) Every
+D) A few
+Answer: D) A few
+Explanation: "A few" means some and expresses a positive sense.
+
+Q343. He spent ___ days he had left with his family.
+A) Little
+B) The few
+C) Much
+D) Every
+Answer: B) The few
+Explanation: "The few" refers to all the members of a specific small number.
+
+Q344. ___ students understood the difficult lesson, so the teacher explained it again.
+A) A few
+B) Much
+C) Few
+D) Little
+Answer: C) Few
+Explanation: "Few" indicates that an insufficient number of students understood.
+
+Q345. We still have ___ minutes before the train leaves, enough to buy tickets.
+A) A few
+B) Little
+C) Much
+D) Every
+Answer: A) A few
+Explanation: "A few" indicates a small but sufficient number.
+
+Q346. She sold ___ ornaments she owned, leaving none behind.
+A) Little
+B) Much
+C) Every
+D) The few
+Answer: D) The few
+Explanation: "The few" refers to all the ornaments in her small collection.
+
+Q347. There are ___ opportunities in this village, so many young people leave.
+A) A few
+B) Few
+C) Much
+D) Little
+Answer: B) Few
+Explanation: "Few" expresses a shortage of opportunities.
+
+Q348. I have ___ questions to ask before we finish.
+A) Little
+B) Much
+C) A few
+D) Every
+Answer: C) A few
+Explanation: "A few" means a small number of questions.
+
+Q349. He invited ___ relatives he had in the city, without leaving anyone out.
+A) The few
+B) Much
+C) Little
+D) Every
+Answer: A) The few
+Explanation: "The few" refers to all his relatives in a particular small group.
+
+Q350. Very ___ people attended the programme, which was disappointing.
+A) A few
+B) Much
+C) Little
+D) Few
+Answer: D) Few
+Explanation: "Very few" emphasises an unusually small number.
+
+Q351. She bought ___ notebooks, enough for the coming week.
+A) Little
+B) A few
+C) Much
+D) Every
+Answer: B) A few
+Explanation: "A few" expresses a small but sufficient number.
+
+Q352. He donated ___ books he possessed, keeping none for himself.
+A) Much
+B) Little
+C) The few
+D) Every
+Answer: C) The few
+Explanation: "The few" refers to all the books in his limited collection.
+
+Q353. ___ candidates met the requirements, so most positions remained vacant.
+A) Few
+B) A few
+C) Much
+D) Little
+Answer: A) Few
+Explanation: "Few" indicates an insufficient number of qualified candidates.
+
+Q354. We found ___ suitable hotels and booked one of them.
+A) Little
+B) Much
+C) Every
+D) A few
+Answer: D) A few
+Explanation: "A few" indicates that some suitable hotels were available.
+
+Q355. She used ___ coins she had to buy food, spending them all.
+A) Little
+B) The few
+C) Much
+D) Every
+Answer: B) The few
+Explanation: "The few" refers to the entire small number of coins she possessed.
+
+Q356. There are ___ hospitals in this remote area, making healthcare difficult to access.
+A) A few
+B) Much
+C) Few
+D) Little
+Answer: C) Few
+Explanation: "Few" expresses an inadequate number of hospitals.
+
+Q357. I know ___ useful English expressions that can help you.
+A) A few
+B) Much
+C) Little
+D) Every
+Answer: A) A few
+Explanation: "A few" means some expressions and has a positive sense.
+
+Q358. The farmer sold ___ cows he owned, leaving none on his farm.
+A) Little
+B) Much
+C) Every
+D) The few
+Answer: D) The few
+Explanation: "The few" refers to all the cows in his small herd.
+
+Q359. ___ passengers were willing to travel during the storm, so the bus remained nearly empty.
+A) A few
+B) Few
+C) Much
+D) Little
+Answer: B) Few
+Explanation: "Few" indicates that hardly any passengers were willing to travel.
+
+Q360. She has ___ good ideas that could solve our problem.
+A) Little
+B) Much
+C) A few
+D) Every
+Answer: C) A few
+Explanation: "A few" indicates the availability of some useful ideas.
+
+Q361. Which determiner means "hardly any" with plural countable nouns?
+A) Few
+B) A few
+C) The few
+D) Much
+Answer: A) Few
+Explanation: "Few" expresses a small and generally insufficient number.
+
+Q362. Which determiner means "some, though not many"?
+A) Little
+B) Much
+C) Every
+D) A few
+Answer: D) A few
+Explanation: "A few" expresses a small number in a positive sense.
+
+Q363. Which determiner refers to the entire small number of a specific group?
+A) Few
+B) The few
+C) Much
+D) Little
+Answer: B) The few
+Explanation: "The few" refers to all members of an identified small group.
+
+Q364. Which sentence expresses a negative sense of quantity?
+A) I have a few friends.
+B) I met a few teachers.
+C) I have few friends.
+D) I bought a few books.
+Answer: C) I have few friends.
+Explanation: "Few friends" suggests that the number of friends is disappointingly small.
+
+Q365. Which sentence expresses a positive sense of quantity?
+A) We have a few chances to succeed.
+B) We have very few chances to succeed.
+C) We have hardly any chances to succeed.
+D) We have no chances to succeed.
+Answer: A) We have a few chances to succeed.
+Explanation: "A few" emphasises that some chances are available.
+
+Q366. Which sentence correctly uses "the few"?
+A) She drank the few water available.
+B) He spent the few money available.
+C) They collected the few information available.
+D) He read the few books available in the library.
+Answer: D) He read the few books available in the library.
+Explanation: "The few" modifies plural countable nouns.
+
+Q367. Identify the incorrect expression.
+A) A few students
+B) Few milk
+C) Few opportunities
+D) The few remaining seats
+Answer: B) Few milk
+Explanation: "Milk" is uncountable and cannot be modified by "few".
+
+Q368. Which noun can correctly follow "a few"?
+A) Sugar
+B) Water
+C) Apples
+D) Furniture
+Answer: C) Apples
+Explanation: "A few" is used with plural countable nouns.
+
+Q369. The library has ___ reference books, so students struggle to find useful material.
+A) Few
+B) A few
+C) Much
+D) Little
+Answer: A) Few
+Explanation: "Few" indicates an insufficient number of reference books.
+
+Q370. He saved ___ photographs that survived the flood, preserving them all.
+A) Little
+B) Much
+C) Every
+D) The few
+Answer: D) The few
+Explanation: "The few" refers to the entire small group of surviving photographs.
+
+Q371. We have ___ days to prepare, and that should be enough.
+A) Little
+B) A few
+C) Much
+D) Every
+Answer: B) A few
+Explanation: "A few" indicates a small but adequate number of days.
+
+Q372. ___ workers were available, so the project could not be completed on time.
+A) A few
+B) Much
+C) Few
+D) Little
+Answer: C) Few
+Explanation: "Few" indicates that there were not enough workers.
+
+Q373. Which expression is closest in meaning to "a small number of books"?
+A) A few books
+B) Much books
+C) Little books
+D) Every books
+Answer: A) A few books
+Explanation: "A few" means some countable items.
+
+Q374. He answered ___ questions he understood and left all the others blank.
+A) Much
+B) Little
+C) Every
+D) The few
+Answer: D) The few
+Explanation: "The few" refers to all the questions in the small group he understood.
+
+Q375. She has ___ classmates who are willing to help her, so she feels supported.
+A) Little
+B) A few
+C) Much
+D) Every
+Answer: B) A few
+Explanation: "A few" emphasises that some helpful classmates are available.
+
+Q376. There are very ___ public parks in this crowded city.
+A) A few
+B) Much
+C) Few
+D) Little
+Answer: C) Few
+Explanation: "Very few" expresses a limited number of countable objects.
+
+Q377. Which sentence contains an incorrect determiner?
+A) He has a few money.
+B) She has a few pencils.
+C) Few students were absent.
+D) The few remaining seats were occupied.
+Answer: A) He has a few money.
+Explanation: "Money" is uncountable and requires "a little" rather than "a few".
+
+Q378. What does "the few remaining tickets" mean?
+A) No tickets remain.
+B) An unlimited number of tickets remain.
+C) Every ticket originally available.
+D) All the tickets in the small number that remain.
+Answer: D) All the tickets in the small number that remain.
+Explanation: "The few" identifies the complete small quantity remaining.
+
+Q379. What type of nouns normally follow "few", "a few" and "the few"?
+A) Uncountable nouns
+B) Plural countable nouns
+C) Singular proper nouns
+D) Singular countable nouns
+Answer: B) Plural countable nouns
+Explanation: These determiners express the number of countable items.
+
+Q380. Which statement correctly distinguishes "few", "a few" and "the few"?
+A) All three have exactly the same meaning.
+B) All three modify uncountable nouns.
+C) "Few" means hardly any, "a few" means some, and "the few" means all of a specific small number.
+D) All three indicate a large number.
+Answer: C) "Few" means hardly any, "a few" means some, and "the few" means all of a specific small number.
+Explanation: These determiners differ in meaning and definiteness.
+
+Q381. He has ___ money, so he cannot afford the ticket.
+A) Little
+B) A little
+C) The little
+D) Few
+Answer: A) Little
+Explanation: "Little" indicates an insufficient amount of an uncountable noun.
+
+Q382. There is ___ milk left, enough to make a cup of tea.
+A) Few
+B) Many
+C) Every
+D) A little
+Answer: D) A little
+Explanation: "A little" means some amount and expresses a positive sense.
+
+Q383. He spent ___ money he had, leaving nothing in his pocket.
+A) Few
+B) The little
+C) Many
+D) Every
+Answer: B) The little
+Explanation: "The little" refers to the entire small amount of money he possessed.
+
+Q384. We have ___ time left, so we cannot complete the entire assignment.
+A) A little
+B) Many
+C) Little
+D) Few
+Answer: C) Little
+Explanation: "Little" indicates that the available time is insufficient.
+
+Q385. Add ___ sugar to the tea to make it slightly sweeter.
+A) A little
+B) A few
+C) Many
+D) Every
+Answer: A) A little
+Explanation: "A little" expresses a small quantity of an uncountable noun.
+
+Q386. She used ___ flour she had to make bread, leaving none behind.
+A) Few
+B) Many
+C) Every
+D) The little
+Answer: D) The little
+Explanation: "The little" refers to the entire limited quantity of flour.
+
+Q387. He has ___ knowledge of computers and cannot perform basic tasks.
+A) A little
+B) Little
+C) Many
+D) Few
+Answer: B) Little
+Explanation: "Little" expresses a shortage of knowledge.
+
+Q388. I have ___ experience in cooking, so I can prepare a simple meal.
+A) Few
+B) Many
+C) A little
+D) Every
+Answer: C) A little
+Explanation: "A little" indicates some useful experience.
+
+Q389. The traveller drank ___ water he had, emptying his bottle completely.
+A) The little
+B) Few
+C) Many
+D) Every
+Answer: A) The little
+Explanation: "The little" refers to all the water in his limited supply.
+
+Q390. There is very ___ hope of completing the project on time.
+A) A little
+B) Many
+C) Few
+D) Little
+Answer: D) Little
+Explanation: "Very little" indicates an extremely small amount of hope.
+
+Q391. Please give me ___ time to explain my answer.
+A) Few
+B) A little
+C) Many
+D) Every
+Answer: B) A little
+Explanation: "A little" expresses a small amount of time.
+
+Q392. She donated ___ wealth she possessed, keeping nothing for herself.
+A) Few
+B) Many
+C) The little
+D) Every
+Answer: C) The little
+Explanation: "The little" refers to the whole of her limited wealth.
+
+Q393. There is ___ food in the house, so we cannot feed all the guests.
+A) Little
+B) A little
+C) Many
+D) Few
+Answer: A) Little
+Explanation: "Little" indicates an inadequate quantity of food.
+
+Q394. He has ___ confidence now and is ready to speak on stage.
+A) Few
+B) Many
+C) Every
+D) A little
+Answer: D) A little
+Explanation: "A little" indicates some confidence and has a positive sense.
+
+Q395. She poured ___ oil she had into the pan, emptying the container.
+A) Few
+B) The little
+C) Many
+D) Every
+Answer: B) The little
+Explanation: "The little" refers to all the oil in the small available quantity.
+
+Q396. The patient showed ___ improvement, which worried the doctor.
+A) A little
+B) Many
+C) Little
+D) Few
+Answer: C) Little
+Explanation: "Little" indicates that the improvement was disappointingly small.
+
+Q397. There is ___ space in my bag, enough for another notebook.
+A) A little
+B) A few
+C) Many
+D) Every
+Answer: A) A little
+Explanation: "A little" indicates a small but sufficient amount of space.
+
+Q398. He shared ___ food he had with the hungry children, keeping none for himself.
+A) Few
+B) Many
+C) Every
+D) The little
+Answer: D) The little
+Explanation: "The little" refers to the entire small quantity of food.
+
+Q399. She has ___ interest in sports and rarely participates in games.
+A) A little
+B) Little
+C) Many
+D) Few
+Answer: B) Little
+Explanation: "Little" indicates a very small degree of interest.
+
+Q400. I need ___ help to finish this assignment.
+A) Few
+B) Many
+C) A little
+D) Every
+Answer: C) A little
+Explanation: "A little" expresses a small amount of help, which is an uncountable noun.  
+
