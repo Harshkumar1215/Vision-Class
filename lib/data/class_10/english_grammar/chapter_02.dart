@@ -3202,3 +3202,809 @@ C) The rules are not broken by us.
 D) The rules must not be broken by us.
 Answer: D) The rules must not be broken by us.
 Explanation: The correct negative modal passive structure is must not be + past participle.
+
+
+
+Q401. Change into Passive Voice: She cannot lift the suitcase.
+A) The suitcase cannot be lifted by her.
+B) The suitcase could not be lifted by her.
+C) The suitcase cannot lifted by her.
+D) The suitcase is not lifted by her.
+Answer: A) The suitcase cannot be lifted by her.
+Explanation: Negative modal passive uses cannot + be + V3.
+
+Q402. Change into Passive Voice: They may not accept the proposal.
+A) The proposal might not be accepted by them.
+B) The proposal may not accepted by them.
+C) The proposal may not be accepted by them.
+D) The proposal is not accepted by them.
+Answer: C) The proposal may not be accepted by them.
+Explanation: The modal "may" remains unchanged, followed by not be + V3.
+
+Q403. Change into Passive Voice: He could not answer the question.
+A) The question cannot be answered by him.
+B) The question could not be answered by him.
+C) The question could not answered by him.
+D) The question was not answered by him.
+Answer: B) The question could not be answered by him.
+Explanation: Could not be + answered preserves the original modal construction.
+
+Q404. Change into Passive Voice: You should not ignore your duties.
+A) Your duties must not be ignored by you.
+B) Your duties should not ignored by you.
+C) Your duties are not ignored by you.
+D) Your duties should not be ignored by you.
+Answer: D) Your duties should not be ignored by you.
+Explanation: Negative modal passive requires should not be + V3.
+
+Q405. Change into Passive Voice: The workers will not have completed the bridge by June.
+A) The bridge will not have been completed by the workers by June.
+B) The bridge will not be completed by the workers by June.
+C) The bridge has not been completed by the workers by June.
+D) The bridge had not been completed by the workers by June.
+Answer: A) The bridge will not have been completed by the workers by June.
+Explanation: Future Perfect negative passive uses will not have been + V3.
+
+Q406. Change into Active Voice: The letter was not written by Ravi.
+A) Ravi does not write the letter.
+B) Ravi has not written the letter.
+C) Ravi did not write the letter.
+D) Ravi had not written the letter.
+Answer: C) Ravi did not write the letter.
+Explanation: Simple Past negative active uses did not + V1.
+
+Q407. Change into Active Voice: The room is not being cleaned by Sita.
+A) Sita does not clean the room.
+B) Sita is not cleaning the room.
+C) Sita did not clean the room.
+D) Sita has not cleaned the room.
+Answer: B) Sita is not cleaning the room.
+Explanation: Present Continuous negative active uses is/am/are + not + verb-ing.
+
+Q408. Change into Active Voice: The work has not been completed by the students.
+A) The students did not complete the work.
+B) The students do not complete the work.
+C) The students had not completed the work.
+D) The students have not completed the work.
+Answer: D) The students have not completed the work.
+Explanation: The plural active subject requires have not + V3.
+
+Q409. Change into Active Voice: The invitation will not be accepted by him.
+A) He will not accept the invitation.
+B) He does not accept the invitation.
+C) He did not accept the invitation.
+D) He has not accepted the invitation.
+Answer: A) He will not accept the invitation.
+Explanation: Simple Future negative active uses will not + V1.
+
+Q410. Change into Active Voice: The rules must not be violated by anyone.
+A) Anyone should not violate the rules.
+B) Anyone does not violate the rules.
+C) No one must violate the rules.
+D) No one violated the rules.
+Answer: C) No one must violate the rules.
+Explanation: The negative meaning and the modal "must" are retained in Active Voice.
+
+Q411. Identify the voice: Ravi writes a letter.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The subject "Ravi" performs the action of writing.
+
+Q412. Identify the voice: A letter is written by Ravi.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: The subject "a letter" receives the action.
+
+Q413. Identify the voice: The teacher teaches mathematics.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The subject "the teacher" performs the action.
+
+Q414. Identify the voice: The road is being repaired by the workers.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: Is being + V3 indicates Present Continuous Passive Voice.
+
+Q415. Identify the voice: She has completed her homework.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The subject "she" performs the action of completing the homework.
+
+Q416. Identify the voice: The homework has been completed by her.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: Has been + V3 indicates Present Perfect Passive Voice.
+
+Q417. Identify the voice: The children played football.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The children perform the action of playing football.
+
+Q418. Identify the voice: The thief was arrested by the police.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: The subject "the thief" receives the action of arresting.
+
+Q419. Identify the voice: The farmer was harvesting the crops.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The farmer performs the action of harvesting.
+
+Q420. Identify the voice: The crops were being harvested by the farmer.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: Were being + V3 indicates Past Continuous Passive Voice.
+
+Q421. Identify the voice: She had prepared dinner.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The subject "she" performs the action in the Past Perfect Tense.
+
+Q422. Identify the voice: Dinner had been prepared by her.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: Had been + V3 indicates Past Perfect Passive Voice.
+
+Q423. Identify the voice: They will construct a bridge.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The subject "they" performs the future action.
+
+Q424. Identify the voice: A bridge will be constructed by them.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: Will be + V3 indicates Simple Future Passive Voice.
+
+Q425. Identify the voice: He will have finished the work by Monday.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The subject performs the action in the Future Perfect Tense.
+
+Q426. Identify the voice: The work will have been finished by him by Monday.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: Will have been + V3 indicates Future Perfect Passive Voice.
+
+Q427. Identify the voice: You must obey the rules.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The subject "you" performs the action of obeying.
+
+Q428. Identify the voice: The rules must be obeyed by everyone.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: Must be + V3 indicates modal Passive Voice.
+
+Q429. Identify the voice: Can you solve this problem?
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The subject "you" is the performer of the action.
+
+Q430. Identify the voice: Can this problem be solved by you?
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: Can + subject + be + V3 indicates interrogative Passive Voice.
+
+Q431. Which sentence is in Active Voice?
+A) The book was read by Rohan.
+B) Rohan reads the book.
+C) The book is being read by Rohan.
+D) The book has been read by Rohan.
+Answer: B) Rohan reads the book.
+Explanation: Rohan performs the action of reading.
+
+Q432. Which sentence is in Passive Voice?
+A) She writes poems.
+B) She wrote poems.
+C) She is writing poems.
+D) Poems are written by her.
+Answer: D) Poems are written by her.
+Explanation: The subject "poems" receives the action.
+
+Q433. Which sentence is in Active Voice?
+A) The gardener waters the plants.
+B) The plants are watered by the gardener.
+C) The plants were watered by the gardener.
+D) The plants have been watered by the gardener.
+Answer: A) The gardener waters the plants.
+Explanation: The gardener is the performer of the action.
+
+Q434. Which sentence is in Passive Voice?
+A) He repaired the bicycle.
+B) He is repairing the bicycle.
+C) The bicycle was repaired by him.
+D) He will repair the bicycle.
+Answer: C) The bicycle was repaired by him.
+Explanation: Was + repaired indicates Simple Past Passive Voice.
+
+Q435. Which sentence is in Active Voice?
+A) The match was won by our team.
+B) Our team won the match.
+C) The match has been won by our team.
+D) The match will be won by our team.
+Answer: B) Our team won the match.
+Explanation: The subject "our team" performs the action.
+
+Q436. Which sentence is in Passive Voice?
+A) The doctor examines the patient.
+B) The doctor examined the patient.
+C) The doctor is examining the patient.
+D) The patient is examined by the doctor.
+Answer: D) The patient is examined by the doctor.
+Explanation: The patient receives the action of examination.
+
+Q437. Which sentence is in Active Voice?
+A) The students have submitted their assignments.
+B) The assignments have been submitted by the students.
+C) The assignments were submitted by the students.
+D) The assignments are submitted by the students.
+Answer: A) The students have submitted their assignments.
+Explanation: The students perform the action of submitting.
+
+Q438. Which sentence is in Passive Voice?
+A) She will cook dinner.
+B) She cooks dinner.
+C) Dinner will be cooked by her.
+D) She has cooked dinner.
+Answer: C) Dinner will be cooked by her.
+Explanation: Will be + cooked indicates Simple Future Passive Voice.
+
+Q439. Which sentence is in Active Voice?
+A) The door was opened by him.
+B) He opened the door.
+C) The door is opened by him.
+D) The door will be opened by him.
+Answer: B) He opened the door.
+Explanation: The subject "he" performs the action of opening.
+
+Q440. Which sentence is in Passive Voice?
+A) They can solve the problem.
+B) They solved the problem.
+C) They are solving the problem.
+D) The problem can be solved by them.
+Answer: D) The problem can be solved by them.
+Explanation: Can be + solved indicates modal Passive Voice.
+
+Q441. Identify the voice: Open the window.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Active Voice
+Explanation: The implied subject "you" performs the action.
+
+Q442. Identify the voice: Let the window be opened.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Passive Voice
+D) Neither Active nor Passive Voice
+Answer: C) Passive Voice
+Explanation: Be opened is the passive construction within the imperative sentence.
+
+Q443. Identify the voice: Do not waste electricity.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Active Voice
+Explanation: The implied subject performs the action in this negative imperative.
+
+Q444. Identify the voice: Let electricity not be wasted.
+A) Active Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Passive Voice
+Answer: D) Passive Voice
+Explanation: Not be + wasted indicates a negative passive imperative construction.
+
+Q445. Identify the voice: Has the report been submitted?
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Passive Voice
+Explanation: Has + subject + been + V3 indicates Present Perfect interrogative passive.
+
+Q446. Identify the voice: Did she prepare the report?
+A) Passive Voice
+B) Both Active and Passive Voice
+C) Active Voice
+D) Neither Active nor Passive Voice
+Answer: C) Active Voice
+Explanation: The subject "she" performs the action in this interrogative sentence.
+
+Q447. Identify the voice: The prizes were not distributed.
+A) Active Voice
+B) Passive Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: B) Passive Voice
+Explanation: Were not + V3 indicates Simple Past negative passive, even without a stated agent.
+
+Q448. Identify the voice: They have not invited us.
+A) Passive Voice
+B) Both Active and Passive Voice
+C) Neither Active nor Passive Voice
+D) Active Voice
+Answer: D) Active Voice
+Explanation: The subject "they" performs the action of inviting.
+
+Q449. Identify the voice: Hindi is spoken in many parts of India.
+A) Passive Voice
+B) Active Voice
+C) Both Active and Passive Voice
+D) Neither Active nor Passive Voice
+Answer: A) Passive Voice
+Explanation: Is + spoken indicates Simple Present Passive Voice without an explicit agent.
+
+Q450. Identify the voice: The boys are playing hockey.
+A) Passive Voice
+B) Both Active and Passive Voice
+C) Active Voice
+D) Neither Active nor Passive Voice
+Answer: C) Active Voice
+Explanation: The boys perform the action of playing hockey.
+
+Q451. Change into Passive Voice: Someone has stolen my bicycle.
+A) My bicycle was stolen.
+B) My bicycle has been stolen.
+C) My bicycle is stolen.
+D) My bicycle had been stolen.
+Answer: B) My bicycle has been stolen.
+Explanation: Present Perfect Passive Voice uses has been + stolen, and the indefinite agent can be omitted.
+
+Q452. Change into Passive Voice: People speak English all over the world.
+A) English was spoken all over the world.
+B) English has been spoken all over the world.
+C) English is being spoken all over the world.
+D) English is spoken all over the world.
+Answer: D) English is spoken all over the world.
+Explanation: Simple Present Passive Voice uses is + spoken, and the general agent can be omitted.
+
+Q453. Change into Passive Voice: The news surprised everyone.
+A) Everyone was surprised by the news.
+B) Everyone is surprised by the news.
+C) Everyone has been surprised by the news.
+D) Everyone had been surprised by the news.
+Answer: A) Everyone was surprised by the news.
+Explanation: Simple Past Passive Voice requires was + surprised.
+
+Q454. Change into Passive Voice: His behaviour annoyed me.
+A) I am annoyed by his behaviour.
+B) I have been annoyed by his behaviour.
+C) I was annoyed by his behaviour.
+D) I had been annoyed by his behaviour.
+Answer: C) I was annoyed by his behaviour.
+Explanation: The object pronoun "me" becomes the subject pronoun "I".
+
+Q455. Change into Passive Voice: Everyone loves freedom.
+A) Freedom was loved by everyone.
+B) Freedom is loved by everyone.
+C) Freedom has been loved by everyone.
+D) Freedom is being loved by everyone.
+Answer: B) Freedom is loved by everyone.
+Explanation: The singular passive subject "freedom" requires is + loved.
+
+Q456. Change into Passive Voice: The teacher gave me a prize.
+A) I am given a prize by the teacher.
+B) I have been given a prize by the teacher.
+C) I had been given a prize by the teacher.
+D) I was given a prize by the teacher.
+Answer: D) I was given a prize by the teacher.
+Explanation: The indirect object "me" becomes the passive subject "I".
+
+Q457. Change into Passive Voice: She sent him an invitation.
+A) He was sent an invitation by her.
+B) He is sent an invitation by her.
+C) He has been sent an invitation by her.
+D) He had been sent an invitation by her.
+Answer: A) He was sent an invitation by her.
+Explanation: The indirect object "him" becomes "he", followed by was + sent.
+
+Q458. Change into Passive Voice: My father bought me a watch.
+A) A watch is bought for me by my father.
+B) A watch has been bought for me by my father.
+C) A watch was bought for me by my father.
+D) A watch had been bought for me by my father.
+Answer: C) A watch was bought for me by my father.
+Explanation: The direct object "a watch" becomes the passive subject, and "for me" identifies the beneficiary.
+
+Q459. Change into Passive Voice: The teacher asked me a question.
+A) I am asked a question by the teacher.
+B) I was asked a question by the teacher.
+C) I have been asked a question by the teacher.
+D) I had been asked a question by the teacher.
+Answer: B) I was asked a question by the teacher.
+Explanation: The indirect object "me" becomes the subject "I" in Passive Voice.
+
+Q460. Change into Passive Voice: He told us a story.
+A) We are told a story by him.
+B) We have been told a story by him.
+C) We had been told a story by him.
+D) We were told a story by him.
+Answer: D) We were told a story by him.
+Explanation: The object pronoun "us" becomes "we", requiring were + told.
+
+Q461. Change into Passive Voice: They laughed at the old man.
+A) The old man was laughed at by them.
+B) The old man was laughed by them.
+C) The old man is laughed at by them.
+D) The old man had been laughed at by them.
+Answer: A) The old man was laughed at by them.
+Explanation: The preposition "at" must be retained in the passive transformation of "laugh at".
+
+Q462. Change into Passive Voice: She looks after the children.
+A) The children were looked after by her.
+B) The children are looked by her.
+C) The children are looked after by her.
+D) The children have been looked after by her.
+Answer: C) The children are looked after by her.
+Explanation: The prepositional verb "look after" retains the preposition "after".
+
+Q463. Change into Passive Voice: They called off the meeting.
+A) The meeting is called off by them.
+B) The meeting was called off by them.
+C) The meeting was called by them.
+D) The meeting has been called off by them.
+Answer: B) The meeting was called off by them.
+Explanation: The phrasal verb "call off" retains its particle in Passive Voice.
+
+Q464. Change into Passive Voice: He turned down the offer.
+A) The offer is turned down by him.
+B) The offer was turned by him.
+C) The offer has been turned down by him.
+D) The offer was turned down by him.
+Answer: D) The offer was turned down by him.
+Explanation: The phrasal verb "turn down" remains together in the passive construction.
+
+Q465. Change into Passive Voice: The committee is looking into the matter.
+A) The matter is being looked into by the committee.
+B) The matter is looked into by the committee.
+C) The matter was being looked into by the committee.
+D) The matter has been looked into by the committee.
+Answer: A) The matter is being looked into by the committee.
+Explanation: Present Continuous Passive Voice retains the preposition "into" and uses is being + looked.
+
+Q466. Change into Passive Voice: Someone knocked down the old wall.
+A) The old wall is knocked down.
+B) The old wall has been knocked down.
+C) The old wall was knocked down.
+D) The old wall had been knocked down.
+Answer: C) The old wall was knocked down.
+Explanation: Simple Past Passive Voice uses was + knocked down, and the indefinite agent can be omitted.
+
+Q467. Change into Passive Voice: The children made fun of him.
+A) He is made fun of by the children.
+B) He was made fun of by the children.
+C) He was made fun by the children.
+D) He has been made fun of by the children.
+Answer: B) He was made fun of by the children.
+Explanation: The complete expression "make fun of" is retained in Passive Voice.
+
+Q468. Change into Passive Voice: They have taken care of the patient.
+A) The patient is taken care of by them.
+B) The patient was taken care of by them.
+C) The patient has been taken care by them.
+D) The patient has been taken care of by them.
+Answer: D) The patient has been taken care of by them.
+Explanation: Present Perfect Passive Voice uses has been + taken, retaining "care of".
+
+Q469. Change into Passive Voice: I know her.
+A) She is known to me.
+B) She was known to me.
+C) She has been known to me.
+D) She is being known to me.
+Answer: A) She is known to me.
+Explanation: The conventional passive expression of personal acquaintance is "known to".
+
+Q470. Change into Passive Voice: Smoke filled the room.
+A) The room is filled with smoke.
+B) The room has been filled with smoke.
+C) The room was filled with smoke.
+D) The room had been filled with smoke.
+Answer: C) The room was filled with smoke.
+Explanation: The expression "filled with" is used naturally with the substance that fills something.
+
+Q471. Change into Passive Voice: His conduct pleased the teacher.
+A) The teacher is pleased with his conduct.
+B) The teacher was pleased with his conduct.
+C) The teacher has been pleased with his conduct.
+D) The teacher had been pleased with his conduct.
+Answer: B) The teacher was pleased with his conduct.
+Explanation: The conventional transformation uses "pleased with" while preserving the past tense.
+
+Q472. Change into Passive Voice: The result disappointed the students.
+A) The students are disappointed by the result.
+B) The students have been disappointed by the result.
+C) The students had been disappointed by the result.
+D) The students were disappointed by the result.
+Answer: D) The students were disappointed by the result.
+Explanation: Simple Past Passive Voice requires were + disappointed.
+
+Q473. Change into Passive Voice: Nobody answered the question.
+A) The question was not answered by anybody.
+B) The question is not answered by anybody.
+C) The question has not been answered by anybody.
+D) The question had not been answered by anybody.
+Answer: A) The question was not answered by anybody.
+Explanation: The negative meaning of "nobody" is retained using "not" and "anybody".
+
+Q474. Change into Passive Voice: No one can solve this puzzle.
+A) This puzzle could not be solved by anyone.
+B) This puzzle is not solved by anyone.
+C) This puzzle cannot be solved by anyone.
+D) This puzzle has not been solved by anyone.
+Answer: C) This puzzle cannot be solved by anyone.
+Explanation: The negative subject "no one" is expressed through cannot be + V3.
+
+Q475. Change into Passive Voice: Everybody admires an honest person.
+A) An honest person was admired by everybody.
+B) An honest person is admired by everybody.
+C) An honest person has been admired by everybody.
+D) An honest person is being admired by everybody.
+Answer: B) An honest person is admired by everybody.
+Explanation: Simple Present Passive Voice requires is + admired.
+
+Q476. Change into Passive Voice: Who has broken the glass?
+A) By whom was the glass broken?
+B) By whom is the glass broken?
+C) By whom had the glass been broken?
+D) By whom has the glass been broken?
+Answer: D) By whom has the glass been broken?
+Explanation: Present Perfect interrogative passive uses has + subject + been + V3.
+
+Q477. Change into Passive Voice: Who is knocking at the door?
+A) By whom is the door being knocked at?
+B) By whom was the door knocked at?
+C) By whom has the door been knocked at?
+D) By whom is the door knocked at?
+Answer: A) By whom is the door being knocked at?
+Explanation: Present Continuous Passive Voice uses is being + knocked and retains the preposition "at".
+
+Q478. Change into Passive Voice: Why are they delaying the decision?
+A) Why was the decision delayed by them?
+B) Why is the decision delayed by them?
+C) Why is the decision being delayed by them?
+D) Why has the decision been delayed by them?
+Answer: C) Why is the decision being delayed by them?
+Explanation: The Present Continuous interrogative passive structure uses is + subject + being + V3.
+
+Q479. Change into Passive Voice: When did he finish the assignment?
+A) When is the assignment finished by him?
+B) When was the assignment finished by him?
+C) When has the assignment been finished by him?
+D) When had the assignment been finished by him?
+Answer: B) When was the assignment finished by him?
+Explanation: Simple Past interrogative passive uses was + subject + V3.
+
+Q480. Change into Passive Voice: How will you solve this problem?
+A) How is this problem solved by you?
+B) How was this problem solved by you?
+C) How has this problem been solved by you?
+D) How will this problem be solved by you?
+Answer: D) How will this problem be solved by you?
+Explanation: Simple Future interrogative passive uses will + subject + be + V3.
+
+Q481. Change into Passive Voice: Let him finish the work.
+A) Let the work be finished by him.
+B) Let the work finished by him.
+C) Let the work be finishing by him.
+D) The work is finished by him.
+Answer: A) Let the work be finished by him.
+Explanation: The imperative construction with "let" changes to Let + object + be + V3 + agent.
+
+Q482. Change into Passive Voice: Let her sing the song.
+A) Let the song sung by her.
+B) Let the song be singing by her.
+C) Let the song be sung by her.
+D) The song is sung by her.
+Answer: C) Let the song be sung by her.
+Explanation: The past participle of "sing" is "sung", preceded by "be".
+
+Q483. Change into Passive Voice: Let them complete the task.
+A) Let the task completed by them.
+B) Let the task be completed by them.
+C) Let the task be completing by them.
+D) The task was completed by them.
+Answer: B) Let the task be completed by them.
+Explanation: The correct imperative passive structure is Let + object + be + completed.
+
+Q484. Change into Passive Voice: Never tell a lie.
+A) Let a lie never told.
+B) A lie is never told.
+C) Let a lie never be telling.
+D) Let a lie never be told.
+Answer: D) Let a lie never be told.
+Explanation: The negative adverb "never" is retained before be + V3.
+
+Q485. Change into Passive Voice: Always speak the truth.
+A) Let the truth always be spoken.
+B) Let the truth always spoken.
+C) The truth was always spoken.
+D) Let the truth always be speaking.
+Answer: A) Let the truth always be spoken.
+Explanation: The adverb "always" is retained in the passive imperative construction.
+
+Q486. Change into Active Voice: The poor are helped by charitable organisations.
+A) Charitable organisations helped the poor.
+B) Charitable organisations have helped the poor.
+C) Charitable organisations help the poor.
+D) Charitable organisations are helping the poor.
+Answer: C) Charitable organisations help the poor.
+Explanation: Simple Present Passive Voice changes to the base verb with a plural active subject.
+
+Q487. Change into Active Voice: The bridge was damaged by the flood.
+A) The flood damages the bridge.
+B) The flood damaged the bridge.
+C) The flood has damaged the bridge.
+D) The flood had damaged the bridge.
+Answer: B) The flood damaged the bridge.
+Explanation: Simple Past Passive Voice changes to subject + V2.
+
+Q488. Change into Active Voice: The documents are being verified by the officers.
+A) The officers verify the documents.
+B) The officers verified the documents.
+C) The officers have verified the documents.
+D) The officers are verifying the documents.
+Answer: D) The officers are verifying the documents.
+Explanation: Present Continuous Active Voice uses are + verb-ing with a plural subject.
+
+Q489. Change into Active Voice: The classroom had been decorated by the students.
+A) The students had decorated the classroom.
+B) The students decorated the classroom.
+C) The students have decorated the classroom.
+D) The students were decorating the classroom.
+Answer: A) The students had decorated the classroom.
+Explanation: Past Perfect Passive Voice changes to had + V3.
+
+Q490. Change into Active Voice: The work should have been completed by Ravi.
+A) Ravi should complete the work.
+B) Ravi must have completed the work.
+C) Ravi should have completed the work.
+D) Ravi should have complete the work.
+Answer: C) Ravi should have completed the work.
+Explanation: Perfect modal passive changes to modal + have + V3.
+
+Q491. Which sentence is grammatically correct in Passive Voice?
+A) The letter is wrote by him.
+B) The letter is written by him.
+C) The letter is writing by him.
+D) The letter has wrote by him.
+Answer: B) The letter is written by him.
+Explanation: Passive Voice requires the past participle "written".
+
+Q492. Which sentence is grammatically correct in Passive Voice?
+A) The books has been distributed.
+B) The books have distributed.
+C) The books have been distribute.
+D) The books have been distributed.
+Answer: D) The books have been distributed.
+Explanation: The plural subject requires have been followed by the past participle.
+
+Q493. Which sentence is grammatically correct in Passive Voice?
+A) The road is being repaired.
+B) The road is been repaired.
+C) The road is being repair.
+D) The road is repairing by them.
+Answer: A) The road is being repaired.
+Explanation: Present Continuous Passive Voice requires is being + V3.
+
+Q494. Which sentence is grammatically correct in Passive Voice?
+A) The task must completed.
+B) The task must be complete by him.
+C) The task must be completed.
+D) The task must been completed.
+Answer: C) The task must be completed.
+Explanation: Modal Passive Voice uses must + be + past participle.
+
+Q495. Which sentence is grammatically correct in Passive Voice?
+A) The match will played tomorrow.
+B) The match will be played tomorrow.
+C) The match will been played tomorrow.
+D) The match will be playing by them tomorrow.
+Answer: B) The match will be played tomorrow.
+Explanation: Simple Future Passive Voice requires will be + V3.
+
+Q496. Which sentence cannot normally be changed into Passive Voice?
+A) He writes a letter.
+B) She reads a book.
+C) They play football.
+D) The baby sleeps peacefully.
+Answer: D) The baby sleeps peacefully.
+Explanation: "Sleep" is an intransitive verb in this sentence and has no object to become the passive subject.
+
+Q497. Which sentence cannot normally be changed into Passive Voice?
+A) The sun rises in the east.
+B) The farmer grows wheat.
+C) The teacher teaches English.
+D) The boy opens the door.
+Answer: A) The sun rises in the east.
+Explanation: The verb "rises" is intransitive and has no direct object.
+
+Q498. What happens to the object of an active sentence when it is changed into Passive Voice?
+A) It becomes an adjective.
+B) It always disappears.
+C) It becomes the subject of the passive sentence.
+D) It becomes an adverb.
+Answer: C) It becomes the subject of the passive sentence.
+Explanation: In a standard passive transformation, the active object becomes the passive subject.
+
+Q499. Which form of the main verb is used in standard Passive Voice constructions?
+A) Base form (V1)
+B) Past participle (V3)
+C) Simple past form (V2)
+D) Present participle (V4)
+Answer: B) Past participle (V3)
+Explanation: Standard Passive Voice uses a form of "be" followed by the past participle of the main verb.
+
+Q500. What is the main difference between Active Voice and Passive Voice?
+A) Active Voice is always in the Present Tense.
+B) Passive Voice is always in the Past Tense.
+C) Active Voice does not contain a subject.
+D) In Active Voice, the subject performs the action; in Passive Voice, the subject receives the action.
+Answer: D) In Active Voice, the subject performs the action; in Passive Voice, the subject receives the action.
+Explanation: Active Voice generally emphasises the performer of an action, whereas Passive Voice emphasises the receiver of the action.
+
+
+
+
