@@ -32,7 +32,7 @@ void main() {
 
     await tester.tap(find.text('समास'));
     await tester.pumpAndSettle();
-    final lastSet = find.text('Set 6');
+    final lastSet = find.text('Set 6').hitTestable();
     await tester.scrollUntilVisible(lastSet, 200);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
