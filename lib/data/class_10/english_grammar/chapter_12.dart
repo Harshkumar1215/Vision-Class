@@ -2441,3 +2441,820 @@ D) Having written the letter, she posted it.
 Answer: D) Having written the letter, she posted it.
 Explanation: The subordinate clause is replaced by a perfect participial phrase, leaving only one independent clause.
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 12: Transformation of Sentences
+Set 4: Questions 301–400
+Total Question Bank: 500 MCQs
+
+TOPIC 6: COMPLEX TO SIMPLE SENTENCES
+(Remaining 10 MCQs)
+
+Q301. Although he was exhausted, he continued working.
+A) He was exhausted, but he continued working.
+B) Despite his exhaustion, he continued working.
+C) Though he was exhausted, he continued working.
+D) He continued working although he was exhausted.
+Answer: B) Despite his exhaustion, he continued working.
+Explanation: The subordinate clause of concession is replaced by despite + noun phrase.
+
+Q302. When the teacher arrived, the students became silent.
+A) The teacher arrived, and the students became silent.
+B) As soon as the teacher arrived, the students became silent.
+C) On the teacher's arrival, the students became silent.
+D) The students became silent when the teacher arrived.
+Answer: C) On the teacher's arrival, the students became silent.
+Explanation: The subordinate clause of time is replaced by a prepositional phrase.
+
+Q303. He admitted that he had made a mistake.
+A) He admitted having made a mistake.
+B) He admitted that he was wrong.
+C) He made a mistake, and he admitted it.
+D) He admitted that he had committed an error.
+Answer: A) He admitted having made a mistake.
+Explanation: The noun clause is replaced by a perfect gerund phrase.
+
+Q304. Because she was ill, she remained at home.
+A) She was ill, so she remained at home.
+B) Since she was ill, she remained at home.
+C) She remained at home because she was ill.
+D) Owing to her illness, she remained at home.
+Answer: D) Owing to her illness, she remained at home.
+Explanation: The subordinate clause of reason is replaced by owing to + noun phrase.
+
+Q305. He is so short that he cannot reach the shelf.
+A) He is very short, so he cannot reach the shelf.
+B) He is too short to reach the shelf.
+C) Because he is short, he cannot reach the shelf.
+D) He cannot reach the shelf because he is short.
+Answer: B) He is too short to reach the shelf.
+Explanation: So...that...cannot is replaced by too...to.
+
+Q306. After he had sold his house, he moved to Patna.
+A) He sold his house, and then he moved to Patna.
+B) When he sold his house, he moved to Patna.
+C) Having sold his house, he moved to Patna.
+D) He moved to Patna after he sold his house.
+Answer: C) Having sold his house, he moved to Patna.
+Explanation: The subordinate clause is replaced by having + past participle.
+
+Q307. The girl who is standing near the gate is my sister.
+A) The girl standing near the gate is my sister.
+B) The girl is standing near the gate, and she is my sister.
+C) The girl who stands near the gate is my sister.
+D) She is my sister, and she is standing near the gate.
+Answer: A) The girl standing near the gate is my sister.
+Explanation: The relative clause is reduced to a present participial phrase.
+
+Q308. Unless you save money, you cannot buy a bicycle.
+A) Save money, or you cannot buy a bicycle.
+B) If you do not save money, you cannot buy a bicycle.
+C) You cannot buy a bicycle unless you save money.
+D) Without saving money, you cannot buy a bicycle.
+Answer: D) Without saving money, you cannot buy a bicycle.
+Explanation: Unless followed by a clause is replaced by without + verb-ing.
+
+Q309. She went to the hospital so that she could meet her uncle.
+A) She wanted to meet her uncle, so she went to the hospital.
+B) She went to the hospital to meet her uncle.
+C) She went to the hospital because she wanted to meet her uncle.
+D) She went to the hospital in order that she could meet her uncle.
+Answer: B) She went to the hospital to meet her uncle.
+Explanation: The subordinate clause of purpose is replaced by a to-infinitive phrase.
+
+Q310. Although he had many problems, he remained cheerful.
+A) He had many problems, but he remained cheerful.
+B) Though he had many problems, he remained cheerful.
+C) In spite of his many problems, he remained cheerful.
+D) He remained cheerful although he had many problems.
+Answer: C) In spite of his many problems, he remained cheerful.
+Explanation: Although followed by a clause is replaced by in spite of + noun phrase.
+
+TOPIC 7: DEGREES OF COMPARISON
+(80 MCQs)
+
+Q311. Change into comparative degree: Ravi is as tall as Mohan.
+A) Ravi is taller than Mohan.
+B) Mohan is not taller than Ravi.
+C) Ravi is shorter than Mohan.
+D) Mohan is the tallest boy.
+Answer: B) Mohan is not taller than Ravi.
+Explanation: Equality expressed by as...as can be transformed using a negative comparative construction in conventional school grammar.
+
+Q312. Change into positive degree: Rohan is taller than Sohan.
+A) Rohan is as tall as Sohan.
+B) Sohan is taller than Rohan.
+C) Sohan is not as tall as Rohan.
+D) Rohan is the tallest boy.
+Answer: C) Sohan is not as tall as Rohan.
+Explanation: The comparative degree is changed into the positive degree using not as...as.
+
+Q313. Change into comparative degree: Mount Everest is the highest mountain in the world.
+A) Mount Everest is higher than any other mountain in the world.
+B) Mount Everest is higher than all mountains including itself.
+C) Mount Everest is as high as every mountain.
+D) Mount Everest is one of the higher mountains.
+Answer: A) Mount Everest is higher than any other mountain in the world.
+Explanation: The superlative degree is transformed into comparative degree using comparative adjective + than any other.
+
+Q314. Change into positive degree: Mount Everest is the highest mountain in the world.
+A) Every mountain is as high as Mount Everest.
+B) Mount Everest is not very high.
+C) Some mountains are higher than Mount Everest.
+D) No other mountain in the world is as high as Mount Everest.
+Answer: D) No other mountain in the world is as high as Mount Everest.
+Explanation: The superlative degree is changed into positive degree using no other + as...as.
+
+Q315. Change into comparative degree: Gold is not as cheap as silver.
+A) Gold is cheaper than silver.
+B) Silver is cheaper than gold.
+C) Silver is as cheap as gold.
+D) Gold is the cheapest metal.
+Answer: B) Silver is cheaper than gold.
+Explanation: Not as cheap as indicates that silver is cheaper than gold.
+
+Q316. Change into positive degree: A train is faster than a bicycle.
+A) A bicycle is faster than a train.
+B) A bicycle is as fast as a train.
+C) A bicycle is not as fast as a train.
+D) A train is the fastest vehicle.
+Answer: C) A bicycle is not as fast as a train.
+Explanation: Faster than is transformed into not as fast as by reversing the subjects.
+
+Q317. Change into superlative degree: No other student in the class is as intelligent as Riya.
+A) Riya is the most intelligent student in the class.
+B) Riya is more intelligent than some students.
+C) Riya is as intelligent as every student.
+D) Riya is one of the intelligent students.
+Answer: A) Riya is the most intelligent student in the class.
+Explanation: No other...as intelligent as indicates the highest degree of intelligence within the group.
+
+Q318. Change into comparative degree: Riya is the most intelligent student in the class.
+A) Riya is less intelligent than other students.
+B) Riya is as intelligent as other students.
+C) Riya is more intelligent than some students.
+D) Riya is more intelligent than any other student in the class.
+Answer: D) Riya is more intelligent than any other student in the class.
+Explanation: The most intelligent becomes more intelligent than any other.
+
+Q319. Change into positive degree: Iron is heavier than wood.
+A) Wood is heavier than iron.
+B) Wood is not as heavy as iron.
+C) Wood is as heavy as iron.
+D) Iron is the heaviest material.
+Answer: B) Wood is not as heavy as iron.
+Explanation: Heavier than is replaced by not as heavy as.
+
+Q320. Change into comparative degree: No other boy in the team is as strong as Amit.
+A) Amit is as strong as every boy.
+B) Amit is weaker than the other boys.
+C) Amit is stronger than any other boy in the team.
+D) Amit is one of the strongest boys.
+Answer: C) Amit is stronger than any other boy in the team.
+Explanation: No other...as strong as becomes stronger than any other.
+
+Q321. Change into superlative degree: Amit is stronger than any other boy in the team.
+A) Amit is the strongest boy in the team.
+B) Amit is a strong boy.
+C) Amit is as strong as the other boys.
+D) Amit is one of the stronger boys.
+Answer: A) Amit is the strongest boy in the team.
+Explanation: Stronger than any other is transformed into the strongest.
+
+Q322. Change into positive degree: Mathematics is more difficult than English for Ravi.
+A) English is more difficult than Mathematics for Ravi.
+B) English is as difficult as Mathematics for Ravi.
+C) Mathematics is the most difficult subject.
+D) English is not as difficult as Mathematics for Ravi.
+Answer: D) English is not as difficult as Mathematics for Ravi.
+Explanation: More difficult than is changed into not as difficult as.
+
+Q323. Change into comparative degree: A dog is not as large as an elephant.
+A) A dog is larger than an elephant.
+B) An elephant is larger than a dog.
+C) An elephant is as large as a dog.
+D) A dog is the largest animal.
+Answer: B) An elephant is larger than a dog.
+Explanation: Not as large as is transformed into larger than by reversing the subjects.
+
+Q324. Change into superlative degree: This building is taller than any other building in the town.
+A) This building is very tall.
+B) This building is as tall as other buildings.
+C) This is the tallest building in the town.
+D) This building is taller than some buildings.
+Answer: C) This is the tallest building in the town.
+Explanation: Taller than any other becomes the tallest.
+
+Q325. Change into positive degree: This is the tallest building in the town.
+A) No other building in the town is as tall as this building.
+B) Every building is as tall as this building.
+C) Some buildings are taller than this building.
+D) This building is not tall.
+Answer: A) No other building in the town is as tall as this building.
+Explanation: The tallest is transformed into no other...as tall as.
+
+Q326. Change into comparative degree: Very few cities in India are as populous as Mumbai.
+A) Mumbai is less populous than most other cities in India.
+B) Mumbai is as populous as every city in India.
+C) Mumbai is more populous than every other city in India.
+D) Mumbai is more populous than most other cities in India.
+Answer: D) Mumbai is more populous than most other cities in India.
+Explanation: Very few...as...as is transformed into more...than most other.
+
+Q327. Change into superlative degree: Mumbai is more populous than most other cities in India.
+A) Mumbai is the only populous city in India.
+B) Mumbai is one of the most populous cities in India.
+C) Mumbai is the least populous city in India.
+D) Mumbai is as populous as every city in India.
+Answer: B) Mumbai is one of the most populous cities in India.
+Explanation: More...than most other becomes one of the most.
+
+Q328. Change into positive degree: Shakespeare is one of the greatest dramatists in English literature.
+A) No dramatist is as great as Shakespeare.
+B) All dramatists are greater than Shakespeare.
+C) Very few dramatists in English literature are as great as Shakespeare.
+D) Shakespeare is not a great dramatist.
+Answer: C) Very few dramatists in English literature are as great as Shakespeare.
+Explanation: One of the greatest is conventionally transformed into very few...as great as.
+
+Q329. Change into comparative degree: Shakespeare is one of the greatest dramatists in English literature.
+A) Shakespeare is greater than most other dramatists in English literature.
+B) Shakespeare is greater than every other dramatist.
+C) Shakespeare is less great than most dramatists.
+D) Shakespeare is as great as every dramatist.
+Answer: A) Shakespeare is greater than most other dramatists in English literature.
+Explanation: One of the greatest becomes greater than most other.
+
+Q330. Change into positive degree: Health is better than wealth.
+A) Wealth is better than health.
+B) Wealth is as good as health.
+C) Health is the best possession.
+D) Wealth is not as good as health.
+Answer: D) Wealth is not as good as health.
+Explanation: Better is the comparative form of good.
+
+Q331. Change into comparative degree: This book is not as interesting as that book.
+A) This book is more interesting than that book.
+B) That book is more interesting than this book.
+C) Both books are equally interesting.
+D) This is the most interesting book.
+Answer: B) That book is more interesting than this book.
+Explanation: Not as interesting as becomes more interesting than after reversing the subjects.
+
+Q332. Change into positive degree: My brother is older than I am.
+A) I am older than my brother.
+B) I am as old as my brother.
+C) I am not as old as my brother.
+D) My brother is the oldest person.
+Answer: C) I am not as old as my brother.
+Explanation: Older than is transformed into not as old as.
+
+Q333. Change into superlative degree: No other planet in the solar system is as large as Jupiter.
+A) Jupiter is the largest planet in the solar system.
+B) Jupiter is larger than some planets.
+C) Jupiter is one of the smaller planets.
+D) Jupiter is as large as every planet.
+Answer: A) Jupiter is the largest planet in the solar system.
+Explanation: No other...as large as becomes the largest.
+
+Q334. Change into comparative degree: Jupiter is the largest planet in the solar system.
+A) Jupiter is smaller than other planets.
+B) Jupiter is as large as other planets.
+C) Jupiter is larger than some planets.
+D) Jupiter is larger than any other planet in the solar system.
+Answer: D) Jupiter is larger than any other planet in the solar system.
+Explanation: The largest is transformed into larger than any other.
+
+Q335. Change into positive degree: A lion is stronger than a fox.
+A) A fox is stronger than a lion.
+B) A fox is not as strong as a lion.
+C) A fox is as strong as a lion.
+D) A lion is the strongest animal.
+Answer: B) A fox is not as strong as a lion.
+Explanation: Stronger than becomes not as strong as.
+
+Q336. Change into comparative degree: This road is not as wide as that road.
+A) This road is wider than that road.
+B) Both roads are equally wide.
+C) That road is wider than this road.
+D) This is the widest road.
+Answer: C) That road is wider than this road.
+Explanation: The positive adjective wide becomes the comparative adjective wider.
+
+Q337. Change into superlative degree: No other month of the year is as short as February.
+A) February is the shortest month of the year.
+B) February is shorter than some months.
+C) February is as short as every month.
+D) February is the longest month.
+Answer: A) February is the shortest month of the year.
+Explanation: No other...as short as becomes the shortest.
+
+Q338. Change into positive degree: February is the shortest month of the year.
+A) Every month is as short as February.
+B) February is longer than other months.
+C) Some months are shorter than February.
+D) No other month of the year is as short as February.
+Answer: D) No other month of the year is as short as February.
+Explanation: The shortest is transformed into no other...as short as.
+
+Q339. Change into comparative degree: Very few metals are as useful as iron.
+A) Iron is less useful than most metals.
+B) Iron is more useful than most other metals.
+C) Iron is more useful than every other metal.
+D) Iron is as useful as every metal.
+Answer: B) Iron is more useful than most other metals.
+Explanation: Very few...as useful as becomes more useful than most other.
+
+Q340. Change into superlative degree: Iron is more useful than most other metals.
+A) Iron is the least useful metal.
+B) Iron is the only useful metal.
+C) Iron is one of the most useful metals.
+D) Iron is as useful as all metals.
+Answer: C) Iron is one of the most useful metals.
+Explanation: More useful than most other becomes one of the most useful.
+
+Q341. Change into positive degree: The Pacific Ocean is the largest ocean in the world.
+A) No other ocean in the world is as large as the Pacific Ocean.
+B) Every ocean is as large as the Pacific Ocean.
+C) The Pacific Ocean is smaller than other oceans.
+D) Some oceans are larger than the Pacific Ocean.
+Answer: A) No other ocean in the world is as large as the Pacific Ocean.
+Explanation: The largest is changed into no other...as large as.
+
+Q342. Change into comparative degree: The Pacific Ocean is the largest ocean in the world.
+A) The Pacific Ocean is smaller than other oceans.
+B) The Pacific Ocean is as large as other oceans.
+C) The Pacific Ocean is larger than some oceans.
+D) The Pacific Ocean is larger than any other ocean in the world.
+Answer: D) The Pacific Ocean is larger than any other ocean in the world.
+Explanation: The superlative adjective largest becomes larger than any other.
+
+Q343. Change into positive degree: Tea is cheaper than coffee in this shop.
+A) Coffee is cheaper than tea in this shop.
+B) Coffee is not as cheap as tea in this shop.
+C) Coffee is as cheap as tea in this shop.
+D) Tea is the cheapest drink.
+Answer: B) Coffee is not as cheap as tea in this shop.
+Explanation: Cheaper than is replaced by not as cheap as.
+
+Q344. Change into comparative degree: This question is not as easy as that question.
+A) This question is easier than that question.
+B) Both questions are equally easy.
+C) That question is easier than this question.
+D) This is the easiest question.
+Answer: C) That question is easier than this question.
+Explanation: Easy changes to easier in the comparative degree.
+
+Q345. Change into superlative degree: No other player in the team is as skilful as Rohit.
+A) Rohit is the most skilful player in the team.
+B) Rohit is more skilful than some players.
+C) Rohit is as skilful as all players.
+D) Rohit is the least skilful player.
+Answer: A) Rohit is the most skilful player in the team.
+Explanation: No other...as skilful as becomes the most skilful.
+
+Q346. Change into comparative degree: Rohit is the most skilful player in the team.
+A) Rohit is less skilful than other players.
+B) Rohit is as skilful as every player.
+C) Rohit is more skilful than some players.
+D) Rohit is more skilful than any other player in the team.
+Answer: D) Rohit is more skilful than any other player in the team.
+Explanation: The most skilful becomes more skilful than any other.
+
+Q347. Change into positive degree: An aeroplane is faster than a bus.
+A) A bus is faster than an aeroplane.
+B) A bus is not as fast as an aeroplane.
+C) A bus is as fast as an aeroplane.
+D) An aeroplane is the fastest machine.
+Answer: B) A bus is not as fast as an aeroplane.
+Explanation: Faster than is changed into not as fast as.
+
+Q348. Change into comparative degree: My bag is not as heavy as your bag.
+A) My bag is heavier than your bag.
+B) Both bags are equally heavy.
+C) Your bag is heavier than my bag.
+D) My bag is the heaviest bag.
+Answer: C) Your bag is heavier than my bag.
+Explanation: Heavy changes to heavier in the comparative degree.
+
+Q349. Change into superlative degree: Very few animals are as tall as the giraffe.
+A) The giraffe is one of the tallest animals.
+B) The giraffe is the shortest animal.
+C) Every animal is taller than the giraffe.
+D) The giraffe is an ordinary animal.
+Answer: A) The giraffe is one of the tallest animals.
+Explanation: Very few...as tall as is conventionally transformed into one of the tallest.
+
+Q350. Change into comparative degree: The giraffe is one of the tallest animals.
+A) The giraffe is shorter than most animals.
+B) The giraffe is as tall as every animal.
+C) The giraffe is taller than every other animal.
+D) The giraffe is taller than most other animals.
+Answer: D) The giraffe is taller than most other animals.
+Explanation: One of the tallest becomes taller than most other.
+
+Q351. Change into positive degree: Sachin is one of the greatest cricketers in the world.
+A) No cricketer is as great as Sachin.
+B) Very few cricketers in the world are as great as Sachin.
+C) Every cricketer is greater than Sachin.
+D) Sachin is not a great cricketer.
+Answer: B) Very few cricketers in the world are as great as Sachin.
+Explanation: One of the greatest is transformed into very few...as great as.
+
+Q352. Change into comparative degree: Sachin is one of the greatest cricketers in the world.
+A) Sachin is greater than every other cricketer.
+B) Sachin is less great than most cricketers.
+C) Sachin is greater than most other cricketers in the world.
+D) Sachin is as great as every cricketer.
+Answer: C) Sachin is greater than most other cricketers in the world.
+Explanation: One of the greatest becomes greater than most other.
+
+Q353. Change into positive degree: Prevention is better than cure.
+A) Cure is not as good as prevention.
+B) Cure is better than prevention.
+C) Cure is as good as prevention.
+D) Prevention is the best treatment.
+Answer: A) Cure is not as good as prevention.
+Explanation: Better is replaced by not as good as in the positive degree.
+
+Q354. Change into comparative degree: This dress is not as expensive as that dress.
+A) This dress is more expensive than that dress.
+B) Both dresses are equally expensive.
+C) This is the most expensive dress.
+D) That dress is more expensive than this dress.
+Answer: D) That dress is more expensive than this dress.
+Explanation: Not as expensive as becomes more expensive than.
+
+Q355. Change into superlative degree: No other boy in the class is as hardworking as Aman.
+A) Aman is more hardworking than some boys.
+B) Aman is the most hardworking boy in the class.
+C) Aman is as hardworking as all boys.
+D) Aman is the least hardworking boy.
+Answer: B) Aman is the most hardworking boy in the class.
+Explanation: No other...as hardworking as indicates the superlative degree.
+
+Q356. Change into positive degree: Aman is the most hardworking boy in the class.
+A) Every boy is as hardworking as Aman.
+B) Some boys are more hardworking than Aman.
+C) No other boy in the class is as hardworking as Aman.
+D) Aman is not hardworking.
+Answer: C) No other boy in the class is as hardworking as Aman.
+Explanation: The most hardworking becomes no other...as hardworking as.
+
+Q357. Change into comparative degree: This river is not as deep as that river.
+A) That river is deeper than this river.
+B) This river is deeper than that river.
+C) Both rivers are equally deep.
+D) This is the deepest river.
+Answer: A) That river is deeper than this river.
+Explanation: The comparative form of deep is deeper.
+
+Q358. Change into positive degree: My room is larger than your room.
+A) Your room is larger than my room.
+B) Your room is as large as my room.
+C) My room is the largest room.
+D) Your room is not as large as my room.
+Answer: D) Your room is not as large as my room.
+Explanation: Larger than becomes not as large as.
+
+Q359. Change into superlative degree: Very few monuments in India are as famous as the Taj Mahal.
+A) The Taj Mahal is the only famous monument.
+B) The Taj Mahal is one of the most famous monuments in India.
+C) The Taj Mahal is the least famous monument.
+D) All monuments are equally famous.
+Answer: B) The Taj Mahal is one of the most famous monuments in India.
+Explanation: Very few...as famous as becomes one of the most famous.
+
+Q360. Change into comparative degree: The Taj Mahal is one of the most famous monuments in India.
+A) The Taj Mahal is less famous than other monuments.
+B) The Taj Mahal is more famous than every other monument.
+C) The Taj Mahal is more famous than most other monuments in India.
+D) The Taj Mahal is as famous as every monument.
+Answer: C) The Taj Mahal is more famous than most other monuments in India.
+Explanation: One of the most famous becomes more famous than most other.
+
+Q361. Change into positive degree: This mango is sweeter than that mango.
+A) That mango is not as sweet as this mango.
+B) That mango is sweeter than this mango.
+C) Both mangoes are equally sweet.
+D) This is the sweetest mango.
+Answer: A) That mango is not as sweet as this mango.
+Explanation: Sweeter than is transformed into not as sweet as.
+
+Q362. Change into comparative degree: Sita is not as young as Gita.
+A) Sita is younger than Gita.
+B) Both are equally young.
+C) Sita is the youngest girl.
+D) Gita is younger than Sita.
+Answer: D) Gita is younger than Sita.
+Explanation: Not as young as indicates that Gita is younger.
+
+Q363. Change into superlative degree: No other chapter in this book is as long as Chapter Five.
+A) Chapter Five is longer than some chapters.
+B) Chapter Five is the longest chapter in this book.
+C) Chapter Five is the shortest chapter.
+D) Every chapter is as long as Chapter Five.
+Answer: B) Chapter Five is the longest chapter in this book.
+Explanation: No other...as long as becomes the longest.
+
+Q364. Change into comparative degree: Chapter Five is the longest chapter in this book.
+A) Chapter Five is shorter than other chapters.
+B) Chapter Five is as long as every chapter.
+C) Chapter Five is longer than any other chapter in this book.
+D) Chapter Five is longer than some chapters.
+Answer: C) Chapter Five is longer than any other chapter in this book.
+Explanation: The longest is changed into longer than any other.
+
+Q365. Change into positive degree: Your handwriting is better than mine.
+A) My handwriting is not as good as yours.
+B) My handwriting is better than yours.
+C) My handwriting is as good as yours.
+D) Your handwriting is the best.
+Answer: A) My handwriting is not as good as yours.
+Explanation: Better is the comparative degree of good.
+
+Q366. Change into comparative degree: My performance was not as bad as his.
+A) My performance was worse than his.
+B) Both performances were equally bad.
+C) My performance was the worst.
+D) His performance was worse than mine.
+Answer: D) His performance was worse than mine.
+Explanation: Worse is the comparative form of bad.
+
+Q367. Change into superlative degree: No other day of the week is as busy as Monday for me.
+A) Monday is less busy than other days.
+B) Monday is the busiest day of the week for me.
+C) Monday is as busy as every day.
+D) Monday is the least busy day.
+Answer: B) Monday is the busiest day of the week for me.
+Explanation: Busy changes to busiest in the superlative degree.
+
+Q368. Change into positive degree: Monday is the busiest day of the week for me.
+A) Every day is as busy as Monday for me.
+B) Some days are busier than Monday.
+C) No other day of the week is as busy as Monday for me.
+D) Monday is not busy.
+Answer: C) No other day of the week is as busy as Monday for me.
+Explanation: The busiest becomes no other...as busy as.
+
+Q369. Change into comparative degree: Very few leaders were as influential as Mahatma Gandhi.
+A) Mahatma Gandhi was more influential than most other leaders.
+B) Mahatma Gandhi was more influential than every other leader.
+C) Mahatma Gandhi was less influential than most leaders.
+D) Mahatma Gandhi was as influential as every leader.
+Answer: A) Mahatma Gandhi was more influential than most other leaders.
+Explanation: Very few...as influential as becomes more influential than most other.
+
+Q370. Change into superlative degree: Mahatma Gandhi was more influential than most other leaders.
+A) Mahatma Gandhi was the least influential leader.
+B) Mahatma Gandhi was the only influential leader.
+C) Mahatma Gandhi was as influential as every leader.
+D) Mahatma Gandhi was one of the most influential leaders.
+Answer: D) Mahatma Gandhi was one of the most influential leaders.
+Explanation: More influential than most other becomes one of the most influential.
+
+Q371. Change into positive degree: This exercise is easier than the previous one.
+A) The previous exercise is easier than this one.
+B) The previous exercise is not as easy as this one.
+C) Both exercises are equally easy.
+D) This is the easiest exercise.
+Answer: B) The previous exercise is not as easy as this one.
+Explanation: Easier than is transformed into not as easy as.
+
+Q372. Change into comparative degree: A bicycle is not as costly as a motorcycle.
+A) A bicycle is costlier than a motorcycle.
+B) Both vehicles are equally costly.
+C) A motorcycle is costlier than a bicycle.
+D) A bicycle is the costliest vehicle.
+Answer: C) A motorcycle is costlier than a bicycle.
+Explanation: Costly changes to costlier in the comparative degree.
+
+Q373. Change into superlative degree: No other subject is as interesting as History to me.
+A) History is the most interesting subject to me.
+B) History is less interesting than other subjects.
+C) History is as interesting as every subject.
+D) History is the least interesting subject.
+Answer: A) History is the most interesting subject to me.
+Explanation: No other...as interesting as becomes the most interesting.
+
+Q374. Change into comparative degree: History is the most interesting subject to me.
+A) History is less interesting than other subjects.
+B) History is as interesting as every subject.
+C) History is more interesting than some subjects.
+D) History is more interesting than any other subject to me.
+Answer: D) History is more interesting than any other subject to me.
+Explanation: The most interesting becomes more interesting than any other.
+
+Q375. Change into positive degree: The red box is heavier than the blue box.
+A) The blue box is heavier than the red box.
+B) The blue box is not as heavy as the red box.
+C) Both boxes are equally heavy.
+D) The red box is the heaviest box.
+Answer: B) The blue box is not as heavy as the red box.
+Explanation: Heavier than becomes not as heavy as.
+
+Q376. Change into comparative degree: This village is not as crowded as that village.
+A) This village is more crowded than that village.
+B) Both villages are equally crowded.
+C) That village is more crowded than this village.
+D) This is the most crowded village.
+Answer: C) That village is more crowded than this village.
+Explanation: More crowded is the comparative degree of crowded.
+
+Q377. Change into superlative degree: Very few languages are as widely spoken as English.
+A) English is one of the most widely spoken languages.
+B) English is the only widely spoken language.
+C) English is the least widely spoken language.
+D) Every language is as widely spoken as English.
+Answer: A) English is one of the most widely spoken languages.
+Explanation: Very few...as widely spoken as becomes one of the most widely spoken.
+
+Q378. Change into comparative degree: English is one of the most widely spoken languages.
+A) English is less widely spoken than most languages.
+B) English is as widely spoken as every language.
+C) English is more widely spoken than every other language.
+D) English is more widely spoken than most other languages.
+Answer: D) English is more widely spoken than most other languages.
+Explanation: One of the most becomes more...than most other.
+
+Q379. Change into positive degree: The tiger is one of the strongest wild animals.
+A) No wild animal is as strong as the tiger.
+B) Very few wild animals are as strong as the tiger.
+C) All wild animals are stronger than the tiger.
+D) The tiger is not strong.
+Answer: B) Very few wild animals are as strong as the tiger.
+Explanation: One of the strongest becomes very few...as strong as.
+
+Q380. Change into comparative degree: The tiger is one of the strongest wild animals.
+A) The tiger is stronger than every other wild animal.
+B) The tiger is weaker than most wild animals.
+C) The tiger is stronger than most other wild animals.
+D) The tiger is as strong as every wild animal.
+Answer: C) The tiger is stronger than most other wild animals.
+Explanation: One of the strongest becomes stronger than most other.
+
+Q381. Change into positive degree: This painting is more beautiful than that painting.
+A) That painting is not as beautiful as this painting.
+B) That painting is more beautiful than this painting.
+C) Both paintings are equally beautiful.
+D) This is the most beautiful painting.
+Answer: A) That painting is not as beautiful as this painting.
+Explanation: More beautiful than is changed into not as beautiful as.
+
+Q382. Change into comparative degree: This chair is not as comfortable as that chair.
+A) This chair is more comfortable than that chair.
+B) Both chairs are equally comfortable.
+C) This is the most comfortable chair.
+D) That chair is more comfortable than this chair.
+Answer: D) That chair is more comfortable than this chair.
+Explanation: Not as comfortable as becomes more comfortable than.
+
+Q383. Change into superlative degree: No other runner in the race is as fast as Arjun.
+A) Arjun is faster than some runners.
+B) Arjun is the fastest runner in the race.
+C) Arjun is as fast as every runner.
+D) Arjun is the slowest runner.
+Answer: B) Arjun is the fastest runner in the race.
+Explanation: No other...as fast as becomes the fastest.
+
+Q384. Change into comparative degree: Arjun is the fastest runner in the race.
+A) Arjun is slower than other runners.
+B) Arjun is as fast as every runner.
+C) Arjun is faster than any other runner in the race.
+D) Arjun is faster than some runners.
+Answer: C) Arjun is faster than any other runner in the race.
+Explanation: The fastest becomes faster than any other.
+
+Q385. Change into positive degree: This is the best book in the collection.
+A) No other book in the collection is as good as this book.
+B) Every book is as good as this book.
+C) Some books are better than this book.
+D) This book is not good.
+Answer: A) No other book in the collection is as good as this book.
+Explanation: Best is the superlative form of good.
+
+Q386. Change into comparative degree: This is the best book in the collection.
+A) This book is worse than other books.
+B) This book is as good as every book.
+C) This book is better than some books.
+D) This book is better than any other book in the collection.
+Answer: D) This book is better than any other book in the collection.
+Explanation: The best becomes better than any other.
+
+Q387. Change into superlative degree: No other answer is as bad as this answer.
+A) This answer is better than other answers.
+B) This is the worst answer.
+C) This answer is as bad as every answer.
+D) This is the best answer.
+Answer: B) This is the worst answer.
+Explanation: Worst is the superlative form of bad.
+
+Q388. Change into comparative degree: This is the worst answer.
+A) This answer is better than other answers.
+B) This answer is as bad as every answer.
+C) This answer is worse than any other answer.
+D) This answer is worse than some answers.
+Answer: C) This answer is worse than any other answer.
+Explanation: The worst becomes worse than any other.
+
+Q389. Change into positive degree: Patna is one of the oldest cities in India.
+A) Very few cities in India are as old as Patna.
+B) No city in India is as old as Patna.
+C) Every city in India is older than Patna.
+D) Patna is not an old city.
+Answer: A) Very few cities in India are as old as Patna.
+Explanation: One of the oldest becomes very few...as old as.
+
+Q390. Change into comparative degree: Patna is one of the oldest cities in India.
+A) Patna is older than every other city in India.
+B) Patna is younger than most cities in India.
+C) Patna is as old as every city in India.
+D) Patna is older than most other cities in India.
+Answer: D) Patna is older than most other cities in India.
+Explanation: One of the oldest becomes older than most other.
+
+TOPIC 8: TOO–TO AND SO–THAT
+(First 10 of 40 MCQs)
+
+Q391. Remove too: He is too weak to walk.
+A) He is very weak to walk.
+B) He is so weak that he cannot walk.
+C) He is so weak that he can walk.
+D) He is weak enough to walk.
+Answer: B) He is so weak that he cannot walk.
+Explanation: Too + adjective + to is replaced by so + adjective + that + subject + cannot.
+
+Q392. Remove too: She is too tired to work.
+A) She is so tired that she can work.
+B) She is very tired to work.
+C) She is so tired that she cannot work.
+D) She is tired enough to work.
+Answer: C) She is so tired that she cannot work.
+Explanation: Too tired to work indicates inability caused by excessive tiredness.
+
+Q393. Rewrite using too...to: He is so young that he cannot drive a car.
+A) He is too young to drive a car.
+B) He is very young to drive a car.
+C) He is young enough to drive a car.
+D) He is too old to drive a car.
+Answer: A) He is too young to drive a car.
+Explanation: So...that...cannot is replaced by too...to.
+
+Q394. Remove too: The box is too heavy for me to lift.
+A) The box is so heavy that I can lift it.
+B) The box is very heavy for me to lift.
+C) The box is light enough for me to lift.
+D) The box is so heavy that I cannot lift it.
+Answer: D) The box is so heavy that I cannot lift it.
+Explanation: For me becomes I in the subordinate clause, followed by cannot.
+
+Q395. Rewrite using too...to: The tea is so hot that I cannot drink it.
+A) The tea is hot enough for me to drink.
+B) The tea is too hot for me to drink.
+C) The tea is too cold for me to drink.
+D) The tea is very hot to drink.
+Answer: B) The tea is too hot for me to drink.
+Explanation: So...that...cannot is replaced by too + adjective + for + object + to-infinitive.
+
+Q396. Remove too: He was too frightened to speak.
+A) He was so frightened that he can speak.
+B) He was very frightened to speak.
+C) He was so frightened that he could not speak.
+D) He was frightened enough to speak.
+Answer: C) He was so frightened that he could not speak.
+Explanation: Could not is used instead of cannot because the original sentence is in the past tense.
+
+Q397. Rewrite using too...to: She was so busy that she could not attend the meeting.
+A) She was too busy to attend the meeting.
+B) She was busy enough to attend the meeting.
+C) She was very busy to attend the meeting.
+D) She was too free to attend the meeting.
+Answer: A) She was too busy to attend the meeting.
+Explanation: So...that...could not is replaced by too...to while retaining the past tense.
+
+Q398. Remove too: The question is too difficult for him to answer.
+A) The question is so difficult that he can answer it.
+B) The question is easy enough for him to answer.
+C) The question is very difficult for him to answer.
+D) The question is so difficult that he cannot answer it.
+Answer: D) The question is so difficult that he cannot answer it.
+Explanation: For him becomes he in the subordinate clause, followed by cannot.
+
+Q399. Rewrite using too...to: The water was so cold that we could not swim in it.
+A) The water was cold enough for us to swim in.
+B) The water was too cold for us to swim in.
+C) The water was too hot for us to swim in.
+D) The water was very cold to swim in.
+Answer: B) The water was too cold for us to swim in.
+Explanation: The subject we becomes us after for, and the subordinate clause is replaced by an infinitive phrase.
+
+Q400. Remove too: He is too poor to afford a new house.
+A) He is so poor that he can afford a new house.
+B) He is poor enough to afford a new house.
+C) He is so poor that he cannot afford a new house.
+D) He is very poor to afford a new house.
+Answer: C) He is so poor that he cannot afford a new house.
+Explanation: Too poor to afford is transformed into so poor that he cannot afford.
+
+ 
+
+ 
