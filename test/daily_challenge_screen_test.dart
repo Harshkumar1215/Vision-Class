@@ -1,8 +1,34 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:vision_class/design_system/practice_sets_gui.dart';
 import 'package:vision_class/screens/offline_feature_screens.dart';
+import 'package:vision_class/screens/practice/practice_collections_screen.dart';
 
 void main() {
+  testWidgets('Daily subject list includes all banks and uses 20-question sets', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({'selected_class': 10});
+    await tester.binding.setSurfaceSize(const Size(900, 1600));
+    addTearDown(() => tester.binding.setSurfaceSize(null));
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: PracticeCollectionsScreen(
+          title: 'Daily Challenge',
+          questionsPerSet: 20,
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('20 questions per set'), findsNWidgets(13));
+    await tester.tap(find.text('Sanskrit (संस्कृत)'));
+    await tester.pumpAndSettle();
+    final sets = tester.widget<PracticeSetsGUI>(find.byType(PracticeSetsGUI));
+    expect(sets.questionCounts, hasLength(120));
+    expect(sets.questionCounts, everyElement(20));
+  });
+
   testWidgets('daily challenge shows goal and highlights the current weekday', (
     tester,
   ) async {
