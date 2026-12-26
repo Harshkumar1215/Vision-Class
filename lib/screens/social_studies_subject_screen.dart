@@ -1,5 +1,11 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../data/class_10/disaster_management/chapter_01.dart' as disaster01;
+import '../data/class_10/disaster_management/chapter_02.dart' as disaster02;
+import '../data/class_10/disaster_management/chapter_03.dart' as disaster03;
+import '../data/class_10/disaster_management/chapter_04.dart' as disaster04;
+import '../data/class_10/disaster_management/chapter_05.dart' as disaster05;
+import '../data/class_10/disaster_management/chapter_06.dart' as disaster06;
 import '../data/class_10/geography/chapter_01.dart' as geography01;
 import '../data/class_10/geography/chapter_02.dart' as geography02;
 import '../data/class_10/geography/chapter_03.dart' as geography03;
@@ -32,6 +38,15 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     geography06.chapter06Questions,
   ];
 
+  static const _disasterQuestions = [
+    disaster01.chapter01Questions,
+    disaster02.chapter02Questions,
+    disaster03.chapter03Questions,
+    disaster04.chapter04Questions,
+    disaster05.chapter05Questions,
+    disaster06.chapter06Questions,
+  ];
+
   List<MCQQuestion> _practiceQuestions(int index) => switch (hindiTitle) {
     'इतिहास' => [
       for (final question in HistoryQuestionService.getQuestionsForChapter(
@@ -48,6 +63,16 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
     ],
     'भूगोल' => [
       for (final question in _geographyQuestions[index])
+        MCQQuestion(
+          id: question.id,
+          question: question.question,
+          options: question.options,
+          correctIndex: question.correctIndex,
+          explanation: question.explanation,
+        ),
+    ],
+    'आपदा प्रबंधन' => [
+      for (final question in _disasterQuestions[index])
         MCQQuestion(
           id: question.id,
           question: question.question,
