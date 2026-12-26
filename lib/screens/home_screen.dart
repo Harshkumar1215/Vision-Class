@@ -7,6 +7,7 @@ import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
 import 'english_chapter_list_screen.dart';
+import 'sanskrit_chapter_list_screen.dart';
 import 'social_studies_subject_screen.dart';
 
 class StudentHomeScreen extends StatelessWidget {
@@ -52,6 +53,11 @@ class StudentHomeScreen extends StatelessWidget {
           Navigator.push(
             context,
             MaterialPageRoute(builder: (_) => const EnglishChapterListScreen()),
+          );
+        } else if (subject.id == 'sanskrit' && classNum == 10) {
+          Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const SanskritChapterListScreen()),
           );
         } else if ({
           'history',

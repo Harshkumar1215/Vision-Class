@@ -6,6 +6,7 @@ import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
 import 'english_chapter_list_screen.dart';
+import 'sanskrit_chapter_list_screen.dart';
 import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
@@ -123,6 +124,13 @@ class AllSubjectsScreen extends StatelessWidget {
                     context,
                     MaterialPageRoute(
                       builder: (_) => const EnglishChapterListScreen(),
+                    ),
+                  );
+                } else if (subject.id == 'sanskrit' && selectedClass == 10) {
+                  Navigator.push(
+                    context,
+                    MaterialPageRoute(
+                      builder: (_) => const SanskritChapterListScreen(),
                     ),
                   );
                 } else if ({

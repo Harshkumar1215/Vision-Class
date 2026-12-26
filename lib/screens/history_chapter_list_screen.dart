@@ -13,6 +13,7 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
     required this.subject,
     required this.questions,
     this.showClassLabel = true,
+    this.setSize = questionsPerSet,
   });
 
   static const questionsPerSet = 50;
@@ -22,12 +23,13 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
   final String subject;
   final List<MCQQuestion> questions;
   final bool showClassLabel;
+  final int setSize;
 
   @override
   Widget build(BuildContext context) {
     final sets = [
-      for (var start = 0; start < questions.length; start += questionsPerSet)
-        questions.skip(start).take(questionsPerSet).toList(growable: false),
+      for (var start = 0; start < questions.length; start += setSize)
+        questions.skip(start).take(setSize).toList(growable: false),
     ];
     return Scaffold(
       appBar: AppBar(title: Text(chapterName)),
@@ -35,7 +37,7 @@ class SocialStudiesPracticeSetListScreen extends StatelessWidget {
         children: [
           VisionPremiumBanner(
             title: chapterName,
-            description: 'Choose a practice set (50 MCQs per set).',
+            description: 'Choose a practice set ($setSize MCQs per set).',
             icon: Icons.history_edu_outlined,
           ),
           const SizedBox(height: VisionSpacing.section),
