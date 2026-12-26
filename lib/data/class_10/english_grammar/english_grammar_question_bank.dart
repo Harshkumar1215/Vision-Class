@@ -39,5 +39,5 @@ const class10EnglishGrammarChapters = <(String, List<EnglishGrammarMcq>)>[
   (chapter18Title, chapter18Questions),
 ];
 
-int get class10EnglishGrammarQuestionCount =>
-    class10EnglishGrammarChapters.fold(0, (total, chapter) => total + chapter.$2.length);
+int get class10EnglishGrammarQuestionCount => class10EnglishGrammarChapters
+    .fold(0, (total, chapter) => total + chapter.$2.length);

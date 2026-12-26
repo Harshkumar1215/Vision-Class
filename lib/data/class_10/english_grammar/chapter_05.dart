@@ -15,7 +15,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The students ___ preparing for their examination.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
-    explanation: "The plural subject \"students\" takes the plural verb \"are\".",
+    explanation:
+        "The plural subject \"students\" takes the plural verb \"are\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-003",
@@ -92,7 +93,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The children ___ happy yesterday.",
     options: ["Was", "Were", "Is", "Am"],
     correctIndex: 1,
-    explanation: "The plural subject \"children\" takes \"were\" in the past tense.",
+    explanation:
+        "The plural subject \"children\" takes \"were\" in the past tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-014",
@@ -106,7 +108,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The flowers ___ beautiful.",
     options: ["Are", "Is", "Am", "Was"],
     correctIndex: 0,
-    explanation: "The plural subject \"flowers\" takes the plural verb \"are\".",
+    explanation:
+        "The plural subject \"flowers\" takes the plural verb \"are\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-016",
@@ -155,7 +158,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The book ___ on the table yesterday.",
     options: ["Were", "Are", "Have been", "Was"],
     correctIndex: 3,
-    explanation: "The singular subject \"book\" takes \"was\" in the past tense.",
+    explanation:
+        "The singular subject \"book\" takes \"was\" in the past tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-023",
@@ -218,7 +222,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The doctors ___ patients every day.",
     options: ["Treat", "Treats", "Treating", "Has treated"],
     correctIndex: 0,
-    explanation: "The plural subject \"doctors\" takes the base verb \"treat\".",
+    explanation:
+        "The plural subject \"doctors\" takes the base verb \"treat\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-032",
@@ -239,7 +244,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "She ___ absent from school yesterday.",
     options: ["Were", "Are", "Have been", "Was"],
     correctIndex: 3,
-    explanation: "The singular pronoun \"she\" takes \"was\" in the past tense.",
+    explanation:
+        "The singular pronoun \"she\" takes \"was\" in the past tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-035",
@@ -363,14 +369,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-052",
     question: "Which sentence is grammatically correct?",
-    options: ["The boy play football.", "The boy playing football.", "The boy plays football.", "The boy have played football."],
+    options: [
+      "The boy play football.",
+      "The boy playing football.",
+      "The boy plays football.",
+      "The boy have played football.",
+    ],
     correctIndex: 2,
     explanation: "A singular subject takes an appropriate singular verb in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-053",
     question: "Which sentence correctly uses a plural subject?",
-    options: ["The girls sings well.", "The girls sing well.", "The girls is singing well.", "The girls has sung well."],
+    options: [
+      "The girls sings well.",
+      "The girls sing well.",
+      "The girls is singing well.",
+      "The girls has sung well.",
+    ],
     correctIndex: 1,
     explanation: "The plural subject \"girls\" agrees with \"sing\".",
   ),
@@ -454,7 +470,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-065",
     question: "Which sentence contains correct subject-verb agreement?",
-    options: ["You is very helpful.", "You are very helpful.", "You am very helpful.", "You has very helpful."],
+    options: [
+      "You is very helpful.",
+      "You are very helpful.",
+      "You am very helpful.",
+      "You has very helpful.",
+    ],
     correctIndex: 1,
     explanation: "The pronoun \"you\" always takes \"are\" in the present tense of \"be\".",
   ),
@@ -498,19 +519,30 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The gardeners ___ the plants every evening.",
     options: ["Water", "Waters", "Watering", "Has watered"],
     correctIndex: 0,
-    explanation: "The plural subject \"gardeners\" takes the base verb \"water\".",
+    explanation:
+        "The plural subject \"gardeners\" takes the base verb \"water\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-072",
     question: "Choose the correct question.",
-    options: ["Do she like music?", "Does she likes music?", "Does she like music?", "Does she liking music?"],
+    options: [
+      "Do she like music?",
+      "Does she likes music?",
+      "Does she like music?",
+      "Does she liking music?",
+    ],
     correctIndex: 2,
     explanation: "A third-person singular subject takes \"does\", followed by the base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-073",
     question: "Choose the correct question with a plural subject.",
-    options: ["Does they play football?", "Do they play football?", "Do they plays football?", "Does they plays football?"],
+    options: [
+      "Does they play football?",
+      "Do they play football?",
+      "Do they plays football?",
+      "Does they plays football?",
+    ],
     correctIndex: 1,
     explanation: "The plural pronoun \"they\" takes \"do\" in questions.",
   ),
@@ -559,7 +591,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-080",
     question: "Which statement about subject-verb agreement is correct?",
-    options: ["Every subject takes a plural verb.", "Every subject takes a singular verb.", "A verb generally agrees with its subject in person and number.", "The verb never depends on the subject."],
+    options: [
+      "Every subject takes a plural verb.",
+      "Every subject takes a singular verb.",
+      "A verb generally agrees with its subject in person and number.",
+      "The verb never depends on the subject.",
+    ],
     correctIndex: 2,
     explanation: "Subject-verb agreement requires the verb to match the grammatical person and number of its subject.",
   ),
@@ -603,14 +640,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The pen and the pencil ___ on the desk.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
-    explanation: "Two separate objects joined by \"and\" form a plural subject.",
+    explanation:
+        "Two separate objects joined by \"and\" form a plural subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-087",
     question: "My mother and father ___ gone to the market.",
     options: ["Have", "Has", "Having", "Is"],
     correctIndex: 0,
-    explanation: "The compound subject refers to two people and agrees with \"have\".",
+    explanation:
+        "The compound subject refers to two people and agrees with \"have\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-088",
@@ -666,14 +705,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Rice and curry ___ my favourite meal.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "\"Rice and curry\" is considered one combined meal in this context.",
+    explanation:
+        "\"Rice and curry\" is considered one combined meal in this context.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-096",
     question: "The cat and the dog ___ playing together.",
     options: ["Is", "Am", "Are", "Was"],
     correctIndex: 2,
-    explanation: "Two different animals joined by \"and\" require a plural verb.",
+    explanation:
+        "Two different animals joined by \"and\" require a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-097",
@@ -699,7 +740,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-100",
     question: "Which sentence correctly uses a compound subject?",
-    options: ["Ramesh and Suresh is brothers.", "Ramesh and Suresh has arrived.", "Ramesh and Suresh are brothers.", "Ramesh and Suresh was present."],
+    options: [
+      "Ramesh and Suresh is brothers.",
+      "Ramesh and Suresh has arrived.",
+      "Ramesh and Suresh are brothers.",
+      "Ramesh and Suresh was present.",
+    ],
     correctIndex: 2,
     explanation: "Two distinct subjects joined by \"and\" generally require a plural verb.",
   ),
@@ -715,7 +761,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The writer and editor, Mr. Verma, ___ received an award.",
     options: ["Has", "Have", "Having", "Are"],
     correctIndex: 0,
-    explanation: "Both titles refer to the same person, so a singular verb is required.",
+    explanation:
+        "Both titles refer to the same person, so a singular verb is required.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-103",
@@ -743,7 +790,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The principal and founder of the institution, Mrs. Sharma, ___ retiring this year.",
     options: ["Are", "Is", "Am", "Were"],
     correctIndex: 1,
-    explanation: "Both descriptions refer to one person and require a singular verb.",
+    explanation:
+        "Both descriptions refer to one person and require a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-107",
@@ -804,7 +852,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-115",
     question: "Which sentence correctly uses a compound subject?",
-    options: ["My uncle and aunt is visiting us.", "My uncle and aunt has visited us.", "My uncle and aunt are visiting us.", "My uncle and aunt was visiting us."],
+    options: [
+      "My uncle and aunt is visiting us.",
+      "My uncle and aunt has visited us.",
+      "My uncle and aunt are visiting us.",
+      "My uncle and aunt was visiting us.",
+    ],
     correctIndex: 2,
     explanation: "Two people joined by \"and\" take a plural verb.",
   ),
@@ -813,7 +866,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Both the library and the laboratory ___ closed on Sundays.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
-    explanation: "\"Both...and\" connects two subjects and requires a plural verb.",
+    explanation:
+        "\"Both...and\" connects two subjects and requires a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-117",
@@ -824,10 +878,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-118",
-    question: "The secretary and treasurer of the club, Mr. Singh, ___ resigned.",
+    question:
+        "The secretary and treasurer of the club, Mr. Singh, ___ resigned.",
     options: ["Has", "Have", "Having", "Are"],
     correctIndex: 0,
-    explanation: "Both positions are held by one person, so \"has\" is correct.",
+    explanation:
+        "Both positions are held by one person, so \"has\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-119",
@@ -859,7 +915,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-123",
-    question: "Both the father and the mother ___ responsible for their children.",
+    question:
+        "Both the father and the mother ___ responsible for their children.",
     options: ["Is", "Am", "Are", "Was"],
     correctIndex: 2,
     explanation: "Subjects joined by \"both...and\" take a plural verb.",
@@ -869,12 +926,18 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The doors and windows ___ painted yesterday.",
     options: ["Was", "Is", "Am", "Were"],
     correctIndex: 3,
-    explanation: "The plural compound subject requires \"were\" in the past tense.",
+    explanation:
+        "The plural compound subject requires \"were\" in the past tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-125",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["Ravi and Amit are classmates.", "The pen and the notebook is missing.", "Both girls have arrived.", "My father and mother are teachers."],
+    options: [
+      "Ravi and Amit are classmates.",
+      "The pen and the notebook is missing.",
+      "Both girls have arrived.",
+      "My father and mother are teachers.",
+    ],
     correctIndex: 1,
     explanation: "Two separate objects joined by \"and\" require \"are\".",
   ),
@@ -902,14 +965,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-129",
     question: "Which compound subject takes a singular verb when referring to one combined meal?",
-    options: ["Bread and butter", "Ram and Mohan", "Books and notebooks", "Teachers and students"],
+    options: [
+      "Bread and butter",
+      "Ram and Mohan",
+      "Books and notebooks",
+      "Teachers and students",
+    ],
     correctIndex: 0,
     explanation: "A compound subject representing a single combined idea can take a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-130",
     question: "Which rule generally applies to subjects joined by \"and\"?",
-    options: ["They always take a singular verb.", "They generally take a plural verb unless they represent one person, thing or idea.", "They never require a verb.", "They always take \"has\"."],
+    options: [
+      "They always take a singular verb.",
+      "They generally take a plural verb unless they represent one person, thing or idea.",
+      "They never require a verb.",
+      "They always take \"has\".",
+    ],
     correctIndex: 1,
     explanation: "Agreement depends on whether the compound subject represents separate entities or a single unit.",
   ),
@@ -918,7 +991,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Either Ram or Shyam ___ responsible for this mistake.",
     options: ["Are", "Am", "Is", "Were"],
     correctIndex: 2,
-    explanation: "Two singular subjects joined by \"either...or\" take a singular verb.",
+    explanation:
+        "Two singular subjects joined by \"either...or\" take a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-132",
@@ -943,7 +1017,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-135",
-    question: "Either the principal or the teachers ___ attending the conference.",
+    question:
+        "Either the principal or the teachers ___ attending the conference.",
     options: ["Is", "Am", "Are", "Was"],
     correctIndex: 2,
     explanation: "The verb agrees with the nearer plural subject \"teachers\".",
@@ -974,7 +1049,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Either the manager or the employees ___ responsible for opening the office.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
-    explanation: "The verb agrees with the nearer plural subject \"employees\".",
+    explanation:
+        "The verb agrees with the nearer plural subject \"employees\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-140",
@@ -1034,7 +1110,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-148",
-    question: "Neither the principal nor the teachers ___ agreed to the proposal.",
+    question:
+        "Neither the principal nor the teachers ___ agreed to the proposal.",
     options: ["Has", "Having", "Have", "Is"],
     correctIndex: 2,
     explanation: "The nearer plural subject \"teachers\" agrees with \"have\".",
@@ -1042,7 +1119,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-149",
     question: "Choose the correct sentence.",
-    options: ["Either Ravi or Amit is coming.", "Either Ravi or Amit are coming.", "Either Ravi or Amit have coming.", "Either Ravi or Amit am coming."],
+    options: [
+      "Either Ravi or Amit is coming.",
+      "Either Ravi or Amit are coming.",
+      "Either Ravi or Amit have coming.",
+      "Either Ravi or Amit am coming.",
+    ],
     correctIndex: 0,
     explanation: "Two singular alternatives require a singular verb.",
   ),
@@ -1055,7 +1137,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-151",
-    question: "Either the captain or the players ___ responsible for the decision.",
+    question:
+        "Either the captain or the players ___ responsible for the decision.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
     explanation: "The nearer subject \"players\" requires a plural verb.",
@@ -1119,7 +1202,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-160",
     question: "Which sentence is grammatically correct?",
-    options: ["Neither Ram nor Shyam are absent.", "Neither Ram nor Shyam have absent.", "Neither Ram nor Shyam is absent.", "Neither Ram nor Shyam am absent."],
+    options: [
+      "Neither Ram nor Shyam are absent.",
+      "Neither Ram nor Shyam have absent.",
+      "Neither Ram nor Shyam is absent.",
+      "Neither Ram nor Shyam am absent.",
+    ],
     correctIndex: 2,
     explanation: "Two singular subjects joined by \"neither...nor\" take a singular verb.",
   ),
@@ -1174,7 +1262,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-168",
-    question: "Neither the passengers nor the driver ___ injured in the accident.",
+    question:
+        "Neither the passengers nor the driver ___ injured in the accident.",
     options: ["Were", "Are", "Was", "Am"],
     correctIndex: 2,
     explanation: "The nearer subject \"driver\" is singular.",
@@ -1224,7 +1313,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-175",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["Either Ravi or Mohan is present.", "Neither the teacher nor the students are ready.", "Either the girls or the boy is coming.", "Neither the boys nor their father are present."],
+    options: [
+      "Either Ravi or Mohan is present.",
+      "Neither the teacher nor the students are ready.",
+      "Either the girls or the boy is coming.",
+      "Neither the boys nor their father are present.",
+    ],
     correctIndex: 3,
     explanation: "The nearer singular subject \"father\" requires \"is\".",
   ),
@@ -1251,15 +1345,22 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-179",
-    question: "Neither my brother nor my sisters ___ this television programme.",
+    question:
+        "Neither my brother nor my sisters ___ this television programme.",
     options: ["Likes", "Liking", "Has liked", "Like"],
     correctIndex: 3,
-    explanation: "The nearer plural subject \"sisters\" takes the base verb \"like\".",
+    explanation:
+        "The nearer plural subject \"sisters\" takes the base verb \"like\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-180",
     question: "Which rule applies when subjects are joined by \"either...or\" or \"neither...nor\"?",
-    options: ["The verb always agrees with the first subject.", "The verb is always singular.", "The verb generally agrees with the subject nearer to it.", "The verb is always plural."],
+    options: [
+      "The verb always agrees with the first subject.",
+      "The verb is always singular.",
+      "The verb generally agrees with the subject nearer to it.",
+      "The verb is always plural.",
+    ],
     correctIndex: 2,
     explanation: "The proximity rule is generally applied to subjects joined by these correlative conjunctions.",
   ),
@@ -1317,7 +1418,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Everybody ___ the importance of discipline.",
     options: ["Know", "Knowing", "Knows", "Have known"],
     correctIndex: 2,
-    explanation: "\"Everybody\" takes a third-person singular present-tense verb.",
+    explanation:
+        "\"Everybody\" takes a third-person singular present-tense verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-189",
@@ -1380,12 +1482,18 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Each of the questions ___ equally important.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "The verb agrees with \"each\", not the plural noun \"questions\".",
+    explanation:
+        "The verb agrees with \"each\", not the plural noun \"questions\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-198",
     question: "Which sentence correctly uses \"everyone\"?",
-    options: ["Everyone are happy.", "Everyone is happy.", "Everyone am happy.", "Everyone have happy."],
+    options: [
+      "Everyone are happy.",
+      "Everyone is happy.",
+      "Everyone am happy.",
+      "Everyone have happy.",
+    ],
     correctIndex: 1,
     explanation: "\"Everyone\" requires a singular verb.",
   ),
@@ -1401,7 +1509,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Everybody in the village ___ this story.",
     options: ["Know", "Knowing", "Knows", "Have known"],
     correctIndex: 2,
-    explanation: "\"Everybody\" takes the third-person singular verb \"knows\".",
+    explanation:
+        "\"Everybody\" takes the third-person singular verb \"knows\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-201",
@@ -1518,14 +1627,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-217",
     question: "Choose the correct sentence.",
-    options: ["Each of the boys is intelligent.", "Each of the boys are intelligent.", "Each of the boys am intelligent.", "Each of the boys have intelligent."],
+    options: [
+      "Each of the boys is intelligent.",
+      "Each of the boys are intelligent.",
+      "Each of the boys am intelligent.",
+      "Each of the boys have intelligent.",
+    ],
     correctIndex: 0,
     explanation: "The singular subject \"each\" takes \"is\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-218",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["Everyone is ready.", "Each student has a book.", "Everybody knows the answer.", "Every child are happy."],
+    options: [
+      "Everyone is ready.",
+      "Each student has a book.",
+      "Everybody knows the answer.",
+      "Every child are happy.",
+    ],
     correctIndex: 3,
     explanation: "\"Every child\" requires the singular verb \"is\".",
   ),
@@ -1534,7 +1653,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Every one of these machines ___ properly.",
     options: ["Work", "Works", "Working", "Have worked"],
     correctIndex: 1,
-    explanation: "\"Every one\" is singular despite the plural noun \"machines\".",
+    explanation:
+        "\"Every one\" is singular despite the plural noun \"machines\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-220",
@@ -1595,13 +1715,19 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-228",
     question: "Which sentence correctly uses \"each\" after a plural subject?",
-    options: ["The players each has a uniform.", "The players each is ready.", "The players each have a uniform.", "The players each was ready."],
+    options: [
+      "The players each has a uniform.",
+      "The players each is ready.",
+      "The players each have a uniform.",
+      "The players each was ready.",
+    ],
     correctIndex: 2,
     explanation: "The verb agrees with the plural subject \"players\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-229",
-    question: "Every boy and every girl ___ expected to follow the instructions.",
+    question:
+        "Every boy and every girl ___ expected to follow the instructions.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
     explanation: "Repeated \"every\" before singular nouns generally requires a singular verb.",
@@ -1609,7 +1735,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-230",
     question: "Which statement about \"each\", \"every\", \"everyone\" and \"everybody\" is correct?",
-    options: ["They always require plural verbs.", "They are used only with past-tense verbs.", "They never affect subject-verb agreement.", "When they function as singular subjects or determine singular subjects, they require singular verbs."],
+    options: [
+      "They always require plural verbs.",
+      "They are used only with past-tense verbs.",
+      "They never affect subject-verb agreement.",
+      "When they function as singular subjects or determine singular subjects, they require singular verbs.",
+    ],
     correctIndex: 3,
     explanation: "These expressions generally refer to individuals and require singular agreement.",
   ),
@@ -1618,7 +1749,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The committee ___ submitted its final report.",
     options: ["Have", "Has", "Having", "Are"],
     correctIndex: 1,
-    explanation: "The committee is acting as a single unit and takes a singular verb.",
+    explanation:
+        "The committee is acting as a single unit and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-232",
@@ -1660,7 +1792,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The cattle ___ grazing in the field.",
     options: ["Is", "Are", "Am", "Was"],
     correctIndex: 1,
-    explanation: "\"Cattle\" is a plural collective noun and takes a plural verb.",
+    explanation:
+        "\"Cattle\" is a plural collective noun and takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-238",
@@ -1849,7 +1982,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The teams ___ preparing for the tournament.",
     options: ["Is", "Am", "Was", "Are"],
     correctIndex: 3,
-    explanation: "\"Teams\" is the plural form of the collective noun \"team\".",
+    explanation:
+        "\"Teams\" is the plural form of the collective noun \"team\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-265",
@@ -1895,15 +2029,26 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-271",
-    question: "Which sentence correctly uses a collective noun as a single unit?",
-    options: ["The team has achieved its goal.", "The team have achieved its goal.", "The team are achieved its goal.", "The team having achieved its goal."],
+    question:
+        "Which sentence correctly uses a collective noun as a single unit?",
+    options: [
+      "The team has achieved its goal.",
+      "The team have achieved its goal.",
+      "The team are achieved its goal.",
+      "The team having achieved its goal.",
+    ],
     correctIndex: 0,
     explanation: "The team is acting collectively and takes \"has\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-272",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["The police are investigating.", "The cattle are grazing.", "The committee has issued its report.", "The police is investigating."],
+    options: [
+      "The police are investigating.",
+      "The cattle are grazing.",
+      "The committee has issued its report.",
+      "The police is investigating.",
+    ],
     correctIndex: 3,
     explanation: "\"Police\" normally requires a plural verb.",
   ),
@@ -1930,7 +2075,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-276",
-    question: "Which of the following collective nouns normally takes a plural verb?",
+    question:
+        "Which of the following collective nouns normally takes a plural verb?",
     options: ["Committee", "Orchestra", "Jury", "Cattle"],
     correctIndex: 3,
     explanation: "\"Cattle\" is grammatically plural.",
@@ -1952,14 +2098,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-279",
     question: "Which sentence uses a plural collective noun correctly?",
-    options: ["The police have received the complaint.", "The police has received the complaint.", "The police is receiving the complaint.", "The police was receiving the complaint."],
+    options: [
+      "The police have received the complaint.",
+      "The police has received the complaint.",
+      "The police is receiving the complaint.",
+      "The police was receiving the complaint.",
+    ],
     correctIndex: 0,
     explanation: "\"Police\" takes the plural auxiliary \"have\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-280",
     question: "Which statement about collective nouns is correct?",
-    options: ["Collective nouns always take plural verbs.", "Collective nouns never take singular verbs.", "All collective nouns follow exactly the same agreement rule.", "Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members."],
+    options: [
+      "Collective nouns always take plural verbs.",
+      "Collective nouns never take singular verbs.",
+      "All collective nouns follow exactly the same agreement rule.",
+      "Many collective nouns take singular verbs when acting as one unit and may take plural verbs when referring to individual members.",
+    ],
     correctIndex: 3,
     explanation: "Collective noun agreement depends on meaning and language variety, particularly in British English.",
   ),
@@ -2003,14 +2159,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Anybody who ___ interested may join the club.",
     options: ["Are", "Am", "Have", "Is"],
     correctIndex: 3,
-    explanation: "\"Who\" refers to the singular indefinite pronoun \"anybody\".",
+    explanation:
+        "\"Who\" refers to the singular indefinite pronoun \"anybody\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-287",
     question: "Many of the workers ___ completed their assignments.",
     options: ["Has", "Have", "Having", "Is"],
     correctIndex: 1,
-    explanation: "\"Many\" refers to multiple individuals and takes a plural verb.",
+    explanation:
+        "\"Many\" refers to multiple individuals and takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-288",
@@ -2045,7 +2203,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "All of the books ___ arranged neatly.",
     options: ["Is", "Am", "Are", "Was"],
     correctIndex: 2,
-    explanation: "\"All\" refers to the plural noun \"books\" and takes a plural verb.",
+    explanation:
+        "\"All\" refers to the plural noun \"books\" and takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-293",
@@ -2073,7 +2232,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Anyone who ___ the answer should raise a hand.",
     options: ["Know", "Knowing", "Knows", "Have known"],
     correctIndex: 2,
-    explanation: "\"Anyone\" is singular, so the relative clause requires \"knows\".",
+    explanation:
+        "\"Anyone\" is singular, so the relative clause requires \"knows\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-297",
@@ -2099,7 +2259,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-300",
     question: "Which sentence correctly uses an indefinite pronoun?",
-    options: ["Someone have called you.", "Nobody know the answer.", "Several of the students are absent.", "Everything are ready."],
+    options: [
+      "Someone have called you.",
+      "Nobody know the answer.",
+      "Several of the students are absent.",
+      "Everything are ready.",
+    ],
     correctIndex: 2,
     explanation: "The indefinite pronoun \"several\" takes a plural verb.",
   ),
@@ -2115,7 +2280,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Several of these machines ___ repairing.",
     options: ["Need", "Needs", "Needing", "Has needed"],
     correctIndex: 0,
-    explanation: "\"Several\" refers to more than one thing and takes a plural verb.",
+    explanation:
+        "\"Several\" refers to more than one thing and takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-303",
@@ -2171,7 +2337,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Most of the houses ___ damaged during the storm yesterday.",
     options: ["Was", "Is", "Were", "Am"],
     correctIndex: 2,
-    explanation: "\"Most\" refers to the plural noun \"houses\" and takes \"were\".",
+    explanation:
+        "\"Most\" refers to the plural noun \"houses\" and takes \"were\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-311",
@@ -2206,12 +2373,18 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Much of the work ___ already been completed.",
     options: ["Have", "Has", "Having", "Are"],
     correctIndex: 1,
-    explanation: "\"Much\" refers to an uncountable quantity and takes a singular verb.",
+    explanation:
+        "\"Much\" refers to an uncountable quantity and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-316",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["Somebody is calling you.", "Both are correct.", "Several have arrived.", "Nobody are interested."],
+    options: [
+      "Somebody is calling you.",
+      "Both are correct.",
+      "Several have arrived.",
+      "Nobody are interested.",
+    ],
     correctIndex: 3,
     explanation: "\"Nobody\" requires the singular verb \"is\".",
   ),
@@ -2241,14 +2414,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Anybody who ___ a valid ticket may enter.",
     options: ["Have", "Having", "Are having", "Has"],
     correctIndex: 3,
-    explanation: "\"Anybody\" is singular, so the relative clause requires \"has\".",
+    explanation:
+        "\"Anybody\" is singular, so the relative clause requires \"has\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-321",
     question: "Some of the information ___ incorrect.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "\"Information\" is uncountable and requires singular agreement.",
+    explanation:
+        "\"Information\" is uncountable and requires singular agreement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-322",
@@ -2274,16 +2449,23 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-325",
     question: "Which sentence correctly uses \"few\"?",
-    options: ["Few of the students understand the lesson.", "Few of the students understands the lesson.", "Few of the students is understanding the lesson.", "Few of the students has understood the lesson."],
+    options: [
+      "Few of the students understand the lesson.",
+      "Few of the students understands the lesson.",
+      "Few of the students is understanding the lesson.",
+      "Few of the students has understood the lesson.",
+    ],
     correctIndex: 0,
-    explanation: "\"Few\" refers to multiple individuals and takes a plural verb.",
+    explanation:
+        "\"Few\" refers to multiple individuals and takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-326",
     question: "Either of these two roads ___ to the railway station.",
     options: ["Lead", "Leading", "Leads", "Have led"],
     correctIndex: 2,
-    explanation: "In formal grammar, \"either of\" generally takes a singular verb.",
+    explanation:
+        "In formal grammar, \"either of\" generally takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-327",
@@ -2302,14 +2484,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-329",
     question: "Which sentence correctly uses \"all\" with an uncountable noun?",
-    options: ["All of the milk is fresh.", "All of the milk are fresh.", "All of the milk were fresh.", "All of the milk have fresh."],
+    options: [
+      "All of the milk is fresh.",
+      "All of the milk are fresh.",
+      "All of the milk were fresh.",
+      "All of the milk have fresh.",
+    ],
     correctIndex: 0,
     explanation: "\"All\" takes singular agreement when referring to an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-330",
     question: "Which statement about indefinite pronouns is correct?",
-    options: ["All indefinite pronouns take singular verbs.", "All indefinite pronouns take plural verbs.", "Some take singular verbs, some take plural verbs, and others depend on context.", "Indefinite pronouns never function as subjects."],
+    options: [
+      "All indefinite pronouns take singular verbs.",
+      "All indefinite pronouns take plural verbs.",
+      "Some take singular verbs, some take plural verbs, and others depend on context.",
+      "Indefinite pronouns never function as subjects.",
+    ],
     correctIndex: 2,
     explanation: "Agreement varies according to the indefinite pronoun and its reference.",
   ),
@@ -2339,7 +2531,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Milk ___ calcium.",
     options: ["Contain", "Containing", "Contains", "Have contained"],
     correctIndex: 2,
-    explanation: "The uncountable noun \"milk\" requires a singular present-tense verb.",
+    explanation:
+        "The uncountable noun \"milk\" requires a singular present-tense verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-335",
@@ -2381,7 +2574,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The bread ___ become stale.",
     options: ["Have", "Having", "Are", "Has"],
     correctIndex: 3,
-    explanation: "\"Bread\" takes a singular verb when referring to food generally.",
+    explanation:
+        "\"Bread\" takes a singular verb when referring to food generally.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-341",
@@ -2402,7 +2596,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Honesty ___ an important virtue.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "The abstract uncountable noun \"honesty\" takes a singular verb.",
+    explanation:
+        "The abstract uncountable noun \"honesty\" takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-344",
@@ -2451,7 +2646,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The news ___ surprising.",
     options: ["Are", "Am", "Is", "Have"],
     correctIndex: 2,
-    explanation: "Although \"news\" ends in \"s\", it is grammatically singular.",
+    explanation:
+        "Although \"news\" ends in \"s\", it is grammatically singular.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-351",
@@ -2465,7 +2661,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The electricity supply ___ been restored.",
     options: ["Have", "Having", "Are", "Has"],
     correctIndex: 3,
-    explanation: "The singular subject \"electricity supply\" requires \"has\".",
+    explanation:
+        "The singular subject \"electricity supply\" requires \"has\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-353",
@@ -2526,7 +2723,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-361",
     question: "Which sentence correctly uses an uncountable noun?",
-    options: ["The furniture are new.", "The furniture is new.", "The furniture have new.", "The furniture were new today."],
+    options: [
+      "The furniture are new.",
+      "The furniture is new.",
+      "The furniture have new.",
+      "The furniture were new today.",
+    ],
     correctIndex: 1,
     explanation: "\"Furniture\" requires a singular verb.",
   ),
@@ -2575,7 +2777,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-368",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["The equipment is ready.", "The luggage has arrived.", "The advice is useful.", "The machinery are working."],
+    options: [
+      "The equipment is ready.",
+      "The luggage has arrived.",
+      "The advice is useful.",
+      "The machinery are working.",
+    ],
     correctIndex: 3,
     explanation: "\"Machinery\" requires the singular verb \"is\".",
   ),
@@ -2589,9 +2796,15 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-370",
     question: "Which statement about uncountable nouns is correct?",
-    options: ["They always take plural verbs.", "They never function as subjects.", "They generally take singular verbs when used as subjects.", "They always require the auxiliary \"are\"."],
+    options: [
+      "They always take plural verbs.",
+      "They never function as subjects.",
+      "They generally take singular verbs when used as subjects.",
+      "They always require the auxiliary \"are\".",
+    ],
     correctIndex: 2,
-    explanation: "Uncountable nouns are generally treated as grammatically singular.",
+    explanation:
+        "Uncountable nouns are generally treated as grammatically singular.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-371",
@@ -2605,28 +2818,32 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Ten kilometres ___ a long distance to walk.",
     options: ["Are", "Am", "Have", "Is"],
     correctIndex: 3,
-    explanation: "A measurement of distance treated as one unit takes a singular verb.",
+    explanation:
+        "A measurement of distance treated as one unit takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-373",
     question: "A number of students ___ absent today.",
     options: ["Is", "Are", "Am", "Was"],
     correctIndex: 1,
-    explanation: "\"A number of\" followed by a plural noun takes a plural verb.",
+    explanation:
+        "\"A number of\" followed by a plural noun takes a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-374",
     question: "The number of students in this school ___ increased.",
     options: ["Have", "Having", "Has", "Are"],
     correctIndex: 2,
-    explanation: "\"The number of\" refers to a single total and takes a singular verb.",
+    explanation:
+        "\"The number of\" refers to a single total and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-375",
     question: "Physics ___ an important branch of science.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "The name of the academic subject \"Physics\" takes a singular verb.",
+    explanation:
+        "The name of the academic subject \"Physics\" takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-376",
@@ -2651,7 +2868,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-379",
-    question: "The teacher, along with his students, ___ attending the function.",
+    question:
+        "The teacher, along with his students, ___ attending the function.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
     explanation: "The phrase \"along with his students\" does not change the number of the subject \"teacher\".",
@@ -2675,14 +2893,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Many a student ___ made this mistake.",
     options: ["Have", "Having", "Has", "Are"],
     correctIndex: 2,
-    explanation: "\"Many a\" is followed by a singular noun and a singular verb.",
+    explanation:
+        "\"Many a\" is followed by a singular noun and a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-383",
     question: "Two hours ___ sufficient to complete this examination.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "A period of time considered one duration takes a singular verb.",
+    explanation:
+        "A period of time considered one duration takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-384",
@@ -2700,7 +2920,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-386",
-    question: "The principal, as well as the teachers, ___ invited to the ceremony.",
+    question:
+        "The principal, as well as the teachers, ___ invited to the ceremony.",
     options: ["Are", "Am", "Is", "Have"],
     correctIndex: 2,
     explanation: "The verb agrees with the main subject \"principal\", not the noun following \"as well as\".",
@@ -2766,7 +2987,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Half of the cake ___ been eaten.",
     options: ["Has", "Have", "Having", "Are"],
     correctIndex: 0,
-    explanation: "\"Half\" refers to a singular cake and takes a singular verb.",
+    explanation:
+        "\"Half\" refers to a singular cake and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-396",
@@ -2875,7 +3097,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-411",
-    question: "The proceeds from the exhibition ___ donated to charity yesterday.",
+    question:
+        "The proceeds from the exhibition ___ donated to charity yesterday.",
     options: ["Was", "Is", "Am", "Were"],
     correctIndex: 3,
     explanation: "\"Proceeds\" is a plural noun and takes a plural verb.",
@@ -2892,14 +3115,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The statistics in this report ___ inaccurate.",
     options: ["Are", "Is", "Am", "Was"],
     correctIndex: 0,
-    explanation: "Statistics takes a plural verb when referring to numerical data.",
+    explanation:
+        "Statistics takes a plural verb when referring to numerical data.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-414",
     question: "The means of transport available in this village ___ limited.",
     options: ["Is", "Are", "Am", "Has"],
     correctIndex: 1,
-    explanation: "\"Means\" refers to multiple methods of transport in this context.",
+    explanation:
+        "\"Means\" refers to multiple methods of transport in this context.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-415",
@@ -2913,7 +3138,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "She is one of the students who ___ won scholarships.",
     options: ["Has", "Having", "Have", "Is"],
     correctIndex: 2,
-    explanation: "The relative pronoun \"who\" refers to the plural noun \"students\".",
+    explanation:
+        "The relative pronoun \"who\" refers to the plural noun \"students\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-417",
@@ -2941,7 +3167,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The introduction to these chapters ___ very informative.",
     options: ["Are", "Am", "Is", "Have"],
     correctIndex: 2,
-    explanation: "The verb agrees with the singular head noun \"introduction\".",
+    explanation:
+        "The verb agrees with the singular head noun \"introduction\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-421",
@@ -2960,7 +3187,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-423",
     question: "Identify the incorrect part: Each of the students / in our class / has received / their certificates.",
-    options: ["Each of the students", "In our class", "Has received", "No subject-verb agreement error"],
+    options: [
+      "Each of the students",
+      "In our class",
+      "Has received",
+      "No subject-verb agreement error",
+    ],
     correctIndex: 3,
     explanation: "The singular subject \"each\" correctly takes \"has\".",
   ),
@@ -2974,7 +3206,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-425",
     question: "Identify the incorrect part: Neither the teacher nor the students / was present / at the meeting / yesterday.",
-    options: ["Was present", "Neither the teacher nor the students", "At the meeting", "Yesterday"],
+    options: [
+      "Was present",
+      "Neither the teacher nor the students",
+      "At the meeting",
+      "Yesterday",
+    ],
     correctIndex: 0,
     explanation: "The nearer subject \"students\" is plural and requires \"were present\".",
   ),
@@ -2983,14 +3220,21 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Identify the incorrect part: The furniture / in this room / are / very expensive.",
     options: ["The furniture", "In this room", "Very expensive", "Are"],
     correctIndex: 3,
-    explanation: "\"Furniture\" is uncountable and takes the singular verb \"is\".",
+    explanation:
+        "\"Furniture\" is uncountable and takes the singular verb \"is\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-427",
     question: "Identify the incorrect part: Ramesh and Suresh / has completed / their homework / on time.",
-    options: ["Ramesh and Suresh", "Has completed", "Their homework", "On time"],
+    options: [
+      "Ramesh and Suresh",
+      "Has completed",
+      "Their homework",
+      "On time",
+    ],
     correctIndex: 1,
-    explanation: "Two distinct subjects joined by \"and\" require \"have completed\".",
+    explanation:
+        "Two distinct subjects joined by \"and\" require \"have completed\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-428",
@@ -3004,19 +3248,30 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Identify the incorrect part: The police / is investigating / the matter / carefully.",
     options: ["Is investigating", "The police", "The matter", "Carefully"],
     correctIndex: 0,
-    explanation: "\"Police\" takes a plural verb, so \"are investigating\" is correct.",
+    explanation:
+        "\"Police\" takes a plural verb, so \"are investigating\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-430",
     question: "Identify the incorrect part: A number of students / from this school / has participated / in the competition.",
-    options: ["A number of students", "From this school", "In the competition", "Has participated"],
+    options: [
+      "A number of students",
+      "From this school",
+      "In the competition",
+      "Has participated",
+    ],
     correctIndex: 3,
     explanation: "\"A number of\" followed by a plural noun requires \"have participated\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-431",
     question: "Identify the incorrect part: The number of applicants / have increased / considerably / this year.",
-    options: ["The number of applicants", "Have increased", "Considerably", "This year"],
+    options: [
+      "The number of applicants",
+      "Have increased",
+      "Considerably",
+      "This year",
+    ],
     correctIndex: 1,
     explanation: "\"The number of\" refers to a single total and requires \"has increased\".",
   ),
@@ -3025,7 +3280,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Identify the incorrect part: Mathematics / is / my favourite subject / at school.",
     options: ["Mathematics", "Is", "My favourite subject", "No error"],
     correctIndex: 3,
-    explanation: "Mathematics is an academic subject and correctly takes \"is\".",
+    explanation:
+        "Mathematics is an academic subject and correctly takes \"is\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-433",
@@ -3065,23 +3321,31 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-438",
     question: "Identify the incorrect part: The teacher, along with his students, / are going / to the museum / tomorrow.",
-    options: ["The teacher, along with his students", "To the museum", "Are going", "Tomorrow"],
+    options: [
+      "The teacher, along with his students",
+      "To the museum",
+      "Are going",
+      "Tomorrow",
+    ],
     correctIndex: 2,
-    explanation: "The main subject \"teacher\" is singular and requires \"is going\".",
+    explanation:
+        "The main subject \"teacher\" is singular and requires \"is going\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-439",
     question: "Identify the incorrect part: There / is / many books / in the library.",
     options: ["There", "Is", "Many books", "In the library"],
     correctIndex: 1,
-    explanation: "The following subject \"many books\" is plural and requires \"are\".",
+    explanation:
+        "The following subject \"many books\" is plural and requires \"are\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-440",
     question: "Identify the incorrect part: The cattle / is grazing / in the field / near the river.",
     options: ["The cattle", "In the field", "Near the river", "Is grazing"],
     correctIndex: 3,
-    explanation: "\"Cattle\" takes a plural verb, so \"are grazing\" is correct.",
+    explanation:
+        "\"Cattle\" takes a plural verb, so \"are grazing\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-441",
@@ -3100,21 +3364,36 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-443",
     question: "Identify the incorrect part: Both Ravi and Amit / is preparing / for their examination / sincerely.",
-    options: ["Both Ravi and Amit", "Is preparing", "For their examination", "Sincerely"],
+    options: [
+      "Both Ravi and Amit",
+      "Is preparing",
+      "For their examination",
+      "Sincerely",
+    ],
     correctIndex: 1,
     explanation: "Subjects joined by \"both...and\" require a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-444",
     question: "Identify the incorrect part: Either the manager or the workers / has signed / the documents / already.",
-    options: ["Either the manager or the workers", "The documents", "Already", "Has signed"],
+    options: [
+      "Either the manager or the workers",
+      "The documents",
+      "Already",
+      "Has signed",
+    ],
     correctIndex: 3,
     explanation: "The nearer subject \"workers\" requires \"have signed\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-445",
     question: "Identify the incorrect part: The quality of these products / are / better than before / this year.",
-    options: ["Are", "The quality of these products", "Better than before", "This year"],
+    options: [
+      "Are",
+      "The quality of these products",
+      "Better than before",
+      "This year",
+    ],
     correctIndex: 0,
     explanation: "The singular head noun \"quality\" requires \"is\".",
   ),
@@ -3128,14 +3407,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-447",
     question: "Identify the incorrect part: Much of the work / have been completed / by the employees / already.",
-    options: ["Much of the work", "Have been completed", "By the employees", "Already"],
+    options: [
+      "Much of the work",
+      "Have been completed",
+      "By the employees",
+      "Already",
+    ],
     correctIndex: 1,
     explanation: "\"Work\" is uncountable and requires \"has been completed\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-448",
     question: "Identify the incorrect part: Several of the candidates / has qualified / for the interview / this year.",
-    options: ["Several of the candidates", "For the interview", "This year", "Has qualified"],
+    options: [
+      "Several of the candidates",
+      "For the interview",
+      "This year",
+      "Has qualified",
+    ],
     correctIndex: 3,
     explanation: "\"Several\" is plural and requires \"have qualified\".",
   ),
@@ -3170,7 +3459,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-453",
     question: "Identify the incorrect part: More than one student / have received / an award / this year.",
-    options: ["Have received", "More than one student", "An award", "This year"],
+    options: [
+      "Have received",
+      "More than one student",
+      "An award",
+      "This year",
+    ],
     correctIndex: 0,
     explanation: "\"More than one\" followed by a singular noun generally takes \"has received\".",
   ),
@@ -3184,21 +3478,36 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-455",
     question: "Identify the incorrect part: The luggage / have arrived / at the railway station / safely.",
-    options: ["The luggage", "Have arrived", "At the railway station", "Safely"],
+    options: [
+      "The luggage",
+      "Have arrived",
+      "At the railway station",
+      "Safely",
+    ],
     correctIndex: 1,
     explanation: "\"Luggage\" is uncountable and requires \"has arrived\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-456",
     question: "Identify the incorrect part: Neither of the two boys / are ready / for the examination / today.",
-    options: ["Neither of the two boys", "For the examination", "Today", "Are ready"],
+    options: [
+      "Neither of the two boys",
+      "For the examination",
+      "Today",
+      "Are ready",
+    ],
     correctIndex: 3,
     explanation: "In traditional formal school grammar, \"neither of\" takes the singular verb \"is\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-457",
     question: "Identify the incorrect part: The prices of vegetables / has increased / during the winter / season.",
-    options: ["Has increased", "The prices of vegetables", "During the winter", "Season"],
+    options: [
+      "Has increased",
+      "The prices of vegetables",
+      "During the winter",
+      "Season",
+    ],
     correctIndex: 0,
     explanation: "The plural head noun \"prices\" requires \"have increased\".",
   ),
@@ -3212,7 +3521,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-459",
     question: "Identify the incorrect part: The students / each has / a separate desk / in the classroom.",
-    options: ["The students", "Each has", "A separate desk", "In the classroom"],
+    options: [
+      "The students",
+      "Each has",
+      "A separate desk",
+      "In the classroom",
+    ],
     correctIndex: 1,
     explanation: "The verb agrees with the plural subject \"students\", so \"each have\" is correct.",
   ),
@@ -3225,7 +3539,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-461",
-    question: "The list of selected candidates ___ displayed on the notice board.",
+    question:
+        "The list of selected candidates ___ displayed on the notice board.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
     explanation: "The singular head noun \"list\" determines the verb.",
@@ -3239,7 +3554,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-463",
-    question: "Every student and every teacher ___ required to attend the assembly.",
+    question:
+        "Every student and every teacher ___ required to attend the assembly.",
     options: ["Are", "Is", "Am", "Have"],
     correctIndex: 1,
     explanation: "Repeated \"every\" treats the subjects individually and requires a singular verb.",
@@ -3261,13 +3577,20 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-466",
     question: "Which sentence has correct subject-verb agreement?",
-    options: ["The equipment are expensive.", "The news are surprising.", "The furniture is comfortable.", "The luggage have arrived."],
+    options: [
+      "The equipment are expensive.",
+      "The news are surprising.",
+      "The furniture is comfortable.",
+      "The luggage have arrived.",
+    ],
     correctIndex: 2,
-    explanation: "\"Furniture\" is an uncountable noun and takes a singular verb.",
+    explanation:
+        "\"Furniture\" is an uncountable noun and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-467",
-    question: "The poet and the musician ___ invited to the festival yesterday.",
+    question:
+        "The poet and the musician ___ invited to the festival yesterday.",
     options: ["Was", "Were", "Is", "Am"],
     correctIndex: 1,
     explanation: "Two distinct people joined by \"and\" require a plural verb.",
@@ -3282,7 +3605,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-469",
     question: "Choose the correct sentence.",
-    options: ["Neither the teacher nor the boys are absent.", "Neither the teacher nor the boys is absent.", "Neither the teacher nor the boys am absent.", "Neither the teacher nor the boys has absent."],
+    options: [
+      "Neither the teacher nor the boys are absent.",
+      "Neither the teacher nor the boys is absent.",
+      "Neither the teacher nor the boys am absent.",
+      "Neither the teacher nor the boys has absent.",
+    ],
     correctIndex: 0,
     explanation: "The verb agrees with the nearer plural subject \"boys\".",
   ),
@@ -3323,7 +3651,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-475",
-    question: "Neither the bus driver nor the passengers ___ injured yesterday.",
+    question:
+        "Neither the bus driver nor the passengers ___ injured yesterday.",
     options: ["Was", "Were", "Is", "Am"],
     correctIndex: 1,
     explanation: "The nearer subject \"passengers\" is plural.",
@@ -3331,7 +3660,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-476",
     question: "Which sentence contains incorrect subject-verb agreement?",
-    options: ["The police are on duty.", "Mathematics is difficult.", "Each student has a notebook.", "The children is playing outside."],
+    options: [
+      "The police are on duty.",
+      "Mathematics is difficult.",
+      "Each student has a notebook.",
+      "The children is playing outside.",
+    ],
     correctIndex: 3,
     explanation: "The plural subject \"children\" requires \"are playing\".",
   ),
@@ -3351,7 +3685,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-479",
-    question: "The manager, together with his assistants, ___ inspecting the office.",
+    question:
+        "The manager, together with his assistants, ___ inspecting the office.",
     options: ["Are", "Is", "Am", "Have"],
     correctIndex: 1,
     explanation: "The main subject \"manager\" is singular.",
@@ -3368,7 +3703,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Swimming in the morning ___ good for health.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "A gerund phrase functioning as one subject takes a singular verb.",
+    explanation:
+        "A gerund phrase functioning as one subject takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-482",
@@ -3379,7 +3715,8 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-483",
-    question: "The members of the family ___ planning their holidays separately.",
+    question:
+        "The members of the family ___ planning their holidays separately.",
     options: ["Is", "Are", "Am", "Was"],
     correctIndex: 1,
     explanation: "The plural subject \"members\" requires \"are\".",
@@ -3394,16 +3731,23 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-485",
     question: "Which sentence correctly uses \"a number of\"?",
-    options: ["A number of students are absent.", "A number of students is absent.", "A number of students has absent.", "A number of students am absent."],
+    options: [
+      "A number of students are absent.",
+      "A number of students is absent.",
+      "A number of students has absent.",
+      "A number of students am absent.",
+    ],
     correctIndex: 0,
-    explanation: "\"A number of\" followed by a plural noun requires a plural verb.",
+    explanation:
+        "\"A number of\" followed by a plural noun requires a plural verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-486",
     question: "The number of vehicles on this road ___ increasing.",
     options: ["Are", "Am", "Is", "Have"],
     correctIndex: 2,
-    explanation: "\"The number of\" refers to one total and takes a singular verb.",
+    explanation:
+        "\"The number of\" refers to one total and takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-487",
@@ -3436,7 +3780,12 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-491",
     question: "Choose the correct sentence.",
-    options: ["She do not understand the lesson.", "She does not understand the lesson.", "She does not understands the lesson.", "She do not understands the lesson."],
+    options: [
+      "She do not understand the lesson.",
+      "She does not understand the lesson.",
+      "She does not understands the lesson.",
+      "She do not understands the lesson.",
+    ],
     correctIndex: 1,
     explanation: "A third-person singular subject takes \"does\", followed by the base verb.",
   ),
@@ -3452,14 +3801,16 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "The equipment in these laboratories ___ regularly inspected.",
     options: ["Is", "Are", "Am", "Have"],
     correctIndex: 0,
-    explanation: "\"Equipment\" is uncountable and requires singular agreement.",
+    explanation:
+        "\"Equipment\" is uncountable and requires singular agreement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-494",
     question: "Many a traveller ___ visited this historical monument.",
     options: ["Have", "Having", "Has", "Are"],
     correctIndex: 2,
-    explanation: "\"Many a\" followed by a singular noun requires a singular verb.",
+    explanation:
+        "\"Many a\" followed by a singular noun requires a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-495",
@@ -3473,14 +3824,21 @@ const List<EnglishGrammarMcq> chapter05Questions = [
     question: "Twenty minutes ___ enough to reach the railway station.",
     options: ["Are", "Am", "Have", "Is"],
     correctIndex: 3,
-    explanation: "A period of time treated as one duration takes a singular verb.",
+    explanation:
+        "A period of time treated as one duration takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-497",
     question: "Which sentence correctly applies subject-verb agreement?",
-    options: ["The principal, along with the teachers, is present.", "The principal, along with the teachers, are present.", "The principal, along with the teachers, am present.", "The principal, along with the teachers, have present."],
+    options: [
+      "The principal, along with the teachers, is present.",
+      "The principal, along with the teachers, are present.",
+      "The principal, along with the teachers, am present.",
+      "The principal, along with the teachers, have present.",
+    ],
     correctIndex: 0,
-    explanation: "The verb agrees with the main singular subject \"principal\".",
+    explanation:
+        "The verb agrees with the main singular subject \"principal\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-498",
@@ -3492,14 +3850,24 @@ const List<EnglishGrammarMcq> chapter05Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-499",
     question: "Which sentence contains no subject-verb agreement error?",
-    options: ["Everyone have completed the work.", "Each of the girls has received a prize.", "The police is investigating the case.", "The furniture are expensive."],
+    options: [
+      "Everyone have completed the work.",
+      "Each of the girls has received a prize.",
+      "The police is investigating the case.",
+      "The furniture are expensive.",
+    ],
     correctIndex: 1,
     explanation: "The singular subject \"each\" correctly takes \"has\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-05-500",
     question: "Which statement correctly describes subject-verb agreement?",
-    options: ["The verb always agrees with the nearest noun.", "All subjects ending in \"s\" take plural verbs.", "Every compound subject takes a singular verb.", "A verb agrees with its subject in person and number according to the applicable grammatical rules."],
+    options: [
+      "The verb always agrees with the nearest noun.",
+      "All subjects ending in \"s\" take plural verbs.",
+      "Every compound subject takes a singular verb.",
+      "A verb agrees with its subject in person and number according to the applicable grammatical rules.",
+    ],
     correctIndex: 3,
     explanation: "Subject-verb agreement depends on the grammatical person, number, structure and meaning of the subject.",
   ),

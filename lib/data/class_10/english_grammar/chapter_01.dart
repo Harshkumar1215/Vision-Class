@@ -57,14 +57,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Birds _____ in the sky.",
     options: ["flies", "flew", "flying", "fly"],
     correctIndex: 3,
-    explanation: "\"Birds\" is a plural subject, so the base form \"fly\" is used.",
+    explanation:
+        "\"Birds\" is a plural subject, so the base form \"fly\" is used.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-009",
     question: "The earth _____ around the sun.",
     options: ["moves", "move", "moved", "moving"],
     correctIndex: 0,
-    explanation: "The Simple Present Tense is used to express universal truths.",
+    explanation:
+        "The Simple Present Tense is used to express universal truths.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-010",
@@ -85,14 +87,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She does not _____ television at night.",
     options: ["watches", "watched", "watching", "watch"],
     correctIndex: 3,
-    explanation: "After \"does not\", we always use the base form of the main verb.",
+    explanation:
+        "After \"does not\", we always use the base form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-013",
     question: "My father _____ the newspaper every morning.",
     options: ["reads", "read", "reading", "have read"],
     correctIndex: 0,
-    explanation: "Regular daily activities are expressed in the Simple Present Tense.",
+    explanation:
+        "Regular daily activities are expressed in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-014",
@@ -134,7 +138,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Children _____ sweets.",
     options: ["likes", "liking", "like", "has liked"],
     correctIndex: 2,
-    explanation: "\"Children\" is a plural noun and takes the base form of the verb.",
+    explanation:
+        "\"Children\" is a plural noun and takes the base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-020",
@@ -148,7 +153,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The Ganga _____ into the Bay of Bengal through its delta.",
     options: ["flows", "flow", "flowing", "have flowed"],
     correctIndex: 0,
-    explanation: "Geographical facts are expressed in the Simple Present Tense.",
+    explanation:
+        "Geographical facts are expressed in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-022",
@@ -176,7 +182,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "A good student _____ the rules.",
     options: ["follows", "follow", "following", "have followed"],
     correctIndex: 0,
-    explanation: "A singular third-person subject requires the verb with s or es.",
+    explanation:
+        "A singular third-person subject requires the verb with s or es.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-026",
@@ -190,28 +197,37 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ they live in Patna?",
     options: ["Does", "Is", "Do", "Has"],
     correctIndex: 2,
-    explanation: "\"Do\" is used with plural subjects in Simple Present questions.",
+    explanation:
+        "\"Do\" is used with plural subjects in Simple Present questions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-028",
     question: "My grandmother _____ interesting stories.",
     options: ["tell", "telling", "have told", "tells"],
     correctIndex: 3,
-    explanation: "\"My grandmother\" is a singular subject, so \"tells\" is correct.",
+    explanation:
+        "\"My grandmother\" is a singular subject, so \"tells\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-029",
     question: "Ice _____ when heated.",
     options: ["melts", "melt", "melting", "have melted"],
     correctIndex: 0,
-    explanation: "General scientific facts are expressed in the Simple Present Tense.",
+    explanation:
+        "General scientific facts are expressed in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-030",
     question: "Which sentence is in the Simple Present Tense?",
-    options: ["She is singing a song.", "She sings a song.", "She has sung a song.", "She was singing a song."],
+    options: [
+      "She is singing a song.",
+      "She sings a song.",
+      "She has sung a song.",
+      "She was singing a song.",
+    ],
     correctIndex: 1,
-    explanation: "The Simple Present structure is subject + V1 (s/es) + object.",
+    explanation:
+        "The Simple Present structure is subject + V1 (s/es) + object.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-031",
@@ -232,7 +248,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I _____ for my examination right now.",
     options: ["prepares", "prepared", "have prepared", "am preparing"],
     correctIndex: 3,
-    explanation: "The Present Continuous structure with \"I\" is am + verb-ing.",
+    explanation:
+        "The Present Continuous structure with \"I\" is am + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-034",
@@ -246,7 +263,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Listen! Someone _____ at the door.",
     options: ["knocks", "knocked", "is knocking", "has knocked"],
     correctIndex: 2,
-    explanation: "The Present Continuous Tense is used for an action in progress.",
+    explanation:
+        "The Present Continuous Tense is used for an action in progress.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-036",
@@ -309,7 +327,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ you listening to me?",
     options: ["Are", "Do", "Have", "Did"],
     correctIndex: 0,
-    explanation: "\"Are\" is used with \"you\" in Present Continuous questions.",
+    explanation:
+        "\"Are\" is used with \"you\" in Present Continuous questions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-045",
@@ -337,7 +356,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The teacher _____ the lesson right now.",
     options: ["is explaining", "explain", "explained", "has explained"],
     correctIndex: 0,
-    explanation: "The teacher is performing the action at the moment of speaking.",
+    explanation:
+        "The teacher is performing the action at the moment of speaking.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-049",
@@ -412,16 +432,27 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-059",
     question: "Choose the correct Present Continuous sentence.",
-    options: ["He are going to school.", "He is go to school.", "He is going to school.", "He am going to school."],
+    options: [
+      "He are going to school.",
+      "He is go to school.",
+      "He is going to school.",
+      "He am going to school.",
+    ],
     correctIndex: 2,
     explanation: "The correct structure is subject + is/am/are + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-060",
     question: "Which sentence is in the Present Continuous Tense?",
-    options: ["They are watching a movie.", "They watch a movie.", "They watched a movie.", "They have watched a movie."],
+    options: [
+      "They are watching a movie.",
+      "They watch a movie.",
+      "They watched a movie.",
+      "They have watched a movie.",
+    ],
     correctIndex: 0,
-    explanation: "The structure are + watching indicates the Present Continuous Tense.",
+    explanation:
+        "The structure are + watching indicates the Present Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-061",
@@ -484,7 +515,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She _____ not completed her assignment yet.",
     options: ["have", "has", "is", "does"],
     correctIndex: 1,
-    explanation: "The negative Present Perfect structure with \"she\" is has not + V3.",
+    explanation:
+        "The negative Present Perfect structure with \"she\" is has not + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-070",
@@ -554,7 +586,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I _____ not received your message yet.",
     options: ["have", "has", "am", "does"],
     correctIndex: 0,
-    explanation: "With \"I\", the negative Present Perfect structure is have not + V3.",
+    explanation:
+        "With \"I\", the negative Present Perfect structure is have not + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-080",
@@ -622,14 +655,25 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-089",
     question: "Choose the correct Present Perfect sentence.",
-    options: ["He have finished his work.", "He has finished his work.", "He has finish his work.", "He has finishing his work."],
+    options: [
+      "He have finished his work.",
+      "He has finished his work.",
+      "He has finish his work.",
+      "He has finishing his work.",
+    ],
     correctIndex: 1,
-    explanation: "The correct structure is subject + has/have + past participle (V3).",
+    explanation:
+        "The correct structure is subject + has/have + past participle (V3).",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-090",
     question: "Which sentence is in the Present Perfect Tense?",
-    options: ["She reads a book.", "She is reading a book.", "She read a book yesterday.", "She has read a book."],
+    options: [
+      "She reads a book.",
+      "She is reading a book.",
+      "She read a book yesterday.",
+      "She has read a book.",
+    ],
     correctIndex: 3,
     explanation: "The structure has + past participle indicates the Present Perfect Tense.",
   ),
@@ -699,7 +743,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-100",
     question: "Which sentence is in the Present Perfect Continuous Tense?",
-    options: ["He plays football.", "He is playing football.", "He has been playing football for two hours.", "He has played football."],
+    options: [
+      "He plays football.",
+      "He is playing football.",
+      "He has been playing football for two hours.",
+      "He has played football.",
+    ],
     correctIndex: 2,
     explanation: "The structure has/have + been + verb-ing indicates the Present Perfect Continuous Tense.",
   ),
@@ -722,7 +771,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I have been studying _____ six o'clock.",
     options: ["since", "for", "by", "during"],
     correctIndex: 0,
-    explanation: "\"Since\" indicates the specific starting point of an action.",
+    explanation:
+        "\"Since\" indicates the specific starting point of an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-104",
@@ -743,7 +793,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "How long _____ she been learning English?",
     options: ["have", "is", "has", "does"],
     correctIndex: 2,
-    explanation: "\"Has\" is used with \"she\" in Present Perfect Continuous questions.",
+    explanation:
+        "\"Has\" is used with \"she\" in Present Perfect Continuous questions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-107",
@@ -757,7 +808,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "He has been suffering from fever _____ Monday.",
     options: ["for", "at", "during", "since"],
     correctIndex: 3,
-    explanation: "Monday is a specific starting point, so \"since\" is correct.",
+    explanation:
+        "Monday is a specific starting point, so \"since\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-109",
@@ -771,14 +823,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ they been working here since January?",
     options: ["Has", "Are", "Have", "Do"],
     correctIndex: 2,
-    explanation: "With the plural subject \"they\", questions begin with \"have\".",
+    explanation:
+        "With the plural subject \"they\", questions begin with \"have\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-111",
     question: "The farmer _____ working in the field since sunrise.",
     options: ["has been", "have been", "is been", "were been"],
     correctIndex: 0,
-    explanation: "\"The farmer\" is a singular subject, so \"has been\" is correct.",
+    explanation:
+        "\"The farmer\" is a singular subject, so \"has been\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-112",
@@ -832,14 +886,25 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-119",
     question: "Choose the correct Present Perfect Continuous sentence.",
-    options: ["She has been dancing for an hour.", "She have been dancing for an hour.", "She has been danced for an hour.", "She has dancing for an hour."],
+    options: [
+      "She has been dancing for an hour.",
+      "She have been dancing for an hour.",
+      "She has been danced for an hour.",
+      "She has dancing for an hour.",
+    ],
     correctIndex: 0,
-    explanation: "The correct structure is subject + has/have + been + verb-ing.",
+    explanation:
+        "The correct structure is subject + has/have + been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-120",
     question: "Which sentence describes an action continuing from the past until now?",
-    options: ["He played cricket yesterday.", "He plays cricket every day.", "He will play cricket tomorrow.", "He has been playing cricket since morning."],
+    options: [
+      "He played cricket yesterday.",
+      "He plays cricket every day.",
+      "He will play cricket tomorrow.",
+      "He has been playing cricket since morning.",
+    ],
     correctIndex: 3,
     explanation: "The Present Perfect Continuous Tense describes an action that began in the past and continues into the present.",
   ),
@@ -890,14 +955,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She did not _____ to the market yesterday.",
     options: ["go", "went", "gone", "going"],
     correctIndex: 0,
-    explanation: "After \"did not\", we always use the base form of the main verb.",
+    explanation:
+        "After \"did not\", we always use the base form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-128",
     question: "_____ you watch the movie yesterday?",
     options: ["Do", "Does", "Have", "Did"],
     correctIndex: 3,
-    explanation: "Simple Past questions are formed using did + subject + base verb.",
+    explanation:
+        "Simple Past questions are formed using did + subject + base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-129",
@@ -974,7 +1041,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ he attend the meeting yesterday?",
     options: ["Did", "Does", "Has", "Is"],
     correctIndex: 0,
-    explanation: "\"Did\" is used to form Simple Past questions with all subjects.",
+    explanation:
+        "\"Did\" is used to form Simple Past questions with all subjects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-140",
@@ -995,14 +1063,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The old man _____ slowly towards his house yesterday.",
     options: ["walks", "walking", "walked", "walk"],
     correctIndex: 2,
-    explanation: "The Simple Past Tense describes an action completed in the past.",
+    explanation:
+        "The Simple Past Tense describes an action completed in the past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-143",
     question: "India _____ independence in 1947.",
     options: ["gained", "gains", "gaining", "gain"],
     correctIndex: 0,
-    explanation: "Historical events are generally expressed in the Simple Past Tense.",
+    explanation:
+        "Historical events are generally expressed in the Simple Past Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-144",
@@ -1042,14 +1112,25 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-149",
     question: "Choose the correct Simple Past sentence.",
-    options: ["He did not went to school.", "He did not go to school.", "He does not went to school.", "He did not gone to school."],
+    options: [
+      "He did not went to school.",
+      "He did not go to school.",
+      "He does not went to school.",
+      "He did not gone to school.",
+    ],
     correctIndex: 1,
-    explanation: "The correct negative structure is subject + did not + base verb.",
+    explanation:
+        "The correct negative structure is subject + did not + base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-150",
     question: "Which sentence is in the Simple Past Tense?",
-    options: ["She writes a poem.", "She is writing a poem.", "She wrote a poem.", "She has written a poem."],
+    options: [
+      "She writes a poem.",
+      "She is writing a poem.",
+      "She wrote a poem.",
+      "She has written a poem.",
+    ],
     correctIndex: 2,
     explanation: "\"Wrote\" is the second form of \"write\" and indicates the Simple Past Tense.",
   ),
@@ -1086,7 +1167,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "We _____ television at eight o'clock last night.",
     options: ["were watching", "was watching", "are watching", "have watching"],
     correctIndex: 0,
-    explanation: "The Past Continuous Tense with \"we\" requires were + verb-ing.",
+    explanation:
+        "The Past Continuous Tense with \"we\" requires were + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-156",
@@ -1100,21 +1182,29 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The girls _____ a song when the teacher arrived.",
     options: ["was singing", "were singing", "are singing", "has singing"],
     correctIndex: 1,
-    explanation: "\"Girls\" is a plural subject, so \"were singing\" is correct.",
+    explanation:
+        "\"Girls\" is a plural subject, so \"were singing\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-158",
     question: "_____ she cooking dinner when you reached home?",
     options: ["Is", "Were", "Was", "Has"],
     correctIndex: 2,
-    explanation: "Past Continuous questions with singular subjects begin with \"was\".",
+    explanation:
+        "Past Continuous questions with singular subjects begin with \"was\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-159",
     question: "The farmer _____ his field at this time yesterday.",
-    options: ["was ploughing", "is ploughing", "were ploughing", "has ploughing"],
+    options: [
+      "was ploughing",
+      "is ploughing",
+      "were ploughing",
+      "has ploughing",
+    ],
     correctIndex: 0,
-    explanation: "The sentence describes an action in progress at a specific past time.",
+    explanation:
+        "The sentence describes an action in progress at a specific past time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-160",
@@ -1142,18 +1232,26 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ you studying when I called you?",
     options: ["Were", "Was", "Are", "Have"],
     correctIndex: 0,
-    explanation: "The subject \"you\" takes \"were\" in the Past Continuous Tense.",
+    explanation:
+        "The subject \"you\" takes \"were\" in the Past Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-164",
     question: "My mother _____ food when the guests arrived.",
-    options: ["is preparing", "were preparing", "has preparing", "was preparing"],
+    options: [
+      "is preparing",
+      "were preparing",
+      "has preparing",
+      "was preparing",
+    ],
     correctIndex: 3,
-    explanation: "\"My mother\" is a singular subject, so \"was preparing\" is correct.",
+    explanation:
+        "\"My mother\" is a singular subject, so \"was preparing\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-165",
-    question: "The students _____ notes while the teacher was explaining the lesson.",
+    question:
+        "The students _____ notes while the teacher was explaining the lesson.",
     options: ["was taking", "were taking", "are taking", "has taking"],
     correctIndex: 1,
     explanation: "The Past Continuous Tense can describe two actions happening simultaneously in the past.",
@@ -1163,7 +1261,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She was _____ her room at ten o'clock yesterday.",
     options: ["clean", "cleaned", "cleaning", "cleans"],
     correctIndex: 2,
-    explanation: "The present participle \"cleaning\" is required after \"was\".",
+    explanation:
+        "The present participle \"cleaning\" is required after \"was\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-167",
@@ -1252,16 +1351,27 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-179",
     question: "Choose the correct Past Continuous sentence.",
-    options: ["They were playing cricket.", "They was playing cricket.", "They were played cricket.", "They are played cricket."],
+    options: [
+      "They were playing cricket.",
+      "They was playing cricket.",
+      "They were played cricket.",
+      "They are played cricket.",
+    ],
     correctIndex: 0,
     explanation: "The correct structure is subject + was/were + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-180",
     question: "Which sentence is in the Past Continuous Tense?",
-    options: ["He studies English.", "He studied English.", "He has studied English.", "He was studying English."],
+    options: [
+      "He studies English.",
+      "He studied English.",
+      "He has studied English.",
+      "He was studying English.",
+    ],
     correctIndex: 3,
-    explanation: "The structure was + studying indicates the Past Continuous Tense.",
+    explanation:
+        "The structure was + studying indicates the Past Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-181",
@@ -1273,7 +1383,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-182",
     question: "She _____ her homework before her mother arrived.",
-    options: ["has completed", "have completed", "had completed", "is completed"],
+    options: [
+      "has completed",
+      "have completed",
+      "had completed",
+      "is completed",
+    ],
     correctIndex: 2,
     explanation: "The earlier of two completed past actions is expressed using had + past participle.",
   ),
@@ -1296,7 +1411,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The patient _____ before the doctor arrived.",
     options: ["has died", "had died", "have died", "is dying"],
     correctIndex: 1,
-    explanation: "The earlier completed action is expressed in the Past Perfect Tense.",
+    explanation:
+        "The earlier completed action is expressed in the Past Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-186",
@@ -1310,7 +1426,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "We _____ the work before the deadline passed.",
     options: ["had finished", "have finished", "has finished", "are finishing"],
     correctIndex: 0,
-    explanation: "The work was completed before a particular point in the past.",
+    explanation:
+        "The work was completed before a particular point in the past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-188",
@@ -1338,11 +1455,13 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She had not _____ the movie before that day.",
     options: ["see", "saw", "seen", "seeing"],
     correctIndex: 2,
-    explanation: "The negative Past Perfect structure is had not + past participle.",
+    explanation:
+        "The negative Past Perfect structure is had not + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-192",
-    question: "By the time the teacher entered, the students _____ their books.",
+    question:
+        "By the time the teacher entered, the students _____ their books.",
     options: ["have opened", "has opened", "are opening", "had opened"],
     correctIndex: 3,
     explanation: "\"By the time\" establishes a past reference point before which the action was completed.",
@@ -1352,7 +1471,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The rain _____ before we went outside.",
     options: ["had stopped", "has stopped", "have stopped", "is stopping"],
     correctIndex: 0,
-    explanation: "The rain stopped before another completed action in the past.",
+    explanation:
+        "The rain stopped before another completed action in the past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-194",
@@ -1380,28 +1500,41 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The guests _____ before the programme started.",
     options: ["had arrived", "has arrived", "have arrived", "are arriving"],
     correctIndex: 0,
-    explanation: "The arrival of the guests was completed before the programme started.",
+    explanation:
+        "The arrival of the guests was completed before the programme started.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-198",
     question: "She had _____ the door before she went to bed.",
     options: ["lock", "locks", "locked", "locking"],
     correctIndex: 2,
-    explanation: "\"Locked\" is the past participle of the regular verb \"lock\".",
+    explanation:
+        "\"Locked\" is the past participle of the regular verb \"lock\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-199",
     question: "Choose the correct Past Perfect sentence.",
-    options: ["He had went to school.", "He had gone to school.", "He had going to school.", "He had goes to school."],
+    options: [
+      "He had went to school.",
+      "He had gone to school.",
+      "He had going to school.",
+      "He had goes to school.",
+    ],
     correctIndex: 1,
     explanation: "The correct Past Perfect structure is subject + had + past participle (V3).",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-200",
     question: "Which sentence is in the Past Perfect Tense?",
-    options: ["She finishes her work.", "She was finishing her work.", "She has finished her work.", "She had finished her work."],
+    options: [
+      "She finishes her work.",
+      "She was finishing her work.",
+      "She has finished her work.",
+      "She had finished her work.",
+    ],
     correctIndex: 3,
-    explanation: "The structure had + past participle indicates the Past Perfect Tense.",
+    explanation:
+        "The structure had + past participle indicates the Past Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-201",
@@ -1415,7 +1548,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "He had _____ the truth before the meeting began.",
     options: ["told", "tell", "tells", "telling"],
     correctIndex: 0,
-    explanation: "The past participle of \"tell\" is \"told\". We use V3 after \"had\".",
+    explanation:
+        "The past participle of \"tell\" is \"told\". We use V3 after \"had\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-203",
@@ -1429,7 +1563,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She had never _____ such a large building before that day.",
     options: ["see", "seen", "saw", "seeing"],
     correctIndex: 1,
-    explanation: "\"Seen\" is the past participle of \"see\" and is used after \"had\".",
+    explanation:
+        "\"Seen\" is the past participle of \"see\" and is used after \"had\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-205",
@@ -1443,14 +1578,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ they completed the project before the deadline passed?",
     options: ["Had", "Have", "Has", "Are"],
     correctIndex: 0,
-    explanation: "Past Perfect interrogative sentences begin with had + subject + V3.",
+    explanation:
+        "Past Perfect interrogative sentences begin with had + subject + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-207",
     question: "He had not _____ the instructions before the examination began.",
     options: ["understand", "understands", "understanding", "understood"],
     correctIndex: 3,
-    explanation: "The negative Past Perfect structure is subject + had not + V3.",
+    explanation:
+        "The negative Past Perfect structure is subject + had not + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-208",
@@ -1462,14 +1599,24 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-209",
     question: "By the end of 2020, she _____ her training.",
-    options: ["has completed", "have completed", "had completed", "is completing"],
+    options: [
+      "has completed",
+      "have completed",
+      "had completed",
+      "is completing",
+    ],
     correctIndex: 2,
     explanation: "The Past Perfect Tense describes an action completed before a specified point in the past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-210",
     question: "Choose the correct Past Perfect sentence.",
-    options: ["They had reached the station.", "They had reach the station.", "They have reaching the station.", "They had reaches the station."],
+    options: [
+      "They had reached the station.",
+      "They had reach the station.",
+      "They have reaching the station.",
+      "They had reaches the station.",
+    ],
     correctIndex: 0,
     explanation: "The correct Past Perfect structure is subject + had + past participle (V3).",
   ),
@@ -1492,39 +1639,46 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She had been working in that office _____ 2015 when she resigned in 2020.",
     options: ["for", "during", "since", "by"],
     correctIndex: 2,
-    explanation: "\"Since\" indicates the starting point of a continuing action.",
+    explanation:
+        "\"Since\" indicates the starting point of a continuing action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-214",
-    question: "I _____ waiting for the bus for an hour when it finally arrived.",
+    question:
+        "I _____ waiting for the bus for an hour when it finally arrived.",
     options: ["had been", "has been", "have been", "am been"],
     correctIndex: 0,
-    explanation: "The action of waiting continued for an hour before the bus arrived.",
+    explanation:
+        "The action of waiting continued for an hour before the bus arrived.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-215",
     question: "The baby had been _____ for thirty minutes before its mother returned.",
     options: ["cry", "cried", "cries", "crying"],
     correctIndex: 3,
-    explanation: "The Past Perfect Continuous structure is had been + verb-ing.",
+    explanation:
+        "The Past Perfect Continuous structure is had been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-216",
     question: "We _____ travelling for six hours before we reached Patna.",
     options: ["have been", "had been", "has been", "are been"],
     correctIndex: 1,
-    explanation: "The journey continued for a period before another past event.",
+    explanation:
+        "The journey continued for a period before another past event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-217",
     question: "It had been raining _____ morning when the sky finally cleared.",
     options: ["for", "at", "since", "during"],
     correctIndex: 2,
-    explanation: "\"Since morning\" indicates the starting point of the action.",
+    explanation:
+        "\"Since morning\" indicates the starting point of the action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-218",
-    question: "_____ she been preparing for the examination before she fell ill?",
+    question:
+        "_____ she been preparing for the examination before she fell ill?",
     options: ["Had", "Has", "Have", "Was"],
     correctIndex: 0,
     explanation: "Past Perfect Continuous questions begin with \"had\".",
@@ -1534,14 +1688,16 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The workers had been _____ the bridge for several months before it opened.",
     options: ["build", "built", "builds", "building"],
     correctIndex: 3,
-    explanation: "The ing form of the main verb is required after \"had been\".",
+    explanation:
+        "The ing form of the main verb is required after \"had been\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-220",
     question: "My father _____ working in the company for ten years before he retired.",
     options: ["has been", "had been", "have been", "is been"],
     correctIndex: 1,
-    explanation: "His employment continued for ten years before his retirement.",
+    explanation:
+        "His employment continued for ten years before his retirement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-221",
@@ -1552,7 +1708,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-222",
-    question: "She _____ teaching English for five years before she moved to Delhi.",
+    question:
+        "She _____ teaching English for five years before she moved to Delhi.",
     options: ["had been", "has been", "have been", "is been"],
     correctIndex: 0,
     explanation: "The teaching activity continued for five years before another past event.",
@@ -1566,7 +1723,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-224",
-    question: "How long _____ you been studying before the electricity went off?",
+    question:
+        "How long _____ you been studying before the electricity went off?",
     options: ["have", "had", "has", "are"],
     correctIndex: 1,
     explanation: "\"Had\" is the helping verb used in Past Perfect Continuous questions.",
@@ -1583,7 +1741,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The students _____ practising for the competition for a month before it began.",
     options: ["had been", "have been", "has been", "are been"],
     correctIndex: 0,
-    explanation: "The practice continued for a month before the competition started.",
+    explanation:
+        "The practice continued for a month before the competition started.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-227",
@@ -1604,7 +1763,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The boys _____ running for an hour before they became tired.",
     options: ["has been", "have been", "had been", "are been"],
     correctIndex: 2,
-    explanation: "The running continued for an hour before the boys became tired.",
+    explanation:
+        "The running continued for an hour before the boys became tired.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-230",
@@ -1636,10 +1796,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-234",
-    question: "The dog had been _____ loudly for an hour before its owner returned.",
+    question:
+        "The dog had been _____ loudly for an hour before its owner returned.",
     options: ["barking", "bark", "barked", "barks"],
     correctIndex: 0,
-    explanation: "The present participle \"barking\" is required after \"had been\".",
+    explanation:
+        "The present participle \"barking\" is required after \"had been\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-235",
@@ -1650,17 +1812,20 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-236",
-    question: "He _____ searching for his keys for an hour before he found them.",
+    question:
+        "He _____ searching for his keys for an hour before he found them.",
     options: ["has been", "had been", "have been", "is been"],
     correctIndex: 1,
-    explanation: "The searching continued for an hour before the keys were found.",
+    explanation:
+        "The searching continued for an hour before the keys were found.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-237",
     question: "Why had she been _____ before you entered the room?",
     options: ["cry", "cried", "crying", "cries"],
     correctIndex: 2,
-    explanation: "The interrogative structure requires had + subject + been + verb-ing.",
+    explanation:
+        "The interrogative structure requires had + subject + been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-238",
@@ -1672,14 +1837,24 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-239",
     question: "He was tired because he _____ all day.",
-    options: ["has been working", "have been working", "is working", "had been working"],
+    options: [
+      "has been working",
+      "have been working",
+      "is working",
+      "had been working",
+    ],
     correctIndex: 3,
     explanation: "The Past Perfect Continuous Tense explains the continuing past activity that caused his tiredness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-240",
     question: "Which sentence is in the Past Perfect Continuous Tense?",
-    options: ["She has been studying for two hours.", "She had been studying for two hours.", "She was studying for two hours.", "She will be studying for two hours."],
+    options: [
+      "She has been studying for two hours.",
+      "She had been studying for two hours.",
+      "She was studying for two hours.",
+      "She will be studying for two hours.",
+    ],
     correctIndex: 1,
     explanation: "The structure had + been + verb-ing identifies the Past Perfect Continuous Tense.",
   ),
@@ -1758,7 +1933,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She will _____ a letter to her friend tomorrow.",
     options: ["wrote", "written", "writing", "write"],
     correctIndex: 3,
-    explanation: "After \"will\", we always use the base form of the main verb.",
+    explanation:
+        "After \"will\", we always use the base form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-252",
@@ -1779,7 +1955,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I promise I _____ your secret.",
     options: ["will keep", "kept", "keeping", "have kept"],
     correctIndex: 0,
-    explanation: "The Simple Future Tense is commonly used to express promises.",
+    explanation:
+        "The Simple Future Tense is commonly used to express promises.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-255",
@@ -1793,7 +1970,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "He _____ a doctor when he grows up.",
     options: ["became", "will become", "becoming", "has become"],
     correctIndex: 1,
-    explanation: "The Simple Future Tense describes an expected future situation.",
+    explanation:
+        "The Simple Future Tense describes an expected future situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-257",
@@ -1863,7 +2041,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I _____ this bag for you.",
     options: ["will carry", "carried", "carrying", "has carried"],
     correctIndex: 0,
-    explanation: "The Simple Future Tense can express an offer to help someone.",
+    explanation:
+        "The Simple Future Tense can express an offer to help someone.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-267",
@@ -1882,21 +2061,38 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-269",
     question: "Choose the correct Simple Future sentence.",
-    options: ["He will goes to school.", "He will going to school.", "He will go to school.", "He will went to school."],
+    options: [
+      "He will goes to school.",
+      "He will going to school.",
+      "He will go to school.",
+      "He will went to school.",
+    ],
     correctIndex: 2,
-    explanation: "The correct structure is subject + will + base form of the verb.",
+    explanation:
+        "The correct structure is subject + will + base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-270",
     question: "Which sentence is in the Simple Future Tense?",
-    options: ["They will play football.", "They played football.", "They are playing football.", "They have played football."],
+    options: [
+      "They will play football.",
+      "They played football.",
+      "They are playing football.",
+      "They have played football.",
+    ],
     correctIndex: 0,
-    explanation: "The structure will + base verb indicates the Simple Future Tense.",
+    explanation:
+        "The structure will + base verb indicates the Simple Future Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-271",
     question: "She _____ for her examination at this time tomorrow.",
-    options: ["was studying", "is studying", "has been studying", "will be studying"],
+    options: [
+      "was studying",
+      "is studying",
+      "has been studying",
+      "will be studying",
+    ],
     correctIndex: 3,
     explanation: "The Future Continuous Tense describes an action that will be in progress at a particular future time.",
   ),
@@ -1905,7 +2101,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "They _____ cricket at five o'clock tomorrow.",
     options: ["were playing", "will be playing", "have played", "played"],
     correctIndex: 1,
-    explanation: "The Future Continuous structure is subject + will be + verb-ing.",
+    explanation:
+        "The Future Continuous structure is subject + will be + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-273",
@@ -1940,26 +2137,34 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The students _____ their examination at this time tomorrow.",
     options: ["were taking", "have taken", "will be taking", "took"],
     correctIndex: 2,
-    explanation: "The examination will be in progress at a particular future time.",
+    explanation:
+        "The examination will be in progress at a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-278",
     question: "My mother _____ dinner when we arrive tomorrow evening.",
     options: ["will be cooking", "cooked", "was cooking", "has cooked"],
     correctIndex: 0,
-    explanation: "The cooking will be in progress when another future action occurs.",
+    explanation:
+        "The cooking will be in progress when another future action occurs.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-279",
     question: "The children will be _____ in the garden tomorrow afternoon.",
     options: ["play", "played", "plays", "playing"],
     correctIndex: 3,
-    explanation: "The present participle \"playing\" is used after \"will be\".",
+    explanation:
+        "The present participle \"playing\" is used after \"will be\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-280",
     question: "At ten o'clock tomorrow, the teacher _____ the lesson.",
-    options: ["explained", "will be explaining", "has explained", "was explaining"],
+    options: [
+      "explained",
+      "will be explaining",
+      "has explained",
+      "was explaining",
+    ],
     correctIndex: 1,
     explanation: "The sentence describes an action that will be in progress at a specific future time.",
   ),
@@ -1973,16 +2178,23 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-282",
     question: "The workers _____ the road at this time tomorrow.",
-    options: ["will be repairing", "repaired", "were repairing", "have repaired"],
+    options: [
+      "will be repairing",
+      "repaired",
+      "were repairing",
+      "have repaired",
+    ],
     correctIndex: 0,
-    explanation: "The road repair will be an ongoing activity at a future time.",
+    explanation:
+        "The road repair will be an ongoing activity at a future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-283",
     question: "What will you be _____ at nine o'clock tomorrow?",
     options: ["do", "did", "done", "doing"],
     correctIndex: 3,
-    explanation: "The main verb takes the ing form in Future Continuous questions.",
+    explanation:
+        "The main verb takes the ing form in Future Continuous questions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-284",
@@ -2003,7 +2215,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ she be travelling to Patna tomorrow morning?",
     options: ["Will", "Did", "Has", "Was"],
     correctIndex: 0,
-    explanation: "\"Will\" is the first helping verb in a Future Continuous question.",
+    explanation:
+        "\"Will\" is the first helping verb in a Future Continuous question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-287",
@@ -2031,7 +2244,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She will be _____ a song at the function tomorrow.",
     options: ["singing", "sang", "sung", "sings"],
     correctIndex: 0,
-    explanation: "The Future Continuous structure uses will be + present participle.",
+    explanation:
+        "The Future Continuous structure uses will be + present participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-291",
@@ -2045,21 +2259,24 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The mechanic _____ the car at this time tomorrow.",
     options: ["repaired", "will be repairing", "has repaired", "was repairing"],
     correctIndex: 1,
-    explanation: "The repair work will be in progress at a particular future time.",
+    explanation:
+        "The repair work will be in progress at a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-293",
     question: "Where _____ you be staying during your vacation next week?",
     options: ["did", "have", "will", "were"],
     correctIndex: 2,
-    explanation: "Future Continuous questions use will + subject + be + verb-ing.",
+    explanation:
+        "Future Continuous questions use will + subject + be + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-294",
     question: "My sister _____ English at this time tomorrow.",
     options: ["will be learning", "learned", "has learned", "was learning"],
     correctIndex: 0,
-    explanation: "The learning activity will be continuing at a specified future time.",
+    explanation:
+        "The learning activity will be continuing at a specified future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-295",
@@ -2077,7 +2294,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-297",
-    question: "The passengers will be _____ for the train when we arrive tomorrow.",
+    question:
+        "The passengers will be _____ for the train when we arrive tomorrow.",
     options: ["wait", "waited", "waiting", "waits"],
     correctIndex: 2,
     explanation: "The ing form of the verb follows \"will be\".",
@@ -2085,35 +2303,61 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-298",
     question: "Choose the correct negative Future Continuous sentence.",
-    options: ["He will not be playing football.", "He will not be played football.", "He will not playing football.", "He will not be plays football."],
+    options: [
+      "He will not be playing football.",
+      "He will not be played football.",
+      "He will not playing football.",
+      "He will not be plays football.",
+    ],
     correctIndex: 0,
-    explanation: "The correct negative structure is subject + will not be + verb-ing.",
+    explanation:
+        "The correct negative structure is subject + will not be + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-299",
     question: "Choose the correct Future Continuous question.",
-    options: ["Will she studying tomorrow?", "Will she be studied tomorrow?", "Will she be studies tomorrow?", "Will she be studying tomorrow?"],
+    options: [
+      "Will she studying tomorrow?",
+      "Will she be studied tomorrow?",
+      "Will she be studies tomorrow?",
+      "Will she be studying tomorrow?",
+    ],
     correctIndex: 3,
     explanation: "The correct interrogative structure is will + subject + be + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-300",
     question: "Which sentence is in the Future Continuous Tense?",
-    options: ["He will read a book.", "He will be reading a book.", "He will have read a book.", "He has been reading a book."],
+    options: [
+      "He will read a book.",
+      "He will be reading a book.",
+      "He will have read a book.",
+      "He has been reading a book.",
+    ],
     correctIndex: 1,
     explanation: "The structure will + be + verb-ing indicates the Future Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-301",
     question: "She _____ her homework by tomorrow evening.",
-    options: ["has completed", "had completed", "will have completed", "is completing"],
+    options: [
+      "has completed",
+      "had completed",
+      "will have completed",
+      "is completing",
+    ],
     correctIndex: 2,
     explanation: "The Future Perfect Tense describes an action that will be completed before a specified future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-302",
     question: "They _____ the project by next Monday.",
-    options: ["will have finished", "have finished", "had finished", "are finishing"],
+    options: [
+      "will have finished",
+      "have finished",
+      "had finished",
+      "are finishing",
+    ],
     correctIndex: 0,
     explanation: "The Future Perfect structure is subject + will have + past participle (V3).",
   ),
@@ -2127,16 +2371,23 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-304",
     question: "By next year, I _____ my course.",
-    options: ["have completed", "will have completed", "had completed", "am completing"],
+    options: [
+      "have completed",
+      "will have completed",
+      "had completed",
+      "am completing",
+    ],
     correctIndex: 1,
-    explanation: "The course will be completed before a particular future time.",
+    explanation:
+        "The course will be completed before a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-305",
     question: "The train _____ before we reach the station tomorrow.",
     options: ["has left", "had left", "will have left", "was leaving"],
     correctIndex: 2,
-    explanation: "The departure of the train will occur before another future action.",
+    explanation:
+        "The departure of the train will occur before another future action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-306",
@@ -2150,7 +2401,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "_____ she have completed her assignment by tomorrow?",
     options: ["Did", "Has", "Was", "Will"],
     correctIndex: 3,
-    explanation: "Future Perfect questions begin with will + subject + have + V3.",
+    explanation:
+        "Future Perfect questions begin with will + subject + have + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-308",
@@ -2169,9 +2421,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-310",
     question: "By the time you arrive tomorrow, I _____ dinner.",
-    options: ["will have prepared", "have prepared", "had prepared", "was preparing"],
+    options: [
+      "will have prepared",
+      "have prepared",
+      "had prepared",
+      "was preparing",
+    ],
     correctIndex: 0,
-    explanation: "Preparing dinner will be completed before another future event.",
+    explanation:
+        "Preparing dinner will be completed before another future event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-311",
@@ -2183,9 +2441,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-312",
     question: "The students _____ their examinations by next Friday.",
-    options: ["have completed", "will have completed", "had completed", "were completing"],
+    options: [
+      "have completed",
+      "will have completed",
+      "had completed",
+      "were completing",
+    ],
     correctIndex: 1,
-    explanation: "The examinations will be completed before a specified future date.",
+    explanation:
+        "The examinations will be completed before a specified future date.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-313",
@@ -2197,7 +2461,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-314",
     question: "By the end of this year, they _____ a new house.",
-    options: ["will have purchased", "have purchased", "had purchased", "were purchasing"],
+    options: [
+      "will have purchased",
+      "have purchased",
+      "had purchased",
+      "were purchasing",
+    ],
     correctIndex: 0,
     explanation: "The purchase will be completed before the end of the year.",
   ),
@@ -2211,9 +2480,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-316",
     question: "The guests _____ before the programme starts tomorrow.",
-    options: ["have arrived", "will have arrived", "had arrived", "were arriving"],
+    options: [
+      "have arrived",
+      "will have arrived",
+      "had arrived",
+      "were arriving",
+    ],
     correctIndex: 1,
-    explanation: "The arrival of the guests will occur before another future event.",
+    explanation:
+        "The arrival of the guests will occur before another future event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-317",
@@ -2225,7 +2500,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-318",
     question: "By next Sunday, we _____ all the chapters.",
-    options: ["will have revised", "have revised", "had revised", "were revising"],
+    options: [
+      "will have revised",
+      "have revised",
+      "had revised",
+      "were revising",
+    ],
     correctIndex: 0,
     explanation: "The revision will be completed before a future deadline.",
   ),
@@ -2239,9 +2519,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-320",
     question: "The farmer _____ the crops by the end of next month.",
-    options: ["has harvested", "will have harvested", "had harvested", "was harvesting"],
+    options: [
+      "has harvested",
+      "will have harvested",
+      "had harvested",
+      "was harvesting",
+    ],
     correctIndex: 1,
-    explanation: "The harvesting will be completed before a particular future time.",
+    explanation:
+        "The harvesting will be completed before a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-321",
@@ -2269,7 +2555,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "By the time the doctor arrives, the nurse _____ the necessary arrangements.",
     options: ["has made", "will have made", "had made", "was making"],
     correctIndex: 1,
-    explanation: "The arrangements will be completed before the doctor's arrival.",
+    explanation:
+        "The arrangements will be completed before the doctor's arrival.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-325",
@@ -2281,9 +2568,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-326",
     question: "The mechanic _____ my car by tomorrow afternoon.",
-    options: ["will have repaired", "has repaired", "had repaired", "was repairing"],
+    options: [
+      "will have repaired",
+      "has repaired",
+      "had repaired",
+      "was repairing",
+    ],
     correctIndex: 0,
-    explanation: "The repair work will be completed before the specified future time.",
+    explanation:
+        "The repair work will be completed before the specified future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-327",
@@ -2295,21 +2588,37 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-328",
     question: "Choose the correct Future Perfect sentence.",
-    options: ["She will have finish her work.", "She will have finished her work.", "She will has finished her work.", "She will have finishing her work."],
+    options: [
+      "She will have finish her work.",
+      "She will have finished her work.",
+      "She will has finished her work.",
+      "She will have finishing her work.",
+    ],
     correctIndex: 1,
-    explanation: "The correct structure is subject + will have + past participle.",
+    explanation:
+        "The correct structure is subject + will have + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-329",
     question: "Choose the correct negative Future Perfect sentence.",
-    options: ["He will not have complete the work.", "He will not has completed the work.", "He will not have completed the work.", "He will not have completing the work."],
+    options: [
+      "He will not have complete the work.",
+      "He will not has completed the work.",
+      "He will not have completed the work.",
+      "He will not have completing the work.",
+    ],
     correctIndex: 2,
     explanation: "The negative structure is subject + will not have + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-330",
     question: "Which sentence is in the Future Perfect Tense?",
-    options: ["They will have reached home.", "They will reach home.", "They will be reaching home.", "They have reached home."],
+    options: [
+      "They will have reached home.",
+      "They will reach home.",
+      "They will be reaching home.",
+      "They have reached home.",
+    ],
     correctIndex: 0,
     explanation: "The structure will + have + past participle indicates the Future Perfect Tense.",
   ),
@@ -2339,7 +2648,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "I will have been _____ for two hours by the time you arrive.",
     options: ["waiting", "wait", "waited", "waits"],
     correctIndex: 0,
-    explanation: "The ing form of the main verb is used after \"will have been\".",
+    explanation:
+        "The ing form of the main verb is used after \"will have been\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-335",
@@ -2360,7 +2670,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The workers will have been _____ the bridge for two years by next June.",
     options: ["build", "built", "building", "builds"],
     correctIndex: 2,
-    explanation: "The present participle \"building\" follows \"will have been\".",
+    explanation:
+        "The present participle \"building\" follows \"will have been\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-338",
@@ -2381,7 +2692,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "By next Monday, the students _____ preparing for their examinations for a month.",
     options: ["have been", "will have been", "had been", "are been"],
     correctIndex: 1,
-    explanation: "The preparation will have continued for a month by a future date.",
+    explanation:
+        "The preparation will have continued for a month by a future date.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-341",
@@ -2402,11 +2714,13 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "By the time the bus arrives, we _____ waiting for an hour.",
     options: ["have been", "had been", "are been", "will have been"],
     correctIndex: 3,
-    explanation: "The waiting will have continued for an hour before a future event.",
+    explanation:
+        "The waiting will have continued for an hour before a future event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-344",
-    question: "My brother will have been _____ English for four years by next April.",
+    question:
+        "My brother will have been _____ English for four years by next April.",
     options: ["learn", "learning", "learned", "learns"],
     correctIndex: 1,
     explanation: "The main verb takes its ing form after \"will have been\".",
@@ -2427,7 +2741,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-347",
-    question: "By next March, they _____ running this business for twenty years.",
+    question:
+        "By next March, they _____ running this business for twenty years.",
     options: ["have been", "had been", "are been", "will have been"],
     correctIndex: 3,
     explanation: "The Future Perfect Continuous Tense emphasizes the duration of a continuing future activity.",
@@ -2441,14 +2756,17 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-349",
-    question: "By tomorrow morning, he will have been travelling _____ midnight.",
+    question:
+        "By tomorrow morning, he will have been travelling _____ midnight.",
     options: ["for", "during", "since", "at"],
     correctIndex: 2,
-    explanation: "Midnight is a specific starting point, so \"since\" is correct.",
+    explanation:
+        "Midnight is a specific starting point, so \"since\" is correct.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-350",
-    question: "By the end of this week, I _____ reading this novel for ten days.",
+    question:
+        "By the end of this week, I _____ reading this novel for ten days.",
     options: ["will have been", "have been", "had been", "am been"],
     correctIndex: 0,
     explanation: "The reading activity will have continued for ten days by a future time.",
@@ -2476,7 +2794,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-354",
-    question: "By noon, the mechanic will have been _____ the car for three hours.",
+    question:
+        "By noon, the mechanic will have been _____ the car for three hours.",
     options: ["repairing", "repair", "repaired", "repairs"],
     correctIndex: 0,
     explanation: "The correct verb form after \"will have been\" is verb-ing.",
@@ -2505,301 +2824,531 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-358",
     question: "Choose the correct Future Perfect Continuous sentence.",
-    options: ["He will have been studying for three hours.", "He will has been studying for three hours.", "He will have been studied for three hours.", "He will have studying for three hours."],
+    options: [
+      "He will have been studying for three hours.",
+      "He will has been studying for three hours.",
+      "He will have been studied for three hours.",
+      "He will have studying for three hours.",
+    ],
     correctIndex: 0,
-    explanation: "The correct structure is subject + will have been + verb-ing.",
+    explanation:
+        "The correct structure is subject + will have been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-359",
     question: "Choose the correct negative Future Perfect Continuous sentence.",
-    options: ["She will not has been working.", "She will not have been worked.", "She will not have working.", "She will not have been working."],
+    options: [
+      "She will not has been working.",
+      "She will not have been worked.",
+      "She will not have working.",
+      "She will not have been working.",
+    ],
     correctIndex: 3,
-    explanation: "The negative structure is subject + will not have been + verb-ing.",
+    explanation:
+        "The negative structure is subject + will not have been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-360",
     question: "Which sentence is in the Future Perfect Continuous Tense?",
-    options: ["He has been playing cricket.", "He will have been playing cricket.", "He had been playing cricket.", "He will be playing cricket."],
+    options: [
+      "He has been playing cricket.",
+      "He will have been playing cricket.",
+      "He had been playing cricket.",
+      "He will be playing cricket.",
+    ],
     correctIndex: 1,
     explanation: "The structure will + have + been + verb-ing identifies the Future Perfect Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-361",
     question: "Identify the tense: \"She goes to school every day.\"",
-    options: ["Simple Past Tense", "Present Continuous Tense", "Simple Present Tense", "Present Perfect Tense"],
+    options: [
+      "Simple Past Tense",
+      "Present Continuous Tense",
+      "Simple Present Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 2,
     explanation: "The sentence describes a habitual action using the first form of the verb with s/es.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-362",
     question: "Identify the tense: \"They are playing football.\"",
-    options: ["Present Continuous Tense", "Past Continuous Tense", "Simple Present Tense", "Future Continuous Tense"],
+    options: [
+      "Present Continuous Tense",
+      "Past Continuous Tense",
+      "Simple Present Tense",
+      "Future Continuous Tense",
+    ],
     correctIndex: 0,
-    explanation: "The structure are + verb-ing indicates an ongoing present action.",
+    explanation:
+        "The structure are + verb-ing indicates an ongoing present action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-363",
     question: "Identify the tense: \"He has completed his homework.\"",
-    options: ["Simple Present Tense", "Past Perfect Tense", "Simple Past Tense", "Present Perfect Tense"],
+    options: [
+      "Simple Present Tense",
+      "Past Perfect Tense",
+      "Simple Past Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "The structure has + past participle indicates the Present Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-364",
     question: "Identify the tense: \"I have been waiting for two hours.\"",
-    options: ["Present Perfect Tense", "Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Present Continuous Tense"],
+    options: [
+      "Present Perfect Tense",
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Present Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "The structure have been + verb-ing indicates the Present Perfect Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-365",
     question: "Identify the tense: \"She visited Patna yesterday.\"",
-    options: ["Simple Present Tense", "Present Perfect Tense", "Simple Past Tense", "Past Perfect Tense"],
+    options: [
+      "Simple Present Tense",
+      "Present Perfect Tense",
+      "Simple Past Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 2,
     explanation: "The second form of the verb and the time expression \"yesterday\" indicate the Simple Past Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-366",
     question: "Identify the tense: \"He was reading a newspaper.\"",
-    options: ["Past Continuous Tense", "Present Continuous Tense", "Past Perfect Tense", "Simple Past Tense"],
+    options: [
+      "Past Continuous Tense",
+      "Present Continuous Tense",
+      "Past Perfect Tense",
+      "Simple Past Tense",
+    ],
     correctIndex: 0,
-    explanation: "The structure was + verb-ing indicates the Past Continuous Tense.",
+    explanation:
+        "The structure was + verb-ing indicates the Past Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-367",
     question: "Identify the tense: \"They had finished their work.\"",
-    options: ["Present Perfect Tense", "Simple Past Tense", "Future Perfect Tense", "Past Perfect Tense"],
+    options: [
+      "Present Perfect Tense",
+      "Simple Past Tense",
+      "Future Perfect Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "The structure had + past participle identifies the Past Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-368",
     question: "Identify the tense: \"She had been teaching for five years.\"",
-    options: ["Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Past Continuous Tense", "Future Perfect Continuous Tense"],
+    options: [
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Past Continuous Tense",
+      "Future Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "The structure had been + verb-ing indicates the Past Perfect Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-369",
     question: "Identify the tense: \"We will visit Delhi tomorrow.\"",
-    options: ["Simple Present Tense", "Future Perfect Tense", "Simple Future Tense", "Future Continuous Tense"],
+    options: [
+      "Simple Present Tense",
+      "Future Perfect Tense",
+      "Simple Future Tense",
+      "Future Continuous Tense",
+    ],
     correctIndex: 2,
-    explanation: "The structure will + base verb indicates the Simple Future Tense.",
+    explanation:
+        "The structure will + base verb indicates the Simple Future Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-370",
     question: "Identify the tense: \"I will be studying at eight o'clock.\"",
-    options: ["Future Continuous Tense", "Present Continuous Tense", "Simple Future Tense", "Future Perfect Tense"],
+    options: [
+      "Future Continuous Tense",
+      "Present Continuous Tense",
+      "Simple Future Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 0,
     explanation: "The structure will be + verb-ing indicates the Future Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-371",
     question: "Identify the tense: \"He will have completed the project.\"",
-    options: ["Past Perfect Tense", "Present Perfect Tense", "Simple Future Tense", "Future Perfect Tense"],
+    options: [
+      "Past Perfect Tense",
+      "Present Perfect Tense",
+      "Simple Future Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "The structure will have + past participle indicates the Future Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-372",
-    question: "Identify the tense: \"They will have been working for ten hours.\"",
-    options: ["Future Continuous Tense", "Future Perfect Continuous Tense", "Past Perfect Continuous Tense", "Present Perfect Continuous Tense"],
+    question:
+        "Identify the tense: \"They will have been working for ten hours.\"",
+    options: [
+      "Future Continuous Tense",
+      "Future Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Present Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "The structure will have been + verb-ing indicates the Future Perfect Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-373",
     question: "Identify the tense: \"The sun rises in the east.\"",
-    options: ["Simple Past Tense", "Present Perfect Tense", "Simple Present Tense", "Present Continuous Tense"],
+    options: [
+      "Simple Past Tense",
+      "Present Perfect Tense",
+      "Simple Present Tense",
+      "Present Continuous Tense",
+    ],
     correctIndex: 2,
-    explanation: "Universal truths are expressed using the Simple Present Tense.",
+    explanation:
+        "Universal truths are expressed using the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-374",
     question: "Identify the tense: \"The baby is sleeping.\"",
-    options: ["Present Continuous Tense", "Past Continuous Tense", "Simple Present Tense", "Present Perfect Continuous Tense"],
+    options: [
+      "Present Continuous Tense",
+      "Past Continuous Tense",
+      "Simple Present Tense",
+      "Present Perfect Continuous Tense",
+    ],
     correctIndex: 0,
     explanation: "The structure is + sleeping describes an action currently in progress.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-375",
     question: "Identify the tense: \"She has never visited Mumbai.\"",
-    options: ["Simple Past Tense", "Past Perfect Tense", "Simple Present Tense", "Present Perfect Tense"],
+    options: [
+      "Simple Past Tense",
+      "Past Perfect Tense",
+      "Simple Present Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "The structure has + visited expresses a past experience connected with the present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-376",
     question: "Identify the tense: \"It has been raining since morning.\"",
-    options: ["Past Continuous Tense", "Present Perfect Continuous Tense", "Present Continuous Tense", "Past Perfect Continuous Tense"],
+    options: [
+      "Past Continuous Tense",
+      "Present Perfect Continuous Tense",
+      "Present Continuous Tense",
+      "Past Perfect Continuous Tense",
+    ],
     correctIndex: 1,
-    explanation: "The action began in the past and has continued until the present.",
+    explanation:
+        "The action began in the past and has continued until the present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-377",
     question: "Identify the tense: \"India gained independence in 1947.\"",
-    options: ["Present Perfect Tense", "Past Perfect Tense", "Simple Past Tense", "Simple Present Tense"],
+    options: [
+      "Present Perfect Tense",
+      "Past Perfect Tense",
+      "Simple Past Tense",
+      "Simple Present Tense",
+    ],
     correctIndex: 2,
     explanation: "The sentence describes a historical event completed at a definite past time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-378",
     question: "Identify the tense: \"The children were playing in the park.\"",
-    options: ["Past Continuous Tense", "Present Continuous Tense", "Past Perfect Continuous Tense", "Simple Past Tense"],
+    options: [
+      "Past Continuous Tense",
+      "Present Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Simple Past Tense",
+    ],
     correctIndex: 0,
     explanation: "The structure were + playing indicates an action in progress in the past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-379",
     question: "Identify the tense of \"had left\" in the sentence: \"The train had left before we arrived.\"",
-    options: ["Simple Past Tense", "Present Perfect Tense", "Future Perfect Tense", "Past Perfect Tense"],
+    options: [
+      "Simple Past Tense",
+      "Present Perfect Tense",
+      "Future Perfect Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 3,
-    explanation: "Had + left expresses an action completed before another past action.",
+    explanation:
+        "Had + left expresses an action completed before another past action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-380",
     question: "Identify the tense: \"He had been sleeping for three hours.\"",
-    options: ["Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Past Continuous Tense", "Future Continuous Tense"],
+    options: [
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Past Continuous Tense",
+      "Future Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "Had been + sleeping expresses the duration of an activity before a past reference point.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-381",
     question: "Identify the tense: \"I will help you.\"",
-    options: ["Future Continuous Tense", "Future Perfect Tense", "Simple Future Tense", "Simple Present Tense"],
+    options: [
+      "Future Continuous Tense",
+      "Future Perfect Tense",
+      "Simple Future Tense",
+      "Simple Present Tense",
+    ],
     correctIndex: 2,
     explanation: "Will + help expresses a future action or promise.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-382",
-    question: "Identify the tense: \"She will be attending the meeting tomorrow.\"",
-    options: ["Future Continuous Tense", "Simple Future Tense", "Future Perfect Tense", "Present Continuous Tense"],
+    question:
+        "Identify the tense: \"She will be attending the meeting tomorrow.\"",
+    options: [
+      "Future Continuous Tense",
+      "Simple Future Tense",
+      "Future Perfect Tense",
+      "Present Continuous Tense",
+    ],
     correctIndex: 0,
-    explanation: "Will be + attending indicates an action in progress at a future time.",
+    explanation:
+        "Will be + attending indicates an action in progress at a future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-383",
     question: "Identify the tense: \"We will have reached Patna by noon.\"",
-    options: ["Present Perfect Tense", "Past Perfect Tense", "Simple Future Tense", "Future Perfect Tense"],
+    options: [
+      "Present Perfect Tense",
+      "Past Perfect Tense",
+      "Simple Future Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 3,
-    explanation: "Will have + reached expresses completion before a future time.",
+    explanation:
+        "Will have + reached expresses completion before a future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-384",
     question: "Identify the tense: \"By next year, she will have been teaching for ten years.\"",
-    options: ["Present Perfect Continuous Tense", "Future Perfect Continuous Tense", "Future Continuous Tense", "Past Perfect Continuous Tense"],
+    options: [
+      "Present Perfect Continuous Tense",
+      "Future Perfect Continuous Tense",
+      "Future Continuous Tense",
+      "Past Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "The sentence emphasizes the duration of an action continuing up to a future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-385",
     question: "Identify the tense: \"He does not drink tea.\"",
-    options: ["Simple Past Tense", "Present Perfect Tense", "Simple Present Tense", "Present Continuous Tense"],
+    options: [
+      "Simple Past Tense",
+      "Present Perfect Tense",
+      "Simple Present Tense",
+      "Present Continuous Tense",
+    ],
     correctIndex: 2,
     explanation: "Does not + base verb is the negative structure of the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-386",
     question: "Identify the tense: \"Are you listening to me?\"",
-    options: ["Present Continuous Tense", "Simple Present Tense", "Past Continuous Tense", "Present Perfect Tense"],
+    options: [
+      "Present Continuous Tense",
+      "Simple Present Tense",
+      "Past Continuous Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 0,
     explanation: "Are + subject + verb-ing is the interrogative structure of the Present Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-387",
     question: "Identify the tense: \"Have you finished your homework?\"",
-    options: ["Simple Past Tense", "Simple Present Tense", "Past Perfect Tense", "Present Perfect Tense"],
+    options: [
+      "Simple Past Tense",
+      "Simple Present Tense",
+      "Past Perfect Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "Have + subject + past participle is the interrogative structure of the Present Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-388",
     question: "Identify the tense: \"Has she been working since morning?\"",
-    options: ["Present Continuous Tense", "Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Present Perfect Tense"],
+    options: [
+      "Present Continuous Tense",
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Present Perfect Tense",
+    ],
     correctIndex: 1,
     explanation: "Has + subject + been + verb-ing indicates a Present Perfect Continuous question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-389",
     question: "Identify the tense: \"Did you attend the class yesterday?\"",
-    options: ["Simple Present Tense", "Past Continuous Tense", "Simple Past Tense", "Past Perfect Tense"],
+    options: [
+      "Simple Present Tense",
+      "Past Continuous Tense",
+      "Simple Past Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 2,
     explanation: "Did + subject + base verb is the interrogative structure of the Simple Past Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-390",
     question: "Identify the tense: \"Were they watching television?\"",
-    options: ["Past Continuous Tense", "Present Continuous Tense", "Simple Past Tense", "Past Perfect Tense"],
+    options: [
+      "Past Continuous Tense",
+      "Present Continuous Tense",
+      "Simple Past Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 0,
-    explanation: "Were + subject + verb-ing indicates a Past Continuous question.",
+    explanation:
+        "Were + subject + verb-ing indicates a Past Continuous question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-391",
     question: "Identify the tense: \"Had he completed the assignment?\"",
-    options: ["Present Perfect Tense", "Simple Past Tense", "Future Perfect Tense", "Past Perfect Tense"],
+    options: [
+      "Present Perfect Tense",
+      "Simple Past Tense",
+      "Future Perfect Tense",
+      "Past Perfect Tense",
+    ],
     correctIndex: 3,
-    explanation: "Had + subject + past participle indicates a Past Perfect question.",
+    explanation:
+        "Had + subject + past participle indicates a Past Perfect question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-392",
     question: "Identify the tense: \"Had they been waiting for a long time?\"",
-    options: ["Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Past Continuous Tense", "Future Perfect Continuous Tense"],
+    options: [
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Past Continuous Tense",
+      "Future Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "Had + subject + been + verb-ing is the interrogative structure of the Past Perfect Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-393",
     question: "Identify the tense: \"Will you come to my house tomorrow?\"",
-    options: ["Future Continuous Tense", "Simple Present Tense", "Simple Future Tense", "Future Perfect Tense"],
+    options: [
+      "Future Continuous Tense",
+      "Simple Present Tense",
+      "Simple Future Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 2,
     explanation: "Will + subject + base verb is the interrogative structure of the Simple Future Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-394",
     question: "Identify the tense: \"Will she be studying tonight?\"",
-    options: ["Future Continuous Tense", "Future Perfect Tense", "Present Continuous Tense", "Simple Future Tense"],
+    options: [
+      "Future Continuous Tense",
+      "Future Perfect Tense",
+      "Present Continuous Tense",
+      "Simple Future Tense",
+    ],
     correctIndex: 0,
     explanation: "Will + subject + be + verb-ing indicates a Future Continuous question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-395",
     question: "Identify the tense: \"Will they have completed the work by tomorrow?\"",
-    options: ["Simple Future Tense", "Present Perfect Tense", "Future Continuous Tense", "Future Perfect Tense"],
+    options: [
+      "Simple Future Tense",
+      "Present Perfect Tense",
+      "Future Continuous Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "Will + subject + have + past participle is the interrogative structure of the Future Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-396",
     question: "Identify the tense: \"Will he have been working for six hours by evening?\"",
-    options: ["Past Perfect Continuous Tense", "Future Perfect Continuous Tense", "Future Continuous Tense", "Present Perfect Continuous Tense"],
+    options: [
+      "Past Perfect Continuous Tense",
+      "Future Perfect Continuous Tense",
+      "Future Continuous Tense",
+      "Present Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "Will + subject + have been + verb-ing identifies a Future Perfect Continuous question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-397",
     question: "Identify the tense: \"She has not received the letter yet.\"",
-    options: ["Simple Past Tense", "Past Perfect Tense", "Present Perfect Tense", "Simple Present Tense"],
+    options: [
+      "Simple Past Tense",
+      "Past Perfect Tense",
+      "Present Perfect Tense",
+      "Simple Present Tense",
+    ],
     correctIndex: 2,
     explanation: "Has not + past participle is the negative structure of the Present Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-398",
     question: "Identify the tense: \"He was not attending the class.\"",
-    options: ["Past Continuous Tense", "Present Continuous Tense", "Simple Past Tense", "Past Perfect Continuous Tense"],
+    options: [
+      "Past Continuous Tense",
+      "Present Continuous Tense",
+      "Simple Past Tense",
+      "Past Perfect Continuous Tense",
+    ],
     correctIndex: 0,
     explanation: "Was not + verb-ing indicates the negative form of the Past Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-399",
-    question: "Identify the tense: \"They will not have reached home by midnight.\"",
-    options: ["Simple Future Tense", "Future Continuous Tense", "Past Perfect Tense", "Future Perfect Tense"],
+    question:
+        "Identify the tense: \"They will not have reached home by midnight.\"",
+    options: [
+      "Simple Future Tense",
+      "Future Continuous Tense",
+      "Past Perfect Tense",
+      "Future Perfect Tense",
+    ],
     correctIndex: 3,
     explanation: "Will not have + past participle indicates the negative Future Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-400",
     question: "Identify the tense: \"She had not been feeling well for several days.\"",
-    options: ["Present Perfect Continuous Tense", "Past Perfect Continuous Tense", "Past Continuous Tense", "Future Perfect Continuous Tense"],
+    options: [
+      "Present Perfect Continuous Tense",
+      "Past Perfect Continuous Tense",
+      "Past Continuous Tense",
+      "Future Perfect Continuous Tense",
+    ],
     correctIndex: 1,
     explanation: "Had not been + verb-ing is the negative structure of the Past Perfect Continuous Tense.",
   ),
@@ -2819,7 +3368,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-403",
-    question: "Identify the incorrect part: \"They has completed their homework.\"",
+    question:
+        "Identify the incorrect part: \"They has completed their homework.\"",
     options: ["has", "They", "completed", "their homework"],
     correctIndex: 0,
     explanation: "The plural subject \"they\" requires \"have\" in the Present Perfect Tense.",
@@ -2829,32 +3379,37 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Identify the incorrect part: \"I am study English now.\"",
     options: ["I", "am", "English now", "study"],
     correctIndex: 3,
-    explanation: "The Present Continuous Tense requires the ing form of the main verb.",
+    explanation:
+        "The Present Continuous Tense requires the ing form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-405",
-    question: "Identify the incorrect part: \"He did not went to school yesterday.\"",
+    question:
+        "Identify the incorrect part: \"He did not went to school yesterday.\"",
     options: ["He", "went", "did not", "yesterday"],
     correctIndex: 1,
     explanation: "The base form of the verb must be used after \"did not\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-406",
-    question: "Identify the incorrect part: \"She have been working since morning.\"",
+    question:
+        "Identify the incorrect part: \"She have been working since morning.\"",
     options: ["She", "been working", "have", "since morning"],
     correctIndex: 2,
     explanation: "The singular subject \"she\" requires \"has been\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-407",
-    question: "Identify the incorrect part: \"They was playing cricket yesterday.\"",
+    question:
+        "Identify the incorrect part: \"They was playing cricket yesterday.\"",
     options: ["was", "They", "playing", "yesterday"],
     correctIndex: 0,
     explanation: "The plural subject \"they\" requires \"were\" in the Past Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-408",
-    question: "Identify the incorrect part: \"He will goes to Delhi tomorrow.\"",
+    question:
+        "Identify the incorrect part: \"He will goes to Delhi tomorrow.\"",
     options: ["He", "will", "tomorrow", "goes"],
     correctIndex: 3,
     explanation: "The base form of the verb is used after \"will\".",
@@ -2868,7 +3423,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-410",
-    question: "Identify the incorrect part: \"I have been waiting since two hours.\"",
+    question:
+        "Identify the incorrect part: \"I have been waiting since two hours.\"",
     options: ["I", "have been waiting", "since", "two hours"],
     correctIndex: 2,
     explanation: "\"For\" is used with a duration of time, while \"since\" is used with a starting point.",
@@ -2878,21 +3434,25 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Identify the incorrect part: \"He had ate his lunch before I arrived.\"",
     options: ["ate", "He", "had", "before I arrived"],
     correctIndex: 0,
-    explanation: "The Past Perfect Tense requires the past participle \"eaten\".",
+    explanation:
+        "The Past Perfect Tense requires the past participle \"eaten\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-412",
     question: "Identify the incorrect part: \"We is going to the market.\"",
     options: ["We", "going", "to the market", "is"],
     correctIndex: 3,
-    explanation: "The subject \"we\" requires \"are\" in the Present Continuous Tense.",
+    explanation:
+        "The subject \"we\" requires \"are\" in the Present Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-413",
-    question: "Identify the incorrect part: \"My mother cook food every morning.\"",
+    question:
+        "Identify the incorrect part: \"My mother cook food every morning.\"",
     options: ["My mother", "cook", "food", "every morning"],
     correctIndex: 1,
-    explanation: "A third-person singular subject requires the verb with s or es.",
+    explanation:
+        "A third-person singular subject requires the verb with s or es.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-414",
@@ -2903,7 +3463,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-415",
-    question: "Identify the incorrect part: \"He has been living here for 2015.\"",
+    question:
+        "Identify the incorrect part: \"He has been living here for 2015.\"",
     options: ["for", "He", "has been living", "here"],
     correctIndex: 0,
     explanation: "\"Since\" is used with a specific starting year.",
@@ -2917,17 +3478,20 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-417",
-    question: "Identify the incorrect part: \"She had been work for three hours.\"",
+    question:
+        "Identify the incorrect part: \"She had been work for three hours.\"",
     options: ["She", "work", "had been", "for three hours"],
     correctIndex: 1,
-    explanation: "The Past Perfect Continuous Tense requires had been + verb-ing.",
+    explanation:
+        "The Past Perfect Continuous Tense requires had been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-418",
     question: "Identify the incorrect part: \"He will have finish his work by tomorrow.\"",
     options: ["He", "will have", "finish", "by tomorrow"],
     correctIndex: 2,
-    explanation: "The Future Perfect Tense requires will have + past participle.",
+    explanation:
+        "The Future Perfect Tense requires will have + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-419",
@@ -2946,140 +3510,247 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-421",
     question: "Choose the correct sentence.",
-    options: ["He do his homework every day.", "He does his homework every day.", "He doing his homework every day.", "He have do his homework every day."],
+    options: [
+      "He do his homework every day.",
+      "He does his homework every day.",
+      "He doing his homework every day.",
+      "He have do his homework every day.",
+    ],
     correctIndex: 1,
     explanation: "The third-person singular subject \"he\" requires \"does\" in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-422",
     question: "Choose the correct sentence.",
-    options: ["She is cook dinner now.", "She are cooking dinner now.", "She is cooking dinner now.", "She am cooking dinner now."],
+    options: [
+      "She is cook dinner now.",
+      "She are cooking dinner now.",
+      "She is cooking dinner now.",
+      "She am cooking dinner now.",
+    ],
     correctIndex: 2,
     explanation: "The correct Present Continuous structure is subject + is/am/are + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-423",
     question: "Choose the correct sentence.",
-    options: ["They have finished their work.", "They has finished their work.", "They have finish their work.", "They have finishing their work."],
+    options: [
+      "They have finished their work.",
+      "They has finished their work.",
+      "They have finish their work.",
+      "They have finishing their work.",
+    ],
     correctIndex: 0,
-    explanation: "The Present Perfect structure with a plural subject is have + V3.",
+    explanation:
+        "The Present Perfect structure with a plural subject is have + V3.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-424",
     question: "Choose the correct sentence.",
-    options: ["I has been reading for an hour.", "I have been read for an hour.", "I have reading for an hour.", "I have been reading for an hour."],
+    options: [
+      "I has been reading for an hour.",
+      "I have been read for an hour.",
+      "I have reading for an hour.",
+      "I have been reading for an hour.",
+    ],
     correctIndex: 3,
     explanation: "The Present Perfect Continuous structure with \"I\" is have been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-425",
     question: "Choose the correct sentence.",
-    options: ["He did not came yesterday.", "He did not come yesterday.", "He did not comes yesterday.", "He did not coming yesterday."],
+    options: [
+      "He did not came yesterday.",
+      "He did not come yesterday.",
+      "He did not comes yesterday.",
+      "He did not coming yesterday.",
+    ],
     correctIndex: 1,
     explanation: "The main verb remains in its base form after \"did not\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-426",
     question: "Choose the correct sentence.",
-    options: ["We was watching television.", "We were watch television.", "We were watching television.", "We were watches television."],
+    options: [
+      "We was watching television.",
+      "We were watch television.",
+      "We were watching television.",
+      "We were watches television.",
+    ],
     correctIndex: 2,
-    explanation: "The correct Past Continuous structure with \"we\" is were + verb-ing.",
+    explanation:
+        "The correct Past Continuous structure with \"we\" is were + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-427",
     question: "Choose the correct sentence.",
-    options: ["She had completed her assignment.", "She had complete her assignment.", "She had completing her assignment.", "She had completes her assignment."],
+    options: [
+      "She had completed her assignment.",
+      "She had complete her assignment.",
+      "She had completing her assignment.",
+      "She had completes her assignment.",
+    ],
     correctIndex: 0,
     explanation: "The Past Perfect Tense requires had + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-428",
     question: "Choose the correct sentence.",
-    options: ["They had been play for two hours.", "They had been played for two hours.", "They had playing for two hours.", "They had been playing for two hours."],
+    options: [
+      "They had been play for two hours.",
+      "They had been played for two hours.",
+      "They had playing for two hours.",
+      "They had been playing for two hours.",
+    ],
     correctIndex: 3,
-    explanation: "The Past Perfect Continuous structure is had been + verb-ing.",
+    explanation:
+        "The Past Perfect Continuous structure is had been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-429",
     question: "Choose the correct sentence.",
-    options: ["I will helps you tomorrow.", "I will help you tomorrow.", "I will helped you tomorrow.", "I will helping you tomorrow."],
+    options: [
+      "I will helps you tomorrow.",
+      "I will help you tomorrow.",
+      "I will helped you tomorrow.",
+      "I will helping you tomorrow.",
+    ],
     correctIndex: 1,
-    explanation: "The Simple Future Tense requires will + base form of the verb.",
+    explanation:
+        "The Simple Future Tense requires will + base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-430",
     question: "Choose the correct sentence.",
-    options: ["She will be study at this time tomorrow.", "She will studying at this time tomorrow.", "She will be studying at this time tomorrow.", "She will be studies at this time tomorrow."],
+    options: [
+      "She will be study at this time tomorrow.",
+      "She will studying at this time tomorrow.",
+      "She will be studying at this time tomorrow.",
+      "She will be studies at this time tomorrow.",
+    ],
     correctIndex: 2,
     explanation: "The Future Continuous structure is will be + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-431",
     question: "Choose the correct sentence.",
-    options: ["He will have completed the project by Monday.", "He will has completed the project by Monday.", "He will have complete the project by Monday.", "He will have completing the project by Monday."],
+    options: [
+      "He will have completed the project by Monday.",
+      "He will has completed the project by Monday.",
+      "He will have complete the project by Monday.",
+      "He will have completing the project by Monday.",
+    ],
     correctIndex: 0,
-    explanation: "The Future Perfect Tense requires will have + past participle.",
+    explanation:
+        "The Future Perfect Tense requires will have + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-432",
     question: "Choose the correct sentence.",
-    options: ["She will have been work for five hours.", "She will has been working for five hours.", "She will have working for five hours.", "She will have been working for five hours."],
+    options: [
+      "She will have been work for five hours.",
+      "She will has been working for five hours.",
+      "She will have working for five hours.",
+      "She will have been working for five hours.",
+    ],
     correctIndex: 3,
-    explanation: "The Future Perfect Continuous structure is will have been + verb-ing.",
+    explanation:
+        "The Future Perfect Continuous structure is will have been + verb-ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-433",
     question: "Choose the correct sentence.",
-    options: ["He is knowing the answer.", "He knows the answer.", "He know the answer.", "He does knows the answer."],
+    options: [
+      "He is knowing the answer.",
+      "He knows the answer.",
+      "He know the answer.",
+      "He does knows the answer.",
+    ],
     correctIndex: 1,
     explanation: "\"Know\" is a stative verb and is generally used in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-434",
     question: "Choose the correct sentence.",
-    options: ["I am believing you.", "I believes you.", "I believe you.", "I does believe you."],
+    options: [
+      "I am believing you.",
+      "I believes you.",
+      "I believe you.",
+      "I does believe you.",
+    ],
     correctIndex: 2,
     explanation: "\"Believe\" generally expresses a state of mind and is used in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-435",
     question: "Choose the correct sentence.",
-    options: ["She has lived here since 2020.", "She has lived here for 2020.", "She have lived here since 2020.", "She has live here since 2020."],
+    options: [
+      "She has lived here since 2020.",
+      "She has lived here for 2020.",
+      "She have lived here since 2020.",
+      "She has live here since 2020.",
+    ],
     correctIndex: 0,
     explanation: "The Present Perfect structure is has + V3, and \"since\" is used with a starting year.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-436",
     question: "Choose the correct sentence.",
-    options: ["Did you went to school yesterday?", "Did you gone to school yesterday?", "Did you going to school yesterday?", "Did you go to school yesterday?"],
+    options: [
+      "Did you went to school yesterday?",
+      "Did you gone to school yesterday?",
+      "Did you going to school yesterday?",
+      "Did you go to school yesterday?",
+    ],
     correctIndex: 3,
     explanation: "Simple Past questions require did + subject + base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-437",
     question: "Choose the correct sentence.",
-    options: ["The sun rise in the east.", "The sun rises in the east.", "The sun rising in the east.", "The sun have rise in the east."],
+    options: [
+      "The sun rise in the east.",
+      "The sun rises in the east.",
+      "The sun rising in the east.",
+      "The sun have rise in the east.",
+    ],
     correctIndex: 1,
     explanation: "Universal truths are expressed in the Simple Present Tense, and \"the sun\" is singular.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-438",
     question: "Choose the correct sentence.",
-    options: ["She have not received the letter yet.", "She has not receive the letter yet.", "She has not received the letter yet.", "She has not receiving the letter yet."],
+    options: [
+      "She have not received the letter yet.",
+      "She has not receive the letter yet.",
+      "She has not received the letter yet.",
+      "She has not receiving the letter yet.",
+    ],
     correctIndex: 2,
-    explanation: "The negative Present Perfect structure is has not + past participle.",
+    explanation:
+        "The negative Present Perfect structure is has not + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-439",
     question: "Choose the correct sentence.",
-    options: ["The train had left before we arrived.", "The train had leave before we arrived.", "The train has left before we arrived.", "The train had leaving before we arrived."],
+    options: [
+      "The train had left before we arrived.",
+      "The train had leave before we arrived.",
+      "The train has left before we arrived.",
+      "The train had leaving before we arrived.",
+    ],
     correctIndex: 0,
     explanation: "The earlier completed past action is expressed using had + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-440",
     question: "Choose the correct sentence.",
-    options: ["If you will study hard, you will pass.", "If you studies hard, you will pass.", "If you studying hard, you will pass.", "If you study hard, you will pass."],
+    options: [
+      "If you will study hard, you will pass.",
+      "If you studies hard, you will pass.",
+      "If you studying hard, you will pass.",
+      "If you study hard, you will pass.",
+    ],
     correctIndex: 3,
     explanation: "In the first conditional, the if-clause normally uses the Simple Present Tense, and the main clause uses will + base verb.",
   ),
@@ -3095,7 +3766,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Look! The children _____ in the rain.",
     options: ["played", "play", "are playing", "had played"],
     correctIndex: 2,
-    explanation: "\"Look!\" indicates an action happening at the present moment.",
+    explanation:
+        "\"Look!\" indicates an action happening at the present moment.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-443",
@@ -3121,14 +3793,24 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-446",
     question: "At this time tomorrow, I _____ to Patna.",
-    options: ["travelled", "have travelled", "will be travelling", "was travelling"],
+    options: [
+      "travelled",
+      "have travelled",
+      "will be travelling",
+      "was travelling",
+    ],
     correctIndex: 2,
     explanation: "The Future Continuous Tense describes an action that will be in progress at a specified future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-447",
     question: "By next Friday, they _____ the project.",
-    options: ["will have completed", "had completed", "have completed", "were completing"],
+    options: [
+      "will have completed",
+      "had completed",
+      "have completed",
+      "were completing",
+    ],
     correctIndex: 0,
     explanation: "The project will be completed before a future deadline.",
   ),
@@ -3137,7 +3819,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "The earth _____ around the sun.",
     options: ["moved", "is moving", "has moved", "moves"],
     correctIndex: 3,
-    explanation: "The Simple Present Tense is used for general scientific facts.",
+    explanation:
+        "The Simple Present Tense is used for general scientific facts.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-449",
@@ -3151,7 +3834,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She _____ just finished her lunch.",
     options: ["have", "is", "has", "does"],
     correctIndex: 2,
-    explanation: "The Present Perfect structure with \"she\" is has + past participle.",
+    explanation:
+        "The Present Perfect structure with \"she\" is has + past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-451",
@@ -3221,7 +3905,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She _____ in this school since 2019 and still teaches here.",
     options: ["taught", "was teaching", "had taught", "has been teaching"],
     correctIndex: 3,
-    explanation: "The teaching began in the past and continues into the present.",
+    explanation:
+        "The teaching began in the past and continues into the present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-461",
@@ -3242,12 +3927,18 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "Water _____ when its temperature reaches the freezing point under normal conditions.",
     options: ["freezes", "froze", "has frozen", "was freezing"],
     correctIndex: 0,
-    explanation: "General scientific facts are expressed in the Simple Present Tense.",
+    explanation:
+        "General scientific facts are expressed in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-464",
     question: "By the time you arrive tomorrow, we _____ our dinner.",
-    options: ["had finished", "have finished", "were finishing", "will have finished"],
+    options: [
+      "had finished",
+      "have finished",
+      "were finishing",
+      "will have finished",
+    ],
     correctIndex: 3,
     explanation: "Dinner will be completed before another future event.",
   ),
@@ -3263,7 +3954,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "At nine o'clock tomorrow morning, the students _____ their examination.",
     options: ["took", "have taken", "will be taking", "were taking"],
     correctIndex: 2,
-    explanation: "The examination will be in progress at a particular future time.",
+    explanation:
+        "The examination will be in progress at a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-467",
@@ -3275,7 +3967,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-468",
     question: "The ground was wet because it _____ all night.",
-    options: ["has been raining", "is raining", "will rain", "had been raining"],
+    options: [
+      "has been raining",
+      "is raining",
+      "will rain",
+      "had been raining",
+    ],
     correctIndex: 3,
     explanation: "The Past Perfect Continuous Tense describes the earlier continuing action that caused a past result.",
   ),
@@ -3331,23 +4028,36 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-476",
     question: "They _____ cricket for two hours when it started raining.",
-    options: ["have been playing", "are playing", "will be playing", "had been playing"],
+    options: [
+      "have been playing",
+      "are playing",
+      "will be playing",
+      "had been playing",
+    ],
     correctIndex: 3,
-    explanation: "The activity continued for a period before another past event.",
+    explanation:
+        "The activity continued for a period before another past event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-477",
     question: "I _____ my homework yet.",
-    options: ["did not complete", "have not completed", "am not complete", "had not completing"],
+    options: [
+      "did not complete",
+      "have not completed",
+      "am not complete",
+      "had not completing",
+    ],
     correctIndex: 1,
     explanation: "The Present Perfect Tense with \"yet\" indicates an action that remains incomplete up to the present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-478",
-    question: "When the teacher entered the classroom, the students _____ loudly.",
+    question:
+        "When the teacher entered the classroom, the students _____ loudly.",
     options: ["talk", "have talked", "were talking", "will talk"],
     correctIndex: 2,
-    explanation: "Talking was an ongoing action at the time of the teacher's arrival.",
+    explanation:
+        "Talking was an ongoing action at the time of the teacher's arrival.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-479",
@@ -3359,9 +4069,15 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-480",
     question: "By tomorrow evening, the mechanic _____ my bicycle.",
-    options: ["had repaired", "has repaired", "was repairing", "will have repaired"],
+    options: [
+      "had repaired",
+      "has repaired",
+      "was repairing",
+      "will have repaired",
+    ],
     correctIndex: 3,
-    explanation: "The repair work will be completed before a specified future time.",
+    explanation:
+        "The repair work will be completed before a specified future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-481",
@@ -3387,7 +4103,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-484",
     question: "At this time next week, we _____ in the mountains.",
-    options: ["travelled", "have travelled", "were travelling", "will be travelling"],
+    options: [
+      "travelled",
+      "have travelled",
+      "were travelling",
+      "will be travelling",
+    ],
     correctIndex: 3,
     explanation: "The Future Continuous Tense describes an activity in progress at a future time.",
   ),
@@ -3401,7 +4122,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-486",
     question: "She was exhausted because she _____ all day.",
-    options: ["has been working", "is working", "had been working", "will have been working"],
+    options: [
+      "has been working",
+      "is working",
+      "had been working",
+      "will have been working",
+    ],
     correctIndex: 2,
     explanation: "The Past Perfect Continuous Tense explains a past condition caused by an earlier continuing activity.",
   ),
@@ -3410,11 +4136,13 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "My father _____ the newspaper every morning.",
     options: ["reads", "read yesterday", "reading", "have read"],
     correctIndex: 0,
-    explanation: "A regular daily activity is expressed in the Simple Present Tense.",
+    explanation:
+        "A regular daily activity is expressed in the Simple Present Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-488",
-    question: "By next January, he _____ working in this company for twenty years.",
+    question:
+        "By next January, he _____ working in this company for twenty years.",
     options: ["has been", "had been", "is", "will have been"],
     correctIndex: 3,
     explanation: "The duration of employment up to a future date requires the Future Perfect Continuous Tense.",
@@ -3443,7 +4171,12 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-492",
     question: "I _____ my assignment before you return tomorrow.",
-    options: ["had completed", "completed", "was completing", "will have completed"],
+    options: [
+      "had completed",
+      "completed",
+      "was completing",
+      "will have completed",
+    ],
     correctIndex: 3,
     explanation: "The Future Perfect Tense expresses completion before another future event.",
   ),
@@ -3470,7 +4203,8 @@ const List<EnglishGrammarMcq> chapter01Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-496",
-    question: "By the time the doctor arrived, the patient _____ consciousness.",
+    question:
+        "By the time the doctor arrived, the patient _____ consciousness.",
     options: ["has regained", "will regain", "is regaining", "had regained"],
     correctIndex: 3,
     explanation: "Regaining consciousness occurred before the doctor's arrival in the past.",
@@ -3480,14 +4214,21 @@ const List<EnglishGrammarMcq> chapter01Questions = [
     question: "She _____ her room since morning and has not finished yet.",
     options: ["cleaned", "has been cleaning", "had cleaned", "will clean"],
     correctIndex: 1,
-    explanation: "The cleaning started in the past and continues into the present.",
+    explanation:
+        "The cleaning started in the past and continues into the present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-498",
     question: "Tomorrow at noon, the workers _____ the road.",
-    options: ["repaired", "have repaired", "will be repairing", "were repairing"],
+    options: [
+      "repaired",
+      "have repaired",
+      "will be repairing",
+      "were repairing",
+    ],
     correctIndex: 2,
-    explanation: "The repair work will be in progress at a particular future time.",
+    explanation:
+        "The repair work will be in progress at a particular future time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-01-499",

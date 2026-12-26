@@ -158,7 +158,8 @@ class GrammarCurriculumScreen extends StatelessWidget {
         children: [
           VisionPremiumBanner(
             title: curriculum.title,
-            description: '$class10EnglishGrammarQuestionCount MCQs across '
+            description:
+                '$class10EnglishGrammarQuestionCount MCQs across '
                 '${class10EnglishGrammarChapters.length} chapters',
             icon: Icons.translate_outlined,
           ),

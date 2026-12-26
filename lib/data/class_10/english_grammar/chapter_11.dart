@@ -15,7 +15,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the proper noun in the sentence: \"Ramesh lives in a village.\"",
     options: ["Ramesh", "Lives", "In", "Village"],
     correctIndex: 0,
-    explanation: "\"Ramesh\" is the specific name of a person, so it is a proper noun.",
+    explanation:
+        "\"Ramesh\" is the specific name of a person, so it is a proper noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-003",
@@ -36,7 +37,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the collective noun.",
     options: ["Student", "Book", "Team", "Pencil"],
     correctIndex: 2,
-    explanation: "\"Team\" refers to a group of people working or playing together.",
+    explanation:
+        "\"Team\" refers to a group of people working or playing together.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-006",
@@ -50,7 +52,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the abstract noun in the sentence: \"Kindness is a great virtue.\"",
     options: ["Is", "Great", "A", "Kindness"],
     correctIndex: 3,
-    explanation: "\"Kindness\" names a quality that cannot be physically touched.",
+    explanation:
+        "\"Kindness\" names a quality that cannot be physically touched.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-008",
@@ -78,14 +81,16 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a countable noun?",
     options: ["Water", "Milk", "Sugar", "Apple"],
     correctIndex: 3,
-    explanation: "Apples can be counted individually, so \"apple\" is a countable noun.",
+    explanation:
+        "Apples can be counted individually, so \"apple\" is a countable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-012",
     question: "Which of the following is an uncountable noun?",
     options: ["Pen", "Rice", "Chair", "Student"],
     correctIndex: 1,
-    explanation: "\"Rice\" is generally treated as an uncountable noun in English.",
+    explanation:
+        "\"Rice\" is generally treated as an uncountable noun in English.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-013",
@@ -113,14 +118,16 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What is the plural form of \"mouse\"?",
     options: ["Mouses", "Mice", "Mousees", "Mices"],
     correctIndex: 1,
-    explanation: "When referring to the animal, the plural of \"mouse\" is \"mice\".",
+    explanation:
+        "When referring to the animal, the plural of \"mouse\" is \"mice\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-017",
     question: "Which of the following is a singular noun?",
     options: ["Boys", "Children", "Girl", "Books"],
     correctIndex: 2,
-    explanation: "A singular noun refers to one person, animal, place or thing.",
+    explanation:
+        "A singular noun refers to one person, animal, place or thing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-018",
@@ -197,7 +204,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "A group of ships is called a _____.",
     options: ["Crowd", "Fleet", "Flock", "Team"],
     correctIndex: 1,
-    explanation: "\"Fleet\" is a collective noun referring to a group of ships.",
+    explanation:
+        "\"Fleet\" is a collective noun referring to a group of ships.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-029",
@@ -211,7 +219,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "A group of bees is called a _____.",
     options: ["Swarm", "Crowd", "Class", "Fleet"],
     correctIndex: 0,
-    explanation: "\"Swarm\" is a collective noun used for a large group of bees.",
+    explanation:
+        "\"Swarm\" is a collective noun used for a large group of bees.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-031",
@@ -236,10 +245,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-034",
-    question: "Identify the abstract noun: \"We should always speak the truth.\"",
+    question:
+        "Identify the abstract noun: \"We should always speak the truth.\"",
     options: ["Truth", "Speak", "Always", "We"],
     correctIndex: 0,
-    explanation: "\"Truth\" names an abstract concept rather than a physical object.",
+    explanation:
+        "\"Truth\" names an abstract concept rather than a physical object.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-035",
@@ -316,7 +327,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which noun has the same singular and plural forms?",
     options: ["Horse", "Dog", "Sheep", "Cow"],
     correctIndex: 2,
-    explanation: "\"Sheep\" remains unchanged in both singular and plural forms.",
+    explanation:
+        "\"Sheep\" remains unchanged in both singular and plural forms.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-046",
@@ -335,7 +347,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-048",
     question: "Choose the correct expression.",
-    options: ["An information", "Some information", "Many informations", "Two informations"],
+    options: [
+      "An information",
+      "Some information",
+      "Many informations",
+      "Two informations",
+    ],
     correctIndex: 1,
     explanation: "\"Information\" is an uncountable noun and does not normally take a plural form.",
   ),
@@ -351,7 +368,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is an abstract noun?",
     options: ["Freedom", "Mountain", "School", "River"],
     correctIndex: 0,
-    explanation: "\"Freedom\" names a state or condition rather than a physical object.",
+    explanation:
+        "\"Freedom\" names a state or condition rather than a physical object.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-051",
@@ -362,7 +380,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-052",
-    question: "What is the feminine gender of \"actor\" in traditional grammar?",
+    question:
+        "What is the feminine gender of \"actor\" in traditional grammar?",
     options: ["Actoress", "Actora", "Actorine", "Actress"],
     correctIndex: 3,
     explanation: "\"Actress\" is the traditional feminine form of \"actor\", although \"actor\" is also commonly used for any gender.",
@@ -446,7 +465,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-064",
-    question: "Choose the correct possessive form for a bag belonging to one girl.",
+    question:
+        "Choose the correct possessive form for a bag belonging to one girl.",
     options: ["Girls bag", "Girls' bag", "Girl bag", "Girl's bag"],
     correctIndex: 3,
     explanation: "We add an apostrophe followed by s to a singular noun to show possession.",
@@ -454,7 +474,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-065",
     question: "Choose the correct possessive form for a classroom belonging to several boys.",
-    options: ["Boys' classroom", "Boy's classroom", "Boys classroom", "Boy classroom"],
+    options: [
+      "Boys' classroom",
+      "Boy's classroom",
+      "Boys classroom",
+      "Boy classroom",
+    ],
     correctIndex: 0,
     explanation: "For a regular plural noun ending in s, we add an apostrophe after s to show possession.",
   ),
@@ -470,26 +495,34 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a proper noun?",
     options: ["Month", "January", "Week", "Day"],
     correctIndex: 1,
-    explanation: "Names of months are proper nouns and begin with capital letters.",
+    explanation:
+        "Names of months are proper nouns and begin with capital letters.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-068",
     question: "Identify the noun functioning as the subject: \"The farmer grows wheat.\"",
     options: ["Grows", "The", "Wheat", "Farmer"],
     correctIndex: 3,
-    explanation: "\"Farmer\" is the noun that performs the action of growing wheat.",
+    explanation:
+        "\"Farmer\" is the noun that performs the action of growing wheat.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-069",
     question: "Identify the noun functioning as the object: \"She purchased a dress.\"",
     options: ["Dress", "She", "Purchased", "A"],
     correctIndex: 0,
-    explanation: "\"Dress\" is the noun receiving the action of the verb \"purchased\".",
+    explanation:
+        "\"Dress\" is the noun receiving the action of the verb \"purchased\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-070",
     question: "Which sentence contains a collective noun?",
-    options: ["Ravi is a good boy.", "Gold is expensive.", "The committee made a decision.", "Honesty is the best policy."],
+    options: [
+      "Ravi is a good boy.",
+      "Gold is expensive.",
+      "The committee made a decision.",
+      "Honesty is the best policy.",
+    ],
     correctIndex: 2,
     explanation: "\"Committee\" refers to a group of people appointed for a particular purpose.",
   ),
@@ -519,7 +552,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Ramesh is my friend. _____ lives in Patna.",
     options: ["She", "It", "He", "They"],
     correctIndex: 2,
-    explanation: "\"He\" replaces the name Ramesh and functions as the subject.",
+    explanation:
+        "\"He\" replaces the name Ramesh and functions as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-075",
@@ -596,7 +630,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a reflexive pronoun?",
     options: ["Himself", "His", "Him", "He"],
     correctIndex: 0,
-    explanation: "A reflexive pronoun refers back to the subject of the sentence.",
+    explanation:
+        "A reflexive pronoun refers back to the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-086",
@@ -617,7 +652,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "They enjoyed _____ at the picnic.",
     options: ["Their", "Theirs", "Them", "Themselves"],
     correctIndex: 3,
-    explanation: "\"Themselves\" is the reflexive pronoun corresponding to \"they\".",
+    explanation:
+        "\"Themselves\" is the reflexive pronoun corresponding to \"they\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-089",
@@ -666,7 +702,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ are the mountains in the distance.",
     options: ["This", "Those", "That", "It"],
     correctIndex: 1,
-    explanation: "\"Those\" is used to point to plural persons or things at a distance.",
+    explanation:
+        "\"Those\" is used to point to plural persons or things at a distance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-096",
@@ -680,7 +717,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ is knocking at the door?",
     options: ["Who", "Which", "Whose", "Whom"],
     correctIndex: 0,
-    explanation: "\"Who\" is used to ask about the person performing an action.",
+    explanation:
+        "\"Who\" is used to ask about the person performing an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-098",
@@ -722,7 +760,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "This is the book _____ I purchased yesterday.",
     options: ["Which", "Who", "Whom", "Whose"],
     correctIndex: 0,
-    explanation: "\"Which\" is a relative pronoun used to refer to things and animals.",
+    explanation:
+        "\"Which\" is a relative pronoun used to refer to things and animals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-104",
@@ -757,7 +796,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ is ready for the examination.",
     options: ["They", "These", "Everyone", "We"],
     correctIndex: 2,
-    explanation: "\"Everyone\" is an indefinite pronoun that takes a singular verb.",
+    explanation:
+        "\"Everyone\" is an indefinite pronoun that takes a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-109",
@@ -778,7 +818,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a distributive pronoun?",
     options: ["Each", "They", "Himself", "Who"],
     correctIndex: 0,
-    explanation: "A distributive pronoun refers to members of a group individually.",
+    explanation:
+        "A distributive pronoun refers to members of a group individually.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-112",
@@ -792,28 +833,32 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "There are two roads to the village. You may take _____ of them.",
     options: ["Every", "Either", "All", "Much"],
     correctIndex: 1,
-    explanation: "\"Either\" refers to one or the other of two persons or things.",
+    explanation:
+        "\"Either\" refers to one or the other of two persons or things.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-114",
     question: "Both answers are incorrect. _____ of them is correct.",
     options: ["Either", "Both", "Each", "Neither"],
     correctIndex: 3,
-    explanation: "\"Neither\" means not one and not the other of two alternatives.",
+    explanation:
+        "\"Neither\" means not one and not the other of two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-115",
     question: "Which of the following is a reciprocal pronoun?",
     options: ["Each other", "Himself", "Everyone", "Which"],
     correctIndex: 0,
-    explanation: "A reciprocal pronoun expresses a mutual action or relationship.",
+    explanation:
+        "A reciprocal pronoun expresses a mutual action or relationship.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-116",
     question: "The two brothers help _____.",
     options: ["Himself", "Itself", "Each other", "Myself"],
     correctIndex: 2,
-    explanation: "\"Each other\" indicates that both brothers help one another.",
+    explanation:
+        "\"Each other\" indicates that both brothers help one another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-117",
@@ -834,7 +879,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a first-person singular pronoun?",
     options: ["I", "You", "He", "They"],
     correctIndex: 0,
-    explanation: "\"I\" is a first-person singular pronoun referring to the speaker.",
+    explanation:
+        "\"I\" is a first-person singular pronoun referring to the speaker.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-120",
@@ -883,7 +929,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "This matter is between you and _____.",
     options: ["I", "My", "Mine", "Me"],
     correctIndex: 3,
-    explanation: "An object pronoun is required after the preposition \"between\".",
+    explanation:
+        "An object pronoun is required after the preposition \"between\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-127",
@@ -894,10 +941,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-128",
-    question: "Identify the indefinite pronoun: \"Anybody can solve this problem.\"",
+    question:
+        "Identify the indefinite pronoun: \"Anybody can solve this problem.\"",
     options: ["Can", "Solve", "Anybody", "Problem"],
     correctIndex: 2,
-    explanation: "\"Anybody\" refers to any person without specifying their identity.",
+    explanation:
+        "\"Anybody\" refers to any person without specifying their identity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-129",
@@ -909,9 +958,15 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-130",
     question: "Which sentence contains a reciprocal pronoun?",
-    options: ["She helped herself.", "He completed the work himself.", "Everyone attended the meeting.", "The friends supported one another."],
+    options: [
+      "She helped herself.",
+      "He completed the work himself.",
+      "Everyone attended the meeting.",
+      "The friends supported one another.",
+    ],
     correctIndex: 3,
-    explanation: "\"One another\" is a reciprocal pronoun expressing mutual support.",
+    explanation:
+        "\"One another\" is a reciprocal pronoun expressing mutual support.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-131",
@@ -951,7 +1006,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-136",
     question: "Which sentence contains an adjective of quality?",
-    options: ["I have three pens.", "She has some water.", "These books are mine.", "He is a clever student."],
+    options: [
+      "I have three pens.",
+      "She has some water.",
+      "These books are mine.",
+      "He is a clever student.",
+    ],
     correctIndex: 3,
     explanation: "\"Clever\" describes the quality of the student.",
   ),
@@ -993,16 +1053,23 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-142",
     question: "Which of the following is a definite numeral adjective in traditional grammar?",
-    options: ["Some students", "Many students", "Ten students", "Several students"],
+    options: [
+      "Some students",
+      "Many students",
+      "Ten students",
+      "Several students",
+    ],
     correctIndex: 2,
     explanation: "\"Ten\" indicates a definite and exact number.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-143",
-    question: "Identify the ordinal adjective: \"She secured the first position.\"",
+    question:
+        "Identify the ordinal adjective: \"She secured the first position.\"",
     options: ["She", "First", "Secured", "Position"],
     correctIndex: 1,
-    explanation: "An ordinal adjective indicates position or order in a series.",
+    explanation:
+        "An ordinal adjective indicates position or order in a series.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-144",
@@ -1020,15 +1087,22 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-146",
-    question: "Identify the demonstrative adjective: \"This book is interesting.\"",
+    question:
+        "Identify the demonstrative adjective: \"This book is interesting.\"",
     options: ["Book", "Interesting", "This", "Is"],
     correctIndex: 2,
-    explanation: "\"This\" points to a particular book and modifies the noun \"book\".",
+    explanation:
+        "\"This\" points to a particular book and modifies the noun \"book\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-147",
     question: "Which sentence contains a demonstrative adjective?",
-    options: ["This is mine.", "Those flowers are beautiful.", "He is my friend.", "She sings well."],
+    options: [
+      "This is mine.",
+      "Those flowers are beautiful.",
+      "He is my friend.",
+      "She sings well.",
+    ],
     correctIndex: 1,
     explanation: "\"Those\" modifies the noun \"flowers\" and points to particular flowers.",
   ),
@@ -1037,7 +1111,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ mangoes here in this basket are ripe.",
     options: ["This", "That", "It", "These"],
     correctIndex: 3,
-    explanation: "\"These\" is used before plural nouns referring to nearby things.",
+    explanation:
+        "\"These\" is used before plural nouns referring to nearby things.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-149",
@@ -1083,7 +1158,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-155",
-    question: "Identify the interrogative adjective: \"Which subject do you like?\"",
+    question:
+        "Identify the interrogative adjective: \"Which subject do you like?\"",
     options: ["Subject", "Which", "Like", "You"],
     correctIndex: 1,
     explanation: "\"Which\" modifies the noun \"subject\" and is used to ask a question.",
@@ -1097,10 +1173,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-157",
-    question: "Identify the interrogative adjective: \"What colour do you prefer?\"",
+    question:
+        "Identify the interrogative adjective: \"What colour do you prefer?\"",
     options: ["What", "Colour", "Prefer", "You"],
     correctIndex: 0,
-    explanation: "\"What\" modifies the noun \"colour\" and introduces a question.",
+    explanation:
+        "\"What\" modifies the noun \"colour\" and introduces a question.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-158",
@@ -1119,7 +1197,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-160",
     question: "Which sentence contains a distributive adjective?",
-    options: ["He is a tall boy.", "I have four pencils.", "This pen is mine.", "Neither answer is correct."],
+    options: [
+      "He is a tall boy.",
+      "I have four pencils.",
+      "This pen is mine.",
+      "Neither answer is correct.",
+    ],
     correctIndex: 3,
     explanation: "\"Neither\" modifies the noun \"answer\" and excludes both of two alternatives.",
   ),
@@ -1149,7 +1232,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What is the comparative degree of \"good\"?",
     options: ["Gooder", "Best", "More good", "Better"],
     correctIndex: 3,
-    explanation: "\"Good\" has irregular degrees of comparison: good, better and best.",
+    explanation:
+        "\"Good\" has irregular degrees of comparison: good, better and best.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-165",
@@ -1161,14 +1245,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-166",
     question: "What is the comparative degree of \"beautiful\"?",
-    options: ["Beautifuler", "Most beautiful", "More beautiful", "Beautifulest"],
+    options: [
+      "Beautifuler",
+      "Most beautiful",
+      "More beautiful",
+      "Beautifulest",
+    ],
     correctIndex: 2,
     explanation: "Longer adjectives generally use \"more\" to form the comparative degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-167",
     question: "What is the superlative degree of \"intelligent\"?",
-    options: ["Intelligenter", "Most intelligent", "More intelligent", "Intelligentest"],
+    options: [
+      "Intelligenter",
+      "Most intelligent",
+      "More intelligent",
+      "Intelligentest",
+    ],
     correctIndex: 1,
     explanation: "Longer adjectives generally use \"most\" to form the superlative degree.",
   ),
@@ -1205,14 +1299,16 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What is the comparative degree of \"much\"?",
     options: ["Mucher", "Most", "Muchest", "More"],
     correctIndex: 3,
-    explanation: "The degrees of comparison of \"much\" are much, more and most.",
+    explanation:
+        "The degrees of comparison of \"much\" are much, more and most.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-173",
     question: "What is the superlative degree of \"little\" when referring to quantity?",
     options: ["Least", "Less", "Littler", "Little"],
     correctIndex: 0,
-    explanation: "When referring to quantity, the degrees are little, less and least.",
+    explanation:
+        "When referring to quantity, the degrees are little, less and least.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-174",
@@ -1226,7 +1322,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Rohan is _____ than Mohan.",
     options: ["Tall", "Taller", "Tallest", "Most tall"],
     correctIndex: 1,
-    explanation: "The comparative degree is used when comparing two people or things.",
+    explanation:
+        "The comparative degree is used when comparing two people or things.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-176",
@@ -1240,12 +1337,18 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "This question is _____ than the previous one.",
     options: ["Easier", "Easy", "Easiest", "Easily"],
     correctIndex: 0,
-    explanation: "\"Than\" commonly follows an adjective in the comparative degree.",
+    explanation:
+        "\"Than\" commonly follows an adjective in the comparative degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-178",
     question: "She is the _____ student in her class.",
-    options: ["Intelligent", "More intelligent", "Most intelligent", "Intelligently"],
+    options: [
+      "Intelligent",
+      "More intelligent",
+      "Most intelligent",
+      "Intelligently",
+    ],
     correctIndex: 2,
     explanation: "The superlative degree compares one person with all others in a group.",
   ),
@@ -1254,7 +1357,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "My brother is as _____ as my father.",
     options: ["Taller", "Tall", "Tallest", "More tall"],
     correctIndex: 1,
-    explanation: "The positive degree is used in the structure \"as + adjective + as\".",
+    explanation:
+        "The positive degree is used in the structure \"as + adjective + as\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-180",
@@ -1266,14 +1370,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-181",
     question: "Choose the correct comparative sentence.",
-    options: ["Ravi is stronger than Mohan.", "Ravi is more stronger than Mohan.", "Ravi is strongest than Mohan.", "Ravi is strong than Mohan."],
+    options: [
+      "Ravi is stronger than Mohan.",
+      "Ravi is more stronger than Mohan.",
+      "Ravi is strongest than Mohan.",
+      "Ravi is strong than Mohan.",
+    ],
     correctIndex: 0,
     explanation: "\"Stronger\" is the correct comparative form. We do not use \"more\" before it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-182",
     question: "Choose the correct superlative sentence.",
-    options: ["She is the most tallest girl.", "She is the taller girl in the class.", "She is the tallest girl in the class.", "She is the more tall girl."],
+    options: [
+      "She is the most tallest girl.",
+      "She is the taller girl in the class.",
+      "She is the tallest girl in the class.",
+      "She is the more tall girl.",
+    ],
     correctIndex: 2,
     explanation: "\"Tallest\" is the correct superlative form of \"tall\".",
   ),
@@ -1296,14 +1410,16 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which adjective is in the superlative degree?",
     options: ["Wisest", "Wise", "Wiser", "Wisely"],
     correctIndex: 0,
-    explanation: "\"Wisest\" expresses the highest degree of wisdom within a group.",
+    explanation:
+        "\"Wisest\" expresses the highest degree of wisdom within a group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-186",
     question: "What is the adjective form of \"beauty\"?",
     options: ["Beautifully", "Beautify", "Beautiful", "Beautification"],
     correctIndex: 2,
-    explanation: "\"Beautiful\" is an adjective formed from the noun \"beauty\".",
+    explanation:
+        "\"Beautiful\" is an adjective formed from the noun \"beauty\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-187",
@@ -1338,11 +1454,13 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What is the adjective form of \"fame\"?",
     options: ["Famously", "Famous", "Famousness", "Famelessly"],
     correctIndex: 1,
-    explanation: "\"Famous\" describes a person, place or thing that is widely known.",
+    explanation:
+        "\"Famous\" describes a person, place or thing that is widely known.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-192",
-    question: "What is the adjective form of \"use\" meaning helpful or practical?",
+    question:
+        "What is the adjective form of \"use\" meaning helpful or practical?",
     options: ["Usefully", "Usage", "User", "Useful"],
     correctIndex: 3,
     explanation: "\"Useful\" describes something that serves a helpful or practical purpose.",
@@ -1385,9 +1503,15 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-198",
     question: "Choose the correct order of adjectives.",
-    options: ["A wooden small beautiful table", "A small wooden beautiful table", "A beautiful small wooden table", "A wooden beautiful small table"],
+    options: [
+      "A wooden small beautiful table",
+      "A small wooden beautiful table",
+      "A beautiful small wooden table",
+      "A wooden beautiful small table",
+    ],
     correctIndex: 2,
-    explanation: "The usual adjective order places opinion before size and material.",
+    explanation:
+        "The usual adjective order places opinion before size and material.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-199",
@@ -1399,7 +1523,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-200",
     question: "Which sentence contains an adjective modifying a noun?",
-    options: ["She sings beautifully.", "He runs quickly.", "They arrived yesterday.", "He bought a red shirt."],
+    options: [
+      "She sings beautifully.",
+      "He runs quickly.",
+      "They arrived yesterday.",
+      "He bought a red shirt.",
+    ],
     correctIndex: 3,
     explanation: "\"Red\" is an adjective describing the colour of the shirt.",
   ),
@@ -1443,14 +1572,17 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the helping verb: \"They are playing football.\"",
     options: ["Are", "Playing", "They", "Football"],
     correctIndex: 0,
-    explanation: "\"Are\" helps the main verb form the Present Continuous Tense.",
+    explanation:
+        "\"Are\" helps the main verb form the Present Continuous Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-207",
-    question: "Identify the auxiliary verb: \"She has completed her homework.\"",
+    question:
+        "Identify the auxiliary verb: \"She has completed her homework.\"",
     options: ["She", "Completed", "Homework", "Has"],
     correctIndex: 3,
-    explanation: "\"Has\" is an auxiliary verb used to form the Present Perfect Tense.",
+    explanation:
+        "\"Has\" is an auxiliary verb used to form the Present Perfect Tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-208",
@@ -1506,12 +1638,18 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which modal verb expresses strong necessity?",
     options: ["Might", "Could", "May", "Must"],
     correctIndex: 3,
-    explanation: "\"Must\" indicates that an action is necessary or compulsory.",
+    explanation:
+        "\"Must\" indicates that an action is necessary or compulsory.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-216",
     question: "Which sentence contains a modal auxiliary verb?",
-    options: ["She sings a song.", "She can sing a song.", "She sang a song.", "She is singing a song."],
+    options: [
+      "She sings a song.",
+      "She can sing a song.",
+      "She sang a song.",
+      "She is singing a song.",
+    ],
     correctIndex: 1,
     explanation: "\"Can\" is a modal auxiliary verb that expresses ability.",
   ),
@@ -1532,7 +1670,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-219",
     question: "Which sentence contains a linking verb?",
-    options: ["He kicked the ball.", "She wrote a letter.", "They opened the door.", "The flowers smell sweet."],
+    options: [
+      "He kicked the ball.",
+      "She wrote a letter.",
+      "They opened the door.",
+      "The flowers smell sweet.",
+    ],
     correctIndex: 3,
     explanation: "\"Smell\" connects the subject \"flowers\" with the adjective \"sweet\".",
   ),
@@ -1541,12 +1684,18 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the linking verb: \"The children are happy.\"",
     options: ["Children", "Are", "Happy", "The"],
     correctIndex: 1,
-    explanation: "\"Are\" connects the subject with the adjective describing its state.",
+    explanation:
+        "\"Are\" connects the subject with the adjective describing its state.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-221",
     question: "What is a transitive verb?",
-    options: ["A verb that modifies a noun", "A verb that joins two clauses", "A verb that takes a direct object", "A verb that describes another verb"],
+    options: [
+      "A verb that modifies a noun",
+      "A verb that joins two clauses",
+      "A verb that takes a direct object",
+      "A verb that describes another verb",
+    ],
     correctIndex: 2,
     explanation: "A transitive verb takes a direct object that receives or is affected by the action.",
   ),
@@ -1560,14 +1709,25 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-223",
     question: "Which sentence contains a transitive verb?",
-    options: ["The baby sleeps.", "Birds fly.", "The sun shines.", "She bought a dress."],
+    options: [
+      "The baby sleeps.",
+      "Birds fly.",
+      "The sun shines.",
+      "She bought a dress.",
+    ],
     correctIndex: 3,
-    explanation: "\"Bought\" takes the direct object \"a dress\", so it is transitive.",
+    explanation:
+        "\"Bought\" takes the direct object \"a dress\", so it is transitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-224",
     question: "What is an intransitive verb?",
-    options: ["A verb that always takes two objects", "A verb that does not take a direct object", "A verb that describes a noun", "A verb that shows possession only"],
+    options: [
+      "A verb that always takes two objects",
+      "A verb that does not take a direct object",
+      "A verb that describes a noun",
+      "A verb that shows possession only",
+    ],
     correctIndex: 1,
     explanation: "An intransitive verb expresses an action without requiring a direct object.",
   ),
@@ -1581,7 +1741,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-226",
     question: "Which sentence contains an intransitive verb?",
-    options: ["The birds flew away.", "He wrote a letter.", "She bought a book.", "They repaired the car."],
+    options: [
+      "The birds flew away.",
+      "He wrote a letter.",
+      "She bought a book.",
+      "They repaired the car.",
+    ],
     correctIndex: 0,
     explanation: "\"Flew\" expresses an action without a direct object.",
   ),
@@ -1590,7 +1755,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the direct object: \"He kicked the football.\"",
     options: ["He", "Kicked", "The", "Football"],
     correctIndex: 3,
-    explanation: "\"Football\" receives the action of the transitive verb \"kicked\".",
+    explanation:
+        "\"Football\" receives the action of the transitive verb \"kicked\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-228",
@@ -1602,14 +1768,25 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-229",
     question: "In which sentence is \"runs\" used as a transitive verb?",
-    options: ["He runs every morning.", "The horse runs fast.", "She runs a business.", "The child runs outside."],
+    options: [
+      "He runs every morning.",
+      "The horse runs fast.",
+      "She runs a business.",
+      "The child runs outside.",
+    ],
     correctIndex: 2,
-    explanation: "\"Runs\" takes the direct object \"a business\" in this sentence.",
+    explanation:
+        "\"Runs\" takes the direct object \"a business\" in this sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-230",
     question: "In which sentence is \"reads\" used as an intransitive verb?",
-    options: ["She reads every evening.", "She reads a newspaper.", "He reads a novel.", "Ravi reads a letter."],
+    options: [
+      "She reads every evening.",
+      "She reads a newspaper.",
+      "He reads a novel.",
+      "Ravi reads a letter.",
+    ],
     correctIndex: 0,
     explanation: "\"Reads\" is used without a direct object in this sentence.",
   ),
@@ -1756,7 +1933,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-251",
     question: "What is a finite verb?",
-    options: ["A verb that always ends in ing", "A verb used only as a noun", "A verb that never shows tense", "A verb that can express tense or grammatical mood"],
+    options: [
+      "A verb that always ends in ing",
+      "A verb used only as a noun",
+      "A verb that never shows tense",
+      "A verb that can express tense or grammatical mood",
+    ],
     correctIndex: 3,
     explanation: "A finite verb is grammatically linked to its subject and can express tense or mood.",
   ),
@@ -1798,7 +1980,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-257",
     question: "Which sentence contains a gerund?",
-    options: ["She is dancing.", "He was running.", "Reading improves knowledge.", "They are playing."],
+    options: [
+      "She is dancing.",
+      "He was running.",
+      "Reading improves knowledge.",
+      "They are playing.",
+    ],
     correctIndex: 2,
     explanation: "\"Reading\" functions as the subject of the sentence, making it a gerund.",
   ),
@@ -1828,7 +2015,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the adverb of degree: \"He is quite tired.\"",
     options: ["He", "Is", "Quite", "Tired"],
     correctIndex: 2,
-    explanation: "\"Quite\" modifies the adjective \"tired\" and indicates its extent.",
+    explanation:
+        "\"Quite\" modifies the adjective \"tired\" and indicates its extent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-262",
@@ -1847,7 +2035,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-264",
     question: "Which sentence contains an adverb of degree?",
-    options: ["He is extremely happy.", "She arrived yesterday.", "They play outside.", "He often visits us."],
+    options: [
+      "He is extremely happy.",
+      "She arrived yesterday.",
+      "They play outside.",
+      "He often visits us.",
+    ],
     correctIndex: 0,
     explanation: "\"Extremely\" modifies the adjective \"happy\" and indicates a high degree of happiness.",
   ),
@@ -1856,7 +2049,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the adverb of degree: \"I completely agree with you.\"",
     options: ["Agree", "You", "Completely", "With"],
     correctIndex: 2,
-    explanation: "\"Completely\" indicates the extent to which the speaker agrees.",
+    explanation:
+        "\"Completely\" indicates the extent to which the speaker agrees.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-266",
@@ -1870,7 +2064,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the adverb modifying another adverb: \"She speaks very softly.\"",
     options: ["She", "Speaks", "Softly", "Very"],
     correctIndex: 3,
-    explanation: "\"Very\" modifies the adverb \"softly\" and increases its intensity.",
+    explanation:
+        "\"Very\" modifies the adverb \"softly\" and increases its intensity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-268",
@@ -1884,7 +2079,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ do you live?",
     options: ["Who", "Whose", "Where", "Whom"],
     correctIndex: 2,
-    explanation: "\"Where\" is an interrogative adverb used to ask about a place.",
+    explanation:
+        "\"Where\" is an interrogative adverb used to ask about a place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-270",
@@ -1898,7 +2094,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ are you crying?",
     options: ["Whose", "Whom", "Which", "Why"],
     correctIndex: 3,
-    explanation: "\"Why\" is an interrogative adverb used to ask about a reason.",
+    explanation:
+        "\"Why\" is an interrogative adverb used to ask about a reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-272",
@@ -1909,7 +2106,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-273",
-    question: "Identify the relative adverb: \"This is the place where I was born.\"",
+    question:
+        "Identify the relative adverb: \"This is the place where I was born.\"",
     options: ["Place", "Born", "Where", "This"],
     correctIndex: 2,
     explanation: "\"Where\" introduces a relative clause describing the place.",
@@ -1919,7 +2117,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the relative adverb: \"I remember the day when we first met.\"",
     options: ["Day", "When", "Remember", "Met"],
     correctIndex: 1,
-    explanation: "\"When\" introduces a relative clause referring to the noun \"day\".",
+    explanation:
+        "\"When\" introduces a relative clause referring to the noun \"day\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-275",
@@ -1933,14 +2132,21 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the adverb of affirmation: \"He will certainly attend the meeting.\"",
     options: ["Certainly", "Attend", "Meeting", "He"],
     correctIndex: 0,
-    explanation: "\"Certainly\" expresses confidence or affirmation about an action.",
+    explanation:
+        "\"Certainly\" expresses confidence or affirmation about an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-277",
     question: "Which sentence contains an adverb of negation?",
-    options: ["He speaks politely.", "She arrived early.", "He does not smoke.", "They live nearby."],
+    options: [
+      "He speaks politely.",
+      "She arrived early.",
+      "He does not smoke.",
+      "They live nearby.",
+    ],
     correctIndex: 2,
-    explanation: "\"Not\" is an adverb of negation in traditional school grammar.",
+    explanation:
+        "\"Not\" is an adverb of negation in traditional school grammar.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-278",
@@ -1951,7 +2157,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-279",
-    question: "Identify the adverb of negation: \"I have not completed my work.\"",
+    question:
+        "Identify the adverb of negation: \"I have not completed my work.\"",
     options: ["Completed", "Work", "Have", "Not"],
     correctIndex: 3,
     explanation: "\"Not\" makes the sentence negative.",
@@ -1961,7 +2168,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What is the adverb form of \"quick\"?",
     options: ["Quickly", "Quickness", "Quicker", "Quickest"],
     correctIndex: 0,
-    explanation: "Adding the suffix ly to \"quick\" forms the adverb \"quickly\".",
+    explanation:
+        "Adding the suffix ly to \"quick\" forms the adverb \"quickly\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-281",
@@ -1980,7 +2188,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-283",
     question: "Choose the correct sentence.",
-    options: ["He speaks English fluent.", "He speaks English fluency.", "He speaks English fluentness.", "He speaks English fluently."],
+    options: [
+      "He speaks English fluent.",
+      "He speaks English fluency.",
+      "He speaks English fluentness.",
+      "He speaks English fluently.",
+    ],
     correctIndex: 3,
     explanation: "\"Fluently\" is an adverb describing how he speaks English.",
   ),
@@ -1994,28 +2207,48 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-285",
     question: "What does \"hardly\" mean in the sentence \"He hardly speaks\"?",
-    options: ["With great effort", "Very loudly", "Almost not at all", "Very clearly"],
+    options: [
+      "With great effort",
+      "Very loudly",
+      "Almost not at all",
+      "Very clearly",
+    ],
     correctIndex: 2,
     explanation: "\"Hardly\" means scarcely or almost not at all. It differs in meaning from \"hard\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-286",
     question: "Choose the correct position of the adverb of frequency.",
-    options: ["He goes always to school.", "He always goes to school.", "He goes to always school.", "He goes to school always every."],
+    options: [
+      "He goes always to school.",
+      "He always goes to school.",
+      "He goes to always school.",
+      "He goes to school always every.",
+    ],
     correctIndex: 1,
     explanation: "Adverbs of frequency generally come before the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-287",
     question: "Which sentence contains an adverb modifying an adjective?",
-    options: ["He runs quickly.", "She arrived yesterday.", "They play outside.", "The question is extremely difficult."],
+    options: [
+      "He runs quickly.",
+      "She arrived yesterday.",
+      "They play outside.",
+      "The question is extremely difficult.",
+    ],
     correctIndex: 3,
     explanation: "\"Extremely\" modifies the adjective \"difficult\" and indicates its degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-288",
     question: "What is a preposition?",
-    options: ["A word showing the relationship of a noun or pronoun to another part of a sentence", "A word naming a person or thing", "A word expressing sudden emotion", "A word describing an action"],
+    options: [
+      "A word showing the relationship of a noun or pronoun to another part of a sentence",
+      "A word naming a person or thing",
+      "A word expressing sudden emotion",
+      "A word describing an action",
+    ],
     correctIndex: 0,
     explanation: "A preposition expresses relationships involving time, place, direction, manner and other meanings.",
   ),
@@ -2024,7 +2257,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the preposition: \"The book is on the table.\"",
     options: ["Book", "Table", "On", "Is"],
     correctIndex: 2,
-    explanation: "\"On\" shows the relationship between the book and the table.",
+    explanation:
+        "\"On\" shows the relationship between the book and the table.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-290",
@@ -2059,7 +2293,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "India became independent _____ 1947.",
     options: ["On", "In", "At", "Since"],
     correctIndex: 1,
-    explanation: "\"In\" is used with years, months and longer periods of time.",
+    explanation:
+        "\"In\" is used with years, months and longer periods of time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-295",
@@ -2157,14 +2392,16 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "The teacher distributed the sweets _____ all the students.",
     options: ["Among", "At", "Into", "Above"],
     correctIndex: 0,
-    explanation: "\"Among\" is commonly used when something is shared within a group.",
+    explanation:
+        "\"Among\" is commonly used when something is shared within a group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-309",
     question: "The fan is fixed directly _____ our heads.",
     options: ["Below", "Inside", "Above", "Along"],
     correctIndex: 2,
-    explanation: "\"Above\" indicates a position higher than another object or person.",
+    explanation:
+        "\"Above\" indicates a position higher than another object or person.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-310",
@@ -2178,7 +2415,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "She sat _____ her mother, right next to her.",
     options: ["During", "Since", "Across", "Beside"],
     correctIndex: 3,
-    explanation: "\"Beside\" means next to or at the side of someone or something.",
+    explanation:
+        "\"Beside\" means next to or at the side of someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-312",
@@ -2189,7 +2427,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-313",
-    question: "The school is _____ my house, so I can walk there in two minutes.",
+    question:
+        "The school is _____ my house, so I can walk there in two minutes.",
     options: ["During", "Since", "Near", "Through"],
     correctIndex: 2,
     explanation: "\"Near\" indicates a short distance from a particular place.",
@@ -2220,7 +2459,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "She walked _____ the room from the corridor.",
     options: ["On", "At", "Into", "Since"],
     correctIndex: 2,
-    explanation: "\"Into\" indicates movement from outside to the inside of a place.",
+    explanation:
+        "\"Into\" indicates movement from outside to the inside of a place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-318",
@@ -2269,7 +2509,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "She took the books _____ the bag.",
     options: ["Out of", "During", "Since", "Above"],
     correctIndex: 0,
-    explanation: "\"Out of\" indicates movement from inside something to the outside.",
+    explanation:
+        "\"Out of\" indicates movement from inside something to the outside.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-325",
@@ -2290,7 +2531,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "He cut the paper _____ a pair of scissors.",
     options: ["By", "At", "From", "With"],
     correctIndex: 3,
-    explanation: "\"With\" introduces the instrument used to perform an action.",
+    explanation:
+        "\"With\" introduces the instrument used to perform an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-328",
@@ -2365,7 +2607,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-338",
     question: "What is a conjunction?",
-    options: ["A word that names a person", "A word that joins words, phrases or clauses", "A word that describes a noun", "A word that expresses sudden emotion"],
+    options: [
+      "A word that names a person",
+      "A word that joins words, phrases or clauses",
+      "A word that describes a noun",
+      "A word that expresses sudden emotion",
+    ],
     correctIndex: 1,
     explanation: "Conjunctions connect words, phrases and clauses to express relationships between them.",
   ),
@@ -2395,7 +2642,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which of the following is a coordinating conjunction?",
     options: ["Because", "Or", "Although", "Unless"],
     correctIndex: 1,
-    explanation: "\"Or\" is a coordinating conjunction used to present alternatives.",
+    explanation:
+        "\"Or\" is a coordinating conjunction used to present alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-343",
@@ -2409,7 +2657,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "He is rich _____ unhappy.",
     options: ["But", "Because", "If", "Until"],
     correctIndex: 0,
-    explanation: "\"But\" expresses a contrast between being rich and being unhappy.",
+    explanation:
+        "\"But\" expresses a contrast between being rich and being unhappy.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-345",
@@ -2449,7 +2698,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-350",
     question: "Which group contains only coordinating conjunctions?",
-    options: ["Because, although, if", "And, but, or", "When, while, unless", "Since, before, after"],
+    options: [
+      "Because, although, if",
+      "And, but, or",
+      "When, while, unless",
+      "Since, before, after",
+    ],
     correctIndex: 1,
     explanation: "\"And\", \"but\" and \"or\" are coordinating conjunctions that connect grammatically equal elements.",
   ),
@@ -2486,7 +2740,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____ he is poor, he is honest.",
     options: ["And", "Or", "So", "Although"],
     correctIndex: 3,
-    explanation: "\"Although\" introduces a subordinate clause expressing contrast.",
+    explanation:
+        "\"Although\" introduces a subordinate clause expressing contrast.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-356",
@@ -2497,10 +2752,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-357",
-    question: "You cannot enter the examination hall _____ you have your admit card.",
+    question:
+        "You cannot enter the examination hall _____ you have your admit card.",
     options: ["Because", "Although", "Unless", "And"],
     correctIndex: 2,
-    explanation: "\"Unless\" means \"if not\" and introduces a negative condition.",
+    explanation:
+        "\"Unless\" means \"if not\" and introduces a negative condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-358",
@@ -2528,7 +2785,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "The telephone rang _____ I was sleeping.",
     options: ["But", "Or", "While", "Nor"],
     correctIndex: 2,
-    explanation: "\"While\" indicates that two actions happen at the same time.",
+    explanation:
+        "\"While\" indicates that two actions happen at the same time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-362",
@@ -2549,21 +2807,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Speak clearly _____ everyone can understand you.",
     options: ["So that", "Even though", "Unless", "Whereas"],
     correctIndex: 0,
-    explanation: "\"So that\" introduces a clause expressing the purpose of an action.",
+    explanation:
+        "\"So that\" introduces a clause expressing the purpose of an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-365",
     question: "_____ it was raining heavily, they continued playing.",
     options: ["Unless", "So that", "Even though", "Or"],
     correctIndex: 2,
-    explanation: "\"Even though\" introduces a contrast between two situations.",
+    explanation:
+        "\"Even though\" introduces a contrast between two situations.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-366",
     question: "You may borrow my bicycle _____ you return it by evening.",
     options: ["Whereas", "Provided that", "Although", "Nor"],
     correctIndex: 1,
-    explanation: "\"Provided that\" introduces a condition that must be fulfilled.",
+    explanation:
+        "\"Provided that\" introduces a condition that must be fulfilled.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-367",
@@ -2603,14 +2864,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-372",
     question: "Which sentence contains a subordinating conjunction?",
-    options: ["I stayed at home because I was sick.", "Ravi and Mohan are friends.", "She is poor but honest.", "Would you like tea or coffee?"],
+    options: [
+      "I stayed at home because I was sick.",
+      "Ravi and Mohan are friends.",
+      "She is poor but honest.",
+      "Would you like tea or coffee?",
+    ],
     correctIndex: 0,
     explanation: "\"Because\" introduces a dependent clause explaining the reason for staying at home.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-373",
     question: "Which of the following is a pair of correlative conjunctions?",
-    options: ["Because – although", "Since – while", "Either – or", "Before – after"],
+    options: [
+      "Because – although",
+      "Since – while",
+      "Either – or",
+      "Before – after",
+    ],
     correctIndex: 2,
     explanation: "Correlative conjunctions work in pairs to connect grammatically related elements.",
   ),
@@ -2675,26 +2946,43 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "He is _____ honest nor hardworking.",
     options: ["Either", "Neither", "Both", "Whether"],
     correctIndex: 1,
-    explanation: "\"Neither ... nor\" indicates that both qualities are absent.",
+    explanation:
+        "\"Neither ... nor\" indicates that both qualities are absent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-383",
     question: "Which sentence correctly uses correlative conjunctions?",
-    options: ["Either Ravi nor Mohan will come.", "Neither Ravi or Mohan will come.", "Both Ravi or Mohan will come.", "Either Ravi or Mohan will come."],
+    options: [
+      "Either Ravi nor Mohan will come.",
+      "Neither Ravi or Mohan will come.",
+      "Both Ravi or Mohan will come.",
+      "Either Ravi or Mohan will come.",
+    ],
     correctIndex: 3,
     explanation: "\"Either\" must be paired with \"or\" when presenting two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-384",
     question: "Choose the correct sentence.",
-    options: ["She is both intelligent and kind.", "She is both intelligent or kind.", "She is both intelligent nor kind.", "She is both intelligent but kind."],
+    options: [
+      "She is both intelligent and kind.",
+      "She is both intelligent or kind.",
+      "She is both intelligent nor kind.",
+      "She is both intelligent but kind.",
+    ],
     correctIndex: 0,
-    explanation: "\"Both ... and\" is the correct correlative conjunction pair.",
+    explanation:
+        "\"Both ... and\" is the correct correlative conjunction pair.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-385",
     question: "Choose the correct sentence.",
-    options: ["Neither he or his brother came.", "Either he nor his brother came.", "Neither he nor his brother came.", "Both he nor his brother came."],
+    options: [
+      "Neither he or his brother came.",
+      "Either he nor his brother came.",
+      "Neither he nor his brother came.",
+      "Both he nor his brother came.",
+    ],
     correctIndex: 2,
     explanation: "\"Neither ... nor\" is used to exclude both alternatives.",
   ),
@@ -2708,14 +2996,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-387",
     question: "Which sentence contains a correlative conjunction?",
-    options: ["He stayed home because he was ill.", "She is poor but honest.", "I will call you when I arrive.", "Both my brother and my sister are doctors."],
+    options: [
+      "He stayed home because he was ill.",
+      "She is poor but honest.",
+      "I will call you when I arrive.",
+      "Both my brother and my sister are doctors.",
+    ],
     correctIndex: 3,
     explanation: "\"Both ... and\" is a correlative conjunction pair connecting two subjects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-388",
     question: "What is an interjection?",
-    options: ["A word expressing a sudden feeling or emotion", "A word describing a noun", "A word connecting two clauses", "A word showing position"],
+    options: [
+      "A word expressing a sudden feeling or emotion",
+      "A word describing a noun",
+      "A word connecting two clauses",
+      "A word showing position",
+    ],
     correctIndex: 0,
     explanation: "An interjection expresses emotions such as joy, sorrow, surprise, approval or pain.",
   ),
@@ -2745,7 +3043,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which interjection expresses joy?",
     options: ["Hurrah!", "Alas!", "Ouch!", "Hush!"],
     correctIndex: 0,
-    explanation: "\"Hurrah!\" is used to express happiness, celebration or excitement.",
+    explanation:
+        "\"Hurrah!\" is used to express happiness, celebration or excitement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-393",
@@ -2773,21 +3072,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____! We have won the match.",
     options: ["Hurrah", "Alas", "Ouch", "Hush"],
     correctIndex: 0,
-    explanation: "\"Hurrah!\" expresses happiness and excitement about winning.",
+    explanation:
+        "\"Hurrah!\" expresses happiness and excitement about winning.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-397",
     question: "_____! The poor man has lost everything.",
     options: ["Bravo", "Hurrah", "Alas", "Hello"],
     correctIndex: 2,
-    explanation: "\"Alas!\" expresses sorrow or sympathy for an unfortunate situation.",
+    explanation:
+        "\"Alas!\" expresses sorrow or sympathy for an unfortunate situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-398",
     question: "_____! You have performed brilliantly.",
     options: ["Alas", "Bravo", "Ouch", "Hush"],
     correctIndex: 1,
-    explanation: "\"Bravo!\" is used to praise someone for an excellent performance.",
+    explanation:
+        "\"Bravo!\" is used to praise someone for an excellent performance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-399",
@@ -2815,7 +3117,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____! How are you today?",
     options: ["Alas", "Hello", "Ouch", "Ugh"],
     correctIndex: 1,
-    explanation: "\"Hello!\" is an interjection commonly used to greet someone.",
+    explanation:
+        "\"Hello!\" is an interjection commonly used to greet someone.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-403",
@@ -2843,7 +3146,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "_____! We finally completed the difficult task.",
     options: ["Alas", "Phew", "Ouch", "Hush"],
     correctIndex: 1,
-    explanation: "\"Phew!\" expresses relief after completing a difficult task.",
+    explanation:
+        "\"Phew!\" expresses relief after completing a difficult task.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-407",
@@ -2864,11 +3168,13 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the interjection: \"Oh! I forgot my homework.\"",
     options: ["I", "Forgot", "Oh", "Homework"],
     correctIndex: 2,
-    explanation: "\"Oh!\" can express sudden realisation, surprise or disappointment.",
+    explanation:
+        "\"Oh!\" can express sudden realisation, surprise or disappointment.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-410",
-    question: "Identify the interjection: \"Ah! Now I understand the problem.\"",
+    question:
+        "Identify the interjection: \"Ah! Now I understand the problem.\"",
     options: ["Understand", "Ah", "Now", "Problem"],
     correctIndex: 1,
     explanation: "\"Ah!\" expresses sudden understanding or realisation in this sentence.",
@@ -2883,7 +3189,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-412",
     question: "Which sentence contains an interjection?",
-    options: ["Wow! This garden is beautiful.", "She sings beautifully.", "The book is on the table.", "Ravi and Mohan are friends."],
+    options: [
+      "Wow! This garden is beautiful.",
+      "She sings beautifully.",
+      "The book is on the table.",
+      "Ravi and Mohan are friends.",
+    ],
     correctIndex: 0,
     explanation: "\"Wow!\" is an interjection expressing admiration.",
   ),
@@ -2892,7 +3203,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "What emotion does \"Alas!\" express in the sentence \"Alas! Our team lost the match\"?",
     options: ["Joy", "Approval", "Sorrow", "Relief"],
     correctIndex: 2,
-    explanation: "\"Alas!\" expresses sadness or disappointment about losing the match.",
+    explanation:
+        "\"Alas!\" expresses sadness or disappointment about losing the match.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-414",
@@ -2906,7 +3218,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Which interjection is commonly used to express a minor mistake?",
     options: ["Hurrah!", "Bravo!", "Hush!", "Oops!"],
     correctIndex: 3,
-    explanation: "\"Oops!\" is used when someone makes or notices a small mistake.",
+    explanation:
+        "\"Oops!\" is used when someone makes or notices a small mistake.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-416",
@@ -2918,16 +3231,23 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-417",
     question: "Which sentence uses an interjection expressing relief?",
-    options: ["Alas! He lost his wallet.", "Bravo! You played well.", "Phew! We reached safely.", "Ouch! My leg hurts."],
+    options: [
+      "Alas! He lost his wallet.",
+      "Bravo! You played well.",
+      "Phew! We reached safely.",
+      "Ouch! My leg hurts.",
+    ],
     correctIndex: 2,
-    explanation: "\"Phew!\" expresses relief after reaching a destination safely.",
+    explanation:
+        "\"Phew!\" expresses relief after reaching a destination safely.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-418",
     question: "Identify the part of speech of \"honesty\" in the sentence: \"Honesty is the best policy.\"",
     options: ["Adjective", "Noun", "Adverb", "Verb"],
     correctIndex: 1,
-    explanation: "\"Honesty\" is an abstract noun naming the quality of being honest.",
+    explanation:
+        "\"Honesty\" is an abstract noun naming the quality of being honest.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-419",
@@ -2990,7 +3310,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the part of speech of \"they\" in the sentence: \"They are playing cricket.\"",
     options: ["Noun", "Verb", "Adverb", "Pronoun"],
     correctIndex: 3,
-    explanation: "\"They\" is a personal pronoun referring to people or things.",
+    explanation:
+        "\"They\" is a personal pronoun referring to people or things.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-428",
@@ -3039,7 +3360,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the part of speech of \"water\" in the sentence: \"Water is essential for life.\"",
     options: ["Verb", "Noun", "Adjective", "Adverb"],
     correctIndex: 1,
-    explanation: "\"Water\" is a material and uncountable noun in this sentence.",
+    explanation:
+        "\"Water\" is a material and uncountable noun in this sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-435",
@@ -3067,21 +3389,24 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the part of speech of \"very\" in the sentence: \"The child is very happy.\"",
     options: ["Adjective", "Adverb", "Noun", "Verb"],
     correctIndex: 1,
-    explanation: "\"Very\" modifies the adjective \"happy\" and indicates its degree.",
+    explanation:
+        "\"Very\" modifies the adjective \"happy\" and indicates its degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-439",
     question: "Identify the part of speech of \"through\" in the sentence: \"The train passed through the tunnel.\"",
     options: ["Conjunction", "Adjective", "Pronoun", "Preposition"],
     correctIndex: 3,
-    explanation: "\"Through\" indicates movement within and across an enclosed space.",
+    explanation:
+        "\"Through\" indicates movement within and across an enclosed space.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-440",
     question: "Identify the part of speech of \"although\" in the sentence: \"Although he was tired, he continued working.\"",
     options: ["Conjunction", "Preposition", "Adverb", "Interjection"],
     correctIndex: 0,
-    explanation: "\"Although\" is a subordinating conjunction expressing contrast.",
+    explanation:
+        "\"Although\" is a subordinating conjunction expressing contrast.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-441",
@@ -3144,7 +3469,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the part of speech of \"before\" in the sentence: \"I have seen this movie before.\"",
     options: ["Preposition", "Conjunction", "Adverb", "Adjective"],
     correctIndex: 2,
-    explanation: "\"Before\" functions as an adverb of time meaning previously.",
+    explanation:
+        "\"Before\" functions as an adverb of time meaning previously.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-450",
@@ -3165,7 +3491,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
     question: "Identify the part of speech of \"well\" in the sentence: \"She sings well.\"",
     options: ["Adverb", "Noun", "Adjective", "Pronoun"],
     correctIndex: 0,
-    explanation: "\"Well\" modifies the verb \"sings\" and describes how she sings.",
+    explanation:
+        "\"Well\" modifies the verb \"sings\" and describes how she sings.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-453",
@@ -3190,7 +3517,8 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-456",
-    question: "How many traditional parts of speech are there in English grammar?",
+    question:
+        "How many traditional parts of speech are there in English grammar?",
     options: ["Eight", "Six", "Seven", "Ten"],
     correctIndex: 0,
     explanation: "The eight traditional parts of speech are noun, pronoun, adjective, verb, adverb, preposition, conjunction and interjection.",
@@ -3198,7 +3526,12 @@ const List<EnglishGrammarMcq> chapter11Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-11-457",
     question: "Which option correctly identifies the parts of speech of \"Ravi\", \"writes\" and \"neatly\" in the sentence: \"Ravi writes neatly.\"",
-    options: ["Pronoun, adjective, noun", "Noun, adverb, verb", "Noun, verb, adverb", "Adjective, noun, preposition"],
+    options: [
+      "Pronoun, adjective, noun",
+      "Noun, adverb, verb",
+      "Noun, verb, adverb",
+      "Adjective, noun, preposition",
+    ],
     correctIndex: 2,
     explanation: "\"Ravi\" is a proper noun, \"writes\" is a verb, and \"neatly\" is an adverb describing how Ravi writes.",
   ),

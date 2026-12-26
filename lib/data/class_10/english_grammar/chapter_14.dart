@@ -29,7 +29,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Fast\".",
     options: ["Slow", "Weak", "Quick", "Late"],
     correctIndex: 2,
-    explanation: "Fast and quick both describe something moving or happening rapidly.",
+    explanation:
+        "Fast and quick both describe something moving or happening rapidly.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-005",
@@ -113,14 +114,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Honest\".",
     options: ["Dishonest", "Cruel", "Truthful", "Selfish"],
     correctIndex: 2,
-    explanation: "Honest and truthful both describe someone who tells the truth.",
+    explanation:
+        "Honest and truthful both describe someone who tells the truth.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-017",
     question: "Choose the synonym of \"Quiet\".",
     options: ["Noisy", "Silent", "Crowded", "Active"],
     correctIndex: 1,
-    explanation: "Quiet and silent both describe an absence or low level of noise.",
+    explanation:
+        "Quiet and silent both describe an absence or low level of noise.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-018",
@@ -141,28 +144,32 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Old\".",
     options: ["Modern", "Fresh", "Ancient", "Young"],
     correctIndex: 2,
-    explanation: "Ancient describes something belonging to a very distant past.",
+    explanation:
+        "Ancient describes something belonging to a very distant past.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-021",
     question: "Choose the synonym of \"New\".",
     options: ["Ancient", "Fresh", "Broken", "Outdated"],
     correctIndex: 1,
-    explanation: "New and fresh can describe something recently made or introduced.",
+    explanation:
+        "New and fresh can describe something recently made or introduced.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-022",
     question: "Choose the synonym of \"Kind\".",
     options: ["Cruel", "Rude", "Harsh", "Benevolent"],
     correctIndex: 3,
-    explanation: "Kind and benevolent both describe someone who wishes to help others.",
+    explanation:
+        "Kind and benevolent both describe someone who wishes to help others.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-023",
     question: "Choose the synonym of \"Cruel\".",
     options: ["Merciless", "Helpful", "Gentle", "Polite"],
     correctIndex: 0,
-    explanation: "Cruel and merciless both describe a lack of kindness or mercy.",
+    explanation:
+        "Cruel and merciless both describe a lack of kindness or mercy.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-024",
@@ -176,7 +183,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Enemy\".",
     options: ["Partner", "Foe", "Companion", "Supporter"],
     correctIndex: 1,
-    explanation: "Enemy and foe both refer to someone who opposes another person.",
+    explanation:
+        "Enemy and foe both refer to someone who opposes another person.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-026",
@@ -204,14 +212,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Buy\".",
     options: ["Sell", "Purchase", "Borrow", "Return"],
     correctIndex: 1,
-    explanation: "Buy and purchase both mean to obtain something by paying money.",
+    explanation:
+        "Buy and purchase both mean to obtain something by paying money.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-030",
     question: "Choose the synonym of \"Choose\".",
     options: ["Reject", "Lose", "Forget", "Select"],
     correctIndex: 3,
-    explanation: "Choose and select both mean to pick something from available options.",
+    explanation:
+        "Choose and select both mean to pick something from available options.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-031",
@@ -239,14 +249,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Famous\".",
     options: ["Unknown", "Ordinary", "Hidden", "Renowned"],
     correctIndex: 3,
-    explanation: "Famous and renowned both describe someone or something widely known.",
+    explanation:
+        "Famous and renowned both describe someone or something widely known.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-035",
     question: "Choose the synonym of \"Fear\".",
     options: ["Dread", "Courage", "Confidence", "Pleasure"],
     correctIndex: 0,
-    explanation: "Fear and dread both refer to feelings of anxiety or apprehension.",
+    explanation:
+        "Fear and dread both refer to feelings of anxiety or apprehension.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-036",
@@ -281,21 +293,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Great\".",
     options: ["Minor", "Ordinary", "Remarkable", "Insignificant"],
     correctIndex: 2,
-    explanation: "Great and remarkable can describe something exceptionally impressive.",
+    explanation:
+        "Great and remarkable can describe something exceptionally impressive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-041",
     question: "Choose the synonym of \"Healthy\".",
     options: ["Sick", "Fit", "Injured", "Weak"],
     correctIndex: 1,
-    explanation: "Healthy and fit both describe someone in good physical condition.",
+    explanation:
+        "Healthy and fit both describe someone in good physical condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-042",
     question: "Choose the synonym of \"Ill\".",
     options: ["Strong", "Healthy", "Active", "Sick"],
     correctIndex: 3,
-    explanation: "Ill and sick both describe someone suffering from poor health.",
+    explanation:
+        "Ill and sick both describe someone suffering from poor health.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-043",
@@ -309,7 +324,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Journey\".",
     options: ["Rest", "Arrival", "Trip", "Destination"],
     correctIndex: 2,
-    explanation: "Journey and trip both refer to travelling from one place to another.",
+    explanation:
+        "Journey and trip both refer to travelling from one place to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-045",
@@ -351,7 +367,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Love\".",
     options: ["Hatred", "Anger", "Fear", "Affection"],
     correctIndex: 3,
-    explanation: "Love and affection both refer to feelings of fondness and care.",
+    explanation:
+        "Love and affection both refer to feelings of fondness and care.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-051",
@@ -414,7 +431,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Place\".",
     options: ["Location", "Time", "Distance", "Direction"],
     correctIndex: 0,
-    explanation: "Place and location both refer to a particular position or area.",
+    explanation:
+        "Place and location both refer to a particular position or area.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-060",
@@ -428,14 +446,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Rude\".",
     options: ["Gentle", "Impolite", "Friendly", "Respectful"],
     correctIndex: 1,
-    explanation: "Rude and impolite both describe behaviour lacking good manners.",
+    explanation:
+        "Rude and impolite both describe behaviour lacking good manners.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-062",
     question: "Choose the synonym of \"Problem\".",
     options: ["Solution", "Success", "Answer", "Difficulty"],
     correctIndex: 3,
-    explanation: "Problem and difficulty both refer to something that causes trouble.",
+    explanation:
+        "Problem and difficulty both refer to something that causes trouble.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-063",
@@ -449,21 +469,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Danger\".",
     options: ["Safety", "Security", "Peril", "Comfort"],
     correctIndex: 2,
-    explanation: "Danger and peril both refer to the possibility of serious harm.",
+    explanation:
+        "Danger and peril both refer to the possibility of serious harm.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-065",
     question: "Choose the synonym of \"Ready\".",
     options: ["Unwilling", "Prepared", "Careless", "Uncertain"],
     correctIndex: 1,
-    explanation: "Ready and prepared both describe someone equipped for an activity.",
+    explanation:
+        "Ready and prepared both describe someone equipped for an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-066",
     question: "Choose the synonym of \"Real\".",
     options: ["False", "Artificial", "Imaginary", "Genuine"],
     correctIndex: 3,
-    explanation: "Real and genuine both describe something authentic rather than false.",
+    explanation:
+        "Real and genuine both describe something authentic rather than false.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-067",
@@ -484,7 +507,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Rest\".",
     options: ["Work", "Relax", "Hurry", "Struggle"],
     correctIndex: 1,
-    explanation: "Rest and relax both mean to reduce activity and recover energy.",
+    explanation:
+        "Rest and relax both mean to reduce activity and recover energy.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-070",
@@ -498,7 +522,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Say\".",
     options: ["Utter", "Listen", "Hear", "Read"],
     correctIndex: 0,
-    explanation: "Say and utter both mean to express something in spoken words.",
+    explanation:
+        "Say and utter both mean to express something in spoken words.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-072",
@@ -533,7 +558,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Speak\".",
     options: ["Listen", "Read", "Talk", "Write"],
     correctIndex: 2,
-    explanation: "Speak and talk both mean to communicate through spoken words.",
+    explanation:
+        "Speak and talk both mean to communicate through spoken words.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-077",
@@ -561,14 +587,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Sure\".",
     options: ["Doubtful", "Confused", "Certain", "Uncertain"],
     correctIndex: 2,
-    explanation: "Sure and certain both indicate confidence or absence of doubt.",
+    explanation:
+        "Sure and certain both indicate confidence or absence of doubt.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-081",
     question: "Choose the synonym of \"Teach\".",
     options: ["Learn", "Instruct", "Forget", "Ignore"],
     correctIndex: 1,
-    explanation: "Teach and instruct both mean to provide knowledge or guidance.",
+    explanation:
+        "Teach and instruct both mean to provide knowledge or guidance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-082",
@@ -589,7 +617,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"True\".",
     options: ["False", "Imaginary", "Factual", "Incorrect"],
     correctIndex: 2,
-    explanation: "True and factual both describe something consistent with facts.",
+    explanation:
+        "True and factual both describe something consistent with facts.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-085",
@@ -603,7 +632,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Try\".",
     options: ["Quit", "Avoid", "Refuse", "Attempt"],
     correctIndex: 3,
-    explanation: "Try and attempt both mean to make an effort to achieve something.",
+    explanation:
+        "Try and attempt both mean to make an effort to achieve something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-087",
@@ -638,21 +668,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Wise\".",
     options: ["Sensible", "Foolish", "Ignorant", "Careless"],
     correctIndex: 0,
-    explanation: "Wise and sensible both describe someone who exercises good judgement.",
+    explanation:
+        "Wise and sensible both describe someone who exercises good judgement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-092",
     question: "Choose the synonym of \"Wonderful\".",
     options: ["Terrible", "Unpleasant", "Excellent", "Ordinary"],
     correctIndex: 2,
-    explanation: "Wonderful and excellent both describe something extremely good.",
+    explanation:
+        "Wonderful and excellent both describe something extremely good.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-093",
     question: "Choose the synonym of \"Worry\".",
     options: ["Pleasure", "Anxiety", "Happiness", "Confidence"],
     correctIndex: 1,
-    explanation: "Worry and anxiety both refer to feelings of concern or nervousness.",
+    explanation:
+        "Worry and anxiety both refer to feelings of concern or nervousness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-094",
@@ -673,7 +706,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Afraid\".",
     options: ["Brave", "Confident", "Frightened", "Courageous"],
     correctIndex: 2,
-    explanation: "Afraid and frightened both describe someone experiencing fear.",
+    explanation:
+        "Afraid and frightened both describe someone experiencing fear.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-097",
@@ -701,7 +735,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Abandon\".",
     options: ["Continue", "Retain", "Desert", "Protect"],
     correctIndex: 2,
-    explanation: "Abandon and desert both mean to leave someone or something behind.",
+    explanation:
+        "Abandon and desert both mean to leave someone or something behind.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-101",
@@ -764,14 +799,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Arrival\".",
     options: ["Departure", "Exit", "Advent", "Absence"],
     correctIndex: 2,
-    explanation: "Advent means the arrival or beginning of something significant.",
+    explanation:
+        "Advent means the arrival or beginning of something significant.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-110",
     question: "Choose the synonym of \"Attempt\".",
     options: ["Effort", "Failure", "Refusal", "Delay"],
     correctIndex: 0,
-    explanation: "Attempt and effort both refer to trying to accomplish something.",
+    explanation:
+        "Attempt and effort both refer to trying to accomplish something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-111",
@@ -799,7 +836,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Benefit\".",
     options: ["Advantage", "Disadvantage", "Damage", "Loss"],
     correctIndex: 0,
-    explanation: "Benefit and advantage both refer to something favourable or helpful.",
+    explanation:
+        "Benefit and advantage both refer to something favourable or helpful.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-115",
@@ -890,7 +928,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Conflict\".",
     options: ["Harmony", "Peace", "Agreement", "Clash"],
     correctIndex: 3,
-    explanation: "Conflict and clash both refer to serious disagreement or opposition.",
+    explanation:
+        "Conflict and clash both refer to serious disagreement or opposition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-128",
@@ -911,7 +950,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Custom\".",
     options: ["Innovation", "Exception", "Tradition", "Accident"],
     correctIndex: 2,
-    explanation: "Custom and tradition both refer to established social practices.",
+    explanation:
+        "Custom and tradition both refer to established social practices.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-131",
@@ -925,7 +965,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Decision\".",
     options: ["Doubt", "Resolution", "Confusion", "Question"],
     correctIndex: 1,
-    explanation: "Decision and resolution both refer to a firm choice or determination.",
+    explanation:
+        "Decision and resolution both refer to a firm choice or determination.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-133",
@@ -974,14 +1015,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Discipline\".",
     options: ["Disorder", "Negligence", "Rebellion", "Self-control"],
     correctIndex: 3,
-    explanation: "Discipline and self-control both involve regulating one's behaviour.",
+    explanation:
+        "Discipline and self-control both involve regulating one's behaviour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-140",
     question: "Choose the synonym of \"Disease\".",
     options: ["Fitness", "Illness", "Strength", "Recovery"],
     correctIndex: 1,
-    explanation: "Disease and illness both refer to conditions affecting health.",
+    explanation:
+        "Disease and illness both refer to conditions affecting health.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-141",
@@ -995,7 +1038,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Education\".",
     options: ["Learning", "Ignorance", "Neglect", "Illiteracy"],
     correctIndex: 0,
-    explanation: "Education and learning both involve acquiring knowledge and skills.",
+    explanation:
+        "Education and learning both involve acquiring knowledge and skills.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-143",
@@ -1051,7 +1095,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Fame\".",
     options: ["Renown", "Shame", "Obscurity", "Failure"],
     correctIndex: 0,
-    explanation: "Fame and renown both refer to the state of being widely known.",
+    explanation:
+        "Fame and renown both refer to the state of being widely known.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-151",
@@ -1065,7 +1110,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Fortune\" in the sense of chance.",
     options: ["Labour", "Luck", "Poverty", "Effort"],
     correctIndex: 1,
-    explanation: "Fortune and luck both refer to circumstances influenced by chance.",
+    explanation:
+        "Fortune and luck both refer to circumstances influenced by chance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-153",
@@ -1079,7 +1125,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Habit\".",
     options: ["Exception", "Accident", "Routine", "Surprise"],
     correctIndex: 2,
-    explanation: "Habit and routine both refer to regularly repeated behaviour.",
+    explanation:
+        "Habit and routine both refer to regularly repeated behaviour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-155",
@@ -1114,7 +1161,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Idea\".",
     options: ["Object", "Action", "Habit", "Concept"],
     correctIndex: 3,
-    explanation: "Idea and concept both refer to a thought or mental representation.",
+    explanation:
+        "Idea and concept both refer to a thought or mental representation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-160",
@@ -1142,7 +1190,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Industry\" in the sense of hard work.",
     options: ["Laziness", "Negligence", "Idleness", "Diligence"],
     correctIndex: 3,
-    explanation: "Industry and diligence both refer to careful and persistent effort.",
+    explanation:
+        "Industry and diligence both refer to careful and persistent effort.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-164",
@@ -1177,7 +1226,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Leadership\".",
     options: ["Obedience", "Guidance", "Dependence", "Weakness"],
     correctIndex: 1,
-    explanation: "Leadership and guidance both involve directing or supporting others.",
+    explanation:
+        "Leadership and guidance both involve directing or supporting others.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-169",
@@ -1198,14 +1248,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Accept\".",
     options: ["Reject", "Refuse", "Deny", "Receive"],
     correctIndex: 3,
-    explanation: "Accept and receive can both mean to take something that is offered.",
+    explanation:
+        "Accept and receive can both mean to take something that is offered.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-172",
     question: "Choose the synonym of \"Accomplish\".",
     options: ["Fail", "Achieve", "Prevent", "Neglect"],
     correctIndex: 1,
-    explanation: "Accomplish and achieve both mean to complete something successfully.",
+    explanation:
+        "Accomplish and achieve both mean to complete something successfully.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-173",
@@ -1240,7 +1292,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Advise\".",
     options: ["Mislead", "Ignore", "Counsel", "Confuse"],
     correctIndex: 2,
-    explanation: "Advise and counsel both mean to offer recommendations or guidance.",
+    explanation:
+        "Advise and counsel both mean to offer recommendations or guidance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-178",
@@ -1261,28 +1314,37 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Announce\".",
     options: ["Conceal", "Declare", "Hide", "Suppress"],
     correctIndex: 1,
-    explanation: "Announce and declare both mean to make something publicly known.",
+    explanation:
+        "Announce and declare both mean to make something publicly known.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-181",
     question: "Choose the synonym of \"Apologise\".",
-    options: ["Express regret", "Express anger", "Offer criticism", "Make a demand"],
+    options: [
+      "Express regret",
+      "Express anger",
+      "Offer criticism",
+      "Make a demand",
+    ],
     correctIndex: 0,
-    explanation: "Apologise means to express regret for a mistake or wrongdoing.",
+    explanation:
+        "Apologise means to express regret for a mistake or wrongdoing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-182",
     question: "Choose the synonym of \"Approve\".",
     options: ["Reject", "Condemn", "Endorse", "Oppose"],
     correctIndex: 2,
-    explanation: "Approve and endorse both mean to express support or acceptance.",
+    explanation:
+        "Approve and endorse both mean to express support or acceptance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-183",
     question: "Choose the synonym of \"Arrange\".",
     options: ["Scatter", "Disturb", "Disorganise", "Organise"],
     correctIndex: 3,
-    explanation: "Arrange and organise both mean to put things into a proper order.",
+    explanation:
+        "Arrange and organise both mean to put things into a proper order.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-184",
@@ -1310,7 +1372,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Banish\".",
     options: ["Welcome", "Admit", "Invite", "Expel"],
     correctIndex: 3,
-    explanation: "Banish and expel both mean to force someone to leave a place.",
+    explanation:
+        "Banish and expel both mean to force someone to leave a place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-188",
@@ -1359,7 +1422,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Clarify\".",
     options: ["Explain", "Confuse", "Complicate", "Conceal"],
     correctIndex: 0,
-    explanation: "Clarify and explain both mean to make something easier to understand.",
+    explanation:
+        "Clarify and explain both mean to make something easier to understand.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-195",
@@ -1415,14 +1479,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Condemn\".",
     options: ["Denounce", "Approve", "Admire", "Encourage"],
     correctIndex: 0,
-    explanation: "Condemn and denounce both mean to express strong disapproval.",
+    explanation:
+        "Condemn and denounce both mean to express strong disapproval.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-203",
     question: "Choose the synonym of \"Confess\".",
     options: ["Deny", "Hide", "Dispute", "Acknowledge"],
     correctIndex: 3,
-    explanation: "Confess and acknowledge both mean to admit something as true.",
+    explanation:
+        "Confess and acknowledge both mean to admit something as true.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-204",
@@ -1492,7 +1558,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Create\".",
     options: ["Produce", "Destroy", "Remove", "Eliminate"],
     correctIndex: 0,
-    explanation: "Create and produce both mean to bring something into existence.",
+    explanation:
+        "Create and produce both mean to bring something into existence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-214",
@@ -1503,7 +1570,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-215",
-    question: "Choose the synonym of \"Decline\" in the sense of refusing an offer.",
+    question:
+        "Choose the synonym of \"Decline\" in the sense of refusing an offer.",
     options: ["Accept", "Receive", "Welcome", "Reject"],
     correctIndex: 3,
     explanation: "Decline and reject both mean to refuse something offered.",
@@ -1513,7 +1581,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Decorate\".",
     options: ["Damage", "Adorn", "Remove", "Destroy"],
     correctIndex: 1,
-    explanation: "Decorate and adorn both mean to make something more attractive.",
+    explanation:
+        "Decorate and adorn both mean to make something more attractive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-217",
@@ -1527,14 +1596,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Delay\".",
     options: ["Advance", "Accelerate", "Postpone", "Complete"],
     correctIndex: 2,
-    explanation: "Delay and postpone both mean to put something off until a later time.",
+    explanation:
+        "Delay and postpone both mean to put something off until a later time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-219",
     question: "Choose the synonym of \"Delete\".",
     options: ["Insert", "Include", "Preserve", "Erase"],
     correctIndex: 3,
-    explanation: "Delete and erase both mean to remove written or recorded information.",
+    explanation:
+        "Delete and erase both mean to remove written or recorded information.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-220",
@@ -1562,7 +1633,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Detect\".",
     options: ["Conceal", "Ignore", "Overlook", "Discover"],
     correctIndex: 3,
-    explanation: "Detect and discover both mean to find or become aware of something.",
+    explanation:
+        "Detect and discover both mean to find or become aware of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-224",
@@ -1604,7 +1676,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Distribute\".",
     options: ["Dispense", "Collect", "Gather", "Accumulate"],
     correctIndex: 0,
-    explanation: "Distribute and dispense both mean to give things out to people.",
+    explanation:
+        "Distribute and dispense both mean to give things out to people.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-230",
@@ -1618,7 +1691,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Educate\".",
     options: ["Mislead", "Confuse", "Neglect", "Teach"],
     correctIndex: 3,
-    explanation: "Educate and teach both mean to provide knowledge or instruction.",
+    explanation:
+        "Educate and teach both mean to provide knowledge or instruction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-232",
@@ -1646,7 +1720,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Enlarge\".",
     options: ["Shrink", "Reduce", "Compress", "Expand"],
     correctIndex: 3,
-    explanation: "Enlarge and expand both mean to increase the size of something.",
+    explanation:
+        "Enlarge and expand both mean to increase the size of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-236",
@@ -1660,21 +1735,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Examine\".",
     options: ["Inspect", "Ignore", "Neglect", "Overlook"],
     correctIndex: 0,
-    explanation: "Examine and inspect both mean to look at something carefully.",
+    explanation:
+        "Examine and inspect both mean to look at something carefully.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-238",
     question: "Choose the synonym of \"Exchange\".",
     options: ["Retain", "Preserve", "Swap", "Store"],
     correctIndex: 2,
-    explanation: "Exchange and swap both mean to give one thing in return for another.",
+    explanation:
+        "Exchange and swap both mean to give one thing in return for another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-239",
     question: "Choose the synonym of \"Exclude\".",
     options: ["Include", "Admit", "Accept", "Omit"],
     correctIndex: 3,
-    explanation: "Exclude and omit both mean to leave something or someone out.",
+    explanation:
+        "Exclude and omit both mean to leave something or someone out.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-240",
@@ -1716,7 +1794,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Hesitate\".",
     options: ["Waver", "Decide", "Proceed", "Rush"],
     correctIndex: 0,
-    explanation: "Hesitate and waver both indicate uncertainty before taking action.",
+    explanation:
+        "Hesitate and waver both indicate uncertainty before taking action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-246",
@@ -1744,14 +1823,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Obtain\".",
     options: ["Acquire", "Lose", "Surrender", "Discard"],
     correctIndex: 0,
-    explanation: "Obtain and acquire both mean to gain possession of something.",
+    explanation:
+        "Obtain and acquire both mean to gain possession of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-250",
     question: "Choose the synonym of \"Prevent\".",
     options: ["Permit", "Encourage", "Hinder", "Allow"],
     correctIndex: 2,
-    explanation: "Prevent and hinder both involve stopping or obstructing an action.",
+    explanation:
+        "Prevent and hinder both involve stopping or obstructing an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-251",
@@ -1779,7 +1860,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Adequate\".",
     options: ["Insufficient", "Excessive", "Sufficient", "Incomplete"],
     correctIndex: 2,
-    explanation: "Adequate and sufficient both mean enough for a particular purpose.",
+    explanation:
+        "Adequate and sufficient both mean enough for a particular purpose.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-255",
@@ -1814,7 +1896,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Alert\".",
     options: ["Sleepy", "Careless", "Unaware", "Watchful"],
     correctIndex: 3,
-    explanation: "Alert and watchful both describe someone who is attentive and aware.",
+    explanation:
+        "Alert and watchful both describe someone who is attentive and aware.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-260",
@@ -1842,7 +1925,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Anxious\".",
     options: ["Relaxed", "Calm", "Carefree", "Worried"],
     correctIndex: 3,
-    explanation: "Anxious and worried both describe feelings of concern or nervousness.",
+    explanation:
+        "Anxious and worried both describe feelings of concern or nervousness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-264",
@@ -1919,7 +2003,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Calm\".",
     options: ["Nervous", "Disturbed", "Tranquil", "Agitated"],
     correctIndex: 2,
-    explanation: "Calm and tranquil both describe a peaceful state without disturbance.",
+    explanation:
+        "Calm and tranquil both describe a peaceful state without disturbance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-275",
@@ -1940,7 +2025,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Certain\".",
     options: ["Definite", "Doubtful", "Unclear", "Uncertain"],
     correctIndex: 0,
-    explanation: "Certain and definite both indicate an absence of uncertainty.",
+    explanation:
+        "Certain and definite both indicate an absence of uncertainty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-278",
@@ -1954,14 +2040,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Civilised\".",
     options: ["Barbaric", "Uncultured", "Savage", "Cultured"],
     correctIndex: 3,
-    explanation: "Civilised and cultured can both describe refined social behaviour.",
+    explanation:
+        "Civilised and cultured can both describe refined social behaviour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-280",
     question: "Choose the synonym of \"Coarse\".",
     options: ["Smooth", "Rough", "Delicate", "Fine"],
     correctIndex: 1,
-    explanation: "Coarse and rough both describe an uneven or unpleasant texture.",
+    explanation:
+        "Coarse and rough both describe an uneven or unpleasant texture.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-281",
@@ -2010,7 +2098,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Cowardly\".",
     options: ["Courageous", "Fearless", "Heroic", "Timid"],
     correctIndex: 3,
-    explanation: "Cowardly and timid both suggest fearfulness or a lack of courage.",
+    explanation:
+        "Cowardly and timid both suggest fearfulness or a lack of courage.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-288",
@@ -2052,7 +2141,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Dense\".",
     options: ["Thick", "Sparse", "Thin", "Scattered"],
     correctIndex: 0,
-    explanation: "Dense and thick both describe something closely packed together.",
+    explanation:
+        "Dense and thick both describe something closely packed together.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-294",
@@ -2094,7 +2184,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Doubtful\".",
     options: ["Certain", "Confident", "Definite", "Dubious"],
     correctIndex: 3,
-    explanation: "Doubtful and dubious both describe uncertainty about something.",
+    explanation:
+        "Doubtful and dubious both describe uncertainty about something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-300",
@@ -2122,21 +2213,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Enormous\".",
     options: ["Tiny", "Limited", "Narrow", "Immense"],
     correctIndex: 3,
-    explanation: "Enormous and immense both describe something extremely large.",
+    explanation:
+        "Enormous and immense both describe something extremely large.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-304",
     question: "Choose the synonym of \"Essential\".",
     options: ["Optional", "Necessary", "Unimportant", "Unnecessary"],
     correctIndex: 1,
-    explanation: "Essential and necessary both describe something that is required.",
+    explanation:
+        "Essential and necessary both describe something that is required.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-305",
     question: "Choose the synonym of \"Exceptional\".",
     options: ["Outstanding", "Ordinary", "Common", "Average"],
     correctIndex: 0,
-    explanation: "Exceptional and outstanding both describe something remarkably good.",
+    explanation:
+        "Exceptional and outstanding both describe something remarkably good.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-306",
@@ -2171,7 +2265,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Gloomy\".",
     options: ["Cheerful", "Bright", "Joyful", "Depressing"],
     correctIndex: 3,
-    explanation: "Gloomy and depressing both describe something that causes sadness.",
+    explanation:
+        "Gloomy and depressing both describe something that causes sadness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-311",
@@ -2241,7 +2336,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Miserable\".",
     options: ["Joyful", "Cheerful", "Wretched", "Delighted"],
     correctIndex: 2,
-    explanation: "Miserable and wretched both describe a state of extreme unhappiness.",
+    explanation:
+        "Miserable and wretched both describe a state of extreme unhappiness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-321",
@@ -2283,14 +2379,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Rapid\".",
     options: ["Gradual", "Slow", "Delayed", "Swift"],
     correctIndex: 3,
-    explanation: "Rapid and swift both describe something happening or moving quickly.",
+    explanation:
+        "Rapid and swift both describe something happening or moving quickly.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-327",
     question: "Choose the synonym of \"Rare\".",
     options: ["Frequent", "Uncommon", "Ordinary", "Regular"],
     correctIndex: 1,
-    explanation: "Rare and uncommon both describe something not frequently found.",
+    explanation:
+        "Rare and uncommon both describe something not frequently found.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-328",
@@ -2332,7 +2430,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Absolutely\".",
     options: ["Completely", "Partially", "Slightly", "Barely"],
     correctIndex: 0,
-    explanation: "Absolutely and completely both indicate a total or full degree.",
+    explanation:
+        "Absolutely and completely both indicate a total or full degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-334",
@@ -2346,14 +2445,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Actually\".",
     options: ["Apparently", "In fact", "Possibly", "Imaginarily"],
     correctIndex: 1,
-    explanation: "Actually and in fact both introduce something that is true or real.",
+    explanation:
+        "Actually and in fact both introduce something that is true or real.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-336",
     question: "Choose the synonym of \"Apparently\".",
     options: ["Certainly", "Secretly", "Deliberately", "Seemingly"],
     correctIndex: 3,
-    explanation: "Apparently and seemingly both indicate how something appears to be.",
+    explanation:
+        "Apparently and seemingly both indicate how something appears to be.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-337",
@@ -2388,7 +2489,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Certainly\".",
     options: ["Definitely", "Possibly", "Doubtfully", "Perhaps"],
     correctIndex: 0,
-    explanation: "Certainly and definitely both express confidence or certainty.",
+    explanation:
+        "Certainly and definitely both express confidence or certainty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-342",
@@ -2409,7 +2511,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Correctly\".",
     options: ["Wrongly", "Falsely", "Improperly", "Accurately"],
     correctIndex: 3,
-    explanation: "Correctly and accurately both describe something done without error.",
+    explanation:
+        "Correctly and accurately both describe something done without error.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-345",
@@ -2421,7 +2524,12 @@ const List<EnglishGrammarMcq> chapter14Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-346",
     question: "Choose the synonym of \"Eagerly\".",
-    options: ["Reluctantly", "Unwillingly", "Enthusiastically", "Indifferently"],
+    options: [
+      "Reluctantly",
+      "Unwillingly",
+      "Enthusiastically",
+      "Indifferently",
+    ],
     correctIndex: 2,
     explanation: "Eagerly and enthusiastically both describe an action performed with strong interest.",
   ),
@@ -2465,14 +2573,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Frequently\".",
     options: ["Never", "Seldom", "Rarely", "Often"],
     correctIndex: 3,
-    explanation: "Frequently and often both describe something happening many times.",
+    explanation:
+        "Frequently and often both describe something happening many times.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-353",
     question: "Choose the synonym of \"Generally\".",
     options: ["Usually", "Never", "Exceptionally", "Rarely"],
     correctIndex: 0,
-    explanation: "Generally and usually both describe what happens in most cases.",
+    explanation:
+        "Generally and usually both describe what happens in most cases.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-354",
@@ -2514,7 +2624,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Merely\".",
     options: ["Entirely", "Only", "Greatly", "Excessively"],
     correctIndex: 1,
-    explanation: "Merely and only both indicate a limited amount or significance.",
+    explanation:
+        "Merely and only both indicate a limited amount or significance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-360",
@@ -2549,7 +2660,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Promptly\".",
     options: ["Lazily", "Slowly", "Belatedly", "Without delay"],
     correctIndex: 3,
-    explanation: "Promptly means doing something quickly and without unnecessary delay.",
+    explanation:
+        "Promptly means doing something quickly and without unnecessary delay.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-365",
@@ -2563,14 +2675,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Rapidly\".",
     options: ["Slowly", "Gradually", "Swiftly", "Lazily"],
     correctIndex: 2,
-    explanation: "Rapidly and swiftly both describe something happening at great speed.",
+    explanation:
+        "Rapidly and swiftly both describe something happening at great speed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-367",
     question: "Choose the synonym of \"Rarely\".",
     options: ["Frequently", "Seldom", "Regularly", "Often"],
     correctIndex: 1,
-    explanation: "Rarely and seldom both describe something that does not happen often.",
+    explanation:
+        "Rarely and seldom both describe something that does not happen often.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-368",
@@ -2581,7 +2695,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-369",
-    question: "Choose the synonym of \"Shortly\" when referring to future time.",
+    question:
+        "Choose the synonym of \"Shortly\" when referring to future time.",
     options: ["Soon", "Yesterday", "Previously", "Long ago"],
     correctIndex: 0,
     explanation: "Shortly and soon both indicate something happening after a brief period.",
@@ -2675,7 +2790,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Tender\" in the sentence: \"The mother gave her child a tender smile.\"",
     options: ["Harsh", "Strict", "Affectionate", "Cruel"],
     correctIndex: 2,
-    explanation: "Tender expresses gentleness, love and affection in this context.",
+    explanation:
+        "Tender expresses gentleness, love and affection in this context.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-383",
@@ -2689,7 +2805,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Plain\" in the sentence: \"He explained the matter in plain language.\"",
     options: ["Decorative", "Complex", "Difficult", "Simple"],
     correctIndex: 3,
-    explanation: "Plain language means language that is simple and easy to understand.",
+    explanation:
+        "Plain language means language that is simple and easy to understand.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-385",
@@ -2703,7 +2820,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Close\" in the sentence: \"They are close friends.\"",
     options: ["Nearby", "Shut", "Intimate", "Distant"],
     correctIndex: 2,
-    explanation: "Close describes a strong and personal relationship between friends.",
+    explanation:
+        "Close describes a strong and personal relationship between friends.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-387",
@@ -2759,21 +2877,24 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Draw\" in the sentence: \"We must draw a conclusion from the evidence.\"",
     options: ["Sketch", "Paint", "Derive", "Pull"],
     correctIndex: 2,
-    explanation: "Draw means to derive or reach a conclusion through reasoning.",
+    explanation:
+        "Draw means to derive or reach a conclusion through reasoning.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-395",
     question: "Choose the synonym of \"Issue\" in the sentence: \"Pollution is a serious issue.\"",
     options: ["Edition", "Problem", "Publication", "Distribution"],
     correctIndex: 1,
-    explanation: "Issue refers to a matter of concern or a problem requiring attention.",
+    explanation:
+        "Issue refers to a matter of concern or a problem requiring attention.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-396",
     question: "Choose the synonym of \"Charge\" in the sentence: \"The shopkeeper charged me fifty rupees.\"",
     options: ["Accused", "Attacked", "Energised", "Asked me to pay"],
     correctIndex: 3,
-    explanation: "Charge means to ask someone to pay a particular amount of money.",
+    explanation:
+        "Charge means to ask someone to pay a particular amount of money.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-397",
@@ -2843,14 +2964,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Appreciate\" in the sentence: \"I appreciate your kindness.\"",
     options: ["Ignore", "Criticise", "Value", "Reject"],
     correctIndex: 2,
-    explanation: "Appreciate means to recognise the worth or importance of something.",
+    explanation:
+        "Appreciate means to recognise the worth or importance of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-407",
     question: "Choose the synonym of \"Arrest\" in the sentence: \"The medicine helped arrest the spread of the infection.\"",
     options: ["Accelerate", "Encourage", "Increase", "Stop"],
     correctIndex: 3,
-    explanation: "Arrest means to stop or prevent further progress in this context.",
+    explanation:
+        "Arrest means to stop or prevent further progress in this context.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-408",
@@ -2871,14 +2994,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Capital\" in the sentence: \"The businessman invested his capital.\"",
     options: ["Funds", "City", "Building", "Reputation"],
     correctIndex: 0,
-    explanation: "Capital refers to money or financial resources used for investment.",
+    explanation:
+        "Capital refers to money or financial resources used for investment.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-411",
     question: "Choose the synonym of \"Character\" in the sentence: \"Everyone admired his noble character.\"",
     options: ["Letter", "Symbol", "Appearance", "Personality"],
     correctIndex: 3,
-    explanation: "Character refers to a person's moral qualities and personality.",
+    explanation:
+        "Character refers to a person's moral qualities and personality.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-412",
@@ -2983,7 +3108,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Interest\" in the sentence: \"She showed great interest in science.\"",
     options: ["Profit", "Income", "Enthusiasm", "Payment"],
     correctIndex: 2,
-    explanation: "Interest refers to curiosity or enthusiasm towards a subject.",
+    explanation:
+        "Interest refers to curiosity or enthusiasm towards a subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-427",
@@ -2997,12 +3123,18 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Reserve\" in the sentence: \"Please reserve a seat for me.\"",
     options: ["Cancel", "Book", "Remove", "Occupy"],
     correctIndex: 1,
-    explanation: "Reserve means to arrange for something to be kept for future use.",
+    explanation:
+        "Reserve means to arrange for something to be kept for future use.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-429",
     question: "Choose the synonym of \"Strike\" in the sentence: \"A brilliant idea struck him.\"",
-    options: ["Injured him", "Attacked him", "Occurred to him", "Frightened him"],
+    options: [
+      "Injured him",
+      "Attacked him",
+      "Occurred to him",
+      "Frightened him",
+    ],
     correctIndex: 2,
     explanation: "Struck means suddenly came into his mind.",
   ),
@@ -3032,7 +3164,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Prosperity\".",
     options: ["Affluence", "Poverty", "Misfortune", "Suffering"],
     correctIndex: 0,
-    explanation: "Prosperity and affluence both refer to wealth and material success.",
+    explanation:
+        "Prosperity and affluence both refer to wealth and material success.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-434",
@@ -3046,7 +3179,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Allegiance\".",
     options: ["Betrayal", "Rebellion", "Opposition", "Loyalty"],
     correctIndex: 3,
-    explanation: "Allegiance means loyalty or commitment to a person, country or cause.",
+    explanation:
+        "Allegiance means loyalty or commitment to a person, country or cause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-436",
@@ -3060,7 +3194,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Apprehension\".",
     options: ["Satisfaction", "Confidence", "Anxiety", "Delight"],
     correctIndex: 2,
-    explanation: "Apprehension refers to anxiety or fear about a possible future event.",
+    explanation:
+        "Apprehension refers to anxiety or fear about a possible future event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-438",
@@ -3074,7 +3209,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Captivity\".",
     options: ["Independence", "Freedom", "Liberty", "Imprisonment"],
     correctIndex: 3,
-    explanation: "Captivity and imprisonment both refer to a state of being confined.",
+    explanation:
+        "Captivity and imprisonment both refer to a state of being confined.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-440",
@@ -3109,7 +3245,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Disgrace\".",
     options: ["Honour", "Shame", "Pride", "Glory"],
     correctIndex: 1,
-    explanation: "Disgrace and shame both refer to a loss of respect or honour.",
+    explanation:
+        "Disgrace and shame both refer to a loss of respect or honour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-445",
@@ -3151,28 +3288,32 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Felicity\".",
     options: ["Grief", "Misery", "Happiness", "Anxiety"],
     correctIndex: 2,
-    explanation: "Felicity means intense happiness or a state of great pleasure.",
+    explanation:
+        "Felicity means intense happiness or a state of great pleasure.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-451",
     question: "Choose the synonym of \"Fidelity\".",
     options: ["Dishonesty", "Betrayal", "Disloyalty", "Faithfulness"],
     correctIndex: 3,
-    explanation: "Fidelity and faithfulness both refer to loyalty and commitment.",
+    explanation:
+        "Fidelity and faithfulness both refer to loyalty and commitment.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-452",
     question: "Choose the synonym of \"Fraternity\".",
     options: ["Rivalry", "Brotherhood", "Hostility", "Isolation"],
     correctIndex: 1,
-    explanation: "Fraternity refers to brotherhood and a feeling of mutual fellowship.",
+    explanation:
+        "Fraternity refers to brotherhood and a feeling of mutual fellowship.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-453",
     question: "Choose the synonym of \"Gallantry\".",
     options: ["Cowardice", "Weakness", "Heroism", "Fear"],
     correctIndex: 2,
-    explanation: "Gallantry and heroism both refer to courageous and noble behaviour.",
+    explanation:
+        "Gallantry and heroism both refer to courageous and noble behaviour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-454",
@@ -3186,14 +3327,16 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Gratitude\".",
     options: ["Anger", "Disappointment", "Indifference", "Thankfulness"],
     correctIndex: 3,
-    explanation: "Gratitude means appreciation for kindness or assistance received.",
+    explanation:
+        "Gratitude means appreciation for kindness or assistance received.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-456",
     question: "Choose the synonym of \"Humility\".",
     options: ["Pride", "Modesty", "Arrogance", "Vanity"],
     correctIndex: 1,
-    explanation: "Humility and modesty both refer to a lack of excessive pride.",
+    explanation:
+        "Humility and modesty both refer to a lack of excessive pride.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-457",
@@ -3207,7 +3350,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Intellect\".",
     options: ["Emotion", "Weakness", "Intelligence", "Ignorance"],
     correctIndex: 2,
-    explanation: "Intellect refers to the ability to think, reason and understand.",
+    explanation:
+        "Intellect refers to the ability to think, reason and understand.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-459",
@@ -3277,7 +3421,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Prejudice\".",
     options: ["Fairness", "Bias", "Equality", "Justice"],
     correctIndex: 1,
-    explanation: "Prejudice and bias both refer to unfair or preconceived opinions.",
+    explanation:
+        "Prejudice and bias both refer to unfair or preconceived opinions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-469",
@@ -3296,7 +3441,12 @@ const List<EnglishGrammarMcq> chapter14Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-471",
     question: "Choose the synonym of \"Reconciliation\".",
-    options: ["Conflict", "Disagreement", "Separation", "Restoration of harmony"],
+    options: [
+      "Conflict",
+      "Disagreement",
+      "Separation",
+      "Restoration of harmony",
+    ],
     correctIndex: 3,
     explanation: "Reconciliation means restoring friendly relations after a disagreement.",
   ),
@@ -3312,7 +3462,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Sacrifice\".",
     options: ["Renunciation", "Acquisition", "Profit", "Reward"],
     correctIndex: 0,
-    explanation: "Sacrifice and renunciation both involve giving up something valued.",
+    explanation:
+        "Sacrifice and renunciation both involve giving up something valued.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-474",
@@ -3340,14 +3491,21 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Subjugation\".",
     options: ["Freedom", "Liberation", "Domination", "Independence"],
     correctIndex: 2,
-    explanation: "Subjugation means bringing people under control or domination.",
+    explanation:
+        "Subjugation means bringing people under control or domination.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-478",
     question: "Choose the synonym of \"Superstition\".",
-    options: ["Irrational belief", "Scientific fact", "Logical reasoning", "Proven knowledge"],
+    options: [
+      "Irrational belief",
+      "Scientific fact",
+      "Logical reasoning",
+      "Proven knowledge",
+    ],
     correctIndex: 0,
-    explanation: "Superstition refers to a belief not supported by rational evidence.",
+    explanation:
+        "Superstition refers to a belief not supported by rational evidence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-479",
@@ -3361,7 +3519,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Tranquil\".",
     options: ["Disturbed", "Peaceful", "Noisy", "Violent"],
     correctIndex: 1,
-    explanation: "Tranquil and peaceful both describe a state free from disturbance.",
+    explanation:
+        "Tranquil and peaceful both describe a state free from disturbance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-481",
@@ -3389,7 +3548,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Zeal\".",
     options: ["Laziness", "Fervour", "Indifference", "Boredom"],
     correctIndex: 1,
-    explanation: "Zeal and fervour both refer to intense enthusiasm or passion.",
+    explanation:
+        "Zeal and fervour both refer to intense enthusiasm or passion.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-485",
@@ -3410,7 +3570,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Ameliorate\".",
     options: ["Worsen", "Destroy", "Damage", "Improve"],
     correctIndex: 3,
-    explanation: "Ameliorate means to make a difficult or unpleasant situation better.",
+    explanation:
+        "Ameliorate means to make a difficult or unpleasant situation better.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-488",
@@ -3452,7 +3613,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Exalt\".",
     options: ["Insult", "Humiliate", "Glorify", "Condemn"],
     correctIndex: 2,
-    explanation: "Exalt and glorify both mean to praise or honour someone highly.",
+    explanation:
+        "Exalt and glorify both mean to praise or honour someone highly.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-494",
@@ -3487,7 +3649,8 @@ const List<EnglishGrammarMcq> chapter14Questions = [
     question: "Choose the synonym of \"Renounce\".",
     options: ["Accept", "Acquire", "Relinquish", "Retain"],
     correctIndex: 2,
-    explanation: "Renounce and relinquish both mean to give up something voluntarily.",
+    explanation:
+        "Renounce and relinquish both mean to give up something voluntarily.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-14-499",

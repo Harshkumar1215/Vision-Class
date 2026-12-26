@@ -57,7 +57,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "You must submit the assignment ___ Friday at the latest.",
     options: ["Since", "During", "For", "By"],
     correctIndex: 3,
-    explanation: "\"By\" indicates the latest time allowed for completing an action.",
+    explanation:
+        "\"By\" indicates the latest time allowed for completing an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-009",
@@ -71,7 +72,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "We waited ___ the rain stopped.",
     options: ["Since", "For", "Until", "During"],
     correctIndex: 2,
-    explanation: "\"Until\" indicates the point at which an action or situation ends.",
+    explanation:
+        "\"Until\" indicates the point at which an action or situation ends.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-011",
@@ -113,7 +115,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "We visited our grandparents ___ Sunday morning.",
     options: ["In", "On", "At", "Since"],
     correctIndex: 1,
-    explanation: "\"On\" is used before a specific day combined with a part of the day.",
+    explanation:
+        "\"On\" is used before a specific day combined with a part of the day.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-017",
@@ -134,7 +137,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "We went home ___ the programme ended.",
     options: ["During", "After", "For", "Since"],
     correctIndex: 1,
-    explanation: "\"After\" indicates that one action happens later than another.",
+    explanation:
+        "\"After\" indicates that one action happens later than another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-020",
@@ -169,7 +173,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The children remained silent ___ the speech.",
     options: ["Since", "During", "Until", "For"],
     correctIndex: 1,
-    explanation: "\"During\" indicates the period within which an action occurs.",
+    explanation:
+        "\"During\" indicates the period within which an action occurs.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-025",
@@ -190,7 +195,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The shop is open from Monday ___ Saturday.",
     options: ["Since", "For", "During", "To"],
     correctIndex: 3,
-    explanation: "\"From...to\" expresses the beginning and ending of a period.",
+    explanation:
+        "\"From...to\" expresses the beginning and ending of a period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-028",
@@ -253,7 +259,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The children went outside ___ lunch.",
     options: ["Since", "After", "For", "At"],
     correctIndex: 1,
-    explanation: "\"After\" indicates that the action occurred later than lunch.",
+    explanation:
+        "\"After\" indicates that the action occurred later than lunch.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-037",
@@ -274,7 +281,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "He will remain here ___ tomorrow morning.",
     options: ["Since", "During", "For", "Until"],
     correctIndex: 3,
-    explanation: "\"Until\" indicates the ending point of a continuing situation.",
+    explanation:
+        "\"Until\" indicates the ending point of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-040",
@@ -309,14 +317,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "We must wash our hands ___ eating food.",
     options: ["Since", "Before", "For", "At"],
     correctIndex: 1,
-    explanation: "\"Before\" indicates that washing should happen earlier than eating.",
+    explanation:
+        "\"Before\" indicates that washing should happen earlier than eating.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-045",
     question: "The students were talking ___ the lunch break.",
     options: ["During", "Since", "For", "On"],
     correctIndex: 0,
-    explanation: "\"During\" indicates an action occurring within a particular period.",
+    explanation:
+        "\"During\" indicates an action occurring within a particular period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-046",
@@ -383,24 +393,28 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-055",
-    question: "The teacher asked us to finish the test ___ the allotted time limit.",
+    question:
+        "The teacher asked us to finish the test ___ the allotted time limit.",
     options: ["Since", "On", "At", "Within"],
     correctIndex: 3,
-    explanation: "\"Within\" means before a specified period or time limit expires.",
+    explanation:
+        "\"Within\" means before a specified period or time limit expires.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-056",
     question: "The students will receive their certificates ___ the ceremony.",
     options: ["Since", "During", "For", "In"],
     correctIndex: 1,
-    explanation: "\"During\" indicates that an action takes place within an event.",
+    explanation:
+        "\"During\" indicates that an action takes place within an event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-057",
     question: "The shopkeeper returned ___ a short break.",
     options: ["After", "Since", "For", "At"],
     correctIndex: 0,
-    explanation: "\"After\" indicates that the return occurred following the break.",
+    explanation:
+        "\"After\" indicates that the return occurred following the break.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-058",
@@ -414,7 +428,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The railway station remains busy ___ the day.",
     options: ["Since", "At", "On", "Throughout"],
     correctIndex: 3,
-    explanation: "\"Throughout\" means during the whole of a particular period.",
+    explanation:
+        "\"Throughout\" means during the whole of a particular period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-060",
@@ -449,12 +464,18 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Which expression is grammatically correct?",
     options: ["In midnight", "At midnight", "On midnight", "For midnight"],
     correctIndex: 1,
-    explanation: "\"At midnight\" is the correct expression for this particular time.",
+    explanation:
+        "\"At midnight\" is the correct expression for this particular time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-065",
     question: "Which sentence correctly uses a preposition of time?",
-    options: ["She was born in 2008.", "She was born on 2008.", "She was born at 2008.", "She was born during 2008th."],
+    options: [
+      "She was born in 2008.",
+      "She was born on 2008.",
+      "She was born at 2008.",
+      "She was born during 2008th.",
+    ],
     correctIndex: 0,
     explanation: "Years generally take the preposition \"in\".",
   ),
@@ -482,14 +503,24 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-069",
     question: "Which expression is correct?",
-    options: ["On Friday evening", "At Friday evening", "In Friday evening", "Since Friday evening ago"],
+    options: [
+      "On Friday evening",
+      "At Friday evening",
+      "In Friday evening",
+      "Since Friday evening ago",
+    ],
     correctIndex: 0,
     explanation: "\"On\" is used with a specific day and part of the day.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-070",
     question: "Which sentence contains an incorrect preposition of time?",
-    options: ["The meeting starts at noon.", "He was born in June.", "We will meet at Sunday.", "She arrived on Monday."],
+    options: [
+      "The meeting starts at noon.",
+      "He was born in June.",
+      "We will meet at Sunday.",
+      "She arrived on Monday.",
+    ],
     correctIndex: 2,
     explanation: "The correct expression is \"on Sunday\".",
   ),
@@ -509,7 +540,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-073",
-    question: "The principal delivered a speech ___ the beginning of the session.",
+    question:
+        "The principal delivered a speech ___ the beginning of the session.",
     options: ["At", "On", "Since", "For"],
     correctIndex: 0,
     explanation: "\"At the beginning of\" identifies the starting point of a period or event.",
@@ -530,7 +562,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-076",
-    question: "Which expression means \"early enough for a particular purpose\"?",
+    question:
+        "Which expression means \"early enough for a particular purpose\"?",
     options: ["At time", "In time", "On time", "Since time"],
     correctIndex: 1,
     explanation: "\"In time\" means before it becomes too late.",
@@ -538,28 +571,49 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-077",
     question: "Which sentence correctly expresses a deadline?",
-    options: ["Submit your application by Friday.", "Submit your application since Friday.", "Submit your application at Friday.", "Submit your application in Friday."],
+    options: [
+      "Submit your application by Friday.",
+      "Submit your application since Friday.",
+      "Submit your application at Friday.",
+      "Submit your application in Friday.",
+    ],
     correctIndex: 0,
     explanation: "\"By Friday\" means no later than Friday.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-078",
     question: "Which sentence correctly expresses a duration?",
-    options: ["He studied at three hours.", "He studied on three hours.", "He studied for three hours.", "He studied since three hours."],
+    options: [
+      "He studied at three hours.",
+      "He studied on three hours.",
+      "He studied for three hours.",
+      "He studied since three hours.",
+    ],
     correctIndex: 2,
     explanation: "\"For\" indicates the length of time an action continues.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-079",
     question: "Which sentence correctly uses \"during\"?",
-    options: ["He slept during two hours.", "He arrived during Monday.", "He worked during three years.", "He slept during the lecture."],
+    options: [
+      "He slept during two hours.",
+      "He arrived during Monday.",
+      "He worked during three years.",
+      "He slept during the lecture.",
+    ],
     correctIndex: 3,
-    explanation: "\"During\" is used before a noun identifying an event or period.",
+    explanation:
+        "\"During\" is used before a noun identifying an event or period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-080",
     question: "Which group contains only correct expressions of time?",
-    options: ["At Monday, in noon, on December", "At noon, on Monday, in December", "In Monday, on noon, at December", "On noon, at January, in Friday"],
+    options: [
+      "At Monday, in noon, on December",
+      "At noon, on Monday, in December",
+      "In Monday, on noon, at December",
+      "On noon, at January, in Friday",
+    ],
     correctIndex: 1,
     explanation: "\"At\" indicates a specific time, \"on\" indicates a day, and \"in\" indicates a month.",
   ),
@@ -586,7 +640,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-084",
-    question: "The cat is sleeping directly ___ the bed, on the floor beneath it.",
+    question:
+        "The cat is sleeping directly ___ the bed, on the floor beneath it.",
     options: ["Above", "Over", "Onto", "Under"],
     correctIndex: 3,
     explanation: "\"Under\" indicates a position beneath another object.",
@@ -610,14 +665,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The bank is located ___ the post office and the hospital.",
     options: ["Among", "Between", "Through", "Into"],
     correctIndex: 1,
-    explanation: "\"Between\" indicates a position separating two identified places.",
+    explanation:
+        "\"Between\" indicates a position separating two identified places.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-088",
     question: "The teacher stood ___ the students while addressing them.",
     options: ["Into", "Onto", "Through", "In front of"],
     correctIndex: 3,
-    explanation: "\"In front of\" indicates a position ahead of someone or something.",
+    explanation:
+        "\"In front of\" indicates a position ahead of someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-089",
@@ -628,7 +685,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-090",
-    question: "The garden is located at the back of the house. It is ___ the house.",
+    question:
+        "The garden is located at the back of the house. It is ___ the house.",
     options: ["Above", "In front of", "Behind", "Into"],
     correctIndex: 2,
     explanation: "\"Behind\" indicates a position at the back of something.",
@@ -659,11 +717,13 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The village is situated ___ the foot of the mountain.",
     options: ["On", "Into", "At", "Through"],
     correctIndex: 2,
-    explanation: "\"At the foot of\" indicates a position at the base of something.",
+    explanation:
+        "\"At the foot of\" indicates a position at the base of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-095",
-    question: "The shoes are lying directly ___ the table, beneath its surface.",
+    question:
+        "The shoes are lying directly ___ the table, beneath its surface.",
     options: ["Above", "Under", "Over", "Onto"],
     correctIndex: 1,
     explanation: "\"Under\" indicates a position beneath an object.",
@@ -694,12 +754,18 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The boy is sitting ___ his father, immediately next to him.",
     options: ["Through", "Beside", "Into", "Above"],
     correctIndex: 1,
-    explanation: "\"Beside\" means next to or at the side of someone or something.",
+    explanation:
+        "\"Beside\" means next to or at the side of someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-100",
     question: "Which sentence correctly uses a preposition of place?",
-    options: ["The books are into the shelf.", "The books are through the shelf.", "The books are onto the shelf.", "The books are on the shelf."],
+    options: [
+      "The books are into the shelf.",
+      "The books are through the shelf.",
+      "The books are onto the shelf.",
+      "The books are on the shelf.",
+    ],
     correctIndex: 3,
     explanation: "\"On\" indicates the stationary position of the books on the surface of the shelf.",
   ),
@@ -747,7 +813,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-107",
-    question: "The teacher is standing ___ the blackboard, facing the students.",
+    question:
+        "The teacher is standing ___ the blackboard, facing the students.",
     options: ["Into", "In front of", "Through", "Onto"],
     correctIndex: 1,
     explanation: "\"In front of\" indicates a position ahead of an object.",
@@ -771,14 +838,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The visitors are waiting ___ the building because its doors are locked.",
     options: ["Inside", "Into", "Onto", "Outside"],
     correctIndex: 3,
-    explanation: "\"Outside\" indicates a position beyond the boundaries of a building.",
+    explanation:
+        "\"Outside\" indicates a position beyond the boundaries of a building.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-111",
     question: "The photograph is hanging ___ the two windows.",
     options: ["Among", "Between", "Into", "Through"],
     correctIndex: 1,
-    explanation: "\"Between\" indicates a position separating two identified objects.",
+    explanation:
+        "\"Between\" indicates a position separating two identified objects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-112",
@@ -820,7 +889,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The blanket is spread ___ the sleeping child, covering her completely.",
     options: ["Over", "Into", "Towards", "Across from"],
     correctIndex: 0,
-    explanation: "\"Over\" can indicate that something covers another person or object.",
+    explanation:
+        "\"Over\" can indicate that something covers another person or object.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-118",
@@ -855,7 +925,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The passengers are waiting ___ platform number three.",
     options: ["Into", "Through", "Towards", "On"],
     correctIndex: 3,
-    explanation: "\"On\" is commonly used for a position on a railway platform.",
+    explanation:
+        "\"On\" is commonly used for a position on a railway platform.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-123",
@@ -873,10 +944,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-125",
-    question: "The principal is sitting ___ his desk, working on some documents.",
+    question:
+        "The principal is sitting ___ his desk, working on some documents.",
     options: ["At", "Into", "Through", "Onto"],
     correctIndex: 0,
-    explanation: "\"At\" indicates a person's position in relation to a workstation.",
+    explanation:
+        "\"At\" indicates a person's position in relation to a workstation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-126",
@@ -915,10 +988,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-131",
-    question: "The village is located ___ the border of Bihar and Uttar Pradesh.",
+    question:
+        "The village is located ___ the border of Bihar and Uttar Pradesh.",
     options: ["Into", "On", "Through", "Towards"],
     correctIndex: 1,
-    explanation: "\"On the border\" indicates a position along a geographical boundary.",
+    explanation:
+        "\"On the border\" indicates a position along a geographical boundary.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-132",
@@ -932,7 +1007,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The shop is located ___ the corner of the street.",
     options: ["At", "Into", "Through", "Towards"],
     correctIndex: 0,
-    explanation: "\"At the corner\" identifies a particular geographical point.",
+    explanation:
+        "\"At the corner\" identifies a particular geographical point.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-134",
@@ -971,7 +1047,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-139",
-    question: "The telephone is placed ___ the computer, immediately to its right.",
+    question:
+        "The telephone is placed ___ the computer, immediately to its right.",
     options: ["Above", "Beside", "Into", "Through"],
     correctIndex: 1,
     explanation: "\"Beside\" means next to or at the side of something.",
@@ -988,11 +1065,13 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Which preposition indicates contact with a surface?",
     options: ["On", "Into", "Towards", "Through"],
     correctIndex: 0,
-    explanation: "\"On\" indicates that something rests on or is attached to a surface.",
+    explanation:
+        "\"On\" indicates that something rests on or is attached to a surface.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-142",
-    question: "Which preposition indicates a position within an enclosed space?",
+    question:
+        "Which preposition indicates a position within an enclosed space?",
     options: ["Onto", "Towards", "Across", "In"],
     correctIndex: 3,
     explanation: "\"In\" indicates that something is inside a space or area.",
@@ -1006,7 +1085,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-144",
-    question: "Which preposition indicates a position higher than another object?",
+    question:
+        "Which preposition indicates a position higher than another object?",
     options: ["Under", "Beneath", "Above", "Below"],
     correctIndex: 2,
     explanation: "\"Above\" indicates a higher relative position.",
@@ -1014,7 +1094,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-145",
     question: "Which sentence correctly uses a preposition of place?",
-    options: ["The keys are in the drawer.", "The keys are into the drawer.", "The keys are towards the drawer.", "The keys are through the drawer."],
+    options: [
+      "The keys are in the drawer.",
+      "The keys are into the drawer.",
+      "The keys are towards the drawer.",
+      "The keys are through the drawer.",
+    ],
     correctIndex: 0,
     explanation: "\"In\" describes the stationary position of the keys inside the drawer.",
   ),
@@ -1028,13 +1113,19 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-147",
     question: "Which sentence correctly describes the location of a picture?",
-    options: ["The picture is into the wall.", "The picture is on the wall.", "The picture is onto the wall.", "The picture is towards the wall."],
+    options: [
+      "The picture is into the wall.",
+      "The picture is on the wall.",
+      "The picture is onto the wall.",
+      "The picture is towards the wall.",
+    ],
     correctIndex: 1,
     explanation: "\"On\" indicates attachment to the wall's surface.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-148",
-    question: "Which preposition indicates a position lower than another object?",
+    question:
+        "Which preposition indicates a position lower than another object?",
     options: ["Above", "Over", "Below", "Onto"],
     correctIndex: 2,
     explanation: "\"Below\" indicates a lower relative position.",
@@ -1042,27 +1133,41 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-149",
     question: "Which sentence correctly uses \"between\"?",
-    options: ["The bank is between the school and the hospital.", "The bank is between to the school.", "The bank is between of the hospital.", "The bank is between at the school."],
+    options: [
+      "The bank is between the school and the hospital.",
+      "The bank is between to the school.",
+      "The bank is between of the hospital.",
+      "The bank is between at the school.",
+    ],
     correctIndex: 0,
-    explanation: "\"Between\" indicates a position separating two identified places.",
+    explanation:
+        "\"Between\" indicates a position separating two identified places.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-150",
     question: "Which sentence correctly uses \"among\"?",
-    options: ["The child is among to the trees.", "The child is among of the trees.", "The child is among at the trees.", "The child is among the trees."],
+    options: [
+      "The child is among to the trees.",
+      "The child is among of the trees.",
+      "The child is among at the trees.",
+      "The child is among the trees.",
+    ],
     correctIndex: 3,
     explanation: "\"Among\" indicates a position within a surrounding group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-151",
-    question: "Identify the preposition of place: \"The cat is under the chair.\"",
+    question:
+        "Identify the preposition of place: \"The cat is under the chair.\"",
     options: ["Cat", "Under", "Chair", "Is"],
     correctIndex: 1,
-    explanation: "\"Under\" indicates the cat's position relative to the chair.",
+    explanation:
+        "\"Under\" indicates the cat's position relative to the chair.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-152",
-    question: "Identify the preposition of place: \"The school is near the temple.\"",
+    question:
+        "Identify the preposition of place: \"The school is near the temple.\"",
     options: ["School", "Temple", "Near", "Is"],
     correctIndex: 2,
     explanation: "\"Near\" indicates the proximity of two places.",
@@ -1070,27 +1175,41 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-153",
     question: "Which expression correctly identifies a particular location?",
-    options: ["At the entrance", "Into the entrance", "Towards the entrance", "Through the entrance"],
+    options: [
+      "At the entrance",
+      "Into the entrance",
+      "Towards the entrance",
+      "Through the entrance",
+    ],
     correctIndex: 0,
-    explanation: "\"At\" indicates a stationary position at a particular point.",
+    explanation:
+        "\"At\" indicates a stationary position at a particular point.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-154",
     question: "Which sentence correctly uses \"opposite\"?",
-    options: ["The bank is opposite into the market.", "The bank is opposite at the market.", "The bank is opposite of to the market.", "The bank is opposite the market."],
+    options: [
+      "The bank is opposite into the market.",
+      "The bank is opposite at the market.",
+      "The bank is opposite of to the market.",
+      "The bank is opposite the market.",
+    ],
     correctIndex: 3,
     explanation: "\"Opposite\" can directly precede a noun identifying a facing location.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-155",
-    question: "Which expression indicates a position within a geographical area?",
+    question:
+        "Which expression indicates a position within a geographical area?",
     options: ["Onto Bihar", "In Bihar", "Into Bihar", "Towards Bihar"],
     correctIndex: 1,
-    explanation: "\"In\" indicates location within a state or geographical region.",
+    explanation:
+        "\"In\" indicates location within a state or geographical region.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-156",
-    question: "The village is situated ___ sea level, at an altitude of 500 metres.",
+    question:
+        "The village is situated ___ sea level, at an altitude of 500 metres.",
     options: ["Under", "Below", "Above", "Into"],
     correctIndex: 2,
     explanation: "\"Above sea level\" indicates elevation higher than the sea's reference level.",
@@ -1112,14 +1231,24 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-159",
     question: "Which pair contains only prepositions commonly used to describe stationary positions?",
-    options: ["Into and onto", "Under and beside", "Towards and into", "From and towards"],
+    options: [
+      "Into and onto",
+      "Under and beside",
+      "Towards and into",
+      "From and towards",
+    ],
     correctIndex: 1,
     explanation: "Both \"under\" and \"beside\" describe spatial positions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-160",
     question: "Which statement about prepositions of place is correct?",
-    options: ["They indicate only the duration of an action.", "They express only ownership.", "They describe the location or position of someone or something.", "They indicate the tense of a verb."],
+    options: [
+      "They indicate only the duration of an action.",
+      "They express only ownership.",
+      "They describe the location or position of someone or something.",
+      "They indicate the tense of a verb.",
+    ],
     correctIndex: 2,
     explanation: "Prepositions of place establish spatial relationships.",
   ),
@@ -1212,7 +1341,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The bus is heading ___ the railway station.",
     options: ["Towards", "At", "On", "Under"],
     correctIndex: 0,
-    explanation: "\"Towards\" indicates the direction in which the bus is travelling.",
+    explanation:
+        "\"Towards\" indicates the direction in which the bus is travelling.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-174",
@@ -1226,7 +1356,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The bird flew ___ its cage through the open door and escaped.",
     options: ["Into", "Out of", "At", "Onto"],
     correctIndex: 1,
-    explanation: "\"Out of\" indicates movement from the interior to the exterior.",
+    explanation:
+        "\"Out of\" indicates movement from the interior to the exterior.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-176",
@@ -1247,7 +1378,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The puppy moved ___ its owner when called.",
     options: ["At", "In", "Towards", "Above"],
     correctIndex: 2,
-    explanation: "\"Towards\" indicates movement in the direction of the owner.",
+    explanation:
+        "\"Towards\" indicates movement in the direction of the owner.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-179",
@@ -1282,7 +1414,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The boy moved ___ the window to get some fresh air.",
     options: ["At", "Towards", "In", "Under"],
     correctIndex: 1,
-    explanation: "\"Towards\" indicates movement in the direction of the window.",
+    explanation:
+        "\"Towards\" indicates movement in the direction of the window.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-184",
@@ -1296,7 +1429,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The ball rolled ___ the slope and reached the bottom.",
     options: ["Down", "Up", "Above", "At"],
     correctIndex: 0,
-    explanation: "\"Down\" indicates movement from a higher to a lower position.",
+    explanation:
+        "\"Down\" indicates movement from a higher to a lower position.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-186",
@@ -1317,7 +1451,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The mouse ran ___ its hole to escape from the cat.",
     options: ["At", "On", "Above", "Into"],
     correctIndex: 3,
-    explanation: "\"Into\" indicates movement towards the interior of the hole.",
+    explanation:
+        "\"Into\" indicates movement towards the interior of the hole.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-189",
@@ -1338,7 +1473,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The man stepped ___ the bus onto the pavement.",
     options: ["Into", "Off", "Above", "Towards"],
     correctIndex: 1,
-    explanation: "\"Off\" indicates movement away from a vehicle or supporting surface.",
+    explanation:
+        "\"Off\" indicates movement away from a vehicle or supporting surface.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-192",
@@ -1356,7 +1492,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-194",
-    question: "The family travelled ___ their ancestral village for the festival.",
+    question:
+        "The family travelled ___ their ancestral village for the festival.",
     options: ["At", "On", "To", "Above"],
     correctIndex: 2,
     explanation: "\"To\" indicates the destination of travel.",
@@ -1366,14 +1503,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The rainwater flowed ___ the drain.",
     options: ["At", "Into", "Above", "On"],
     correctIndex: 1,
-    explanation: "\"Into\" indicates movement towards the interior of the drain.",
+    explanation:
+        "\"Into\" indicates movement towards the interior of the drain.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-196",
     question: "The girl walked ___ the hill to reach the valley.",
     options: ["Up", "Above", "At", "Down"],
     correctIndex: 3,
-    explanation: "\"Down\" indicates movement towards a lower geographical position.",
+    explanation:
+        "\"Down\" indicates movement towards a lower geographical position.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-197",
@@ -1405,14 +1544,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-201",
-    question: "The helicopter was flying ___ the airport but had not reached it.",
+    question:
+        "The helicopter was flying ___ the airport but had not reached it.",
     options: ["At", "Towards", "In", "On"],
     correctIndex: 1,
     explanation: "\"Towards\" indicates movement in a particular direction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-202",
-    question: "The workers carried the furniture ___ the building from the street.",
+    question:
+        "The workers carried the furniture ___ the building from the street.",
     options: ["Into", "Above", "At", "Under"],
     correctIndex: 0,
     explanation: "\"Into\" indicates movement from outside to inside.",
@@ -1426,10 +1567,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-204",
-    question: "The little boy stepped ___ the classroom and entered the corridor.",
+    question:
+        "The little boy stepped ___ the classroom and entered the corridor.",
     options: ["Into", "Onto", "Out of", "Above"],
     correctIndex: 2,
-    explanation: "\"Out of\" indicates movement from an interior space to the outside.",
+    explanation:
+        "\"Out of\" indicates movement from an interior space to the outside.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-205",
@@ -1440,7 +1583,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-206",
-    question: "The cyclist moved ___ the approaching vehicle to avoid a collision.",
+    question:
+        "The cyclist moved ___ the approaching vehicle to avoid a collision.",
     options: ["Towards", "Into", "Onto", "Away from"],
     correctIndex: 3,
     explanation: "\"Away from\" indicates movement that increases distance.",
@@ -1454,7 +1598,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-208",
-    question: "The climbers continued walking ___ the slope towards the summit.",
+    question:
+        "The climbers continued walking ___ the slope towards the summit.",
     options: ["Under", "Down", "Up", "At"],
     correctIndex: 2,
     explanation: "\"Up\" indicates movement towards a higher position.",
@@ -1482,14 +1627,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-212",
-    question: "Which preposition indicates movement towards the interior of a place?",
+    question:
+        "Which preposition indicates movement towards the interior of a place?",
     options: ["On", "At", "Into", "Above"],
     correctIndex: 2,
     explanation: "\"Into\" expresses movement from outside to inside.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-213",
-    question: "Which expression indicates movement away from an interior space?",
+    question:
+        "Which expression indicates movement away from an interior space?",
     options: ["Out of", "Into", "Towards", "Onto"],
     correctIndex: 0,
     explanation: "\"Out of\" indicates movement from inside to outside.",
@@ -1497,7 +1644,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-214",
     question: "Which sentence correctly expresses direction?",
-    options: ["He went at the market.", "He went on the market.", "He went under the market.", "He went to the market."],
+    options: [
+      "He went at the market.",
+      "He went on the market.",
+      "He went under the market.",
+      "He went to the market.",
+    ],
     correctIndex: 3,
     explanation: "\"To\" identifies the destination of the movement.",
   ),
@@ -1511,21 +1663,33 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-216",
     question: "Which sentence correctly uses \"towards\"?",
-    options: ["She is towards the room yesterday.", "She walked towards at the station.", "She walked towards the station.", "She walked towards of the station."],
+    options: [
+      "She is towards the room yesterday.",
+      "She walked towards at the station.",
+      "She walked towards the station.",
+      "She walked towards of the station.",
+    ],
     correctIndex: 2,
     explanation: "\"Towards\" directly precedes the noun indicating the direction of movement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-217",
-    question: "Which preposition indicates movement to the surface of an object?",
+    question:
+        "Which preposition indicates movement to the surface of an object?",
     options: ["Onto", "Into", "Under", "At"],
     correctIndex: 0,
-    explanation: "\"Onto\" expresses movement resulting in contact with a surface.",
+    explanation:
+        "\"Onto\" expresses movement resulting in contact with a surface.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-218",
     question: "Which sentence correctly expresses upward movement?",
-    options: ["He climbed at the ladder.", "He climbed into the ladder.", "He climbed under the ladder to reach the roof.", "He climbed up the ladder to reach the roof."],
+    options: [
+      "He climbed at the ladder.",
+      "He climbed into the ladder.",
+      "He climbed under the ladder to reach the roof.",
+      "He climbed up the ladder to reach the roof.",
+    ],
     correctIndex: 3,
     explanation: "\"Up\" indicates movement towards a higher position.",
   ),
@@ -1534,12 +1698,18 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Identify the preposition of direction: \"The boat sailed towards the island.\"",
     options: ["Boat", "Towards", "Sailed", "Island"],
     correctIndex: 1,
-    explanation: "\"Towards\" indicates the direction in which the boat sailed.",
+    explanation:
+        "\"Towards\" indicates the direction in which the boat sailed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-220",
     question: "Which statement about prepositions of direction is correct?",
-    options: ["They indicate only time.", "They indicate only possession.", "They express the direction, origin or destination of movement.", "They describe only stationary positions."],
+    options: [
+      "They indicate only time.",
+      "They indicate only possession.",
+      "They express the direction, origin or destination of movement.",
+      "They describe only stationary positions.",
+    ],
     correctIndex: 2,
     explanation: "Prepositions of direction describe where movement begins or where it is directed.",
   ),
@@ -1562,7 +1732,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The tourists walked ___ the riverbank, following its course.",
     options: ["Into", "Along", "Across", "Above"],
     correctIndex: 1,
-    explanation: "\"Along\" indicates movement following the length of something.",
+    explanation:
+        "\"Along\" indicates movement following the length of something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-224",
@@ -1636,14 +1807,17 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-234",
-    question: "The pedestrians walked ___ the bridge from one end to the other.",
+    question:
+        "The pedestrians walked ___ the bridge from one end to the other.",
     options: ["Into", "At", "Across", "Under"],
     correctIndex: 2,
-    explanation: "\"Across\" indicates movement from one side or end to another.",
+    explanation:
+        "\"Across\" indicates movement from one side or end to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-235",
-    question: "The runners continued ___ the marked track, following its length.",
+    question:
+        "The runners continued ___ the marked track, following its length.",
     options: ["Into", "Along", "At", "Above"],
     correctIndex: 1,
     explanation: "\"Along\" indicates movement following the course of a path.",
@@ -1667,7 +1841,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The procession moved ___ the main street, following its route.",
     options: ["Into", "Above", "Along", "At"],
     correctIndex: 2,
-    explanation: "\"Along\" indicates movement following the length of a street.",
+    explanation:
+        "\"Along\" indicates movement following the length of a street.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-239",
@@ -1695,7 +1870,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The soldiers marched ___ the field from its western side to its eastern side.",
     options: ["Along", "Into", "Across", "At"],
     correctIndex: 2,
-    explanation: "\"Across\" indicates movement from one side of an area to another.",
+    explanation:
+        "\"Across\" indicates movement from one side of an area to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-243",
@@ -1716,7 +1892,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The tourists strolled ___ the beach, following the coastline.",
     options: ["Along", "Into", "Above", "At"],
     correctIndex: 0,
-    explanation: "\"Along\" indicates movement following the length of a place.",
+    explanation:
+        "\"Along\" indicates movement following the length of a place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-246",
@@ -1751,14 +1928,17 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The railway line passes ___ several tunnels.",
     options: ["Onto", "At", "Through", "Above"],
     correctIndex: 2,
-    explanation: "\"Through\" indicates movement or passage within enclosed spaces.",
+    explanation:
+        "\"Through\" indicates movement or passage within enclosed spaces.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-251",
-    question: "The boy ran ___ the courtyard from one corner to the opposite corner.",
+    question:
+        "The boy ran ___ the courtyard from one corner to the opposite corner.",
     options: ["Into", "Across", "At", "Above"],
     correctIndex: 1,
-    explanation: "\"Across\" indicates movement from one side of an area to another.",
+    explanation:
+        "\"Across\" indicates movement from one side of an area to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-252",
@@ -1772,7 +1952,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The travellers followed a path ___ the edge of the lake.",
     options: ["Along", "Into", "Above", "At"],
     correctIndex: 0,
-    explanation: "\"Along\" indicates movement following the course of a boundary.",
+    explanation:
+        "\"Along\" indicates movement following the course of a boundary.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-254",
@@ -1807,11 +1988,13 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The light passed ___ the transparent glass.",
     options: ["Onto", "At", "Through", "Along"],
     correctIndex: 2,
-    explanation: "\"Through\" indicates passage from one side of a medium to another.",
+    explanation:
+        "\"Through\" indicates passage from one side of a medium to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-259",
-    question: "The child crawled ___ the table to retrieve the ball beneath it.",
+    question:
+        "The child crawled ___ the table to retrieve the ball beneath it.",
     options: ["Above", "Under", "Over", "Onto"],
     correctIndex: 1,
     explanation: "\"Under\" indicates movement beneath an object.",
@@ -1825,7 +2008,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-261",
-    question: "Which preposition indicates movement from one side to the other?",
+    question:
+        "Which preposition indicates movement from one side to the other?",
     options: ["Across", "At", "Beside", "Near"],
     correctIndex: 0,
     explanation: "\"Across\" expresses movement between opposite sides.",
@@ -1839,7 +2023,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-263",
-    question: "Which preposition indicates movement following the length of a road?",
+    question:
+        "Which preposition indicates movement following the length of a road?",
     options: ["Into", "Along", "Above", "At"],
     correctIndex: 1,
     explanation: "\"Along\" expresses movement following a linear route.",
@@ -1847,7 +2032,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-264",
     question: "Which sentence correctly uses a preposition of movement?",
-    options: ["The train passed at the tunnel.", "The train passed onto the tunnel.", "The train passed in the tunnel from one end to the other.", "The train passed through the tunnel."],
+    options: [
+      "The train passed at the tunnel.",
+      "The train passed onto the tunnel.",
+      "The train passed in the tunnel from one end to the other.",
+      "The train passed through the tunnel.",
+    ],
     correctIndex: 3,
     explanation: "\"Through\" expresses movement within a tunnel from one end to another.",
   ),
@@ -1856,40 +2046,63 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Which preposition indicates movement beyond a particular point?",
     options: ["Past", "Inside", "Beside", "Between"],
     correctIndex: 0,
-    explanation: "\"Past\" indicates movement beyond a person, object or place.",
+    explanation:
+        "\"Past\" indicates movement beyond a person, object or place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-266",
     question: "Identify the preposition of movement: \"The children ran across the field.\"",
     options: ["Children", "Ran", "Across", "Field"],
     correctIndex: 2,
-    explanation: "\"Across\" indicates movement from one side of the field to another.",
+    explanation:
+        "\"Across\" indicates movement from one side of the field to another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-267",
     question: "Which expression indicates circular movement?",
-    options: ["At the park", "Around the park", "Inside the park", "Beside the park"],
+    options: [
+      "At the park",
+      "Around the park",
+      "Inside the park",
+      "Beside the park",
+    ],
     correctIndex: 1,
     explanation: "\"Around\" can describe movement following a circular route.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-268",
     question: "Which sentence correctly expresses movement above an obstacle?",
-    options: ["The horse jumped at the fence.", "The horse jumped into the fence.", "The horse jumped beside the fence.", "The horse jumped over the fence."],
+    options: [
+      "The horse jumped at the fence.",
+      "The horse jumped into the fence.",
+      "The horse jumped beside the fence.",
+      "The horse jumped over the fence.",
+    ],
     correctIndex: 3,
     explanation: "\"Over\" indicates movement above and beyond an obstacle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-269",
-    question: "Which pair contains prepositions commonly used to describe movement?",
-    options: ["Across and through", "At and beside", "Near and inside", "Between and behind"],
+    question:
+        "Which pair contains prepositions commonly used to describe movement?",
+    options: [
+      "Across and through",
+      "At and beside",
+      "Near and inside",
+      "Between and behind",
+    ],
     correctIndex: 0,
     explanation: "Both \"across\" and \"through\" describe paths of movement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-270",
     question: "What is the main function of prepositions of movement?",
-    options: ["To indicate ownership", "To indicate verb tense", "To describe the path followed by a moving person or object", "To indicate only a specific time"],
+    options: [
+      "To indicate ownership",
+      "To indicate verb tense",
+      "To describe the path followed by a moving person or object",
+      "To indicate only a specific time",
+    ],
     correctIndex: 2,
     explanation: "Prepositions of movement describe how someone or something moves through space.",
   ),
@@ -1905,7 +2118,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She cut the vegetables ___ a sharp knife.",
     options: ["With", "By", "At", "From"],
     correctIndex: 0,
-    explanation: "\"With\" identifies the instrument used to perform an action.",
+    explanation:
+        "\"With\" identifies the instrument used to perform an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-273",
@@ -1926,7 +2140,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The poem was composed ___ William Wordsworth.",
     options: ["By", "With", "At", "In"],
     correctIndex: 0,
-    explanation: "\"By\" identifies the person responsible for composing the poem.",
+    explanation:
+        "\"By\" identifies the person responsible for composing the poem.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-276",
@@ -1982,7 +2197,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The homework was checked ___ the teacher.",
     options: ["By", "With", "At", "From"],
     correctIndex: 0,
-    explanation: "\"By\" identifies the person responsible for checking the homework.",
+    explanation:
+        "\"By\" identifies the person responsible for checking the homework.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-284",
@@ -2045,7 +2261,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The photographer took the picture ___ a digital camera.",
     options: ["By", "At", "From", "With"],
     correctIndex: 3,
-    explanation: "\"With\" identifies the instrument used to take the photograph.",
+    explanation:
+        "\"With\" identifies the instrument used to take the photograph.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-293",
@@ -2066,7 +2283,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The report was prepared ___ a team of researchers.",
     options: ["By", "With", "At", "From"],
     correctIndex: 0,
-    explanation: "\"By\" identifies the agents responsible for preparing the report.",
+    explanation:
+        "\"By\" identifies the agents responsible for preparing the report.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-296",
@@ -2122,7 +2340,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The historical monument was restored ___ skilled workers.",
     options: ["At", "With", "From", "By"],
     correctIndex: 3,
-    explanation: "\"By\" identifies the people responsible for the restoration.",
+    explanation:
+        "\"By\" identifies the people responsible for the restoration.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-304",
@@ -2148,14 +2367,24 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-307",
     question: "Which sentence correctly identifies the agent?",
-    options: ["The poem was written at the poet.", "The poem was written from the poet.", "The poem was written on the poet.", "The poem was written by the poet."],
+    options: [
+      "The poem was written at the poet.",
+      "The poem was written from the poet.",
+      "The poem was written on the poet.",
+      "The poem was written by the poet.",
+    ],
     correctIndex: 3,
     explanation: "\"By\" introduces the agent in the passive construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-308",
     question: "Which sentence correctly identifies an instrument?",
-    options: ["She drew the diagram by a pencil.", "She drew the diagram with a pencil.", "She drew the diagram at a pencil.", "She drew the diagram from a pencil."],
+    options: [
+      "She drew the diagram by a pencil.",
+      "She drew the diagram with a pencil.",
+      "She drew the diagram at a pencil.",
+      "She drew the diagram from a pencil.",
+    ],
     correctIndex: 1,
     explanation: "\"With\" identifies the instrument used for drawing.",
   ),
@@ -2164,12 +2393,18 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Identify the preposition of agent: \"The painting was created by a young artist.\"",
     options: ["By", "Created", "Artist", "Painting"],
     correctIndex: 0,
-    explanation: "\"By\" introduces the agent responsible for creating the painting.",
+    explanation:
+        "\"By\" introduces the agent responsible for creating the painting.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-310",
     question: "Which statement correctly distinguishes \"by\" and \"with\"?",
-    options: ["Both indicate only time.", "Both indicate only location.", "\"By\" commonly introduces an agent, while \"with\" introduces an instrument.", "\"With\" always introduces the agent in a passive sentence."],
+    options: [
+      "Both indicate only time.",
+      "Both indicate only location.",
+      "\"By\" commonly introduces an agent, while \"with\" introduces an instrument.",
+      "\"With\" always introduces the agent in a passive sentence.",
+    ],
     correctIndex: 2,
     explanation: "These prepositions distinguish the performer of an action from the tool used.",
   ),
@@ -2315,7 +2550,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-331",
-    question: "The students have been preparing for the examination ___ December.",
+    question:
+        "The students have been preparing for the examination ___ December.",
     options: ["For", "At", "On", "Since"],
     correctIndex: 3,
     explanation: "\"Since\" introduces the month when preparation began.",
@@ -2346,7 +2582,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The library has been functioning ___ its establishment in 1995.",
     options: ["For", "At", "On", "Since"],
     correctIndex: 3,
-    explanation: "\"Since\" identifies the establishment as the starting point.",
+    explanation:
+        "\"Since\" identifies the establishment as the starting point.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-336",
@@ -2360,7 +2597,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "He has not eaten anything ___ breakfast.",
     options: ["Since", "For", "At", "On"],
     correctIndex: 0,
-    explanation: "\"Since\" identifies breakfast as the starting point of the period.",
+    explanation:
+        "\"Since\" identifies breakfast as the starting point of the period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-338",
@@ -2388,7 +2626,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "Which preposition introduces a specific starting point in time?",
     options: ["Since", "For", "During", "Within"],
     correctIndex: 0,
-    explanation: "\"Since\" identifies the point from which a situation continues.",
+    explanation:
+        "\"Since\" identifies the point from which a situation continues.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-342",
@@ -2400,9 +2639,15 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-343",
     question: "Which expression is grammatically correct?",
-    options: ["Since five hours", "Since two months", "Since ten years", "Since 2018"],
+    options: [
+      "Since five hours",
+      "Since two months",
+      "Since ten years",
+      "Since 2018",
+    ],
     correctIndex: 3,
-    explanation: "\"Since\" is used with a starting point rather than a duration.",
+    explanation:
+        "\"Since\" is used with a starting point rather than a duration.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-344",
@@ -2414,55 +2659,88 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-345",
     question: "Which sentence correctly uses \"since\"?",
-    options: ["She has lived here since 2012.", "She has lived here since five years.", "She has lived here since six months.", "She has lived here since three weeks."],
+    options: [
+      "She has lived here since 2012.",
+      "She has lived here since five years.",
+      "She has lived here since six months.",
+      "She has lived here since three weeks.",
+    ],
     correctIndex: 0,
     explanation: "\"Since\" correctly introduces the starting year.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-346",
     question: "Which sentence correctly uses \"for\"?",
-    options: ["He has worked here for Monday.", "He has worked here for 2015.", "He has worked here for seven years.", "He has worked here for yesterday."],
+    options: [
+      "He has worked here for Monday.",
+      "He has worked here for 2015.",
+      "He has worked here for seven years.",
+      "He has worked here for yesterday.",
+    ],
     correctIndex: 2,
     explanation: "\"For\" is used before a duration.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-347",
     question: "Identify the incorrect expression.",
-    options: ["Since yesterday", "For two hours", "Since last month", "Since six days"],
+    options: [
+      "Since yesterday",
+      "For two hours",
+      "Since last month",
+      "Since six days",
+    ],
     correctIndex: 3,
     explanation: "The correct expression is \"for six days\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-348",
     question: "Identify the correct pair.",
-    options: ["Since two years; for Monday", "Since Monday; for two years", "Since five hours; for yesterday", "Since three weeks; for 2010"],
+    options: [
+      "Since two years; for Monday",
+      "Since Monday; for two years",
+      "Since five hours; for yesterday",
+      "Since three weeks; for 2010",
+    ],
     correctIndex: 1,
     explanation: "\"Since\" introduces a starting point, while \"for\" introduces a duration.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-349",
     question: "Which sentence contains an incorrect preposition?",
-    options: ["I have been waiting since two hours.", "She has lived here since 2010.", "They have worked here for five years.", "He has been absent since Monday."],
+    options: [
+      "I have been waiting since two hours.",
+      "She has lived here since 2010.",
+      "They have worked here for five years.",
+      "He has been absent since Monday.",
+    ],
     correctIndex: 0,
-    explanation: "\"For two hours\" is correct because two hours is a duration.",
+    explanation:
+        "\"For two hours\" is correct because two hours is a duration.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-350",
     question: "What is the main difference between \"since\" and \"for\" in expressions of time?",
-    options: ["Both indicate only future time.", "Both are used only before dates.", "\"Since\" indicates a starting point, while \"for\" indicates a duration.", "\"Since\" indicates duration, while \"for\" indicates a starting point."],
+    options: [
+      "Both indicate only future time.",
+      "Both are used only before dates.",
+      "\"Since\" indicates a starting point, while \"for\" indicates a duration.",
+      "\"Since\" indicates duration, while \"for\" indicates a starting point.",
+    ],
     correctIndex: 2,
     explanation: "The choice depends on whether a starting point or length of time is expressed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-351",
-    question: "The teacher divided the prize money equally ___ the two winners.",
+    question:
+        "The teacher divided the prize money equally ___ the two winners.",
     options: ["Among", "Through", "Across", "Between"],
     correctIndex: 3,
     explanation: "\"Between\" is used when distributing something to two identified individuals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-352",
-    question: "The sweets were distributed ___ the children gathered in the hall.",
+    question:
+        "The sweets were distributed ___ the children gathered in the hall.",
     options: ["Between", "Among", "Into", "Across"],
     correctIndex: 1,
     explanation: "\"Among\" indicates distribution within a group.",
@@ -2493,14 +2771,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The principal distributed certificates ___ all the participating students.",
     options: ["Between", "Among", "Into", "Through"],
     correctIndex: 1,
-    explanation: "\"Among\" indicates distribution within a group of participants.",
+    explanation:
+        "\"Among\" indicates distribution within a group of participants.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-357",
     question: "There is a strong friendship ___ Ravi and Mohan.",
     options: ["Between", "Among", "Into", "Through"],
     correctIndex: 0,
-    explanation: "\"Between\" describes a relationship involving two individuals.",
+    explanation:
+        "\"Between\" describes a relationship involving two individuals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-358",
@@ -2521,18 +2801,21 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The announcement caused excitement ___ the students.",
     options: ["Between", "Among", "Into", "Across"],
     correctIndex: 1,
-    explanation: "\"Among\" indicates that the excitement existed within a group.",
+    explanation:
+        "\"Among\" indicates that the excitement existed within a group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-361",
     question: "The railway station lies ___ two major towns.",
     options: ["Between", "Among", "Into", "Through"],
     correctIndex: 0,
-    explanation: "\"Between\" indicates a position separating two identified towns.",
+    explanation:
+        "\"Between\" indicates a position separating two identified towns.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-362",
-    question: "The teacher encouraged cooperation ___ the members of the class.",
+    question:
+        "The teacher encouraged cooperation ___ the members of the class.",
     options: ["Into", "Through", "Among", "At"],
     correctIndex: 2,
     explanation: "\"Among\" describes cooperation within a group.",
@@ -2570,7 +2853,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The boundary ___ the two villages is clearly marked.",
     options: ["Among", "Into", "Through", "Between"],
     correctIndex: 3,
-    explanation: "\"Between\" identifies the dividing line separating two places.",
+    explanation:
+        "\"Between\" identifies the dividing line separating two places.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-368",
@@ -2581,17 +2865,20 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-369",
-    question: "The meeting was held ___ the principal and the class representative.",
+    question:
+        "The meeting was held ___ the principal and the class representative.",
     options: ["Between", "Among", "Across", "Into"],
     correctIndex: 0,
-    explanation: "\"Between\" identifies the two parties involved in the meeting.",
+    explanation:
+        "\"Between\" identifies the two parties involved in the meeting.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-370",
     question: "The child was hiding ___ the bushes.",
     options: ["Onto", "At", "Among", "Towards"],
     correctIndex: 2,
-    explanation: "\"Among\" indicates a position within a surrounding group of bushes.",
+    explanation:
+        "\"Among\" indicates a position within a surrounding group of bushes.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-371",
@@ -2610,21 +2897,37 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-373",
     question: "Which sentence correctly uses \"between\"?",
-    options: ["The shop is between the bank and the school.", "The shop is between of the bank.", "The shop is between at the school.", "The shop is between to the bank."],
+    options: [
+      "The shop is between the bank and the school.",
+      "The shop is between of the bank.",
+      "The shop is between at the school.",
+      "The shop is between to the bank.",
+    ],
     correctIndex: 0,
-    explanation: "\"Between\" directly introduces the two identified locations.",
+    explanation:
+        "\"Between\" directly introduces the two identified locations.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-374",
     question: "Which sentence correctly uses \"among\"?",
-    options: ["The sweets were distributed among to the children.", "The sweets were distributed among of the children.", "The sweets were distributed among the children.", "The sweets were distributed among at the children."],
+    options: [
+      "The sweets were distributed among to the children.",
+      "The sweets were distributed among of the children.",
+      "The sweets were distributed among the children.",
+      "The sweets were distributed among at the children.",
+    ],
     correctIndex: 2,
     explanation: "\"Among\" indicates distribution within a group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-375",
     question: "Identify the incorrect sentence.",
-    options: ["The book is between two boxes.", "She was sitting among her friends.", "The money was shared between the two brothers.", "The match was played among Ravi and Mohan."],
+    options: [
+      "The book is between two boxes.",
+      "She was sitting among her friends.",
+      "The money was shared between the two brothers.",
+      "The match was played among Ravi and Mohan.",
+    ],
     correctIndex: 3,
     explanation: "\"Between\" is appropriate when referring to two identified participants.",
   ),
@@ -2645,21 +2948,38 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-378",
     question: "Which expression correctly describes a relationship involving two identified people?",
-    options: ["Among Ram and Shyam", "Into Ram and Shyam", "Between Ram and Shyam", "Through of Ram and Shyam"],
+    options: [
+      "Among Ram and Shyam",
+      "Into Ram and Shyam",
+      "Between Ram and Shyam",
+      "Through of Ram and Shyam",
+    ],
     correctIndex: 2,
-    explanation: "\"Between\" establishes a relationship involving two individuals.",
+    explanation:
+        "\"Between\" establishes a relationship involving two individuals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-379",
     question: "Which statement about \"between\" is correct?",
-    options: ["It is used only with uncountable nouns.", "It always indicates time.", "It can never refer to more than two parties.", "It can refer to two or more distinct, individually identified parties."],
+    options: [
+      "It is used only with uncountable nouns.",
+      "It always indicates time.",
+      "It can never refer to more than two parties.",
+      "It can refer to two or more distinct, individually identified parties.",
+    ],
     correctIndex: 3,
     explanation: "\"Between\" is appropriate when relationships involve separate, identifiable entities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-380",
-    question: "Which statement correctly distinguishes \"between\" and \"among\"?",
-    options: ["Both are used exclusively for time.", "\"Between\" commonly relates distinct entities, while \"among\" refers to members of a group collectively.", "\"Among\" is used only with two individuals.", "\"Between\" always refers to an unspecified crowd."],
+    question:
+        "Which statement correctly distinguishes \"between\" and \"among\"?",
+    options: [
+      "Both are used exclusively for time.",
+      "\"Between\" commonly relates distinct entities, while \"among\" refers to members of a group collectively.",
+      "\"Among\" is used only with two individuals.",
+      "\"Between\" always refers to an unspecified crowd.",
+    ],
     correctIndex: 1,
     explanation: "Their usage depends on whether the entities are considered individually or collectively.",
   ),
@@ -2668,7 +2988,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She is interested ___ classical music.",
     options: ["In", "At", "On", "For"],
     correctIndex: 0,
-    explanation: "The adjective \"interested\" is followed by the preposition \"in\".",
+    explanation:
+        "The adjective \"interested\" is followed by the preposition \"in\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-382",
@@ -2717,7 +3038,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The teacher was pleased ___ the student's performance.",
     options: ["At", "On", "Into", "With"],
     correctIndex: 3,
-    explanation: "\"Pleased with\" expresses satisfaction with someone or something.",
+    explanation:
+        "\"Pleased with\" expresses satisfaction with someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-389",
@@ -2766,7 +3088,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "I agree ___ you on this matter.",
     options: ["At", "With", "From", "Into"],
     correctIndex: 1,
-    explanation: "\"Agree with\" is used when expressing agreement with a person.",
+    explanation:
+        "\"Agree with\" is used when expressing agreement with a person.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-396",
@@ -2794,7 +3117,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "He congratulated me ___ my success.",
     options: ["At", "On", "From", "Into"],
     correctIndex: 1,
-    explanation: "\"Congratulate someone on\" introduces the achievement or occasion.",
+    explanation:
+        "\"Congratulate someone on\" introduces the achievement or occasion.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-400",
@@ -2815,14 +3139,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She is accustomed ___ waking up early.",
     options: ["To", "At", "For", "On"],
     correctIndex: 0,
-    explanation: "\"Accustomed to\" means being familiar with a habit or situation.",
+    explanation:
+        "\"Accustomed to\" means being familiar with a habit or situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-403",
     question: "He prevented me ___ making a serious mistake.",
     options: ["At", "With", "On", "From"],
     correctIndex: 3,
-    explanation: "\"Prevent someone from\" means stopping someone from doing something.",
+    explanation:
+        "\"Prevent someone from\" means stopping someone from doing something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-404",
@@ -2836,14 +3162,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She is grateful ___ her parents for their support.",
     options: ["To", "At", "On", "From"],
     correctIndex: 0,
-    explanation: "\"Grateful to\" identifies the person to whom gratitude is expressed.",
+    explanation:
+        "\"Grateful to\" identifies the person to whom gratitude is expressed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-406",
     question: "He is jealous ___ his brother's success.",
     options: ["At", "Of", "With", "From"],
     correctIndex: 1,
-    explanation: "\"Jealous of\" expresses jealousy towards someone or something.",
+    explanation:
+        "\"Jealous of\" expresses jealousy towards someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-407",
@@ -2885,7 +3213,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She has great confidence ___ her abilities.",
     options: ["At", "On", "In", "From"],
     correctIndex: 2,
-    explanation: "\"Confidence in\" expresses belief or trust in someone or something.",
+    explanation:
+        "\"Confidence in\" expresses belief or trust in someone or something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-413",
@@ -2913,7 +3242,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The employees complained ___ the poor working conditions.",
     options: ["At", "Into", "About", "From"],
     correctIndex: 2,
-    explanation: "\"Complain about\" introduces the subject of dissatisfaction.",
+    explanation:
+        "\"Complain about\" introduces the subject of dissatisfaction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-417",
@@ -2927,7 +3257,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She is familiar ___ this neighbourhood.",
     options: ["At", "On", "From", "With"],
     correctIndex: 3,
-    explanation: "\"Familiar with\" indicates knowledge or acquaintance with something.",
+    explanation:
+        "\"Familiar with\" indicates knowledge or acquaintance with something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-419",
@@ -2962,7 +3293,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The old man was deprived ___ his property.",
     options: ["From", "Of", "With", "At"],
     correctIndex: 1,
-    explanation: "\"Deprive someone of\" means taking something away from someone.",
+    explanation:
+        "\"Deprive someone of\" means taking something away from someone.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-424",
@@ -3011,7 +3343,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The committee approved ___ the proposed changes.",
     options: ["At", "From", "On", "Of"],
     correctIndex: 3,
-    explanation: "\"Approve of\" means considering something acceptable or desirable.",
+    explanation:
+        "\"Approve of\" means considering something acceptable or desirable.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-431",
@@ -3039,7 +3372,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The students must comply ___ the school regulations.",
     options: ["At", "From", "On", "With"],
     correctIndex: 3,
-    explanation: "\"Comply with\" means acting according to rules or requirements.",
+    explanation:
+        "\"Comply with\" means acting according to rules or requirements.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-435",
@@ -3053,7 +3387,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The young athlete is determined to compete ___ the championship title.",
     options: ["At", "Into", "For", "From"],
     correctIndex: 2,
-    explanation: "\"Compete for\" identifies the prize or objective being sought.",
+    explanation:
+        "\"Compete for\" identifies the prize or objective being sought.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-437",
@@ -3086,126 +3421,223 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-441",
     question: "Identify the correct sentence.",
-    options: ["He is good at English.", "He is good on English.", "He is good from English.", "He is good to English."],
+    options: [
+      "He is good at English.",
+      "He is good on English.",
+      "He is good from English.",
+      "He is good to English.",
+    ],
     correctIndex: 0,
-    explanation: "\"Good at\" is used to express skill in a subject or activity.",
+    explanation:
+        "\"Good at\" is used to express skill in a subject or activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-442",
     question: "Correct the sentence: \"She is interested on painting.\"",
-    options: ["She is interested at painting.", "She is interested from painting.", "She is interested for painting.", "She is interested in painting."],
+    options: [
+      "She is interested at painting.",
+      "She is interested from painting.",
+      "She is interested for painting.",
+      "She is interested in painting.",
+    ],
     correctIndex: 3,
-    explanation: "The correct fixed preposition after \"interested\" is \"in\".",
+    explanation:
+        "The correct fixed preposition after \"interested\" is \"in\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-443",
     question: "Identify the incorrect sentence.",
-    options: ["He is afraid of dogs.", "She depends at her parents.", "They arrived at noon.", "We live in Bihar."],
+    options: [
+      "He is afraid of dogs.",
+      "She depends at her parents.",
+      "They arrived at noon.",
+      "We live in Bihar.",
+    ],
     correctIndex: 1,
     explanation: "The correct expression is \"depends on her parents\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-444",
-    question: "Correct the sentence: \"He has been working here since five years.\"",
-    options: ["He has been working here at five years.", "He has been working here on five years.", "He has been working here for five years.", "He has been working here from five years."],
+    question:
+        "Correct the sentence: \"He has been working here since five years.\"",
+    options: [
+      "He has been working here at five years.",
+      "He has been working here on five years.",
+      "He has been working here for five years.",
+      "He has been working here from five years.",
+    ],
     correctIndex: 2,
     explanation: "\"For\" is used with a duration of time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-445",
     question: "Choose the correct sentence.",
-    options: ["The train arrived at 7 a.m.", "The train arrived on 7 a.m.", "The train arrived in 7 a.m.", "The train arrived into 7 a.m."],
+    options: [
+      "The train arrived at 7 a.m.",
+      "The train arrived on 7 a.m.",
+      "The train arrived in 7 a.m.",
+      "The train arrived into 7 a.m.",
+    ],
     correctIndex: 0,
     explanation: "\"At\" is used before an exact clock time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-446",
     question: "Correct the sentence: \"She was born on 2009.\"",
-    options: ["She was born at 2009.", "She was born from 2009.", "She was born to 2009.", "She was born in 2009."],
+    options: [
+      "She was born at 2009.",
+      "She was born from 2009.",
+      "She was born to 2009.",
+      "She was born in 2009.",
+    ],
     correctIndex: 3,
     explanation: "Years take the preposition \"in\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-447",
     question: "Identify the incorrect expression.",
-    options: ["Fond of music", "Married with a doctor", "Interested in science", "Proud of success"],
+    options: [
+      "Fond of music",
+      "Married with a doctor",
+      "Interested in science",
+      "Proud of success",
+    ],
     correctIndex: 1,
     explanation: "The correct expression is \"married to a doctor\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-448",
     question: "Correct the sentence: \"He is senior than me.\"",
-    options: ["He is senior from me.", "He is senior with me.", "He is senior to me.", "He is senior at me."],
+    options: [
+      "He is senior from me.",
+      "He is senior with me.",
+      "He is senior to me.",
+      "He is senior at me.",
+    ],
     correctIndex: 2,
     explanation: "\"Senior\" is followed by \"to\", not \"than\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-449",
     question: "Choose the correct sentence.",
-    options: ["She is suffering from fever.", "She is suffering at fever.", "She is suffering on fever.", "She is suffering into fever."],
+    options: [
+      "She is suffering from fever.",
+      "She is suffering at fever.",
+      "She is suffering on fever.",
+      "She is suffering into fever.",
+    ],
     correctIndex: 0,
     explanation: "\"Suffer from\" introduces an illness or medical condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-450",
     question: "Correct the sentence: \"The book belongs with me.\"",
-    options: ["The book belongs at me.", "The book belongs from me.", "The book belongs on me.", "The book belongs to me."],
+    options: [
+      "The book belongs at me.",
+      "The book belongs from me.",
+      "The book belongs on me.",
+      "The book belongs to me.",
+    ],
     correctIndex: 3,
     explanation: "\"Belong to\" indicates ownership.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-451",
     question: "Identify the incorrect sentence.",
-    options: ["She is listening to music.", "He is waiting since two hours.", "They travelled by bus.", "We arrived on Monday."],
+    options: [
+      "She is listening to music.",
+      "He is waiting since two hours.",
+      "They travelled by bus.",
+      "We arrived on Monday.",
+    ],
     correctIndex: 1,
-    explanation: "The correct sentence is \"He has been waiting for two hours\".",
+    explanation:
+        "The correct sentence is \"He has been waiting for two hours\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-452",
     question: "Correct the sentence: \"The letter was written with Ravi.\"",
-    options: ["The letter was written at Ravi.", "The letter was written on Ravi.", "The letter was written by Ravi.", "The letter was written into Ravi."],
+    options: [
+      "The letter was written at Ravi.",
+      "The letter was written on Ravi.",
+      "The letter was written by Ravi.",
+      "The letter was written into Ravi.",
+    ],
     correctIndex: 2,
     explanation: "\"By\" introduces Ravi as the agent who wrote the letter.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-453",
     question: "Choose the correct sentence.",
-    options: ["She cut the paper with scissors.", "She cut the paper at scissors.", "She cut the paper on scissors.", "She cut the paper from scissors."],
+    options: [
+      "She cut the paper with scissors.",
+      "She cut the paper at scissors.",
+      "She cut the paper on scissors.",
+      "She cut the paper from scissors.",
+    ],
     correctIndex: 0,
     explanation: "\"With\" introduces the instrument used for cutting.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-454",
     question: "Correct the sentence: \"He congratulated me for my success.\"",
-    options: ["He congratulated me at my success.", "He congratulated me from my success.", "He congratulated me into my success.", "He congratulated me on my success."],
+    options: [
+      "He congratulated me at my success.",
+      "He congratulated me from my success.",
+      "He congratulated me into my success.",
+      "He congratulated me on my success.",
+    ],
     correctIndex: 3,
-    explanation: "\"Congratulate someone on\" is the standard examination usage.",
+    explanation:
+        "\"Congratulate someone on\" is the standard examination usage.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-455",
     question: "Identify the incorrect sentence.",
-    options: ["She is proud of her son.", "He is capable to solving the problem.", "They are responsible for the work.", "I agree with you."],
+    options: [
+      "She is proud of her son.",
+      "He is capable to solving the problem.",
+      "They are responsible for the work.",
+      "I agree with you.",
+    ],
     correctIndex: 1,
-    explanation: "The correct expression is \"capable of solving the problem\".",
+    explanation:
+        "The correct expression is \"capable of solving the problem\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-456",
     question: "Correct the sentence: \"The students are waiting at the bus to arrive.\"",
-    options: ["The students are waiting on the bus to arrive.", "The students are waiting from the bus to arrive.", "The students are waiting for the bus to arrive.", "The students are waiting into the bus to arrive."],
+    options: [
+      "The students are waiting on the bus to arrive.",
+      "The students are waiting from the bus to arrive.",
+      "The students are waiting for the bus to arrive.",
+      "The students are waiting into the bus to arrive.",
+    ],
     correctIndex: 2,
-    explanation: "\"Wait for\" introduces the person, thing or event being awaited.",
+    explanation:
+        "\"Wait for\" introduces the person, thing or event being awaited.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-457",
     question: "Choose the correct sentence.",
-    options: ["He walked across the road to reach the opposite side.", "He walked at the road to reach the opposite side.", "He walked above the road to reach the opposite side.", "He walked into the road to reach the opposite side."],
+    options: [
+      "He walked across the road to reach the opposite side.",
+      "He walked at the road to reach the opposite side.",
+      "He walked above the road to reach the opposite side.",
+      "He walked into the road to reach the opposite side.",
+    ],
     correctIndex: 0,
     explanation: "\"Across\" indicates movement from one side to the other.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-458",
     question: "Correct the sentence: \"The examination begins in Monday.\"",
-    options: ["The examination begins at Monday.", "The examination begins from Monday.", "The examination begins into Monday.", "The examination begins on Monday."],
+    options: [
+      "The examination begins at Monday.",
+      "The examination begins from Monday.",
+      "The examination begins into Monday.",
+      "The examination begins on Monday.",
+    ],
     correctIndex: 3,
     explanation: "\"On\" is used before days of the week.",
   ),
@@ -3219,77 +3651,136 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-460",
     question: "Correct the sentence: \"She insisted at paying the bill.\"",
-    options: ["She insisted from paying the bill.", "She insisted into paying the bill.", "She insisted on paying the bill.", "She insisted with paying the bill."],
+    options: [
+      "She insisted from paying the bill.",
+      "She insisted into paying the bill.",
+      "She insisted on paying the bill.",
+      "She insisted with paying the bill.",
+    ],
     correctIndex: 2,
     explanation: "\"Insist on\" is followed by a noun or gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-461",
     question: "Choose the correct sentence.",
-    options: ["The money was divided between the two brothers.", "The money was divided into the two brothers.", "The money was divided at the two brothers.", "The money was divided among the two brothers."],
+    options: [
+      "The money was divided between the two brothers.",
+      "The money was divided into the two brothers.",
+      "The money was divided at the two brothers.",
+      "The money was divided among the two brothers.",
+    ],
     correctIndex: 0,
     explanation: "\"Between\" is the standard choice when referring to two identified individuals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-462",
     question: "Correct the sentence: \"He is responsible of maintaining discipline.\"",
-    options: ["He is responsible at maintaining discipline.", "He is responsible on maintaining discipline.", "He is responsible from maintaining discipline.", "He is responsible for maintaining discipline."],
+    options: [
+      "He is responsible at maintaining discipline.",
+      "He is responsible on maintaining discipline.",
+      "He is responsible from maintaining discipline.",
+      "He is responsible for maintaining discipline.",
+    ],
     correctIndex: 3,
     explanation: "\"Responsible for\" introduces a duty or obligation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-463",
     question: "Identify the incorrect sentence.",
-    options: ["The train passed through the tunnel.", "She entered into the classroom.", "He walked along the road.", "The bird flew over the wall."],
+    options: [
+      "The train passed through the tunnel.",
+      "She entered into the classroom.",
+      "He walked along the road.",
+      "The bird flew over the wall.",
+    ],
     correctIndex: 1,
     explanation: "When referring to physically entering a place, \"enter\" normally takes a direct object: \"She entered the classroom\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-464",
     question: "Correct the sentence: \"He prefers milk than tea.\"",
-    options: ["He prefers milk from tea.", "He prefers milk with tea.", "He prefers milk to tea.", "He prefers milk at tea."],
+    options: [
+      "He prefers milk from tea.",
+      "He prefers milk with tea.",
+      "He prefers milk to tea.",
+      "He prefers milk at tea.",
+    ],
     correctIndex: 2,
     explanation: "\"Prefer one thing to another\" is the correct comparative construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-465",
     question: "Choose the correct sentence.",
-    options: ["We have lived here since 2016.", "We have lived here at 2016.", "We have lived here on 2016.", "We have lived here for 2016."],
+    options: [
+      "We have lived here since 2016.",
+      "We have lived here at 2016.",
+      "We have lived here on 2016.",
+      "We have lived here for 2016.",
+    ],
     correctIndex: 0,
-    explanation: "\"Since\" identifies the starting year of a continuing situation.",
+    explanation:
+        "\"Since\" identifies the starting year of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-466",
     question: "Correct the sentence: \"She is fond with chocolates.\"",
-    options: ["She is fond at chocolates.", "She is fond from chocolates.", "She is fond on chocolates.", "She is fond of chocolates."],
+    options: [
+      "She is fond at chocolates.",
+      "She is fond from chocolates.",
+      "She is fond on chocolates.",
+      "She is fond of chocolates.",
+    ],
     correctIndex: 3,
     explanation: "\"Fond of\" expresses liking or affection.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-467",
     question: "Identify the incorrect sentence.",
-    options: ["The children are playing in the garden.", "The books are into the shelf.", "The teacher is standing at the gate.", "The picture is on the wall."],
+    options: [
+      "The children are playing in the garden.",
+      "The books are into the shelf.",
+      "The teacher is standing at the gate.",
+      "The picture is on the wall.",
+    ],
     correctIndex: 1,
     explanation: "\"On the shelf\" is correct because the sentence describes a stationary position.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-468",
-    question: "Correct the sentence: \"The committee consists from five members.\"",
-    options: ["The committee consists at five members.", "The committee consists on five members.", "The committee consists of five members.", "The committee consists to five members."],
+    question:
+        "Correct the sentence: \"The committee consists from five members.\"",
+    options: [
+      "The committee consists at five members.",
+      "The committee consists on five members.",
+      "The committee consists of five members.",
+      "The committee consists to five members.",
+    ],
     correctIndex: 2,
-    explanation: "\"Consist of\" introduces the members or components of a whole.",
+    explanation:
+        "\"Consist of\" introduces the members or components of a whole.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-469",
     question: "Choose the correct sentence.",
-    options: ["The teacher distributed sweets among the children.", "The teacher distributed sweets into the children.", "The teacher distributed sweets at the children.", "The teacher distributed sweets onto the children."],
+    options: [
+      "The teacher distributed sweets among the children.",
+      "The teacher distributed sweets into the children.",
+      "The teacher distributed sweets at the children.",
+      "The teacher distributed sweets onto the children.",
+    ],
     correctIndex: 0,
     explanation: "\"Among\" indicates distribution within a group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-470",
-    question: "Correct the sentence: \"He is accustomed with getting up early.\"",
-    options: ["He is accustomed at getting up early.", "He is accustomed on getting up early.", "He is accustomed from getting up early.", "He is accustomed to getting up early."],
+    question:
+        "Correct the sentence: \"He is accustomed with getting up early.\"",
+    options: [
+      "He is accustomed at getting up early.",
+      "He is accustomed on getting up early.",
+      "He is accustomed from getting up early.",
+      "He is accustomed to getting up early.",
+    ],
     correctIndex: 3,
     explanation: "\"Accustomed to\" is followed by a noun or gerund.",
   ),
@@ -3312,7 +3803,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "She has been learning French ___ last September.",
     options: ["For", "During", "At", "Since"],
     correctIndex: 3,
-    explanation: "\"Since\" introduces the starting point of a continuing action.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-474",
@@ -3347,14 +3839,16 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The students remained quiet ___ the lecture.",
     options: ["Since", "For", "During", "Onto"],
     correctIndex: 2,
-    explanation: "\"During\" indicates that an action occurs within an event or period.",
+    explanation:
+        "\"During\" indicates that an action occurs within an event or period.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-479",
     question: "The hospital is situated ___ the bank and the railway station.",
     options: ["Between", "Among", "Through", "Into"],
     correctIndex: 0,
-    explanation: "\"Between\" indicates a position separating two identified locations.",
+    explanation:
+        "\"Between\" indicates a position separating two identified locations.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-480",
@@ -3410,7 +3904,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
     question: "The teacher divided the class ___ four groups.",
     options: ["Into", "At", "On", "With"],
     correctIndex: 0,
-    explanation: "\"Divide into\" indicates separation into different parts or groups.",
+    explanation:
+        "\"Divide into\" indicates separation into different parts or groups.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-488",
@@ -3442,7 +3937,8 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-492",
-    question: "The guests arrived just ___ time to attend the opening ceremony.",
+    question:
+        "The guests arrived just ___ time to attend the opening ceremony.",
     options: ["At", "Since", "For", "In"],
     correctIndex: 3,
     explanation: "\"In time\" means early enough for a particular purpose.",
@@ -3456,10 +3952,12 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-494",
-    question: "The teacher advised the students to concentrate ___ their studies.",
+    question:
+        "The teacher advised the students to concentrate ___ their studies.",
     options: ["At", "From", "On", "Into"],
     correctIndex: 2,
-    explanation: "\"Concentrate on\" means directing attention towards something.",
+    explanation:
+        "\"Concentrate on\" means directing attention towards something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-495",
@@ -3478,28 +3976,49 @@ const List<EnglishGrammarMcq> chapter07Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-497",
     question: "Which sentence contains a preposition of time?",
-    options: ["The cat is under the table.", "The meeting begins at noon.", "The boy walked towards the gate.", "The picture is on the wall."],
+    options: [
+      "The cat is under the table.",
+      "The meeting begins at noon.",
+      "The boy walked towards the gate.",
+      "The picture is on the wall.",
+    ],
     correctIndex: 1,
     explanation: "\"At noon\" identifies a specific time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-498",
     question: "Which sentence contains a preposition of instrument?",
-    options: ["The poem was written by a poet.", "The train arrived at midnight.", "She painted the picture with a brush.", "The children played in the garden."],
+    options: [
+      "The poem was written by a poet.",
+      "The train arrived at midnight.",
+      "She painted the picture with a brush.",
+      "The children played in the garden.",
+    ],
     correctIndex: 2,
-    explanation: "\"With a brush\" identifies the instrument used for painting.",
+    explanation:
+        "\"With a brush\" identifies the instrument used for painting.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-499",
     question: "Which sentence contains no preposition error?",
-    options: ["She has been studying for three hours.", "He is interested on mathematics.", "They arrived in Monday.", "The book belongs with me."],
+    options: [
+      "She has been studying for three hours.",
+      "He is interested on mathematics.",
+      "They arrived in Monday.",
+      "The book belongs with me.",
+    ],
     correctIndex: 0,
     explanation: "\"For\" correctly introduces a duration of time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-07-500",
     question: "Which statement correctly defines a preposition?",
-    options: ["A word that always describes a noun.", "A word that expresses only an action.", "A word that always joins two independent clauses.", "A word that shows the relationship of a noun, pronoun or noun phrase to another element in a sentence."],
+    options: [
+      "A word that always describes a noun.",
+      "A word that expresses only an action.",
+      "A word that always joins two independent clauses.",
+      "A word that shows the relationship of a noun, pronoun or noun phrase to another element in a sentence.",
+    ],
     correctIndex: 3,
     explanation: "Prepositions express relationships involving time, place, direction, movement, agency, instruments and other meanings.",
   ),

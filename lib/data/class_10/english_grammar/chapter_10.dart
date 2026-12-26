@@ -232,7 +232,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which coordinating conjunction expresses a result?",
     options: ["Nor", "So", "But", "Yet"],
     correctIndex: 1,
-    explanation: "\"So\" introduces the result of a preceding action or situation.",
+    explanation:
+        "\"So\" introduces the result of a preceding action or situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-034",
@@ -258,13 +259,19 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-037",
     question: "The acronym FANBOYS represents:",
-    options: ["Seven prepositions", "Seven coordinating conjunctions", "Seven pronouns", "Seven articles"],
+    options: [
+      "Seven prepositions",
+      "Seven coordinating conjunctions",
+      "Seven pronouns",
+      "Seven articles",
+    ],
     correctIndex: 1,
     explanation: "FANBOYS stands for For, And, Nor, But, Or, Yet and So.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-038",
-    question: "Identify the conjunction in the sentence: \"He is weak but brave.\"",
+    question:
+        "Identify the conjunction in the sentence: \"He is weak but brave.\"",
     options: ["He", "Weak", "But", "Brave"],
     correctIndex: 2,
     explanation: "\"But\" connects two contrasting qualities.",
@@ -288,7 +295,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The bag is small _____ useful.",
     options: ["nor", "but", "for", "so"],
     correctIndex: 1,
-    explanation: "\"But\" contrasts the small size of the bag with its usefulness.",
+    explanation:
+        "\"But\" contrasts the small size of the bag with its usefulness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-042",
@@ -302,11 +310,13 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Wear a sweater, _____ you may feel cold.",
     options: ["or", "and", "for", "but"],
     correctIndex: 0,
-    explanation: "\"Or\" introduces a possible consequence of not wearing a sweater.",
+    explanation:
+        "\"Or\" introduces a possible consequence of not wearing a sweater.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-044",
-    question: "The shop was closed, _____ we returned home without buying anything.",
+    question:
+        "The shop was closed, _____ we returned home without buying anything.",
     options: ["yet", "nor", "but", "so"],
     correctIndex: 3,
     explanation: "\"So\" introduces the consequence of the shop being closed.",
@@ -323,7 +333,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He must be hungry, _____ he has not eaten anything today.",
     options: ["but", "or", "for", "nor"],
     correctIndex: 2,
-    explanation: "\"For\" introduces the reason for believing that he is hungry.",
+    explanation:
+        "\"For\" introduces the reason for believing that he is hungry.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-047",
@@ -370,21 +381,36 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-053",
     question: "Choose the correctly joined sentence.",
-    options: ["Ram or Shyam are brothers.", "Ram and Shyam are brothers.", "Ram so Shyam are brothers.", "Ram for Shyam are brothers."],
+    options: [
+      "Ram or Shyam are brothers.",
+      "Ram and Shyam are brothers.",
+      "Ram so Shyam are brothers.",
+      "Ram for Shyam are brothers.",
+    ],
     correctIndex: 1,
     explanation: "\"And\" correctly joins the two subjects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-054",
     question: "Choose the correct sentence.",
-    options: ["He is poor so honest.", "He is poor nor honest.", "He is poor but honest.", "He is poor for honest."],
+    options: [
+      "He is poor so honest.",
+      "He is poor nor honest.",
+      "He is poor but honest.",
+      "He is poor for honest.",
+    ],
     correctIndex: 2,
     explanation: "\"But\" connects contrasting qualities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-055",
     question: "Choose the correct sentence.",
-    options: ["Hurry up, or you will be late.", "Hurry up, nor you will be late.", "Hurry up, but you will be late.", "Hurry up, for you will be late."],
+    options: [
+      "Hurry up, or you will be late.",
+      "Hurry up, nor you will be late.",
+      "Hurry up, but you will be late.",
+      "Hurry up, for you will be late.",
+    ],
     correctIndex: 0,
     explanation: "\"Or\" introduces the consequence of not hurrying.",
   ),
@@ -397,10 +423,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-057",
-    question: "Which conjunction connects words of equal grammatical importance?",
+    question:
+        "Which conjunction connects words of equal grammatical importance?",
     options: ["Because", "And", "Unless", "Although"],
     correctIndex: 1,
-    explanation: "Coordinating conjunctions connect grammatically equal elements.",
+    explanation:
+        "Coordinating conjunctions connect grammatically equal elements.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-058",
@@ -412,14 +440,24 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-059",
     question: "Which sentence contains a coordinating conjunction?",
-    options: ["She sings and dances.", "I stayed home because I was ill.", "Wait until I return.", "Call me when you arrive."],
+    options: [
+      "She sings and dances.",
+      "I stayed home because I was ill.",
+      "Wait until I return.",
+      "Call me when you arrive.",
+    ],
     correctIndex: 0,
     explanation: "\"And\" is a coordinating conjunction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-060",
     question: "Which sentence contains the conjunction of result?",
-    options: ["He is tall but weak.", "She bought a pen and a book.", "Would you like tea or coffee?", "It was cold, so we wore jackets."],
+    options: [
+      "He is tall but weak.",
+      "She bought a pen and a book.",
+      "Would you like tea or coffee?",
+      "It was cold, so we wore jackets.",
+    ],
     correctIndex: 3,
     explanation: "\"So\" introduces the result of cold weather.",
   ),
@@ -435,7 +473,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The box was heavy, _____ the boy lifted it.",
     options: ["so", "for", "yet", "or"],
     correctIndex: 2,
-    explanation: "\"Yet\" introduces an unexpected action despite the difficulty.",
+    explanation:
+        "\"Yet\" introduces an unexpected action despite the difficulty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-063",
@@ -482,42 +521,73 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-069",
     question: "Which sentence uses \"nor\" correctly?",
-    options: ["He is tall nor strong.", "He does not sing, nor does he dance.", "He studied nor passed.", "She bought apples nor oranges."],
+    options: [
+      "He is tall nor strong.",
+      "He does not sing, nor does he dance.",
+      "He studied nor passed.",
+      "She bought apples nor oranges.",
+    ],
     correctIndex: 1,
     explanation: "\"Nor\" introduces a second negative statement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-070",
     question: "Which sentence uses \"yet\" correctly?",
-    options: ["She bought a pen yet a notebook.", "He was hungry, yet he ate because of hunger.", "He was tired, yet he continued working.", "Ravi yet Mohan are brothers."],
+    options: [
+      "She bought a pen yet a notebook.",
+      "He was hungry, yet he ate because of hunger.",
+      "He was tired, yet he continued working.",
+      "Ravi yet Mohan are brothers.",
+    ],
     correctIndex: 2,
     explanation: "\"Yet\" expresses an unexpected contrast.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-071",
     question: "Join the sentences: \"He is intelligent. He is hardworking.\"",
-    options: ["He is intelligent and hardworking.", "He is intelligent nor hardworking.", "He is intelligent for hardworking.", "He is intelligent so hardworking."],
+    options: [
+      "He is intelligent and hardworking.",
+      "He is intelligent nor hardworking.",
+      "He is intelligent for hardworking.",
+      "He is intelligent so hardworking.",
+    ],
     correctIndex: 0,
     explanation: "\"And\" combines two related positive qualities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-072",
     question: "Join the sentences: \"She was ill. She attended school.\"",
-    options: ["She was ill, so she attended school.", "She was ill, for she attended school.", "She was ill, nor she attended school.", "She was ill, but she attended school."],
+    options: [
+      "She was ill, so she attended school.",
+      "She was ill, for she attended school.",
+      "She was ill, nor she attended school.",
+      "She was ill, but she attended school.",
+    ],
     correctIndex: 3,
     explanation: "\"But\" expresses contrast between illness and attendance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-073",
-    question: "Join the sentences: \"It was raining. The match was cancelled.\"",
-    options: ["It was raining, yet the match was cancelled.", "It was raining, so the match was cancelled.", "It was raining, nor the match was cancelled.", "It was raining, but the match was cancelled."],
+    question:
+        "Join the sentences: \"It was raining. The match was cancelled.\"",
+    options: [
+      "It was raining, yet the match was cancelled.",
+      "It was raining, so the match was cancelled.",
+      "It was raining, nor the match was cancelled.",
+      "It was raining, but the match was cancelled.",
+    ],
     correctIndex: 1,
     explanation: "\"So\" connects the cause with its result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-074",
     question: "Join the sentences: \"You may read a book. You may watch television.\"",
-    options: ["You may read a book nor watch television.", "You may read a book for watch television.", "You may read a book or watch television.", "You may read a book so watch television."],
+    options: [
+      "You may read a book nor watch television.",
+      "You may read a book for watch television.",
+      "You may read a book or watch television.",
+      "You may read a book so watch television.",
+    ],
     correctIndex: 2,
     explanation: "\"Or\" presents two alternative activities.",
   ),
@@ -526,7 +596,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "How many coordinating conjunctions are represented by FANBOYS?",
     options: ["Seven", "Five", "Six", "Eight"],
     correctIndex: 0,
-    explanation: "The seven conjunctions are for, and, nor, but, or, yet and so.",
+    explanation:
+        "The seven conjunctions are for, and, nor, but, or, yet and so.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-076",
@@ -551,15 +622,26 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-079",
-    question: "Which sentence expresses a reason using a coordinating conjunction?",
-    options: ["I stayed indoors, for it was raining.", "I stayed indoors, yet it was raining.", "I stayed indoors, or it was raining.", "I stayed indoors, nor it was raining."],
+    question:
+        "Which sentence expresses a reason using a coordinating conjunction?",
+    options: [
+      "I stayed indoors, for it was raining.",
+      "I stayed indoors, yet it was raining.",
+      "I stayed indoors, or it was raining.",
+      "I stayed indoors, nor it was raining.",
+    ],
     correctIndex: 0,
     explanation: "\"For\" introduces the reason for staying indoors.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-080",
     question: "Which sentence correctly uses a coordinating conjunction to express a result?",
-    options: ["He was hungry, nor he ate food.", "He was hungry, but he ate food.", "He was hungry, for he ate food.", "He was hungry, so he ate food."],
+    options: [
+      "He was hungry, nor he ate food.",
+      "He was hungry, but he ate food.",
+      "He was hungry, for he ate food.",
+      "He was hungry, so he ate food.",
+    ],
     correctIndex: 3,
     explanation: "\"So\" introduces the result of being hungry.",
   ),
@@ -568,7 +650,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "I stayed at home _____ I was ill.",
     options: ["although", "because", "unless", "until"],
     correctIndex: 1,
-    explanation: "\"Because\" introduces a subordinate clause expressing a reason.",
+    explanation:
+        "\"Because\" introduces a subordinate clause expressing a reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-082",
@@ -589,7 +672,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "You will not pass _____ you study hard.",
     options: ["because", "although", "while", "unless"],
     correctIndex: 3,
-    explanation: "\"Unless\" means \"if not\" and introduces a negative condition.",
+    explanation:
+        "\"Unless\" means \"if not\" and introduces a negative condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-085",
@@ -617,18 +701,21 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "We went home _____ the meeting ended.",
     options: ["unless", "although", "whereas", "after"],
     correctIndex: 3,
-    explanation: "\"After\" indicates that one action happened later than another.",
+    explanation:
+        "\"After\" indicates that one action happened later than another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-089",
     question: "Call me _____ you reach Patna.",
     options: ["unless", "when", "although", "whereas"],
     correctIndex: 1,
-    explanation: "\"When\" introduces a clause indicating the time of an action.",
+    explanation:
+        "\"When\" introduces a clause indicating the time of an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-090",
-    question: "_____ it was raining heavily, they decided to continue their journey.",
+    question:
+        "_____ it was raining heavily, they decided to continue their journey.",
     options: ["Unless", "Until", "Though", "Before"],
     correctIndex: 2,
     explanation: "\"Though\" introduces a contrasting situation.",
@@ -638,7 +725,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He has lived here _____ he was a child.",
     options: ["since", "unless", "although", "whereas"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing situation.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-092",
@@ -663,7 +751,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-095",
-    question: "You cannot enter the examination hall _____ you have an admit card.",
+    question:
+        "You cannot enter the examination hall _____ you have an admit card.",
     options: ["unless", "because", "although", "whereas"],
     correctIndex: 0,
     explanation: "\"Unless\" introduces a necessary condition.",
@@ -680,7 +769,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which of the following is a subordinating conjunction?",
     options: ["And", "Because", "But", "Or"],
     correctIndex: 1,
-    explanation: "\"Because\" introduces a dependent clause expressing a reason.",
+    explanation:
+        "\"Because\" introduces a dependent clause expressing a reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-098",
@@ -699,7 +789,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-100",
     question: "Which sentence contains a subordinating conjunction?",
-    options: ["Ram and Shyam are friends.", "He is poor but honest.", "It was late, so we left.", "I stayed at home because I was sick."],
+    options: [
+      "Ram and Shyam are friends.",
+      "He is poor but honest.",
+      "It was late, so we left.",
+      "I stayed at home because I was sick.",
+    ],
     correctIndex: 3,
     explanation: "\"Because\" connects the main clause with a dependent clause expressing a reason.",
   ),
@@ -708,7 +803,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He could not attend the meeting _____ he was unwell.",
     options: ["unless", "because", "although", "whereas"],
     correctIndex: 1,
-    explanation: "\"Because\" introduces the reason for not attending the meeting.",
+    explanation:
+        "\"Because\" introduces the reason for not attending the meeting.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-102",
@@ -722,14 +818,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Do not leave the classroom _____ the bell rings.",
     options: ["until", "because", "whereas", "although"],
     correctIndex: 0,
-    explanation: "\"Until\" indicates the time up to which an action continues.",
+    explanation:
+        "\"Until\" indicates the time up to which an action continues.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-104",
     question: "You cannot succeed _____ you make an effort.",
     options: ["although", "because", "whereas", "unless"],
     correctIndex: 3,
-    explanation: "\"Unless\" means \"if not\" and introduces a necessary condition.",
+    explanation:
+        "\"Unless\" means \"if not\" and introduces a necessary condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-105",
@@ -764,21 +862,24 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "I was sleeping _____ the telephone rang.",
     options: ["unless", "when", "although", "whereas"],
     correctIndex: 1,
-    explanation: "\"When\" introduces a clause indicating the time of an event.",
+    explanation:
+        "\"When\" introduces a clause indicating the time of an event.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-110",
     question: "_____ the road was narrow, the driver managed to pass safely.",
     options: ["Because", "Until", "Though", "Unless"],
     correctIndex: 2,
-    explanation: "\"Though\" introduces a difficulty that did not prevent the action.",
+    explanation:
+        "\"Though\" introduces a difficulty that did not prevent the action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-111",
     question: "She has been studying here _____ she moved to Patna.",
     options: ["since", "unless", "although", "whereas"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing action.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-112",
@@ -789,7 +890,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-113",
-    question: "_____ you follow the instructions, you can complete the task easily.",
+    question:
+        "_____ you follow the instructions, you can complete the task easily.",
     options: ["Unless", "If", "Although", "Whereas"],
     correctIndex: 1,
     explanation: "\"If\" introduces a condition.",
@@ -925,7 +1027,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She cannot go outside _____ she finishes her homework.",
     options: ["although", "whereas", "because", "until"],
     correctIndex: 3,
-    explanation: "\"Until\" indicates the time before which she cannot go outside.",
+    explanation:
+        "\"Until\" indicates the time before which she cannot go outside.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-133",
@@ -939,7 +1042,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He looks _____ he has not slept for several days.",
     options: ["unless", "until", "as though", "whereas"],
     correctIndex: 2,
-    explanation: "\"As though\" introduces an impression or apparent situation.",
+    explanation:
+        "\"As though\" introduces an impression or apparent situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-135",
@@ -953,7 +1057,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She will continue working _____ she feels tired.",
     options: ["because of", "until of", "whereas of", "even if"],
     correctIndex: 3,
-    explanation: "\"Even if\" introduces a condition that will not prevent the action.",
+    explanation:
+        "\"Even if\" introduces a condition that will not prevent the action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-137",
@@ -1002,7 +1107,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which conjunction introduces a reason?",
     options: ["Because", "Although", "Whereas", "Until"],
     correctIndex: 0,
-    explanation: "\"Because\" introduces a clause explaining why something happens.",
+    explanation:
+        "\"Because\" introduces a clause explaining why something happens.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-144",
@@ -1027,14 +1133,17 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-147",
-    question: "Identify the conjunction: \"She stayed home because she was sick.\"",
+    question:
+        "Identify the conjunction: \"She stayed home because she was sick.\"",
     options: ["Because", "Stayed", "Home", "Sick"],
     correctIndex: 0,
-    explanation: "\"Because\" connects the main clause with a clause of reason.",
+    explanation:
+        "\"Because\" connects the main clause with a clause of reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-148",
-    question: "Identify the conjunction: \"Although he was tired, he kept working.\"",
+    question:
+        "Identify the conjunction: \"Although he was tired, he kept working.\"",
     options: ["Tired", "Working", "Kept", "Although"],
     correctIndex: 3,
     explanation: "\"Although\" introduces a subordinate clause of concession.",
@@ -1044,68 +1153,116 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Identify the subordinate clause: \"I will call you when I reach home.\"",
     options: ["I will call you", "When I reach home", "I will", "Call you"],
     correctIndex: 1,
-    explanation: "The clause beginning with \"when\" depends on the main clause.",
+    explanation:
+        "The clause beginning with \"when\" depends on the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-150",
     question: "Which sentence contains a conditional clause?",
-    options: ["She left after dinner.", "He stayed home because he was ill.", "If you study hard, you will pass.", "She smiled when she saw me."],
+    options: [
+      "She left after dinner.",
+      "He stayed home because he was ill.",
+      "If you study hard, you will pass.",
+      "She smiled when she saw me.",
+    ],
     correctIndex: 2,
     explanation: "The clause beginning with \"if\" expresses a condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-151",
     question: "Choose the correct sentence.",
-    options: ["Although he was ill, he attended school.", "Although he was ill, but he attended school.", "Although he was ill, so he attended school.", "Although he was ill, or he attended school."],
+    options: [
+      "Although he was ill, he attended school.",
+      "Although he was ill, but he attended school.",
+      "Although he was ill, so he attended school.",
+      "Although he was ill, or he attended school.",
+    ],
     correctIndex: 0,
     explanation: "\"Although\" does not require \"but\" in the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-152",
     question: "Choose the correct sentence.",
-    options: ["Because he was tired, so he slept.", "Because he was tired, but he slept.", "Because he was tired, or he slept.", "Because he was tired, he slept."],
+    options: [
+      "Because he was tired, so he slept.",
+      "Because he was tired, but he slept.",
+      "Because he was tired, or he slept.",
+      "Because he was tired, he slept.",
+    ],
     correctIndex: 3,
     explanation: "\"Because\" introduces the reason without requiring \"so\" in the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-153",
     question: "Join the sentences: \"He was hungry. He ate some food.\"",
-    options: ["He ate some food although he was hungry.", "He ate some food because he was hungry.", "He ate some food unless he was hungry.", "He ate some food whereas he was hungry."],
+    options: [
+      "He ate some food although he was hungry.",
+      "He ate some food because he was hungry.",
+      "He ate some food unless he was hungry.",
+      "He ate some food whereas he was hungry.",
+    ],
     correctIndex: 1,
     explanation: "\"Because\" connects the action with its reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-154",
     question: "Join the sentences: \"She was poor. She was happy.\"",
-    options: ["She was happy because she was poor.", "She was happy unless she was poor.", "Although she was poor, she was happy.", "Until she was poor, she was happy."],
+    options: [
+      "She was happy because she was poor.",
+      "She was happy unless she was poor.",
+      "Although she was poor, she was happy.",
+      "Until she was poor, she was happy.",
+    ],
     correctIndex: 2,
-    explanation: "\"Although\" expresses contrast between poverty and happiness.",
+    explanation:
+        "\"Although\" expresses contrast between poverty and happiness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-155",
     question: "Join the sentences: \"Finish your work. Then you may leave.\"",
-    options: ["You may leave after you finish your work.", "You may leave although you finish your work.", "You may leave whereas you finish your work.", "You may leave because of finish your work."],
+    options: [
+      "You may leave after you finish your work.",
+      "You may leave although you finish your work.",
+      "You may leave whereas you finish your work.",
+      "You may leave because of finish your work.",
+    ],
     correctIndex: 0,
     explanation: "\"After\" indicates the correct sequence of actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-156",
     question: "Which sentence uses \"unless\" correctly?",
-    options: ["Unless you study, you will surely pass.", "Unless he comes, but I will wait.", "Unless she works, so she earns money.", "Unless you study, you may fail."],
+    options: [
+      "Unless you study, you will surely pass.",
+      "Unless he comes, but I will wait.",
+      "Unless she works, so she earns money.",
+      "Unless you study, you may fail.",
+    ],
     correctIndex: 3,
     explanation: "\"Unless you study\" means \"if you do not study\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-157",
     question: "Which sentence uses \"while\" to express simultaneous actions?",
-    options: ["She stayed home because she was ill.", "She cooked while I cleaned the room.", "She left before I arrived.", "She waited until I returned."],
+    options: [
+      "She stayed home because she was ill.",
+      "She cooked while I cleaned the room.",
+      "She left before I arrived.",
+      "She waited until I returned.",
+    ],
     correctIndex: 1,
-    explanation: "\"While\" indicates that both actions happened at the same time.",
+    explanation:
+        "\"While\" indicates that both actions happened at the same time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-158",
     question: "Which sentence expresses purpose?",
-    options: ["He was tired because he worked hard.", "He worked although he was tired.", "He worked hard so that he could succeed.", "He worked until evening."],
+    options: [
+      "He was tired because he worked hard.",
+      "He worked although he was tired.",
+      "He worked hard so that he could succeed.",
+      "He worked until evening.",
+    ],
     correctIndex: 2,
     explanation: "\"So that\" introduces the purpose of working hard.",
   ),
@@ -1114,12 +1271,18 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which pair contains only subordinating conjunctions?",
     options: ["Because, although", "And, but", "Or, nor", "Yet, so"],
     correctIndex: 0,
-    explanation: "Both \"because\" and \"although\" introduce subordinate clauses.",
+    explanation:
+        "Both \"because\" and \"although\" introduce subordinate clauses.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-160",
     question: "What is the main function of a subordinating conjunction?",
-    options: ["To replace a noun", "To describe a verb", "To join two nouns only", "To connect a dependent clause with a main clause"],
+    options: [
+      "To replace a noun",
+      "To describe a verb",
+      "To join two nouns only",
+      "To connect a dependent clause with a main clause",
+    ],
     correctIndex: 3,
     explanation: "Subordinating conjunctions connect dependent clauses to independent clauses.",
   ),
@@ -1128,7 +1291,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ Ram and Shyam are intelligent students.",
     options: ["Either", "Both", "Neither", "Whether"],
     correctIndex: 1,
-    explanation: "\"Both ... and\" connects two people, things or ideas inclusively.",
+    explanation:
+        "\"Both ... and\" connects two people, things or ideas inclusively.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-162",
@@ -1149,7 +1313,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She is not only intelligent _____ also hardworking.",
     options: ["and", "or", "nor", "but"],
     correctIndex: 3,
-    explanation: "\"Not only ... but also\" adds emphasis to two related qualities.",
+    explanation:
+        "\"Not only ... but also\" adds emphasis to two related qualities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-165",
@@ -1174,10 +1339,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-168",
-    question: "Scarcely had the train stopped _____ the passengers began to get off.",
+    question:
+        "Scarcely had the train stopped _____ the passengers began to get off.",
     options: ["than", "or", "but", "when"],
     correctIndex: 3,
-    explanation: "\"Scarcely ... when\" expresses an immediate sequence of events.",
+    explanation:
+        "\"Scarcely ... when\" expresses an immediate sequence of events.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-169",
@@ -1198,7 +1365,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She likes neither apples _____ oranges.",
     options: ["nor", "or", "and", "but"],
     correctIndex: 0,
-    explanation: "\"Neither ... nor\" indicates that both alternatives are rejected.",
+    explanation:
+        "\"Neither ... nor\" indicates that both alternatives are rejected.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-172",
@@ -1219,7 +1387,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "It was such a beautiful painting _____ everyone admired it.",
     options: ["than", "when", "that", "nor"],
     correctIndex: 2,
-    explanation: "\"Such ... that\" introduces the result of a quality or situation.",
+    explanation:
+        "\"Such ... that\" introduces the result of a quality or situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-175",
@@ -1233,7 +1402,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "I would rather walk _____ wait for the bus.",
     options: ["that", "when", "nor", "than"],
     correctIndex: 3,
-    explanation: "\"Rather ... than\" expresses a preference between two alternatives.",
+    explanation:
+        "\"Rather ... than\" expresses a preference between two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-177",
@@ -1254,11 +1424,13 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Neither the teacher _____ the students knew the answer.",
     options: ["nor", "and", "or", "but"],
     correctIndex: 0,
-    explanation: "\"Neither ... nor\" indicates that both groups lacked the answer.",
+    explanation:
+        "\"Neither ... nor\" indicates that both groups lacked the answer.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-180",
-    question: "She not only completed her homework _____ also revised the lesson.",
+    question:
+        "She not only completed her homework _____ also revised the lesson.",
     options: ["and", "nor", "or", "but"],
     correctIndex: 3,
     explanation: "\"Not only ... but also\" connects two actions with additional emphasis.",
@@ -1272,14 +1444,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-182",
-    question: "No sooner had the bell rung _____ the students left the classroom.",
+    question:
+        "No sooner had the bell rung _____ the students left the classroom.",
     options: ["when", "that", "than", "but"],
     correctIndex: 2,
     explanation: "\"No sooner\" is paired with \"than\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-183",
-    question: "Hardly had she finished speaking _____ the audience began to clap.",
+    question:
+        "Hardly had she finished speaking _____ the audience began to clap.",
     options: ["when", "than", "that", "nor"],
     correctIndex: 0,
     explanation: "\"Hardly ... when\" indicates that the second event followed immediately.",
@@ -1289,21 +1463,24 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Scarcely had we reached the station _____ the train arrived.",
     options: ["than", "but", "or", "when"],
     correctIndex: 3,
-    explanation: "\"Scarcely\" is paired with \"when\" to express quick succession.",
+    explanation:
+        "\"Scarcely\" is paired with \"when\" to express quick succession.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-185",
     question: "The question was so difficult _____ nobody could answer it.",
     options: ["than", "that", "when", "nor"],
     correctIndex: 1,
-    explanation: "\"So ... that\" connects the degree of difficulty with its result.",
+    explanation:
+        "\"So ... that\" connects the degree of difficulty with its result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-186",
     question: "He is such a kind person _____ everyone respects him.",
     options: ["than", "when", "that", "or"],
     correctIndex: 2,
-    explanation: "\"Such ... that\" introduces the result of a particular quality.",
+    explanation:
+        "\"Such ... that\" introduces the result of a particular quality.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-187",
@@ -1321,8 +1498,14 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-189",
-    question: "Which of the following is a correct pair of correlative conjunctions?",
-    options: ["Both ... or", "Either ... or", "Neither ... and", "Whether ... nor"],
+    question:
+        "Which of the following is a correct pair of correlative conjunctions?",
+    options: [
+      "Both ... or",
+      "Either ... or",
+      "Neither ... and",
+      "Whether ... nor",
+    ],
     correctIndex: 1,
     explanation: "\"Either\" is correctly paired with \"or\".",
   ),
@@ -1336,70 +1519,120 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-191",
     question: "Which pair expresses inclusion of two alternatives?",
-    options: ["Both ... and", "Neither ... nor", "Either ... or", "Whether ... or"],
+    options: [
+      "Both ... and",
+      "Neither ... nor",
+      "Either ... or",
+      "Whether ... or",
+    ],
     correctIndex: 0,
     explanation: "\"Both ... and\" includes two people, things or ideas.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-192",
     question: "Which pair expresses an immediate sequence of events?",
-    options: ["Both ... and", "Either ... or", "Neither ... nor", "No sooner ... than"],
+    options: [
+      "Both ... and",
+      "Either ... or",
+      "Neither ... nor",
+      "No sooner ... than",
+    ],
     correctIndex: 3,
     explanation: "\"No sooner ... than\" shows that one event immediately followed another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-193",
     question: "Choose the correct sentence.",
-    options: ["Both Ram or Shyam are honest.", "Both Ram and Shyam are honest.", "Both Ram nor Shyam are honest.", "Both Ram but Shyam are honest."],
+    options: [
+      "Both Ram or Shyam are honest.",
+      "Both Ram and Shyam are honest.",
+      "Both Ram nor Shyam are honest.",
+      "Both Ram but Shyam are honest.",
+    ],
     correctIndex: 1,
     explanation: "\"Both\" must be paired with \"and\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-194",
     question: "Choose the correct sentence.",
-    options: ["Either you nor your brother can go.", "Either you and your brother can go.", "Either you or your brother can go.", "Either you but your brother can go."],
+    options: [
+      "Either you nor your brother can go.",
+      "Either you and your brother can go.",
+      "Either you or your brother can go.",
+      "Either you but your brother can go.",
+    ],
     correctIndex: 2,
     explanation: "\"Either ... or\" presents two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-195",
     question: "Choose the correct sentence.",
-    options: ["Neither he nor his sister was present.", "Neither he or his sister was present.", "Neither he and his sister was present.", "Neither he but his sister was present."],
+    options: [
+      "Neither he nor his sister was present.",
+      "Neither he or his sister was present.",
+      "Neither he and his sister was present.",
+      "Neither he but his sister was present.",
+    ],
     correctIndex: 0,
     explanation: "\"Neither ... nor\" connects two negative alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-196",
     question: "Choose the correct sentence.",
-    options: ["She is not only clever and also kind.", "She is not only clever or also kind.", "She is not only clever nor also kind.", "She is not only clever but also kind."],
+    options: [
+      "She is not only clever and also kind.",
+      "She is not only clever or also kind.",
+      "She is not only clever nor also kind.",
+      "She is not only clever but also kind.",
+    ],
     correctIndex: 3,
     explanation: "The correct correlative pair is \"not only ... but also\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-197",
     question: "Choose the correct sentence.",
-    options: ["No sooner had he arrived when it started raining.", "No sooner had he arrived than it started raining.", "No sooner had he arrived but it started raining.", "No sooner had he arrived that it started raining."],
+    options: [
+      "No sooner had he arrived when it started raining.",
+      "No sooner had he arrived than it started raining.",
+      "No sooner had he arrived but it started raining.",
+      "No sooner had he arrived that it started raining.",
+    ],
     correctIndex: 1,
     explanation: "\"No sooner\" is correctly followed by \"than\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-198",
     question: "Choose the correct sentence.",
-    options: ["Hardly had I entered than the bell rang.", "Hardly had I entered that the bell rang.", "Hardly had I entered when the bell rang.", "Hardly had I entered nor the bell rang."],
+    options: [
+      "Hardly had I entered than the bell rang.",
+      "Hardly had I entered that the bell rang.",
+      "Hardly had I entered when the bell rang.",
+      "Hardly had I entered nor the bell rang.",
+    ],
     correctIndex: 2,
     explanation: "The correct structure is \"hardly ... when\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-199",
     question: "Identify the correlative conjunctions: \"Both Sita and Gita are hardworking.\"",
-    options: ["Both ... and", "Sita ... Gita", "Are ... hardworking", "Both ... are"],
+    options: [
+      "Both ... and",
+      "Sita ... Gita",
+      "Are ... hardworking",
+      "Both ... are",
+    ],
     correctIndex: 0,
     explanation: "\"Both ... and\" connects the two subjects inclusively.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-200",
     question: "What is the main function of correlative conjunctions?",
-    options: ["To replace adjectives", "To indicate tense", "To modify nouns", "To connect related grammatical elements in pairs"],
+    options: [
+      "To replace adjectives",
+      "To indicate tense",
+      "To modify nouns",
+      "To connect related grammatical elements in pairs",
+    ],
     correctIndex: 3,
     explanation: "Correlative conjunctions work in pairs to connect grammatically related elements.",
   ),
@@ -1408,7 +1641,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ English and Hindi are taught in our school.",
     options: ["Either", "Both", "Neither", "Whether"],
     correctIndex: 1,
-    explanation: "\"Both ... and\" includes two subjects in the same statement.",
+    explanation:
+        "\"Both ... and\" includes two subjects in the same statement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-202",
@@ -1429,7 +1663,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He is not only brave _____ also generous.",
     options: ["and", "or", "nor", "but"],
     correctIndex: 3,
-    explanation: "\"Not only ... but also\" connects two qualities with emphasis.",
+    explanation:
+        "\"Not only ... but also\" connects two qualities with emphasis.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-205",
@@ -1468,7 +1703,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-210",
-    question: "It was such an interesting story _____ everyone listened carefully.",
+    question:
+        "It was such an interesting story _____ everyone listened carefully.",
     options: ["than", "when", "that", "nor"],
     correctIndex: 2,
     explanation: "\"Such ... that\" introduces the result of a quality.",
@@ -1499,21 +1735,25 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Either Rani _____ her sister will receive the prize.",
     options: ["and", "nor", "or", "but"],
     correctIndex: 2,
-    explanation: "\"Either ... or\" indicates a choice between two alternatives.",
+    explanation:
+        "\"Either ... or\" indicates a choice between two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-215",
     question: "Neither my brother _____ my sister likes coffee.",
     options: ["nor", "and", "or", "but"],
     correctIndex: 0,
-    explanation: "\"Neither ... nor\" indicates that both people dislike coffee.",
+    explanation:
+        "\"Neither ... nor\" indicates that both people dislike coffee.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-216",
-    question: "The school provides not only education _____ also moral guidance.",
+    question:
+        "The school provides not only education _____ also moral guidance.",
     options: ["or", "and", "nor", "but"],
     correctIndex: 3,
-    explanation: "\"Not only ... but also\" adds related information with emphasis.",
+    explanation:
+        "\"Not only ... but also\" adds related information with emphasis.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-217",
@@ -1541,14 +1781,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The room was so dark _____ I could not see anything.",
     options: ["as", "than", "when", "that"],
     correctIndex: 3,
-    explanation: "\"So ... that\" connects the degree of darkness with its result.",
+    explanation:
+        "\"So ... that\" connects the degree of darkness with its result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-221",
     question: "She is such a talented artist _____ everyone admires her.",
     options: ["than", "that", "when", "or"],
     correctIndex: 1,
-    explanation: "\"Such ... that\" expresses the result of a particular quality.",
+    explanation:
+        "\"Such ... that\" expresses the result of a particular quality.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-222",
@@ -1567,41 +1809,68 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-224",
     question: "Which pair expresses equality in comparison?",
-    options: ["Either ... or", "Neither ... nor", "No sooner ... than", "As ... as"],
+    options: [
+      "Either ... or",
+      "Neither ... nor",
+      "No sooner ... than",
+      "As ... as",
+    ],
     correctIndex: 3,
     explanation: "\"As ... as\" compares two things of equal degree.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-225",
     question: "Which sentence uses correlative conjunctions correctly?",
-    options: ["Both Ravi or Mohan are present.", "Both Ravi and Mohan are present.", "Both Ravi nor Mohan are present.", "Both Ravi but Mohan are present."],
+    options: [
+      "Both Ravi or Mohan are present.",
+      "Both Ravi and Mohan are present.",
+      "Both Ravi nor Mohan are present.",
+      "Both Ravi but Mohan are present.",
+    ],
     correctIndex: 1,
     explanation: "\"Both\" must be paired with \"and\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-226",
     question: "Choose the correct sentence.",
-    options: ["Neither he or his friend came.", "Neither he and his friend came.", "Neither he nor his friend came.", "Neither he but his friend came."],
+    options: [
+      "Neither he or his friend came.",
+      "Neither he and his friend came.",
+      "Neither he nor his friend came.",
+      "Neither he but his friend came.",
+    ],
     correctIndex: 2,
-    explanation: "\"Neither ... nor\" correctly connects two negative subjects.",
+    explanation:
+        "\"Neither ... nor\" correctly connects two negative subjects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-227",
     question: "Choose the correct sentence.",
-    options: ["No sooner had she arrived than the programme began.", "No sooner had she arrived when the programme began.", "No sooner had she arrived that the programme began.", "No sooner had she arrived but the programme began."],
+    options: [
+      "No sooner had she arrived than the programme began.",
+      "No sooner had she arrived when the programme began.",
+      "No sooner had she arrived that the programme began.",
+      "No sooner had she arrived but the programme began.",
+    ],
     correctIndex: 0,
     explanation: "\"No sooner\" requires \"than\" in this construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-228",
     question: "Choose the correct sentence.",
-    options: ["He is not only intelligent or also polite.", "He is not only intelligent nor also polite.", "He is not only intelligent and also polite.", "He is not only intelligent but also polite."],
+    options: [
+      "He is not only intelligent or also polite.",
+      "He is not only intelligent nor also polite.",
+      "He is not only intelligent and also polite.",
+      "He is not only intelligent but also polite.",
+    ],
     correctIndex: 3,
     explanation: "The correct pair is \"not only ... but also\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-229",
-    question: "Identify the correlative conjunctions: \"Either you or I must go.\"",
+    question:
+        "Identify the correlative conjunctions: \"Either you or I must go.\"",
     options: ["You ... I", "Either ... or", "I ... must", "Must ... go"],
     correctIndex: 1,
     explanation: "\"Either ... or\" presents two alternative subjects.",
@@ -1609,7 +1878,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-230",
     question: "Which of the following is an incorrect correlative pair?",
-    options: ["Both ... and", "Neither ... nor", "Either ... nor", "Whether ... or"],
+    options: [
+      "Both ... and",
+      "Neither ... nor",
+      "Either ... nor",
+      "Whether ... or",
+    ],
     correctIndex: 2,
     explanation: "\"Either\" is correctly paired with \"or\", not \"nor\".",
   ),
@@ -1625,7 +1899,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "It was raining heavily; _____, the match was cancelled.",
     options: ["however", "nevertheless", "otherwise", "therefore"],
     correctIndex: 3,
-    explanation: "\"Therefore\" introduces the result of a preceding situation.",
+    explanation:
+        "\"Therefore\" introduces the result of a preceding situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-233",
@@ -1639,7 +1914,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The school was closed _____ heavy rainfall.",
     options: ["although", "whereas", "because of", "unless"],
     correctIndex: 2,
-    explanation: "\"Because of\" introduces a reason followed by a noun or noun phrase.",
+    explanation:
+        "\"Because of\" introduces a reason followed by a noun or noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-235",
@@ -1660,7 +1936,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She worked hard; _____, she achieved excellent results.",
     options: ["however", "consequently", "otherwise", "nevertheless"],
     correctIndex: 1,
-    explanation: "\"Consequently\" introduces the result of a preceding action.",
+    explanation:
+        "\"Consequently\" introduces the result of a preceding action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-238",
@@ -1702,14 +1979,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ he had forgotten his keys, he could not open the door.",
     options: ["Because", "Although", "Unless", "Whereas"],
     correctIndex: 0,
-    explanation: "\"Because\" introduces the reason for his inability to open the door.",
+    explanation:
+        "\"Because\" introduces the reason for his inability to open the door.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-244",
     question: "The shop offered a discount; _____, more customers visited it.",
     options: ["however", "nevertheless", "otherwise", "consequently"],
     correctIndex: 3,
-    explanation: "\"Consequently\" introduces the effect of offering a discount.",
+    explanation:
+        "\"Consequently\" introduces the effect of offering a discount.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-245",
@@ -1727,7 +2006,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-247",
-    question: "_____ the examination was approaching, the students studied harder.",
+    question:
+        "_____ the examination was approaching, the students studied harder.",
     options: ["Since", "Unless", "Although", "Whereas"],
     correctIndex: 0,
     explanation: "\"Since\" explains the reason for studying harder.",
@@ -1758,7 +2038,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector introduces a cause?",
     options: ["Because", "Therefore", "Consequently", "Hence"],
     correctIndex: 0,
-    explanation: "\"Because\" introduces the reason for an action or situation.",
+    explanation:
+        "\"Because\" introduces the reason for an action or situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-252",
@@ -1783,43 +2064,63 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-255",
-    question: "Identify the cause connector: \"He stayed home because he was sick.\"",
+    question:
+        "Identify the cause connector: \"He stayed home because he was sick.\"",
     options: ["Because", "Stayed", "Home", "Sick"],
     correctIndex: 0,
     explanation: "\"Because\" introduces the reason for staying home.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-256",
-    question: "Identify the effect connector: \"It was late; therefore, we left.\"",
+    question:
+        "Identify the effect connector: \"It was late; therefore, we left.\"",
     options: ["Late", "Was", "Left", "Therefore"],
     correctIndex: 3,
-    explanation: "\"Therefore\" introduces the result of the preceding situation.",
+    explanation:
+        "\"Therefore\" introduces the result of the preceding situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-257",
     question: "Which connector is followed by a noun phrase?",
     options: ["Because", "Because of", "Although", "Unless"],
     correctIndex: 1,
-    explanation: "\"Because of\" is followed by a noun, pronoun or noun phrase.",
+    explanation:
+        "\"Because of\" is followed by a noun, pronoun or noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-258",
     question: "Which sentence correctly uses \"because\"?",
-    options: ["He stayed home because illness.", "He stayed home because of he was ill.", "He stayed home because he was ill.", "He stayed home because of was ill."],
+    options: [
+      "He stayed home because illness.",
+      "He stayed home because of he was ill.",
+      "He stayed home because he was ill.",
+      "He stayed home because of was ill.",
+    ],
     correctIndex: 2,
-    explanation: "\"Because\" introduces a clause containing a subject and verb.",
+    explanation:
+        "\"Because\" introduces a clause containing a subject and verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-259",
     question: "Which sentence correctly uses \"because of\"?",
-    options: ["The match was cancelled because of rain.", "The match was cancelled because of it rained.", "The match was cancelled because of was raining.", "The match was cancelled because rain."],
+    options: [
+      "The match was cancelled because of rain.",
+      "The match was cancelled because of it rained.",
+      "The match was cancelled because of was raining.",
+      "The match was cancelled because rain.",
+    ],
     correctIndex: 0,
     explanation: "\"Because of\" is correctly followed by the noun \"rain\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-260",
     question: "Which sentence expresses cause and effect?",
-    options: ["He is tall but weak.", "She likes tea and coffee.", "You may walk or run.", "It was cold, so we wore sweaters."],
+    options: [
+      "He is tall but weak.",
+      "She likes tea and coffee.",
+      "You may walk or run.",
+      "It was cold, so we wore sweaters.",
+    ],
     correctIndex: 3,
     explanation: "\"So\" connects cold weather with its effect.",
   ),
@@ -1835,7 +2136,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He did not prepare for the test; _____, he received low marks.",
     options: ["however", "nevertheless", "consequently", "otherwise"],
     correctIndex: 2,
-    explanation: "\"Consequently\" introduces the result of insufficient preparation.",
+    explanation:
+        "\"Consequently\" introduces the result of insufficient preparation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-263",
@@ -1863,7 +2165,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He could not complete the journey _____ his bicycle broke down.",
     options: ["although", "unless", "because", "whereas"],
     correctIndex: 2,
-    explanation: "\"Because\" introduces the reason for not completing the journey.",
+    explanation:
+        "\"Because\" introduces the reason for not completing the journey.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-267",
@@ -1881,7 +2184,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-269",
-    question: "There was no water in the tank, _____ we could not wash the clothes.",
+    question:
+        "There was no water in the tank, _____ we could not wash the clothes.",
     options: ["but", "so", "yet", "nor"],
     correctIndex: 1,
     explanation: "\"So\" introduces the consequence of the lack of water.",
@@ -1896,44 +2200,79 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-271",
     question: "Join the sentences: \"He was ill. He stayed at home.\"",
-    options: ["He stayed at home because he was ill.", "He stayed at home although he was ill.", "He stayed at home unless he was ill.", "He stayed at home whereas he was ill."],
+    options: [
+      "He stayed at home because he was ill.",
+      "He stayed at home although he was ill.",
+      "He stayed at home unless he was ill.",
+      "He stayed at home whereas he was ill.",
+    ],
     correctIndex: 0,
     explanation: "\"Because\" connects the action with its reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-272",
-    question: "Join the sentences: \"It was raining. We cancelled the picnic.\"",
-    options: ["It was raining, but we cancelled the picnic.", "It was raining, yet we cancelled the picnic.", "It was raining, nor we cancelled the picnic.", "It was raining, so we cancelled the picnic."],
+    question:
+        "Join the sentences: \"It was raining. We cancelled the picnic.\"",
+    options: [
+      "It was raining, but we cancelled the picnic.",
+      "It was raining, yet we cancelled the picnic.",
+      "It was raining, nor we cancelled the picnic.",
+      "It was raining, so we cancelled the picnic.",
+    ],
     correctIndex: 3,
     explanation: "\"So\" connects the cause with its effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-273",
-    question: "Join the sentences: \"She studied hard. She passed the examination.\"",
-    options: ["She studied hard; however, she passed the examination.", "She studied hard; therefore, she passed the examination.", "She studied hard; otherwise, she passed the examination.", "She studied hard; nevertheless, she passed the examination."],
+    question:
+        "Join the sentences: \"She studied hard. She passed the examination.\"",
+    options: [
+      "She studied hard; however, she passed the examination.",
+      "She studied hard; therefore, she passed the examination.",
+      "She studied hard; otherwise, she passed the examination.",
+      "She studied hard; nevertheless, she passed the examination.",
+    ],
     correctIndex: 1,
     explanation: "\"Therefore\" introduces the result of studying hard.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-274",
-    question: "Join the sentences: \"The road was blocked. We took another route.\"",
-    options: ["The road was blocked; however, we took another route.", "The road was blocked; nevertheless, we took another route.", "The road was blocked; consequently, we took another route.", "The road was blocked; otherwise, we took another route."],
+    question:
+        "Join the sentences: \"The road was blocked. We took another route.\"",
+    options: [
+      "The road was blocked; however, we took another route.",
+      "The road was blocked; nevertheless, we took another route.",
+      "The road was blocked; consequently, we took another route.",
+      "The road was blocked; otherwise, we took another route.",
+    ],
     correctIndex: 2,
-    explanation: "\"Consequently\" introduces the logical effect of the blocked road.",
+    explanation:
+        "\"Consequently\" introduces the logical effect of the blocked road.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-275",
     question: "Choose the correct sentence.",
-    options: ["Because he was tired, he slept early.", "Because he was tired, so he slept early.", "Because of he was tired, he slept early.", "Because he was tired, therefore he slept early."],
+    options: [
+      "Because he was tired, he slept early.",
+      "Because he was tired, so he slept early.",
+      "Because of he was tired, he slept early.",
+      "Because he was tired, therefore he slept early.",
+    ],
     correctIndex: 0,
     explanation: "In standard sentence construction, \"because\" does not require an additional result connector.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-276",
     question: "Choose the correct sentence.",
-    options: ["The school was closed because heavy rain.", "The school was closed because of it rained.", "The school was closed due to it rained.", "The school was closed because of heavy rain."],
+    options: [
+      "The school was closed because heavy rain.",
+      "The school was closed because of it rained.",
+      "The school was closed due to it rained.",
+      "The school was closed because of heavy rain.",
+    ],
     correctIndex: 3,
-    explanation: "\"Because of\" is followed by the noun phrase \"heavy rain\".",
+    explanation:
+        "\"Because of\" is followed by the noun phrase \"heavy rain\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-277",
@@ -1947,19 +2286,26 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector can replace \"because\" in a clause of reason?",
     options: ["Yet", "However", "Since", "Nevertheless"],
     correctIndex: 2,
-    explanation: "\"Since\" can introduce a reason in the same way as \"because\".",
+    explanation:
+        "\"Since\" can introduce a reason in the same way as \"because\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-279",
     question: "Which of the following is NOT a cause and effect connector?",
     options: ["Nevertheless", "Therefore", "Consequently", "Because"],
     correctIndex: 0,
-    explanation: "\"Nevertheless\" expresses contrast rather than cause and effect.",
+    explanation:
+        "\"Nevertheless\" expresses contrast rather than cause and effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-280",
     question: "Which pair contains only result connectors?",
-    options: ["Because, since", "Although, though", "Unless, if", "Therefore, consequently"],
+    options: [
+      "Because, since",
+      "Although, though",
+      "Unless, if",
+      "Therefore, consequently",
+    ],
     correctIndex: 3,
     explanation: "Both connectors introduce consequences or effects.",
   ),
@@ -1968,14 +2314,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The students were rewarded _____ their excellent performance.",
     options: ["although", "because of", "whereas", "unless"],
     correctIndex: 1,
-    explanation: "\"Because of\" introduces the reason for rewarding the students.",
+    explanation:
+        "\"Because of\" introduces the reason for rewarding the students.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-282",
     question: "He forgot to charge his phone; _____, its battery ran out.",
     options: ["however", "nevertheless", "consequently", "otherwise"],
     correctIndex: 2,
-    explanation: "\"Consequently\" introduces the effect of not charging the phone.",
+    explanation:
+        "\"Consequently\" introduces the effect of not charging the phone.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-283",
@@ -1993,24 +2341,29 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-285",
-    question: "The bus was overcrowded, _____ we decided to wait for another one.",
+    question:
+        "The bus was overcrowded, _____ we decided to wait for another one.",
     options: ["but", "so", "yet", "nor"],
     correctIndex: 1,
     explanation: "\"So\" introduces the result of the overcrowded bus.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-286",
-    question: "He received a scholarship _____ he had performed exceptionally well.",
+    question:
+        "He received a scholarship _____ he had performed exceptionally well.",
     options: ["although", "unless", "because", "whereas"],
     correctIndex: 2,
-    explanation: "\"Because\" introduces the reason for receiving the scholarship.",
+    explanation:
+        "\"Because\" introduces the reason for receiving the scholarship.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-287",
-    question: "The soil was fertile; _____, the farmers obtained a good harvest.",
+    question:
+        "The soil was fertile; _____, the farmers obtained a good harvest.",
     options: ["therefore", "however", "nevertheless", "otherwise"],
     correctIndex: 0,
-    explanation: "\"Therefore\" connects fertile soil with its positive result.",
+    explanation:
+        "\"Therefore\" connects fertile soil with its positive result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-288",
@@ -2022,14 +2375,25 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-289",
     question: "Which sentence uses \"as a result\" correctly?",
-    options: ["He worked hard; as a result, he made no effort.", "He exercised regularly; as a result, his fitness improved.", "She was thirsty; as a result, she had no desire to drink.", "He missed the bus; as a result, he caught the same bus earlier."],
+    options: [
+      "He worked hard; as a result, he made no effort.",
+      "He exercised regularly; as a result, his fitness improved.",
+      "She was thirsty; as a result, she had no desire to drink.",
+      "He missed the bus; as a result, he caught the same bus earlier.",
+    ],
     correctIndex: 1,
-    explanation: "\"As a result\" introduces a logical consequence of regular exercise.",
+    explanation:
+        "\"As a result\" introduces a logical consequence of regular exercise.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-290",
     question: "What is the main function of cause and effect connectors?",
-    options: ["To express comparison only", "To introduce alternative choices", "To connect reasons with their consequences", "To indicate possession"],
+    options: [
+      "To express comparison only",
+      "To introduce alternative choices",
+      "To connect reasons with their consequences",
+      "To indicate possession",
+    ],
     correctIndex: 2,
     explanation: "Cause and effect connectors explain why something happens and what happens as a result.",
   ),
@@ -2052,7 +2416,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ he was injured, he continued playing.",
     options: ["Because", "Although", "Since", "Unless"],
     correctIndex: 1,
-    explanation: "\"Although\" introduces a concession or contrasting situation.",
+    explanation:
+        "\"Although\" introduces a concession or contrasting situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-294",
@@ -2115,7 +2480,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She is not only a good student _____ also an excellent athlete.",
     options: ["and", "nor", "but", "or"],
     correctIndex: 2,
-    explanation: "\"Not only ... but also\" connects two achievements with emphasis.",
+    explanation:
+        "\"Not only ... but also\" connects two achievements with emphasis.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-303",
@@ -2169,51 +2535,87 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-310",
     question: "Which pair of conjunctions is incorrect?",
-    options: ["Both ... and", "Either ... or", "Neither ... or", "Not only ... but also"],
+    options: [
+      "Both ... and",
+      "Either ... or",
+      "Neither ... or",
+      "Not only ... but also",
+    ],
     correctIndex: 2,
     explanation: "\"Neither\" must be paired with \"nor\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-311",
     question: "Choose the correct sentence.",
-    options: ["Both the boys and the girls participated.", "Both the boys or the girls participated.", "Both the boys nor the girls participated.", "Both the boys but the girls participated."],
+    options: [
+      "Both the boys and the girls participated.",
+      "Both the boys or the girls participated.",
+      "Both the boys nor the girls participated.",
+      "Both the boys but the girls participated.",
+    ],
     correctIndex: 0,
     explanation: "\"Both ... and\" includes two groups.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-312",
     question: "Choose the correct sentence.",
-    options: ["She is either honest nor hardworking.", "She is either honest and hardworking.", "She is either honest but hardworking.", "She is either honest or dishonest."],
+    options: [
+      "She is either honest nor hardworking.",
+      "She is either honest and hardworking.",
+      "She is either honest but hardworking.",
+      "She is either honest or dishonest.",
+    ],
     correctIndex: 3,
     explanation: "\"Either ... or\" presents two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-313",
     question: "Choose the correct sentence.",
-    options: ["No sooner had I arrived when he left.", "No sooner had I arrived than he left.", "No sooner had I arrived that he left.", "No sooner had I arrived nor he left."],
+    options: [
+      "No sooner had I arrived when he left.",
+      "No sooner had I arrived than he left.",
+      "No sooner had I arrived that he left.",
+      "No sooner had I arrived nor he left.",
+    ],
     correctIndex: 1,
     explanation: "\"No sooner\" is correctly paired with \"than\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-314",
     question: "Which sentence contains a correlative conjunction?",
-    options: ["He stayed home because he was ill.", "She is poor but honest.", "Both Ravi and Mohan are present.", "I will call you when I arrive."],
+    options: [
+      "He stayed home because he was ill.",
+      "She is poor but honest.",
+      "Both Ravi and Mohan are present.",
+      "I will call you when I arrive.",
+    ],
     correctIndex: 2,
     explanation: "\"Both ... and\" is a correlative conjunction pair.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-315",
     question: "Join the sentences: \"He is intelligent. He is hardworking.\"",
-    options: ["He is not only intelligent but also hardworking.", "He is neither intelligent or hardworking.", "He is both intelligent nor hardworking.", "He is either intelligent and hardworking."],
+    options: [
+      "He is not only intelligent but also hardworking.",
+      "He is neither intelligent or hardworking.",
+      "He is both intelligent nor hardworking.",
+      "He is either intelligent and hardworking.",
+    ],
     correctIndex: 0,
     explanation: "\"Not only ... but also\" combines two positive qualities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-316",
     question: "Which correlative pair expresses two negative alternatives?",
-    options: ["Both ... and", "Either ... or", "Whether ... or", "Neither ... nor"],
+    options: [
+      "Both ... and",
+      "Either ... or",
+      "Whether ... or",
+      "Neither ... nor",
+    ],
     correctIndex: 3,
-    explanation: "\"Neither ... nor\" indicates that both alternatives are negative.",
+    explanation:
+        "\"Neither ... nor\" indicates that both alternatives are negative.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-317",
@@ -2241,7 +2643,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The school remained closed _____ heavy rainfall.",
     options: ["although", "unless", "whereas", "because of"],
     correctIndex: 3,
-    explanation: "\"Because of\" introduces a reason followed by a noun phrase.",
+    explanation:
+        "\"Because of\" introduces a reason followed by a noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-321",
@@ -2325,11 +2728,13 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The river overflowed _____ continuous rainfall.",
     options: ["although", "unless", "whereas", "because of"],
     correctIndex: 3,
-    explanation: "\"Because of\" is followed by a noun phrase expressing a cause.",
+    explanation:
+        "\"Because of\" is followed by a noun phrase expressing a cause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-333",
-    question: "He missed several classes; _____, he found the examination difficult.",
+    question:
+        "He missed several classes; _____, he found the examination difficult.",
     options: ["however", "consequently", "nevertheless", "otherwise"],
     correctIndex: 1,
     explanation: "\"Consequently\" introduces the result of missing classes.",
@@ -2339,7 +2744,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The shop was closed; _____, we could not purchase anything.",
     options: ["however", "nevertheless", "therefore", "otherwise"],
     correctIndex: 2,
-    explanation: "\"Therefore\" introduces the logical effect of the shop being closed.",
+    explanation:
+        "\"Therefore\" introduces the logical effect of the shop being closed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-335",
@@ -2395,7 +2801,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The students prepared well; _____, they scored good marks.",
     options: ["however", "nevertheless", "as a result", "otherwise"],
     correctIndex: 2,
-    explanation: "\"As a result\" connects preparation with its positive effect.",
+    explanation:
+        "\"As a result\" connects preparation with its positive effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-343",
@@ -2413,45 +2820,52 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-345",
-    question: "He did not understand the lesson _____ he was not paying attention.",
+    question:
+        "He did not understand the lesson _____ he was not paying attention.",
     options: ["although", "because", "unless", "whereas"],
     correctIndex: 1,
-    explanation: "\"Because\" explains the reason for his lack of understanding.",
+    explanation:
+        "\"Because\" explains the reason for his lack of understanding.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-346",
     question: "The demand for umbrellas increased; _____, the shopkeeper ordered more.",
     options: ["however", "nevertheless", "therefore", "otherwise"],
     correctIndex: 2,
-    explanation: "\"Therefore\" introduces the logical consequence of increased demand.",
+    explanation:
+        "\"Therefore\" introduces the logical consequence of increased demand.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-347",
     question: "Which connector introduces a cause?",
     options: ["Because", "Therefore", "Consequently", "Hence"],
     correctIndex: 0,
-    explanation: "\"Because\" introduces the reason for an action or situation.",
+    explanation:
+        "\"Because\" introduces the reason for an action or situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-348",
     question: "Which connector introduces an effect?",
     options: ["Although", "Unless", "Because", "Consequently"],
     correctIndex: 3,
-    explanation: "\"Consequently\" introduces the result of a preceding situation.",
+    explanation:
+        "\"Consequently\" introduces the result of a preceding situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-349",
     question: "Which connector is followed by a noun phrase?",
     options: ["Although", "Because of", "Unless", "When"],
     correctIndex: 1,
-    explanation: "\"Because of\" is followed by a noun, pronoun or noun phrase.",
+    explanation:
+        "\"Because of\" is followed by a noun, pronoun or noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-350",
     question: "Which word has a meaning similar to \"therefore\"?",
     options: ["However", "Although", "Hence", "Unless"],
     correctIndex: 2,
-    explanation: "Both \"therefore\" and \"hence\" introduce logical consequences.",
+    explanation:
+        "Both \"therefore\" and \"hence\" introduce logical consequences.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-351",
@@ -2470,34 +2884,55 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-353",
     question: "Choose the correct sentence.",
-    options: ["He was absent because of he was ill.", "He was absent because he was ill.", "He was absent because his illness.", "He was absent because of was ill."],
+    options: [
+      "He was absent because of he was ill.",
+      "He was absent because he was ill.",
+      "He was absent because his illness.",
+      "He was absent because of was ill.",
+    ],
     correctIndex: 1,
     explanation: "\"Because\" is followed by a complete clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-354",
     question: "Choose the correct sentence.",
-    options: ["The match was cancelled because heavy rain.", "The match was cancelled although of heavy rain.", "The match was cancelled because of heavy rain.", "The match was cancelled unless heavy rain."],
+    options: [
+      "The match was cancelled because heavy rain.",
+      "The match was cancelled although of heavy rain.",
+      "The match was cancelled because of heavy rain.",
+      "The match was cancelled unless heavy rain.",
+    ],
     correctIndex: 2,
     explanation: "\"Because of\" is correctly followed by the noun phrase \"heavy rain\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-355",
     question: "Choose the correct sentence.",
-    options: ["It was cold, so we wore sweaters.", "Because it was cold, so we wore sweaters.", "It was cold, nor we wore sweaters.", "It was cold, unless we wore sweaters."],
+    options: [
+      "It was cold, so we wore sweaters.",
+      "Because it was cold, so we wore sweaters.",
+      "It was cold, nor we wore sweaters.",
+      "It was cold, unless we wore sweaters.",
+    ],
     correctIndex: 0,
     explanation: "\"So\" correctly connects the cause with its effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-356",
     question: "Choose the correct sentence.",
-    options: ["Because he was tired, so he slept.", "Because he was tired, but he slept.", "Because he was tired, nor he slept.", "Because he was tired, he slept."],
+    options: [
+      "Because he was tired, so he slept.",
+      "Because he was tired, but he slept.",
+      "Because he was tired, nor he slept.",
+      "Because he was tired, he slept.",
+    ],
     correctIndex: 3,
     explanation: "In standard English, \"because\" does not require \"so\" in the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-357",
-    question: "Identify the cause connector: \"He failed because he did not study.\"",
+    question:
+        "Identify the cause connector: \"He failed because he did not study.\"",
     options: ["Failed", "Because", "Study", "Did"],
     correctIndex: 1,
     explanation: "\"Because\" introduces the cause of his failure.",
@@ -2512,42 +2947,72 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-359",
     question: "Identify the cause in the sentence: \"She was late because she missed the bus.\"",
-    options: ["She missed the bus.", "She was late.", "She arrived early.", "She went to school."],
+    options: [
+      "She missed the bus.",
+      "She was late.",
+      "She arrived early.",
+      "She went to school.",
+    ],
     correctIndex: 0,
     explanation: "Missing the bus was the reason for being late.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-360",
     question: "Identify the effect: \"He studied hard, so he passed the examination.\"",
-    options: ["He studied hard.", "He attended school.", "He prepared notes.", "He passed the examination."],
+    options: [
+      "He studied hard.",
+      "He attended school.",
+      "He prepared notes.",
+      "He passed the examination.",
+    ],
     correctIndex: 3,
     explanation: "Passing the examination was the result of studying hard.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-361",
     question: "Join the sentences: \"She was ill. She stayed at home.\"",
-    options: ["She stayed at home although she was ill.", "She stayed at home because she was ill.", "She stayed at home unless she was ill.", "She stayed at home whereas she was ill."],
+    options: [
+      "She stayed at home although she was ill.",
+      "She stayed at home because she was ill.",
+      "She stayed at home unless she was ill.",
+      "She stayed at home whereas she was ill.",
+    ],
     correctIndex: 1,
     explanation: "\"Because\" connects the action with its reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-362",
     question: "Join the sentences: \"The weather was bad. The flight was cancelled.\"",
-    options: ["The weather was bad, yet the flight was cancelled.", "The weather was bad, nor the flight was cancelled.", "The weather was bad, so the flight was cancelled.", "The weather was bad, unless the flight was cancelled."],
+    options: [
+      "The weather was bad, yet the flight was cancelled.",
+      "The weather was bad, nor the flight was cancelled.",
+      "The weather was bad, so the flight was cancelled.",
+      "The weather was bad, unless the flight was cancelled.",
+    ],
     correctIndex: 2,
     explanation: "\"So\" connects bad weather with its consequence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-363",
     question: "Join the sentences: \"He had no money. He could not buy food.\"",
-    options: ["Since he had no money, he could not buy food.", "Although he had no money, he could not buy food.", "Unless he had no money, he could not buy food.", "Whereas he had no money, he could not buy food."],
+    options: [
+      "Since he had no money, he could not buy food.",
+      "Although he had no money, he could not buy food.",
+      "Unless he had no money, he could not buy food.",
+      "Whereas he had no money, he could not buy food.",
+    ],
     correctIndex: 0,
     explanation: "\"Since\" introduces the reason for not buying food.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-364",
     question: "Join the sentences: \"The roads were flooded. Traffic was disrupted.\"",
-    options: ["The roads were flooded; however, traffic was disrupted.", "The roads were flooded; nevertheless, traffic was disrupted.", "The roads were flooded; otherwise, traffic was disrupted.", "The roads were flooded; consequently, traffic was disrupted."],
+    options: [
+      "The roads were flooded; however, traffic was disrupted.",
+      "The roads were flooded; nevertheless, traffic was disrupted.",
+      "The roads were flooded; otherwise, traffic was disrupted.",
+      "The roads were flooded; consequently, traffic was disrupted.",
+    ],
     correctIndex: 3,
     explanation: "\"Consequently\" introduces the effect of flooded roads.",
   ),
@@ -2602,7 +3067,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-372",
-    question: "The village received sufficient rainfall; _____, the crops grew well.",
+    question:
+        "The village received sufficient rainfall; _____, the crops grew well.",
     options: ["however", "nevertheless", "otherwise", "consequently"],
     correctIndex: 3,
     explanation: "\"Consequently\" introduces the positive effect of sufficient rainfall.",
@@ -2610,28 +3076,49 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-373",
     question: "Which sentence expresses a cause-and-effect relationship?",
-    options: ["He is poor but honest.", "He was tired, so he rested.", "She likes tea or coffee.", "Ram and Shyam are friends."],
+    options: [
+      "He is poor but honest.",
+      "He was tired, so he rested.",
+      "She likes tea or coffee.",
+      "Ram and Shyam are friends.",
+    ],
     correctIndex: 1,
     explanation: "Being tired is the cause, and resting is the effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-374",
     question: "Which sentence uses \"because of\" correctly?",
-    options: ["She stayed home because of she was sick.", "She stayed home because of was sick.", "She stayed home because of her illness.", "She stayed home because of she sick."],
+    options: [
+      "She stayed home because of she was sick.",
+      "She stayed home because of was sick.",
+      "She stayed home because of her illness.",
+      "She stayed home because of she sick.",
+    ],
     correctIndex: 2,
     explanation: "\"Because of\" must be followed by a noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-375",
     question: "Which sentence uses \"therefore\" correctly?",
-    options: ["He was unwell; therefore, he took some rest.", "Therefore he was unwell because he rested.", "He therefore of illness rested.", "He was therefore because unwell."],
+    options: [
+      "He was unwell; therefore, he took some rest.",
+      "Therefore he was unwell because he rested.",
+      "He therefore of illness rested.",
+      "He was therefore because unwell.",
+    ],
     correctIndex: 0,
-    explanation: "\"Therefore\" introduces the logical consequence of being unwell.",
+    explanation:
+        "\"Therefore\" introduces the logical consequence of being unwell.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-376",
     question: "What is the main function of cause-and-effect connectors?",
-    options: ["To express comparison only", "To introduce alternative choices", "To express opposition only", "To connect reasons with their consequences"],
+    options: [
+      "To express comparison only",
+      "To introduce alternative choices",
+      "To express opposition only",
+      "To connect reasons with their consequences",
+    ],
     correctIndex: 3,
     explanation: "Cause-and-effect connectors explain why something happens and what happens as a result.",
   ),
@@ -2654,14 +3141,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "He studied hard; _____, he could not pass the examination.",
     options: ["however", "therefore", "consequently", "hence"],
     correctIndex: 0,
-    explanation: "\"However\" introduces a result that contrasts with expectations.",
+    explanation:
+        "\"However\" introduces a result that contrasts with expectations.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-380",
     question: "She attended school _____ her illness.",
     options: ["because", "therefore", "consequently", "despite"],
     correctIndex: 3,
-    explanation: "\"Despite\" expresses contrast and is followed by a noun phrase.",
+    explanation:
+        "\"Despite\" expresses contrast and is followed by a noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-381",
@@ -2731,7 +3220,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ the food was expensive, it was not tasty.",
     options: ["Because", "Although", "Unless", "Since"],
     correctIndex: 1,
-    explanation: "\"Although\" introduces a contrast between price and quality.",
+    explanation:
+        "\"Although\" introduces a contrast between price and quality.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-391",
@@ -2770,7 +3260,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-396",
-    question: "Riya enjoys outdoor games, _____ her sister prefers indoor games.",
+    question:
+        "Riya enjoys outdoor games, _____ her sister prefers indoor games.",
     options: ["while", "because", "therefore", "consequently"],
     correctIndex: 0,
     explanation: "\"While\" can contrast two different preferences.",
@@ -2780,7 +3271,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The road was rough; _____, we reached our destination safely.",
     options: ["therefore", "consequently", "hence", "nonetheless"],
     correctIndex: 3,
-    explanation: "\"Nonetheless\" means despite the situation already mentioned.",
+    explanation:
+        "\"Nonetheless\" means despite the situation already mentioned.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-398",
@@ -2833,10 +3325,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-405",
-    question: "The village has limited resources; _____, its people are optimistic.",
+    question:
+        "The village has limited resources; _____, its people are optimistic.",
     options: ["therefore", "consequently", "hence", "nevertheless"],
     correctIndex: 3,
-    explanation: "\"Nevertheless\" contrasts a difficulty with a positive situation.",
+    explanation:
+        "\"Nevertheless\" contrasts a difficulty with a positive situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-406",
@@ -2850,7 +3344,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector expresses contrast?",
     options: ["Therefore", "Consequently", "Nevertheless", "Because"],
     correctIndex: 2,
-    explanation: "\"Nevertheless\" introduces an unexpected or contrasting idea.",
+    explanation:
+        "\"Nevertheless\" introduces an unexpected or contrasting idea.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-408",
@@ -2864,7 +3359,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector can replace \"although\"?",
     options: ["Therefore", "Consequently", "Hence", "Though"],
     correctIndex: 3,
-    explanation: "\"Though\" and \"although\" both introduce concessive clauses.",
+    explanation:
+        "\"Though\" and \"although\" both introduce concessive clauses.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-410",
@@ -2897,65 +3393,105 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-414",
     question: "Which pair contains only contrast connectors?",
-    options: ["Because, since", "However, nevertheless", "Therefore, hence", "If, unless"],
+    options: [
+      "Because, since",
+      "However, nevertheless",
+      "Therefore, hence",
+      "If, unless",
+    ],
     correctIndex: 1,
     explanation: "Both connectors introduce contrasting ideas.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-415",
     question: "Choose the correct sentence.",
-    options: ["Despite he was tired, he worked.", "Despite of his tiredness, he worked.", "Despite his tiredness, he worked.", "Despite was tired, he worked."],
+    options: [
+      "Despite he was tired, he worked.",
+      "Despite of his tiredness, he worked.",
+      "Despite his tiredness, he worked.",
+      "Despite was tired, he worked.",
+    ],
     correctIndex: 2,
-    explanation: "\"Despite\" is correctly followed by a noun phrase without \"of\".",
+    explanation:
+        "\"Despite\" is correctly followed by a noun phrase without \"of\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-416",
     question: "Choose the correct sentence.",
-    options: ["Although she was nervous, she spoke confidently.", "Although she was nervous, but she spoke confidently.", "Although of her nervousness, she spoke confidently.", "Although nervousness of she, she spoke confidently."],
+    options: [
+      "Although she was nervous, she spoke confidently.",
+      "Although she was nervous, but she spoke confidently.",
+      "Although of her nervousness, she spoke confidently.",
+      "Although nervousness of she, she spoke confidently.",
+    ],
     correctIndex: 0,
     explanation: "\"Although\" does not require \"but\" in the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-417",
     question: "Choose the correct sentence.",
-    options: ["In spite his illness, he attended school.", "In spite of he was ill, he attended school.", "In spite of was ill, he attended school.", "In spite of his illness, he attended school."],
+    options: [
+      "In spite his illness, he attended school.",
+      "In spite of he was ill, he attended school.",
+      "In spite of was ill, he attended school.",
+      "In spite of his illness, he attended school.",
+    ],
     correctIndex: 3,
     explanation: "\"In spite of\" is correctly followed by a noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-418",
     question: "Join the sentences using a contrast connector: \"The bag is cheap. It is durable.\"",
-    options: ["The bag is cheap because it is durable.", "The bag is cheap but durable.", "The bag is cheap, so it is durable.", "The bag is cheap, for it is durable."],
+    options: [
+      "The bag is cheap because it is durable.",
+      "The bag is cheap but durable.",
+      "The bag is cheap, so it is durable.",
+      "The bag is cheap, for it is durable.",
+    ],
     correctIndex: 1,
     explanation: "\"But\" contrasts low price with durability.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-419",
-    question: "Join the sentences: \"She had a headache. She finished the test.\"",
-    options: ["She finished the test because she had a headache.", "She finished the test unless she had a headache.", "Although she had a headache, she finished the test.", "Since she had a headache, she finished the test."],
+    question:
+        "Join the sentences: \"She had a headache. She finished the test.\"",
+    options: [
+      "She finished the test because she had a headache.",
+      "She finished the test unless she had a headache.",
+      "Although she had a headache, she finished the test.",
+      "Since she had a headache, she finished the test.",
+    ],
     correctIndex: 2,
     explanation: "\"Although\" shows that the headache did not prevent her from finishing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-420",
     question: "Join the sentences: \"Amit prefers tea. Sumit prefers coffee.\"",
-    options: ["Amit prefers tea, whereas Sumit prefers coffee.", "Amit prefers tea because Sumit prefers coffee.", "Amit prefers tea unless Sumit prefers coffee.", "Amit prefers tea, therefore Sumit prefers coffee."],
+    options: [
+      "Amit prefers tea, whereas Sumit prefers coffee.",
+      "Amit prefers tea because Sumit prefers coffee.",
+      "Amit prefers tea unless Sumit prefers coffee.",
+      "Amit prefers tea, therefore Sumit prefers coffee.",
+    ],
     correctIndex: 0,
     explanation: "\"Whereas\" contrasts two different preferences.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-421",
-    question: "The weather forecast predicted sunshine; _____, it rained all day.",
+    question:
+        "The weather forecast predicted sunshine; _____, it rained all day.",
     options: ["therefore", "consequently", "hence", "however"],
     correctIndex: 3,
-    explanation: "\"However\" introduces a fact that contrasts with the prediction.",
+    explanation:
+        "\"However\" introduces a fact that contrasts with the prediction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-422",
     question: "_____ having limited money, the family helped others.",
     options: ["Although", "Despite", "Unless", "Whereas"],
     correctIndex: 1,
-    explanation: "\"Despite\" introduces a contrasting circumstance using an -ing form.",
+    explanation:
+        "\"Despite\" introduces a contrasting circumstance using an -ing form.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-423",
@@ -2976,12 +3512,18 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The task appeared impossible; _____, the students completed it.",
     options: ["therefore", "consequently", "hence", "nonetheless"],
     correctIndex: 3,
-    explanation: "\"Nonetheless\" introduces an achievement despite a difficulty.",
+    explanation:
+        "\"Nonetheless\" introduces an achievement despite a difficulty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-426",
     question: "What is the main function of contrast connectors?",
-    options: ["To introduce a cause", "To connect opposing or contrasting ideas", "To express time only", "To indicate possession"],
+    options: [
+      "To introduce a cause",
+      "To connect opposing or contrasting ideas",
+      "To express time only",
+      "To indicate possession",
+    ],
     correctIndex: 1,
     explanation: "Contrast connectors show differences, opposition or unexpected results.",
   ),
@@ -2997,7 +3539,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "You cannot enter the library _____ you have an identity card.",
     options: ["unless", "although", "whereas", "because"],
     correctIndex: 0,
-    explanation: "\"Unless\" means \"if not\" and introduces a necessary condition.",
+    explanation:
+        "\"Unless\" means \"if not\" and introduces a necessary condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-429",
@@ -3011,7 +3554,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Take a bottle of water _____ you become thirsty.",
     options: ["whereas", "in case", "although", "therefore"],
     correctIndex: 1,
-    explanation: "\"In case\" introduces a possible situation requiring preparation.",
+    explanation:
+        "\"In case\" introduces a possible situation requiring preparation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-431",
@@ -3025,7 +3569,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "You can stay here _____ you follow the rules.",
     options: ["as long as", "although", "whereas", "despite"],
     correctIndex: 0,
-    explanation: "\"As long as\" introduces a condition that must be fulfilled.",
+    explanation:
+        "\"As long as\" introduces a condition that must be fulfilled.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-433",
@@ -3046,7 +3591,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "I will attend the programme _____ it rains.",
     options: ["because of", "whereas", "even if", "therefore"],
     correctIndex: 2,
-    explanation: "\"Even if\" introduces a condition that will not change the decision.",
+    explanation:
+        "\"Even if\" introduces a condition that will not change the decision.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-436",
@@ -3067,7 +3613,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ you do not water the plants, they may die.",
     options: ["Although", "If", "Whereas", "Despite"],
     correctIndex: 1,
-    explanation: "\"If\" introduces the condition responsible for a possible result.",
+    explanation:
+        "\"If\" introduces the condition responsible for a possible result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-439",
@@ -3081,7 +3628,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "You can borrow these books _____ you return them on time.",
     options: ["as long as", "although", "despite", "whereas"],
     correctIndex: 0,
-    explanation: "Returning the books on time is a condition for borrowing them.",
+    explanation:
+        "Returning the books on time is a condition for borrowing them.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-441",
@@ -3120,7 +3668,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-446",
-    question: "The teacher will allow you to leave early _____ you finish your work.",
+    question:
+        "The teacher will allow you to leave early _____ you finish your work.",
     options: ["despite", "provided that", "whereas", "because of"],
     correctIndex: 1,
     explanation: "\"Provided that\" introduces a condition for permission.",
@@ -3130,7 +3679,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector introduces a condition?",
     options: ["Therefore", "However", "If", "Consequently"],
     correctIndex: 2,
-    explanation: "\"If\" introduces a condition on which another situation depends.",
+    explanation:
+        "\"If\" introduces a condition on which another situation depends.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-448",
@@ -3144,14 +3694,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector expresses preparation for a possible event?",
     options: ["Therefore", "However", "Nevertheless", "In case"],
     correctIndex: 3,
-    explanation: "\"In case\" introduces a situation for which preparation is made.",
+    explanation:
+        "\"In case\" introduces a situation for which preparation is made.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-450",
     question: "Which expression introduces a specific requirement?",
     options: ["As a result", "Provided that", "In spite of", "Even though"],
     correctIndex: 1,
-    explanation: "\"Provided that\" means on the condition that something happens.",
+    explanation:
+        "\"Provided that\" means on the condition that something happens.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-451",
@@ -3163,9 +3715,15 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-452",
     question: "Identify the conditional clause: \"Unless you hurry, you will miss the train.\"",
-    options: ["Unless you hurry", "You will miss the train", "The train", "Will miss"],
+    options: [
+      "Unless you hurry",
+      "You will miss the train",
+      "The train",
+      "Will miss",
+    ],
     correctIndex: 0,
-    explanation: "The clause beginning with \"unless\" expresses a negative condition.",
+    explanation:
+        "The clause beginning with \"unless\" expresses a negative condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-453",
@@ -3177,58 +3735,100 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-454",
     question: "Which pair contains only conditional connectors?",
-    options: ["Although, whereas", "If, unless", "Therefore, hence", "Before, after"],
+    options: [
+      "Although, whereas",
+      "If, unless",
+      "Therefore, hence",
+      "Before, after",
+    ],
     correctIndex: 1,
     explanation: "Both \"if\" and \"unless\" introduce conditions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-455",
     question: "Choose the correct first conditional sentence.",
-    options: ["If you will study, you will pass.", "If you studied, you will passes.", "If you study, you will pass.", "If you studies, you will pass."],
+    options: [
+      "If you will study, you will pass.",
+      "If you studied, you will passes.",
+      "If you study, you will pass.",
+      "If you studies, you will pass.",
+    ],
     correctIndex: 2,
     explanation: "The first conditional commonly uses the simple present in the if-clause and \"will\" in the main clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-456",
     question: "Choose the sentence equivalent to \"If you do not hurry, you will be late.\"",
-    options: ["Unless you hurry, you will be late.", "Unless you do not hurry, you will be late.", "Although you hurry, you will be late.", "Because you hurry, you will be late."],
+    options: [
+      "Unless you hurry, you will be late.",
+      "Unless you do not hurry, you will be late.",
+      "Although you hurry, you will be late.",
+      "Because you hurry, you will be late.",
+    ],
     correctIndex: 0,
     explanation: "\"Unless you hurry\" means \"if you do not hurry\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-457",
     question: "Choose the correct sentence.",
-    options: ["You may go provided that of you return early.", "You may go provided you will returning early.", "You may go provided that you returns early.", "You may go provided that you return early."],
+    options: [
+      "You may go provided that of you return early.",
+      "You may go provided you will returning early.",
+      "You may go provided that you returns early.",
+      "You may go provided that you return early.",
+    ],
     correctIndex: 3,
     explanation: "\"Provided that\" introduces a complete conditional clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-458",
     question: "Choose the correct sentence.",
-    options: ["Take an umbrella in case of it rains.", "Take an umbrella in case it rains.", "Take an umbrella in case it raining.", "Take an umbrella in case of it raining will."],
+    options: [
+      "Take an umbrella in case of it rains.",
+      "Take an umbrella in case it rains.",
+      "Take an umbrella in case it raining.",
+      "Take an umbrella in case of it raining will.",
+    ],
     correctIndex: 1,
     explanation: "\"In case\" can be followed by a clause containing a subject and verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-459",
     question: "Rewrite using \"unless\": \"If you do not exercise, you may become unfit.\"",
-    options: ["Unless you do not exercise, you may become unfit.", "Unless you exercise, you will remain fit.", "Unless you exercise, you may become unfit.", "Unless you become unfit, you may exercise."],
+    options: [
+      "Unless you do not exercise, you may become unfit.",
+      "Unless you exercise, you will remain fit.",
+      "Unless you exercise, you may become unfit.",
+      "Unless you become unfit, you may exercise.",
+    ],
     correctIndex: 2,
     explanation: "\"Unless you exercise\" means \"if you do not exercise\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-460",
     question: "Join the sentences: \"Work hard. You will achieve your goal.\"",
-    options: ["If you work hard, you will achieve your goal.", "Unless you work hard, you will achieve your goal.", "Although you work hard, you will achieve your goal.", "Whereas you work hard, you will achieve your goal."],
+    options: [
+      "If you work hard, you will achieve your goal.",
+      "Unless you work hard, you will achieve your goal.",
+      "Although you work hard, you will achieve your goal.",
+      "Whereas you work hard, you will achieve your goal.",
+    ],
     correctIndex: 0,
-    explanation: "\"If\" introduces hard work as a condition for achieving the goal.",
+    explanation:
+        "\"If\" introduces hard work as a condition for achieving the goal.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-461",
     question: "Join the sentences: \"Obey the rules. Otherwise, you cannot participate.\"",
-    options: ["Although you obey the rules, you cannot participate.", "Because you obey the rules, you cannot participate.", "Whereas you obey the rules, you cannot participate.", "Unless you obey the rules, you cannot participate."],
+    options: [
+      "Although you obey the rules, you cannot participate.",
+      "Because you obey the rules, you cannot participate.",
+      "Whereas you obey the rules, you cannot participate.",
+      "Unless you obey the rules, you cannot participate.",
+    ],
     correctIndex: 3,
-    explanation: "\"Unless\" introduces a necessary condition for participation.",
+    explanation:
+        "\"Unless\" introduces a necessary condition for participation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-462",
@@ -3242,26 +3842,39 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "You may join the excursion _____ your parents give permission.",
     options: ["although", "whereas", "provided that", "despite"],
     correctIndex: 2,
-    explanation: "Parental permission is a condition for joining the excursion.",
+    explanation:
+        "Parental permission is a condition for joining the excursion.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-464",
     question: "I will continue practising _____ I do not win the competition.",
     options: ["even if", "because of", "therefore", "whereas"],
     correctIndex: 0,
-    explanation: "\"Even if\" indicates that failure will not change the decision.",
+    explanation:
+        "\"Even if\" indicates that failure will not change the decision.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-465",
     question: "Which sentence expresses a conditional relationship?",
-    options: ["He was tired, so he rested.", "She is young but responsible.", "He bought a pen and a book.", "If you save money, you can buy a bicycle."],
+    options: [
+      "He was tired, so he rested.",
+      "She is young but responsible.",
+      "He bought a pen and a book.",
+      "If you save money, you can buy a bicycle.",
+    ],
     correctIndex: 3,
-    explanation: "Saving money is presented as a condition for buying a bicycle.",
+    explanation:
+        "Saving money is presented as a condition for buying a bicycle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-466",
     question: "What is the main function of conditional connectors?",
-    options: ["To express contrast only", "To connect a condition with its possible result", "To indicate possession", "To join similar nouns only"],
+    options: [
+      "To express contrast only",
+      "To connect a condition with its possible result",
+      "To indicate possession",
+      "To join similar nouns only",
+    ],
     correctIndex: 1,
     explanation: "Conditional connectors show that an action or situation depends on a condition.",
   ),
@@ -3284,7 +3897,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "We visited the museum _____ we had finished our lunch.",
     options: ["although", "unless", "whereas", "after"],
     correctIndex: 3,
-    explanation: "\"After\" indicates that one action happened later than another.",
+    explanation:
+        "\"After\" indicates that one action happened later than another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-470",
@@ -3302,10 +3916,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-472",
-    question: "He has been working in this office _____ he completed his graduation.",
+    question:
+        "He has been working in this office _____ he completed his graduation.",
     options: ["since", "unless", "whereas", "although"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing action.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-473",
@@ -3316,14 +3932,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-474",
-    question: "_____ I visit my grandparents, they tell me interesting stories.",
+    question:
+        "_____ I visit my grandparents, they tell me interesting stories.",
     options: ["Unless", "Whenever", "Whereas", "Despite"],
     correctIndex: 1,
     explanation: "\"Whenever\" means every time that something happens.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-475",
-    question: "_____ the teacher arrived, the students had completed their work.",
+    question:
+        "_____ the teacher arrived, the students had completed their work.",
     options: ["Although", "Unless", "By the time", "Whereas"],
     correctIndex: 2,
     explanation: "\"By the time\" indicates that one action was completed before another event.",
@@ -3361,14 +3979,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "She has known me _____ we were in primary school.",
     options: ["since", "unless", "although", "whereas"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing relationship.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing relationship.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-481",
     question: "The audience became silent _____ the speaker entered the hall.",
     options: ["unless", "although", "whereas", "as soon as"],
     correctIndex: 3,
-    explanation: "\"As soon as\" indicates that the audience became silent immediately.",
+    explanation:
+        "\"As soon as\" indicates that the audience became silent immediately.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-482",
@@ -3379,10 +3999,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-483",
-    question: "Which connector indicates the starting point of a continuing action?",
+    question:
+        "Which connector indicates the starting point of a continuing action?",
     options: ["Although", "Whereas", "Since", "Unless"],
     correctIndex: 2,
-    explanation: "\"Since\" identifies when a continuing action or situation began.",
+    explanation:
+        "\"Since\" identifies when a continuing action or situation began.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-484",
@@ -3403,14 +4025,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which of the following is a time connector?",
     options: ["Therefore", "Before", "Nevertheless", "Consequently"],
     correctIndex: 1,
-    explanation: "\"Before\" establishes the chronological order of two actions.",
+    explanation:
+        "\"Before\" establishes the chronological order of two actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-487",
     question: "The farmers returned home _____ the sun had set.",
     options: ["although", "after", "unless", "whereas"],
     correctIndex: 1,
-    explanation: "\"After\" indicates that one action occurred later than another.",
+    explanation:
+        "\"After\" indicates that one action occurred later than another.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-488",
@@ -3431,14 +4055,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The shop will remain open _____ the last customer leaves.",
     options: ["although", "whereas", "because of", "until"],
     correctIndex: 3,
-    explanation: "\"Until\" indicates the time at which an action or situation ends.",
+    explanation:
+        "\"Until\" indicates the time at which an action or situation ends.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-491",
     question: "I have not seen him _____ he left our village.",
     options: ["since", "unless", "although", "whereas"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing situation.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-492",
@@ -3480,14 +4106,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector indicates the ending point of an action?",
     options: ["Because", "Until", "Although", "Whereas"],
     correctIndex: 1,
-    explanation: "\"Until\" indicates how long an action or situation continues.",
+    explanation:
+        "\"Until\" indicates how long an action or situation continues.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-498",
     question: "Which connector indicates that an action happens earlier than another?",
     options: ["However", "Consequently", "Therefore", "Before"],
     correctIndex: 3,
-    explanation: "\"Before\" establishes the earlier position of an action in time.",
+    explanation:
+        "\"Before\" establishes the earlier position of an action in time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-499",
@@ -3498,330 +4126,586 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-500",
-    question: "Identify the time clause: \"I will call you when the meeting ends.\"",
-    options: ["I will call you", "The meeting", "When the meeting ends", "Will call"],
+    question:
+        "Identify the time clause: \"I will call you when the meeting ends.\"",
+    options: [
+      "I will call you",
+      "The meeting",
+      "When the meeting ends",
+      "Will call",
+    ],
     correctIndex: 2,
     explanation: "The clause beginning with \"when\" indicates the time of the future action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-501",
     question: "Choose the correct sentence.",
-    options: ["I will wait until of you return.", "I will wait until you return.", "I will wait until you returning.", "I will wait until you returns."],
+    options: [
+      "I will wait until of you return.",
+      "I will wait until you return.",
+      "I will wait until you returning.",
+      "I will wait until you returns.",
+    ],
     correctIndex: 1,
     explanation: "\"Until\" introduces a complete time clause.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-502",
     question: "Choose the correct sentence.",
-    options: ["She has lived here since of she was born.", "She has lived here since she born.", "She has lived here since she is born.", "She has lived here since she was born."],
+    options: [
+      "She has lived here since of she was born.",
+      "She has lived here since she born.",
+      "She has lived here since she is born.",
+      "She has lived here since she was born.",
+    ],
     correctIndex: 3,
     explanation: "\"Since\" introduces the past starting point of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-503",
     question: "Join the sentences: \"The rain stopped. Then we went outside.\"",
-    options: ["We went outside after the rain stopped.", "We went outside unless the rain stopped.", "We went outside whereas the rain stopped.", "We went outside despite the rain stopped."],
+    options: [
+      "We went outside after the rain stopped.",
+      "We went outside unless the rain stopped.",
+      "We went outside whereas the rain stopped.",
+      "We went outside despite the rain stopped.",
+    ],
     correctIndex: 0,
     explanation: "\"After\" indicates the correct sequence of events.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-504",
     question: "Join the sentences: \"I was writing a letter. My sister was reading a book.\"",
-    options: ["I was writing a letter unless my sister was reading a book.", "I was writing a letter therefore my sister was reading a book.", "I was writing a letter while my sister was reading a book.", "I was writing a letter despite my sister was reading a book."],
+    options: [
+      "I was writing a letter unless my sister was reading a book.",
+      "I was writing a letter therefore my sister was reading a book.",
+      "I was writing a letter while my sister was reading a book.",
+      "I was writing a letter despite my sister was reading a book.",
+    ],
     correctIndex: 2,
     explanation: "\"While\" connects two simultaneous actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-505",
     question: "Which pair contains only time connectors?",
-    options: ["Because, since", "Before, after", "Although, whereas", "If, unless"],
+    options: [
+      "Because, since",
+      "Before, after",
+      "Although, whereas",
+      "If, unless",
+    ],
     correctIndex: 1,
     explanation: "Both \"before\" and \"after\" indicate the chronological order of actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-506",
     question: "What is the main function of time connectors?",
-    options: ["To express possession", "To introduce reasons only", "To express opposition only", "To establish the timing or sequence of events"],
+    options: [
+      "To express possession",
+      "To introduce reasons only",
+      "To express opposition only",
+      "To establish the timing or sequence of events",
+    ],
     correctIndex: 3,
     explanation: "Time connectors explain when events happen and how they relate in time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-507",
-    question: "Join the sentences: \"Ravi plays cricket. Ravi plays football.\"",
-    options: ["Ravi plays cricket and football.", "Ravi plays cricket nor football.", "Ravi plays cricket because football.", "Ravi plays cricket therefore football."],
+    question:
+        "Join the sentences: \"Ravi plays cricket. Ravi plays football.\"",
+    options: [
+      "Ravi plays cricket and football.",
+      "Ravi plays cricket nor football.",
+      "Ravi plays cricket because football.",
+      "Ravi plays cricket therefore football.",
+    ],
     correctIndex: 0,
     explanation: "\"And\" joins two related activities.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-508",
     question: "Join the sentences: \"The man was old. He was energetic.\"",
-    options: ["The man was old, so he was energetic.", "The man was old, for he was energetic.", "The man was old but energetic.", "The man was old nor energetic."],
+    options: [
+      "The man was old, so he was energetic.",
+      "The man was old, for he was energetic.",
+      "The man was old but energetic.",
+      "The man was old nor energetic.",
+    ],
     correctIndex: 2,
     explanation: "\"But\" introduces a contrast between age and energy.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-509",
     question: "Join the sentences: \"She was thirsty. She drank some juice.\"",
-    options: ["She was thirsty, yet she drank some juice.", "She was thirsty, so she drank some juice.", "She was thirsty, nor she drank some juice.", "She was thirsty, but she drank some juice."],
+    options: [
+      "She was thirsty, yet she drank some juice.",
+      "She was thirsty, so she drank some juice.",
+      "She was thirsty, nor she drank some juice.",
+      "She was thirsty, but she drank some juice.",
+    ],
     correctIndex: 1,
     explanation: "\"So\" connects thirst with its result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-510",
     question: "Join the sentences: \"You may take the red pen. You may take the blue pen.\"",
-    options: ["You may take the red pen nor the blue pen.", "You may take the red pen because the blue pen.", "You may take the red pen so the blue pen.", "You may take the red pen or the blue pen."],
+    options: [
+      "You may take the red pen nor the blue pen.",
+      "You may take the red pen because the blue pen.",
+      "You may take the red pen so the blue pen.",
+      "You may take the red pen or the blue pen.",
+    ],
     correctIndex: 3,
     explanation: "\"Or\" presents two alternative choices.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-511",
     question: "Join the sentences: \"He missed the train. He arrived late at the station.\"",
-    options: ["He missed the train because he arrived late at the station.", "He missed the train although he arrived late at the station.", "He missed the train unless he arrived late at the station.", "He missed the train whereas he arrived late at the station."],
+    options: [
+      "He missed the train because he arrived late at the station.",
+      "He missed the train although he arrived late at the station.",
+      "He missed the train unless he arrived late at the station.",
+      "He missed the train whereas he arrived late at the station.",
+    ],
     correctIndex: 0,
     explanation: "\"Because\" introduces the reason for missing the train.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-512",
     question: "Join the sentences: \"She was frightened. She entered the dark room.\"",
-    options: ["She entered the dark room because she was frightened.", "She entered the dark room unless she was frightened.", "Although she was frightened, she entered the dark room.", "Since she was frightened, she entered the dark room."],
+    options: [
+      "She entered the dark room because she was frightened.",
+      "She entered the dark room unless she was frightened.",
+      "Although she was frightened, she entered the dark room.",
+      "Since she was frightened, she entered the dark room.",
+    ],
     correctIndex: 2,
-    explanation: "\"Although\" introduces a difficulty that did not prevent the action.",
+    explanation:
+        "\"Although\" introduces a difficulty that did not prevent the action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-513",
     question: "Join the sentences: \"Complete your assignment. Then you may watch television.\"",
-    options: ["You may watch television although you complete your assignment.", "You may watch television after you complete your assignment.", "You may watch television whereas you complete your assignment.", "You may watch television despite you complete your assignment."],
+    options: [
+      "You may watch television although you complete your assignment.",
+      "You may watch television after you complete your assignment.",
+      "You may watch television whereas you complete your assignment.",
+      "You may watch television despite you complete your assignment.",
+    ],
     correctIndex: 1,
     explanation: "\"After\" indicates the correct order of actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-514",
-    question: "Join the sentences: \"Save money. You will be able to buy a laptop.\"",
-    options: ["Although you save money, you will be able to buy a laptop.", "Unless you save money, you will be able to buy a laptop.", "Whereas you save money, you will be able to buy a laptop.", "If you save money, you will be able to buy a laptop."],
+    question:
+        "Join the sentences: \"Save money. You will be able to buy a laptop.\"",
+    options: [
+      "Although you save money, you will be able to buy a laptop.",
+      "Unless you save money, you will be able to buy a laptop.",
+      "Whereas you save money, you will be able to buy a laptop.",
+      "If you save money, you will be able to buy a laptop.",
+    ],
     correctIndex: 3,
     explanation: "\"If\" introduces a condition for buying a laptop.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-515",
-    question: "Join the sentences: \"He does not eat meat. He does not eat fish.\"",
-    options: ["He eats neither meat nor fish.", "He eats either meat and fish.", "He eats both meat nor fish.", "He eats neither meat or fish."],
+    question:
+        "Join the sentences: \"He does not eat meat. He does not eat fish.\"",
+    options: [
+      "He eats neither meat nor fish.",
+      "He eats either meat and fish.",
+      "He eats both meat nor fish.",
+      "He eats neither meat or fish.",
+    ],
     correctIndex: 0,
     explanation: "\"Neither ... nor\" combines two negative alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-516",
     question: "Join the sentences: \"She is a talented singer. She is a skilled painter.\"",
-    options: ["She is either a talented singer and a skilled painter.", "She is neither a talented singer or a skilled painter.", "She is not only a talented singer but also a skilled painter.", "She is both a talented singer nor a skilled painter."],
+    options: [
+      "She is either a talented singer and a skilled painter.",
+      "She is neither a talented singer or a skilled painter.",
+      "She is not only a talented singer but also a skilled painter.",
+      "She is both a talented singer nor a skilled painter.",
+    ],
     correctIndex: 2,
-    explanation: "\"Not only ... but also\" combines two qualities with emphasis.",
+    explanation:
+        "\"Not only ... but also\" combines two qualities with emphasis.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-517",
     question: "Join the sentences: \"The weather was extremely hot. We stayed indoors.\"",
-    options: ["The weather was extremely hot; however, we stayed indoors.", "The weather was extremely hot; therefore, we stayed indoors.", "The weather was extremely hot; nevertheless, we stayed indoors.", "The weather was extremely hot; otherwise, we stayed indoors."],
+    options: [
+      "The weather was extremely hot; however, we stayed indoors.",
+      "The weather was extremely hot; therefore, we stayed indoors.",
+      "The weather was extremely hot; nevertheless, we stayed indoors.",
+      "The weather was extremely hot; otherwise, we stayed indoors.",
+    ],
     correctIndex: 1,
     explanation: "\"Therefore\" introduces the result of the hot weather.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-518",
-    question: "Join the sentences: \"He was inexperienced. He performed well.\"",
-    options: ["He performed well because of his inexperience.", "He performed well unless he was inexperienced.", "He performed well therefore his inexperience.", "Despite his inexperience, he performed well."],
+    question:
+        "Join the sentences: \"He was inexperienced. He performed well.\"",
+    options: [
+      "He performed well because of his inexperience.",
+      "He performed well unless he was inexperienced.",
+      "He performed well therefore his inexperience.",
+      "Despite his inexperience, he performed well.",
+    ],
     correctIndex: 3,
-    explanation: "\"Despite\" introduces a difficulty that did not prevent success.",
+    explanation:
+        "\"Despite\" introduces a difficulty that did not prevent success.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-519",
     question: "Join the sentences: \"The teacher entered. Immediately, the students became silent.\"",
-    options: ["As soon as the teacher entered, the students became silent.", "Unless the teacher entered, the students became silent.", "Although the teacher entered, the students became silent.", "Whereas the teacher entered, the students became silent."],
+    options: [
+      "As soon as the teacher entered, the students became silent.",
+      "Unless the teacher entered, the students became silent.",
+      "Although the teacher entered, the students became silent.",
+      "Whereas the teacher entered, the students became silent.",
+    ],
     correctIndex: 0,
     explanation: "\"As soon as\" indicates an immediate sequence of events.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-520",
     question: "Join the sentences: \"You must carry your ticket. Otherwise, you cannot board the train.\"",
-    options: ["Although you carry your ticket, you cannot board the train.", "Because you carry your ticket, you cannot board the train.", "Unless you carry your ticket, you cannot board the train.", "Whereas you carry your ticket, you cannot board the train."],
+    options: [
+      "Although you carry your ticket, you cannot board the train.",
+      "Because you carry your ticket, you cannot board the train.",
+      "Unless you carry your ticket, you cannot board the train.",
+      "Whereas you carry your ticket, you cannot board the train.",
+    ],
     correctIndex: 2,
-    explanation: "\"Unless\" introduces a necessary condition for boarding the train.",
+    explanation:
+        "\"Unless\" introduces a necessary condition for boarding the train.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-521",
-    question: "Join the sentences: \"Anita likes reading. Sunita likes dancing.\"",
-    options: ["Anita likes reading because Sunita likes dancing.", "Anita likes reading, whereas Sunita likes dancing.", "Anita likes reading unless Sunita likes dancing.", "Anita likes reading therefore Sunita likes dancing."],
+    question:
+        "Join the sentences: \"Anita likes reading. Sunita likes dancing.\"",
+    options: [
+      "Anita likes reading because Sunita likes dancing.",
+      "Anita likes reading, whereas Sunita likes dancing.",
+      "Anita likes reading unless Sunita likes dancing.",
+      "Anita likes reading therefore Sunita likes dancing.",
+    ],
     correctIndex: 1,
     explanation: "\"Whereas\" contrasts two different interests.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-522",
     question: "Join the sentences: \"The road was flooded. The bus service was suspended.\"",
-    options: ["The road was flooded; nevertheless, the bus service was suspended.", "The road was flooded; however, the bus service was suspended.", "The road was flooded; otherwise, the bus service was suspended.", "The road was flooded; consequently, the bus service was suspended."],
+    options: [
+      "The road was flooded; nevertheless, the bus service was suspended.",
+      "The road was flooded; however, the bus service was suspended.",
+      "The road was flooded; otherwise, the bus service was suspended.",
+      "The road was flooded; consequently, the bus service was suspended.",
+    ],
     correctIndex: 3,
     explanation: "\"Consequently\" introduces the effect of the flooded road.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-523",
-    question: "Join the sentences: \"He finished his dinner. Then he went to bed.\"",
-    options: ["He went to bed after he finished his dinner.", "He went to bed unless he finished his dinner.", "He went to bed whereas he finished his dinner.", "He went to bed despite he finished his dinner."],
+    question:
+        "Join the sentences: \"He finished his dinner. Then he went to bed.\"",
+    options: [
+      "He went to bed after he finished his dinner.",
+      "He went to bed unless he finished his dinner.",
+      "He went to bed whereas he finished his dinner.",
+      "He went to bed despite he finished his dinner.",
+    ],
     correctIndex: 0,
     explanation: "\"After\" establishes the sequence of the two actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-524",
-    question: "Join the sentences: \"The boy was very tired. He could not walk.\"",
-    options: ["The boy was such tired that he could not walk.", "The boy was so tired than he could not walk.", "The boy was so tired that he could not walk.", "The boy was as tired than he could not walk."],
+    question:
+        "Join the sentences: \"The boy was very tired. He could not walk.\"",
+    options: [
+      "The boy was such tired that he could not walk.",
+      "The boy was so tired than he could not walk.",
+      "The boy was so tired that he could not walk.",
+      "The boy was as tired than he could not walk.",
+    ],
     correctIndex: 2,
-    explanation: "\"So ... that\" connects the degree of tiredness with its result.",
+    explanation:
+        "\"So ... that\" connects the degree of tiredness with its result.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-525",
     question: "Join the sentences: \"It was a very interesting lecture. Everyone listened attentively.\"",
-    options: ["It was so an interesting lecture that everyone listened attentively.", "It was such an interesting lecture that everyone listened attentively.", "It was such an interesting lecture than everyone listened attentively.", "It was such an interesting lecture when everyone listened attentively."],
+    options: [
+      "It was so an interesting lecture that everyone listened attentively.",
+      "It was such an interesting lecture that everyone listened attentively.",
+      "It was such an interesting lecture than everyone listened attentively.",
+      "It was such an interesting lecture when everyone listened attentively.",
+    ],
     correctIndex: 1,
-    explanation: "\"Such ... that\" expresses the result of a particular quality.",
+    explanation:
+        "\"Such ... that\" expresses the result of a particular quality.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-526",
     question: "Join the sentences: \"The train arrived. Immediately, the passengers stood up.\"",
-    options: ["No sooner had the train arrived when the passengers stood up.", "No sooner had the train arrived that the passengers stood up.", "No sooner had the train arrived but the passengers stood up.", "No sooner had the train arrived than the passengers stood up."],
+    options: [
+      "No sooner had the train arrived when the passengers stood up.",
+      "No sooner had the train arrived that the passengers stood up.",
+      "No sooner had the train arrived but the passengers stood up.",
+      "No sooner had the train arrived than the passengers stood up.",
+    ],
     correctIndex: 3,
     explanation: "\"No sooner ... than\" expresses immediate succession.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-527",
     question: "Join the sentences: \"She opened the window. Immediately, a bird flew inside.\"",
-    options: ["Hardly had she opened the window when a bird flew inside.", "Hardly had she opened the window than a bird flew inside.", "Hardly had she opened the window that a bird flew inside.", "Hardly had she opened the window nor a bird flew inside."],
+    options: [
+      "Hardly had she opened the window when a bird flew inside.",
+      "Hardly had she opened the window than a bird flew inside.",
+      "Hardly had she opened the window that a bird flew inside.",
+      "Hardly had she opened the window nor a bird flew inside.",
+    ],
     correctIndex: 0,
     explanation: "\"Hardly ... when\" connects two events occurring in quick succession.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-528",
     question: "Join the sentences: \"My father attended the function. My mother attended the function.\"",
-    options: ["Either my father and my mother attended the function.", "Neither my father or my mother attended the function.", "Both my father and my mother attended the function.", "Both my father nor my mother attended the function."],
+    options: [
+      "Either my father and my mother attended the function.",
+      "Neither my father or my mother attended the function.",
+      "Both my father and my mother attended the function.",
+      "Both my father nor my mother attended the function.",
+    ],
     correctIndex: 2,
     explanation: "\"Both ... and\" includes two people in the same statement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-529",
     question: "Join the sentences: \"You can stay here. You can return home.\"",
-    options: ["You can neither stay here or return home.", "You can either stay here or return home.", "You can either stay here nor return home.", "You can both stay here or return home."],
+    options: [
+      "You can neither stay here or return home.",
+      "You can either stay here or return home.",
+      "You can either stay here nor return home.",
+      "You can both stay here or return home.",
+    ],
     correctIndex: 1,
     explanation: "\"Either ... or\" presents two alternative actions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-530",
-    question: "Join the sentences: \"He had a fever. He attended the examination.\"",
-    options: ["He attended the examination because of his fever.", "He attended the examination therefore his fever.", "He attended the examination unless his fever.", "He attended the examination in spite of his fever."],
+    question:
+        "Join the sentences: \"He had a fever. He attended the examination.\"",
+    options: [
+      "He attended the examination because of his fever.",
+      "He attended the examination therefore his fever.",
+      "He attended the examination unless his fever.",
+      "He attended the examination in spite of his fever.",
+    ],
     correctIndex: 3,
     explanation: "\"In spite of\" introduces a circumstance that did not prevent an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-531",
     question: "Join the sentences: \"The child was crying. He had lost his favourite toy.\"",
-    options: ["The child was crying because he had lost his favourite toy.", "The child was crying although he had lost his favourite toy.", "The child was crying unless he had lost his favourite toy.", "The child was crying whereas he had lost his favourite toy."],
+    options: [
+      "The child was crying because he had lost his favourite toy.",
+      "The child was crying although he had lost his favourite toy.",
+      "The child was crying unless he had lost his favourite toy.",
+      "The child was crying whereas he had lost his favourite toy.",
+    ],
     correctIndex: 0,
     explanation: "\"Because\" explains the reason for the child's crying.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-532",
     question: "Join the sentences: \"She worked hard. She could support her family.\"",
-    options: ["She worked hard unless she could support her family.", "She worked hard whereas she could support her family.", "She worked hard so that she could support her family.", "She worked hard although of supporting her family."],
+    options: [
+      "She worked hard unless she could support her family.",
+      "She worked hard whereas she could support her family.",
+      "She worked hard so that she could support her family.",
+      "She worked hard although of supporting her family.",
+    ],
     correctIndex: 2,
     explanation: "\"So that\" expresses the purpose of working hard.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-533",
     question: "Join the sentences: \"He spoke softly. He did not want to disturb the baby.\"",
-    options: ["He spoke softly whereas he would not disturb the baby.", "He spoke softly so that he would not disturb the baby.", "He spoke softly unless he would not disturb the baby.", "He spoke softly despite he would not disturb the baby."],
+    options: [
+      "He spoke softly whereas he would not disturb the baby.",
+      "He spoke softly so that he would not disturb the baby.",
+      "He spoke softly unless he would not disturb the baby.",
+      "He spoke softly despite he would not disturb the baby.",
+    ],
     correctIndex: 1,
     explanation: "\"So that\" introduces the purpose of speaking softly.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-534",
     question: "Join the sentences: \"The bag was expensive. I purchased it.\"",
-    options: ["The bag was expensive, so I purchased it.", "The bag was expensive, for I purchased it.", "The bag was expensive, nor I purchased it.", "The bag was expensive, yet I purchased it."],
+    options: [
+      "The bag was expensive, so I purchased it.",
+      "The bag was expensive, for I purchased it.",
+      "The bag was expensive, nor I purchased it.",
+      "The bag was expensive, yet I purchased it.",
+    ],
     correctIndex: 3,
     explanation: "\"Yet\" introduces an unexpected contrast.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-535",
     question: "Join the sentences: \"The electricity failed. The computer stopped working.\"",
-    options: ["The electricity failed, so the computer stopped working.", "The electricity failed, yet the computer stopped working.", "The electricity failed, nor the computer stopped working.", "The electricity failed, unless the computer stopped working."],
+    options: [
+      "The electricity failed, so the computer stopped working.",
+      "The electricity failed, yet the computer stopped working.",
+      "The electricity failed, nor the computer stopped working.",
+      "The electricity failed, unless the computer stopped working.",
+    ],
     correctIndex: 0,
     explanation: "\"So\" connects the power failure with its effect.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-536",
     question: "Join the sentences: \"The shopkeeper reduced the prices. Sales increased.\"",
-    options: ["The shopkeeper reduced the prices; however, sales increased.", "The shopkeeper reduced the prices; nevertheless, sales increased.", "The shopkeeper reduced the prices; as a result, sales increased.", "The shopkeeper reduced the prices; otherwise, sales increased."],
+    options: [
+      "The shopkeeper reduced the prices; however, sales increased.",
+      "The shopkeeper reduced the prices; nevertheless, sales increased.",
+      "The shopkeeper reduced the prices; as a result, sales increased.",
+      "The shopkeeper reduced the prices; otherwise, sales increased.",
+    ],
     correctIndex: 2,
     explanation: "\"As a result\" introduces the effect of reducing prices.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-537",
-    question: "Join the sentences: \"I will help you. You must tell me the truth.\"",
-    options: ["I will help you despite you tell me the truth.", "I will help you provided that you tell me the truth.", "I will help you whereas you tell me the truth.", "I will help you because of you tell me the truth."],
+    question:
+        "Join the sentences: \"I will help you. You must tell me the truth.\"",
+    options: [
+      "I will help you despite you tell me the truth.",
+      "I will help you provided that you tell me the truth.",
+      "I will help you whereas you tell me the truth.",
+      "I will help you because of you tell me the truth.",
+    ],
     correctIndex: 1,
     explanation: "\"Provided that\" introduces a condition for receiving help.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-538",
-    question: "Join the sentences: \"Carry some extra money. You might need it.\"",
-    options: ["Carry some extra money although you might need it.", "Carry some extra money whereas you might need it.", "Carry some extra money therefore you might need it.", "Carry some extra money in case you need it."],
+    question:
+        "Join the sentences: \"Carry some extra money. You might need it.\"",
+    options: [
+      "Carry some extra money although you might need it.",
+      "Carry some extra money whereas you might need it.",
+      "Carry some extra money therefore you might need it.",
+      "Carry some extra money in case you need it.",
+    ],
     correctIndex: 3,
-    explanation: "\"In case\" introduces a possible situation requiring preparation.",
+    explanation:
+        "\"In case\" introduces a possible situation requiring preparation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-539",
     question: "Join the sentences: \"She will continue studying. She may feel tired.\"",
-    options: ["She will continue studying even if she feels tired.", "She will continue studying because of she feels tired.", "She will continue studying therefore she feels tired.", "She will continue studying whereas of she feels tired."],
+    options: [
+      "She will continue studying even if she feels tired.",
+      "She will continue studying because of she feels tired.",
+      "She will continue studying therefore she feels tired.",
+      "She will continue studying whereas of she feels tired.",
+    ],
     correctIndex: 0,
     explanation: "\"Even if\" indicates that a possible difficulty will not change the decision.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-540",
     question: "Join the sentences: \"The examination ended. The students left the hall.\"",
-    options: ["The students left the hall unless the examination ended.", "The students left the hall whereas the examination ended.", "The students left the hall when the examination ended.", "The students left the hall despite the examination ended."],
+    options: [
+      "The students left the hall unless the examination ended.",
+      "The students left the hall whereas the examination ended.",
+      "The students left the hall when the examination ended.",
+      "The students left the hall despite the examination ended.",
+    ],
     correctIndex: 2,
-    explanation: "\"When\" connects an action with the time at which it happened.",
+    explanation:
+        "\"When\" connects an action with the time at which it happened.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-541",
     question: "Join the sentences: \"I moved to Patna in 2020. I have lived here ever since.\"",
-    options: ["I have lived here unless I moved to Patna in 2020.", "I have lived here since I moved to Patna in 2020.", "I have lived here although I moved to Patna in 2020.", "I have lived here whereas I moved to Patna in 2020."],
+    options: [
+      "I have lived here unless I moved to Patna in 2020.",
+      "I have lived here since I moved to Patna in 2020.",
+      "I have lived here although I moved to Patna in 2020.",
+      "I have lived here whereas I moved to Patna in 2020.",
+    ],
     correctIndex: 1,
-    explanation: "\"Since\" introduces the starting point of a continuing situation.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing situation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-542",
     question: "Join the sentences: \"The question was difficult. She answered it correctly.\"",
-    options: ["The question was difficult; therefore, she answered it correctly.", "The question was difficult; consequently, she answered it correctly.", "The question was difficult; hence, she answered it correctly.", "The question was difficult; nevertheless, she answered it correctly."],
+    options: [
+      "The question was difficult; therefore, she answered it correctly.",
+      "The question was difficult; consequently, she answered it correctly.",
+      "The question was difficult; hence, she answered it correctly.",
+      "The question was difficult; nevertheless, she answered it correctly.",
+    ],
     correctIndex: 3,
     explanation: "\"Nevertheless\" introduces an unexpected achievement despite a difficulty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-543",
     question: "Join the sentences: \"He did not have a pen. He did not have a pencil.\"",
-    options: ["He had neither a pen nor a pencil.", "He had either a pen nor a pencil.", "He had both a pen or a pencil.", "He had neither a pen and a pencil."],
+    options: [
+      "He had neither a pen nor a pencil.",
+      "He had either a pen nor a pencil.",
+      "He had both a pen or a pencil.",
+      "He had neither a pen and a pencil.",
+    ],
     correctIndex: 0,
     explanation: "\"Neither ... nor\" combines two negative statements.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-544",
     question: "Join the sentences: \"The village is small. The village is beautiful.\"",
-    options: ["The village is small because beautiful.", "The village is small therefore beautiful.", "The village is small but beautiful.", "The village is small unless beautiful."],
+    options: [
+      "The village is small because beautiful.",
+      "The village is small therefore beautiful.",
+      "The village is small but beautiful.",
+      "The village is small unless beautiful.",
+    ],
     correctIndex: 2,
     explanation: "\"But\" introduces a contrast between size and beauty.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-545",
-    question: "Join the sentences: \"He was absent. His name was not announced.\"",
-    options: ["Although he was absent, his name was not announced.", "Since he was absent, his name was not announced.", "Unless he was absent, his name was not announced.", "Whereas he was absent, his name was not announced."],
+    question:
+        "Join the sentences: \"He was absent. His name was not announced.\"",
+    options: [
+      "Although he was absent, his name was not announced.",
+      "Since he was absent, his name was not announced.",
+      "Unless he was absent, his name was not announced.",
+      "Whereas he was absent, his name was not announced.",
+    ],
     correctIndex: 1,
     explanation: "\"Since\" introduces the reason for not announcing his name.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-546",
     question: "Join the sentences: \"The water was very hot. Nobody could touch it.\"",
-    options: ["The water was such hot that nobody could touch it.", "The water was so hot than nobody could touch it.", "The water was as hot that nobody could touch it.", "The water was so hot that nobody could touch it."],
+    options: [
+      "The water was such hot that nobody could touch it.",
+      "The water was so hot than nobody could touch it.",
+      "The water was as hot that nobody could touch it.",
+      "The water was so hot that nobody could touch it.",
+    ],
     correctIndex: 3,
     explanation: "\"So ... that\" expresses the result of excessive heat.",
   ),
@@ -3837,7 +4721,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "_____ the sun was shining, the weather was cold.",
     options: ["Because", "Unless", "Although", "Therefore"],
     correctIndex: 2,
-    explanation: "\"Although\" introduces a contrast between sunshine and cold weather.",
+    explanation:
+        "\"Although\" introduces a contrast between sunshine and cold weather.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-549",
@@ -3851,14 +4736,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The bus broke down; _____, we reached school late.",
     options: ["however", "nevertheless", "otherwise", "consequently"],
     correctIndex: 3,
-    explanation: "\"Consequently\" introduces the result of the bus breaking down.",
+    explanation:
+        "\"Consequently\" introduces the result of the bus breaking down.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-551",
     question: "She has been learning English _____ she joined this school.",
     options: ["since", "unless", "whereas", "although"],
     correctIndex: 0,
-    explanation: "\"Since\" introduces the starting point of a continuing action.",
+    explanation:
+        "\"Since\" introduces the starting point of a continuing action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-552",
@@ -3886,7 +4773,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The man was wealthy; _____, he lived modestly.",
     options: ["however", "therefore", "consequently", "hence"],
     correctIndex: 0,
-    explanation: "\"However\" introduces a contrast between wealth and lifestyle.",
+    explanation:
+        "\"However\" introduces a contrast between wealth and lifestyle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-556",
@@ -3907,7 +4795,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The children continued playing _____ the darkness.",
     options: ["although", "whereas", "because", "despite"],
     correctIndex: 3,
-    explanation: "\"Despite\" introduces a circumstance that did not prevent an action.",
+    explanation:
+        "\"Despite\" introduces a circumstance that did not prevent an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-559",
@@ -3939,7 +4828,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-563",
-    question: "Neither the captain _____ the players were satisfied with the result.",
+    question:
+        "Neither the captain _____ the players were satisfied with the result.",
     options: ["nor", "or", "and", "but"],
     correctIndex: 0,
     explanation: "\"Neither ... nor\" connects two negative alternatives.",
@@ -3956,14 +4846,16 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "The school has a large library. _____, it has a modern computer laboratory.",
     options: ["However", "Moreover", "Otherwise", "Nevertheless"],
     correctIndex: 1,
-    explanation: "\"Moreover\" adds related information to a preceding statement.",
+    explanation:
+        "\"Moreover\" adds related information to a preceding statement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-566",
     question: "He was unable to attend the class _____ his illness.",
     options: ["although", "whereas", "unless", "because of"],
     correctIndex: 3,
-    explanation: "\"Because of\" introduces a reason followed by a noun phrase.",
+    explanation:
+        "\"Because of\" introduces a reason followed by a noun phrase.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-567",
@@ -3977,7 +4869,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector introduces an example?",
     options: ["Therefore", "Nevertheless", "For example", "Unless"],
     correctIndex: 2,
-    explanation: "\"For example\" introduces an illustration of a general statement.",
+    explanation:
+        "\"For example\" introduces an illustration of a general statement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-569",
@@ -4005,33 +4898,55 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Which connector is commonly used to introduce a conclusion?",
     options: ["Whereas", "Unless", "In conclusion", "Although"],
     correctIndex: 2,
-    explanation: "\"In conclusion\" introduces the final summary of a discussion.",
+    explanation:
+        "\"In conclusion\" introduces the final summary of a discussion.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-573",
     question: "Choose the correct sentence.",
-    options: ["Because of he was ill, he stayed home.", "Because he was ill, he stayed home.", "Because he was ill, so he stayed home.", "Because of was ill, he stayed home."],
+    options: [
+      "Because of he was ill, he stayed home.",
+      "Because he was ill, he stayed home.",
+      "Because he was ill, so he stayed home.",
+      "Because of was ill, he stayed home.",
+    ],
     correctIndex: 1,
-    explanation: "\"Because\" introduces a complete clause without requiring \"so\".",
+    explanation:
+        "\"Because\" introduces a complete clause without requiring \"so\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-574",
     question: "Choose the correct sentence.",
-    options: ["Despite of the rain, we went outside.", "Despite it was raining, we went outside.", "Despite was raining, we went outside.", "Despite the rain, we went outside."],
+    options: [
+      "Despite of the rain, we went outside.",
+      "Despite it was raining, we went outside.",
+      "Despite was raining, we went outside.",
+      "Despite the rain, we went outside.",
+    ],
     correctIndex: 3,
     explanation: "\"Despite\" is followed by a noun phrase without \"of\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-575",
     question: "Choose the correct sentence.",
-    options: ["Although the road was narrow, the bus passed safely.", "Although the road was narrow, but the bus passed safely.", "Although of the narrow road, the bus passed safely.", "Although the road narrow, the bus passed safely."],
+    options: [
+      "Although the road was narrow, the bus passed safely.",
+      "Although the road was narrow, but the bus passed safely.",
+      "Although of the narrow road, the bus passed safely.",
+      "Although the road narrow, the bus passed safely.",
+    ],
     correctIndex: 0,
     explanation: "\"Although\" introduces a concessive clause without requiring \"but\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-576",
     question: "Choose the correct sentence.",
-    options: ["Either Ravi nor Mohan will represent the school.", "Either Ravi and Mohan will represent the school.", "Either Ravi or Mohan will represent the school.", "Either Ravi but Mohan will represent the school."],
+    options: [
+      "Either Ravi nor Mohan will represent the school.",
+      "Either Ravi and Mohan will represent the school.",
+      "Either Ravi or Mohan will represent the school.",
+      "Either Ravi but Mohan will represent the school.",
+    ],
     correctIndex: 2,
     explanation: "\"Either\" is correctly paired with \"or\".",
   ),
@@ -4040,7 +4955,8 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Identify the type of connector used in: \"He was hungry, so he ate some bread.\"",
     options: ["Contrast", "Cause and effect", "Condition", "Time"],
     correctIndex: 1,
-    explanation: "\"So\" connects the cause of hunger with the action of eating.",
+    explanation:
+        "\"So\" connects the cause of hunger with the action of eating.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-578",
@@ -4066,7 +4982,12 @@ const List<EnglishGrammarMcq> chapter10Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-581",
     question: "Identify the type of conjunction: \"Both English and Hindi are important.\"",
-    options: ["Subordinating conjunction", "Correlative conjunction", "Time connector", "Cause connector"],
+    options: [
+      "Subordinating conjunction",
+      "Correlative conjunction",
+      "Time connector",
+      "Cause connector",
+    ],
     correctIndex: 1,
     explanation: "\"Both ... and\" is a correlative conjunction pair.",
   ),
@@ -4082,26 +5003,43 @@ const List<EnglishGrammarMcq> chapter10Questions = [
     question: "Identify the subordinating conjunction: \"We stayed indoors because it was raining.\"",
     options: ["Because", "Stayed", "Indoors", "Raining"],
     correctIndex: 0,
-    explanation: "\"Because\" introduces a subordinate clause expressing reason.",
+    explanation:
+        "\"Because\" introduces a subordinate clause expressing reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-584",
     question: "Which sentence uses an additive connector correctly?",
-    options: ["The room is spacious. Unless, it is well ventilated.", "The room is spacious. Otherwise, it is well ventilated.", "The room is spacious. Moreover, it is well ventilated.", "The room is spacious. Despite, it is well ventilated."],
+    options: [
+      "The room is spacious. Unless, it is well ventilated.",
+      "The room is spacious. Otherwise, it is well ventilated.",
+      "The room is spacious. Moreover, it is well ventilated.",
+      "The room is spacious. Despite, it is well ventilated.",
+    ],
     correctIndex: 2,
     explanation: "\"Moreover\" adds another positive feature of the room.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-585",
     question: "Which sentence uses a connector of purpose?",
-    options: ["She stayed home because she was ill.", "She saved money so that she could buy a computer.", "She went home after the meeting ended.", "She was tired, but she continued working."],
+    options: [
+      "She stayed home because she was ill.",
+      "She saved money so that she could buy a computer.",
+      "She went home after the meeting ended.",
+      "She was tired, but she continued working.",
+    ],
     correctIndex: 1,
     explanation: "\"So that\" introduces the purpose of saving money.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-10-586",
-    question: "What is the main purpose of sentence connectors in English grammar?",
-    options: ["To replace all nouns in a sentence", "To change every sentence into a question", "To remove verbs from sentences", "To connect words, clauses and ideas logically"],
+    question:
+        "What is the main purpose of sentence connectors in English grammar?",
+    options: [
+      "To replace all nouns in a sentence",
+      "To change every sentence into a question",
+      "To remove verbs from sentences",
+      "To connect words, clauses and ideas logically",
+    ],
     correctIndex: 3,
     explanation: "Sentence connectors establish meaningful relationships between words, clauses and sentences.",
   ),

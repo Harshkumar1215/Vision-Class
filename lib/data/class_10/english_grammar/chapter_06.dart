@@ -22,7 +22,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ sun rises in the east.",
     options: ["A", "An", "No article", "The"],
     correctIndex: 3,
-    explanation: "The definite article is used before unique objects such as the sun.",
+    explanation:
+        "The definite article is used before unique objects such as the sun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-004",
@@ -176,7 +177,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Mount Everest is ___ highest mountain above sea level.",
     options: ["The", "A", "An", "No article"],
     correctIndex: 0,
-    explanation: "The definite article is generally used before superlative adjectives.",
+    explanation:
+        "The definite article is generally used before superlative adjectives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-026",
@@ -211,7 +213,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She is ___ honourable person.",
     options: ["A", "The", "No article", "An"],
     correctIndex: 3,
-    explanation: "\"Honourable\" begins with a vowel sound because \"h\" is silent.",
+    explanation:
+        "\"Honourable\" begins with a vowel sound because \"h\" is silent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-031",
@@ -232,7 +235,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ Sahara is a vast desert in Africa.",
     options: ["The", "A", "An", "No article"],
     correctIndex: 0,
-    explanation: "The definite article is used before the names of major deserts.",
+    explanation:
+        "The definite article is used before the names of major deserts.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-034",
@@ -435,7 +439,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She gave me ___ honest opinion.",
     options: ["A", "The", "No article", "An"],
     correctIndex: 3,
-    explanation: "\"Honest\" begins with a vowel sound because \"h\" is silent.",
+    explanation:
+        "\"Honest\" begins with a vowel sound because \"h\" is silent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-063",
@@ -449,7 +454,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ Bible is a sacred text of Christianity.",
     options: ["A", "An", "The", "No article"],
     correctIndex: 2,
-    explanation: "The definite article is conventionally used before the name Bible.",
+    explanation:
+        "The definite article is conventionally used before the name Bible.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-065",
@@ -470,7 +476,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ rich should help those in need.",
     options: ["A", "The", "An", "No article"],
     correctIndex: 1,
-    explanation: "\"The\" before an adjective can refer to a whole class of people.",
+    explanation:
+        "\"The\" before an adjective can refer to a whole class of people.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-068",
@@ -512,7 +519,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ second question in the examination was difficult.",
     options: ["The", "A", "An", "No article"],
     correctIndex: 0,
-    explanation: "\"The\" identifies a particular item through an ordinal number.",
+    explanation:
+        "\"The\" identifies a particular item through an ordinal number.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-074",
@@ -554,7 +562,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ Netherlands is a country in Europe.",
     options: ["A", "The", "An", "No article"],
     correctIndex: 1,
-    explanation: "The Netherlands is conventionally used with the definite article.",
+    explanation:
+        "The Netherlands is conventionally used with the definite article.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-080",
@@ -678,16 +687,27 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-097",
     question: "Which sentence uses the indefinite article correctly?",
-    options: ["He is an honest officer.", "He is a honest officer.", "He is an European officer.", "He is a experienced officer."],
+    options: [
+      "He is an honest officer.",
+      "He is a honest officer.",
+      "He is an European officer.",
+      "He is a experienced officer.",
+    ],
     correctIndex: 0,
     explanation: "\"Honest\" begins with a vowel sound because the initial \"h\" is silent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-098",
     question: "Which sentence contains an incorrect article?",
-    options: ["She is an engineer.", "He is a university student.", "I saw an elephant.", "She bought an useful book."],
+    options: [
+      "She is an engineer.",
+      "He is a university student.",
+      "I saw an elephant.",
+      "She bought an useful book.",
+    ],
     correctIndex: 3,
-    explanation: "\"Useful\" begins with the consonant sound /y/ and requires \"a\".",
+    explanation:
+        "\"Useful\" begins with the consonant sound /y/ and requires \"a\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-099",
@@ -699,7 +719,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-100",
     question: "Which statement about the articles \"a\" and \"an\" is correct?",
-    options: ["Their use depends only on the first written letter.", "Both are definite articles.", "Their use depends on the initial sound of the following word.", "Both are used directly before plural countable nouns."],
+    options: [
+      "Their use depends only on the first written letter.",
+      "Both are definite articles.",
+      "Their use depends on the initial sound of the following word.",
+      "Both are used directly before plural countable nouns.",
+    ],
     correctIndex: 2,
     explanation: "The choice between \"a\" and \"an\" depends on pronunciation rather than spelling.",
   ),
@@ -729,7 +754,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ United Kingdom consists of four countries.",
     options: ["An", "The", "A", "No article"],
     correctIndex: 1,
-    explanation: "The United Kingdom conventionally takes the definite article.",
+    explanation:
+        "The United Kingdom conventionally takes the definite article.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-105",
@@ -757,7 +783,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ North Pole is located in the Arctic region.",
     options: ["A", "An", "No article", "The"],
     correctIndex: 3,
-    explanation: "The definite article is used before the names of geographical poles.",
+    explanation:
+        "The definite article is used before the names of geographical poles.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-109",
@@ -806,40 +833,59 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She is ___ S.D.O. in this district.",
     options: ["A", "An", "No article", "Many"],
     correctIndex: 1,
-    explanation: "The abbreviation \"S.D.O.\" begins with the vowel sound /es/.",
+    explanation:
+        "The abbreviation \"S.D.O.\" begins with the vowel sound /es/.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-116",
     question: "___ Persian Gulf lies in Western Asia.",
     options: ["A", "An", "No article", "The"],
     correctIndex: 3,
-    explanation: "The definite article is used before the names of major gulfs.",
+    explanation:
+        "The definite article is used before the names of major gulfs.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-117",
     question: "Which sentence uses the correct article?",
-    options: ["He is a historian.", "He is an historian.", "He is historian.", "He is many historian."],
+    options: [
+      "He is a historian.",
+      "He is an historian.",
+      "He is historian.",
+      "He is many historian.",
+    ],
     correctIndex: 0,
     explanation: "In standard pronunciation, the initial \"h\" in \"historian\" is pronounced.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-118",
     question: "Which sentence contains an incorrect article?",
-    options: ["She is an artist.", "He is a useful person.", "He is an one-eyed man.", "She is a university student."],
+    options: [
+      "She is an artist.",
+      "He is a useful person.",
+      "He is an one-eyed man.",
+      "She is a university student.",
+    ],
     correctIndex: 2,
-    explanation: "\"One-eyed\" begins with the consonant sound /w/ and requires \"a\".",
+    explanation:
+        "\"One-eyed\" begins with the consonant sound /w/ and requires \"a\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-119",
     question: "Which article identifies a particular person or object known to the speaker and listener?",
     options: ["A", "The", "An", "No article"],
     correctIndex: 1,
-    explanation: "\"The\" is the definite article and identifies a specific referent.",
+    explanation:
+        "\"The\" is the definite article and identifies a specific referent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-120",
     question: "Which of the following expressions is grammatically correct?",
-    options: ["An useful instrument", "A honest employee", "An European country", "An unusual experience"],
+    options: [
+      "An useful instrument",
+      "A honest employee",
+      "An European country",
+      "An unusual experience",
+    ],
     correctIndex: 3,
     explanation: "\"Unusual\" begins with a vowel sound and requires \"an\".",
   ),
@@ -855,14 +901,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She speaks ___ English fluently.",
     options: ["No article", "The", "An", "A"],
     correctIndex: 0,
-    explanation: "Articles are generally omitted before the names of languages.",
+    explanation:
+        "Articles are generally omitted before the names of languages.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-123",
     question: "We usually have ___ breakfast at eight o'clock.",
     options: ["A", "An", "The", "No article"],
     correctIndex: 3,
-    explanation: "Articles are generally omitted before the names of ordinary meals.",
+    explanation:
+        "Articles are generally omitted before the names of ordinary meals.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-124",
@@ -876,7 +924,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ honesty is an important moral quality.",
     options: ["No article", "The", "A", "An"],
     correctIndex: 0,
-    explanation: "Abstract nouns used in a general sense do not require an article.",
+    explanation:
+        "Abstract nouns used in a general sense do not require an article.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-126",
@@ -953,7 +1002,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ happiness cannot always be bought with money.",
     options: ["The", "A", "No article", "An"],
     correctIndex: 2,
-    explanation: "Abstract nouns referring to general ideas do not require articles.",
+    explanation:
+        "Abstract nouns referring to general ideas do not require articles.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-137",
@@ -1016,7 +1066,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ children need love and care.",
     options: ["No article", "A", "An", "The"],
     correctIndex: 0,
-    explanation: "Plural countable nouns used in a general sense take no article.",
+    explanation:
+        "Plural countable nouns used in a general sense take no article.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-146",
@@ -1098,14 +1149,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-157",
     question: "Which sentence correctly omits the article?",
-    options: ["She speaks Bengali fluently.", "She speaks a Bengali fluently.", "She speaks an Bengali fluently.", "She speaks the Bengali fluently."],
+    options: [
+      "She speaks Bengali fluently.",
+      "She speaks a Bengali fluently.",
+      "She speaks an Bengali fluently.",
+      "She speaks the Bengali fluently.",
+    ],
     correctIndex: 0,
     explanation: "Language names generally take no article.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-158",
     question: "Which sentence contains an unnecessary article?",
-    options: ["He goes to school every day.", "She travels by train.", "They play hockey.", "He speaks the Hindi fluently."],
+    options: [
+      "He goes to school every day.",
+      "She travels by train.",
+      "They play hockey.",
+      "He speaks the Hindi fluently.",
+    ],
     correctIndex: 3,
     explanation: "The article \"the\" is unnecessary before the language name \"Hindi\".",
   ),
@@ -1118,8 +1179,14 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-160",
-    question: "When are articles generally omitted before plural countable nouns?",
-    options: ["When referring to a previously mentioned group", "When identifying a particular group", "When referring to things or people in a general sense", "When the nouns follow a superlative adjective"],
+    question:
+        "When are articles generally omitted before plural countable nouns?",
+    options: [
+      "When referring to a previously mentioned group",
+      "When identifying a particular group",
+      "When referring to things or people in a general sense",
+      "When the nouns follow a superlative adjective",
+    ],
     correctIndex: 2,
     explanation: "General plural nouns normally do not require articles.",
   ),
@@ -1212,7 +1279,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ notebook here is for my English homework.",
     options: ["This", "These", "Those", "Many"],
     correctIndex: 0,
-    explanation: "\"This\" is appropriate for a singular object near the speaker.",
+    explanation:
+        "\"This\" is appropriate for a singular object near the speaker.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-174",
@@ -1265,7 +1333,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-181",
-    question: "Which demonstrative determiner refers to a nearby singular noun?",
+    question:
+        "Which demonstrative determiner refers to a nearby singular noun?",
     options: ["This", "Those", "These", "Many"],
     correctIndex: 0,
     explanation: "\"This\" identifies one person or thing near the speaker.",
@@ -1275,7 +1344,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which demonstrative determiner refers to distant plural nouns?",
     options: ["This", "That", "Those", "Much"],
     correctIndex: 2,
-    explanation: "\"Those\" identifies multiple people or things at a distance.",
+    explanation:
+        "\"Those\" identifies multiple people or things at a distance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-183",
@@ -1294,14 +1364,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-185",
     question: "Which sentence correctly uses a demonstrative determiner?",
-    options: ["This pen is mine.", "These pen is mine.", "Those pen is mine.", "This pens are mine."],
+    options: [
+      "This pen is mine.",
+      "These pen is mine.",
+      "Those pen is mine.",
+      "This pens are mine.",
+    ],
     correctIndex: 0,
     explanation: "\"This\" agrees with the singular noun \"pen\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-186",
     question: "Which sentence contains an incorrect demonstrative determiner?",
-    options: ["These books are interesting.", "That house is beautiful.", "This flowers are fresh.", "Those students are intelligent."],
+    options: [
+      "These books are interesting.",
+      "That house is beautiful.",
+      "This flowers are fresh.",
+      "Those students are intelligent.",
+    ],
     correctIndex: 2,
     explanation: "The plural noun \"flowers\" requires \"these\" or \"those\".",
   ),
@@ -1324,11 +1404,13 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ room we are standing in is our classroom.",
     options: ["This", "These", "Those", "Many"],
     correctIndex: 0,
-    explanation: "\"This\" identifies the singular room where the speaker is present.",
+    explanation:
+        "\"This\" identifies the singular room where the speaker is present.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-190",
-    question: "___ children playing at the far end of the park are my neighbours.",
+    question:
+        "___ children playing at the far end of the park are my neighbours.",
     options: ["This", "That", "Those", "Much"],
     correctIndex: 2,
     explanation: "\"Those\" identifies distant plural people.",
@@ -1359,18 +1441,21 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ shops on the opposite side of the road are closed.",
     options: ["This", "That", "Those", "Much"],
     correctIndex: 2,
-    explanation: "\"Those\" refers to plural objects located away from the speaker.",
+    explanation:
+        "\"Those\" refers to plural objects located away from the speaker.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-195",
-    question: "Which is the plural form of the demonstrative determiner \"this\"?",
+    question:
+        "Which is the plural form of the demonstrative determiner \"this\"?",
     options: ["That", "These", "Those", "It"],
     correctIndex: 1,
     explanation: "\"These\" is the plural form of \"this\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-196",
-    question: "Which is the plural form of the demonstrative determiner \"that\"?",
+    question:
+        "Which is the plural form of the demonstrative determiner \"that\"?",
     options: ["This", "These", "They", "Those"],
     correctIndex: 3,
     explanation: "\"Those\" is the plural form of \"that\".",
@@ -1392,14 +1477,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-199",
     question: "Which sentence correctly refers to several nearby objects?",
-    options: ["This books are new.", "These books are new.", "That books are new.", "These book is new."],
+    options: [
+      "This books are new.",
+      "These books are new.",
+      "That books are new.",
+      "These book is new.",
+    ],
     correctIndex: 1,
     explanation: "\"These\" agrees with the plural noun \"books\" and indicates nearness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-200",
     question: "Which statement about demonstrative determiners is correct?",
-    options: ["\"This\" and \"that\" are used only with plural nouns.", "\"These\" and \"those\" are used only with singular nouns.", "All demonstrative determiners indicate the same distance.", "\"This\" and \"that\" indicate singular nouns, while \"these\" and \"those\" indicate plural nouns."],
+    options: [
+      "\"This\" and \"that\" are used only with plural nouns.",
+      "\"These\" and \"those\" are used only with singular nouns.",
+      "All demonstrative determiners indicate the same distance.",
+      "\"This\" and \"that\" indicate singular nouns, while \"these\" and \"those\" indicate plural nouns.",
+    ],
     correctIndex: 3,
     explanation: "Demonstrative determiners indicate number and relative distance from the speaker.",
   ),
@@ -1441,7 +1536,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-206",
     question: "Which sentence correctly uses a demonstrative determiner?",
-    options: ["Those building is tall.", "This buildings are tall.", "These building is tall.", "Those buildings are tall."],
+    options: [
+      "Those building is tall.",
+      "This buildings are tall.",
+      "These building is tall.",
+      "Those buildings are tall.",
+    ],
     correctIndex: 3,
     explanation: "\"Those\" agrees with the plural noun \"buildings\".",
   ),
@@ -1462,14 +1562,25 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-209",
     question: "Which sentence contains an incorrect demonstrative determiner?",
-    options: ["That mountains are beautiful.", "This flower is fresh.", "These oranges are sweet.", "Those houses are expensive."],
+    options: [
+      "That mountains are beautiful.",
+      "This flower is fresh.",
+      "These oranges are sweet.",
+      "Those houses are expensive.",
+    ],
     correctIndex: 0,
-    explanation: "The plural noun \"mountains\" requires \"those\" or \"these\".",
+    explanation:
+        "The plural noun \"mountains\" requires \"those\" or \"these\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-210",
     question: "Which group contains only demonstrative determiners?",
-    options: ["My, your, his, her", "Some, any, much, many", "Each, every, either, neither", "This, that, these, those"],
+    options: [
+      "My, your, his, her",
+      "Some, any, much, many",
+      "Each, every, either, neither",
+      "This, that, these, those",
+    ],
     correctIndex: 3,
     explanation: "These four words identify nouns according to number and relative distance.",
   ),
@@ -1492,7 +1603,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "They are preparing for ___ examination.",
     options: ["His", "Her", "Its", "Their"],
     correctIndex: 3,
-    explanation: "\"Their\" is the possessive determiner corresponding to \"they\".",
+    explanation:
+        "\"Their\" is the possessive determiner corresponding to \"they\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-214",
@@ -1506,7 +1618,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "We should respect ___ teachers.",
     options: ["Our", "His", "Its", "Her"],
     correctIndex: 0,
-    explanation: "\"Our\" is the possessive determiner corresponding to \"we\".",
+    explanation:
+        "\"Our\" is the possessive determiner corresponding to \"we\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-216",
@@ -1520,7 +1633,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "You should complete ___ assignment.",
     options: ["My", "Your", "His", "Our"],
     correctIndex: 1,
-    explanation: "\"Your\" is the possessive determiner corresponding to \"you\".",
+    explanation:
+        "\"Your\" is the possessive determiner corresponding to \"you\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-218",
@@ -1555,7 +1669,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "We celebrated ___ victory together.",
     options: ["Their", "His", "Our", "Her"],
     correctIndex: 2,
-    explanation: "\"Our\" indicates possession shared by the speaker and others.",
+    explanation:
+        "\"Our\" indicates possession shared by the speaker and others.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-223",
@@ -1590,7 +1705,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "The company has changed ___ logo.",
     options: ["Its", "My", "Your", "His"],
     correctIndex: 0,
-    explanation: "\"Its\" indicates possession by the company considered as one entity.",
+    explanation:
+        "\"Its\" indicates possession by the company considered as one entity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-228",
@@ -1604,7 +1720,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He is proud of ___ achievements.",
     options: ["Her", "His", "Our", "Its"],
     correctIndex: 1,
-    explanation: "\"His\" indicates possession associated with the subject \"he\".",
+    explanation:
+        "\"His\" indicates possession associated with the subject \"he\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-230",
@@ -1632,7 +1749,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which possessive determiner corresponds to \"she\"?",
     options: ["His", "Her", "Its", "Their"],
     correctIndex: 1,
-    explanation: "\"Her\" is the possessive determiner corresponding to \"she\".",
+    explanation:
+        "\"Her\" is the possessive determiner corresponding to \"she\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-234",
@@ -1644,14 +1762,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-235",
     question: "Which sentence correctly uses a possessive determiner?",
-    options: ["This is my book.", "This is mine book.", "This is me book.", "This is I book."],
+    options: [
+      "This is my book.",
+      "This is mine book.",
+      "This is me book.",
+      "This is I book.",
+    ],
     correctIndex: 0,
     explanation: "\"My\" is used before a noun to express possession.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-236",
     question: "Which sentence contains an incorrect possessive determiner?",
-    options: ["He loves his family.", "She respects her teachers.", "We love our country.", "They completed theirs homework."],
+    options: [
+      "He loves his family.",
+      "She respects her teachers.",
+      "We love our country.",
+      "They completed theirs homework.",
+    ],
     correctIndex: 3,
     explanation: "The possessive determiner \"their\" must be used before \"homework\", not \"theirs\".",
   ),
@@ -1667,7 +1795,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Identify the possessive determiner: \"His bicycle is very expensive.\"",
     options: ["Bicycle", "Very", "His", "Expensive"],
     correctIndex: 2,
-    explanation: "\"His\" modifies the noun \"bicycle\" and indicates possession.",
+    explanation:
+        "\"His\" modifies the noun \"bicycle\" and indicates possession.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-239",
@@ -1681,7 +1810,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "You and your brother should respect ___ parents.",
     options: ["His", "Her", "Its", "Your"],
     correctIndex: 3,
-    explanation: "\"Your\" is used for both singular and plural second-person subjects.",
+    explanation:
+        "\"Your\" is used for both singular and plural second-person subjects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-241",
@@ -1695,7 +1825,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She has decorated ___ classroom beautifully.",
     options: ["His", "Its", "Her", "My"],
     correctIndex: 2,
-    explanation: "\"Her\" expresses possession associated with the subject \"she\".",
+    explanation:
+        "\"Her\" expresses possession associated with the subject \"she\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-243",
@@ -1723,21 +1854,29 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "I have invited ___ friends to the birthday party.",
     options: ["Your", "Their", "My", "Her"],
     correctIndex: 2,
-    explanation: "\"My\" indicates the speaker's relationship with the friends.",
+    explanation:
+        "\"My\" indicates the speaker's relationship with the friends.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-247",
     question: "Which sentence correctly distinguishes a possessive determiner from a possessive pronoun?",
-    options: ["This is my pen, and that one is yours.", "This is mine pen, and that one is your.", "This is me pen, and that one is yours.", "This is my pen, and that one is you."],
+    options: [
+      "This is my pen, and that one is yours.",
+      "This is mine pen, and that one is your.",
+      "This is me pen, and that one is yours.",
+      "This is my pen, and that one is you.",
+    ],
     correctIndex: 0,
-    explanation: "\"My\" modifies a noun, while \"yours\" stands independently.",
+    explanation:
+        "\"My\" modifies a noun, while \"yours\" stands independently.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-248",
     question: "Which word cannot function as a possessive determiner?",
     options: ["My", "Their", "Her", "Mine"],
     correctIndex: 3,
-    explanation: "\"Mine\" is a possessive pronoun rather than a possessive determiner.",
+    explanation:
+        "\"Mine\" is a possessive pronoun rather than a possessive determiner.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-249",
@@ -1763,7 +1902,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-252",
     question: "Which sentence uses \"its\" correctly?",
-    options: ["The bird spread it's wings.", "The bird spread it wings.", "The bird spread itself wings.", "The bird spread its wings."],
+    options: [
+      "The bird spread it's wings.",
+      "The bird spread it wings.",
+      "The bird spread itself wings.",
+      "The bird spread its wings.",
+    ],
     correctIndex: 3,
     explanation: "\"Its\" expresses possession without an apostrophe.",
   ),
@@ -1772,7 +1916,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "My sister and I have packed ___ bags.",
     options: ["Their", "Our", "His", "Its"],
     correctIndex: 1,
-    explanation: "\"Our\" indicates possession associated with \"my sister and I\".",
+    explanation:
+        "\"Our\" indicates possession associated with \"my sister and I\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-254",
@@ -1784,14 +1929,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-255",
     question: "Which group contains only possessive determiners?",
-    options: ["My, your, our, their", "Mine, yours, ours, theirs", "This, that, these, those", "I, you, we, they"],
+    options: [
+      "My, your, our, their",
+      "Mine, yours, ours, theirs",
+      "This, that, these, those",
+      "I, you, we, they",
+    ],
     correctIndex: 0,
     explanation: "All four words are possessive determiners used before nouns.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-256",
     question: "Which sentence contains an incorrect possessive form?",
-    options: ["Our team won the match.", "His father is a doctor.", "Their house is large.", "She forgot hers notebook."],
+    options: [
+      "Our team won the match.",
+      "His father is a doctor.",
+      "Their house is large.",
+      "She forgot hers notebook.",
+    ],
     correctIndex: 3,
     explanation: "\"Her\" must be used before the noun \"notebook\".",
   ),
@@ -1800,26 +1955,38 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which possessive determiner can be used with both singular and plural second-person subjects?",
     options: ["Our", "Your", "His", "Its"],
     correctIndex: 1,
-    explanation: "\"Your\" is used when addressing either one person or several people.",
+    explanation:
+        "\"Your\" is used when addressing either one person or several people.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-258",
     question: "Which word correctly completes the sentence: \"This is ___ responsibility, not theirs,\" when the speaker refers to a group including themselves?",
     options: ["Ours", "We", "Our", "Us"],
     correctIndex: 2,
-    explanation: "\"Our\" is the possessive determiner corresponding to \"we\".",
+    explanation:
+        "\"Our\" is the possessive determiner corresponding to \"we\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-259",
     question: "What is the main function of a possessive determiner?",
-    options: ["To indicate possession or association", "To express an action", "To connect two clauses", "To describe the tense of a verb"],
+    options: [
+      "To indicate possession or association",
+      "To express an action",
+      "To connect two clauses",
+      "To describe the tense of a verb",
+    ],
     correctIndex: 0,
     explanation: "Possessive determiners indicate ownership, relationships or association.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-260",
     question: "Which statement about possessive determiners is correct?",
-    options: ["They are always used independently.", "They are used only with plural nouns.", "They always require an apostrophe.", "They occur before nouns or noun phrases to indicate possession or association."],
+    options: [
+      "They are always used independently.",
+      "They are used only with plural nouns.",
+      "They always require an apostrophe.",
+      "They occur before nouns or noun phrases to indicate possession or association.",
+    ],
     correctIndex: 3,
     explanation: "Possessive determiners introduce noun phrases and identify their possessor.",
   ),
@@ -1856,14 +2023,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She needs ___ water to drink.",
     options: ["Some", "Many", "Few", "Every"],
     correctIndex: 0,
-    explanation: "\"Some\" indicates an unspecified quantity of an uncountable noun.",
+    explanation:
+        "\"Some\" indicates an unspecified quantity of an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-266",
     question: "We don't have ___ sugar left.",
     options: ["Some", "Many", "Few", "Any"],
     correctIndex: 3,
-    explanation: "\"Any\" is appropriate in a negative sentence indicating absence.",
+    explanation:
+        "\"Any\" is appropriate in a negative sentence indicating absence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-267",
@@ -1877,14 +2046,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Are there ___ students in the classroom?",
     options: ["Much", "Little", "Any", "Every"],
     correctIndex: 2,
-    explanation: "\"Any\" is used in neutral questions about an unspecified quantity.",
+    explanation:
+        "\"Any\" is used in neutral questions about an unspecified quantity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-269",
     question: "He purchased ___ books for his children.",
     options: ["Some", "Much", "Little", "Every"],
     correctIndex: 0,
-    explanation: "\"Some\" can indicate an unspecified number of countable objects.",
+    explanation:
+        "\"Some\" can indicate an unspecified number of countable objects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-270",
@@ -1919,7 +2090,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "There are not ___ chairs in this empty room.",
     options: ["Some", "Much", "Little", "Any"],
     correctIndex: 3,
-    explanation: "\"Any\" indicates the absence of chairs in this negative sentence.",
+    explanation:
+        "\"Any\" indicates the absence of chairs in this negative sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-275",
@@ -1933,14 +2105,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Have you received ___ messages today?",
     options: ["Much", "Little", "Any", "Every"],
     correctIndex: 2,
-    explanation: "\"Any\" is commonly used in questions about an unspecified number.",
+    explanation:
+        "\"Any\" is commonly used in questions about an unspecified number.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-277",
     question: "There is ___ rice in the kitchen.",
     options: ["Some", "Many", "Few", "Every"],
     correctIndex: 0,
-    explanation: "\"Some\" is used with uncountable nouns in affirmative sentences.",
+    explanation:
+        "\"Some\" is used with uncountable nouns in affirmative sentences.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-278",
@@ -1961,7 +2135,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Is there ___ bread left in the kitchen?",
     options: ["Many", "Few", "Any", "Every"],
     correctIndex: 2,
-    explanation: "\"Any\" is used in a neutral question with an uncountable noun.",
+    explanation:
+        "\"Any\" is used in a neutral question with an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-281",
@@ -1996,7 +2171,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "You may choose ___ book you like from this shelf.",
     options: ["Any", "Many", "Few", "Much"],
     correctIndex: 0,
-    explanation: "\"Any\" in an affirmative sentence can express unrestricted choice.",
+    explanation:
+        "\"Any\" in an affirmative sentence can express unrestricted choice.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-286",
@@ -2010,7 +2186,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Would you like ___ help with your homework?",
     options: ["Many", "Some", "Few", "Every"],
     correctIndex: 1,
-    explanation: "\"Some\" is used in offers where a positive response is possible.",
+    explanation:
+        "\"Some\" is used in offers where a positive response is possible.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-288",
@@ -2031,35 +2208,58 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She left without taking ___ money.",
     options: ["Many", "Few", "Every", "Any"],
     correctIndex: 3,
-    explanation: "\"Any\" is commonly used after \"without\" to express absence.",
+    explanation:
+        "\"Any\" is commonly used after \"without\" to express absence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-291",
-    question: "Which sentence correctly uses \"some\" in an affirmative statement?",
-    options: ["She bought some apple.", "She bought some apples.", "She bought some an apple.", "She bought some every apple."],
+    question:
+        "Which sentence correctly uses \"some\" in an affirmative statement?",
+    options: [
+      "She bought some apple.",
+      "She bought some apples.",
+      "She bought some an apple.",
+      "She bought some every apple.",
+    ],
     correctIndex: 1,
     explanation: "\"Some\" can be used before plural countable nouns.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-292",
     question: "Which sentence correctly uses \"any\" in a negative statement?",
-    options: ["There isn't any chairs.", "There aren't any water.", "There isn't any water.", "There isn't any a bottle."],
+    options: [
+      "There isn't any chairs.",
+      "There aren't any water.",
+      "There isn't any water.",
+      "There isn't any a bottle.",
+    ],
     correctIndex: 2,
     explanation: "\"Any\" modifies the uncountable noun \"water\" in a negative sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-293",
     question: "Which sentence correctly uses \"some\" in a polite offer?",
-    options: ["Would you like some tea?", "Would you like some a tea?", "Would you like some every tea?", "Would you like some many tea?"],
+    options: [
+      "Would you like some tea?",
+      "Would you like some a tea?",
+      "Would you like some every tea?",
+      "Would you like some many tea?",
+    ],
     correctIndex: 0,
     explanation: "\"Some\" is commonly used when offering something.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-294",
     question: "Which sentence contains an incorrect use of determiners?",
-    options: ["I have some friends.", "Do you have any questions?", "There isn't any milk.", "She bought some a books."],
+    options: [
+      "I have some friends.",
+      "Do you have any questions?",
+      "There isn't any milk.",
+      "She bought some a books.",
+    ],
     correctIndex: 3,
-    explanation: "\"Some\" and \"a\" cannot be combined in this way before a noun.",
+    explanation:
+        "\"Some\" and \"a\" cannot be combined in this way before a noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-295",
@@ -2070,10 +2270,17 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-296",
-    question: "Which sentence correctly uses \"any\" to express unrestricted choice?",
-    options: ["You can choose any books is here.", "You can choose any a book.", "You can choose any book you like.", "You can choose any every book."],
+    question:
+        "Which sentence correctly uses \"any\" to express unrestricted choice?",
+    options: [
+      "You can choose any books is here.",
+      "You can choose any a book.",
+      "You can choose any book you like.",
+      "You can choose any every book.",
+    ],
     correctIndex: 2,
-    explanation: "\"Any\" indicates freedom to choose whichever book is preferred.",
+    explanation:
+        "\"Any\" indicates freedom to choose whichever book is preferred.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-297",
@@ -2085,21 +2292,36 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-298",
     question: "Which sentence correctly uses \"any\" after \"without\"?",
-    options: ["He left without any a money.", "He left without any many money.", "He left without any every money.", "He left without any money."],
+    options: [
+      "He left without any a money.",
+      "He left without any many money.",
+      "He left without any every money.",
+      "He left without any money.",
+    ],
     correctIndex: 3,
     explanation: "\"Any\" is commonly used in expressions indicating absence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-299",
     question: "Which nouns can be used with \"some\" and \"any\" to express an unspecified quantity?",
-    options: ["Only proper nouns", "Plural countable nouns and uncountable nouns", "Only singular proper nouns", "Only abstract singular countable nouns"],
+    options: [
+      "Only proper nouns",
+      "Plural countable nouns and uncountable nouns",
+      "Only singular proper nouns",
+      "Only abstract singular countable nouns",
+    ],
     correctIndex: 1,
     explanation: "Both determiners can express unspecified quantities of countable and uncountable nouns.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-300",
     question: "Which statement about \"some\" and \"any\" is correct?",
-    options: ["\"Some\" is used only with countable nouns.", "\"Any\" can never be used in affirmative sentences.", "\"Some\" is common in affirmative sentences and offers, while \"any\" is common in negative sentences and neutral questions.", "Both are used exclusively before proper nouns."],
+    options: [
+      "\"Some\" is used only with countable nouns.",
+      "\"Any\" can never be used in affirmative sentences.",
+      "\"Some\" is common in affirmative sentences and offers, while \"any\" is common in negative sentences and neutral questions.",
+      "Both are used exclusively before proper nouns.",
+    ],
     correctIndex: 2,
     explanation: "Their usage depends on sentence structure, meaning and communicative purpose.",
   ),
@@ -2316,14 +2538,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-331",
     question: "Which sentence correctly uses \"much\"?",
-    options: ["How much students are present?", "How much money do you need?", "How much books did you buy?", "How much chairs are required?"],
+    options: [
+      "How much students are present?",
+      "How much money do you need?",
+      "How much books did you buy?",
+      "How much chairs are required?",
+    ],
     correctIndex: 1,
     explanation: "\"Money\" is uncountable and correctly takes \"much\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-332",
     question: "Which sentence correctly uses \"many\"?",
-    options: ["How many water do you drink?", "How many sugar do you need?", "How many friends do you have?", "How many furniture did you buy?"],
+    options: [
+      "How many water do you drink?",
+      "How many sugar do you need?",
+      "How many friends do you have?",
+      "How many furniture did you buy?",
+    ],
     correctIndex: 2,
     explanation: "\"Friends\" is a plural countable noun.",
   ),
@@ -2344,14 +2576,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-335",
     question: "Identify the incorrect expression.",
-    options: ["Much patience", "Many furniture", "Many workers", "Much information"],
+    options: [
+      "Much patience",
+      "Many furniture",
+      "Many workers",
+      "Much information",
+    ],
     correctIndex: 1,
     explanation: "\"Furniture\" is uncountable and requires \"much\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-336",
     question: "Identify the correct expression.",
-    options: ["Much children", "Many milk", "Many opportunities", "Much pencils"],
+    options: [
+      "Much children",
+      "Many milk",
+      "Many opportunities",
+      "Much pencils",
+    ],
     correctIndex: 2,
     explanation: "\"Opportunities\" is a plural countable noun.",
   ),
@@ -2372,16 +2614,27 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-339",
     question: "Which sentence contains an incorrect determiner?",
-    options: ["There are many trees.", "She has many knowledge.", "He does not have much money.", "How many students are present?"],
+    options: [
+      "There are many trees.",
+      "She has many knowledge.",
+      "He does not have much money.",
+      "How many students are present?",
+    ],
     correctIndex: 1,
     explanation: "\"Knowledge\" is uncountable and cannot take \"many\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-340",
     question: "What is the main difference between \"much\" and \"many\"?",
-    options: ["Both are used only with singular countable nouns.", "\"Much\" is used with plural countable nouns.", "\"Much\" modifies uncountable nouns, while \"many\" modifies plural countable nouns.", "Both are used exclusively before proper nouns."],
+    options: [
+      "Both are used only with singular countable nouns.",
+      "\"Much\" is used with plural countable nouns.",
+      "\"Much\" modifies uncountable nouns, while \"many\" modifies plural countable nouns.",
+      "Both are used exclusively before proper nouns.",
+    ],
     correctIndex: 2,
-    explanation: "Their use depends on whether the noun is countable or uncountable.",
+    explanation:
+        "Their use depends on whether the noun is countable or uncountable.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-341",
@@ -2402,14 +2655,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He spent ___ days he had left with his family.",
     options: ["Little", "The few", "Much", "Every"],
     correctIndex: 1,
-    explanation: "\"The few\" refers to all the members of a specific small number.",
+    explanation:
+        "\"The few\" refers to all the members of a specific small number.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-344",
     question: "___ students understood the difficult lesson, so the teacher explained it again.",
     options: ["A few", "Much", "Few", "Little"],
     correctIndex: 2,
-    explanation: "\"Few\" indicates that an insufficient number of students understood.",
+    explanation:
+        "\"Few\" indicates that an insufficient number of students understood.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-345",
@@ -2423,7 +2678,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She sold ___ ornaments she owned, leaving none behind.",
     options: ["Little", "Much", "Every", "The few"],
     correctIndex: 3,
-    explanation: "\"The few\" refers to all the ornaments in her small collection.",
+    explanation:
+        "\"The few\" refers to all the ornaments in her small collection.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-347",
@@ -2444,11 +2700,13 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He invited ___ relatives he had in the city, without leaving anyone out.",
     options: ["The few", "Much", "Little", "Every"],
     correctIndex: 0,
-    explanation: "\"The few\" refers to all his relatives in a particular small group.",
+    explanation:
+        "\"The few\" refers to all his relatives in a particular small group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-350",
-    question: "Very ___ people attended the programme, which was disappointing.",
+    question:
+        "Very ___ people attended the programme, which was disappointing.",
     options: ["A few", "Much", "Little", "Few"],
     correctIndex: 3,
     explanation: "\"Very few\" emphasises an unusually small number.",
@@ -2465,28 +2723,32 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He donated ___ books he possessed, keeping none for himself.",
     options: ["Much", "Little", "The few", "Every"],
     correctIndex: 2,
-    explanation: "\"The few\" refers to all the books in his limited collection.",
+    explanation:
+        "\"The few\" refers to all the books in his limited collection.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-353",
     question: "___ candidates met the requirements, so most positions remained vacant.",
     options: ["Few", "A few", "Much", "Little"],
     correctIndex: 0,
-    explanation: "\"Few\" indicates an insufficient number of qualified candidates.",
+    explanation:
+        "\"Few\" indicates an insufficient number of qualified candidates.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-354",
     question: "We found ___ suitable hotels and booked one of them.",
     options: ["Little", "Much", "Every", "A few"],
     correctIndex: 3,
-    explanation: "\"A few\" indicates that some suitable hotels were available.",
+    explanation:
+        "\"A few\" indicates that some suitable hotels were available.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-355",
     question: "She used ___ coins she had to buy food, spending them all.",
     options: ["Little", "The few", "Much", "Every"],
     correctIndex: 1,
-    explanation: "\"The few\" refers to the entire small number of coins she possessed.",
+    explanation:
+        "\"The few\" refers to the entire small number of coins she possessed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-356",
@@ -2514,7 +2776,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ passengers were willing to travel during the storm, so the bus remained nearly empty.",
     options: ["A few", "Few", "Much", "Little"],
     correctIndex: 1,
-    explanation: "\"Few\" indicates that hardly any passengers were willing to travel.",
+    explanation:
+        "\"Few\" indicates that hardly any passengers were willing to travel.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-360",
@@ -2525,7 +2788,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-361",
-    question: "Which determiner means \"hardly any\" with plural countable nouns?",
+    question:
+        "Which determiner means \"hardly any\" with plural countable nouns?",
     options: ["Few", "A few", "The few", "Much"],
     correctIndex: 0,
     explanation: "\"Few\" expresses a small and generally insufficient number.",
@@ -2542,33 +2806,54 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which determiner refers to the entire small number of a specific group?",
     options: ["Few", "The few", "Much", "Little"],
     correctIndex: 1,
-    explanation: "\"The few\" refers to all members of an identified small group.",
+    explanation:
+        "\"The few\" refers to all members of an identified small group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-364",
     question: "Which sentence expresses a negative sense of quantity?",
-    options: ["I have a few friends.", "I met a few teachers.", "I have few friends.", "I bought a few books."],
+    options: [
+      "I have a few friends.",
+      "I met a few teachers.",
+      "I have few friends.",
+      "I bought a few books.",
+    ],
     correctIndex: 2,
     explanation: "\"Few friends\" suggests that the number of friends is disappointingly small.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-365",
     question: "Which sentence expresses a positive sense of quantity?",
-    options: ["We have a few chances to succeed.", "We have very few chances to succeed.", "We have hardly any chances to succeed.", "We have no chances to succeed."],
+    options: [
+      "We have a few chances to succeed.",
+      "We have very few chances to succeed.",
+      "We have hardly any chances to succeed.",
+      "We have no chances to succeed.",
+    ],
     correctIndex: 0,
     explanation: "\"A few\" emphasises that some chances are available.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-366",
     question: "Which sentence correctly uses \"the few\"?",
-    options: ["She drank the few water available.", "He spent the few money available.", "They collected the few information available.", "He read the few books available in the library."],
+    options: [
+      "She drank the few water available.",
+      "He spent the few money available.",
+      "They collected the few information available.",
+      "He read the few books available in the library.",
+    ],
     correctIndex: 3,
     explanation: "\"The few\" modifies plural countable nouns.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-367",
     question: "Identify the incorrect expression.",
-    options: ["A few students", "Few milk", "Few opportunities", "The few remaining seats"],
+    options: [
+      "A few students",
+      "Few milk",
+      "Few opportunities",
+      "The few remaining seats",
+    ],
     correctIndex: 1,
     explanation: "\"Milk\" is uncountable and cannot be modified by \"few\".",
   ),
@@ -2626,40 +2911,63 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "She has ___ classmates who are willing to help her, so she feels supported.",
     options: ["Little", "A few", "Much", "Every"],
     correctIndex: 1,
-    explanation: "\"A few\" emphasises that some helpful classmates are available.",
+    explanation:
+        "\"A few\" emphasises that some helpful classmates are available.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-376",
     question: "There are very ___ public parks in this crowded city.",
     options: ["A few", "Much", "Few", "Little"],
     correctIndex: 2,
-    explanation: "\"Very few\" expresses a limited number of countable objects.",
+    explanation:
+        "\"Very few\" expresses a limited number of countable objects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-377",
     question: "Which sentence contains an incorrect determiner?",
-    options: ["He has a few money.", "She has a few pencils.", "Few students were absent.", "The few remaining seats were occupied."],
+    options: [
+      "He has a few money.",
+      "She has a few pencils.",
+      "Few students were absent.",
+      "The few remaining seats were occupied.",
+    ],
     correctIndex: 0,
     explanation: "\"Money\" is uncountable and requires \"a little\" rather than \"a few\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-378",
     question: "What does \"the few remaining tickets\" mean?",
-    options: ["No tickets remain.", "An unlimited number of tickets remain.", "Every ticket originally available.", "All the tickets in the small number that remain."],
+    options: [
+      "No tickets remain.",
+      "An unlimited number of tickets remain.",
+      "Every ticket originally available.",
+      "All the tickets in the small number that remain.",
+    ],
     correctIndex: 3,
-    explanation: "\"The few\" identifies the complete small quantity remaining.",
+    explanation:
+        "\"The few\" identifies the complete small quantity remaining.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-379",
     question: "What type of nouns normally follow \"few\", \"a few\" and \"the few\"?",
-    options: ["Uncountable nouns", "Plural countable nouns", "Singular proper nouns", "Singular countable nouns"],
+    options: [
+      "Uncountable nouns",
+      "Plural countable nouns",
+      "Singular proper nouns",
+      "Singular countable nouns",
+    ],
     correctIndex: 1,
     explanation: "These determiners express the number of countable items.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-380",
     question: "Which statement correctly distinguishes \"few\", \"a few\" and \"the few\"?",
-    options: ["All three have exactly the same meaning.", "All three modify uncountable nouns.", "\"Few\" means hardly any, \"a few\" means some, and \"the few\" means all of a specific small number.", "All three indicate a large number."],
+    options: [
+      "All three have exactly the same meaning.",
+      "All three modify uncountable nouns.",
+      "\"Few\" means hardly any, \"a few\" means some, and \"the few\" means all of a specific small number.",
+      "All three indicate a large number.",
+    ],
     correctIndex: 2,
     explanation: "These determiners differ in meaning and definiteness.",
   ),
@@ -2668,14 +2976,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He has ___ money, so he cannot afford the ticket.",
     options: ["Little", "A little", "The little", "Few"],
     correctIndex: 0,
-    explanation: "\"Little\" indicates an insufficient amount of an uncountable noun.",
+    explanation:
+        "\"Little\" indicates an insufficient amount of an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-382",
     question: "There is ___ milk left, enough to make a cup of tea.",
     options: ["Few", "Many", "Every", "A little"],
     correctIndex: 3,
-    explanation: "\"A little\" means some amount and expresses a positive sense.",
+    explanation:
+        "\"A little\" means some amount and expresses a positive sense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-383",
@@ -2686,45 +2996,53 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-384",
-    question: "We have ___ time left, so we cannot complete the entire assignment.",
+    question:
+        "We have ___ time left, so we cannot complete the entire assignment.",
     options: ["A little", "Many", "Little", "Few"],
     correctIndex: 2,
-    explanation: "\"Little\" indicates that the available time is insufficient.",
+    explanation:
+        "\"Little\" indicates that the available time is insufficient.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-385",
     question: "Add ___ sugar to the tea to make it slightly sweeter.",
     options: ["A little", "A few", "Many", "Every"],
     correctIndex: 0,
-    explanation: "\"A little\" expresses a small quantity of an uncountable noun.",
+    explanation:
+        "\"A little\" expresses a small quantity of an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-386",
     question: "She used ___ flour she had to make bread, leaving none behind.",
     options: ["Few", "Many", "Every", "The little"],
     correctIndex: 3,
-    explanation: "\"The little\" refers to the entire limited quantity of flour.",
+    explanation:
+        "\"The little\" refers to the entire limited quantity of flour.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-387",
-    question: "He has ___ knowledge of computers and cannot perform basic tasks.",
+    question:
+        "He has ___ knowledge of computers and cannot perform basic tasks.",
     options: ["A little", "Little", "Many", "Few"],
     correctIndex: 1,
     explanation: "\"Little\" expresses a shortage of knowledge.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-388",
-    question: "I have ___ experience in cooking, so I can prepare a simple meal.",
+    question:
+        "I have ___ experience in cooking, so I can prepare a simple meal.",
     options: ["Few", "Many", "A little", "Every"],
     correctIndex: 2,
     explanation: "\"A little\" indicates some useful experience.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-389",
-    question: "The traveller drank ___ water he had, emptying his bottle completely.",
+    question:
+        "The traveller drank ___ water he had, emptying his bottle completely.",
     options: ["The little", "Few", "Many", "Every"],
     correctIndex: 0,
-    explanation: "\"The little\" refers to all the water in his limited supply.",
+    explanation:
+        "\"The little\" refers to all the water in his limited supply.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-390",
@@ -2742,14 +3060,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-392",
-    question: "She donated ___ wealth she possessed, keeping nothing for herself.",
+    question:
+        "She donated ___ wealth she possessed, keeping nothing for herself.",
     options: ["Few", "Many", "The little", "Every"],
     correctIndex: 2,
     explanation: "\"The little\" refers to the whole of her limited wealth.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-393",
-    question: "There is ___ food in the house, so we cannot feed all the guests.",
+    question:
+        "There is ___ food in the house, so we cannot feed all the guests.",
     options: ["Little", "A little", "Many", "Few"],
     correctIndex: 0,
     explanation: "\"Little\" indicates an inadequate quantity of food.",
@@ -2759,28 +3079,33 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He has ___ confidence now and is ready to speak on stage.",
     options: ["Few", "Many", "Every", "A little"],
     correctIndex: 3,
-    explanation: "\"A little\" indicates some confidence and has a positive sense.",
+    explanation:
+        "\"A little\" indicates some confidence and has a positive sense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-395",
-    question: "She poured ___ oil she had into the pan, emptying the container.",
+    question:
+        "She poured ___ oil she had into the pan, emptying the container.",
     options: ["Few", "The little", "Many", "Every"],
     correctIndex: 1,
-    explanation: "\"The little\" refers to all the oil in the small available quantity.",
+    explanation:
+        "\"The little\" refers to all the oil in the small available quantity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-396",
     question: "The patient showed ___ improvement, which worried the doctor.",
     options: ["A little", "Many", "Little", "Few"],
     correctIndex: 2,
-    explanation: "\"Little\" indicates that the improvement was disappointingly small.",
+    explanation:
+        "\"Little\" indicates that the improvement was disappointingly small.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-397",
     question: "There is ___ space in my bag, enough for another notebook.",
     options: ["A little", "A few", "Many", "Every"],
     correctIndex: 0,
-    explanation: "\"A little\" indicates a small but sufficient amount of space.",
+    explanation:
+        "\"A little\" indicates a small but sufficient amount of space.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-398",
@@ -2791,7 +3116,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-399",
-    question: "She has ___ interest in sports and rarely participates in games.",
+    question:
+        "She has ___ interest in sports and rarely participates in games.",
     options: ["A little", "Little", "Many", "Few"],
     correctIndex: 1,
     explanation: "\"Little\" indicates a very small degree of interest.",
@@ -2808,14 +3134,16 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He has very ___ patience with careless behaviour.",
     options: ["Few", "Little", "A little", "Many"],
     correctIndex: 1,
-    explanation: "\"Very little\" indicates an extremely small amount of patience.",
+    explanation:
+        "\"Very little\" indicates an extremely small amount of patience.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-402",
     question: "Please add ___ salt to the soup.",
     options: ["A little", "A few", "Many", "Every"],
     correctIndex: 0,
-    explanation: "\"A little\" expresses a small quantity of an uncountable noun.",
+    explanation:
+        "\"A little\" expresses a small quantity of an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-403",
@@ -2833,7 +3161,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-405",
-    question: "We have ___ fuel left, enough to reach the nearest petrol station.",
+    question:
+        "We have ___ fuel left, enough to reach the nearest petrol station.",
     options: ["A little", "A few", "Many", "Every"],
     correctIndex: 0,
     explanation: "\"A little\" indicates a small but sufficient quantity.",
@@ -2843,19 +3172,26 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He invested ___ capital he possessed in his business, keeping none in reserve.",
     options: ["Few", "The little", "Many", "Every"],
     correctIndex: 1,
-    explanation: "\"The little\" refers to the entire limited amount of capital.",
+    explanation:
+        "\"The little\" refers to the entire limited amount of capital.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-407",
     question: "Which determiner means \"hardly any\" with uncountable nouns?",
     options: ["A few", "The little", "A little", "Little"],
     correctIndex: 3,
-    explanation: "\"Little\" expresses a very small quantity with a negative meaning.",
+    explanation:
+        "\"Little\" expresses a very small quantity with a negative meaning.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-408",
     question: "Which sentence expresses a positive sense of quantity?",
-    options: ["There is hardly any water.", "There is very little water.", "There is a little water.", "There is no water."],
+    options: [
+      "There is hardly any water.",
+      "There is very little water.",
+      "There is a little water.",
+      "There is no water.",
+    ],
     correctIndex: 2,
     explanation: "\"A little\" emphasises that some water is available.",
   ),
@@ -2864,21 +3200,34 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which expression refers to an entire specific small quantity?",
     options: ["The little", "Little", "A little", "Many"],
     correctIndex: 0,
-    explanation: "\"The little\" refers to the whole of an identified small quantity.",
+    explanation:
+        "\"The little\" refers to the whole of an identified small quantity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-410",
     question: "Which sentence correctly uses \"a little\"?",
-    options: ["She bought a little pencils.", "She added a little butter.", "She collected a little stamps.", "She invited a little friends."],
+    options: [
+      "She bought a little pencils.",
+      "She added a little butter.",
+      "She collected a little stamps.",
+      "She invited a little friends.",
+    ],
     correctIndex: 1,
-    explanation: "\"Butter\" is uncountable and can be modified by \"a little\".",
+    explanation:
+        "\"Butter\" is uncountable and can be modified by \"a little\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-411",
     question: "Which sentence contains an incorrect determiner?",
-    options: ["He has little experience.", "She needs a little rest.", "There is little hope.", "He bought a little chairs."],
+    options: [
+      "He has little experience.",
+      "She needs a little rest.",
+      "There is little hope.",
+      "He bought a little chairs.",
+    ],
     correctIndex: 3,
-    explanation: "\"Chairs\" is a plural countable noun and requires \"a few\".",
+    explanation:
+        "\"Chairs\" is a plural countable noun and requires \"a few\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-412",
@@ -2911,41 +3260,67 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-416",
     question: "Identify the incorrect expression.",
-    options: ["Little knowledge", "A little milk", "A little apples", "The little money available"],
+    options: [
+      "Little knowledge",
+      "A little milk",
+      "A little apples",
+      "The little money available",
+    ],
     correctIndex: 2,
     explanation: "The plural countable noun \"apples\" requires \"a few\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-417",
     question: "What does \"little progress\" suggest?",
-    options: ["Hardly any progress", "A large amount of progress", "Complete success", "Several achievements"],
+    options: [
+      "Hardly any progress",
+      "A large amount of progress",
+      "Complete success",
+      "Several achievements",
+    ],
     correctIndex: 0,
     explanation: "\"Little\" emphasises the inadequacy of the amount.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-418",
     question: "What does \"the little information available\" mean?",
-    options: ["No information is available.", "Unlimited information is available.", "Several documents are available.", "All of the small amount of information available."],
+    options: [
+      "No information is available.",
+      "Unlimited information is available.",
+      "Several documents are available.",
+      "All of the small amount of information available.",
+    ],
     correctIndex: 3,
     explanation: "\"The little\" identifies an entire limited quantity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-419",
     question: "Which type of noun normally follows \"little\", \"a little\" and \"the little\" when they express quantity?",
-    options: ["Plural countable nouns", "Uncountable nouns", "Proper nouns", "Singular countable nouns"],
+    options: [
+      "Plural countable nouns",
+      "Uncountable nouns",
+      "Proper nouns",
+      "Singular countable nouns",
+    ],
     correctIndex: 1,
     explanation: "These determiners express amounts rather than numbers of individual objects.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-420",
     question: "Which statement correctly distinguishes \"little\", \"a little\" and \"the little\"?",
-    options: ["All three indicate a large quantity.", "All three have exactly the same meaning.", "\"Little\" means hardly any, \"a little\" means some, and \"the little\" means the entire specific small amount.", "All three are used exclusively with plural countable nouns."],
+    options: [
+      "All three indicate a large quantity.",
+      "All three have exactly the same meaning.",
+      "\"Little\" means hardly any, \"a little\" means some, and \"the little\" means the entire specific small amount.",
+      "All three are used exclusively with plural countable nouns.",
+    ],
     correctIndex: 2,
     explanation: "These determiners differ in their meaning and definiteness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-421",
-    question: "___ student must bring an identity card to the examination hall.",
+    question:
+        "___ student must bring an identity card to the examination hall.",
     options: ["Every", "Many", "Much", "Those"],
     correctIndex: 0,
     explanation: "\"Every\" refers to all members of a group individually.",
@@ -2955,7 +3330,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ of the five players received a medal.",
     options: ["Every", "Much", "Each", "Any"],
     correctIndex: 2,
-    explanation: "\"Each of\" refers individually to members of a specified group.",
+    explanation:
+        "\"Each of\" refers individually to members of a specified group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-423",
@@ -2969,7 +3345,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ of the two answers is correct; both are wrong.",
     options: ["Either", "Every", "Both", "Neither"],
     correctIndex: 3,
-    explanation: "\"Neither\" means not one and not the other of two alternatives.",
+    explanation:
+        "\"Neither\" means not one and not the other of two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-425",
@@ -2997,7 +3374,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "___ candidate was selected because both failed the interview.",
     options: ["Either", "Both", "Neither", "Many"],
     correctIndex: 2,
-    explanation: "\"Neither\" indicates that both candidates were unsuccessful.",
+    explanation:
+        "\"Neither\" indicates that both candidates were unsuccessful.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-429",
@@ -3015,7 +3393,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-431",
-    question: "___ side of the road has a footpath; there is one on both sides.",
+    question:
+        "___ side of the road has a footpath; there is one on both sides.",
     options: ["Neither", "Either", "Many", "Much"],
     correctIndex: 1,
     explanation: "\"Either side\" can mean each of the two sides.",
@@ -3030,23 +3409,35 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-433",
     question: "Which sentence correctly uses \"every\"?",
-    options: ["Every student is present.", "Every students are present.", "Every student are present.", "Every of students is present."],
+    options: [
+      "Every student is present.",
+      "Every students are present.",
+      "Every student are present.",
+      "Every of students is present.",
+    ],
     correctIndex: 0,
     explanation: "\"Every\" is followed by a singular countable noun and a singular verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-434",
     question: "Which sentence correctly uses \"each\"?",
-    options: ["Each of student is ready.", "Each of the student are ready.", "Each of students is ready.", "Each of the students is ready."],
+    options: [
+      "Each of student is ready.",
+      "Each of the student are ready.",
+      "Each of students is ready.",
+      "Each of the students is ready.",
+    ],
     correctIndex: 3,
-    explanation: "\"Each of\" can be followed by \"the\" and a plural countable noun.",
+    explanation:
+        "\"Each of\" can be followed by \"the\" and a plural countable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-435",
     question: "___ of the two brothers received a separate certificate.",
     options: ["Every", "Each", "Much", "Many"],
     correctIndex: 1,
-    explanation: "\"Each\" can refer individually to the members of a group of two.",
+    explanation:
+        "\"Each\" can refer individually to the members of a group of two.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-436",
@@ -3074,7 +3465,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "The examiner checked ___ of the answer sheets individually.",
     options: ["Every", "Each", "Much", "Little"],
     correctIndex: 1,
-    explanation: "\"Each of\" emphasises separate consideration of individual items.",
+    explanation:
+        "\"Each of\" emphasises separate consideration of individual items.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-440",
@@ -3114,14 +3506,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-445",
     question: "Which sentence correctly uses \"either\"?",
-    options: ["You may take either book.", "You may take either books.", "You may take either a book.", "You may take either of book."],
+    options: [
+      "You may take either book.",
+      "You may take either books.",
+      "You may take either a book.",
+      "You may take either of book.",
+    ],
     correctIndex: 0,
     explanation: "\"Either\" directly modifies a singular countable noun when referring to two alternatives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-446",
     question: "Which sentence correctly uses \"neither\"?",
-    options: ["Neither answers is correct.", "Neither of answer is correct.", "Neither of the answer are correct.", "Neither answer is correct."],
+    options: [
+      "Neither answers is correct.",
+      "Neither of answer is correct.",
+      "Neither of the answer are correct.",
+      "Neither answer is correct.",
+    ],
     correctIndex: 3,
     explanation: "\"Neither\" directly modifies a singular countable noun.",
   ),
@@ -3156,7 +3558,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-451",
     question: "Which group contains only distributive determiners?",
-    options: ["My, your, his, her", "Each, every, either, neither", "This, that, these, those", "A, an, the"],
+    options: [
+      "My, your, his, her",
+      "Each, every, either, neither",
+      "This, that, these, those",
+      "A, an, the",
+    ],
     correctIndex: 1,
     explanation: "Distributive determiners refer to members or alternatives individually.",
   ),
@@ -3170,14 +3577,24 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-453",
     question: "Which expression is correct?",
-    options: ["Every one of the children", "Every of the children", "Every children", "Every of children"],
+    options: [
+      "Every one of the children",
+      "Every of the children",
+      "Every children",
+      "Every of children",
+    ],
     correctIndex: 0,
     explanation: "\"Every one of\" is used before a specified plural group.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-454",
     question: "Which sentence contains an incorrect distributive determiner?",
-    options: ["Each player received a prize.", "Every student has a notebook.", "Either answer is acceptable.", "Neither answers is correct."],
+    options: [
+      "Each player received a prize.",
+      "Every student has a notebook.",
+      "Either answer is acceptable.",
+      "Neither answers is correct.",
+    ],
     correctIndex: 3,
     explanation: "\"Neither\" directly modifies the singular noun \"answer\".",
   ),
@@ -3186,12 +3603,18 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "The two sisters received one gift ___.",
     options: ["Every", "Each", "Much", "Neither"],
     correctIndex: 1,
-    explanation: "\"Each\" indicates that both sisters received individual gifts.",
+    explanation:
+        "\"Each\" indicates that both sisters received individual gifts.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-456",
     question: "Which expression correctly indicates a recurring interval?",
-    options: ["Each of two day", "Much two days", "Every two days", "Many two days"],
+    options: [
+      "Each of two day",
+      "Much two days",
+      "Every two days",
+      "Many two days",
+    ],
     correctIndex: 2,
     explanation: "\"Every\" can modify numerical expressions to indicate regular intervals.",
   ),
@@ -3205,21 +3628,36 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-458",
     question: "Which sentence correctly uses a distributive determiner?",
-    options: ["Every boys has a bicycle.", "Each students has a pen.", "Neither books is useful.", "Each student has a pen."],
+    options: [
+      "Every boys has a bicycle.",
+      "Each students has a pen.",
+      "Neither books is useful.",
+      "Each student has a pen.",
+    ],
     correctIndex: 3,
     explanation: "\"Each\" directly modifies a singular countable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-459",
     question: "What is the main function of distributive determiners?",
-    options: ["To indicate ownership", "To refer to members or alternatives individually", "To indicate distance from the speaker", "To describe the tense of a verb"],
+    options: [
+      "To indicate ownership",
+      "To refer to members or alternatives individually",
+      "To indicate distance from the speaker",
+      "To describe the tense of a verb",
+    ],
     correctIndex: 1,
     explanation: "Distributive determiners consider individuals or alternatives separately.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-460",
     question: "Which statement about distributive determiners is correct?",
-    options: ["They are used exclusively with uncountable nouns.", "They always require plural verbs.", "\"Each\" and \"every\" refer to individuals, while \"either\" and \"neither\" commonly refer to two alternatives.", "They always indicate possession."],
+    options: [
+      "They are used exclusively with uncountable nouns.",
+      "They always require plural verbs.",
+      "\"Each\" and \"every\" refer to individuals, while \"either\" and \"neither\" commonly refer to two alternatives.",
+      "They always indicate possession.",
+    ],
     correctIndex: 2,
     explanation: "Distributive determiners express individual reference and selection or exclusion.",
   ),
@@ -3242,7 +3680,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "The children have packed ___ schoolbags.",
     options: ["They", "Their", "Theirs", "Them"],
     correctIndex: 1,
-    explanation: "\"Their\" is the possessive determiner corresponding to \"they\".",
+    explanation:
+        "\"Their\" is the possessive determiner corresponding to \"they\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-464",
@@ -3263,7 +3702,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "He has very ___ experience in managing a business.",
     options: ["Few", "A little", "Little", "Many"],
     correctIndex: 2,
-    explanation: "\"Very little\" indicates a small amount of uncountable experience.",
+    explanation:
+        "\"Very little\" indicates a small amount of uncountable experience.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-467",
@@ -3291,7 +3731,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "The company has introduced ___ new policy.",
     options: ["It's", "It", "Its", "Itself"],
     correctIndex: 2,
-    explanation: "\"Its\" is the possessive determiner corresponding to \"it\".",
+    explanation:
+        "\"Its\" is the possessive determiner corresponding to \"it\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-471",
@@ -3310,7 +3751,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-473",
     question: "Which sentence correctly uses a determiner?",
-    options: ["She has a few notebooks.", "She has much notebooks.", "She has a little notebooks.", "She has every notebooks."],
+    options: [
+      "She has a few notebooks.",
+      "She has much notebooks.",
+      "She has a little notebooks.",
+      "She has every notebooks.",
+    ],
     correctIndex: 0,
     explanation: "\"A few\" modifies plural countable nouns.",
   ),
@@ -3333,7 +3779,8 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "We are proud of ___ achievements.",
     options: ["Ours", "Us", "We", "Our"],
     correctIndex: 3,
-    explanation: "\"Our\" is the possessive determiner corresponding to \"we\".",
+    explanation:
+        "\"Our\" is the possessive determiner corresponding to \"we\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-477",
@@ -3359,7 +3806,12 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-480",
     question: "Which sentence contains an incorrect determiner?",
-    options: ["He has many friends.", "She needs some help.", "Every student is ready.", "I have much books."],
+    options: [
+      "He has many friends.",
+      "She needs some help.",
+      "Every student is ready.",
+      "I have much books.",
+    ],
     correctIndex: 3,
     explanation: "\"Books\" is a plural countable noun and requires \"many\".",
   ),
@@ -3394,16 +3846,23 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-485",
     question: "Which sentence correctly uses a possessive determiner?",
-    options: ["She has completed her homework.", "She has completed hers homework.", "She has completed herself homework.", "She has completed she homework."],
+    options: [
+      "She has completed her homework.",
+      "She has completed hers homework.",
+      "She has completed herself homework.",
+      "She has completed she homework.",
+    ],
     correctIndex: 0,
-    explanation: "\"Her\" is the possessive determiner used before \"homework\".",
+    explanation:
+        "\"Her\" is the possessive determiner used before \"homework\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-486",
     question: "There is very ___ water in the tank.",
     options: ["Few", "Many", "Little", "A few"],
     correctIndex: 2,
-    explanation: "\"Very little\" indicates a small quantity of an uncountable noun.",
+    explanation:
+        "\"Very little\" indicates a small quantity of an uncountable noun.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-487",
@@ -3424,19 +3883,26 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "I have ___ minutes to spare, so I can help you.",
     options: ["A few", "Much", "A little", "Every"],
     correctIndex: 0,
-    explanation: "\"A few\" indicates a small but sufficient number of minutes.",
+    explanation:
+        "\"A few\" indicates a small but sufficient number of minutes.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-490",
     question: "Identify the determiner in the sentence: \"Those children are playing outside.\"",
     options: ["Children", "Playing", "Those", "Outside"],
     correctIndex: 2,
-    explanation: "\"Those\" is a demonstrative determiner modifying \"children\".",
+    explanation:
+        "\"Those\" is a demonstrative determiner modifying \"children\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-491",
     question: "Which sentence correctly omits an article?",
-    options: ["She speaks the English fluently.", "She speaks English fluently.", "She speaks an English fluently.", "She speaks a English fluently."],
+    options: [
+      "She speaks the English fluently.",
+      "She speaks English fluently.",
+      "She speaks an English fluently.",
+      "She speaks a English fluently.",
+    ],
     correctIndex: 1,
     explanation: "Names of languages generally do not require articles.",
   ),
@@ -3452,12 +3918,18 @@ const List<EnglishGrammarMcq> chapter06Questions = [
     question: "Which determiner is used before an indefinite singular countable noun beginning with a consonant sound?",
     options: ["A", "An", "Many", "Much"],
     correctIndex: 0,
-    explanation: "The indefinite article \"a\" is used before consonant sounds.",
+    explanation:
+        "The indefinite article \"a\" is used before consonant sounds.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-494",
     question: "Which sentence correctly uses a demonstrative determiner?",
-    options: ["This flowers are beautiful.", "Those flower is beautiful.", "These flowers are beautiful.", "That flowers are beautiful."],
+    options: [
+      "This flowers are beautiful.",
+      "Those flower is beautiful.",
+      "These flowers are beautiful.",
+      "That flowers are beautiful.",
+    ],
     correctIndex: 2,
     explanation: "\"These\" agrees with the plural noun \"flowers\".",
   ),
@@ -3471,35 +3943,63 @@ const List<EnglishGrammarMcq> chapter06Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-496",
     question: "Which sentence correctly uses an indefinite article?",
-    options: ["He is an university student.", "She is a engineer.", "He is a honest man.", "She is an intelligent student."],
+    options: [
+      "He is an university student.",
+      "She is a engineer.",
+      "He is a honest man.",
+      "She is an intelligent student.",
+    ],
     correctIndex: 3,
-    explanation: "\"Intelligent\" begins with a vowel sound and requires \"an\".",
+    explanation:
+        "\"Intelligent\" begins with a vowel sound and requires \"an\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-497",
     question: "Which expression is grammatically correct?",
-    options: ["Much information", "Many information", "A few information", "Every information"],
+    options: [
+      "Much information",
+      "Many information",
+      "A few information",
+      "Every information",
+    ],
     correctIndex: 0,
-    explanation: "\"Information\" is uncountable and can be modified by \"much\".",
+    explanation:
+        "\"Information\" is uncountable and can be modified by \"much\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-498",
     question: "Which group contains only demonstrative determiners?",
-    options: ["Some, any, much, many", "My, your, his, her", "This, that, these, those", "Each, every, either, neither"],
+    options: [
+      "Some, any, much, many",
+      "My, your, his, her",
+      "This, that, these, those",
+      "Each, every, either, neither",
+    ],
     correctIndex: 2,
     explanation: "Demonstrative determiners identify nouns according to number and relative distance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-499",
     question: "Which sentence contains no determiner error?",
-    options: ["Every students has a notebook.", "Each student has a notebook.", "She bought an useful book.", "He has many money."],
+    options: [
+      "Every students has a notebook.",
+      "Each student has a notebook.",
+      "She bought an useful book.",
+      "He has many money.",
+    ],
     correctIndex: 1,
-    explanation: "\"Each\" correctly modifies the singular countable noun \"student\".",
+    explanation:
+        "\"Each\" correctly modifies the singular countable noun \"student\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-06-500",
     question: "Which statement correctly defines determiners?",
-    options: ["Determiners are words that describe actions.", "Determiners are words that connect independent clauses.", "Determiners are words that always replace nouns.", "Determiners are words that introduce nouns or noun phrases and indicate reference, possession, quantity or distribution."],
+    options: [
+      "Determiners are words that describe actions.",
+      "Determiners are words that connect independent clauses.",
+      "Determiners are words that always replace nouns.",
+      "Determiners are words that introduce nouns or noun phrases and indicate reference, possession, quantity or distribution.",
+    ],
     correctIndex: 3,
     explanation: "Articles, demonstratives, possessives, quantifiers and distributives are common types of determiners.",
   ),

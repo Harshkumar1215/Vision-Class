@@ -30,12 +30,15 @@ void main() {
   });
 
   test('English Grammar records have unique IDs and valid answers', () {
-    final questions = class10EnglishGrammarChapters.expand((chapter) => chapter.$2);
+    final questions = class10EnglishGrammarChapters.expand(
+      (chapter) => chapter.$2,
+    );
     expect(questions, hasLength(9226));
     expect(questions.map((question) => question.id).toSet(), hasLength(9226));
     expect(
       questions.every(
-        (question) => question.options.length == 4 &&
+        (question) =>
+            question.options.length == 4 &&
             question.correctIndex >= 0 &&
             question.correctIndex < question.options.length,
       ),

@@ -85,7 +85,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "I wish ___ a successful person.",
     options: ["Becoming", "Became", "Becomes", "To become"],
     correctIndex: 3,
-    explanation: "\"Wish\" can be followed by a to-infinitive to express a desire.",
+    explanation:
+        "\"Wish\" can be followed by a to-infinitive to express a desire.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-013",
@@ -106,7 +107,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She offered ___ my luggage.",
     options: ["Carrying", "To carry", "Carried", "Carries"],
     correctIndex: 1,
-    explanation: "\"Offer\" is followed by a to-infinitive when offering assistance.",
+    explanation:
+        "\"Offer\" is followed by a to-infinitive when offering assistance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-016",
@@ -120,7 +122,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "They intend ___ a new house.",
     options: ["To build", "Built", "Builds", "Build"],
     correctIndex: 0,
-    explanation: "\"Intend\" can be followed by a to-infinitive to express a plan.",
+    explanation:
+        "\"Intend\" can be followed by a to-infinitive to express a plan.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-018",
@@ -141,7 +144,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The boy forgot ___ his homework.",
     options: ["Did", "Does", "To do", "Done"],
     correctIndex: 2,
-    explanation: "\"Forget to do\" means failing to remember a necessary action.",
+    explanation:
+        "\"Forget to do\" means failing to remember a necessary action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-021",
@@ -176,7 +180,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "We arranged ___ the principal.",
     options: ["Meeting", "Met", "Meets", "To meet"],
     correctIndex: 3,
-    explanation: "\"Arrange\" can be followed by a to-infinitive when making plans.",
+    explanation:
+        "\"Arrange\" can be followed by a to-infinitive when making plans.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-026",
@@ -190,7 +195,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He prepared ___ the interview.",
     options: ["Attending", "Attended", "To attend", "Attends"],
     correctIndex: 2,
-    explanation: "\"Prepare to attend\" expresses readiness for a future action.",
+    explanation:
+        "\"Prepare to attend\" expresses readiness for a future action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-028",
@@ -218,7 +224,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The teacher encouraged us ___ harder.",
     options: ["Studied", "Studying", "To study", "Studies"],
     correctIndex: 2,
-    explanation: "\"Encourage someone to do something\" requires a to-infinitive.",
+    explanation:
+        "\"Encourage someone to do something\" requires a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-032",
@@ -253,7 +260,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He persuaded his friend ___ the competition.",
     options: ["Joined", "To join", "Joins", "Join"],
     correctIndex: 1,
-    explanation: "\"Persuade someone to do something\" requires a to-infinitive.",
+    explanation:
+        "\"Persuade someone to do something\" requires a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-037",
@@ -288,7 +296,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He went to the market ___ vegetables.",
     options: ["Bought", "Buying", "Buys", "To buy"],
     correctIndex: 3,
-    explanation: "The to-infinitive expresses the purpose of going to the market.",
+    explanation:
+        "The to-infinitive expresses the purpose of going to the market.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-042",
@@ -309,7 +318,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He visited the library ___ some books.",
     options: ["Borrowed", "To borrow", "Borrows", "Borrow"],
     correctIndex: 1,
-    explanation: "The infinitive indicates the purpose of visiting the library.",
+    explanation:
+        "The infinitive indicates the purpose of visiting the library.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-045",
@@ -358,7 +368,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "This question is easy ___.",
     options: ["Solving", "To solve", "Solved", "Solves"],
     correctIndex: 1,
-    explanation: "Adjectives such as \"easy\" can be followed by a to-infinitive.",
+    explanation:
+        "Adjectives such as \"easy\" can be followed by a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-052",
@@ -400,7 +411,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She was delighted ___ the prize.",
     options: ["Received", "Receives", "Receive", "To receive"],
     correctIndex: 3,
-    explanation: "The adjective \"delighted\" can be followed by a to-infinitive.",
+    explanation:
+        "The adjective \"delighted\" can be followed by a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-058",
@@ -421,7 +433,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "It is necessary ___ regularly.",
     options: ["Studied", "Studies", "Study", "To study"],
     correctIndex: 3,
-    explanation: "\"It is necessary to study\" uses a to-infinitive after an adjective.",
+    explanation:
+        "\"It is necessary to study\" uses a to-infinitive after an adjective.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-061",
@@ -447,7 +460,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-064",
     question: "Which sentence contains a to-infinitive?",
-    options: ["She enjoys dancing.", "He plays cricket.", "They are studying.", "I want to sleep."],
+    options: [
+      "She enjoys dancing.",
+      "He plays cricket.",
+      "They are studying.",
+      "I want to sleep.",
+    ],
     correctIndex: 3,
     explanation: "\"To sleep\" is a to-infinitive.",
   ),
@@ -461,28 +479,49 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-066",
     question: "Which sentence correctly uses a to-infinitive?",
-    options: ["He wants to goes home.", "He wants to go home.", "He wants to went home.", "He wants to going home."],
+    options: [
+      "He wants to goes home.",
+      "He wants to go home.",
+      "He wants to went home.",
+      "He wants to going home.",
+    ],
     correctIndex: 1,
     explanation: "A to-infinitive requires the base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-067",
     question: "What is the basic structure of a to-infinitive?",
-    options: ["To + past participle", "To + past tense", "To + -ing form", "To + base form of the verb"],
+    options: [
+      "To + past participle",
+      "To + past tense",
+      "To + -ing form",
+      "To + base form of the verb",
+    ],
     correctIndex: 3,
-    explanation: "The simple to-infinitive is formed using \"to\" and the base verb.",
+    explanation:
+        "The simple to-infinitive is formed using \"to\" and the base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-068",
     question: "Identify the function of \"to help\" in the sentence: \"He came to help me.\"",
-    options: ["Expressing purpose", "Expressing possession", "Expressing past tense", "Expressing comparison"],
+    options: [
+      "Expressing purpose",
+      "Expressing possession",
+      "Expressing past tense",
+      "Expressing comparison",
+    ],
     correctIndex: 0,
     explanation: "\"To help me\" explains why he came.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-069",
     question: "Which sentence uses a to-infinitive as its subject?",
-    options: ["She wants to dance.", "He came to study.", "To forgive is noble.", "They decided to leave."],
+    options: [
+      "She wants to dance.",
+      "He came to study.",
+      "To forgive is noble.",
+      "They decided to leave.",
+    ],
     correctIndex: 2,
     explanation: "\"To forgive\" functions as the subject of the sentence.",
   ),
@@ -547,19 +586,30 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He promised ___ the secret.",
     options: ["Not revealed", "Not revealing", "Not to reveal", "Not reveals"],
     correctIndex: 2,
-    explanation: "\"Promise not to reveal\" expresses a commitment to avoid an action.",
+    explanation:
+        "\"Promise not to reveal\" expresses a commitment to avoid an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-079",
     question: "Which sentence correctly uses an infinitive of purpose?",
-    options: ["She went to the shop to buy milk.", "She went to the shop to bought milk.", "She went to the shop to buying milk.", "She went to the shop to buys milk."],
+    options: [
+      "She went to the shop to buy milk.",
+      "She went to the shop to bought milk.",
+      "She went to the shop to buying milk.",
+      "She went to the shop to buys milk.",
+    ],
     correctIndex: 0,
     explanation: "\"To buy milk\" expresses the purpose of going to the shop.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-080",
     question: "Which statement about to-infinitives is correct?",
-    options: ["They always indicate past tense.", "They always function as finite verbs.", "They must end in -ing.", "They can function as nouns, modifiers or expressions of purpose."],
+    options: [
+      "They always indicate past tense.",
+      "They always function as finite verbs.",
+      "They must end in -ing.",
+      "They can function as nouns, modifiers or expressions of purpose.",
+    ],
     correctIndex: 3,
     explanation: "To-infinitives are non-finite verb forms with several grammatical functions.",
   ),
@@ -575,7 +625,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "You must ___ your homework.",
     options: ["Complete", "To complete", "Completed", "Completing"],
     correctIndex: 0,
-    explanation: "\"Must\" is followed by the base form of the verb without \"to\".",
+    explanation:
+        "\"Must\" is followed by the base form of the verb without \"to\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-083",
@@ -596,7 +647,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She will ___ the competition.",
     options: ["Join", "Joining", "To join", "Joined"],
     correctIndex: 0,
-    explanation: "The modal auxiliary \"will\" is followed by the base form of a verb.",
+    explanation:
+        "The modal auxiliary \"will\" is followed by the base form of a verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-086",
@@ -638,14 +690,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The teacher made him ___ the answer again.",
     options: ["To write", "Writing", "Wrote", "Write"],
     correctIndex: 3,
-    explanation: "In active constructions, \"make + object\" takes a bare infinitive.",
+    explanation:
+        "In active constructions, \"make + object\" takes a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-092",
     question: "Let the children ___ outside.",
     options: ["Playing", "Play", "To play", "Played"],
     correctIndex: 1,
-    explanation: "The verb \"let\" is followed by an object and a bare infinitive.",
+    explanation:
+        "The verb \"let\" is followed by an object and a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-093",
@@ -659,7 +713,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "You had better ___ a doctor.",
     options: ["To consult", "Consulted", "Consult", "Consulting"],
     correctIndex: 2,
-    explanation: "The expression \"had better\" is followed by a bare infinitive.",
+    explanation:
+        "The expression \"had better\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-095",
@@ -673,14 +728,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She did not ___ the answer.",
     options: ["To know", "Know", "Knew", "Knowing"],
     correctIndex: 1,
-    explanation: "The auxiliary \"did\" is followed by the base form of the verb.",
+    explanation:
+        "The auxiliary \"did\" is followed by the base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-097",
     question: "Does he ___ cricket?",
     options: ["Play", "Plays", "To play", "Played"],
     correctIndex: 0,
-    explanation: "The auxiliary \"does\" requires the base form of the main verb.",
+    explanation:
+        "The auxiliary \"does\" requires the base form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-098",
@@ -715,7 +772,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She dare not ___ against her parents.",
     options: ["To speak", "Spoke", "Speaking", "Speak"],
     correctIndex: 3,
-    explanation: "The modal expression \"dare not\" is followed by a bare infinitive.",
+    explanation:
+        "The modal expression \"dare not\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-103",
@@ -750,7 +808,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "I would rather ___ than complain.",
     options: ["To work", "Working", "Work", "Worked"],
     correctIndex: 2,
-    explanation: "\"Would rather\" takes a bare infinitive when expressing preference.",
+    explanation:
+        "\"Would rather\" takes a bare infinitive when expressing preference.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-108",
@@ -778,7 +837,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Did she ___ the competition?",
     options: ["Won", "Win", "Winning", "To win"],
     correctIndex: 1,
-    explanation: "The auxiliary \"did\" requires the base form of the main verb.",
+    explanation:
+        "The auxiliary \"did\" requires the base form of the main verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-112",
@@ -813,7 +873,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "You had better not ___ late.",
     options: ["Arriving", "To arrive", "Arrive", "Arrived"],
     correctIndex: 2,
-    explanation: "The negative expression \"had better not\" takes a bare infinitive.",
+    explanation:
+        "The negative expression \"had better not\" takes a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-117",
@@ -827,7 +888,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Can you ___ this problem?",
     options: ["Solve", "To solve", "Solved", "Solving"],
     correctIndex: 0,
-    explanation: "The modal verb \"can\" is followed by the base form of the verb.",
+    explanation:
+        "The modal verb \"can\" is followed by the base form of the verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-119",
@@ -846,21 +908,34 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-121",
     question: "Which sentence contains a bare infinitive after a modal verb?",
-    options: ["She enjoys reading.", "He wants to travel.", "They are playing.", "She can swim."],
+    options: [
+      "She enjoys reading.",
+      "He wants to travel.",
+      "They are playing.",
+      "She can swim.",
+    ],
     correctIndex: 3,
-    explanation: "\"Swim\" is a bare infinitive following the modal auxiliary \"can\".",
+    explanation:
+        "\"Swim\" is a bare infinitive following the modal auxiliary \"can\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-122",
-    question: "Identify the bare infinitive: \"You should respect your elders.\"",
+    question:
+        "Identify the bare infinitive: \"You should respect your elders.\"",
     options: ["Respect", "Should", "Elders", "Your"],
     correctIndex: 0,
-    explanation: "\"Respect\" is the base form of the verb following \"should\".",
+    explanation:
+        "\"Respect\" is the base form of the verb following \"should\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-123",
     question: "Which sentence correctly uses a bare infinitive?",
-    options: ["Let him to speak.", "Let him speaking.", "Let him speak.", "Let him speaks."],
+    options: [
+      "Let him to speak.",
+      "Let him speaking.",
+      "Let him speak.",
+      "Let him speaks.",
+    ],
     correctIndex: 2,
     explanation: "\"Let + object\" is followed by a bare infinitive.",
   ),
@@ -874,21 +949,37 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-125",
     question: "Identify the incorrect sentence.",
-    options: ["He can to swim.", "She must study.", "They should work.", "We may leave."],
+    options: [
+      "He can to swim.",
+      "She must study.",
+      "They should work.",
+      "We may leave.",
+    ],
     correctIndex: 0,
     explanation: "The correct sentence is \"He can swim\" because \"can\" takes a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-126",
     question: "Which sentence correctly uses the causative verb \"make\"?",
-    options: ["She made me to wait.", "She made me waited.", "She made me waits.", "She made me wait."],
+    options: [
+      "She made me to wait.",
+      "She made me waited.",
+      "She made me waits.",
+      "She made me wait.",
+    ],
     correctIndex: 3,
-    explanation: "The active construction \"make + object\" requires a bare infinitive.",
+    explanation:
+        "The active construction \"make + object\" requires a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-127",
     question: "Which sentence correctly uses \"would rather\"?",
-    options: ["I would rather to sleep.", "I would rather sleep.", "I would rather sleeping.", "I would rather slept."],
+    options: [
+      "I would rather to sleep.",
+      "I would rather sleep.",
+      "I would rather sleeping.",
+      "I would rather slept.",
+    ],
     correctIndex: 1,
     explanation: "\"Would rather\" takes a bare infinitive.",
   ),
@@ -901,15 +992,26 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-129",
-    question: "Which sentence uses a bare infinitive after a verb of perception?",
-    options: ["I saw him enter the room.", "I wanted him to enter the room.", "He decided to enter the room.", "He entered the room."],
+    question:
+        "Which sentence uses a bare infinitive after a verb of perception?",
+    options: [
+      "I saw him enter the room.",
+      "I wanted him to enter the room.",
+      "He decided to enter the room.",
+      "He entered the room.",
+    ],
     correctIndex: 0,
     explanation: "\"Enter\" is a bare infinitive following \"saw him\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-130",
     question: "What is a bare infinitive?",
-    options: ["A verb ending in -ing", "A verb in the simple past tense", "A verb preceded by the infinitive marker \"to\"", "The base form of a verb used without the infinitive marker \"to\""],
+    options: [
+      "A verb ending in -ing",
+      "A verb in the simple past tense",
+      "A verb preceded by the infinitive marker \"to\"",
+      "The base form of a verb used without the infinitive marker \"to\"",
+    ],
     correctIndex: 3,
     explanation: "A bare infinitive is a non-finite verb form without the marker \"to\".",
   ),
@@ -925,7 +1027,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He avoided ___ unnecessary mistakes.",
     options: ["Making", "To make", "Made", "Makes"],
     correctIndex: 0,
-    explanation: "\"Avoid\" is followed by a gerund when referring to an action.",
+    explanation:
+        "\"Avoid\" is followed by a gerund when referring to an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-133",
@@ -988,7 +1091,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She practises ___ English every day.",
     options: ["To speak", "Speaking", "Spoke", "Speaks"],
     correctIndex: 1,
-    explanation: "\"Practise\" is followed by a gerund when referring to an activity.",
+    explanation:
+        "\"Practise\" is followed by a gerund when referring to an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-142",
@@ -1058,21 +1162,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ is good for health.",
     options: ["Swim", "Swam", "Swims", "Swimming"],
     correctIndex: 3,
-    explanation: "The gerund \"swimming\" functions as the subject of the sentence.",
+    explanation:
+        "The gerund \"swimming\" functions as the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-152",
     question: "___ books improves vocabulary.",
     options: ["Reading", "Reads", "Read", "Has read"],
     correctIndex: 0,
-    explanation: "The gerund phrase \"reading books\" functions as the subject.",
+    explanation:
+        "The gerund phrase \"reading books\" functions as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-153",
     question: "___ regularly helps students perform better.",
     options: ["Studies", "Studied", "Studying", "Study"],
     correctIndex: 2,
-    explanation: "The gerund \"studying\" functions as the subject of the sentence.",
+    explanation:
+        "The gerund \"studying\" functions as the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-154",
@@ -1086,7 +1193,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ too much sugar is unhealthy.",
     options: ["Eating", "Eats", "Ate", "Eaten"],
     correctIndex: 0,
-    explanation: "The gerund phrase \"eating too much sugar\" functions as the subject.",
+    explanation:
+        "The gerund phrase \"eating too much sugar\" functions as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-156",
@@ -1114,14 +1222,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ lies destroys trust.",
     options: ["Telling", "Tells", "Told", "Tell"],
     correctIndex: 0,
-    explanation: "\"Telling lies\" is a gerund phrase functioning as the subject.",
+    explanation:
+        "\"Telling lies\" is a gerund phrase functioning as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-160",
     question: "___ new languages requires patience.",
     options: ["Learns", "Learned", "Learn", "Learning"],
     correctIndex: 3,
-    explanation: "The gerund phrase \"learning new languages\" acts as the subject.",
+    explanation:
+        "The gerund phrase \"learning new languages\" acts as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-161",
@@ -1133,7 +1243,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-162",
     question: "He is interested in ___ computers.",
-    options: ["Learning about", "To learn about", "Learned about", "Learns about"],
+    options: [
+      "Learning about",
+      "To learn about",
+      "Learned about",
+      "Learns about",
+    ],
     correctIndex: 0,
     explanation: "The preposition \"in\" is followed by a gerund when introducing an activity.",
   ),
@@ -1142,7 +1257,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She is good at ___ pictures.",
     options: ["To draw", "Drew", "Draws", "Drawing"],
     correctIndex: 3,
-    explanation: "A gerund follows the preposition \"at\" in this construction.",
+    explanation:
+        "A gerund follows the preposition \"at\" in this construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-164",
@@ -1156,7 +1272,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She succeeded in ___ the examination.",
     options: ["Passing", "To pass", "Passed", "Passes"],
     correctIndex: 0,
-    explanation: "\"Succeed in\" is followed by a gerund when referring to an action.",
+    explanation:
+        "\"Succeed in\" is followed by a gerund when referring to an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-166",
@@ -1198,7 +1315,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She is accustomed to ___ early.",
     options: ["Wake up", "Waking up", "Woke up", "Wakes up"],
     correctIndex: 1,
-    explanation: "\"Accustomed to\" contains a preposition followed by a gerund.",
+    explanation:
+        "\"Accustomed to\" contains a preposition followed by a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-172",
@@ -1212,7 +1330,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She is capable of ___ the work independently.",
     options: ["Completing", "To complete", "Completed", "Completes"],
     correctIndex: 0,
-    explanation: "\"Capable of\" is followed by a gerund when expressing ability.",
+    explanation:
+        "\"Capable of\" is followed by a gerund when expressing ability.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-174",
@@ -1226,7 +1345,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The students learned a lot by ___ questions.",
     options: ["To ask", "Asking", "Asked", "Asks"],
     correctIndex: 1,
-    explanation: "\"By + gerund\" expresses the method of performing an action.",
+    explanation:
+        "\"By + gerund\" expresses the method of performing an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-176",
@@ -1268,7 +1388,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "It is no use ___ over spilt milk.",
     options: ["Crying", "To crying", "Cried", "Cries"],
     correctIndex: 0,
-    explanation: "The expression \"it is no use\" is commonly followed by a gerund.",
+    explanation:
+        "The expression \"it is no use\" is commonly followed by a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-182",
@@ -1282,7 +1403,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She cannot help ___ at the funny joke.",
     options: ["To laugh", "Laughing", "Laughed", "Laughs"],
     correctIndex: 1,
-    explanation: "\"Cannot help + gerund\" means being unable to avoid an action.",
+    explanation:
+        "\"Cannot help + gerund\" means being unable to avoid an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-184",
@@ -1303,7 +1425,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She spends two hours ___ every evening.",
     options: ["To study", "Studied", "Studies", "Studying"],
     correctIndex: 3,
-    explanation: "\"Spend time + gerund\" describes how someone uses their time.",
+    explanation:
+        "\"Spend time + gerund\" describes how someone uses their time.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-187",
@@ -1324,7 +1447,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She feels like ___ a cup of coffee.",
     options: ["Having", "To have", "Had", "Has"],
     correctIndex: 0,
-    explanation: "\"Feel like\" is followed by a gerund when expressing a desire.",
+    explanation:
+        "\"Feel like\" is followed by a gerund when expressing a desire.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-190",
@@ -1338,7 +1462,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "He stopped ___ because it was harmful to his health.",
     options: ["To smoke", "Smoking", "Smoked", "Smokes"],
     correctIndex: 1,
-    explanation: "\"Stop smoking\" means discontinuing the activity of smoking.",
+    explanation:
+        "\"Stop smoking\" means discontinuing the activity of smoking.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-192",
@@ -1356,17 +1481,20 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-194",
-    question: "He tried ___ the computer to see whether it would solve the problem.",
+    question:
+        "He tried ___ the computer to see whether it would solve the problem.",
     options: ["To restarting", "Restarted", "Restarts", "Restarting"],
     correctIndex: 3,
-    explanation: "\"Try + gerund\" describes testing a possible method or solution.",
+    explanation:
+        "\"Try + gerund\" describes testing a possible method or solution.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-195",
     question: "I will never forget ___ the Taj Mahal for the first time.",
     options: ["To see", "Seeing", "Saw", "Sees"],
     correctIndex: 1,
-    explanation: "\"Forget + gerund\" refers to losing the memory of a past experience.",
+    explanation:
+        "\"Forget + gerund\" refers to losing the memory of a past experience.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-196",
@@ -1378,14 +1506,25 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-197",
     question: "Which sentence contains a gerund functioning as the subject?",
-    options: ["Dancing is an enjoyable activity.", "She is dancing on the stage.", "The dancing girl smiled.", "They were dancing yesterday."],
+    options: [
+      "Dancing is an enjoyable activity.",
+      "She is dancing on the stage.",
+      "The dancing girl smiled.",
+      "They were dancing yesterday.",
+    ],
     correctIndex: 0,
-    explanation: "\"Dancing\" functions as a noun-like subject in this sentence.",
+    explanation:
+        "\"Dancing\" functions as a noun-like subject in this sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-198",
     question: "Which sentence contains a gerund as the object of a verb?",
-    options: ["He is playing cricket.", "The playing children were happy.", "Playing cricket is enjoyable.", "He enjoys playing cricket."],
+    options: [
+      "He is playing cricket.",
+      "The playing children were happy.",
+      "Playing cricket is enjoyable.",
+      "He enjoys playing cricket.",
+    ],
     correctIndex: 3,
     explanation: "\"Playing cricket\" functions as the complement of the verb \"enjoys\".",
   ),
@@ -1399,14 +1538,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-200",
     question: "Which statement about a gerund is correct?",
-    options: ["It is always preceded by \"to\".", "It always expresses past tense.", "It is an -ing verb form that performs a noun-like function.", "It always functions as an adjective."],
+    options: [
+      "It is always preceded by \"to\".",
+      "It always expresses past tense.",
+      "It is an -ing verb form that performs a noun-like function.",
+      "It always functions as an adjective.",
+    ],
     correctIndex: 2,
     explanation: "A gerund can function as a subject, object, complement or object of a preposition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-201",
     question: "Which sentence contains a gerund as a subject complement?",
-    options: ["She is singing a song.", "Her favourite hobby is singing.", "The singing girl is my sister.", "They were singing together."],
+    options: [
+      "She is singing a song.",
+      "Her favourite hobby is singing.",
+      "The singing girl is my sister.",
+      "They were singing together.",
+    ],
     correctIndex: 1,
     explanation: "\"Singing\" identifies the subject's favourite hobby and functions as a complement.",
   ),
@@ -1415,26 +1564,45 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the gerund: \"He dislikes travelling alone.\"",
     options: ["He", "Dislikes", "Alone", "Travelling"],
     correctIndex: 3,
-    explanation: "\"Travelling\" functions as the complement of the verb \"dislikes\".",
+    explanation:
+        "\"Travelling\" functions as the complement of the verb \"dislikes\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-203",
     question: "Which sentence correctly uses a gerund after a preposition?",
-    options: ["She is interested in learning French.", "She is interested in learn French.", "She is interested in learned French.", "She is interested in to learn French."],
+    options: [
+      "She is interested in learning French.",
+      "She is interested in learn French.",
+      "She is interested in learned French.",
+      "She is interested in to learn French.",
+    ],
     correctIndex: 0,
-    explanation: "A gerund normally follows a preposition when expressing an action.",
+    explanation:
+        "A gerund normally follows a preposition when expressing an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-204",
-    question: "Identify the gerund phrase: \"Helping poor people is a noble act.\"",
-    options: ["A noble act", "Poor people", "Helping poor people", "Is a noble act"],
+    question:
+        "Identify the gerund phrase: \"Helping poor people is a noble act.\"",
+    options: [
+      "A noble act",
+      "Poor people",
+      "Helping poor people",
+      "Is a noble act",
+    ],
     correctIndex: 2,
-    explanation: "The entire gerund phrase functions as the subject of the sentence.",
+    explanation:
+        "The entire gerund phrase functions as the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-205",
     question: "Which sentence contains a negative gerund?",
-    options: ["She decided not to go.", "He regretted not attending the meeting.", "They did not attend the meeting.", "She was not present."],
+    options: [
+      "She decided not to go.",
+      "He regretted not attending the meeting.",
+      "They did not attend the meeting.",
+      "She was not present.",
+    ],
     correctIndex: 1,
     explanation: "\"Not attending\" is a negative gerund construction.",
   ),
@@ -1454,24 +1622,42 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-208",
-    question: "Which sentence contains a gerund rather than a present participle?",
-    options: ["The crying baby needs attention.", "She is writing a letter.", "Writing letters improves communication skills.", "The shining stars looked beautiful."],
+    question:
+        "Which sentence contains a gerund rather than a present participle?",
+    options: [
+      "The crying baby needs attention.",
+      "She is writing a letter.",
+      "Writing letters improves communication skills.",
+      "The shining stars looked beautiful.",
+    ],
     correctIndex: 2,
     explanation: "\"Writing letters\" functions as the subject and therefore has a gerund function.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-209",
     question: "Identify the function of \"swimming\" in the sentence: \"He enjoys swimming.\"",
-    options: ["Adjective", "Object of the verb", "Finite verb", "Adverb of time"],
+    options: [
+      "Adjective",
+      "Object of the verb",
+      "Finite verb",
+      "Adverb of time",
+    ],
     correctIndex: 1,
-    explanation: "\"Swimming\" functions as the gerund complement of \"enjoys\".",
+    explanation:
+        "\"Swimming\" functions as the gerund complement of \"enjoys\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-210",
     question: "Which statement correctly distinguishes a gerund from a present participle?",
-    options: ["A gerund has a noun-like function, while a present participle can modify a noun or form a continuous tense.", "A gerund always ends in -ed.", "A present participle always functions as a noun.", "A gerund is always a finite verb."],
+    options: [
+      "A gerund has a noun-like function, while a present participle can modify a noun or form a continuous tense.",
+      "A gerund always ends in -ed.",
+      "A present participle always functions as a noun.",
+      "A gerund is always a finite verb.",
+    ],
     correctIndex: 0,
-    explanation: "Both forms end in -ing, but their grammatical functions differ.",
+    explanation:
+        "Both forms end in -ing, but their grammatical functions differ.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-211",
@@ -1492,7 +1678,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ children were enjoying themselves.",
     options: ["Playing", "Played", "Plays", "To play"],
     correctIndex: 0,
-    explanation: "The present participle \"playing\" modifies the noun \"children\".",
+    explanation:
+        "The present participle \"playing\" modifies the noun \"children\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-214",
@@ -1520,7 +1707,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ girl greeted her teacher.",
     options: ["Smiling", "Smiled", "Smiles", "To smile"],
     correctIndex: 0,
-    explanation: "The present participle \"smiling\" modifies the noun \"girl\".",
+    explanation:
+        "The present participle \"smiling\" modifies the noun \"girl\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-218",
@@ -1548,7 +1736,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ river flows through the valley.",
     options: ["Flowing", "Flowed", "Flows", "To flow"],
     correctIndex: 0,
-    explanation: "The present participle \"flowing\" modifies the noun \"river\".",
+    explanation:
+        "The present participle \"flowing\" modifies the noun \"river\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-222",
@@ -1562,14 +1751,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ candle gave us some light.",
     options: ["Burnt", "Burns", "Burning", "To burn"],
     correctIndex: 2,
-    explanation: "\"Burning\" describes a candle that is currently producing a flame.",
+    explanation:
+        "\"Burning\" describes a candle that is currently producing a flame.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-224",
     question: "The ___ horse attracted everyone's attention.",
     options: ["Ran", "Runs", "To run", "Running"],
     correctIndex: 3,
-    explanation: "The present participle \"running\" describes the horse in motion.",
+    explanation:
+        "The present participle \"running\" describes the horse in motion.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-225",
@@ -1618,21 +1809,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ the situation, she offered her assistance.",
     options: ["Understood", "Understands", "Understanding", "Understand"],
     correctIndex: 2,
-    explanation: "\"Understanding\" introduces a participial phrase expressing reason.",
+    explanation:
+        "\"Understanding\" introduces a participial phrase expressing reason.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-232",
     question: "___ the mountain, the tourists admired the scenery.",
     options: ["Climbed", "Climbs", "Climb", "Climbing"],
     correctIndex: 3,
-    explanation: "\"Climbing\" describes an action occurring alongside the main action.",
+    explanation:
+        "\"Climbing\" describes an action occurring alongside the main action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-233",
     question: "___ in the garden, the children found a butterfly.",
     options: ["Playing", "Played", "Plays", "Play"],
     correctIndex: 0,
-    explanation: "The present participle describes what the children were doing.",
+    explanation:
+        "The present participle describes what the children were doing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-234",
@@ -1688,14 +1882,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She is ___ a letter.",
     options: ["Writing", "Written", "Wrote", "Writes"],
     correctIndex: 0,
-    explanation: "The present continuous tense uses \"is + present participle\".",
+    explanation:
+        "The present continuous tense uses \"is + present participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-242",
     question: "They were ___ football yesterday.",
     options: ["Played", "Playing", "Plays", "Play"],
     correctIndex: 1,
-    explanation: "The past continuous tense uses \"were + present participle\".",
+    explanation:
+        "The past continuous tense uses \"were + present participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-243",
@@ -1709,14 +1905,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "We will be ___ tomorrow morning.",
     options: ["Travelled", "Travels", "Travel", "Travelling"],
     correctIndex: 3,
-    explanation: "The future continuous tense uses \"will be + present participle\".",
+    explanation:
+        "The future continuous tense uses \"will be + present participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-245",
     question: "The birds are ___ in the sky.",
     options: ["Flying", "Flown", "Flew", "Flies"],
     correctIndex: 0,
-    explanation: "\"Flying\" is the present participle used in the continuous tense.",
+    explanation:
+        "\"Flying\" is the present participle used in the continuous tense.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-246",
@@ -1765,11 +1963,13 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Which of the following is a present participle?",
     options: ["Written", "To write", "Wrote", "Writing"],
     correctIndex: 3,
-    explanation: "The present participle is formed using the -ing form of a verb.",
+    explanation:
+        "The present participle is formed using the -ing form of a verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-253",
-    question: "Identify the present participle: \"The barking dog woke everyone.\"",
+    question:
+        "Identify the present participle: \"The barking dog woke everyone.\"",
     options: ["Barking", "Woke", "Everyone", "Dog"],
     correctIndex: 0,
     explanation: "\"Barking\" describes the noun \"dog\".",
@@ -1777,7 +1977,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-254",
     question: "Which sentence contains a present participle modifying a noun?",
-    options: ["Swimming is good exercise.", "The sleeping child looks peaceful.", "He enjoys reading.", "She wants to travel."],
+    options: [
+      "Swimming is good exercise.",
+      "The sleeping child looks peaceful.",
+      "He enjoys reading.",
+      "She wants to travel.",
+    ],
     correctIndex: 1,
     explanation: "\"Sleeping\" modifies the noun \"child\".",
   ),
@@ -1786,12 +1991,18 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the present participle: \"She was cooking dinner.\"",
     options: ["Was", "Dinner", "Cooking", "She"],
     correctIndex: 2,
-    explanation: "\"Cooking\" forms the continuous tense with the auxiliary \"was\".",
+    explanation:
+        "\"Cooking\" forms the continuous tense with the auxiliary \"was\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-256",
     question: "Which sentence contains a participial phrase expressing reason?",
-    options: ["He wants to sleep.", "Sleeping is necessary.", "She enjoys sleeping.", "Feeling tired, he went to bed."],
+    options: [
+      "He wants to sleep.",
+      "Sleeping is necessary.",
+      "She enjoys sleeping.",
+      "Feeling tired, he went to bed.",
+    ],
     correctIndex: 3,
     explanation: "\"Feeling tired\" explains why he went to bed.",
   ),
@@ -1800,7 +2011,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Which is the correct present participle of \"run\"?",
     options: ["Running", "Runing", "Runned", "Ran"],
     correctIndex: 0,
-    explanation: "The final consonant is doubled before adding -ing to \"run\".",
+    explanation:
+        "The final consonant is doubled before adding -ing to \"run\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-258",
@@ -1826,21 +2038,37 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-261",
     question: "Which sentence correctly uses a present participle?",
-    options: ["The crying child called for his mother.", "The cryed child called for his mother.", "The cries child called for his mother.", "The to cry child called for his mother."],
+    options: [
+      "The crying child called for his mother.",
+      "The cryed child called for his mother.",
+      "The cries child called for his mother.",
+      "The to cry child called for his mother.",
+    ],
     correctIndex: 0,
     explanation: "\"Crying\" is a present participle describing the child.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-262",
     question: "Identify the participial phrase: \"Walking through the park, she found a coin.\"",
-    options: ["She found", "Walking through the park", "A coin", "Found a coin"],
+    options: [
+      "She found",
+      "Walking through the park",
+      "A coin",
+      "Found a coin",
+    ],
     correctIndex: 1,
     explanation: "The phrase begins with the present participle \"walking\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-263",
-    question: "Which sentence contains a present participle in a continuous tense?",
-    options: ["Reading is useful.", "He enjoys reading.", "She is reading a novel.", "Her hobby is reading."],
+    question:
+        "Which sentence contains a present participle in a continuous tense?",
+    options: [
+      "Reading is useful.",
+      "He enjoys reading.",
+      "She is reading a novel.",
+      "Her hobby is reading.",
+    ],
     correctIndex: 2,
     explanation: "\"Reading\" combines with \"is\" to form the present continuous tense.",
   ),
@@ -1854,7 +2082,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-265",
     question: "Which sentence contains a correctly placed participial phrase?",
-    options: ["Walking to school, Ravi met his friend.", "Walking to school, Ravi's bag became heavy.", "Walking to school, the rain started.", "Walking to school, the bell rang."],
+    options: [
+      "Walking to school, Ravi met his friend.",
+      "Walking to school, Ravi's bag became heavy.",
+      "Walking to school, the rain started.",
+      "Walking to school, the bell rang.",
+    ],
     correctIndex: 0,
     explanation: "Ravi is the person performing the action of walking.",
   ),
@@ -1875,7 +2108,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-268",
     question: "Which sentence uses a present participle to describe simultaneous actions?",
-    options: ["He decided to read.", "He enjoys reading.", "Reading improves knowledge.", "Reading a book, he listened to music."],
+    options: [
+      "He decided to read.",
+      "He enjoys reading.",
+      "Reading improves knowledge.",
+      "Reading a book, he listened to music.",
+    ],
     correctIndex: 3,
     explanation: "The participial phrase describes an action occurring alongside listening.",
   ),
@@ -1889,16 +2127,23 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-270",
     question: "Which statement about present participles is correct?",
-    options: ["They always indicate present time.", "They can modify nouns and help form continuous tenses.", "They always function as subjects.", "They must be preceded by \"to\"."],
+    options: [
+      "They always indicate present time.",
+      "They can modify nouns and help form continuous tenses.",
+      "They always function as subjects.",
+      "They must be preceded by \"to\".",
+    ],
     correctIndex: 1,
-    explanation: "Present participles have adjective-like and verbal functions.",
+    explanation:
+        "Present participles have adjective-like and verbal functions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-271",
     question: "The ___ window needs replacement.",
     options: ["Breaking", "Broke", "Broken", "Breaks"],
     correctIndex: 2,
-    explanation: "The past participle \"broken\" describes the condition of the window.",
+    explanation:
+        "The past participle \"broken\" describes the condition of the window.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-272",
@@ -1919,7 +2164,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ door prevented us from entering.",
     options: ["Locking", "Locked", "Locks", "Lock"],
     correctIndex: 1,
-    explanation: "The past participle \"locked\" describes the condition of the door.",
+    explanation:
+        "The past participle \"locked\" describes the condition of the door.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-275",
@@ -1947,7 +2193,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ chair was sent for repair.",
     options: ["Damaging", "Damaged", "Damages", "Damage"],
     correctIndex: 1,
-    explanation: "The past participle \"damaged\" describes the condition of the chair.",
+    explanation:
+        "The past participle \"damaged\" describes the condition of the chair.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-279",
@@ -1975,7 +2222,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ money was returned to its owner.",
     options: ["Losing", "Lost", "Loses", "Lose"],
     correctIndex: 1,
-    explanation: "\"Lost\" is the past participle of \"lose\" and modifies \"money\".",
+    explanation:
+        "\"Lost\" is the past participle of \"lose\" and modifies \"money\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-283",
@@ -2003,21 +2251,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ by the noise, the baby began to cry.",
     options: ["Frightening", "Frightened", "Frightens", "Frighten"],
     correctIndex: 1,
-    explanation: "The past participle phrase explains the cause of the baby's reaction.",
+    explanation:
+        "The past participle phrase explains the cause of the baby's reaction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-287",
     question: "___ by his performance, the teacher praised him.",
     options: ["Impressing", "Impresses", "Impressed", "Impress"],
     correctIndex: 2,
-    explanation: "\"Impressed\" describes the teacher's reaction to the performance.",
+    explanation:
+        "\"Impressed\" describes the teacher's reaction to the performance.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-288",
     question: "___ by the long journey, the travellers rested.",
     options: ["Tiring", "Tires", "Tire", "Tired"],
     correctIndex: 3,
-    explanation: "The past participle phrase describes the travellers' condition.",
+    explanation:
+        "The past participle phrase describes the travellers' condition.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-289",
@@ -2171,7 +2422,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The match has been ___ because of heavy rain.",
     options: ["Cancelling", "Cancels", "Cancelled", "Cancel"],
     correctIndex: 2,
-    explanation: "The present perfect passive uses \"has been + past participle\".",
+    explanation:
+        "The present perfect passive uses \"has been + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-311",
@@ -2253,13 +2505,19 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-322",
     question: "Which sentence contains a past participle modifying a noun?",
-    options: ["The boy is running.", "She enjoys reading.", "The broken toy was repaired.", "He wants to travel."],
+    options: [
+      "The boy is running.",
+      "She enjoys reading.",
+      "The broken toy was repaired.",
+      "He wants to travel.",
+    ],
     correctIndex: 2,
     explanation: "\"Broken\" is a past participle describing the toy.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-323",
-    question: "Identify the past participle: \"She has completed the assignment.\"",
+    question:
+        "Identify the past participle: \"She has completed the assignment.\"",
     options: ["Completed", "Has", "Assignment", "She"],
     correctIndex: 0,
     explanation: "\"Completed\" combines with \"has\" to form the present perfect tense.",
@@ -2267,16 +2525,27 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-324",
     question: "Which sentence contains a past participial phrase?",
-    options: ["Walking slowly, he reached home.", "Surrounded by trees, the house looked beautiful.", "Reading books is useful.", "She decided to leave."],
+    options: [
+      "Walking slowly, he reached home.",
+      "Surrounded by trees, the house looked beautiful.",
+      "Reading books is useful.",
+      "She decided to leave.",
+    ],
     correctIndex: 1,
     explanation: "\"Surrounded by trees\" begins with a past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-325",
     question: "Which sentence correctly uses a past participle?",
-    options: ["He has wrote a poem.", "He has writing a poem.", "He has writes a poem.", "He has written a poem."],
+    options: [
+      "He has wrote a poem.",
+      "He has writing a poem.",
+      "He has writes a poem.",
+      "He has written a poem.",
+    ],
     correctIndex: 3,
-    explanation: "The present perfect tense requires the past participle \"written\".",
+    explanation:
+        "The present perfect tense requires the past participle \"written\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-326",
@@ -2288,35 +2557,61 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-327",
     question: "Which sentence uses a past participle in the passive voice?",
-    options: ["The letter was delivered yesterday.", "The postman delivers letters.", "The postman is delivering letters.", "The postman wants to deliver letters."],
+    options: [
+      "The letter was delivered yesterday.",
+      "The postman delivers letters.",
+      "The postman is delivering letters.",
+      "The postman wants to deliver letters.",
+    ],
     correctIndex: 0,
-    explanation: "\"Delivered\" combines with \"was\" to form the passive voice.",
+    explanation:
+        "\"Delivered\" combines with \"was\" to form the passive voice.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-328",
     question: "Which pair contains only past participles?",
-    options: ["Writing and speaking", "Wrote and spoke", "Write and speak", "Written and spoken"],
+    options: [
+      "Writing and speaking",
+      "Wrote and spoke",
+      "Write and speak",
+      "Written and spoken",
+    ],
     correctIndex: 3,
     explanation: "Both \"written\" and \"spoken\" are third forms of their respective verbs.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-329",
     question: "Which statement about regular past participles is correct?",
-    options: ["They always end in -ing.", "They are generally formed by adding -ed or -d to the base verb.", "They always begin with \"to\".", "They always end in -s."],
+    options: [
+      "They always end in -ing.",
+      "They are generally formed by adding -ed or -d to the base verb.",
+      "They always begin with \"to\".",
+      "They always end in -s.",
+    ],
     correctIndex: 1,
     explanation: "Regular verbs form their past participles using standard -ed spelling rules.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-330",
     question: "Which statement about past participles is correct?",
-    options: ["They can only function as subjects.", "They always indicate present time.", "They can form perfect tenses, passive constructions and adjective-like modifiers.", "They are always identical to present participles."],
+    options: [
+      "They can only function as subjects.",
+      "They always indicate present time.",
+      "They can form perfect tenses, passive constructions and adjective-like modifiers.",
+      "They are always identical to present participles.",
+    ],
     correctIndex: 2,
     explanation: "Past participles have several grammatical functions.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-331",
     question: "___ his homework, Ravi went outside to play.",
-    options: ["Has completed", "Having completed", "Had completed", "Completes"],
+    options: [
+      "Has completed",
+      "Having completed",
+      "Had completed",
+      "Completes",
+    ],
     correctIndex: 1,
     explanation: "The perfect participle indicates that the homework was completed before Ravi went outside.",
   ),
@@ -2325,7 +2620,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ her breakfast, she left for school.",
     options: ["Having eaten", "Has eaten", "Had eaten", "Eats"],
     correctIndex: 0,
-    explanation: "\"Having eaten\" expresses an action completed before another action.",
+    explanation:
+        "\"Having eaten\" expresses an action completed before another action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-333",
@@ -2346,7 +2642,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ the match, the players celebrated their victory.",
     options: ["Having won", "Have won", "Had won", "Win"],
     correctIndex: 0,
-    explanation: "The perfect participle expresses an earlier completed action.",
+    explanation:
+        "The perfect participle expresses an earlier completed action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-336",
@@ -2365,14 +2662,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-338",
     question: "___ the work, the employees left the office.",
-    options: ["Have completed", "Had completed", "Having completed", "Complete"],
+    options: [
+      "Have completed",
+      "Had completed",
+      "Having completed",
+      "Complete",
+    ],
     correctIndex: 2,
     explanation: "The work was completed before the employees left.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-339",
     question: "___ the truth, she apologised to her friend.",
-    options: ["Having discovered", "Has discovered", "Had discovered", "Discovers"],
+    options: [
+      "Having discovered",
+      "Has discovered",
+      "Had discovered",
+      "Discovers",
+    ],
     correctIndex: 0,
     explanation: "The perfect participle indicates an earlier discovery.",
   ),
@@ -2386,7 +2693,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-341",
     question: "___ the instructions, the students began the experiment.",
-    options: ["Have understood", "Having understood", "Had understood", "Understand"],
+    options: [
+      "Have understood",
+      "Having understood",
+      "Had understood",
+      "Understand",
+    ],
     correctIndex: 1,
     explanation: "Understanding the instructions preceded the experiment.",
   ),
@@ -2416,7 +2728,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ the necessary materials, the workers started construction.",
     options: ["Have collected", "Having collected", "Had collected", "Collect"],
     correctIndex: 1,
-    explanation: "Collecting the materials was completed before construction began.",
+    explanation:
+        "Collecting the materials was completed before construction began.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-346",
@@ -2437,7 +2750,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ the destination, the tourists checked into a hotel.",
     options: ["Have reached", "Had reached", "Having reached", "Reach"],
     correctIndex: 2,
-    explanation: "Reaching the destination occurred before checking into the hotel.",
+    explanation:
+        "Reaching the destination occurred before checking into the hotel.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-349",
@@ -2451,47 +2765,78 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ the tickets, they prepared for the journey.",
     options: ["Have booked", "Having booked", "Had booked", "Book"],
     correctIndex: 1,
-    explanation: "Booking the tickets was completed before the preparation described.",
+    explanation:
+        "Booking the tickets was completed before the preparation described.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-351",
     question: "___ by the principal, the students entered the auditorium.",
-    options: ["Having invited", "Have been invited", "Had been invited", "Having been invited"],
+    options: [
+      "Having invited",
+      "Have been invited",
+      "Had been invited",
+      "Having been invited",
+    ],
     correctIndex: 3,
     explanation: "\"Having been invited\" is a passive perfect participle expressing an earlier action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-352",
     question: "___ about the danger, the villagers remained alert.",
-    options: ["Having been warned", "Having warned", "Have been warned", "Had been warned"],
+    options: [
+      "Having been warned",
+      "Having warned",
+      "Have been warned",
+      "Had been warned",
+    ],
     correctIndex: 0,
     explanation: "The villagers received the warning before remaining alert.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-353",
     question: "___ for the competition, she began her preparation.",
-    options: ["Having selected", "Has been selected", "Having been selected", "Had been selected"],
+    options: [
+      "Having selected",
+      "Has been selected",
+      "Having been selected",
+      "Had been selected",
+    ],
     correctIndex: 2,
     explanation: "The passive perfect participle indicates that she was selected earlier.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-354",
     question: "___ by the doctor, the patient returned home.",
-    options: ["Having examined", "Having been examined", "Has been examined", "Had been examined"],
+    options: [
+      "Having examined",
+      "Having been examined",
+      "Has been examined",
+      "Had been examined",
+    ],
     correctIndex: 1,
     explanation: "The patient was examined before returning home.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-355",
     question: "___ properly, the machine was ready for use.",
-    options: ["Having been repaired", "Having repaired", "Has been repaired", "Had been repaired"],
+    options: [
+      "Having been repaired",
+      "Having repaired",
+      "Has been repaired",
+      "Had been repaired",
+    ],
     correctIndex: 0,
     explanation: "The passive perfect participle indicates that the repair was completed earlier.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-356",
     question: "___ by the committee, the proposal was implemented.",
-    options: ["Having approved", "Has been approved", "Had been approved", "Having been approved"],
+    options: [
+      "Having approved",
+      "Has been approved",
+      "Had been approved",
+      "Having been approved",
+    ],
     correctIndex: 3,
     explanation: "The proposal received approval before its implementation.",
   ),
@@ -2505,7 +2850,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-358",
     question: "___ the instructions carefully, he made several mistakes.",
-    options: ["Has not read", "Had not read", "Not having read", "Does not read"],
+    options: [
+      "Has not read",
+      "Had not read",
+      "Not having read",
+      "Does not read",
+    ],
     correctIndex: 2,
     explanation: "\"Not having read\" is a negative perfect participle expressing an earlier omission.",
   ),
@@ -2514,12 +2864,18 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "___ enough sleep, she felt tired throughout the day.",
     options: ["Not having had", "Has not had", "Had not had", "Does not have"],
     correctIndex: 0,
-    explanation: "The negative perfect participle explains the cause of her tiredness.",
+    explanation:
+        "The negative perfect participle explains the cause of her tiredness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-360",
     question: "___ the required permission, they could not enter the building.",
-    options: ["Have not obtained", "Had not obtained", "Do not obtain", "Not having obtained"],
+    options: [
+      "Have not obtained",
+      "Had not obtained",
+      "Do not obtain",
+      "Not having obtained",
+    ],
     correctIndex: 3,
     explanation: "The negative perfect participle expresses an earlier failure to obtain permission.",
   ),
@@ -2528,7 +2884,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the perfect participle: \"Having finished dinner, he went for a walk.\"",
     options: ["Finished dinner", "Having finished", "Went", "For a walk"],
     correctIndex: 1,
-    explanation: "A perfect participle is formed using \"having + past participle\".",
+    explanation:
+        "A perfect participle is formed using \"having + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-362",
@@ -2540,56 +2897,98 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-363",
     question: "What is the structure of an active perfect participle?",
-    options: ["Having + past participle", "Having + base verb", "Having + simple past", "Having + present participle"],
+    options: [
+      "Having + past participle",
+      "Having + base verb",
+      "Having + simple past",
+      "Having + present participle",
+    ],
     correctIndex: 0,
     explanation: "Active perfect participles are formed using \"having\" followed by the third form of a verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-364",
     question: "What is the structure of a passive perfect participle?",
-    options: ["Having + base verb", "Having been + present participle", "Having + simple past", "Having been + past participle"],
+    options: [
+      "Having + base verb",
+      "Having been + present participle",
+      "Having + simple past",
+      "Having been + past participle",
+    ],
     correctIndex: 3,
     explanation: "Passive perfect participles express earlier actions received by the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-365",
     question: "Which sentence correctly uses a perfect participle?",
-    options: ["Having wrote the letter, he posted it.", "Having written the letter, he posted it.", "Having write the letter, he posted it.", "Having writes the letter, he posted it."],
+    options: [
+      "Having wrote the letter, he posted it.",
+      "Having written the letter, he posted it.",
+      "Having write the letter, he posted it.",
+      "Having writes the letter, he posted it.",
+    ],
     correctIndex: 1,
-    explanation: "\"Having\" must be followed by the past participle \"written\".",
+    explanation:
+        "\"Having\" must be followed by the past participle \"written\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-366",
     question: "Which sentence contains a passive perfect participle?",
-    options: ["Having completed the work, he rested.", "Completing the work, he smiled.", "Having been informed, he attended the meeting.", "He wanted to attend the meeting."],
+    options: [
+      "Having completed the work, he rested.",
+      "Completing the work, he smiled.",
+      "Having been informed, he attended the meeting.",
+      "He wanted to attend the meeting.",
+    ],
     correctIndex: 2,
     explanation: "\"Having been informed\" is a passive perfect participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-367",
     question: "Combine the sentences using a perfect participle: \"She completed her homework. She watched television.\"",
-    options: ["Having completed her homework, she watched television.", "Having complete her homework, she watched television.", "Having completes her homework, she watched television.", "Having completing her homework, she watched television."],
+    options: [
+      "Having completed her homework, she watched television.",
+      "Having complete her homework, she watched television.",
+      "Having completes her homework, she watched television.",
+      "Having completing her homework, she watched television.",
+    ],
     correctIndex: 0,
     explanation: "The perfect participle combines two actions performed in sequence by the same subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-368",
     question: "Which sentence contains a negative perfect participle?",
-    options: ["She did not attend the meeting.", "She decided not to attend the meeting.", "She regretted not attending the meeting.", "Not having received the invitation, she stayed home."],
+    options: [
+      "She did not attend the meeting.",
+      "She decided not to attend the meeting.",
+      "She regretted not attending the meeting.",
+      "Not having received the invitation, she stayed home.",
+    ],
     correctIndex: 3,
-    explanation: "\"Not having received\" is the negative form of a perfect participle.",
+    explanation:
+        "\"Not having received\" is the negative form of a perfect participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-369",
     question: "Which action occurred first in the sentence: \"Having washed his hands, he ate lunch\"?",
-    options: ["Eating lunch", "Washing his hands", "Both actions necessarily occurred simultaneously.", "Neither action occurred."],
+    options: [
+      "Eating lunch",
+      "Washing his hands",
+      "Both actions necessarily occurred simultaneously.",
+      "Neither action occurred.",
+    ],
     correctIndex: 1,
     explanation: "The perfect participle indicates that washing was completed before eating.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-370",
     question: "What is the main function of a perfect participle?",
-    options: ["To indicate an action that must occur in the future", "To express subject-verb agreement", "To indicate an action completed before another action", "To form the simple present tense"],
+    options: [
+      "To indicate an action that must occur in the future",
+      "To express subject-verb agreement",
+      "To indicate an action completed before another action",
+      "To form the simple present tense",
+    ],
     correctIndex: 2,
     explanation: "Perfect participles commonly establish the sequence of two related actions.",
   ),
@@ -2605,14 +3004,17 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the non-finite verb: \"He enjoys swimming.\"",
     options: ["Swimming", "Enjoys", "He", "None"],
     correctIndex: 0,
-    explanation: "\"Swimming\" is a gerund functioning as the complement of \"enjoys\".",
+    explanation:
+        "\"Swimming\" is a gerund functioning as the complement of \"enjoys\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-373",
-    question: "Identify the non-finite verb: \"The crying baby needs attention.\"",
+    question:
+        "Identify the non-finite verb: \"The crying baby needs attention.\"",
     options: ["Needs", "Baby", "Crying", "Attention"],
     correctIndex: 2,
-    explanation: "\"Crying\" is a present participle modifying the noun \"baby\".",
+    explanation:
+        "\"Crying\" is a present participle modifying the noun \"baby\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-374",
@@ -2640,47 +3042,76 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the finite verb: \"He likes to read novels.\"",
     options: ["To read", "Likes", "Novels", "Read"],
     correctIndex: 1,
-    explanation: "\"Likes\" expresses present tense and agrees with the subject \"he\".",
+    explanation:
+        "\"Likes\" expresses present tense and agrees with the subject \"he\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-378",
-    question: "Identify the finite verb: \"Swimming improves physical fitness.\"",
+    question:
+        "Identify the finite verb: \"Swimming improves physical fitness.\"",
     options: ["Swimming", "Physical", "Improves", "Fitness"],
     correctIndex: 2,
-    explanation: "\"Improves\" expresses present tense and agrees with the subject.",
+    explanation:
+        "\"Improves\" expresses present tense and agrees with the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-379",
     question: "What type of non-finite verb is \"to travel\"?",
-    options: ["To-infinitive", "Gerund", "Past participle", "Perfect participle"],
+    options: [
+      "To-infinitive",
+      "Gerund",
+      "Past participle",
+      "Perfect participle",
+    ],
     correctIndex: 0,
     explanation: "\"To travel\" consists of the infinitive marker \"to\" and the base verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-380",
     question: "What type of non-finite verb is \"reading\" in \"Reading is my hobby\"?",
-    options: ["Bare infinitive", "Past participle", "Perfect participle", "Gerund"],
+    options: [
+      "Bare infinitive",
+      "Past participle",
+      "Perfect participle",
+      "Gerund",
+    ],
     correctIndex: 3,
     explanation: "\"Reading\" functions as the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-381",
-    question: "Identify the type of non-finite verb in \"The barking dog ran away.\"",
-    options: ["Gerund", "Present participle", "To-infinitive", "Perfect participle"],
+    question:
+        "Identify the type of non-finite verb in \"The barking dog ran away.\"",
+    options: [
+      "Gerund",
+      "Present participle",
+      "To-infinitive",
+      "Perfect participle",
+    ],
     correctIndex: 1,
     explanation: "\"Barking\" modifies the noun \"dog\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-382",
     question: "Identify the type of non-finite verb in \"The stolen necklace was recovered.\"",
-    options: ["Gerund", "Bare infinitive", "Past participle", "Perfect participle"],
+    options: [
+      "Gerund",
+      "Bare infinitive",
+      "Past participle",
+      "Perfect participle",
+    ],
     correctIndex: 2,
     explanation: "\"Stolen\" is the past participle of \"steal\" and modifies \"necklace\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-383",
     question: "What type of non-finite verb is \"having arrived\"?",
-    options: ["Perfect participle", "Simple infinitive", "Simple gerund", "Bare infinitive"],
+    options: [
+      "Perfect participle",
+      "Simple infinitive",
+      "Simple gerund",
+      "Bare infinitive",
+    ],
     correctIndex: 0,
     explanation: "\"Having arrived\" can function as a perfect participle expressing an earlier action.",
   ),
@@ -2696,7 +3127,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the gerund: \"She is fond of dancing.\"",
     options: ["Fond", "Dancing", "Is", "She"],
     correctIndex: 1,
-    explanation: "\"Dancing\" functions as the object of the preposition \"of\".",
+    explanation:
+        "\"Dancing\" functions as the object of the preposition \"of\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-386",
@@ -2724,7 +3156,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the bare infinitive: \"You must obey the rules.\"",
     options: ["Must", "Obey", "Rules", "You"],
     correctIndex: 1,
-    explanation: "The modal verb \"must\" is followed by the bare infinitive \"obey\".",
+    explanation:
+        "The modal verb \"must\" is followed by the bare infinitive \"obey\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-390",
@@ -2736,42 +3169,72 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-391",
     question: "Which sentence contains a gerund?",
-    options: ["Gardening gives me pleasure.", "She is watering the plants.", "The blooming flowers look beautiful.", "He wants to plant a tree."],
+    options: [
+      "Gardening gives me pleasure.",
+      "She is watering the plants.",
+      "The blooming flowers look beautiful.",
+      "He wants to plant a tree.",
+    ],
     correctIndex: 0,
     explanation: "\"Gardening\" functions as the subject of the sentence.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-392",
     question: "Which sentence contains a to-infinitive?",
-    options: ["He can run fast.", "She enjoys cooking.", "The injured man recovered.", "They hope to succeed."],
+    options: [
+      "He can run fast.",
+      "She enjoys cooking.",
+      "The injured man recovered.",
+      "They hope to succeed.",
+    ],
     correctIndex: 3,
     explanation: "\"To succeed\" is a to-infinitive following \"hope\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-393",
     question: "Which sentence contains a present participle modifying a noun?",
-    options: ["Singing is enjoyable.", "The smiling child waved at us.", "She wants to sing.", "He enjoys singing."],
+    options: [
+      "Singing is enjoyable.",
+      "The smiling child waved at us.",
+      "She wants to sing.",
+      "He enjoys singing.",
+    ],
     correctIndex: 1,
     explanation: "\"Smiling\" describes the noun \"child\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-394",
     question: "Which sentence contains a past participle modifying a noun?",
-    options: ["The children are playing.", "He wants to sleep.", "The repaired bicycle works well.", "Swimming is enjoyable."],
+    options: [
+      "The children are playing.",
+      "He wants to sleep.",
+      "The repaired bicycle works well.",
+      "Swimming is enjoyable.",
+    ],
     correctIndex: 2,
     explanation: "\"Repaired\" is a past participle describing the bicycle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-395",
     question: "Which sentence contains a perfect participle?",
-    options: ["Having packed her bags, she left for the airport.", "She is packing her bags.", "She wants to pack her bags.", "She enjoys packing her bags."],
+    options: [
+      "Having packed her bags, she left for the airport.",
+      "She is packing her bags.",
+      "She wants to pack her bags.",
+      "She enjoys packing her bags.",
+    ],
     correctIndex: 0,
     explanation: "\"Having packed\" expresses an earlier completed action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-396",
     question: "Which sentence contains a bare infinitive?",
-    options: ["She hopes to win.", "He enjoys playing.", "The broken window was replaced.", "You should listen carefully."],
+    options: [
+      "She hopes to win.",
+      "He enjoys playing.",
+      "The broken window was replaced.",
+      "You should listen carefully.",
+    ],
     correctIndex: 3,
     explanation: "\"Listen\" is the bare infinitive following \"should\".",
   ),
@@ -2780,14 +3243,22 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the non-finite verb in \"To exercise regularly is beneficial.\"",
     options: ["Is", "To exercise", "Regularly", "Beneficial"],
     correctIndex: 1,
-    explanation: "\"To exercise\" is a to-infinitive forming part of the subject.",
+    explanation:
+        "\"To exercise\" is a to-infinitive forming part of the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-398",
-    question: "Identify the type of non-finite verb in \"He left without speaking.\"",
-    options: ["Past participle", "Bare infinitive", "Gerund", "Perfect participle"],
+    question:
+        "Identify the type of non-finite verb in \"He left without speaking.\"",
+    options: [
+      "Past participle",
+      "Bare infinitive",
+      "Gerund",
+      "Perfect participle",
+    ],
     correctIndex: 2,
-    explanation: "\"Speaking\" is a gerund following the preposition \"without\".",
+    explanation:
+        "\"Speaking\" is a gerund following the preposition \"without\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-399",
@@ -2815,7 +3286,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the gerund in \"Collecting coins requires patience.\"",
     options: ["Requires", "Coins", "Patience", "Collecting"],
     correctIndex: 3,
-    explanation: "\"Collecting coins\" is a gerund phrase functioning as the subject.",
+    explanation:
+        "\"Collecting coins\" is a gerund phrase functioning as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-403",
@@ -2833,10 +3305,12 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-405",
-    question: "Identify the bare infinitive in \"The coach made the team practise.\"",
+    question:
+        "Identify the bare infinitive in \"The coach made the team practise.\"",
     options: ["Made", "Practise", "Coach", "Team"],
     correctIndex: 1,
-    explanation: "The active construction \"make + object\" takes a bare infinitive.",
+    explanation:
+        "The active construction \"make + object\" takes a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-406",
@@ -2848,23 +3322,37 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-407",
     question: "Which sentence contains a gerund after a preposition?",
-    options: ["She wants to paint.", "She is painting a picture.", "The painted wall looks attractive.", "She is skilled at painting."],
+    options: [
+      "She wants to paint.",
+      "She is painting a picture.",
+      "The painted wall looks attractive.",
+      "She is skilled at painting.",
+    ],
     correctIndex: 3,
-    explanation: "\"Painting\" functions as the object of the preposition \"at\".",
+    explanation:
+        "\"Painting\" functions as the object of the preposition \"at\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-408",
-    question: "Identify the finite verb in \"To speak the truth requires courage.\"",
+    question:
+        "Identify the finite verb in \"To speak the truth requires courage.\"",
     options: ["To speak", "Truth", "Requires", "Courage"],
     correctIndex: 2,
-    explanation: "\"Requires\" expresses present tense and agrees with the subject.",
+    explanation:
+        "\"Requires\" expresses present tense and agrees with the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-409",
     question: "Which sentence contains both a gerund and a to-infinitive?",
-    options: ["She is singing beautifully.", "He enjoys reading and wants to write.", "The broken chair needs repair.", "They can swim."],
+    options: [
+      "She is singing beautifully.",
+      "He enjoys reading and wants to write.",
+      "The broken chair needs repair.",
+      "They can swim.",
+    ],
     correctIndex: 1,
-    explanation: "\"Reading\" is a gerund, while \"to write\" is a to-infinitive.",
+    explanation:
+        "\"Reading\" is a gerund, while \"to write\" is a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-410",
@@ -2876,42 +3364,73 @@ const List<EnglishGrammarMcq> chapter08Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-411",
     question: "Which sentence contains two to-infinitives?",
-    options: ["She likes reading and writing.", "He can read and write.", "She is reading and writing.", "He wants to read and to write."],
+    options: [
+      "She likes reading and writing.",
+      "He can read and write.",
+      "She is reading and writing.",
+      "He wants to read and to write.",
+    ],
     correctIndex: 3,
     explanation: "Both \"to read\" and \"to write\" are to-infinitives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-412",
     question: "Identify the function of \"to drink\" in \"I need some water to drink.\"",
-    options: ["Finite verb", "Subject", "Modifier of the noun \"water\"", "Gerund"],
+    options: [
+      "Finite verb",
+      "Subject",
+      "Modifier of the noun \"water\"",
+      "Gerund",
+    ],
     correctIndex: 2,
     explanation: "The infinitive describes the intended use of the water.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-413",
     question: "Identify the gerund phrase in \"Learning English regularly improves communication.\"",
-    options: ["Improves communication", "Learning English regularly", "English regularly", "Communication"],
+    options: [
+      "Improves communication",
+      "Learning English regularly",
+      "English regularly",
+      "Communication",
+    ],
     correctIndex: 1,
     explanation: "The entire gerund phrase functions as the subject.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-414",
     question: "Which sentence contains a present participial phrase?",
-    options: ["Carrying a heavy bag, she walked slowly.", "She wanted to carry the bag.", "Carrying bags is tiring work.", "She enjoys carrying her own luggage."],
+    options: [
+      "Carrying a heavy bag, she walked slowly.",
+      "She wanted to carry the bag.",
+      "Carrying bags is tiring work.",
+      "She enjoys carrying her own luggage.",
+    ],
     correctIndex: 0,
-    explanation: "The phrase describes an action occurring alongside the main action.",
+    explanation:
+        "The phrase describes an action occurring alongside the main action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-415",
     question: "Identify the past participial phrase in \"Designed by an architect, the house looks elegant.\"",
-    options: ["The house", "Looks elegant", "An architect", "Designed by an architect"],
+    options: [
+      "The house",
+      "Looks elegant",
+      "An architect",
+      "Designed by an architect",
+    ],
     correctIndex: 3,
     explanation: "The phrase begins with the past participle \"designed\" and modifies the house.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-416",
     question: "Which sentence contains a negative to-infinitive?",
-    options: ["He did not attend school.", "He dislikes attending school.", "He decided not to attend the meeting.", "He was not attending the meeting."],
+    options: [
+      "He did not attend school.",
+      "He dislikes attending school.",
+      "He decided not to attend the meeting.",
+      "He was not attending the meeting.",
+    ],
     correctIndex: 2,
     explanation: "\"Not to attend\" is a negative to-infinitive.",
   ),
@@ -2920,306 +3439,539 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "Identify the non-finite verb in \"You need not wait.\"",
     options: ["Need", "Wait", "Not", "You"],
     correctIndex: 1,
-    explanation: "The modal expression \"need not\" is followed by a bare infinitive.",
+    explanation:
+        "The modal expression \"need not\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-418",
     question: "Which sentence contains a perfect gerund?",
-    options: ["He admitted having forgotten the appointment.", "Having forgotten the appointment, he apologised.", "He had forgotten the appointment.", "He forgot to attend the appointment."],
+    options: [
+      "He admitted having forgotten the appointment.",
+      "Having forgotten the appointment, he apologised.",
+      "He had forgotten the appointment.",
+      "He forgot to attend the appointment.",
+    ],
     correctIndex: 0,
     explanation: "\"Having forgotten\" functions as the perfect gerund complement of \"admitted\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-419",
     question: "Which sentence contains no non-finite verb?",
-    options: ["She wants to study.", "He enjoys dancing.", "They are playing cricket.", "Ravi plays cricket every Sunday."],
+    options: [
+      "She wants to study.",
+      "He enjoys dancing.",
+      "They are playing cricket.",
+      "Ravi plays cricket every Sunday.",
+    ],
     correctIndex: 3,
-    explanation: "\"Plays\" is the only verb in the sentence, and it is finite.",
+    explanation:
+        "\"Plays\" is the only verb in the sentence, and it is finite.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-420",
     question: "Which statement correctly describes non-finite verbs?",
-    options: ["They always function as the main finite verb.", "They always express past tense.", "They do not independently express grammatical tense or subject agreement.", "They must always end in -ing."],
+    options: [
+      "They always function as the main finite verb.",
+      "They always express past tense.",
+      "They do not independently express grammatical tense or subject agreement.",
+      "They must always end in -ing.",
+    ],
     correctIndex: 2,
-    explanation: "Infinitives, gerunds and participles are non-finite verb forms.",
+    explanation:
+        "Infinitives, gerunds and participles are non-finite verb forms.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-421",
     question: "Correct the sentence: \"She wants becoming a teacher.\"",
-    options: ["She wants to become a teacher.", "She wants became a teacher.", "She wants becomes a teacher.", "She wants become a teacher."],
+    options: [
+      "She wants to become a teacher.",
+      "She wants became a teacher.",
+      "She wants becomes a teacher.",
+      "She wants become a teacher.",
+    ],
     correctIndex: 0,
-    explanation: "\"Want\" is followed by a to-infinitive in this construction.",
+    explanation:
+        "\"Want\" is followed by a to-infinitive in this construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-422",
     question: "Correct the sentence: \"He enjoys to play football.\"",
-    options: ["He enjoys played football.", "He enjoys plays football.", "He enjoys play football.", "He enjoys playing football."],
+    options: [
+      "He enjoys played football.",
+      "He enjoys plays football.",
+      "He enjoys play football.",
+      "He enjoys playing football.",
+    ],
     correctIndex: 3,
     explanation: "The verb \"enjoy\" takes a gerund as its complement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-423",
     question: "Correct the sentence: \"You must to obey your parents.\"",
-    options: ["You must obeying your parents.", "You must obey your parents.", "You must obeyed your parents.", "You must obeys your parents."],
+    options: [
+      "You must obeying your parents.",
+      "You must obey your parents.",
+      "You must obeyed your parents.",
+      "You must obeys your parents.",
+    ],
     correctIndex: 1,
     explanation: "The modal verb \"must\" requires a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-424",
     question: "Correct the sentence: \"She has wrote a letter.\"",
-    options: ["She has writing a letter.", "She has writes a letter.", "She has written a letter.", "She has write a letter."],
+    options: [
+      "She has writing a letter.",
+      "She has writes a letter.",
+      "She has written a letter.",
+      "She has write a letter.",
+    ],
     correctIndex: 2,
-    explanation: "The present perfect tense requires the past participle \"written\".",
+    explanation:
+        "The present perfect tense requires the past participle \"written\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-425",
-    question: "Correct the sentence: \"Having ate his lunch, he went outside.\"",
-    options: ["Having eaten his lunch, he went outside.", "Having eat his lunch, he went outside.", "Having eats his lunch, he went outside.", "Having eating his lunch, he went outside."],
+    question:
+        "Correct the sentence: \"Having ate his lunch, he went outside.\"",
+    options: [
+      "Having eaten his lunch, he went outside.",
+      "Having eat his lunch, he went outside.",
+      "Having eats his lunch, he went outside.",
+      "Having eating his lunch, he went outside.",
+    ],
     correctIndex: 0,
     explanation: "A perfect participle requires \"having + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-426",
     question: "Identify the correct sentence.",
-    options: ["Let me to explain the problem.", "Let me explaining the problem.", "Let me explained the problem.", "Let me explain the problem."],
+    options: [
+      "Let me to explain the problem.",
+      "Let me explaining the problem.",
+      "Let me explained the problem.",
+      "Let me explain the problem.",
+    ],
     correctIndex: 3,
     explanation: "\"Let + object\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-427",
     question: "Correct the sentence: \"She avoided to answer the question.\"",
-    options: ["She avoided answered the question.", "She avoided answering the question.", "She avoided answers the question.", "She avoided answer the question."],
+    options: [
+      "She avoided answered the question.",
+      "She avoided answering the question.",
+      "She avoided answers the question.",
+      "She avoided answer the question.",
+    ],
     correctIndex: 1,
     explanation: "\"Avoid\" takes a gerund when referring to an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-428",
     question: "Correct the sentence: \"He decided going home.\"",
-    options: ["He decided went home.", "He decided goes home.", "He decided to go home.", "He decided go home."],
+    options: [
+      "He decided went home.",
+      "He decided goes home.",
+      "He decided to go home.",
+      "He decided go home.",
+    ],
     correctIndex: 2,
-    explanation: "\"Decide\" is followed by a to-infinitive in this construction.",
+    explanation:
+        "\"Decide\" is followed by a to-infinitive in this construction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-429",
     question: "Choose the correct sentence.",
-    options: ["The teacher made him apologise.", "The teacher made him to apologise.", "The teacher made him apologised.", "The teacher made him apologises."],
+    options: [
+      "The teacher made him apologise.",
+      "The teacher made him to apologise.",
+      "The teacher made him apologised.",
+      "The teacher made him apologises.",
+    ],
     correctIndex: 0,
     explanation: "The active causative construction with \"make\" takes a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-430",
     question: "Correct the sentence: \"She is interested in learn English.\"",
-    options: ["She is interested in to learn English.", "She is interested in learned English.", "She is interested in learns English.", "She is interested in learning English."],
+    options: [
+      "She is interested in to learn English.",
+      "She is interested in learned English.",
+      "She is interested in learns English.",
+      "She is interested in learning English.",
+    ],
     correctIndex: 3,
     explanation: "The preposition \"in\" is followed by a gerund when expressing an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-431",
     question: "Correct the sentence: \"The window was broke yesterday.\"",
-    options: ["The window was breaking yesterday.", "The window was broken yesterday.", "The window was breaks yesterday.", "The window was break yesterday."],
+    options: [
+      "The window was breaking yesterday.",
+      "The window was broken yesterday.",
+      "The window was breaks yesterday.",
+      "The window was break yesterday.",
+    ],
     correctIndex: 1,
     explanation: "The passive voice requires the past participle \"broken\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-432",
     question: "Choose the correct sentence.",
-    options: ["He promised helping me tomorrow.", "He promised helped me tomorrow.", "He promised to help me tomorrow.", "He promised helps me tomorrow."],
+    options: [
+      "He promised helping me tomorrow.",
+      "He promised helped me tomorrow.",
+      "He promised to help me tomorrow.",
+      "He promised helps me tomorrow.",
+    ],
     correctIndex: 2,
     explanation: "\"Promise\" can be followed by a to-infinitive expressing a commitment.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-433",
     question: "Correct the sentence: \"He is fond of to swim.\"",
-    options: ["He is fond of swimming.", "He is fond of swam.", "He is fond of swims.", "He is fond of swim."],
+    options: [
+      "He is fond of swimming.",
+      "He is fond of swam.",
+      "He is fond of swims.",
+      "He is fond of swim.",
+    ],
     correctIndex: 0,
     explanation: "A gerund follows the preposition \"of\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-434",
     question: "Correct the sentence: \"Having complete the work, she rested.\"",
-    options: ["Having completing the work, she rested.", "Having completes the work, she rested.", "Having to completed the work, she rested.", "Having completed the work, she rested."],
+    options: [
+      "Having completing the work, she rested.",
+      "Having completes the work, she rested.",
+      "Having to completed the work, she rested.",
+      "Having completed the work, she rested.",
+    ],
     correctIndex: 3,
     explanation: "\"Having completed\" is the correct perfect participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-435",
     question: "Identify the incorrect sentence.",
-    options: ["She hopes to succeed.", "He suggested to visit the museum.", "They enjoy travelling.", "We can solve the problem."],
+    options: [
+      "She hopes to succeed.",
+      "He suggested to visit the museum.",
+      "They enjoy travelling.",
+      "We can solve the problem.",
+    ],
     correctIndex: 1,
-    explanation: "The correct construction is \"He suggested visiting the museum\".",
+    explanation:
+        "The correct construction is \"He suggested visiting the museum\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-436",
     question: "Correct the sentence: \"I am looking forward to meet you.\"",
-    options: ["I am looking forward to met you.", "I am looking forward to meets you.", "I am looking forward to meeting you.", "I am looking forward to have meet you."],
+    options: [
+      "I am looking forward to met you.",
+      "I am looking forward to meets you.",
+      "I am looking forward to meeting you.",
+      "I am looking forward to have meet you.",
+    ],
     correctIndex: 2,
-    explanation: "\"To\" is a preposition in \"look forward to\" and takes a gerund.",
+    explanation:
+        "\"To\" is a preposition in \"look forward to\" and takes a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-437",
     question: "Choose the correct sentence.",
-    options: ["You had better leave now.", "You had better to leave now.", "You had better leaving now.", "You had better left now."],
+    options: [
+      "You had better leave now.",
+      "You had better to leave now.",
+      "You had better leaving now.",
+      "You had better left now.",
+    ],
     correctIndex: 0,
     explanation: "\"Had better\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-438",
     question: "Correct the sentence: \"She finished to write her assignment.\"",
-    options: ["She finished wrote her assignment.", "She finished writes her assignment.", "She finished write her assignment.", "She finished writing her assignment."],
+    options: [
+      "She finished wrote her assignment.",
+      "She finished writes her assignment.",
+      "She finished write her assignment.",
+      "She finished writing her assignment.",
+    ],
     correctIndex: 3,
     explanation: "\"Finish\" takes a gerund when followed by another verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-439",
-    question: "Correct the sentence: \"The students were made complete the work.\"",
-    options: ["The students were made completing the work.", "The students were made to complete the work.", "The students were made completed the work.", "The students were made completes the work."],
+    question:
+        "Correct the sentence: \"The students were made complete the work.\"",
+    options: [
+      "The students were made completing the work.",
+      "The students were made to complete the work.",
+      "The students were made completed the work.",
+      "The students were made completes the work.",
+    ],
     correctIndex: 1,
     explanation: "The passive causative construction with \"make\" requires a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-440",
     question: "Choose the correct sentence.",
-    options: ["He is too tired working.", "He is too tired worked.", "He is too tired to work.", "He is too tired works."],
+    options: [
+      "He is too tired working.",
+      "He is too tired worked.",
+      "He is too tired to work.",
+      "He is too tired works.",
+    ],
     correctIndex: 2,
     explanation: "The construction \"too + adjective\" can be followed by a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-441",
     question: "Correct the sentence: \"She practises to dance every day.\"",
-    options: ["She practises dancing every day.", "She practises danced every day.", "She practises dances every day.", "She practises dance every day."],
+    options: [
+      "She practises dancing every day.",
+      "She practises danced every day.",
+      "She practises dances every day.",
+      "She practises dance every day.",
+    ],
     correctIndex: 0,
     explanation: "\"Practise\" takes a gerund when referring to an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-442",
     question: "Correct the sentence: \"He has took my notebook.\"",
-    options: ["He has taking my notebook.", "He has takes my notebook.", "He has take my notebook.", "He has taken my notebook."],
+    options: [
+      "He has taking my notebook.",
+      "He has takes my notebook.",
+      "He has take my notebook.",
+      "He has taken my notebook.",
+    ],
     correctIndex: 3,
     explanation: "\"Taken\" is the past participle of \"take\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-443",
     question: "Choose the correct sentence.",
-    options: ["She refused accepting the offer.", "She refused to accept the offer.", "She refused accepted the offer.", "She refused accepts the offer."],
+    options: [
+      "She refused accepting the offer.",
+      "She refused to accept the offer.",
+      "She refused accepted the offer.",
+      "She refused accepts the offer.",
+    ],
     correctIndex: 1,
     explanation: "\"Refuse\" is followed by a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-444",
     question: "Correct the sentence: \"He left without to inform anyone.\"",
-    options: ["He left without informed anyone.", "He left without informs anyone.", "He left without informing anyone.", "He left without inform anyone."],
+    options: [
+      "He left without informed anyone.",
+      "He left without informs anyone.",
+      "He left without informing anyone.",
+      "He left without inform anyone.",
+    ],
     correctIndex: 2,
     explanation: "The preposition \"without\" is followed by a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-445",
     question: "Correct the sentence: \"The teacher advised me study harder.\"",
-    options: ["The teacher advised me to study harder.", "The teacher advised me studied harder.", "The teacher advised me studies harder.", "The teacher advised me to studied harder."],
+    options: [
+      "The teacher advised me to study harder.",
+      "The teacher advised me studied harder.",
+      "The teacher advised me studies harder.",
+      "The teacher advised me to studied harder.",
+    ],
     correctIndex: 0,
     explanation: "\"Advise + object\" takes a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-446",
     question: "Identify the correct sentence.",
-    options: ["She cannot help to laughing.", "She cannot help laughed.", "She cannot help laughs.", "She cannot help laughing."],
+    options: [
+      "She cannot help to laughing.",
+      "She cannot help laughed.",
+      "She cannot help laughs.",
+      "She cannot help laughing.",
+    ],
     correctIndex: 3,
-    explanation: "\"Cannot help + gerund\" means being unable to avoid an action.",
+    explanation:
+        "\"Cannot help + gerund\" means being unable to avoid an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-447",
     question: "Correct the sentence: \"Having went to the market, he returned home.\"",
-    options: ["Having go to the market, he returned home.", "Having gone to the market, he returned home.", "Having goes to the market, he returned home.", "Having going to the market, he returned home."],
+    options: [
+      "Having go to the market, he returned home.",
+      "Having gone to the market, he returned home.",
+      "Having goes to the market, he returned home.",
+      "Having going to the market, he returned home.",
+    ],
     correctIndex: 1,
     explanation: "\"Gone\" is the past participle required after \"having\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-448",
     question: "Choose the correct sentence.",
-    options: ["She can sings beautifully.", "She can to sing beautifully.", "She can sing beautifully.", "She can sang beautifully."],
+    options: [
+      "She can sings beautifully.",
+      "She can to sing beautifully.",
+      "She can sing beautifully.",
+      "She can sang beautifully.",
+    ],
     correctIndex: 2,
     explanation: "Modal auxiliaries are followed by bare infinitives.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-449",
-    question: "Correct the sentence: \"The letter writing by him was excellent.\"",
-    options: ["The letter written by him was excellent.", "The letter wrote by him was excellent.", "The letter writes by him was excellent.", "The letter write by him was excellent."],
+    question:
+        "Correct the sentence: \"The letter writing by him was excellent.\"",
+    options: [
+      "The letter written by him was excellent.",
+      "The letter wrote by him was excellent.",
+      "The letter writes by him was excellent.",
+      "The letter write by him was excellent.",
+    ],
     correctIndex: 0,
     explanation: "The past participle \"written\" expresses a passive relationship with the letter.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-450",
     question: "Correct the sentence: \"She postponed to meet the manager.\"",
-    options: ["She postponed met the manager.", "She postponed meets the manager.", "She postponed meet the manager.", "She postponed meeting the manager."],
+    options: [
+      "She postponed met the manager.",
+      "She postponed meets the manager.",
+      "She postponed meet the manager.",
+      "She postponed meeting the manager.",
+    ],
     correctIndex: 3,
-    explanation: "\"Postpone\" is followed by a gerund when referring to an action.",
+    explanation:
+        "\"Postpone\" is followed by a gerund when referring to an action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-451",
     question: "Choose the correct sentence.",
-    options: ["He is accustomed to wake up early.", "He is accustomed to waking up early.", "He is accustomed to woke up early.", "He is accustomed to wakes up early."],
+    options: [
+      "He is accustomed to wake up early.",
+      "He is accustomed to waking up early.",
+      "He is accustomed to woke up early.",
+      "He is accustomed to wakes up early.",
+    ],
     correctIndex: 1,
-    explanation: "\"Accustomed to\" is followed by a gerund when describing a habit.",
+    explanation:
+        "\"Accustomed to\" is followed by a gerund when describing a habit.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-452",
     question: "Correct the sentence: \"She appears being unhappy.\"",
-    options: ["She appears been unhappy.", "She appears is unhappy.", "She appears to be unhappy.", "She appears be unhappy."],
+    options: [
+      "She appears been unhappy.",
+      "She appears is unhappy.",
+      "She appears to be unhappy.",
+      "She appears be unhappy.",
+    ],
     correctIndex: 2,
     explanation: "\"Appear\" can be followed by the to-infinitive \"to be\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-453",
     question: "Choose the correct sentence.",
-    options: ["I would rather stay here.", "I would rather to stay here.", "I would rather staying here.", "I would rather stayed here."],
+    options: [
+      "I would rather stay here.",
+      "I would rather to stay here.",
+      "I would rather staying here.",
+      "I would rather stayed here.",
+    ],
     correctIndex: 0,
     explanation: "\"Would rather\" is followed by a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-454",
     question: "Correct the sentence: \"She denied to steal the money.\"",
-    options: ["She denied stole the money.", "She denied steals the money.", "She denied steal the money.", "She denied stealing the money."],
+    options: [
+      "She denied stole the money.",
+      "She denied steals the money.",
+      "She denied steal the money.",
+      "She denied stealing the money.",
+    ],
     correctIndex: 3,
-    explanation: "\"Deny\" can be followed by a gerund referring to an alleged action.",
+    explanation:
+        "\"Deny\" can be followed by a gerund referring to an alleged action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-455",
     question: "Correct the sentence: \"Having been invite, he attended the ceremony.\"",
-    options: ["Having been inviting, he attended the ceremony.", "Having been invited, he attended the ceremony.", "Having been invites, he attended the ceremony.", "Having been to invite, he attended the ceremony."],
+    options: [
+      "Having been inviting, he attended the ceremony.",
+      "Having been invited, he attended the ceremony.",
+      "Having been invites, he attended the ceremony.",
+      "Having been to invite, he attended the ceremony.",
+    ],
     correctIndex: 1,
     explanation: "A passive perfect participle requires \"having been + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-456",
     question: "Identify the correctly placed participial phrase.",
-    options: ["Walking through the forest, the trees looked beautiful.", "Walking through the forest, the path became narrow.", "Walking through the forest, the tourists admired the scenery.", "Walking through the forest, the sky became dark."],
+    options: [
+      "Walking through the forest, the trees looked beautiful.",
+      "Walking through the forest, the path became narrow.",
+      "Walking through the forest, the tourists admired the scenery.",
+      "Walking through the forest, the sky became dark.",
+    ],
     correctIndex: 2,
-    explanation: "The tourists are the people performing the action of walking.",
+    explanation:
+        "The tourists are the people performing the action of walking.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-457",
     question: "Correct the sentence: \"He succeeded in to solve the problem.\"",
-    options: ["He succeeded in solving the problem.", "He succeeded in solved the problem.", "He succeeded in solves the problem.", "He succeeded in solve the problem."],
+    options: [
+      "He succeeded in solving the problem.",
+      "He succeeded in solved the problem.",
+      "He succeeded in solves the problem.",
+      "He succeeded in solve the problem.",
+    ],
     correctIndex: 0,
     explanation: "\"Succeed in\" takes a gerund when followed by a verb.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-458",
     question: "Correct the sentence: \"She was delighted receive the award.\"",
-    options: ["She was delighted received the award.", "She was delighted receives the award.", "She was delighted to received the award.", "She was delighted to receive the award."],
+    options: [
+      "She was delighted received the award.",
+      "She was delighted receives the award.",
+      "She was delighted to received the award.",
+      "She was delighted to receive the award.",
+    ],
     correctIndex: 3,
-    explanation: "The adjective \"delighted\" can be followed by a to-infinitive.",
+    explanation:
+        "The adjective \"delighted\" can be followed by a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-459",
     question: "Choose the correct sentence.",
-    options: ["The boy is runing towards the gate.", "The boy is running towards the gate.", "The boy is ran towards the gate.", "The boy is runs towards the gate."],
+    options: [
+      "The boy is runing towards the gate.",
+      "The boy is running towards the gate.",
+      "The boy is ran towards the gate.",
+      "The boy is runs towards the gate.",
+    ],
     correctIndex: 1,
-    explanation: "The final consonant in \"run\" is doubled before adding -ing.",
+    explanation:
+        "The final consonant in \"run\" is doubled before adding -ing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-460",
     question: "Identify the sentence containing no non-finite verb error.",
-    options: ["He wants to goes home.", "She enjoys to cook.", "Having completed the task, they went home.", "You should to study regularly."],
+    options: [
+      "He wants to goes home.",
+      "She enjoys to cook.",
+      "Having completed the task, they went home.",
+      "You should to study regularly.",
+    ],
     correctIndex: 2,
     explanation: "\"Having completed\" correctly expresses an action completed before the main action.",
   ),
@@ -3228,14 +3980,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She went to the library ___ for her examination.",
     options: ["To prepare", "Prepared", "Prepares", "Prepare"],
     correctIndex: 0,
-    explanation: "The to-infinitive expresses the purpose of visiting the library.",
+    explanation:
+        "The to-infinitive expresses the purpose of visiting the library.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-462",
     question: "He dislikes ___ unnecessary arguments.",
     options: ["To have", "Had", "Has", "Having"],
     correctIndex: 3,
-    explanation: "\"Dislike\" can be followed by a gerund describing an activity.",
+    explanation:
+        "\"Dislike\" can be followed by a gerund describing an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-463",
@@ -3249,7 +4003,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The ___ flowers filled the garden with fragrance.",
     options: ["Bloomed", "Blooms", "Blooming", "To bloom"],
     correctIndex: 2,
-    explanation: "The present participle \"blooming\" modifies the noun \"flowers\".",
+    explanation:
+        "The present participle \"blooming\" modifies the noun \"flowers\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-465",
@@ -3319,7 +4074,8 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The children were ___ by the magician's performance.",
     options: ["Amazes", "Amaze", "To amaze", "Amazed"],
     correctIndex: 3,
-    explanation: "The past participle \"amazed\" describes the children's reaction.",
+    explanation:
+        "The past participle \"amazed\" describes the children's reaction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-475",
@@ -3333,14 +4089,16 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She is accustomed to ___ under pressure.",
     options: ["Work", "Worked", "Working", "Works"],
     correctIndex: 2,
-    explanation: "The preposition \"to\" in \"accustomed to\" is followed by a gerund.",
+    explanation:
+        "The preposition \"to\" in \"accustomed to\" is followed by a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-477",
     question: "He promised ___ the rules.",
     options: ["To follow", "Following", "Followed", "Follows"],
     correctIndex: 0,
-    explanation: "The to-infinitive expresses the action he promised to perform.",
+    explanation:
+        "The to-infinitive expresses the action he promised to perform.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-478",
@@ -3368,21 +4126,24 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "She stopped ___ some water because she was thirsty.",
     options: ["To drink", "Drank", "Drinks", "Drunk"],
     correctIndex: 0,
-    explanation: "\"Stop to drink\" means pausing another activity in order to drink.",
+    explanation:
+        "\"Stop to drink\" means pausing another activity in order to drink.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-482",
     question: "He stopped ___ video games because they distracted him.",
     options: ["To play", "Played", "Plays", "Playing"],
     correctIndex: 3,
-    explanation: "\"Stop playing\" means discontinuing the activity of playing.",
+    explanation:
+        "\"Stop playing\" means discontinuing the activity of playing.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-483",
     question: "Remember ___ your identity card tomorrow.",
     options: ["Bringing", "To bring", "Brought", "Brings"],
     correctIndex: 1,
-    explanation: "\"Remember to bring\" refers to remembering a future obligation.",
+    explanation:
+        "\"Remember to bring\" refers to remembering a future obligation.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-484",
@@ -3417,61 +4178,105 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "The school does not allow ___ inside the library.",
     options: ["To eat", "Ate", "Eating", "Eats"],
     correctIndex: 2,
-    explanation: "\"Allow\" can take a gerund directly when referring to an activity.",
+    explanation:
+        "\"Allow\" can take a gerund directly when referring to an activity.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-489",
     question: "___ by the authorities, the new policy was introduced.",
-    options: ["Having been approved", "Having approved", "Has been approved", "Had been approved"],
+    options: [
+      "Having been approved",
+      "Having approved",
+      "Has been approved",
+      "Had been approved",
+    ],
     correctIndex: 0,
     explanation: "The passive perfect participle indicates that approval preceded introduction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-490",
     question: "___ the correct address, he could not deliver the parcel.",
-    options: ["Has not found", "Had not found", "Does not find", "Not having found"],
+    options: [
+      "Has not found",
+      "Had not found",
+      "Does not find",
+      "Not having found",
+    ],
     correctIndex: 3,
     explanation: "The negative perfect participle explains the reason for his inability to deliver the parcel.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-491",
     question: "Which sentence contains both a present participle and a bare infinitive?",
-    options: ["She enjoys reading novels.", "The crying child could not sleep.", "He wants to visit Delhi.", "Having completed the task, she rested."],
+    options: [
+      "She enjoys reading novels.",
+      "The crying child could not sleep.",
+      "He wants to visit Delhi.",
+      "Having completed the task, she rested.",
+    ],
     correctIndex: 1,
     explanation: "\"Crying\" is a present participle, while \"sleep\" is a bare infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-492",
-    question: "Which sentence contains both a past participle and a to-infinitive?",
-    options: ["He enjoys swimming.", "She can speak English.", "The injured player hopes to recover soon.", "They are watching television."],
+    question:
+        "Which sentence contains both a past participle and a to-infinitive?",
+    options: [
+      "He enjoys swimming.",
+      "She can speak English.",
+      "The injured player hopes to recover soon.",
+      "They are watching television.",
+    ],
     correctIndex: 2,
     explanation: "\"Injured\" is a past participle, and \"to recover\" is a to-infinitive.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-493",
     question: "Which sentence contains a passive gerund?",
-    options: ["She dislikes being criticised.", "She wants to be praised.", "She was praised yesterday.", "Having been praised, she smiled."],
+    options: [
+      "She dislikes being criticised.",
+      "She wants to be praised.",
+      "She was praised yesterday.",
+      "Having been praised, she smiled.",
+    ],
     correctIndex: 0,
     explanation: "\"Being criticised\" is a passive gerund functioning as the complement of \"dislikes\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-494",
     question: "Which sentence contains a passive infinitive?",
-    options: ["He enjoys being appreciated.", "He was appreciated by everyone.", "Having been appreciated, he smiled.", "He wants to be appreciated."],
+    options: [
+      "He enjoys being appreciated.",
+      "He was appreciated by everyone.",
+      "Having been appreciated, he smiled.",
+      "He wants to be appreciated.",
+    ],
     correctIndex: 3,
-    explanation: "The passive infinitive is formed using \"to be + past participle\".",
+    explanation:
+        "The passive infinitive is formed using \"to be + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-495",
     question: "Which sentence contains a perfect infinitive?",
-    options: ["She seems to know the answer.", "She seems to have forgotten the answer.", "She remembers forgetting the answer.", "She has forgotten the answer."],
+    options: [
+      "She seems to know the answer.",
+      "She seems to have forgotten the answer.",
+      "She remembers forgetting the answer.",
+      "She has forgotten the answer.",
+    ],
     correctIndex: 1,
-    explanation: "A perfect infinitive is formed using \"to have + past participle\".",
+    explanation:
+        "A perfect infinitive is formed using \"to have + past participle\".",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-496",
     question: "Which sentence contains a continuous infinitive?",
-    options: ["He seems to work hard.", "He enjoys working hard.", "He seems to be working hard.", "He has worked hard."],
+    options: [
+      "He seems to work hard.",
+      "He enjoys working hard.",
+      "He seems to be working hard.",
+      "He has worked hard.",
+    ],
     correctIndex: 2,
     explanation: "A continuous infinitive is formed using \"to be + present participle\".",
   ),
@@ -3480,26 +4285,43 @@ const List<EnglishGrammarMcq> chapter08Questions = [
     question: "How many non-finite verbs are present in \"She wants to learn and enjoys reading\"?",
     options: ["Two", "One", "Three", "Four"],
     correctIndex: 0,
-    explanation: "\"To learn\" is a to-infinitive, and \"reading\" is a gerund.",
+    explanation:
+        "\"To learn\" is a to-infinitive, and \"reading\" is a gerund.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-498",
     question: "Which group contains only non-finite verb forms?",
-    options: ["Writes, wrote, speaks", "Goes, went, comes", "Plays, played in the simple past, runs", "To write, speaking, broken"],
+    options: [
+      "Writes, wrote, speaks",
+      "Goes, went, comes",
+      "Plays, played in the simple past, runs",
+      "To write, speaking, broken",
+    ],
     correctIndex: 3,
     explanation: "The group contains a to-infinitive, an -ing form and a past participle.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-499",
-    question: "Which option correctly matches the non-finite verb with its type?",
-    options: ["To sing — Gerund", "Having finished — Perfect participle in \"Having finished, he left.\"", "Written — Present participle", "Swimming in \"Swimming is useful\" — Bare infinitive"],
+    question:
+        "Which option correctly matches the non-finite verb with its type?",
+    options: [
+      "To sing — Gerund",
+      "Having finished — Perfect participle in \"Having finished, he left.\"",
+      "Written — Present participle",
+      "Swimming in \"Swimming is useful\" — Bare infinitive",
+    ],
     correctIndex: 1,
     explanation: "\"Having finished\" functions as a perfect participle indicating an earlier completed action.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-08-500",
     question: "Which statement correctly explains the difference between finite and non-finite verbs?",
-    options: ["Finite verbs always end in -ing, while non-finite verbs always end in -ed.", "Non-finite verbs always function as the main verb of an independent clause.", "Finite verbs carry grammatical finiteness, while non-finite verbs do not independently express tense or subject agreement.", "Finite and non-finite verbs have identical grammatical functions."],
+    options: [
+      "Finite verbs always end in -ing, while non-finite verbs always end in -ed.",
+      "Non-finite verbs always function as the main verb of an independent clause.",
+      "Finite verbs carry grammatical finiteness, while non-finite verbs do not independently express tense or subject agreement.",
+      "Finite and non-finite verbs have identical grammatical functions.",
+    ],
     correctIndex: 2,
     explanation: "Non-finite forms include infinitives, gerunds and participles, which perform various grammatical functions without independently carrying finite tense or agreement.",
   ),

@@ -8,7 +8,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Happy\".",
     options: ["Cheerful", "Sad", "Joyful", "Glad"],
     correctIndex: 1,
-    explanation: "Happy means feeling pleasure, whereas sad means feeling sorrow.",
+    explanation:
+        "Happy means feeling pleasure, whereas sad means feeling sorrow.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-002",
@@ -50,7 +51,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Clean\".",
     options: ["Neat", "Tidy", "Spotless", "Dirty"],
     correctIndex: 3,
-    explanation: "Clean means free from dirt, whereas dirty means covered with dirt.",
+    explanation:
+        "Clean means free from dirt, whereas dirty means covered with dirt.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-008",
@@ -134,7 +136,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Wet\".",
     options: ["Moist", "Damp", "Dry", "Soaked"],
     correctIndex: 2,
-    explanation: "Wet means containing moisture, whereas dry means lacking moisture.",
+    explanation:
+        "Wet means containing moisture, whereas dry means lacking moisture.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-020",
@@ -183,14 +186,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Many\".",
     options: ["Numerous", "Several", "Countless", "Few"],
     correctIndex: 3,
-    explanation: "Many indicates a large number, whereas few indicates a small number.",
+    explanation:
+        "Many indicates a large number, whereas few indicates a small number.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-027",
     question: "Choose the antonym of \"All\".",
     options: ["Every", "None", "Entire", "Whole"],
     correctIndex: 1,
-    explanation: "All means the complete number or amount, whereas none means not any.",
+    explanation:
+        "All means the complete number or amount, whereas none means not any.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-028",
@@ -218,7 +223,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Love\".",
     options: ["Affection", "Fondness", "Hatred", "Admiration"],
     correctIndex: 2,
-    explanation: "Love means deep affection, whereas hatred means intense dislike.",
+    explanation:
+        "Love means deep affection, whereas hatred means intense dislike.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-032",
@@ -260,7 +266,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Joy\".",
     options: ["Pleasure", "Delight", "Happiness", "Sorrow"],
     correctIndex: 3,
-    explanation: "Joy means great happiness, whereas sorrow means deep sadness.",
+    explanation:
+        "Joy means great happiness, whereas sorrow means deep sadness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-038",
@@ -295,7 +302,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Begin\".",
     options: ["End", "Start", "Commence", "Initiate"],
     correctIndex: 0,
-    explanation: "Begin means to start something, whereas end means to finish it.",
+    explanation:
+        "Begin means to start something, whereas end means to finish it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-043",
@@ -316,7 +324,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Come\".",
     options: ["Go", "Arrive", "Approach", "Enter"],
     correctIndex: 0,
-    explanation: "Come means to move towards a place, whereas go means to move away.",
+    explanation:
+        "Come means to move towards a place, whereas go means to move away.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-046",
@@ -337,14 +346,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Rise\".",
     options: ["Ascend", "Climb", "Fall", "Increase"],
     correctIndex: 2,
-    explanation: "Rise means to move upwards, whereas fall means to move downwards.",
+    explanation:
+        "Rise means to move upwards, whereas fall means to move downwards.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-049",
     question: "Choose the antonym of \"Win\".",
     options: ["Lose", "Triumph", "Succeed", "Conquer"],
     correctIndex: 0,
-    explanation: "Win means to achieve victory, whereas lose means to suffer defeat.",
+    explanation:
+        "Win means to achieve victory, whereas lose means to suffer defeat.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-050",
@@ -386,7 +397,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Arrive\".",
     options: ["Reach", "Depart", "Come", "Approach"],
     correctIndex: 1,
-    explanation: "Arrive means to reach a place, whereas depart means to leave a place.",
+    explanation:
+        "Arrive means to reach a place, whereas depart means to leave a place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-056",
@@ -428,7 +440,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Brave\".",
     options: ["Cowardly", "Courageous", "Fearless", "Bold"],
     correctIndex: 0,
-    explanation: "Brave means showing courage, whereas cowardly means lacking courage.",
+    explanation:
+        "Brave means showing courage, whereas cowardly means lacking courage.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-062",
@@ -666,7 +679,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Perfect\".",
     options: ["Flawless", "Imperfect", "Excellent", "Faultless"],
     correctIndex: 1,
-    explanation: "Perfect means without faults, whereas imperfect means having faults.",
+    explanation:
+        "Perfect means without faults, whereas imperfect means having faults.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-096",
@@ -694,7 +708,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Certain\".",
     options: ["Sure", "Definite", "Uncertain", "Confirmed"],
     correctIndex: 2,
-    explanation: "Certain means having no doubt, whereas uncertain means having doubt.",
+    explanation:
+        "Certain means having no doubt, whereas uncertain means having doubt.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-100",
@@ -715,7 +730,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Courage\".",
     options: ["Cowardice", "Bravery", "Boldness", "Fearlessness"],
     correctIndex: 0,
-    explanation: "Courage means bravery, whereas cowardice means a lack of courage.",
+    explanation:
+        "Courage means bravery, whereas cowardice means a lack of courage.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-103",
@@ -743,14 +759,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Strength\".",
     options: ["Weakness", "Power", "Force", "Energy"],
     correctIndex: 0,
-    explanation: "Strength means having power, whereas weakness means lacking power.",
+    explanation:
+        "Strength means having power, whereas weakness means lacking power.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-107",
     question: "Choose the antonym of \"Arrival\".",
     options: ["Entrance", "Approach", "Appearance", "Departure"],
     correctIndex: 3,
-    explanation: "Arrival means reaching a place, whereas departure means leaving it.",
+    explanation:
+        "Arrival means reaching a place, whereas departure means leaving it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-108",
@@ -764,7 +782,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Pleasure\".",
     options: ["Enjoyment", "Delight", "Displeasure", "Satisfaction"],
     correctIndex: 2,
-    explanation: "Pleasure means enjoyment, whereas displeasure means dissatisfaction.",
+    explanation:
+        "Pleasure means enjoyment, whereas displeasure means dissatisfaction.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-110",
@@ -792,7 +811,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Unity\".",
     options: ["Division", "Harmony", "Union", "Togetherness"],
     correctIndex: 0,
-    explanation: "Unity means being united, whereas division means being separated.",
+    explanation:
+        "Unity means being united, whereas division means being separated.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-114",
@@ -806,7 +826,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Wisdom\".",
     options: ["Intelligence", "Judgement", "Folly", "Understanding"],
     correctIndex: 2,
-    explanation: "Wisdom means good judgement, whereas folly means foolishness.",
+    explanation:
+        "Wisdom means good judgement, whereas folly means foolishness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-116",
@@ -855,7 +876,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Entrance\".",
     options: ["Exit", "Entry", "Admission", "Access"],
     correctIndex: 0,
-    explanation: "An entrance is a way into a place, whereas an exit is a way out.",
+    explanation:
+        "An entrance is a way into a place, whereas an exit is a way out.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-123",
@@ -911,7 +933,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Health\".",
     options: ["Illness", "Fitness", "Wellness", "Well-being"],
     correctIndex: 0,
-    explanation: "Health refers to being well, whereas illness refers to being unwell.",
+    explanation:
+        "Health refers to being well, whereas illness refers to being unwell.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-131",
@@ -1009,14 +1032,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Income\" in financial usage.",
     options: ["Revenue", "Expenditure", "Earnings", "Receipts"],
     correctIndex: 1,
-    explanation: "Income means money received, whereas expenditure means money spent.",
+    explanation:
+        "Income means money received, whereas expenditure means money spent.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-145",
     question: "Choose the antonym of \"Credit\" in accounting.",
     options: ["Deposit", "Balance", "Receipt", "Debit"],
     correctIndex: 3,
-    explanation: "Credit and debit represent opposite sides of an accounting entry.",
+    explanation:
+        "Credit and debit represent opposite sides of an accounting entry.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-146",
@@ -1077,7 +1102,12 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-154",
     question: "Choose the antonym of \"Urbanisation\".",
-    options: ["Ruralisation", "Industrialisation", "Modernisation", "City development"],
+    options: [
+      "Ruralisation",
+      "Industrialisation",
+      "Modernisation",
+      "City development",
+    ],
     correctIndex: 0,
     explanation: "Urbanisation involves growth towards urban living, whereas ruralisation involves a shift towards rural living.",
   ),
@@ -1100,7 +1130,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Multiplication\".",
     options: ["Increase", "Repetition", "Product formation", "Division"],
     correctIndex: 3,
-    explanation: "Multiplication and division are inverse mathematical operations.",
+    explanation:
+        "Multiplication and division are inverse mathematical operations.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-158",
@@ -1121,7 +1152,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Motion\".",
     options: ["Movement", "Rest", "Activity", "Mobility"],
     correctIndex: 1,
-    explanation: "Motion means movement, whereas rest means a state without movement.",
+    explanation:
+        "Motion means movement, whereas rest means a state without movement.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-161",
@@ -1132,7 +1164,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-162",
-    question: "Choose the antonym of \"Light\" as a noun referring to illumination.",
+    question:
+        "Choose the antonym of \"Light\" as a noun referring to illumination.",
     options: ["Darkness", "Brightness", "Radiance", "Glow"],
     correctIndex: 0,
     explanation: "Light means illumination, whereas darkness means the absence of light.",
@@ -1156,7 +1189,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Interior\".",
     options: ["Inside", "Centre", "Inner part", "Exterior"],
     correctIndex: 3,
-    explanation: "Interior means the inner part, whereas exterior means the outer part.",
+    explanation:
+        "Interior means the inner part, whereas exterior means the outer part.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-166",
@@ -1170,11 +1204,13 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Question\".",
     options: ["Query", "Enquiry", "Answer", "Interrogation"],
     correctIndex: 2,
-    explanation: "A question asks for information, whereas an answer provides it.",
+    explanation:
+        "A question asks for information, whereas an answer provides it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-168",
-    question: "Choose the antonym of \"Problem\" in the context of finding a remedy.",
+    question:
+        "Choose the antonym of \"Problem\" in the context of finding a remedy.",
     options: ["Difficulty", "Solution", "Trouble", "Obstacle"],
     correctIndex: 1,
     explanation: "A problem is a difficulty, whereas a solution resolves that difficulty.",
@@ -1233,7 +1269,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Attach\".",
     options: ["Fasten", "Fix", "Join", "Detach"],
     correctIndex: 3,
-    explanation: "Attach means to fasten something, whereas detach means to remove it.",
+    explanation:
+        "Attach means to fasten something, whereas detach means to remove it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-177",
@@ -1268,7 +1305,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Protect\".",
     options: ["Endanger", "Guard", "Defend", "Preserve"],
     correctIndex: 0,
-    explanation: "Protect means to keep safe, whereas endanger means to put at risk.",
+    explanation:
+        "Protect means to keep safe, whereas endanger means to put at risk.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-182",
@@ -1279,7 +1317,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-183",
-    question: "Choose the antonym of \"Admit\" in the sense of acknowledging a fact.",
+    question:
+        "Choose the antonym of \"Admit\" in the sense of acknowledging a fact.",
     options: ["Confess", "Deny", "Acknowledge", "Accept"],
     correctIndex: 1,
     explanation: "Admit means to acknowledge something as true, whereas deny means to say it is not true.",
@@ -1289,7 +1328,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Permit\".",
     options: ["Allow", "Authorise", "Approve", "Prohibit"],
     correctIndex: 3,
-    explanation: "Permit means to allow something, whereas prohibit means to forbid it.",
+    explanation:
+        "Permit means to allow something, whereas prohibit means to forbid it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-185",
@@ -1527,7 +1567,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Enrich\".",
     options: ["Improve", "Enhance", "Develop", "Impoverish"],
     correctIndex: 3,
-    explanation: "Enrich means to make richer, whereas impoverish means to make poorer.",
+    explanation:
+        "Enrich means to make richer, whereas impoverish means to make poorer.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-219",
@@ -1541,7 +1582,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Exhale\".",
     options: ["Breathe out", "Expel", "Inhale", "Emit"],
     correctIndex: 2,
-    explanation: "Exhale means to breathe out, whereas inhale means to breathe in.",
+    explanation:
+        "Exhale means to breathe out, whereas inhale means to breathe in.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-221",
@@ -1639,7 +1681,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Mend\".",
     options: ["Repair", "Restore", "Fix", "Break"],
     correctIndex: 3,
-    explanation: "Mend means to repair something, whereas break means to damage it.",
+    explanation:
+        "Mend means to repair something, whereas break means to damage it.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-235",
@@ -1793,7 +1836,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Ample\".",
     options: ["Insufficient", "Plentiful", "Abundant", "Adequate"],
     correctIndex: 0,
-    explanation: "Ample means more than enough, whereas insufficient means not enough.",
+    explanation:
+        "Ample means more than enough, whereas insufficient means not enough.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-257",
@@ -1835,7 +1879,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Brief\".",
     options: ["Short", "Lengthy", "Concise", "Compact"],
     correctIndex: 1,
-    explanation: "Brief means short in duration or length, whereas lengthy means long.",
+    explanation:
+        "Brief means short in duration or length, whereas lengthy means long.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-263",
@@ -1933,7 +1978,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Dense\" when referring to vegetation.",
     options: ["Thick", "Compact", "Sparse", "Crowded"],
     correctIndex: 2,
-    explanation: "Dense means closely packed, whereas sparse means thinly distributed.",
+    explanation:
+        "Dense means closely packed, whereas sparse means thinly distributed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-277",
@@ -1947,7 +1993,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Desirable\".",
     options: ["Attractive", "Undesirable", "Appealing", "Favourable"],
     correctIndex: 1,
-    explanation: "Desirable means worth having, whereas undesirable means not wanted.",
+    explanation:
+        "Desirable means worth having, whereas undesirable means not wanted.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-279",
@@ -2010,7 +2057,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Enormous\".",
     options: ["Tiny", "Huge", "Massive", "Immense"],
     correctIndex: 0,
-    explanation: "Enormous means extremely large, whereas tiny means extremely small.",
+    explanation:
+        "Enormous means extremely large, whereas tiny means extremely small.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-288",
@@ -2092,7 +2140,12 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-299",
     question: "Choose the antonym of \"Guilty\".",
-    options: ["Innocent", "Blameworthy", "Culpable", "Responsible for wrongdoing"],
+    options: [
+      "Innocent",
+      "Blameworthy",
+      "Culpable",
+      "Responsible for wrongdoing",
+    ],
     correctIndex: 0,
     explanation: "Guilty means responsible for wrongdoing, whereas innocent means free from wrongdoing.",
   ),
@@ -2129,14 +2182,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Immense\".",
     options: ["Huge", "Vast", "Tiny", "Enormous"],
     correctIndex: 2,
-    explanation: "Immense means extremely large, whereas tiny means extremely small.",
+    explanation:
+        "Immense means extremely large, whereas tiny means extremely small.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-305",
     question: "Choose the antonym of \"Immortal\".",
     options: ["Eternal", "Mortal", "Everlasting", "Deathless"],
     correctIndex: 1,
-    explanation: "Immortal means living forever, whereas mortal means subject to death.",
+    explanation:
+        "Immortal means living forever, whereas mortal means subject to death.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-306",
@@ -2311,14 +2366,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Voluntary\".",
     options: ["Willing", "Optional", "Unforced", "Compulsory"],
     correctIndex: 3,
-    explanation: "Voluntary means done by choice, whereas compulsory means required.",
+    explanation:
+        "Voluntary means done by choice, whereas compulsory means required.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-331",
     question: "Choose the antonym of \"Quickly\".",
     options: ["Rapidly", "Swiftly", "Slowly", "Speedily"],
     correctIndex: 2,
-    explanation: "Quickly means at a high speed, whereas slowly means at a low speed.",
+    explanation:
+        "Quickly means at a high speed, whereas slowly means at a low speed.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-332",
@@ -2360,7 +2417,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Happily\".",
     options: ["Cheerfully", "Joyfully", "Merrily", "Sadly"],
     correctIndex: 3,
-    explanation: "Happily means with happiness, whereas sadly means with sadness.",
+    explanation:
+        "Happily means with happiness, whereas sadly means with sadness.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-338",
@@ -2374,14 +2432,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Certainly\".",
     options: ["Definitely", "Surely", "Doubtfully", "Undoubtedly"],
     correctIndex: 2,
-    explanation: "Certainly means without doubt, whereas doubtfully means with doubt.",
+    explanation:
+        "Certainly means without doubt, whereas doubtfully means with doubt.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-340",
     question: "Choose the antonym of \"Correctly\".",
     options: ["Incorrectly", "Accurately", "Properly", "Precisely"],
     correctIndex: 0,
-    explanation: "Correctly means without error, whereas incorrectly means with error.",
+    explanation:
+        "Correctly means without error, whereas incorrectly means with error.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-341",
@@ -2486,14 +2546,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Together\".",
     options: ["Apart", "Jointly", "Collectively", "Unitedly"],
     correctIndex: 0,
-    explanation: "Together means with one another, whereas apart means separately.",
+    explanation:
+        "Together means with one another, whereas apart means separately.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-356",
     question: "Choose the antonym of \"Everywhere\".",
     options: ["In all places", "Universally", "Nowhere", "All around"],
     correctIndex: 2,
-    explanation: "Everywhere means in all places, whereas nowhere means in no place.",
+    explanation:
+        "Everywhere means in all places, whereas nowhere means in no place.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-357",
@@ -2533,7 +2595,12 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-362",
     question: "Choose the antonym of \"Directly\" when referring to a route.",
-    options: ["Straight", "Indirectly", "Without a detour", "By the shortest route"],
+    options: [
+      "Straight",
+      "Indirectly",
+      "Without a detour",
+      "By the shortest route",
+    ],
     correctIndex: 1,
     explanation: "Directly means without an intermediate route, whereas indirectly means through another route.",
   ),
@@ -2567,7 +2634,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-367",
-    question: "Choose the antonym of \"Deeply\" when referring to understanding.",
+    question:
+        "Choose the antonym of \"Deeply\" when referring to understanding.",
     options: ["Superficially", "Profoundly", "Thoroughly", "Intensely"],
     correctIndex: 0,
     explanation: "Deeply means with considerable understanding, whereas superficially means without examining something thoroughly.",
@@ -2598,7 +2666,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Able\" using a prefix.",
     options: ["Disable", "Inable", "Unable", "Ilable"],
     correctIndex: 2,
-    explanation: "The prefix \"un-\" changes able into unable, meaning not able.",
+    explanation:
+        "The prefix \"un-\" changes able into unable, meaning not able.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-372",
@@ -2654,7 +2723,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Expected\".",
     options: ["Disexpected", "Inexpected", "Unexpected", "Imexpected"],
     correctIndex: 2,
-    explanation: "The prefix \"un-\" forms unexpected, meaning not anticipated.",
+    explanation:
+        "The prefix \"un-\" forms unexpected, meaning not anticipated.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-380",
@@ -2675,7 +2745,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Complete\".",
     options: ["Discomplete", "Incomplete", "Ilcomplete", "Imcomplete"],
     correctIndex: 1,
-    explanation: "The prefix \"in-\" forms incomplete, meaning not finished or whole.",
+    explanation:
+        "The prefix \"in-\" forms incomplete, meaning not finished or whole.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-383",
@@ -2703,7 +2774,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Secure\".",
     options: ["Dissecure", "Insecure", "Imsecure", "Ilsecure"],
     correctIndex: 1,
-    explanation: "The prefix \"in-\" forms insecure, meaning not secure or confident.",
+    explanation:
+        "The prefix \"in-\" forms insecure, meaning not secure or confident.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-387",
@@ -2773,7 +2845,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Probable\".",
     options: ["Inprobable", "Disprobable", "Improbable", "Ilprobable"],
     correctIndex: 2,
-    explanation: "The prefix \"im-\" forms improbable, meaning unlikely to happen.",
+    explanation:
+        "The prefix \"im-\" forms improbable, meaning unlikely to happen.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-397",
@@ -2787,7 +2860,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Literate\".",
     options: ["Inliterate", "Illiterate", "Imliterate", "Disliterate"],
     correctIndex: 1,
-    explanation: "The prefix \"il-\" forms illiterate, meaning unable to read or write.",
+    explanation:
+        "The prefix \"il-\" forms illiterate, meaning unable to read or write.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-399",
@@ -2799,7 +2873,12 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-400",
     question: "Choose the correct antonym of \"Responsible\".",
-    options: ["Inresponsible", "Imresponsible", "Irresponsible", "Disresponsible"],
+    options: [
+      "Inresponsible",
+      "Imresponsible",
+      "Irresponsible",
+      "Disresponsible",
+    ],
     correctIndex: 2,
     explanation: "The prefix \"ir-\" forms irresponsible, meaning not showing proper responsibility.",
   ),
@@ -2822,12 +2901,18 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Resistible\".",
     options: ["Irresistible", "Inresistible", "Disresistible", "Imresistible"],
     correctIndex: 0,
-    explanation: "The prefix \"ir-\" forms irresistible, meaning impossible to resist.",
+    explanation:
+        "The prefix \"ir-\" forms irresistible, meaning impossible to resist.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-404",
     question: "Choose the correct antonym of \"Replaceable\".",
-    options: ["Inreplaceable", "Disreplaceable", "Irreplaceable", "Imreplaceable"],
+    options: [
+      "Inreplaceable",
+      "Disreplaceable",
+      "Irreplaceable",
+      "Imreplaceable",
+    ],
     correctIndex: 2,
     explanation: "Irreplaceable means incapable of being replaced.",
   ),
@@ -2897,14 +2982,24 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-414",
     question: "Choose the correct antonym of \"Predictable\".",
-    options: ["Unpredictable", "Impredictable", "Dispredictable", "Ilpredictable"],
+    options: [
+      "Unpredictable",
+      "Impredictable",
+      "Dispredictable",
+      "Ilpredictable",
+    ],
     correctIndex: 0,
     explanation: "Unpredictable means difficult or impossible to predict.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-415",
     question: "Choose the correct antonym of \"Recognisable\".",
-    options: ["Inrecognisable", "Disrecognisable", "Imrecognisable", "Unrecognisable"],
+    options: [
+      "Inrecognisable",
+      "Disrecognisable",
+      "Imrecognisable",
+      "Unrecognisable",
+    ],
     correctIndex: 3,
     explanation: "Unrecognisable means impossible or difficult to recognise.",
   ),
@@ -2941,7 +3036,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Compatible\".",
     options: ["Discompatible", "Imcompatible", "Incompatible", "Ilcompatible"],
     correctIndex: 2,
-    explanation: "Incompatible means unable to exist or work together successfully.",
+    explanation:
+        "Incompatible means unable to exist or work together successfully.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-421",
@@ -2990,12 +3086,18 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the correct antonym of \"Personal\" when describing an attitude or manner.",
     options: ["Impersonal", "Inpersonal", "Dispersonal", "Ilpersonal"],
     correctIndex: 0,
-    explanation: "Impersonal means lacking personal feelings or individual attention.",
+    explanation:
+        "Impersonal means lacking personal feelings or individual attention.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-428",
     question: "Choose the correct antonym of \"Perceptible\".",
-    options: ["Inperceptible", "Disperceptible", "Imperceptible", "Ilperceptible"],
+    options: [
+      "Inperceptible",
+      "Disperceptible",
+      "Imperceptible",
+      "Ilperceptible",
+    ],
     correctIndex: 2,
     explanation: "Imperceptible means too slight to be noticed.",
   ),
@@ -3200,7 +3302,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Arid\" in the sentence: \"Few plants grow in the arid region.\"",
     options: ["Dry", "Waterless", "Parched", "Moist"],
     correctIndex: 3,
-    explanation: "Arid means extremely dry, whereas moist means containing moisture.",
+    explanation:
+        "Arid means extremely dry, whereas moist means containing moisture.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-458",
@@ -3249,14 +3352,16 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Remote\" in the sentence: \"They lived in a remote village.\"",
     options: ["Distant", "Nearby", "Faraway", "Isolated"],
     correctIndex: 1,
-    explanation: "Remote means situated far away, whereas nearby means situated close.",
+    explanation:
+        "Remote means situated far away, whereas nearby means situated close.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-465",
     question: "Choose the antonym of \"Steep\" in the sentence: \"The travellers climbed a steep slope.\"",
     options: ["Sharp", "Abrupt", "Precipitous", "Gentle"],
     correctIndex: 3,
-    explanation: "A steep slope rises sharply, whereas a gentle slope rises gradually.",
+    explanation:
+        "A steep slope rises sharply, whereas a gentle slope rises gradually.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-466",
@@ -3445,7 +3550,8 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Restrict\" in the sentence: \"The authorities decided to restrict public access.\"",
     options: ["Limit", "Allow", "Control", "Prohibit"],
     correctIndex: 1,
-    explanation: "Restrict means to limit access, whereas allow means to permit access.",
+    explanation:
+        "Restrict means to limit access, whereas allow means to permit access.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-493",
@@ -3478,7 +3584,12 @@ const List<EnglishGrammarMcq> chapter15Questions = [
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-497",
     question: "Choose the antonym of \"Cooperation\" in the sentence: \"Cooperation is necessary for collective progress.\"",
-    options: ["Collaboration", "Coordination", "Partnership", "Non-cooperation"],
+    options: [
+      "Collaboration",
+      "Coordination",
+      "Partnership",
+      "Non-cooperation",
+    ],
     correctIndex: 3,
     explanation: "Cooperation means working together, whereas non-cooperation means refusing to work together.",
   ),
@@ -3494,12 +3605,18 @@ const List<EnglishGrammarMcq> chapter15Questions = [
     question: "Choose the antonym of \"Triumph\" in the sentence: \"The team's triumph delighted everyone.\"",
     options: ["Victory", "Success", "Defeat", "Achievement"],
     correctIndex: 2,
-    explanation: "Triumph means a great victory, whereas defeat means failure to win.",
+    explanation:
+        "Triumph means a great victory, whereas defeat means failure to win.",
   ),
   EnglishGrammarMcq(
     id: "BSEB-10-ENG-GR-15-500",
     question: "Choose the antonym of \"Immortality\" in the sentence: \"The poet reflects upon the idea of immortality.\"",
-    options: ["Eternity", "Mortality", "Everlasting existence", "Deathlessness"],
+    options: [
+      "Eternity",
+      "Mortality",
+      "Everlasting existence",
+      "Deathlessness",
+    ],
     correctIndex: 1,
     explanation: "Immortality means the ability to live forever, whereas mortality means being subject to death.",
   ),
