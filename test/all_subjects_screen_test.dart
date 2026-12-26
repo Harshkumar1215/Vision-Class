@@ -1,5 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:vision_class/data/class_10/sanskrit/sanskrit_question_bank.dart';
+import 'package:vision_class/design_system/practice_sets_gui.dart';
 import 'package:vision_class/data/class_10/english_grammar/english_grammar_question_bank.dart';
 import 'package:vision_class/screens/all_subjects_screen.dart';
 import 'package:vision_class/screens/history_chapter_list_screen.dart';
@@ -7,6 +9,39 @@ import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
+  test('Sanskrit contains 24 chapters with 100 valid questions each', () {
+    expect(class10SanskritChapters, hasLength(24));
+    final ids = <String>{};
+    for (final chapter in class10SanskritChapters) {
+      expect(chapter.questions, hasLength(100));
+      for (final question in chapter.questions) {
+        expect(ids.add(question.id), isTrue);
+        expect(question.options, hasLength(4));
+        expect(question.correctIndex, inInclusiveRange(0, 3));
+      }
+    }
+  });
+
+  testWidgets('Sanskrit chapter opens five 20-question sets', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
+    );
+    final subject = find.text('Sanskrit (संस्कृत)');
+    await tester.scrollUntilVisible(subject, 250);
+    await tester.tap(subject);
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('शुचिपर्यावरणम्'));
+    await tester.pumpAndSettle();
+
+    final sets = tester.widget<PracticeSetsGUI>(find.byType(PracticeSetsGUI));
+    expect(sets.questionCounts, [20, 20, 20, 20, 20]);
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(20));
+    expect(find.text('कविता का केंद्रीय विषय क्या है?'), findsOneWidget);
+  });
+
   testWidgets('English subject opens literature chapters', (tester) async {
     await tester.pumpWidget(
       const MaterialApp(home: AllSubjectsScreen(selectedClass: 10)),
