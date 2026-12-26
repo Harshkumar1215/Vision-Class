@@ -9,7 +9,6 @@ import '../../data/class_10/sanskrit_grammar/chapter_06.dart';
 import '../../data/class_10/sanskrit_grammar/chapter_07.dart';
 import '../../design_system/vision_components.dart';
 import 'mcq_practice_page.dart';
-import 'practice_collections_screen.dart';
 
 const _sanskritChapters = [
   (Class10SanskritGrammarCh01.title, Class10SanskritGrammarCh01.questions),
@@ -129,20 +128,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
           ),
           const SizedBox(height: 16),
           if (curriculum == GrammarCurriculum.english)
-            const Text('English Grammar MCQs are not available yet.')
-          else
-            FilledButton.icon(
-              icon: const Icon(Icons.play_arrow_rounded),
-              label: const Text('Open practice sets'),
-              onPressed: () => Navigator.of(context).push<void>(
-                MaterialPageRoute(
-                  builder: (_) => const PracticeCollectionsScreen(
-                    title: 'Sanskrit Grammar',
-                    subjectFilter: 'Sanskrit Grammar',
-                  ),
-                ),
-              ),
-            ),
+            const Text('English Grammar MCQs are not available yet.'),
           const SizedBox(height: 16),
           if (curriculum == GrammarCurriculum.sanskrit && selectedClass == 10)
             ..._sanskritChapterTiles(context),

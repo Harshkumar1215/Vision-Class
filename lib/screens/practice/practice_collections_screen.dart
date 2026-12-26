@@ -42,7 +42,6 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
   }
 
   Map<String, Iterable<MCQQuestion> Function()> _banks(int grade) => {
-    'Sanskrit Grammar': () => _sanskritGrammar,
     'Mathematics (गणित)': () sync* {
       for (final chapter in MathQuestionService.getMathChapters(grade)) {
         for (final q in MathQuestionService.getQuestionsForChapter(
@@ -347,35 +346,3 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
     ),
   );
 }
-
-final _sanskritGrammar = [
-  MCQQuestion(
-    id: 'common-sanskrit-grammar-01',
-    question: 'बालकः पठति। इस वाक्य में क्रिया-पद कौन-सा है?',
-    options: ['बालकः', 'पठति', 'बालकम्', 'पठन्ति'],
-    correctIndex: 1,
-    explanation: 'पठति का अर्थ है “पढ़ता है”। यह वाक्य की क्रिया है।',
-  ),
-  MCQQuestion(
-    id: 'common-sanskrit-grammar-02',
-    question: '“फलम्” का बहुवचन क्या है?',
-    options: ['फलम्', 'फले', 'फलानि', 'फलस्य'],
-    correctIndex: 2,
-    explanation: 'नपुंसकलिंग “फल” का प्रथमा बहुवचन “फलानि” है।',
-  ),
-  MCQQuestion(
-    id: 'common-sanskrit-grammar-03',
-    question: '“गच्छतः” में कौन-सा वचन है?',
-    options: ['एकवचन', 'द्विवचन', 'बहुवचन', 'इनमें से कोई नहीं'],
-    correctIndex: 1,
-    explanation: 'लट् लकार में गच्छति, गच्छतः और गच्छन्ति क्रमशः एकवचन, द्विवचन और बहुवचन हैं।',
-  ),
-  MCQQuestion(
-    id: 'common-sanskrit-grammar-04',
-    question: '“रामस्य पुस्तकम्” में “रामस्य” की विभक्ति क्या है?',
-    options: ['प्रथमा', 'द्वितीया', 'तृतीया', 'षष्ठी'],
-    correctIndex: 3,
-    explanation:
-        '“रामस्य” का अर्थ है “राम का”। संबंध बताने के लिए षष्ठी विभक्ति है।',
-  ),
-];
