@@ -3206,4 +3206,804 @@ Answer: D) May, might, could
 Explanation: "May", "might" and "could" commonly express uncertain possibilities.
 
 
+Q401. After completing her driving lessons, she will ___ drive independently.
+A) Can
+B) Be able to
+C) Could
+D) Able to
+Answer: B) Be able to
+Explanation: "Will be able to" expresses future ability.
+
+Q402. Which sentence expresses a polite request for permission?
+A) Must I borrow your notebook?
+B) Should I borrow your notebook?
+C) Will I borrow your notebook?
+D) Could I borrow your notebook, please?
+Answer: D) Could I borrow your notebook, please?
+Explanation: "Could I" is commonly used to request permission politely.
+
+Q403. The missing book ___ be under the bed, but I am not sure.
+A) Might
+B) Must to
+C) Ought
+D) Has
+Answer: A) Might
+Explanation: "Might" expresses uncertainty about a present situation.
+
+Q404. Which sentence expresses past inability?
+A) She cannot speak French.
+B) She will not speak French.
+C) She could not speak French when she was younger.
+D) She must not speak French.
+Answer: C) She could not speak French when she was younger.
+Explanation: "Could not" expresses inability in the past.
+
+Q405. What does "can" express in "You can leave after completing your work"?
+A) Ability
+B) Permission
+C) Obligation
+D) Past habit
+Answer: B) Permission
+Explanation: "Can" allows someone to perform an action.
+
+Q406. Which sentence expresses a possible future event?
+A) He must obey the rules.
+B) He used to visit us.
+C) He can speak English fluently.
+D) He may visit us next Sunday.
+Answer: D) He may visit us next Sunday.
+Explanation: "May" expresses future possibility.
+
+Q407. Despite the difficult circumstances, she was ___ complete the task.
+A) Able to
+B) Can
+C) Could
+D) Ability to
+Answer: A) Able to
+Explanation: "Was able to" expresses successful performance of an action in the past.
+
+Q408. Which sentence expresses general possibility?
+A) You should avoid travelling.
+B) You must purchase a ticket.
+C) Travelling during winter can be difficult.
+D) He used to travel frequently.
+Answer: C) Travelling during winter can be difficult.
+Explanation: "Can" indicates that something is generally possible.
+
+Q409. What does "might" express in "She might be sleeping"?
+A) Permission
+B) Possibility
+C) Ability
+D) Obligation
+Answer: B) Possibility
+Explanation: "Might be sleeping" expresses uncertainty about an ongoing action.
+
+Q410. Which sentence correctly expresses permission in a formal notice?
+A) Visitors may enters the building.
+B) Visitors may to enter the building.
+C) Visitors mays enter the building.
+D) Visitors may enter the building.
+Answer: D) Visitors may enter the building.
+Explanation: "May" grants permission and is followed by the base verb.
+
+Q411. Which modal is most appropriate for expressing natural ability?
+A) Can
+B) Must
+C) Shall
+D) Should
+Answer: A) Can
+Explanation: "Can" expresses natural or acquired ability.
+
+Q412. Which sentence expresses uncertainty about a completed action?
+A) He must complete the assignment.
+B) He can complete the assignment.
+C) He may have completed the assignment.
+D) He should complete the assignment.
+Answer: C) He may have completed the assignment.
+Explanation: May have + past participle expresses past possibility.
+
+Q413. Which sentence expresses a strong negative deduction?
+A) He may not be at home.
+B) He cannot be at home because I just saw him at school.
+C) He should not be at home.
+D) He need not be at home.
+Answer: B) He cannot be at home because I just saw him at school.
+Explanation: "Cannot" can express a conclusion that something is impossible.
+
+Q414. Choose the correct sentence expressing present ability.
+A) He is able solve the problem.
+B) He able to solve the problem.
+C) He has able to solve the problem.
+D) He is able to solve the problem.
+Answer: D) He is able to solve the problem.
+Explanation: "Be able to + base verb" expresses ability.
+
+Q415. Which modal commonly grants informal permission?
+A) Can
+B) Must
+C) Ought to
+D) Should
+Answer: A) Can
+Explanation: "Can" is frequently used to grant permission in everyday conversation.
+
+Q416. Which sentence expresses a hypothetical possibility?
+A) We must purchase a house.
+B) We will purchase a house tomorrow.
+C) We might purchase a house if we had enough money.
+D) We used to own a house.
+Answer: C) We might purchase a house if we had enough money.
+Explanation: "Might" expresses a possible result of an imagined condition.
+
+Q417. What does "could" express in "Could I leave a little early today"?
+A) Past ability
+B) Polite request for permission
+C) Strong obligation
+D) Past habit
+Answer: B) Polite request for permission
+Explanation: "Could I" politely asks whether an action is permitted.
+
+Q418. Which sentence expresses future inability?
+A) She will cannot attend the meeting.
+B) She will not can attend the meeting.
+C) She will not able to attend the meeting.
+D) She will not be able to attend the meeting.
+Answer: D) She will not be able to attend the meeting.
+Explanation: "Will not be able to" expresses inability in the future.
+
+Q419. Which sentence expresses possibility rather than ability?
+A) This medicine can cause drowsiness.
+B) She can play the piano.
+C) He can lift heavy objects.
+D) They can speak English.
+Answer: A) This medicine can cause drowsiness.
+Explanation: "Can" indicates a possible effect in this context.
+
+Q420. Which statement correctly describes ability, permission and possibility?
+A) Must expresses all three functions in every sentence.
+B) Should expresses only permission.
+C) Can may express ability, permission or general possibility depending on context.
+D) Used to expresses all three functions.
+Answer: C) Can may express ability, permission or general possibility depending on context.
+Explanation: The meaning of "can" depends on the context in which it is used.
+
+Q421. Identify the correct form of the sentence: "She can sings beautifully."
+A) She cans sing beautifully.
+B) She can sing beautifully.
+C) She can to sing beautifully.
+D) She can singing beautifully.
+Answer: B) She can sing beautifully.
+Explanation: "Can" must be followed by the base verb "sing".
+
+Q422. Correct the sentence: "He must to complete his homework."
+A) He musts complete his homework.
+B) He must completing his homework.
+C) He must completed his homework.
+D) He must complete his homework.
+Answer: D) He must complete his homework.
+Explanation: "Must" is followed by the bare infinitive without "to".
+
+Q423. Correct the sentence: "You should respects your parents."
+A) You should respect your parents.
+B) You should to respect your parents.
+C) You should respected your parents.
+D) You should respecting your parents.
+Answer: A) You should respect your parents.
+Explanation: The base form "respect" follows "should".
+
+Q424. Correct the sentence: "She may comes tomorrow."
+A) She mays come tomorrow.
+B) She may to come tomorrow.
+C) She may come tomorrow.
+D) She may coming tomorrow.
+Answer: C) She may come tomorrow.
+Explanation: "May" does not require an inflected main verb.
+
+Q425. Identify the incorrect sentence.
+A) He could run fast.
+B) She could to swim.
+C) They could help us.
+D) I could read English.
+Answer: B) She could to swim.
+Explanation: "Could" must be followed by "swim" without "to".
+
+Q426. Correct the sentence: "He will goes to school tomorrow."
+A) He wills go to school tomorrow.
+B) He will going to school tomorrow.
+C) He will to go to school tomorrow.
+D) He will go to school tomorrow.
+Answer: D) He will go to school tomorrow.
+Explanation: "Will" is followed by the base form "go".
+
+Q427. Correct the sentence: "She might has forgotten the address."
+A) She might have forgotten the address.
+B) She might had forgotten the address.
+C) She might having forgotten the address.
+D) She might have forget the address.
+Answer: A) She might have forgotten the address.
+Explanation: "Might have" is followed by the past participle.
+
+Q428. Correct the sentence: "He ought respect his teachers."
+A) He oughts respect his teachers.
+B) He ought respecting his teachers.
+C) He ought to respect his teachers.
+D) He ought respected his teachers.
+Answer: C) He ought to respect his teachers.
+Explanation: "Ought" is normally followed by "to" and the base verb.
+
+Q429. Identify the incorrect sentence.
+A) You need not worry.
+B) You need not to worry.
+C) She needs to study.
+D) They need to leave.
+Answer: B) You need not to worry.
+Explanation: Modal "need not" takes the bare infinitive.
+
+Q430. Correct the sentence: "They has to attend the meeting."
+A) They having to attend the meeting.
+B) They have attend the meeting.
+C) They has attend the meeting.
+D) They have to attend the meeting.
+Answer: D) They have to attend the meeting.
+Explanation: The plural subject "they" requires "have to".
+
+Q431. Correct the sentence: "Does he has to work today?"
+A) Does he have to work today?
+B) Do he has to work today?
+C) Does he having to work today?
+D) Does he have work today?
+Answer: A) Does he have to work today?
+Explanation: The auxiliary "does" requires the base form "have".
+
+Q432. Correct the sentence: "I would to like some tea."
+A) I would likes some tea.
+B) I would liking some tea.
+C) I would like some tea.
+D) I would liked some tea.
+Answer: C) I would like some tea.
+Explanation: "Would" is directly followed by the base verb "like".
+
+Q433. Which sentence is grammatically incorrect?
+A) You must be careful.
+B) You must are careful.
+C) You should be careful.
+D) You ought to be careful.
+Answer: B) You must are careful.
+Explanation: The base form "be" must follow "must".
+
+Q434. Correct the sentence: "He used to played football."
+A) He uses to play football.
+B) He used to playing football.
+C) He used to plays football.
+D) He used to play football.
+Answer: D) He used to play football.
+Explanation: "Used to" is followed by the base form of the verb.
+
+Q435. Correct the sentence: "She should have went home."
+A) She should have gone home.
+B) She should has gone home.
+C) She should had gone home.
+D) She should have go home.
+Answer: A) She should have gone home.
+Explanation: "Gone" is the past participle of "go".
+
+Q436. Correct the sentence: "Do you can speak English?"
+A) Does you can speak English?
+B) Can you speaks English?
+C) Can you speak English?
+D) Can you to speak English?
+Answer: C) Can you speak English?
+Explanation: Modal questions do not require the auxiliary "do".
+
+Q437. Identify the incorrect sentence.
+A) Shall we begin?
+B) Shall we to begin?
+C) Should we begin?
+D) Can we begin?
+Answer: B) Shall we to begin?
+Explanation: "Shall" is followed by the base verb without "to".
+
+Q438. Correct the sentence: "He did not used to exercise."
+A) He does not used to exercise.
+B) He did not use to exercised.
+C) He did not using to exercise.
+D) He did not use to exercise.
+Answer: D) He did not use to exercise.
+Explanation: The standard form after "did not" is "use to".
+
+Q439. Correct the sentence: "She must have wrote the letter."
+A) She must have written the letter.
+B) She must has written the letter.
+C) She must have write the letter.
+D) She must had written the letter.
+Answer: A) She must have written the letter.
+Explanation: "Written" is the correct past participle of "write".
+
+Q440. Correct the sentence: "He does not needs to attend the class."
+A) He do not need to attend the class.
+B) He does not needed to attend the class.
+C) He does not need to attend the class.
+D) He does not needing to attend the class.
+Answer: C) He does not need to attend the class.
+Explanation: The base form "need" follows "does not".
+
+Q441. Identify the incorrect sentence.
+A) She may be tired.
+B) She may is tired.
+C) She might be tired.
+D) She must be tired.
+Answer: B) She may is tired.
+Explanation: The base form "be" must follow a modal auxiliary.
+
+Q442. Correct the sentence: "I will can help you tomorrow."
+A) I will could help you tomorrow.
+B) I will able to help you tomorrow.
+C) I will can to help you tomorrow.
+D) I will be able to help you tomorrow.
+Answer: D) I will be able to help you tomorrow.
+Explanation: Two central modal auxiliaries cannot normally occur together in standard English.
+
+Q443. Correct the sentence: "He dare not speaks the truth."
+A) He dare not speak the truth.
+B) He dare not spoke the truth.
+C) He dare not speaking the truth.
+D) He dare not to speaks the truth.
+Answer: A) He dare not speak the truth.
+Explanation: Modal "dare not" is followed by the bare infinitive.
+
+Q444. Correct the sentence: "You need not have buy the book."
+A) You need not have buys the book.
+B) You need not has bought the book.
+C) You need not have bought the book.
+D) You need not had bought the book.
+Answer: C) You need not have bought the book.
+Explanation: The past participle "bought" follows "need not have".
+
+Q445. Identify the incorrect sentence.
+A) She ought to help her mother.
+B) She oughts to help her mother.
+C) She should help her mother.
+D) She must help her mother.
+Answer: B) She oughts to help her mother.
+Explanation: "Ought" does not take "s" with a third-person singular subject.
+
+Q446. Correct the sentence: "Would you mind to open the door?"
+A) Would you mind opened the door?
+B) Would you mind opens the door?
+C) Would you mind open the door?
+D) Would you mind opening the door?
+Answer: D) Would you mind opening the door?
+Explanation: "Would you mind" is normally followed by a gerund.
+
+Q447. Correct the sentence: "She will has to study harder."
+A) She will have to study harder.
+B) She will had to study harder.
+C) She will having to study harder.
+D) She will have study harder.
+Answer: A) She will have to study harder.
+Explanation: The base form "have" follows the modal "will".
+
+Q448. Correct the sentence: "He might be works in the office."
+A) He might working in the office.
+B) He might is working in the office.
+C) He might be working in the office.
+D) He might to work in the office.
+Answer: C) He might be working in the office.
+Explanation: Might + be + verb-ing expresses a possible ongoing action.
+
+Q449. Identify the incorrect sentence.
+A) He can drive a car.
+B) He cans drive a car.
+C) He could drive a car.
+D) He will drive a car.
+Answer: B) He cans drive a car.
+Explanation: Modal auxiliaries do not take "s" with third-person singular subjects.
+
+Q450. Correct the sentence: "You should not have spoke rudely."
+A) You should not has spoken rudely.
+B) You should not had spoken rudely.
+C) You should not have speak rudely.
+D) You should not have spoken rudely.
+Answer: D) You should not have spoken rudely.
+Explanation: "Spoken" is the correct past participle after "should have".
+
+Q451. Correct the sentence: "The work must be finish today."
+A) The work must be finished today.
+B) The work must finished today.
+C) The work must been finished today.
+D) The work must be finishing today.
+Answer: A) The work must be finished today.
+Explanation: Modal passive constructions use modal + be + past participle.
+
+Q452. Correct the sentence: "Did you had to wait yesterday?"
+A) Do you had to wait yesterday?
+B) Did you have wait yesterday?
+C) Did you have to wait yesterday?
+D) Did you having to wait yesterday?
+Answer: C) Did you have to wait yesterday?
+Explanation: The auxiliary "did" is followed by the base form "have".
+
+Q453. Identify the incorrect sentence.
+A) May I come in?
+B) May I to come in?
+C) Can I come in?
+D) Could I come in?
+Answer: B) May I to come in?
+Explanation: "May" does not take "to" before the main verb.
+
+Q454. Correct the sentence: "I would rather to stay at home."
+A) I would rather staying at home.
+B) I would rather stayed at home.
+C) I would rather stays at home.
+D) I would rather stay at home.
+Answer: D) I would rather stay at home.
+Explanation: "Would rather" is followed by the bare infinitive.
+
+Q455. Correct the sentence: "She is used to wake up early."
+A) She is used to waking up early.
+B) She is used to woke up early.
+C) She is used to wakes up early.
+D) She is used to woken up early.
+Answer: A) She is used to waking up early.
+Explanation: "Be used to" takes a noun or gerund when expressing familiarity.
+
+Q456. Correct the sentence: "He could have ate the food."
+A) He could has eaten the food.
+B) He could had eaten the food.
+C) He could have eaten the food.
+D) He could have eat the food.
+Answer: C) He could have eaten the food.
+Explanation: "Eaten" is the past participle of "eat".
+
+Q457. Identify the incorrect sentence.
+A) You need not wait.
+B) You needn't to wait.
+C) You do not need to wait.
+D) You needn't wait.
+Answer: B) You needn't to wait.
+Explanation: "Needn't" is directly followed by the base verb.
+
+Q458. Correct the sentence: "She does not dare to speaks."
+A) She does not dares to speak.
+B) She does not dared to speak.
+C) She does not dare to speaking.
+D) She does not dare to speak.
+Answer: D) She does not dare to speak.
+Explanation: "Does not" requires the base form "dare", and "to" is followed by "speak".
+
+Q459. Correct the sentence: "The letter will be send tomorrow."
+A) The letter will be sent tomorrow.
+B) The letter will sent tomorrow.
+C) The letter will been sent tomorrow.
+D) The letter will be sends tomorrow.
+Answer: A) The letter will be sent tomorrow.
+Explanation: Future passive voice uses will + be + past participle.
+
+Q460. Which sentence contains no modal-related grammatical error?
+A) He must to work hard.
+B) She can speaks English.
+C) They should complete their homework.
+D) We might to visit Delhi.
+Answer: C) They should complete their homework.
+Explanation: "Should" is correctly followed by the base verb "complete".
+
+Q461. You look unwell. You ___ consult a doctor.
+A) Used to
+B) Should
+C) Would have
+D) Shall to
+Answer: B) Should
+Explanation: "Should" expresses advice.
+
+Q462. ___ God grant you success!
+A) Must
+B) Need
+C) Ought
+D) May
+Answer: D) May
+Explanation: "May" introduces a prayer or good wish.
+
+Q463. All candidates ___ bring their admit cards. It is compulsory.
+A) Must
+B) Might
+C) Could
+D) Need not
+Answer: A) Must
+Explanation: "Must" expresses a compulsory requirement.
+
+Q464. When I was a child, I ___ climb trees easily.
+A) Can
+B) Will
+C) Could
+D) Shall
+Answer: C) Could
+Explanation: "Could" expresses general past ability.
+
+Q465. If I were a bird, I ___ fly across the mountains.
+A) Will
+B) Would
+C) Must to
+D) Shall to
+Answer: B) Would
+Explanation: "Would" expresses the result of an imaginary condition.
+
+Q466. ___ we organise a picnic this Sunday?
+A) Must to
+B) Ought
+C) Need to
+D) Shall
+Answer: D) Shall
+Explanation: "Shall we" introduces a suggestion.
+
+Q467. Tomorrow is a holiday. You ___ come to the office.
+A) Need not
+B) Must
+C) Ought to
+D) Have to
+Answer: A) Need not
+Explanation: "Need not" expresses absence of necessity.
+
+Q468. He ___ live in a small village before moving to the city.
+A) Has to
+B) Ought to
+C) Used to
+D) Will
+Answer: C) Used to
+Explanation: "Used to" describes a former state.
+
+Q469. Which sentence expresses moral responsibility?
+A) She might visit us tomorrow.
+B) We ought to help people in need.
+C) He could swim when he was young.
+D) You may borrow my book.
+Answer: B) We ought to help people in need.
+Explanation: "Ought to" expresses moral duty.
+
+Q470. It is strictly forbidden to enter this restricted area. You ___ enter it.
+A) Need not
+B) Might
+C) Could
+D) Must not
+Answer: D) Must not
+Explanation: "Must not" expresses strict prohibition.
+
+Q471. ___ you like some refreshments?
+A) Would
+B) Must
+C) Ought
+D) Need
+Answer: A) Would
+Explanation: "Would you like" introduces a polite offer.
+
+Q472. The roads are wet. It ___ have rained during the night.
+A) Musts
+B) Must to
+C) Must
+D) Is must
+Answer: C) Must
+Explanation: "Must have rained" expresses a strong deduction about a past event.
+
+Q473. She ___ speak Hindi, English and Bengali fluently.
+A) Cans
+B) Can
+C) Can to
+D) Is can
+Answer: B) Can
+Explanation: "Can" expresses present ability.
+
+Q474. Which sentence expresses past obligation?
+A) I must attend the meeting.
+B) I will attend the meeting.
+C) I might attend the meeting.
+D) I had to attend the meeting yesterday.
+Answer: D) I had to attend the meeting yesterday.
+Explanation: "Had to" expresses necessity or obligation in the past.
+
+Q475. How ___ you accuse me without evidence?
+A) Dare
+B) Dares
+C) Daring
+D) Dare to
+Answer: A) Dare
+Explanation: "How dare you" expresses anger or indignation.
+
+Q476. If you had studied regularly, you ___ have passed the examination.
+A) Will
+B) Would has
+C) Would
+D) Would had
+Answer: C) Would
+Explanation: Would have + past participle expresses an unreal past result.
+
+Q477. Which sentence expresses uncertainty?
+A) You must complete the assignment.
+B) She might attend the function.
+C) You should respect your teachers.
+D) He has to leave immediately.
+Answer: B) She might attend the function.
+Explanation: "Might" expresses an uncertain possibility.
+
+Q478. Which sentence expresses a promise?
+A) I might return your money.
+B) I used to borrow money.
+C) I could return your money if I had enough.
+D) I will return your money tomorrow, I promise.
+Answer: D) I will return your money tomorrow, I promise.
+Explanation: "Will" expresses a commitment to a future action.
+
+Q479. She ___ have informed her parents before leaving.
+A) Should
+B) Shoulds
+C) Should to
+D) Is should
+Answer: A) Should
+Explanation: "Should have informed" expresses an unfulfilled past responsibility.
+
+Q480. Which sentence expresses absence of necessity?
+A) You must attend the meeting.
+B) You ought to attend the meeting.
+C) You do not have to attend the meeting.
+D) You have to attend the meeting.
+Answer: C) You do not have to attend the meeting.
+Explanation: "Do not have to" means that attendance is optional.
+
+Q481. Which modal is commonly used to ask for formal permission?
+A) Must
+B) May
+C) Should
+D) Will
+Answer: B) May
+Explanation: "May I" is commonly used to request formal permission.
+
+Q482. Which sentence expresses an offer of assistance?
+A) You must carry the bag.
+B) You should carry the bag.
+C) He might carry the bag.
+D) Shall I carry the bag for you?
+Answer: D) Shall I carry the bag for you?
+Explanation: "Shall I" introduces an offer.
+
+Q483. My grandfather ___ walk five kilometres every morning when he was young.
+A) Used to
+B) Has to
+C) Ought to
+D) Will
+Answer: A) Used to
+Explanation: "Used to" describes a repeated past habit.
+
+Q484. Choose the correct sentence expressing future obligation.
+A) He will must attend the meeting.
+B) He will has to attend the meeting.
+C) He will have to attend the meeting.
+D) He will had to attend the meeting.
+Answer: C) He will have to attend the meeting.
+Explanation: "Will have to" expresses future necessity.
+
+Q485. Which sentence expresses a past action that was performed unnecessarily?
+A) You must buy the tickets.
+B) You need not have bought the tickets.
+C) You should buy the tickets.
+D) You may buy the tickets.
+Answer: B) You need not have bought the tickets.
+Explanation: "Need not have bought" indicates that buying the tickets was unnecessary.
+
+Q486. Which sentence correctly expresses a modal passive construction?
+A) The rules must followed.
+B) The rules must be follow.
+C) The rules must been followed.
+D) The rules must be followed.
+Answer: D) The rules must be followed.
+Explanation: Modal passive voice uses modal + be + past participle.
+
+Q487. Which modal expresses a strong logical conclusion?
+A) Must
+B) Used to
+C) Shall
+D) Need not
+Answer: A) Must
+Explanation: "Must" can express a strong deduction based on evidence.
+
+Q488. Which sentence expresses a polite preference?
+A) I must drink coffee.
+B) I can drink coffee.
+C) I would like some coffee.
+D) I used to drink coffee.
+Answer: C) I would like some coffee.
+Explanation: "Would like" politely expresses a desire or preference.
+
+Q489. Which of the following is a semi-modal expression?
+A) Is
+B) Ought to
+C) Was
+D) Did
+Answer: B) Ought to
+Explanation: "Ought to" has modal functions but differs structurally from central modal auxiliaries.
+
+Q490. Choose the correct sentence expressing an expected event.
+A) The train should arrives soon.
+B) The train should to arrive soon.
+C) The train should arriving soon.
+D) The train should arrive soon.
+Answer: D) The train should arrive soon.
+Explanation: "Should" expresses expectation and takes the base verb.
+
+Q491. What is the correct structure of a sentence containing a central modal auxiliary?
+A) Subject + modal + base verb
+B) Subject + modal + past tense verb
+C) Subject + modal + to-infinitive
+D) Subject + modal + verb-ing alone
+Answer: A) Subject + modal + base verb
+Explanation: Central modals such as can, may and must are followed by the bare infinitive.
+
+Q492. Which group contains only central modal auxiliaries?
+A) Is, am, are, was
+B) Do, does, did, have
+C) Can, could, may, might
+D) Has, had, been, being
+Answer: C) Can, could, may, might
+Explanation: All four words are central modal auxiliaries.
+
+Q493. Which statement about central modal auxiliaries is correct?
+A) They always take "s" with singular subjects.
+B) They generally have the same form for all subjects.
+C) They always require "to" before the main verb.
+D) They are used only in past tense sentences.
+Answer: B) They generally have the same form for all subjects.
+Explanation: Central modal auxiliaries do not change according to the person or number of the subject.
+
+Q494. Which sentence expresses criticism of a past action?
+A) You may spend your money.
+B) You can spend your money.
+C) You will spend your money.
+D) You should not have spent so much money.
+Answer: D) You should not have spent so much money.
+Explanation: "Should not have" can express criticism of an undesirable past action.
+
+Q495. Which sentence correctly expresses an uncertain past possibility?
+A) She might have forgotten the appointment.
+B) She might has forgotten the appointment.
+C) She might had forgotten the appointment.
+D) She might have forget the appointment.
+Answer: A) She might have forgotten the appointment.
+Explanation: Might have + past participle expresses past possibility.
+
+Q496. Which pair correctly matches the modal with its common function?
+A) Must — Past habit
+B) Used to — Formal permission
+C) Should — Advice
+D) Might — Strong obligation
+Answer: C) Should — Advice
+Explanation: "Should" is commonly used to express advice and recommendations.
+
+Q497. Which sentence expresses a wish?
+A) You must live peacefully.
+B) May you live peacefully!
+C) You can live peacefully.
+D) You should live peacefully.
+Answer: B) May you live peacefully!
+Explanation: "May" introduces a wish or blessing.
+
+Q498. Which pair correctly distinguishes prohibition from absence of necessity?
+A) Must not — Absence of necessity; Need not — Prohibition
+B) May — Prohibition; Can — Absence of necessity
+C) Should — Prohibition; Would — Absence of necessity
+D) Must not — Prohibition; Need not — Absence of necessity
+Answer: D) Must not — Prohibition; Need not — Absence of necessity
+Explanation: "Must not" forbids an action, whereas "need not" indicates that an action is unnecessary.
+
+Q499. Which sentence correctly combines a modal auxiliary with a perfect infinitive?
+A) He could have completed the work.
+B) He could has completed the work.
+C) He could had completed the work.
+D) He could have complete the work.
+Answer: A) He could have completed the work.
+Explanation: A perfect infinitive after a modal uses have + past participle.
+
+Q500. What is the main grammatical function of modal auxiliaries?
+A) To replace all nouns in a sentence.
+B) To describe only actions completed in the past.
+C) To express meanings such as ability, permission, possibility, obligation, advice and willingness.
+D) To connect two nouns without changing the meaning of a verb.
+Answer: C) To express meanings such as ability, permission, possibility, obligation, advice and willingness.
+Explanation: Modal auxiliaries modify the meaning of the main verb by expressing the speaker's attitude, degree of certainty, ability, necessity or intention.
+
 
