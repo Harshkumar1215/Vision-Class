@@ -17,7 +17,6 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
   final String title;
   final String hindiTitle;
 
-
   @override
   Widget build(BuildContext context) {
     final chapters =
@@ -74,7 +73,11 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
                               classNumber: 10,
                               chapterName: chapters[i],
                               subject: '$title ($hindiTitle)',
-                              questions: SocialStudiesQuestionBank.questionsForChapter(hindiTitle, i),
+                              questions:
+                                  SocialStudiesQuestionBank.questionsForChapter(
+                                    hindiTitle,
+                                    i,
+                                  ),
                             ),
                           ),
                         )

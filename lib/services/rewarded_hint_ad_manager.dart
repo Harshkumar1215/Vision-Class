@@ -380,17 +380,19 @@ class RewardedHintAdManager implements RewardedHintAdGateway {
     );
 
     try {
-      await ad.show(
-        onUserEarnedReward: (_, reward) {
-          if (gate.outcomeIsComplete) return;
-          _state = RewardedHintAdState.rewardEarned;
-          _log(
-            'Reward earned for $quizSessionId/$questionId: '
-            '${reward.amount} ${reward.type}',
-          );
-          gate.markRewardEarned();
-        },
-      ).timeout(const Duration(seconds: 10));
+      await ad
+          .show(
+            onUserEarnedReward: (_, reward) {
+              if (gate.outcomeIsComplete) return;
+              _state = RewardedHintAdState.rewardEarned;
+              _log(
+                'Reward earned for $quizSessionId/$questionId: '
+                '${reward.amount} ${reward.type}',
+              );
+              gate.markRewardEarned();
+            },
+          )
+          .timeout(const Duration(seconds: 10));
     } catch (error) {
       disposeAd();
       _state = RewardedHintAdState.failed;

@@ -16,7 +16,9 @@ import 'package:vision_class/services/social_studies_question_bank.dart';
 
 void main() {
   for (final record in ['bookmarks', 'mistakes']) {
-    testWidgets('All newly linked subject banks appear in $record', (tester) async {
+    testWidgets('All newly linked subject banks appear in $record', (
+      tester,
+    ) async {
       await tester.binding.setSurfaceSize(const Size(900, 1600));
       addTearDown(() => tester.binding.setSurfaceSize(null));
       SharedPreferences.setMockInitialValues({
@@ -38,8 +40,10 @@ void main() {
       final question = Class10SanskritGrammarCh02.questions.last;
       final seeds = {
         'Sanskrit Grammar': question.id,
-        'Hindi Grammar':
-            HindiQuestionService.getQuestionsForChapter(10, 30).first.id,
+        'Hindi Grammar': HindiQuestionService.getQuestionsForChapter(
+          10,
+          30,
+        ).first.id,
         class10EnglishLiteratureSubject:
             class10EnglishLiteratureQuestions.values.first.first.id,
         'English Grammar': class10EnglishGrammarChapters.first.$2.first.id,
@@ -51,7 +55,9 @@ void main() {
           ('Economics', 'अर्थशास्त्र'),
           ('Disaster Management', 'आपदा प्रबंधन'),
         ])
-          '$name ($hindi)': SocialStudiesQuestionBank.questionsForSubject(hindi).first.id,
+          '$name ($hindi)': SocialStudiesQuestionBank.questionsForSubject(hindi)
+              .first
+              .id,
       };
       final store = LocalLearningStore();
       await tester.runAsync(() async {

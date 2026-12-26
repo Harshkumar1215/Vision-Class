@@ -62,74 +62,76 @@ abstract final class SocialStudiesQuestionBank {
     politics05.chapter05Questions,
   ];
 
-  static int questionCount(String hindiTitle, int index) => switch (hindiTitle) {
-    'इतिहास' => HistoryQuestionService.getQuestionsForChapter(
-      10,
-      index + 1,
-    ).length,
-    'भूगोल' => _geographyQuestions[index].length,
-    'आपदा प्रबंधन' => _disasterQuestions[index].length,
-    'अर्थशास्त्र' => _economicsQuestions[index].length,
-    'राजनीति विज्ञान' => _politicalScienceQuestions[index].length,
-    _ => 0,
-  };
+  static int questionCount(String hindiTitle, int index) =>
+      switch (hindiTitle) {
+        'इतिहास' => HistoryQuestionService.getQuestionsForChapter(
+          10,
+          index + 1,
+        ).length,
+        'भूगोल' => _geographyQuestions[index].length,
+        'आपदा प्रबंधन' => _disasterQuestions[index].length,
+        'अर्थशास्त्र' => _economicsQuestions[index].length,
+        'राजनीति विज्ञान' => _politicalScienceQuestions[index].length,
+        _ => 0,
+      };
 
-  static List<MCQQuestion> questionsForChapter(String hindiTitle, int index) => switch (hindiTitle) {
-    'इतिहास' => [
-      for (final question in HistoryQuestionService.getQuestionsForChapter(
-        10,
-        index + 1,
-      ))
-        MCQQuestion(
-          id: question.id,
-          question: question.question,
-          options: question.options,
-          correctIndex: question.correctIndex,
-          explanation: question.explanation,
-        ),
-    ],
-    'भूगोल' => [
-      for (final question in _geographyQuestions[index])
-        MCQQuestion(
-          id: question.id,
-          question: question.question,
-          options: question.options,
-          correctIndex: question.correctIndex,
-          explanation: question.explanation,
-        ),
-    ],
-    'आपदा प्रबंधन' => [
-      for (final question in _disasterQuestions[index])
-        MCQQuestion(
-          id: question.id,
-          question: question.question,
-          options: question.options,
-          correctIndex: question.correctIndex,
-          explanation: question.explanation,
-        ),
-    ],
-    'अर्थशास्त्र' => [
-      for (final question in _economicsQuestions[index])
-        MCQQuestion(
-          id: question.id,
-          question: question.question,
-          options: question.options,
-          correctIndex: question.correctIndex,
-          explanation: question.explanation,
-        ),
-    ],
-    'राजनीति विज्ञान' => [
-      for (final question in _politicalScienceQuestions[index])
-        MCQQuestion(
-          id: question.id,
-          question: question.question,
-          options: question.options,
-          correctIndex: question.correctIndex,
-          explanation: question.explanation,
-        ),
-    ],
-    _ => const [],
-  };
+  static List<MCQQuestion> questionsForChapter(String hindiTitle, int index) =>
+      switch (hindiTitle) {
+        'इतिहास' => [
+          for (final question in HistoryQuestionService.getQuestionsForChapter(
+            10,
+            index + 1,
+          ))
+            MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            ),
+        ],
+        'भूगोल' => [
+          for (final question in _geographyQuestions[index])
+            MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            ),
+        ],
+        'आपदा प्रबंधन' => [
+          for (final question in _disasterQuestions[index])
+            MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            ),
+        ],
+        'अर्थशास्त्र' => [
+          for (final question in _economicsQuestions[index])
+            MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            ),
+        ],
+        'राजनीति विज्ञान' => [
+          for (final question in _politicalScienceQuestions[index])
+            MCQQuestion(
+              id: question.id,
+              question: question.question,
+              options: question.options,
+              correctIndex: question.correctIndex,
+              explanation: question.explanation,
+            ),
+        ],
+        _ => const [],
+      };
 
   static const chapters = <String, List<String>>{
     'इतिहास': [

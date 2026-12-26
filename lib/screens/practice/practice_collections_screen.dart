@@ -148,7 +148,10 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
     'Hindi Grammar': () => _hindiQuestions(grade, grammar: true),
   };
 
-  Iterable<MCQQuestion> _hindiQuestions(int grade, {required bool grammar}) sync* {
+  Iterable<MCQQuestion> _hindiQuestions(
+    int grade, {
+    required bool grammar,
+  }) sync* {
     for (final chapter in HindiQuestionService.getChapters(grade)) {
       if ((chapter['section'] == 'व्याकरण') == grammar) {
         for (final q in HindiQuestionService.getQuestionsForChapter(
@@ -206,11 +209,10 @@ class _PracticeCollectionsScreenState extends State<PracticeCollectionsScreen> {
                 child: ListTile(
                   leading: const Icon(Icons.library_books_outlined),
                   title: Text(entry.key),
-                  subtitle: Text(
-                    '${widget.questionsPerSet} questions per set',
-                  ),
+                  subtitle: Text('${widget.questionsPerSet} questions per set'),
                   trailing: const Icon(Icons.chevron_right),
-                  onTap: () => _showSubject(grade, entry.key, entry.value().toList()),
+                  onTap: () =>
+                      _showSubject(grade, entry.key, entry.value().toList()),
                 ),
               ),
             ),
