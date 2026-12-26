@@ -806,13 +806,4 @@ Answer: B) Stingy
 Explanation: Generous means willing to give freely, whereas stingy means unwilling to give or spend.
 
 
-END OF SET 1
-
-Total MCQs in This Set: 100
-Total MCQs Completed: 100/500
-Remaining MCQs: 400
-
-NEXT SET: QUESTIONS 101–200
-
-Noun Antonyms: 70 MCQs
-Verb Antonyms: 30 MCQs
+ 
