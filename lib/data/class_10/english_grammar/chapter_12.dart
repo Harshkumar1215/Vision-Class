@@ -811,3 +811,1633 @@ Answer: D) Who can deny the importance of discipline?
 Explanation: A negative assertive sentence with nobody becomes an affirmative rhetorical question beginning with who.
 
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 12: Transformation of Sentences
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 2: ASSERTIVE TO INTERROGATIVE
+(Remaining 10 MCQs)
+
+Q101. It is foolish to waste money.
+A) Is it wise to waste money?
+B) Is it not foolish to waste money?
+C) Why should we waste money?
+D) Is money useless?
+Answer: B) Is it not foolish to waste money?
+Explanation: An affirmative assertive sentence can be transformed into a negative rhetorical question without changing its intended meaning.
+
+Q102. Nobody can deny the power of knowledge.
+A) Who cannot deny the power of knowledge?
+B) Can everyone deny the power of knowledge?
+C) Who can deny the power of knowledge?
+D) Why is knowledge powerless?
+Answer: C) Who can deny the power of knowledge?
+Explanation: Nobody can is replaced by who can to form a rhetorical question.
+
+Q103. Everyone wishes to live peacefully.
+A) Who does not wish to live peacefully?
+B) Who wishes to live unhappily?
+C) Does nobody wish to live peacefully?
+D) Why should everyone suffer?
+Answer: A) Who does not wish to live peacefully?
+Explanation: Everyone wishes is transformed into who does not wish.
+
+Q104. We should never tell lies.
+A) Should we always tell lies?
+B) Should we never speak the truth?
+C) Why should we speak the truth?
+D) Should we ever tell lies?
+Answer: D) Should we ever tell lies?
+Explanation: Never is replaced by ever when forming an affirmative rhetorical question from a negative statement.
+
+Q105. He was a great leader.
+A) Was he a bad leader?
+B) Was he not a great leader?
+C) Did he become a leader?
+D) Why was he not a leader?
+Answer: B) Was he not a great leader?
+Explanation: Was is placed before the subject, and not is added to preserve the intended assertion.
+
+Q106. Nobody likes to be insulted.
+A) Who does not like to be insulted?
+B) Does everybody like to be insulted?
+C) Who likes to be insulted?
+D) Why should we insult others?
+Answer: C) Who likes to be insulted?
+Explanation: Nobody likes becomes who likes in an affirmative rhetorical question.
+
+Q107. We cannot forget our national heroes.
+A) Can we forget our national heroes?
+B) Can we not forget our national heroes?
+C) Why should we forget our national heroes?
+D) Do we dislike our national heroes?
+Answer: A) Can we forget our national heroes?
+Explanation: A negative assertive sentence can be transformed into an affirmative rhetorical question.
+
+Q108. Everyone needs a good friend.
+A) Who dislikes a good friend?
+B) Does nobody need a good friend?
+C) Why are friends unnecessary?
+D) Who does not need a good friend?
+Answer: D) Who does not need a good friend?
+Explanation: Everyone needs is replaced by who does not need.
+
+Q109. Knowledge is better than wealth.
+A) Is wealth better than knowledge?
+B) Is knowledge not better than wealth?
+C) Is knowledge useless?
+D) Why is wealth better than knowledge?
+Answer: B) Is knowledge not better than wealth?
+Explanation: The verb is is placed before the subject and not is added.
+
+Q110. There is no use in crying over spilt milk.
+A) Is crying always useful?
+B) Why should we cry?
+C) Is there any use in crying over spilt milk?
+D) Is there no use in crying over spilt milk?
+Answer: C) Is there any use in crying over spilt milk?
+Explanation: No use is transformed into any use in an affirmative rhetorical question.
+
+
+TOPIC 3: ASSERTIVE TO EXCLAMATORY
+(50 MCQs)
+
+Q111. It is a very beautiful flower.
+A) What a beautiful flower it is!
+B) How a beautiful flower it is!
+C) What beautiful flower is it!
+D) Is it a beautiful flower?
+Answer: A) What a beautiful flower it is!
+Explanation: What + a/an + adjective + singular noun + subject + verb is used to express admiration.
+
+Q112. She is very intelligent.
+A) What intelligent she is!
+B) How intelligent is she?
+C) What an intelligent she is!
+D) How intelligent she is!
+Answer: D) How intelligent she is!
+Explanation: How + adjective + subject + verb forms an exclamatory sentence.
+
+Q113. It is a very lovely morning.
+A) How a lovely morning it is!
+B) What a lovely morning it is!
+C) What lovely morning is it!
+D) Is it a lovely morning?
+Answer: B) What a lovely morning it is!
+Explanation: What a is used before an adjective followed by a singular countable noun.
+
+Q114. The night is very dark.
+A) What dark the night is!
+B) How dark is the night?
+C) How dark the night is!
+D) What a dark the night is!
+Answer: C) How dark the night is!
+Explanation: How is used before the adjective dark to express strong feeling.
+
+Q115. He is a very brave boy.
+A) What a brave boy he is!
+B) How a brave boy he is!
+C) What brave boy is he!
+D) Is he a brave boy?
+Answer: A) What a brave boy he is!
+Explanation: What a + adjective + noun is used to transform this assertive sentence.
+
+Q116. It is very cold today.
+A) What cold it is today!
+B) How cold is it today?
+C) What a cold it is today!
+D) How cold it is today!
+Answer: D) How cold it is today!
+Explanation: Very cold becomes how cold in the exclamatory form.
+
+Q117. She has a very sweet voice.
+A) How a sweet voice she has!
+B) What a sweet voice she has!
+C) What sweet voice has she!
+D) Does she have a sweet voice?
+Answer: B) What a sweet voice she has!
+Explanation: What a is used before the noun phrase sweet voice.
+
+Q118. The mountain is very high.
+A) What high the mountain is!
+B) How high is the mountain?
+C) How high the mountain is!
+D) What a high the mountain is!
+Answer: C) How high the mountain is!
+Explanation: How + adjective + subject + verb expresses admiration or surprise.
+
+Q119. It is a very interesting story.
+A) What an interesting story it is!
+B) What a interesting story it is!
+C) How an interesting story it is!
+D) Is it an interesting story?
+Answer: A) What an interesting story it is!
+Explanation: An is used before interesting because it begins with a vowel sound.
+
+Q120. He runs very fast.
+A) What fast he runs!
+B) How fast does he run?
+C) What a fast he runs!
+D) How fast he runs!
+Answer: D) How fast he runs!
+Explanation: How can be used before an adverb to express strong feeling.
+
+Q121. The baby is very cute.
+A) What cute the baby is!
+B) How cute the baby is!
+C) How cute is the baby?
+D) What a cute the baby is!
+Answer: B) How cute the baby is!
+Explanation: How replaces very before the adjective cute.
+
+Q122. It is a very wonderful idea.
+A) How a wonderful idea it is!
+B) What wonderful idea is it!
+C) What a wonderful idea it is!
+D) Is it a wonderful idea?
+Answer: C) What a wonderful idea it is!
+Explanation: What a + adjective + noun forms the correct exclamatory structure.
+
+Q123. I am very happy today.
+A) How happy I am today!
+B) What happy I am today!
+C) How happy am I today?
+D) What a happy I am today!
+Answer: A) How happy I am today!
+Explanation: How happy expresses the speaker's strong feeling of happiness.
+
+Q124. It is a very sad incident.
+A) How a sad incident it is!
+B) What sad incident is it!
+C) Is it a sad incident?
+D) What a sad incident it is!
+Answer: D) What a sad incident it is!
+Explanation: What a is used before the singular noun phrase sad incident.
+
+Q125. The scenery is very beautiful.
+A) What beautiful the scenery is!
+B) How beautiful the scenery is!
+C) How beautiful is the scenery?
+D) What a beautiful the scenery is!
+Answer: B) How beautiful the scenery is!
+Explanation: How is used before beautiful to express admiration.
+
+Q126. She dances very gracefully.
+A) What gracefully she dances!
+B) How gracefully does she dance?
+C) How gracefully she dances!
+D) What a gracefully she dances!
+Answer: C) How gracefully she dances!
+Explanation: How is used before the adverb gracefully.
+
+Q127. It is a very expensive watch.
+A) What an expensive watch it is!
+B) What a expensive watch it is!
+C) How an expensive watch it is!
+D) Is it an expensive watch?
+Answer: A) What an expensive watch it is!
+Explanation: An is used before expensive because it begins with a vowel sound.
+
+Q128. The river is very deep.
+A) What deep the river is!
+B) How deep is the river?
+C) What a deep the river is!
+D) How deep the river is!
+Answer: D) How deep the river is!
+Explanation: How deep expresses a strong feeling about the depth of the river.
+
+Q129. He is a very foolish person.
+A) How a foolish person he is!
+B) What a foolish person he is!
+C) What foolish person is he!
+D) Is he a foolish person?
+Answer: B) What a foolish person he is!
+Explanation: What a + adjective + noun is the correct structure.
+
+Q130. The stars are very bright.
+A) What bright the stars are!
+B) How bright are the stars?
+C) How bright the stars are!
+D) What a bright the stars are!
+Answer: C) How bright the stars are!
+Explanation: How is used before the adjective bright, followed by the subject and verb.
+
+Q131. It is a very pleasant surprise.
+A) What a pleasant surprise it is!
+B) How a pleasant surprise it is!
+C) What pleasant surprise is it!
+D) Is it a pleasant surprise?
+Answer: A) What a pleasant surprise it is!
+Explanation: What a is used to express surprise before a singular countable noun.
+
+Q132. The examination was very difficult.
+A) What difficult the examination was!
+B) How difficult was the examination?
+C) What a difficult the examination was!
+D) How difficult the examination was!
+Answer: D) How difficult the examination was!
+Explanation: The original past tense is retained in the exclamatory sentence.
+
+Q133. She is a very talented girl.
+A) How a talented girl she is!
+B) What a talented girl she is!
+C) What talented girl is she!
+D) Is she a talented girl?
+Answer: B) What a talented girl she is!
+Explanation: What a is followed by the adjective talented and the noun girl.
+
+Q134. The children are very noisy.
+A) What noisy the children are!
+B) How noisy are the children?
+C) How noisy the children are!
+D) What a noisy the children are!
+Answer: C) How noisy the children are!
+Explanation: How + adjective + plural subject + verb forms the exclamatory sentence.
+
+Q135. It was a very exciting match.
+A) What an exciting match it was!
+B) What a exciting match it was!
+C) How an exciting match it was!
+D) Was it an exciting match?
+Answer: A) What an exciting match it was!
+Explanation: An is used before exciting, and the past tense was is retained.
+
+Q136. He speaks very politely.
+A) What politely he speaks!
+B) How politely does he speak?
+C) What a politely he speaks!
+D) How politely he speaks!
+Answer: D) How politely he speaks!
+Explanation: How is used before the adverb politely to express admiration.
+
+Q137. It is a very large building.
+A) How a large building it is!
+B) What a large building it is!
+C) What large building is it!
+D) Is it a large building?
+Answer: B) What a large building it is!
+Explanation: What a + adjective + singular noun is the correct pattern.
+
+Q138. The weather is very pleasant.
+A) What pleasant the weather is!
+B) How pleasant is the weather?
+C) How pleasant the weather is!
+D) What a pleasant the weather is!
+Answer: C) How pleasant the weather is!
+Explanation: Very pleasant is transformed into how pleasant.
+
+Q139. She is a very honest woman.
+A) What an honest woman she is!
+B) What a honest woman she is!
+C) How an honest woman she is!
+D) Is she an honest woman?
+Answer: A) What an honest woman she is!
+Explanation: Honest begins with a vowel sound because its initial h is silent.
+
+Q140. The room is very dirty.
+A) What dirty the room is!
+B) How dirty is the room?
+C) What a dirty the room is!
+D) How dirty the room is!
+Answer: D) How dirty the room is!
+Explanation: How is placed before dirty, followed by the subject and verb.
+
+Q141. It is a very wonderful achievement.
+A) How a wonderful achievement it is!
+B) What a wonderful achievement it is!
+C) What wonderful achievement is it!
+D) Is it a wonderful achievement?
+Answer: B) What a wonderful achievement it is!
+Explanation: What a expresses admiration before the noun phrase wonderful achievement.
+
+Q142. He works very hard.
+A) What hard he works!
+B) How hard does he work?
+C) How hard he works!
+D) What a hard he works!
+Answer: C) How hard he works!
+Explanation: Hard is an adverb here, so how hard is the correct expression.
+
+Q143. It is a very terrible accident.
+A) What a terrible accident it is!
+B) How a terrible accident it is!
+C) What terrible accident is it!
+D) Is it a terrible accident?
+Answer: A) What a terrible accident it is!
+Explanation: What a is used before the singular noun phrase terrible accident.
+
+Q144. The road is very narrow.
+A) What narrow the road is!
+B) How narrow is the road?
+C) What a narrow the road is!
+D) How narrow the road is!
+Answer: D) How narrow the road is!
+Explanation: How narrow expresses a strong feeling about the road.
+
+Q145. They are very beautiful flowers.
+A) What a beautiful flowers they are!
+B) What beautiful flowers they are!
+C) How a beautiful flowers they are!
+D) Are they beautiful flowers?
+Answer: B) What beautiful flowers they are!
+Explanation: What is used without a or an before plural nouns.
+
+Q146. The water is very cold.
+A) What cold the water is!
+B) How cold is the water?
+C) How cold the water is!
+D) What a cold the water is!
+Answer: C) How cold the water is!
+Explanation: How is used before the adjective cold.
+
+Q147. It is a very useful book.
+A) What a useful book it is!
+B) What an useful book it is!
+C) How a useful book it is!
+D) Is it a useful book?
+Answer: A) What a useful book it is!
+Explanation: Useful begins with a consonant sound, so a is used instead of an.
+
+Q148. She sings very sweetly.
+A) What sweetly she sings!
+B) How sweetly does she sing?
+C) What a sweetly she sings!
+D) How sweetly she sings!
+Answer: D) How sweetly she sings!
+Explanation: How + adverb + subject + verb is used to express admiration.
+
+Q149. It is a matter of great joy that we have won the match.
+A) Alas! We have won the match.
+B) Hurrah! We have won the match.
+C) Oh! We have lost the match.
+D) Have we won the match?
+Answer: B) Hurrah! We have won the match.
+Explanation: Hurrah is an interjection used to express joy or celebration.
+
+Q150. It is a matter of great sorrow that he is dead.
+A) Hurrah! He is dead.
+B) Bravo! He is dead.
+C) Alas! He is dead.
+D) Is he dead?
+Answer: C) Alas! He is dead.
+Explanation: Alas is used to express sorrow or grief.
+
+Q151. I wish that I were a bird.
+A) If only I were a bird!
+B) I am a bird!
+C) What a bird I am!
+D) Am I a bird?
+Answer: A) If only I were a bird!
+Explanation: If only is used to express a strong wish.
+
+Q152. It is a matter of joy that our team has won.
+A) Alas! Our team has won.
+B) Oh no! Our team has won.
+C) Has our team won?
+D) Hurrah! Our team has won.
+Answer: D) Hurrah! Our team has won.
+Explanation: Hurrah expresses happiness over a victory.
+
+Q153. It is very sad that we have lost the match.
+A) Hurrah! We have lost the match.
+B) Alas! We have lost the match.
+C) Bravo! We have lost the match.
+D) Have we lost the match?
+Answer: B) Alas! We have lost the match.
+Explanation: Alas expresses sadness or disappointment.
+
+Q154. The sunset is very magnificent.
+A) What magnificent the sunset is!
+B) How magnificent is the sunset?
+C) How magnificent the sunset is!
+D) What a magnificent the sunset is!
+Answer: C) How magnificent the sunset is!
+Explanation: How is used before magnificent to express admiration.
+
+Q155. It is a very difficult question.
+A) What a difficult question it is!
+B) How a difficult question it is!
+C) What difficult question is it!
+D) Is it a difficult question?
+Answer: A) What a difficult question it is!
+Explanation: What a + adjective + noun forms the correct exclamatory sentence.
+
+Q156. I wish that I could fly.
+A) How I can fly!
+B) What a flight it is!
+C) Can I fly?
+D) If only I could fly!
+Answer: D) If only I could fly!
+Explanation: If only expresses a strong or unfulfilled wish.
+
+Q157. These are very delicious mangoes.
+A) What a delicious mangoes these are!
+B) What delicious mangoes these are!
+C) How a delicious mangoes these are!
+D) Are these delicious mangoes?
+Answer: B) What delicious mangoes these are!
+Explanation: No article is used after what when the noun is plural.
+
+Q158. The train moves very slowly.
+A) What slowly the train moves!
+B) How slowly does the train move?
+C) How slowly the train moves!
+D) What a slowly the train moves!
+Answer: C) How slowly the train moves!
+Explanation: How is used before the adverb slowly.
+
+Q159. It is a very remarkable performance.
+A) What a remarkable performance it is!
+B) How a remarkable performance it is!
+C) What remarkable performance is it!
+D) Is it a remarkable performance?
+Answer: A) What a remarkable performance it is!
+Explanation: What a introduces the singular noun phrase remarkable performance.
+
+Q160. Choose the correct exclamatory form: Life is very precious.
+A) What precious life is!
+B) How precious is life?
+C) What a precious life is!
+D) How precious life is!
+Answer: D) How precious life is!
+Explanation: How + adjective + subject + verb is the correct exclamatory structure.
+
+
+TOPIC 4: SIMPLE TO COMPOUND SENTENCES
+(First 40 of 50 MCQs)
+
+Q161. Being tired, he went to bed.
+A) He went to bed although he was tired.
+B) He was tired, so he went to bed.
+C) Because he was tired, he went to bed.
+D) He went to bed to rest.
+Answer: B) He was tired, so he went to bed.
+Explanation: The participial phrase is changed into an independent clause, and so connects the cause and result.
+
+Q162. In spite of his poverty, he is honest.
+A) Although he is poor, he is honest.
+B) Being poor, he is honest.
+C) He is poor, but he is honest.
+D) He is honest despite his poverty.
+Answer: C) He is poor, but he is honest.
+Explanation: In spite of expresses contrast and can be transformed using but.
+
+Q163. Work hard to succeed.
+A) Work hard, and you will succeed.
+B) If you work hard, you will succeed.
+C) By working hard, you can succeed.
+D) To succeed, you must work hard.
+Answer: A) Work hard, and you will succeed.
+Explanation: The imperative clause and the result clause are joined using and.
+
+Q164. Besides being intelligent, she is hardworking.
+A) Although she is intelligent, she is hardworking.
+B) Being intelligent, she works hard.
+C) She is hardworking because she is intelligent.
+D) She is intelligent, and she is hardworking.
+Answer: D) She is intelligent, and she is hardworking.
+Explanation: Besides being expresses addition, which can be represented by and.
+
+Q165. Owing to illness, he remained absent.
+A) Because he was ill, he remained absent.
+B) He was ill, so he remained absent.
+C) Being ill, he remained absent.
+D) He remained absent due to illness.
+Answer: B) He was ill, so he remained absent.
+Explanation: Owing to expresses a cause, which is connected to its result by so.
+
+Q166. In spite of working hard, he failed.
+A) Although he worked hard, he failed.
+B) He failed despite working hard.
+C) He worked hard, but he failed.
+D) Working hard, he failed.
+Answer: C) He worked hard, but he failed.
+Explanation: But joins two independent clauses expressing contrast.
+
+Q167. Having finished his homework, he went outside.
+A) He finished his homework, and then he went outside.
+B) After he finished his homework, he went outside.
+C) On finishing his homework, he went outside.
+D) He went outside to finish his homework.
+Answer: A) He finished his homework, and then he went outside.
+Explanation: The perfect participial phrase is transformed into an independent clause joined by and then.
+
+Q168. Without your help, I cannot complete this work.
+A) Unless you help me, I cannot complete this work.
+B) I cannot complete this work without your help.
+C) If you do not help me, I cannot complete this work.
+D) Help me, or I cannot complete this work.
+Answer: D) Help me, or I cannot complete this work.
+Explanation: Without your help expresses a negative condition, which can be transformed using or.
+
+Q169. Being hungry, the child began to cry.
+A) As the child was hungry, he began to cry.
+B) The child was hungry, so he began to cry.
+C) The hungry child began to cry.
+D) The child began to cry because he was hungry.
+Answer: B) The child was hungry, so he began to cry.
+Explanation: So joins the cause and its result as independent clauses.
+
+Q170. Despite his old age, he is active.
+A) Although he is old, he is active.
+B) Being old, he is active.
+C) He is old, but he is active.
+D) He is active despite his age.
+Answer: C) He is old, but he is active.
+Explanation: Despite expresses contrast and is transformed using but.
+
+Q171. On seeing the teacher, the students became silent.
+A) The students saw the teacher, and then they became silent.
+B) When the students saw the teacher, they became silent.
+C) Seeing the teacher, the students became silent.
+D) The students became silent on seeing the teacher.
+Answer: A) The students saw the teacher, and then they became silent.
+Explanation: The phrase on seeing is converted into an independent clause joined by and then.
+
+Q172. He is too weak to walk.
+A) He is so weak that he cannot walk.
+B) Being weak, he cannot walk.
+C) He cannot walk because he is weak.
+D) He is very weak, so he cannot walk.
+Answer: D) He is very weak, so he cannot walk.
+Explanation: The cause and result are expressed as independent clauses joined by so.
+
+Q173. Besides being a teacher, he is a writer.
+A) He is a writer because he is a teacher.
+B) He is a teacher, and he is also a writer.
+C) Although he is a teacher, he is a writer.
+D) Being a teacher, he is a writer.
+Answer: B) He is a teacher, and he is also a writer.
+Explanation: Besides being expresses addition, which is represented by and also.
+
+Q174. In spite of the heavy rain, they continued playing.
+A) Although it was raining heavily, they continued playing.
+B) Despite the heavy rain, they continued playing.
+C) It was raining heavily, but they continued playing.
+D) They continued playing during the heavy rain.
+Answer: C) It was raining heavily, but they continued playing.
+Explanation: But connects two independent clauses expressing contrast.
+
+Q175. Hurry up to catch the train.
+A) Hurry up, and you will catch the train.
+B) If you hurry up, you will catch the train.
+C) To catch the train, hurry up.
+D) By hurrying up, you can catch the train.
+Answer: A) Hurry up, and you will catch the train.
+Explanation: The imperative clause is joined to the result clause by and.
+
+Q176. Being ill, she could not attend school.
+A) Since she was ill, she could not attend school.
+B) She could not attend school because she was ill.
+C) Owing to illness, she could not attend school.
+D) She was ill, so she could not attend school.
+Answer: D) She was ill, so she could not attend school.
+Explanation: The participial phrase becomes an independent clause connected by so.
+
+Q177. Having completed the work, they returned home.
+A) After they completed the work, they returned home.
+B) They completed the work, and then they returned home.
+C) On completing the work, they returned home.
+D) They returned home after completing the work.
+Answer: B) They completed the work, and then they returned home.
+Explanation: Two successive actions are joined by and then.
+
+Q178. Despite his wealth, he is unhappy.
+A) Although he is wealthy, he is unhappy.
+B) He is unhappy despite his wealth.
+C) He is wealthy, but he is unhappy.
+D) Being wealthy, he is unhappy.
+Answer: C) He is wealthy, but he is unhappy.
+Explanation: Despite is transformed into but to express contrast between two independent clauses.
+
+Q179. Without studying regularly, you cannot improve.
+A) Study regularly, or you cannot improve.
+B) Unless you study regularly, you cannot improve.
+C) If you do not study regularly, you cannot improve.
+D) You cannot improve without studying regularly.
+Answer: A) Study regularly, or you cannot improve.
+Explanation: Or connects the required action with the negative consequence.
+
+Q180. Being very thirsty, he drank some water.
+A) Because he was very thirsty, he drank some water.
+B) He drank some water because he was thirsty.
+C) Being thirsty, he drank water.
+D) He was very thirsty, so he drank some water.
+Answer: D) He was very thirsty, so he drank some water.
+Explanation: So expresses the result of the first independent clause.
+
+Q181. Besides being beautiful, the garden is spacious.
+A) Although the garden is beautiful, it is spacious.
+B) The garden is beautiful, and it is also spacious.
+C) Being beautiful, the garden is spacious.
+D) The garden is spacious because it is beautiful.
+Answer: B) The garden is beautiful, and it is also spacious.
+Explanation: Besides being is transformed into two independent clauses joined by and.
+
+Q182. In spite of his injury, he completed the race.
+A) Although he was injured, he completed the race.
+B) He completed the race despite his injury.
+C) He was injured, but he completed the race.
+D) Being injured, he completed the race.
+Answer: C) He was injured, but he completed the race.
+Explanation: But expresses contrast between the injury and the completion of the race.
+
+Q183. On hearing the news, she became happy.
+A) She heard the news, and then she became happy.
+B) When she heard the news, she became happy.
+C) Hearing the news, she became happy.
+D) She became happy on hearing the news.
+Answer: A) She heard the news, and then she became happy.
+Explanation: The phrase on hearing becomes an independent clause joined by and then.
+
+Q184. He is too poor to buy a car.
+A) He is so poor that he cannot buy a car.
+B) Being poor, he cannot buy a car.
+C) He cannot buy a car because he is poor.
+D) He is very poor, so he cannot buy a car.
+Answer: D) He is very poor, so he cannot buy a car.
+Explanation: The too-to construction is transformed into two independent clauses joined by so.
+
+Q185. Owing to the storm, the flight was cancelled.
+A) Because there was a storm, the flight was cancelled.
+B) There was a storm, so the flight was cancelled.
+C) The flight was cancelled due to the storm.
+D) The flight was cancelled because of the storm.
+Answer: B) There was a storm, so the flight was cancelled.
+Explanation: Owing to expresses a reason, which is transformed into an independent clause.
+
+Q186. Despite his mistakes, the teacher praised him.
+A) Although he made mistakes, the teacher praised him.
+B) The teacher praised him despite his mistakes.
+C) He made mistakes, but the teacher praised him.
+D) In spite of his mistakes, the teacher praised him.
+Answer: C) He made mistakes, but the teacher praised him.
+Explanation: But joins two independent clauses expressing contrast.
+
+Q187. Having taken breakfast, she left for school.
+A) She took breakfast, and then she left for school.
+B) After she took breakfast, she left for school.
+C) After taking breakfast, she left for school.
+D) On taking breakfast, she left for school.
+Answer: A) She took breakfast, and then she left for school.
+Explanation: The perfect participial phrase is converted into an independent clause.
+
+Q188. Without leaving now, you will miss the bus.
+A) Unless you leave now, you will miss the bus.
+B) If you do not leave now, you will miss the bus.
+C) You will miss the bus without leaving now.
+D) Leave now, or you will miss the bus.
+Answer: D) Leave now, or you will miss the bus.
+Explanation: Or expresses the negative consequence of not performing the required action.
+
+Q189. Being frightened, the child hid behind his mother.
+A) As the child was frightened, he hid behind his mother.
+B) The child was frightened, so he hid behind his mother.
+C) The frightened child hid behind his mother.
+D) The child hid behind his mother because he was frightened.
+Answer: B) The child was frightened, so he hid behind his mother.
+Explanation: So connects the cause and the result in a compound sentence.
+
+Q190. Besides being a good singer, she is a good dancer.
+A) Although she is a good singer, she is a good dancer.
+B) Being a good singer, she is a good dancer.
+C) She is a good singer, and she is also a good dancer.
+D) She is a good dancer because she is a good singer.
+Answer: C) She is a good singer, and she is also a good dancer.
+Explanation: And also expresses addition between two independent clauses.
+
+Q191. In spite of repeated warnings, he continued making mistakes.
+A) He was warned repeatedly, but he continued making mistakes.
+B) Although he was warned repeatedly, he continued making mistakes.
+C) Despite repeated warnings, he continued making mistakes.
+D) He continued making mistakes in spite of repeated warnings.
+Answer: A) He was warned repeatedly, but he continued making mistakes.
+Explanation: In spite of is transformed into two contrasting independent clauses joined by but.
+
+Q192. He is too young to vote.
+A) He is so young that he cannot vote.
+B) Being young, he cannot vote.
+C) He cannot vote because he is too young.
+D) He is very young, so he cannot vote.
+Answer: D) He is very young, so he cannot vote.
+Explanation: So connects the cause and result as independent clauses.
+
+Q193. On reaching the station, we bought our tickets.
+A) When we reached the station, we bought our tickets.
+B) We reached the station, and then we bought our tickets.
+C) After reaching the station, we bought our tickets.
+D) Reaching the station, we bought our tickets.
+Answer: B) We reached the station, and then we bought our tickets.
+Explanation: The phrase on reaching is transformed into an independent clause.
+
+Q194. Owing to his carelessness, he lost his wallet.
+A) Because he was careless, he lost his wallet.
+B) He lost his wallet due to his carelessness.
+C) He was careless, so he lost his wallet.
+D) Being careless, he lost his wallet.
+Answer: C) He was careless, so he lost his wallet.
+Explanation: So connects the cause of carelessness with its result.
+
+Q195. Despite having little experience, she performed well.
+A) She had little experience, but she performed well.
+B) Although she had little experience, she performed well.
+C) In spite of having little experience, she performed well.
+D) She performed well despite having little experience.
+Answer: A) She had little experience, but she performed well.
+Explanation: But connects independent clauses that express contrast.
+
+Q196. Having read the letter, he put it away.
+A) After he read the letter, he put it away.
+B) After reading the letter, he put it away.
+C) On reading the letter, he put it away.
+D) He read the letter, and then he put it away.
+Answer: D) He read the letter, and then he put it away.
+Explanation: And then joins two independent clauses describing successive actions.
+
+Q197. Without taking exercise, you cannot remain fit.
+A) Unless you take exercise, you cannot remain fit.
+B) Take exercise, or you cannot remain fit.
+C) If you do not take exercise, you cannot remain fit.
+D) You cannot remain fit without taking exercise.
+Answer: B) Take exercise, or you cannot remain fit.
+Explanation: Or expresses the consequence of not taking exercise.
+
+Q198. Being late, he missed the first lecture.
+A) Because he was late, he missed the first lecture.
+B) He missed the first lecture due to his lateness.
+C) He was late, so he missed the first lecture.
+D) As he was late, he missed the first lecture.
+Answer: C) He was late, so he missed the first lecture.
+Explanation: The participial phrase becomes an independent clause joined by so.
+
+Q199. Besides being rich, he is generous.
+A) He is rich, and he is also generous.
+B) Although he is rich, he is generous.
+C) Being rich, he is generous.
+D) He is generous because he is rich.
+Answer: A) He is rich, and he is also generous.
+Explanation: Besides being is transformed using the coordinating conjunction and.
+
+Q200. In spite of facing many difficulties, she achieved success.
+A) Although she faced many difficulties, she achieved success.
+B) Despite facing many difficulties, she achieved success.
+C) She achieved success in spite of facing many difficulties.
+D) She faced many difficulties, but she achieved success.
+Answer: D) She faced many difficulties, but she achieved success.
+Explanation: But joins two independent clauses expressing contrast and forms a compound sentence.
+
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 12: Transformation of Sentences
+Set 3: Questions 201–300
+Total Question Bank: 500 MCQs
+
+TOPIC 4: SIMPLE TO COMPOUND SENTENCES
+(Remaining 10 MCQs)
+
+Q201. Being exhausted, the traveller stopped to rest.
+A) As the traveller was exhausted, he stopped to rest.
+B) The traveller was exhausted, so he stopped to rest.
+C) The exhausted traveller stopped to rest.
+D) The traveller stopped to rest because he was exhausted.
+Answer: B) The traveller was exhausted, so he stopped to rest.
+Explanation: The participial phrase is changed into an independent clause, and so connects the cause and result.
+
+Q202. In spite of his illness, he attended the meeting.
+A) Although he was ill, he attended the meeting.
+B) He attended the meeting despite his illness.
+C) He was ill, but he attended the meeting.
+D) Being ill, he attended the meeting.
+Answer: C) He was ill, but he attended the meeting.
+Explanation: But connects two independent clauses expressing contrast.
+
+Q203. Having locked the door, she left the house.
+A) She locked the door, and then she left the house.
+B) After she locked the door, she left the house.
+C) After locking the door, she left the house.
+D) She left the house after locking the door.
+Answer: A) She locked the door, and then she left the house.
+Explanation: The perfect participial phrase is converted into an independent clause joined by and then.
+
+Q204. Besides being a doctor, he is a social worker.
+A) Although he is a doctor, he is a social worker.
+B) Being a doctor, he is a social worker.
+C) He is a social worker because he is a doctor.
+D) He is a doctor, and he is also a social worker.
+Answer: D) He is a doctor, and he is also a social worker.
+Explanation: Besides being expresses addition, which is represented by and also.
+
+Q205. Without following the instructions, you may make mistakes.
+A) Unless you follow the instructions, you may make mistakes.
+B) Follow the instructions, or you may make mistakes.
+C) If you do not follow the instructions, you may make mistakes.
+D) You may make mistakes without following the instructions.
+Answer: B) Follow the instructions, or you may make mistakes.
+Explanation: Or connects an instruction with the possible consequence of ignoring it.
+
+Q206. Owing to heavy snowfall, the roads were blocked.
+A) Because it snowed heavily, the roads were blocked.
+B) The roads were blocked due to heavy snowfall.
+C) It snowed heavily, so the roads were blocked.
+D) The roads were blocked because of heavy snowfall.
+Answer: C) It snowed heavily, so the roads were blocked.
+Explanation: So connects the cause and its result as independent clauses.
+
+Q207. On receiving the invitation, he thanked his friend.
+A) He received the invitation, and then he thanked his friend.
+B) When he received the invitation, he thanked his friend.
+C) After receiving the invitation, he thanked his friend.
+D) He thanked his friend on receiving the invitation.
+Answer: A) He received the invitation, and then he thanked his friend.
+Explanation: The phrase on receiving is transformed into an independent clause.
+
+Q208. Despite her nervousness, she delivered an excellent speech.
+A) Although she was nervous, she delivered an excellent speech.
+B) She delivered an excellent speech despite her nervousness.
+C) In spite of her nervousness, she delivered an excellent speech.
+D) She was nervous, but she delivered an excellent speech.
+Answer: D) She was nervous, but she delivered an excellent speech.
+Explanation: But joins two independent clauses showing contrast.
+
+Q209. Being inexperienced, he made several mistakes.
+A) Since he was inexperienced, he made several mistakes.
+B) He was inexperienced, so he made several mistakes.
+C) He made several mistakes because he was inexperienced.
+D) He made several mistakes due to his inexperience.
+Answer: B) He was inexperienced, so he made several mistakes.
+Explanation: The cause and result are expressed through two independent clauses joined by so.
+
+Q210. Having completed her studies, she started a business.
+A) After she completed her studies, she started a business.
+B) After completing her studies, she started a business.
+C) She completed her studies, and then she started a business.
+D) She started a business after completing her studies.
+Answer: C) She completed her studies, and then she started a business.
+Explanation: And then connects two successive actions in a compound sentence.
+
+TOPIC 5: COMPOUND TO COMPLEX SENTENCES
+(50 MCQs)
+
+Q211. He was ill, so he did not attend school.
+A) Because he was ill, he did not attend school.
+B) Being ill, he did not attend school.
+C) Owing to illness, he did not attend school.
+D) He was ill, and he did not attend school.
+Answer: A) Because he was ill, he did not attend school.
+Explanation: Because introduces a subordinate clause of reason and forms a complex sentence.
+
+Q212. He is poor, but he is honest.
+A) In spite of his poverty, he is honest.
+B) He is poor and honest.
+C) Despite his poverty, he is honest.
+D) Although he is poor, he is honest.
+Answer: D) Although he is poor, he is honest.
+Explanation: The coordinating conjunction but is replaced by the subordinating conjunction although.
+
+Q213. Work hard, and you will succeed.
+A) By working hard, you will succeed.
+B) If you work hard, you will succeed.
+C) Work hard to succeed.
+D) Work hard, or you will fail.
+Answer: B) If you work hard, you will succeed.
+Explanation: If introduces a subordinate clause of condition.
+
+Q214. Hurry up, or you will miss the train.
+A) Hurry up to catch the train.
+B) Without hurrying up, you will miss the train.
+C) Unless you hurry up, you will miss the train.
+D) Hurry up, and you will catch the train.
+Answer: C) Unless you hurry up, you will miss the train.
+Explanation: Unless introduces the negative condition expressed by or.
+
+Q215. He finished his homework, and then he went out.
+A) After he finished his homework, he went out.
+B) Having finished his homework, he went out.
+C) On finishing his homework, he went out.
+D) He finished his homework and went out.
+Answer: A) After he finished his homework, he went out.
+Explanation: After introduces a subordinate clause of time.
+
+Q216. She was tired, but she continued working.
+A) Despite her tiredness, she continued working.
+B) In spite of being tired, she continued working.
+C) She was tired and continued working.
+D) Although she was tired, she continued working.
+Answer: D) Although she was tired, she continued working.
+Explanation: Although introduces a subordinate clause of concession.
+
+Q217. It was raining heavily, so we stayed indoors.
+A) Owing to heavy rain, we stayed indoors.
+B) Since it was raining heavily, we stayed indoors.
+C) We stayed indoors due to heavy rain.
+D) It was raining heavily, and we stayed indoors.
+Answer: B) Since it was raining heavily, we stayed indoors.
+Explanation: Since introduces a subordinate clause explaining the reason.
+
+Q218. Obey the rules, or you may be punished.
+A) Obey the rules to avoid punishment.
+B) Without obeying the rules, you may be punished.
+C) If you do not obey the rules, you may be punished.
+D) Obey the rules, and you may avoid punishment.
+Answer: C) If you do not obey the rules, you may be punished.
+Explanation: Or is replaced by an if-clause expressing a negative condition.
+
+Q219. The sun set, and we returned home.
+A) When the sun set, we returned home.
+B) At sunset, we returned home.
+C) We returned home at sunset.
+D) The sun set, and then we returned home.
+Answer: A) When the sun set, we returned home.
+Explanation: When introduces a subordinate clause of time.
+
+Q220. He was very weak, so he could not walk.
+A) He was too weak to walk.
+B) Being weak, he could not walk.
+C) Owing to his weakness, he could not walk.
+D) He was so weak that he could not walk.
+Answer: D) He was so weak that he could not walk.
+Explanation: So...that introduces a subordinate clause of result.
+
+Q221. She is wealthy, but she is unhappy.
+A) Despite her wealth, she is unhappy.
+B) Although she is wealthy, she is unhappy.
+C) In spite of her wealth, she is unhappy.
+D) She is wealthy and unhappy.
+Answer: B) Although she is wealthy, she is unhappy.
+Explanation: Although expresses contrast between the subordinate clause and the main clause.
+
+Q222. Study regularly, and you will improve.
+A) By studying regularly, you will improve.
+B) Study regularly to improve.
+C) If you study regularly, you will improve.
+D) Study regularly, or you will not improve.
+Answer: C) If you study regularly, you will improve.
+Explanation: If introduces a subordinate clause expressing a condition.
+
+Q223. He saw the teacher, and he became silent.
+A) When he saw the teacher, he became silent.
+B) On seeing the teacher, he became silent.
+C) Seeing the teacher, he became silent.
+D) He saw the teacher and became silent.
+Answer: A) When he saw the teacher, he became silent.
+Explanation: When introduces a subordinate clause of time.
+
+Q224. The road was slippery, so the driver drove slowly.
+A) Owing to the slippery road, the driver drove slowly.
+B) The driver drove slowly due to the slippery road.
+C) The road was slippery, and the driver drove slowly.
+D) As the road was slippery, the driver drove slowly.
+Answer: D) As the road was slippery, the driver drove slowly.
+Explanation: As introduces a subordinate clause of reason.
+
+Q225. He tried his best, but he failed.
+A) Despite his best efforts, he failed.
+B) Though he tried his best, he failed.
+C) In spite of trying his best, he failed.
+D) He tried his best and failed.
+Answer: B) Though he tried his best, he failed.
+Explanation: Though introduces a subordinate clause of concession.
+
+Q226. Leave now, or you will be late.
+A) Leave now to avoid being late.
+B) Without leaving now, you will be late.
+C) Unless you leave now, you will be late.
+D) Leave now, and you will arrive on time.
+Answer: C) Unless you leave now, you will be late.
+Explanation: Unless means if...not and expresses a negative condition.
+
+Q227. She completed her work, and then she went to sleep.
+A) After she completed her work, she went to sleep.
+B) Having completed her work, she went to sleep.
+C) After completing her work, she went to sleep.
+D) She completed her work and went to sleep.
+Answer: A) After she completed her work, she went to sleep.
+Explanation: After introduces a subordinate clause indicating the sequence of events.
+
+Q228. The child was hungry, so he began to cry.
+A) Being hungry, the child began to cry.
+B) The hungry child began to cry.
+C) The child began to cry due to hunger.
+D) Because the child was hungry, he began to cry.
+Answer: D) Because the child was hungry, he began to cry.
+Explanation: Because connects the reason to the main clause.
+
+Q229. He is old, but he works hard.
+A) Despite his old age, he works hard.
+B) Although he is old, he works hard.
+C) In spite of his old age, he works hard.
+D) He is old and works hard.
+Answer: B) Although he is old, he works hard.
+Explanation: Although replaces but and introduces a subordinate clause of concession.
+
+Q230. Save money, and you will be able to buy a bicycle.
+A) Save money to buy a bicycle.
+B) By saving money, you will be able to buy a bicycle.
+C) If you save money, you will be able to buy a bicycle.
+D) Save money, or you will not be able to buy a bicycle.
+Answer: C) If you save money, you will be able to buy a bicycle.
+Explanation: If introduces the condition necessary for the result.
+
+Q231. The bell rang, and the students entered the classroom.
+A) When the bell rang, the students entered the classroom.
+B) At the ringing of the bell, the students entered the classroom.
+C) On hearing the bell, the students entered the classroom.
+D) The bell rang, and then the students entered the classroom.
+Answer: A) When the bell rang, the students entered the classroom.
+Explanation: When introduces a subordinate clause of time.
+
+Q232. He was careless, so he lost his keys.
+A) Being careless, he lost his keys.
+B) He lost his keys due to his carelessness.
+C) Owing to his carelessness, he lost his keys.
+D) Since he was careless, he lost his keys.
+Answer: D) Since he was careless, he lost his keys.
+Explanation: Since introduces the reason for the action in the main clause.
+
+Q233. She had little experience, but she performed well.
+A) Despite her limited experience, she performed well.
+B) Although she had little experience, she performed well.
+C) In spite of having little experience, she performed well.
+D) She had little experience and performed well.
+Answer: B) Although she had little experience, she performed well.
+Explanation: Although expresses concession and forms a complex sentence.
+
+Q234. Speak clearly, or nobody will understand you.
+A) Speak clearly to make yourself understood.
+B) Without speaking clearly, nobody will understand you.
+C) Unless you speak clearly, nobody will understand you.
+D) Speak clearly, and people will understand you.
+Answer: C) Unless you speak clearly, nobody will understand you.
+Explanation: Unless introduces a negative condition.
+
+Q235. He received the message, and then he called me.
+A) After he received the message, he called me.
+B) On receiving the message, he called me.
+C) Having received the message, he called me.
+D) He received the message and called me.
+Answer: A) After he received the message, he called me.
+Explanation: After introduces a subordinate clause showing the order of actions.
+
+Q236. The weather was bad, so the match was cancelled.
+A) Owing to bad weather, the match was cancelled.
+B) The match was cancelled due to bad weather.
+C) The weather was bad, and the match was cancelled.
+D) As the weather was bad, the match was cancelled.
+Answer: D) As the weather was bad, the match was cancelled.
+Explanation: As introduces a subordinate clause of reason.
+
+Q237. He was injured, but he completed the race.
+A) Despite his injury, he completed the race.
+B) Though he was injured, he completed the race.
+C) In spite of his injury, he completed the race.
+D) He was injured and completed the race.
+Answer: B) Though he was injured, he completed the race.
+Explanation: Though replaces but to express contrast in a complex sentence.
+
+Q238. Take medicine regularly, and you will recover soon.
+A) Take medicine regularly to recover soon.
+B) By taking medicine regularly, you will recover soon.
+C) If you take medicine regularly, you will recover soon.
+D) Take medicine regularly, or your recovery may be delayed.
+Answer: C) If you take medicine regularly, you will recover soon.
+Explanation: If introduces a subordinate clause of condition.
+
+Q239. The teacher entered, and the students stood up.
+A) When the teacher entered, the students stood up.
+B) On the teacher's arrival, the students stood up.
+C) The students stood up on the teacher's arrival.
+D) The teacher entered, and then the students stood up.
+Answer: A) When the teacher entered, the students stood up.
+Explanation: When introduces a subordinate clause indicating time.
+
+Q240. He was very tired, so he could not continue the journey.
+A) He was too tired to continue the journey.
+B) Being tired, he could not continue the journey.
+C) Due to tiredness, he could not continue the journey.
+D) He was so tired that he could not continue the journey.
+Answer: D) He was so tired that he could not continue the journey.
+Explanation: So...that introduces a subordinate clause of result.
+
+Q241. She was afraid, but she spoke confidently.
+A) Despite her fear, she spoke confidently.
+B) Although she was afraid, she spoke confidently.
+C) In spite of being afraid, she spoke confidently.
+D) She was afraid and spoke confidently.
+Answer: B) Although she was afraid, she spoke confidently.
+Explanation: Although introduces a subordinate clause of concession.
+
+Q242. Follow the doctor's advice, or your condition may worsen.
+A) Follow the doctor's advice to avoid complications.
+B) Without following the doctor's advice, your condition may worsen.
+C) Unless you follow the doctor's advice, your condition may worsen.
+D) Follow the doctor's advice, and you may recover.
+Answer: C) Unless you follow the doctor's advice, your condition may worsen.
+Explanation: Unless expresses the negative condition represented by or.
+
+Q243. He finished his breakfast, and then he left for school.
+A) After he finished his breakfast, he left for school.
+B) Having finished his breakfast, he left for school.
+C) After finishing his breakfast, he left for school.
+D) He finished his breakfast and left for school.
+Answer: A) After he finished his breakfast, he left for school.
+Explanation: After introduces a subordinate clause of time.
+
+Q244. The shop was closed, so we returned home.
+A) Finding the shop closed, we returned home.
+B) We returned home due to the closure of the shop.
+C) The shop was closed, and we returned home.
+D) Because the shop was closed, we returned home.
+Answer: D) Because the shop was closed, we returned home.
+Explanation: Because introduces the reason for returning home.
+
+Q245. He is young, but he is very responsible.
+A) Despite his youth, he is very responsible.
+B) Though he is young, he is very responsible.
+C) In spite of his youth, he is very responsible.
+D) He is young and very responsible.
+Answer: B) Though he is young, he is very responsible.
+Explanation: Though expresses contrast between the two ideas.
+
+Q246. Practise daily, and you will become more confident.
+A) Practise daily to become more confident.
+B) By practising daily, you will become more confident.
+C) If you practise daily, you will become more confident.
+D) Practise daily, or your confidence may not improve.
+Answer: C) If you practise daily, you will become more confident.
+Explanation: If introduces a conditional subordinate clause.
+
+Q247. The rain stopped, and the children went outside.
+A) When the rain stopped, the children went outside.
+B) After the end of the rain, the children went outside.
+C) The children went outside after the rain.
+D) The rain stopped, and then the children went outside.
+Answer: A) When the rain stopped, the children went outside.
+Explanation: When introduces a subordinate clause of time.
+
+Q248. He had no money, so he could not buy the book.
+A) Having no money, he could not buy the book.
+B) Due to lack of money, he could not buy the book.
+C) He had no money, and he could not buy the book.
+D) Since he had no money, he could not buy the book.
+Answer: D) Since he had no money, he could not buy the book.
+Explanation: Since introduces a subordinate clause of reason.
+
+Q249. She was disappointed, but she did not lose hope.
+A) Despite her disappointment, she did not lose hope.
+B) Although she was disappointed, she did not lose hope.
+C) In spite of her disappointment, she did not lose hope.
+D) She was disappointed and did not lose hope.
+Answer: B) Although she was disappointed, she did not lose hope.
+Explanation: Although expresses concession without changing the intended meaning.
+
+Q250. Walk carefully, or you may fall.
+A) Walk carefully to avoid falling.
+B) Without walking carefully, you may fall.
+C) If you do not walk carefully, you may fall.
+D) Walk carefully, and you may avoid falling.
+Answer: C) If you do not walk carefully, you may fall.
+Explanation: If...not expresses the negative condition introduced by or.
+
+Q251. I reached the station, and then I bought a ticket.
+A) After I reached the station, I bought a ticket.
+B) On reaching the station, I bought a ticket.
+C) After reaching the station, I bought a ticket.
+D) I reached the station and bought a ticket.
+Answer: A) After I reached the station, I bought a ticket.
+Explanation: After introduces a subordinate clause indicating the earlier action.
+
+Q252. The question was very difficult, so nobody could answer it.
+A) The question was too difficult for anyone to answer.
+B) Owing to its difficulty, nobody could answer the question.
+C) The question was difficult, and nobody could answer it.
+D) The question was so difficult that nobody could answer it.
+Answer: D) The question was so difficult that nobody could answer it.
+Explanation: So...that introduces a subordinate clause of result.
+
+Q253. He is strict, but his students respect him.
+A) Despite his strictness, his students respect him.
+B) Although he is strict, his students respect him.
+C) In spite of his strictness, his students respect him.
+D) He is strict, and his students respect him.
+Answer: B) Although he is strict, his students respect him.
+Explanation: Although introduces a subordinate clause of concession.
+
+Q254. Read the chapter carefully, and you will understand it.
+A) Read the chapter carefully to understand it.
+B) By reading the chapter carefully, you will understand it.
+C) If you read the chapter carefully, you will understand it.
+D) Read the chapter carefully, or you may not understand it.
+Answer: C) If you read the chapter carefully, you will understand it.
+Explanation: If introduces the condition for understanding the chapter.
+
+Q255. The examination ended, and the students left the hall.
+A) When the examination ended, the students left the hall.
+B) At the end of the examination, the students left the hall.
+C) The students left the hall after the examination.
+D) The examination ended, and then the students left the hall.
+Answer: A) When the examination ended, the students left the hall.
+Explanation: When introduces a subordinate clause of time.
+
+Q256. The room was dark, so I switched on the light.
+A) Finding the room dark, I switched on the light.
+B) Due to the darkness of the room, I switched on the light.
+C) The room was dark, and I switched on the light.
+D) As the room was dark, I switched on the light.
+Answer: D) As the room was dark, I switched on the light.
+Explanation: As introduces a subordinate clause explaining the reason.
+
+Q257. He was unsuccessful, but he remained hopeful.
+A) Despite his failure, he remained hopeful.
+B) Though he was unsuccessful, he remained hopeful.
+C) In spite of his failure, he remained hopeful.
+D) He was unsuccessful and remained hopeful.
+Answer: B) Though he was unsuccessful, he remained hopeful.
+Explanation: Though replaces but to express concession.
+
+Q258. Wear warm clothes, or you may feel cold.
+A) Wear warm clothes to avoid feeling cold.
+B) Without warm clothes, you may feel cold.
+C) Unless you wear warm clothes, you may feel cold.
+D) Wear warm clothes, and you may feel comfortable.
+Answer: C) Unless you wear warm clothes, you may feel cold.
+Explanation: Unless introduces a negative conditional clause.
+
+Q259. I know the boy, and he won the competition.
+A) I know the boy who won the competition.
+B) I know the winner of the competition.
+C) I know the competition winner.
+D) The boy won the competition, and I know him.
+Answer: A) I know the boy who won the competition.
+Explanation: Who introduces a relative subordinate clause describing the boy.
+
+Q260. This is my house, and I was born here.
+A) This is my birthplace.
+B) This is my birth house.
+C) This is my house and my birthplace.
+D) This is the house where I was born.
+Answer: D) This is the house where I was born.
+Explanation: Where introduces a relative subordinate clause describing the house.
+
+TOPIC 6: COMPLEX TO SIMPLE SENTENCES
+(First 40 of 50 MCQs)
+
+Q261. Because he was ill, he could not attend school.
+A) He was ill, so he could not attend school.
+B) Owing to his illness, he could not attend school.
+C) Since he was ill, he could not attend school.
+D) He could not attend school because he was ill.
+Answer: B) Owing to his illness, he could not attend school.
+Explanation: The subordinate clause of reason is replaced by a prepositional phrase.
+
+Q262. Although he is poor, he is honest.
+A) He is poor, but he is honest.
+B) Though he is poor, he is honest.
+C) In spite of his poverty, he is honest.
+D) He is honest although he is poor.
+Answer: C) In spite of his poverty, he is honest.
+Explanation: Although followed by a clause is replaced by in spite of followed by a noun phrase.
+
+Q263. When he saw the police, he ran away.
+A) On seeing the police, he ran away.
+B) He saw the police, and he ran away.
+C) As soon as he saw the police, he ran away.
+D) He ran away when he saw the police.
+Answer: A) On seeing the police, he ran away.
+Explanation: The subordinate clause of time is replaced by on + verb-ing.
+
+Q264. He is so weak that he cannot walk.
+A) He is very weak, so he cannot walk.
+B) As he is weak, he cannot walk.
+C) He cannot walk because he is weak.
+D) He is too weak to walk.
+Answer: D) He is too weak to walk.
+Explanation: The so...that construction is replaced by too + adjective + to-infinitive.
+
+Q265. If you work hard, you can succeed.
+A) Work hard, and you can succeed.
+B) By working hard, you can succeed.
+C) You can succeed if you work hard.
+D) Unless you work hard, you cannot succeed.
+Answer: B) By working hard, you can succeed.
+Explanation: The conditional clause is replaced by by + verb-ing.
+
+Q266. After he completed his work, he went home.
+A) He completed his work, and then he went home.
+B) When he completed his work, he went home.
+C) Having completed his work, he went home.
+D) He went home after he completed his work.
+Answer: C) Having completed his work, he went home.
+Explanation: The subordinate clause is replaced by a perfect participial phrase.
+
+Q267. I know the man who teaches English.
+A) I know the man teaching English.
+B) I know the man, and he teaches English.
+C) I know the man who is teaching English.
+D) I know the man because he teaches English.
+Answer: A) I know the man teaching English.
+Explanation: The relative clause who teaches English is reduced to a participial phrase.
+
+Q268. As she was tired, she went to bed early.
+A) She was tired, so she went to bed early.
+B) Because she was tired, she went to bed early.
+C) She went to bed early since she was tired.
+D) Being tired, she went to bed early.
+Answer: D) Being tired, she went to bed early.
+Explanation: The subordinate clause of reason is replaced by a participial phrase.
+
+Q269. Though he is rich, he is unhappy.
+A) He is rich, but he is unhappy.
+B) Despite his wealth, he is unhappy.
+C) Although he is rich, he is unhappy.
+D) He is unhappy though he is rich.
+Answer: B) Despite his wealth, he is unhappy.
+Explanation: Though followed by a clause is replaced by despite followed by a noun phrase.
+
+Q270. Unless you study regularly, you cannot improve.
+A) Study regularly, or you cannot improve.
+B) If you do not study regularly, you cannot improve.
+C) Without studying regularly, you cannot improve.
+D) You cannot improve unless you study regularly.
+Answer: C) Without studying regularly, you cannot improve.
+Explanation: Unless followed by a clause is replaced by without + verb-ing.
+
+Q271. When she heard the news, she became happy.
+A) On hearing the news, she became happy.
+B) She heard the news, and she became happy.
+C) As soon as she heard the news, she became happy.
+D) She became happy when she heard the news.
+Answer: A) On hearing the news, she became happy.
+Explanation: When followed by a clause is replaced by on + verb-ing.
+
+Q272. The box is so heavy that I cannot lift it.
+A) The box is very heavy, so I cannot lift it.
+B) I cannot lift the box because it is heavy.
+C) As the box is heavy, I cannot lift it.
+D) The box is too heavy for me to lift.
+Answer: D) The box is too heavy for me to lift.
+Explanation: So...that is transformed into too...for + object + to-infinitive.
+
+Q273. Since he was hungry, he ate some food.
+A) He was hungry, so he ate some food.
+B) Being hungry, he ate some food.
+C) As he was hungry, he ate some food.
+D) He ate some food because he was hungry.
+Answer: B) Being hungry, he ate some food.
+Explanation: The subordinate clause of reason is reduced to a participial phrase.
+
+Q274. Although she worked hard, she failed.
+A) She worked hard, but she failed.
+B) Though she worked hard, she failed.
+C) In spite of working hard, she failed.
+D) She failed although she worked hard.
+Answer: C) In spite of working hard, she failed.
+Explanation: Although followed by a clause is replaced by in spite of + verb-ing.
+
+Q275. He went to the market so that he could buy vegetables.
+A) He went to the market to buy vegetables.
+B) He wanted to buy vegetables, so he went to the market.
+C) He went to the market because he wanted to buy vegetables.
+D) He went to the market in order that he could buy vegetables.
+Answer: A) He went to the market to buy vegetables.
+Explanation: The subordinate clause of purpose is replaced by a to-infinitive phrase.
+
+Q276. After she finished her breakfast, she left for school.
+A) She finished her breakfast, and then she left for school.
+B) When she finished her breakfast, she left for school.
+C) She left for school after she finished her breakfast.
+D) Having finished her breakfast, she left for school.
+Answer: D) Having finished her breakfast, she left for school.
+Explanation: The subordinate clause is replaced by having + past participle.
+
+Q277. I hope that I shall win the prize.
+A) I hope, and I expect to win the prize.
+B) I hope to win the prize.
+C) I hope that I will win the prize.
+D) I shall win the prize if I am lucky.
+Answer: B) I hope to win the prize.
+Explanation: The noun clause that I shall win the prize is replaced by an infinitive phrase.
+
+Q278. As he was careless, he made several mistakes.
+A) He was careless, so he made several mistakes.
+B) Since he was careless, he made several mistakes.
+C) Due to his carelessness, he made several mistakes.
+D) He made several mistakes because he was careless.
+Answer: C) Due to his carelessness, he made several mistakes.
+Explanation: The subordinate clause of reason is replaced by due to + noun phrase.
+
+Q279. When the sun rose, we started our journey.
+A) At sunrise, we started our journey.
+B) The sun rose, and we started our journey.
+C) As soon as the sun rose, we started our journey.
+D) We started our journey when the sun rose.
+Answer: A) At sunrise, we started our journey.
+Explanation: The subordinate clause of time is replaced by the phrase at sunrise.
+
+Q280. He is so young that he cannot vote.
+A) He is very young, so he cannot vote.
+B) Since he is young, he cannot vote.
+C) He cannot vote because he is too young.
+D) He is too young to vote.
+Answer: D) He is too young to vote.
+Explanation: So...that...cannot is replaced by too...to.
+
+Q281. Although he was injured, he continued playing.
+A) He was injured, but he continued playing.
+B) Despite his injury, he continued playing.
+C) Though he was injured, he continued playing.
+D) He continued playing although he was injured.
+Answer: B) Despite his injury, he continued playing.
+Explanation: The subordinate clause of concession is replaced by despite + noun phrase.
+
+Q282. If you practise regularly, you can improve your English.
+A) Practise regularly, and you can improve your English.
+B) You can improve your English if you practise regularly.
+C) By practising regularly, you can improve your English.
+D) Unless you practise regularly, you cannot improve your English.
+Answer: C) By practising regularly, you can improve your English.
+Explanation: The conditional clause is replaced by by + verb-ing.
+
+Q283. When he reached home, he called his friend.
+A) On reaching home, he called his friend.
+B) He reached home, and then he called his friend.
+C) After he reached home, he called his friend.
+D) He called his friend when he reached home.
+Answer: A) On reaching home, he called his friend.
+Explanation: The time clause is converted into a gerund phrase introduced by on.
+
+Q284. Because it was raining heavily, the match was postponed.
+A) It was raining heavily, so the match was postponed.
+B) Since it was raining heavily, the match was postponed.
+C) The match was postponed because it was raining heavily.
+D) Owing to heavy rain, the match was postponed.
+Answer: D) Owing to heavy rain, the match was postponed.
+Explanation: Because followed by a clause is replaced by owing to + noun phrase.
+
+Q285. I believe that he is honest.
+A) I believe him, and he is honest.
+B) I believe him to be honest.
+C) I believe that he speaks honestly.
+D) I believe him because he is honest.
+Answer: B) I believe him to be honest.
+Explanation: The noun clause is replaced by an object and an infinitive phrase.
+
+Q286. Although she was nervous, she answered all the questions.
+A) She was nervous, but she answered all the questions.
+B) Though she was nervous, she answered all the questions.
+C) In spite of her nervousness, she answered all the questions.
+D) She answered all the questions although she was nervous.
+Answer: C) In spite of her nervousness, she answered all the questions.
+Explanation: The subordinate clause is reduced to a prepositional phrase.
+
+Q287. After they had completed the project, they celebrated.
+A) Having completed the project, they celebrated.
+B) They completed the project, and then they celebrated.
+C) When they completed the project, they celebrated.
+D) They celebrated after they completed the project.
+Answer: A) Having completed the project, they celebrated.
+Explanation: Having + past participle expresses an action completed before the main action.
+
+Q288. The water is so cold that I cannot drink it.
+A) The water is very cold, so I cannot drink it.
+B) As the water is cold, I cannot drink it.
+C) I cannot drink the water because it is cold.
+D) The water is too cold for me to drink.
+Answer: D) The water is too cold for me to drink.
+Explanation: The subordinate clause of result is replaced by a too-to construction.
+
+Q289. Unless you take exercise, you cannot remain fit.
+A) Take exercise, or you cannot remain fit.
+B) Without taking exercise, you cannot remain fit.
+C) If you do not take exercise, you cannot remain fit.
+D) You cannot remain fit unless you take exercise.
+Answer: B) Without taking exercise, you cannot remain fit.
+Explanation: Unless followed by a clause is replaced by without + verb-ing.
+
+Q290. He studied hard so that he could pass the examination.
+A) He wanted to pass the examination, so he studied hard.
+B) He studied hard because he wanted to pass the examination.
+C) He studied hard to pass the examination.
+D) He studied hard in order that he could pass the examination.
+Answer: C) He studied hard to pass the examination.
+Explanation: The subordinate clause of purpose is replaced by an infinitive phrase.
+
+Q291. The man who is wearing a blue shirt is my uncle.
+A) The man wearing a blue shirt is my uncle.
+B) The man is wearing a blue shirt, and he is my uncle.
+C) The man who wears a blue shirt is my uncle.
+D) He is my uncle, and he is wearing a blue shirt.
+Answer: A) The man wearing a blue shirt is my uncle.
+Explanation: The relative clause who is wearing is reduced to the participial phrase wearing.
+
+Q292. As he was frightened, he hid behind the door.
+A) He was frightened, so he hid behind the door.
+B) Since he was frightened, he hid behind the door.
+C) He hid behind the door because he was frightened.
+D) Being frightened, he hid behind the door.
+Answer: D) Being frightened, he hid behind the door.
+Explanation: The subordinate clause of reason is replaced by a participial phrase.
+
+Q293. Though he is old, he remains active.
+A) He is old, but he remains active.
+B) Despite his old age, he remains active.
+C) Although he is old, he remains active.
+D) He remains active though he is old.
+Answer: B) Despite his old age, he remains active.
+Explanation: The subordinate clause of concession is replaced by despite + noun phrase.
+
+Q294. When the examination ended, the students left the hall.
+A) The examination ended, and the students left the hall.
+B) After the examination ended, the students left the hall.
+C) At the end of the examination, the students left the hall.
+D) The students left the hall when the examination ended.
+Answer: C) At the end of the examination, the students left the hall.
+Explanation: The subordinate clause of time is replaced by a prepositional phrase.
+
+Q295. I expect that I shall receive a reply soon.
+A) I expect to receive a reply soon.
+B) I expect that I will receive a reply soon.
+C) I expect a reply, and I hope to receive it soon.
+D) I hope that I shall receive a reply soon.
+Answer: A) I expect to receive a reply soon.
+Explanation: The noun clause is replaced by a to-infinitive phrase.
+
+Q296. The news was so shocking that I could not speak.
+A) The news was very shocking, so I could not speak.
+B) I could not speak because the news was shocking.
+C) As the news was shocking, I could not speak.
+D) The news was too shocking for me to speak.
+Answer: D) The news was too shocking for me to speak.
+Explanation: So...that...could not is replaced by too...for + object + to-infinitive.
+
+Q297. Because he had no money, he could not buy food.
+A) He had no money, so he could not buy food.
+B) Having no money, he could not buy food.
+C) Since he had no money, he could not buy food.
+D) He could not buy food because he had no money.
+Answer: B) Having no money, he could not buy food.
+Explanation: The subordinate clause of reason is reduced to a participial phrase.
+
+Q298. Although the weather was bad, they continued their journey.
+A) The weather was bad, but they continued their journey.
+B) Though the weather was bad, they continued their journey.
+C) In spite of the bad weather, they continued their journey.
+D) They continued their journey although the weather was bad.
+Answer: C) In spite of the bad weather, they continued their journey.
+Explanation: The subordinate clause of concession is replaced by in spite of + noun phrase.
+
+Q299. He went to the library so that he could read books.
+A) He went to the library to read books.
+B) He wanted to read books, so he went to the library.
+C) He went to the library because he wanted to read books.
+D) He went to the library in order that he could read books.
+Answer: A) He went to the library to read books.
+Explanation: The subordinate clause of purpose is replaced by an infinitive phrase.
+
+Q300. After she had written the letter, she posted it.
+A) She wrote the letter, and then she posted it.
+B) When she had written the letter, she posted it.
+C) She posted the letter after she had written it.
+D) Having written the letter, she posted it.
+Answer: D) Having written the letter, she posted it.
+Explanation: The subordinate clause is replaced by a perfect participial phrase, leaving only one independent clause.
+
