@@ -6,6 +6,28 @@ import 'package:vision_class/screens/practice/mcq_practice_page.dart';
 import 'package:vision_class/screens/social_studies_subject_screen.dart';
 
 void main() {
+  testWidgets('Economics chapter opens its first practice set', (tester) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: SocialStudiesSubjectScreen(
+          title: 'Economics',
+          hindiTitle: 'अर्थशास्त्र',
+        ),
+      ),
+    );
+    expect(find.text('500 MCQs · 10 Sets'), findsNWidgets(7));
+
+    await tester.tap(find.text('अर्थव्यवस्था एवं इसके विकास का इतिहास'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Start Practice').first);
+    await tester.pumpAndSettle();
+
+    final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
+    expect(quiz.questions, hasLength(50));
+    expect(quiz.questions.first.id, 'BSEB-10-ECO-01-001');
+    expect(find.text('भारत को स्वतंत्रता कब प्राप्त हुई?'), findsOneWidget);
+  });
+
   testWidgets('Disaster Management opens chapter practice sets', (
     tester,
   ) async {
@@ -31,7 +53,10 @@ void main() {
 
     final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
     expect(quiz.questions, hasLength(50));
-    expect(find.text('प्राकृतिक आपदाओं का प्रमुख कारण क्या है?'), findsOneWidget);
+    expect(
+      find.text('प्राकृतिक आपदाओं का प्रमुख कारण क्या है?'),
+      findsOneWidget,
+    );
     expect(tester.takeException(), isNull);
   });
 
