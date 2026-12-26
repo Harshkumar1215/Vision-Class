@@ -2405,5 +2405,805 @@ C) From
 D) With
 Answer: D) With
 Explanation: "With" identifies the instrument used to measure length.
+Q301. The letter was delivered ___ the postman.
+A) With
+B) From
+C) By
+D) At
+Answer: C) By
+Explanation: "By" identifies the agent who delivered the letter.
+
+Q302. The gardener watered the plants ___ a hose.
+A) With
+B) By
+C) From
+D) At
+Answer: A) With
+Explanation: "With" identifies the instrument used for watering.
+
+Q303. The historical monument was restored ___ skilled workers.
+A) At
+B) With
+C) From
+D) By
+Answer: D) By
+Explanation: "By" identifies the people responsible for the restoration.
+
+Q304. The technician examined the circuit ___ a magnifying glass.
+A) From
+B) With
+C) By
+D) At
+Answer: B) With
+Explanation: "With" introduces the instrument used for examination.
+
+Q305. Which preposition generally introduces the agent in a passive sentence?
+A) By
+B) With
+C) At
+D) On
+Answer: A) By
+Explanation: "By" identifies the person or thing performing the action.
+
+Q306. Which preposition commonly introduces an instrument used to perform an action?
+A) From
+B) At
+C) With
+D) Into
+Answer: C) With
+Explanation: "With" identifies the tool or instrument used.
+
+Q307. Which sentence correctly identifies the agent?
+A) The poem was written at the poet.
+B) The poem was written from the poet.
+C) The poem was written on the poet.
+D) The poem was written by the poet.
+Answer: D) The poem was written by the poet.
+Explanation: "By" introduces the agent in the passive construction.
+
+Q308. Which sentence correctly identifies an instrument?
+A) She drew the diagram by a pencil.
+B) She drew the diagram with a pencil.
+C) She drew the diagram at a pencil.
+D) She drew the diagram from a pencil.
+Answer: B) She drew the diagram with a pencil.
+Explanation: "With" identifies the instrument used for drawing.
+
+Q309. Identify the preposition of agent: "The painting was created by a young artist."
+A) By
+B) Created
+C) Artist
+D) Painting
+Answer: A) By
+Explanation: "By" introduces the agent responsible for creating the painting.
+
+Q310. Which statement correctly distinguishes "by" and "with"?
+A) Both indicate only time.
+B) Both indicate only location.
+C) "By" commonly introduces an agent, while "with" introduces an instrument.
+D) "With" always introduces the agent in a passive sentence.
+Answer: C) "By" commonly introduces an agent, while "with" introduces an instrument.
+Explanation: These prepositions distinguish the performer of an action from the tool used.
+
+Q311. He has been living in Patna ___ 2015.
+A) For
+B) During
+C) At
+D) Since
+Answer: D) Since
+Explanation: "Since" indicates a specific starting point in time.
+
+Q312. She has been studying ___ three hours.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" indicates the duration of an action.
+
+Q313. We have known each other ___ childhood.
+A) Since
+B) For
+C) At
+D) On
+Answer: A) Since
+Explanation: "Since" identifies childhood as the starting point.
+
+Q314. They have been waiting ___ thirty minutes.
+A) Since
+B) At
+C) For
+D) On
+Answer: C) For
+Explanation: "For" is used with a period of time.
+
+Q315. My father has worked here ___ January.
+A) For
+B) At
+C) During
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the month when the action began.
+
+Q316. The children have been playing ___ two hours.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" indicates how long the children have been playing.
+
+Q317. She has been absent from school ___ Monday.
+A) Since
+B) For
+C) At
+D) During
+Answer: A) Since
+Explanation: "Since" identifies Monday as the starting point.
+
+Q318. He has been learning English ___ six months.
+A) Since
+B) At
+C) For
+D) On
+Answer: C) For
+Explanation: "For" introduces a duration of six months.
+
+Q319. It has been raining ___ morning.
+A) For
+B) At
+C) On
+D) Since
+Answer: D) Since
+Explanation: "Since" indicates when the continuing action began.
+
+Q320. The shop has been closed ___ a week.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" expresses the duration of the closure.
+
+Q321. I have not seen him ___ last Sunday.
+A) Since
+B) For
+C) During
+D) At
+Answer: A) Since
+Explanation: "Since" introduces a specific past day.
+
+Q322. She has been teaching at this school ___ ten years.
+A) Since
+B) On
+C) For
+D) At
+Answer: C) For
+Explanation: "For" indicates a period of ten years.
+
+Q323. The baby has been sleeping ___ 2 p.m.
+A) For
+B) During
+C) On
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the exact time when the action began.
+
+Q324. We have been travelling ___ five days.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" expresses the length of the journey.
+
+Q325. He has been ill ___ last week.
+A) Since
+B) For
+C) At
+D) On
+Answer: A) Since
+Explanation: "Since" indicates the starting point of his illness.
+
+Q326. The workers have been repairing the road ___ several weeks.
+A) Since
+B) At
+C) For
+D) On
+Answer: C) For
+Explanation: "For" indicates an extended duration.
+
+Q327. She has lived in this house ___ 2020.
+A) For
+B) During
+C) At
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the year when the situation began.
+
+Q328. I have been reading this novel ___ forty minutes.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" introduces the duration of reading.
+
+Q329. The museum has been open ___ 9 a.m.
+A) Since
+B) For
+C) At
+D) On
+Answer: A) Since
+Explanation: "Since" identifies the starting time.
+
+Q330. They have been married ___ fifteen years.
+A) Since
+B) During
+C) For
+D) At
+Answer: C) For
+Explanation: "For" indicates the duration of their marriage.
+
+Q331. The students have been preparing for the examination ___ December.
+A) For
+B) At
+C) On
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the month when preparation began.
+
+Q332. The train has been delayed ___ two hours.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" indicates the duration of the delay.
+
+Q333. My uncle has been abroad ___ last year.
+A) Since
+B) For
+C) At
+D) During
+Answer: A) Since
+Explanation: "Since" introduces a particular past starting point.
+
+Q334. We have been discussing this problem ___ an hour.
+A) Since
+B) On
+C) For
+D) At
+Answer: C) For
+Explanation: "For" indicates the duration of the discussion.
+
+Q335. The library has been functioning ___ its establishment in 1995.
+A) For
+B) At
+C) On
+D) Since
+Answer: D) Since
+Explanation: "Since" identifies the establishment as the starting point.
+
+Q336. She has been practising music ___ several months.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" introduces a period of time.
+
+Q337. He has not eaten anything ___ breakfast.
+A) Since
+B) For
+C) At
+D) On
+Answer: A) Since
+Explanation: "Since" identifies breakfast as the starting point of the period.
+
+Q338. The machine has been running continuously ___ eight hours.
+A) Since
+B) At
+C) For
+D) On
+Answer: C) For
+Explanation: "For" expresses the duration of continuous operation.
+
+Q339. I have been interested in science ___ my school days.
+A) For
+B) At
+C) On
+D) Since
+Answer: D) Since
+Explanation: "Since" introduces the period when the interest began.
+
+Q340. The family has been staying at the hotel ___ four nights.
+A) Since
+B) For
+C) At
+D) On
+Answer: B) For
+Explanation: "For" indicates the duration of their stay.
+
+Q341. Which preposition introduces a specific starting point in time?
+A) Since
+B) For
+C) During
+D) Within
+Answer: A) Since
+Explanation: "Since" identifies the point from which a situation continues.
+
+Q342. Which preposition indicates the duration of an action?
+A) At
+B) Since
+C) For
+D) On
+Answer: C) For
+Explanation: "For" expresses the length of time an action or situation continues.
+
+Q343. Which expression is grammatically correct?
+A) Since five hours
+B) Since two months
+C) Since ten years
+D) Since 2018
+Answer: D) Since 2018
+Explanation: "Since" is used with a starting point rather than a duration.
+
+Q344. Which expression correctly indicates a duration?
+A) For Monday
+B) For three weeks
+C) For 2020
+D) For yesterday
+Answer: B) For three weeks
+Explanation: "Three weeks" expresses a period of time.
+
+Q345. Which sentence correctly uses "since"?
+A) She has lived here since 2012.
+B) She has lived here since five years.
+C) She has lived here since six months.
+D) She has lived here since three weeks.
+Answer: A) She has lived here since 2012.
+Explanation: "Since" correctly introduces the starting year.
+
+Q346. Which sentence correctly uses "for"?
+A) He has worked here for Monday.
+B) He has worked here for 2015.
+C) He has worked here for seven years.
+D) He has worked here for yesterday.
+Answer: C) He has worked here for seven years.
+Explanation: "For" is used before a duration.
+
+Q347. Identify the incorrect expression.
+A) Since yesterday
+B) For two hours
+C) Since last month
+D) Since six days
+Answer: D) Since six days
+Explanation: The correct expression is "for six days".
+
+Q348. Identify the correct pair.
+A) Since two years; for Monday
+B) Since Monday; for two years
+C) Since five hours; for yesterday
+D) Since three weeks; for 2010
+Answer: B) Since Monday; for two years
+Explanation: "Since" introduces a starting point, while "for" introduces a duration.
+
+Q349. Which sentence contains an incorrect preposition?
+A) I have been waiting since two hours.
+B) She has lived here since 2010.
+C) They have worked here for five years.
+D) He has been absent since Monday.
+Answer: A) I have been waiting since two hours.
+Explanation: "For two hours" is correct because two hours is a duration.
+
+Q350. What is the main difference between "since" and "for" in expressions of time?
+A) Both indicate only future time.
+B) Both are used only before dates.
+C) "Since" indicates a starting point, while "for" indicates a duration.
+D) "Since" indicates duration, while "for" indicates a starting point.
+Answer: C) "Since" indicates a starting point, while "for" indicates a duration.
+Explanation: The choice depends on whether a starting point or length of time is expressed.
+
+Q351. The teacher divided the prize money equally ___ the two winners.
+A) Among
+B) Through
+C) Across
+D) Between
+Answer: D) Between
+Explanation: "Between" is used when distributing something to two identified individuals.
+
+Q352. The sweets were distributed ___ the children gathered in the hall.
+A) Between
+B) Among
+C) Into
+D) Across
+Answer: B) Among
+Explanation: "Among" indicates distribution within a group.
+
+Q353. The library is situated ___ the school and the hospital.
+A) Between
+B) Among
+C) Through
+D) Into
+Answer: A) Between
+Explanation: "Between" indicates a position separating two places.
+
+Q354. The little cottage stood ___ numerous tall trees.
+A) Across
+B) Into
+C) Among
+D) Through
+Answer: C) Among
+Explanation: "Among" indicates a position within a surrounding group.
+
+Q355. The two brothers shared the property ___ themselves.
+A) Among
+B) Through
+C) Across
+D) Between
+Answer: D) Between
+Explanation: "Between" expresses sharing involving two individuals.
+
+Q356. The principal distributed certificates ___ all the participating students.
+A) Between
+B) Among
+C) Into
+D) Through
+Answer: B) Among
+Explanation: "Among" indicates distribution within a group of participants.
+
+Q357. There is a strong friendship ___ Ravi and Mohan.
+A) Between
+B) Among
+C) Into
+D) Through
+Answer: A) Between
+Explanation: "Between" describes a relationship involving two individuals.
+
+Q358. The missing notebook was found ___ a pile of old books.
+A) Across
+B) Into
+C) Among
+D) Through
+Answer: C) Among
+Explanation: "Among" indicates that the notebook was within a collection of books.
+
+Q359. The match was played ___ India and Australia.
+A) Among
+B) Through
+C) Into
+D) Between
+Answer: D) Between
+Explanation: "Between" expresses a relationship involving two teams.
+
+Q360. The announcement caused excitement ___ the students.
+A) Between
+B) Among
+C) Into
+D) Across
+Answer: B) Among
+Explanation: "Among" indicates that the excitement existed within a group.
+
+Q361. The railway station lies ___ two major towns.
+A) Between
+B) Among
+C) Into
+D) Through
+Answer: A) Between
+Explanation: "Between" indicates a position separating two identified towns.
+
+Q362. The teacher encouraged cooperation ___ the members of the class.
+A) Into
+B) Through
+C) Among
+D) At
+Answer: C) Among
+Explanation: "Among" describes cooperation within a group.
+
+Q363. There is a significant difference ___ these two answers.
+A) Among
+B) Into
+C) Across
+D) Between
+Answer: D) Between
+Explanation: "Between" is used when comparing two identified things.
+
+Q364. The new student felt comfortable ___ his classmates.
+A) Into
+B) Among
+C) Across
+D) Through
+Answer: B) Among
+Explanation: "Among" indicates being within a group of people.
+
+Q365. The agreement was signed ___ the two organisations.
+A) Between
+B) Among
+C) Into
+D) Through
+Answer: A) Between
+Explanation: "Between" describes an agreement involving two parties.
+
+Q366. The teacher found several talented singers ___ the students.
+A) Into
+B) Across
+C) Among
+D) Through
+Answer: C) Among
+Explanation: "Among" identifies individuals within a larger group.
+
+Q367. The boundary ___ the two villages is clearly marked.
+A) Among
+B) Into
+C) Through
+D) Between
+Answer: D) Between
+Explanation: "Between" identifies the dividing line separating two places.
+
+Q368. The news spread rapidly ___ the villagers.
+A) Into
+B) Among
+C) At
+D) Onto
+Answer: B) Among
+Explanation: "Among" indicates circulation within a group of people.
+
+Q369. The meeting was held ___ the principal and the class representative.
+A) Between
+B) Among
+C) Across
+D) Into
+Answer: A) Between
+Explanation: "Between" identifies the two parties involved in the meeting.
+
+Q370. The child was hiding ___ the bushes.
+A) Onto
+B) At
+C) Among
+D) Towards
+Answer: C) Among
+Explanation: "Among" indicates a position within a surrounding group of bushes.
+
+Q371. Which preposition is generally used when referring to two distinct individuals?
+A) Through
+B) Among
+C) Across
+D) Between
+Answer: D) Between
+Explanation: "Between" commonly describes relationships involving two distinct individuals.
+
+Q372. Which preposition commonly indicates inclusion within a group?
+A) Into
+B) Among
+C) Onto
+D) Towards
+Answer: B) Among
+Explanation: "Among" expresses inclusion or position within a group.
+
+Q373. Which sentence correctly uses "between"?
+A) The shop is between the bank and the school.
+B) The shop is between of the bank.
+C) The shop is between at the school.
+D) The shop is between to the bank.
+Answer: A) The shop is between the bank and the school.
+Explanation: "Between" directly introduces the two identified locations.
+
+Q374. Which sentence correctly uses "among"?
+A) The sweets were distributed among to the children.
+B) The sweets were distributed among of the children.
+C) The sweets were distributed among the children.
+D) The sweets were distributed among at the children.
+Answer: C) The sweets were distributed among the children.
+Explanation: "Among" indicates distribution within a group.
+
+Q375. Identify the incorrect sentence.
+A) The book is between two boxes.
+B) She was sitting among her friends.
+C) The money was shared between the two brothers.
+D) The match was played among Ravi and Mohan.
+Answer: D) The match was played among Ravi and Mohan.
+Explanation: "Between" is appropriate when referring to two identified participants.
+
+Q376. The negotiations took place ___ India, Nepal and Bhutan as three distinct parties.
+A) Into
+B) Between
+C) Onto
+D) Through
+Answer: B) Between
+Explanation: "Between" can also be used with more than two clearly identified parties.
+
+Q377. The scholarship amount was distributed ___ the members of the selected group.
+A) Among
+B) Into
+C) Through
+D) Onto
+Answer: A) Among
+Explanation: "Among" indicates distribution within a collective group.
+
+Q378. Which expression correctly describes a relationship involving two identified people?
+A) Among Ram and Shyam
+B) Into Ram and Shyam
+C) Between Ram and Shyam
+D) Through of Ram and Shyam
+Answer: C) Between Ram and Shyam
+Explanation: "Between" establishes a relationship involving two individuals.
+
+Q379. Which statement about "between" is correct?
+A) It is used only with uncountable nouns.
+B) It always indicates time.
+C) It can never refer to more than two parties.
+D) It can refer to two or more distinct, individually identified parties.
+Answer: D) It can refer to two or more distinct, individually identified parties.
+Explanation: "Between" is appropriate when relationships involve separate, identifiable entities.
+
+Q380. Which statement correctly distinguishes "between" and "among"?
+A) Both are used exclusively for time.
+B) "Between" commonly relates distinct entities, while "among" refers to members of a group collectively.
+C) "Among" is used only with two individuals.
+D) "Between" always refers to an unspecified crowd.
+Answer: B) "Between" commonly relates distinct entities, while "among" refers to members of a group collectively.
+Explanation: Their usage depends on whether the entities are considered individually or collectively.
+
+Q381. She is interested ___ classical music.
+A) In
+B) At
+C) On
+D) For
+Answer: A) In
+Explanation: The adjective "interested" is followed by the preposition "in".
+
+Q382. He is good ___ mathematics.
+A) In
+B) On
+C) At
+D) For
+Answer: C) At
+Explanation: "Good at" is the standard expression for skill or ability.
+
+Q383. The little girl is afraid ___ spiders.
+A) From
+B) Of
+C) At
+D) With
+Answer: B) Of
+Explanation: The adjective "afraid" is followed by "of".
+
+Q384. We are proud ___ our country's achievements.
+A) At
+B) In
+C) On
+D) Of
+Answer: D) Of
+Explanation: "Proud of" is a fixed adjective-preposition combination.
+
+Q385. She is fond ___ reading novels.
+A) Of
+B) At
+C) On
+D) With
+Answer: A) Of
+Explanation: "Fond of" expresses liking or affection.
+
+Q386. Success depends ___ hard work and determination.
+A) At
+B) In
+C) On
+D) From
+Answer: C) On
+Explanation: The verb "depend" is commonly followed by "on".
+
+Q387. He apologised ___ his mistake.
+A) At
+B) For
+C) In
+D) On
+Answer: B) For
+Explanation: "Apologise for" introduces the reason for an apology.
+
+Q388. The teacher was pleased ___ the student's performance.
+A) At
+B) On
+C) Into
+D) With
+Answer: D) With
+Explanation: "Pleased with" expresses satisfaction with someone or something.
+
+Q389. She is married ___ a doctor.
+A) To
+B) With
+C) At
+D) From
+Answer: A) To
+Explanation: The adjective "married" is followed by "to" when identifying a spouse.
+
+Q390. He suffers ___ asthma.
+A) At
+B) On
+C) From
+D) Into
+Answer: C) From
+Explanation: "Suffer from" is used when referring to an illness or medical condition.
+
+Q391. The students are listening ___ the teacher.
+A) At
+B) To
+C) On
+D) With
+Answer: B) To
+Explanation: The verb "listen" requires "to" before the person or thing being heard.
+
+Q392. She insisted ___ paying the bill herself.
+A) At
+B) In
+C) For
+D) On
+Answer: D) On
+Explanation: "Insist on" is followed by a noun or gerund.
+
+Q393. He is responsible ___ maintaining discipline.
+A) For
+B) At
+C) On
+D) With
+Answer: A) For
+Explanation: "Responsible for" identifies a duty or obligation.
+
+Q394. The committee consists ___ ten members.
+A) From
+B) With
+C) Of
+D) At
+Answer: C) Of
+Explanation: "Consist of" introduces the parts or members of a whole.
+
+Q395. I agree ___ you on this matter.
+A) At
+B) With
+C) From
+D) Into
+Answer: B) With
+Explanation: "Agree with" is used when expressing agreement with a person.
+
+Q396. She is capable ___ solving this difficult problem.
+A) At
+B) On
+C) For
+D) Of
+Answer: D) Of
+Explanation: "Capable of" expresses the ability to do something.
+
+Q397. The village is famous ___ its beautiful temples.
+A) For
+B) At
+C) On
+D) With
+Answer: A) For
+Explanation: "Famous for" introduces the reason someone or something is well known.
+
+Q398. The student applied ___ a scholarship.
+A) At
+B) With
+C) For
+D) On
+Answer: C) For
+Explanation: "Apply for" introduces the position, opportunity or benefit being requested.
+
+Q399. He congratulated me ___ my success.
+A) At
+B) On
+C) From
+D) Into
+Answer: B) On
+Explanation: "Congratulate someone on" introduces the achievement or occasion.
+
+Q400. This book belongs ___ my younger sister.
+A) At
+B) With
+C) On
+D) To
+Answer: D) To
+Explanation: "Belong to" indicates ownership or association.
+
 
 
