@@ -6,7 +6,7 @@ import 'student_home_page.dart';
 import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
-import 'practice/grammar_curriculum_screen.dart';
+import 'english_chapter_list_screen.dart';
 import 'social_studies_subject_screen.dart';
 
 class StudentHomeScreen extends StatelessWidget {
@@ -51,12 +51,7 @@ class StudentHomeScreen extends StatelessWidget {
         } else if (subject.id == 'english') {
           Navigator.push(
             context,
-            MaterialPageRoute(
-              builder: (_) => GrammarCurriculumScreen(
-                selectedClass: classNum,
-                curriculum: GrammarCurriculum.english,
-              ),
-            ),
+            MaterialPageRoute(builder: (_) => const EnglishChapterListScreen()),
           );
         } else if ({
           'history',

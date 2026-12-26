@@ -5,6 +5,7 @@ import '../design_system/vision_feedback.dart';
 import '../design_system/vision_colors.dart';
 import '../design_system/vision_components.dart';
 import '../design_system/vision_spacing.dart';
+import 'english_chapter_list_screen.dart';
 import 'math_chapter_list_screen.dart';
 import 'science_chapter_list_screen.dart';
 import 'hindi_chapter_list_screen.dart';
@@ -86,7 +87,9 @@ class AllSubjectsScreen extends StatelessWidget {
           for (final subject in subjects)
             _SubjectRow(
               title: '${subject.name} (${subject.hindiName})',
-              subtitle: 'Chapters & Practice Sets for Class $selectedClass',
+              subtitle: subject.id == 'english'
+                  ? 'Prose, Poetry & Supplementary'
+                  : 'Chapters & Practice Sets for Class $selectedClass',
               icon: subject.icon,
               color: subject.color,
               onTap: () {
@@ -118,12 +121,7 @@ class AllSubjectsScreen extends StatelessWidget {
                 } else if (subject.id == 'english') {
                   Navigator.push(
                     context,
-                    MaterialPageRoute(
-                      builder: (_) => GrammarCurriculumScreen(
-                        selectedClass: selectedClass,
-                        curriculum: GrammarCurriculum.english,
-                      ),
-                    ),
+                    MaterialPageRoute(builder: (_) => const EnglishChapterListScreen()),
                   );
                 } else if ({
                   'history',
