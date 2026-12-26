@@ -1,5 +1,6 @@
 import 'dart:math' as math;
 
+import 'package:flutter/scheduler.dart' show TickerCanceled;
 import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -45,7 +46,11 @@ class _SplashScreenState extends State<SplashScreen>
     final reduceMotion = MediaQuery.disableAnimationsOf(context) ||
         VisionThemeController.instance.reducedMotion.value;
     if (!reduceMotion) {
-      await _animation.forward();
+      try {
+        await _animation.forward().orCancel;
+      } on TickerCanceled {
+        return;
+      }
       if (!mounted) return;
     }
 

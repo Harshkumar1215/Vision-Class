@@ -6,7 +6,34 @@ import 'package:vision_class/screens/splash_screen.dart';
 import 'package:vision_class/services/local_learning_store.dart';
 
 void main() {
-  testWidgets('splash opens Home after 500 milliseconds', (tester) async {
+  testWidgets('light splash plays the branding animation and fades to Home', (
+    tester,
+  ) async {
+    SharedPreferences.setMockInitialValues({});
+    addTearDown(
+      () => VisionThemeController.instance.applyPreferences(
+        LocalLearningStore.defaultSettings,
+      ),
+    );
+    await tester.pumpWidget(
+      const MaterialApp(
+        themeMode: ThemeMode.dark,
+        home: SplashScreen(nextScreen: Scaffold(body: Text('Home Ready'))),
+      ),
+    );
+    await tester.pump();
+    await tester.pump(const Duration(milliseconds: 2799));
+
+    expect(find.text('VISION CLASS'), findsOneWidget);
+    expect(find.text('Learn • Grow • Succeed'), findsOneWidget);
+    expect(find.text('Home Ready'), findsNothing);
+
+    await tester.pump(const Duration(milliseconds: 1));
+    await tester.pumpAndSettle();
+    expect(find.text('Home Ready'), findsOneWidget);
+  });
+
+  testWidgets('saved Reduced Motion skips the splash animation', (tester) async {
     SharedPreferences.setMockInitialValues({
       'settings.vision_class_offline':
           '{"theme":"dark","reducedMotion":true,"vibration":false}',
@@ -16,17 +43,12 @@ void main() {
       () => controller.applyPreferences(LocalLearningStore.defaultSettings),
     );
     await tester.pumpWidget(
-      MaterialApp(
-        home: const SplashScreen(),
-        routes: {'/home': (_) => const Scaffold(body: Text('Home Ready'))},
+      const MaterialApp(
+        home: SplashScreen(nextScreen: Scaffold(body: Text('Home Ready'))),
       ),
     );
 
-    await tester.pump(const Duration(milliseconds: 499));
-    expect(find.text('Vision Class'), findsOneWidget);
-
-    await tester.pump(const Duration(milliseconds: 1));
-    await tester.pump(const Duration(milliseconds: 300));
+    await tester.pumpAndSettle();
     expect(find.text('Home Ready'), findsOneWidget);
     expect(controller.value, ThemeMode.dark);
     expect(controller.reducedMotion.value, isTrue);
