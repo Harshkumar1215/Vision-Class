@@ -12,7 +12,9 @@ void main() {
           '{"theme":"dark","reducedMotion":true,"vibration":false}',
     });
     final controller = VisionThemeController.instance;
-    addTearDown(() => controller.applyPreferences(LocalLearningStore.defaultSettings));
+    addTearDown(
+      () => controller.applyPreferences(LocalLearningStore.defaultSettings),
+    );
     await tester.pumpWidget(
       MaterialApp(
         home: const SplashScreen(),

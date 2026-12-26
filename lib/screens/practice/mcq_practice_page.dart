@@ -1476,9 +1476,13 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
       label: subtitle == null ? title : '$title. $subtitle',
       child: AnimatedScale(
         scale: _pressed && tappable && !reduceMotion ? 0.985 : 1,
-        duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 160),
+        duration: reduceMotion
+            ? Duration.zero
+            : const Duration(milliseconds: 160),
         child: AnimatedContainer(
-          duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 300),
+          duration: reduceMotion
+              ? Duration.zero
+              : const Duration(milliseconds: 300),
           height: 58,
           decoration: BoxDecoration(
             color: background,
@@ -1516,7 +1520,9 @@ class _FiftyFiftyHintButtonState extends State<_FiftyFiftyHintButton> {
                       width: 28,
                       child: Center(
                         child: AnimatedSwitcher(
-                          duration: reduceMotion ? Duration.zero : const Duration(milliseconds: 250),
+                          duration: reduceMotion
+                              ? Duration.zero
+                              : const Duration(milliseconds: 250),
                           transitionBuilder: (child, animation) =>
                               RotationTransition(
                                 turns: Tween<double>(

@@ -317,28 +317,39 @@ class _SettingsScreenState extends State<SettingsScreen> {
                       ListTile(
                         leading: const Icon(Icons.history_outlined),
                         title: const Text('Clear Practice History'),
-                        onTap: canEditData ? () => _clearLocalRecord(
-                          'practice_history',
-                          'practice history',
-                        ) : null,
+                        onTap: canEditData
+                            ? () => _clearLocalRecord(
+                                'practice_history',
+                                'practice history',
+                              )
+                            : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.bookmark_remove_outlined),
                         title: const Text('Clear Bookmarks'),
-                        onTap: canEditData ? () =>
-                            _clearLocalRecord('bookmarks', 'bookmarks') : null,
+                        onTap: canEditData
+                            ? () => _clearLocalRecord('bookmarks', 'bookmarks')
+                            : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.restart_alt_rounded),
                         title: const Text('Reset Practice Progress'),
-                        onTap: canEditData ? () =>
-                            _clearLocalRecord('progress', 'practice progress') : null,
+                        onTap: canEditData
+                            ? () => _clearLocalRecord(
+                                'progress',
+                                'practice progress',
+                              )
+                            : null,
                       ),
                       ListTile(
                         leading: const Icon(Icons.delete_sweep_outlined),
                         title: const Text('Clear Mistake Records'),
-                        onTap: canEditData ? () =>
-                            _clearLocalRecord('mistakes', 'mistake records') : null,
+                        onTap: canEditData
+                            ? () => _clearLocalRecord(
+                                'mistakes',
+                                'mistake records',
+                              )
+                            : null,
                       ),
                       const Divider(),
                       ListTile(

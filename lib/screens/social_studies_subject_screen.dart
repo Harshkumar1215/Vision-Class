@@ -78,7 +78,10 @@ class SocialStudiesSubjectScreen extends StatelessWidget {
   ];
 
   int _questionCount(int index) => switch (hindiTitle) {
-    'इतिहास' => HistoryQuestionService.getQuestionsForChapter(10, index + 1).length,
+    'इतिहास' => HistoryQuestionService.getQuestionsForChapter(
+      10,
+      index + 1,
+    ).length,
     'भूगोल' => _geographyQuestions[index].length,
     'आपदा प्रबंधन' => _disasterQuestions[index].length,
     'अर्थशास्त्र' => _economicsQuestions[index].length,
