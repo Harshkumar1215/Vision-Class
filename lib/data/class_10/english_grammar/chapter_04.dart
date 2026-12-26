@@ -2405,4 +2405,805 @@ C) Must always requires "to" before the main verb.
 D) Both can express obligation, but have to has different forms for tense and subject.
 Answer: D) Both can express obligation, but have to has different forms for tense and subject.
 Explanation: "Must" has a fixed form, whereas "have to" changes into forms such as "has to", "had to" and "will have to".
+Q301. You ___ not worry about the examination.
+A) Need
+B) Needs
+C) Needed to
+D) Are need
+Answer: A) Need
+Explanation: "Need not" expresses absence of necessity.
+
+Q302. He ___ to complete his homework before dinner.
+A) Need
+B) Needing
+C) Needs
+D) Is need
+Answer: C) Needs
+Explanation: When "need" functions as a main verb, it takes "s" with a third-person singular subject.
+
+Q303. Which sentence correctly uses "need" as a modal auxiliary?
+A) You need not to wait.
+B) You need not wait.
+C) You needs not wait.
+D) You do need not wait.
+Answer: B) You need not wait.
+Explanation: Modal "need" is followed by the base verb without "to".
+
+Q304. She does not ___ to bring her laptop.
+A) Needs
+B) Needed
+C) Needing
+D) Need
+Answer: D) Need
+Explanation: After "does not", the base form "need" is used.
+
+Q305. ___ I explain everything again?
+A) Need
+B) Needs
+C) Needed
+D) Needing
+Answer: A) Need
+Explanation: "Need I" asks whether an action is necessary.
+
+Q306. Which sentence expresses absence of necessity?
+A) You must leave now.
+B) You should leave now.
+C) You need not leave now.
+D) You will leave now.
+Answer: C) You need not leave now.
+Explanation: "Need not" indicates that an action is unnecessary.
+
+Q307. He ___ not speak against his employer.
+A) Dares to
+B) Dare
+C) Daring
+D) Is dare
+Answer: B) Dare
+Explanation: Modal "dare" can be used in negative sentences without "to".
+
+Q308. Which sentence correctly uses "dare" as a main verb?
+A) He dare to speaks the truth.
+B) He daring to speak the truth.
+C) He dares to speaks the truth.
+D) He dares to speak the truth.
+Answer: D) He dares to speak the truth.
+Explanation: Main verb "dare" takes "s" with a singular subject and can be followed by a to-infinitive.
+
+Q309. You need not ___ your umbrella today.
+A) Bring
+B) Brings
+C) Brought
+D) Bringing
+Answer: A) Bring
+Explanation: Modal "need not" is followed by the base form of the verb.
+
+Q310. Which is the contracted form of "need not"?
+A) Mustn't
+B) Shouldn't
+C) Needn't
+D) Couldn't
+Answer: C) Needn't
+Explanation: "Needn't" is the contraction of "need not".
+
+Q311. How ___ you speak to me like that?
+A) Dares
+B) Dare
+C) Daring
+D) Dare to
+Answer: B) Dare
+Explanation: "How dare you" expresses anger or indignation.
+
+Q312. We ___ to purchase some stationery.
+A) Needs
+B) Needing
+C) Are need
+D) Need
+Answer: D) Need
+Explanation: Main verb "need" takes the base form with the subject "we".
+
+Q313. Which sentence correctly expresses an unnecessary past action that was actually performed?
+A) You need not have bought the tickets.
+B) You need not buy the tickets tomorrow.
+C) You must buy the tickets.
+D) You should buy the tickets.
+Answer: A) You need not have bought the tickets.
+Explanation: "Need not have + past participle" indicates that a completed action was unnecessary.
+
+Q314. He need not have ___ so much money.
+A) Spend
+B) Spends
+C) Spent
+D) Spending
+Answer: C) Spent
+Explanation: "Need not have" is followed by the past participle.
+
+Q315. She does not dare ___ the dark room alone.
+A) Entered
+B) To enter
+C) Enters
+D) Entering
+Answer: B) To enter
+Explanation: Main verb "dare" can be followed by a to-infinitive.
+
+Q316. Which sentence is grammatically incorrect?
+A) You need not wait.
+B) He needs to study.
+C) She does not dare to speak.
+D) You need not to come.
+Answer: D) You need not to come.
+Explanation: Modal "need not" takes the base verb without "to".
+
+Q317. You ___ not bring lunch because food will be provided.
+A) Need
+B) Needs
+C) Needing
+D) Needed to
+Answer: A) Need
+Explanation: "Need not" indicates that bringing lunch is unnecessary.
+
+Q318. Which sentence correctly asks about necessity?
+A) Needs I attend the meeting?
+B) Need I to attend the meeting?
+C) Need I attend the meeting?
+D) Do I need attend to the meeting?
+Answer: C) Need I attend the meeting?
+Explanation: Modal "need" can precede the subject in questions.
+
+Q319. He did not ___ to question the decision.
+A) Dared
+B) Dare
+C) Dares
+D) Daring
+Answer: B) Dare
+Explanation: The auxiliary "did" is followed by the base form "dare".
+
+Q320. Which sentence expresses a lack of courage?
+A) He needs to study.
+B) He must attend the class.
+C) He should speak politely.
+D) He dare not speak before the crowd.
+Answer: D) He dare not speak before the crowd.
+Explanation: "Dare not" indicates that someone lacks the courage to perform an action.
+
+Q321. You needn't ___ for me after school.
+A) Wait
+B) Waited
+C) Waits
+D) Waiting
+Answer: A) Wait
+Explanation: "Needn't" is followed by the base form of the verb.
+
+Q322. Choose the correct question using "need" as a main verb.
+A) Does she needs to study?
+B) Do she need to study?
+C) Does she need to study?
+D) Does she needed to study?
+Answer: C) Does she need to study?
+Explanation: With "does", the main verb remains in its base form.
+
+Q323. Which word expresses courage or willingness to face something difficult?
+A) Need
+B) Dare
+C) May
+D) Shall
+Answer: B) Dare
+Explanation: "Dare" refers to having the courage to do something.
+
+Q324. They need not have ___ so early.
+A) Arrive
+B) Arrives
+C) Arriving
+D) Arrived
+Answer: D) Arrived
+Explanation: The past participle follows "need not have".
+
+Q325. Choose the correct short answer: "Need I come tomorrow?"
+A) No, you need not.
+B) No, you needs not.
+C) No, you need not to.
+D) No, you are not need.
+Answer: A) No, you need not.
+Explanation: "Need not" indicates that coming tomorrow is unnecessary.
+
+Q326. Which sentence uses "dare" as a modal auxiliary?
+A) He dares to challenge the decision.
+B) She dared to speak.
+C) He dare not challenge the decision.
+D) They dared him to speak.
+Answer: C) He dare not challenge the decision.
+Explanation: Modal "dare" is followed by the bare infinitive.
+
+Q327. My sister ___ to practise English every day.
+A) Need
+B) Needs
+C) Needing
+D) Is need
+Answer: B) Needs
+Explanation: Main verb "need" becomes "needs" with a third-person singular subject.
+
+Q328. Which sentence is grammatically correct?
+A) She need not attends the class.
+B) She needs not to attends the class.
+C) She need not attending the class.
+D) She need not attend the class.
+Answer: D) She need not attend the class.
+Explanation: Modal "need" does not change according to the subject.
+
+Q329. How dare he ___ such a rude remark?
+A) Make
+B) Makes
+C) Made
+D) Making
+Answer: A) Make
+Explanation: The expression "How dare he" is followed by the base verb.
+
+Q330. Which sentence indicates that an action was unnecessary but was performed?
+A) I need not call him tomorrow.
+B) I need to call him.
+C) I need not have called him.
+D) I must call him.
+Answer: C) I need not have called him.
+Explanation: "Need not have called" indicates that the call was made unnecessarily.
+
+Q331. You ___ not pay the registration fee again.
+A) Needs
+B) Need
+C) Needing
+D) Are need
+Answer: B) Need
+Explanation: "Need not" expresses absence of necessity.
+
+Q332. Which sentence correctly uses the past form of main verb "dare"?
+A) He dare to spoke yesterday.
+B) He dares to speak yesterday.
+C) He daring to speak yesterday.
+D) He dared to speak yesterday.
+Answer: D) He dared to speak yesterday.
+Explanation: "Dared" is the Simple Past form of the main verb "dare".
+
+Q333. She ___ not worry about the result.
+A) Need
+B) Needs to
+C) Needing
+D) Is need
+Answer: A) Need
+Explanation: Modal "need" has the same form for all subjects.
+
+Q334. Choose the correct sentence.
+A) He does not needs to go.
+B) He does not needed to go.
+C) He does not need to go.
+D) He does not needing to go.
+Answer: C) He does not need to go.
+Explanation: The base form "need" follows "does not".
+
+Q335. Which expression means that an action is unnecessary?
+A) Must do
+B) Need not do
+C) Has to do
+D) Ought to do
+Answer: B) Need not do
+Explanation: "Need not" means that there is no obligation to perform the action.
+
+Q336. He dare not ___ his mistake.
+A) Admits
+B) Admitted
+C) Admitting
+D) Admit
+Answer: D) Admit
+Explanation: Modal "dare not" is followed by the bare infinitive.
+
+Q337. Which sentence correctly uses "need" as an ordinary verb?
+A) They need to complete the project.
+B) They needs to complete the project.
+C) They need to completed the project.
+D) They needing to complete the project.
+Answer: A) They need to complete the project.
+Explanation: Main verb "need" can be followed by a to-infinitive.
+
+Q338. What does "needn't" mean in "You needn't apologise"?
+A) You are forbidden to apologise.
+B) You must apologise.
+C) It is unnecessary for you to apologise.
+D) You apologised yesterday.
+Answer: C) It is unnecessary for you to apologise.
+Explanation: "Needn't" expresses absence of necessity rather than prohibition.
+
+Q339. Which statement about modal "need" and "dare" is correct?
+A) Both always require "to".
+B) Both can be followed by the bare infinitive.
+C) Both always take "s" with singular subjects.
+D) Both express only future actions.
+Answer: B) Both can be followed by the bare infinitive.
+Explanation: When used as modal auxiliaries, "need" and "dare" take the base verb.
+
+Q340. Why are "need" and "dare" sometimes called semi-modals?
+A) They are used only as nouns.
+B) They have no grammatical functions.
+C) They express only past habits.
+D) They can function as both modal auxiliaries and ordinary verbs.
+Answer: D) They can function as both modal auxiliaries and ordinary verbs.
+Explanation: "Need" and "dare" have both modal and main-verb uses.
+
+Q341. You ___ respect your elders.
+A) Ought to
+B) Ought
+C) Oughts
+D) Are ought
+Answer: A) Ought to
+Explanation: "Ought to" expresses moral duty or advice.
+
+Q342. He ___ play cricket every evening when he was a child.
+A) Uses to
+B) Use to
+C) Used to
+D) Using to
+Answer: C) Used to
+Explanation: "Used to" describes a regular habit in the past.
+
+Q343. Which expression indicates moral obligation?
+A) Used to
+B) Ought to
+C) Might have
+D) Could have
+Answer: B) Ought to
+Explanation: "Ought to" expresses moral responsibility or duty.
+
+Q344. She ___ live in Patna, but now she lives in Delhi.
+A) Uses to
+B) Use to
+C) Using to
+D) Used to
+Answer: D) Used to
+Explanation: "Used to" describes a past state that no longer exists.
+
+Q345. We ought to ___ the poor and needy.
+A) Help
+B) Helps
+C) Helped
+D) Helping
+Answer: A) Help
+Explanation: "Ought to" is followed by the base form of the verb.
+
+Q346. Which sentence expresses a discontinued past habit?
+A) He will play football.
+B) He plays football daily.
+C) He used to play football.
+D) He ought to play football.
+Answer: C) He used to play football.
+Explanation: "Used to" describes a former habit.
+
+Q347. You ___ not waste food.
+A) Oughts to
+B) Ought to
+C) Are ought to
+D) Oughted to
+Answer: B) Ought to
+Explanation: "Ought to" expresses moral responsibility; the more usual negative form is "ought not to waste".
+
+Q348. Which sentence correctly uses "ought to"?
+A) She ought to studies regularly.
+B) She ought study regularly.
+C) She oughts to study regularly.
+D) She ought to study regularly.
+Answer: D) She ought to study regularly.
+Explanation: The correct structure is ought to + base verb.
+
+Q349. My grandfather ___ tell us stories every night.
+A) Used to
+B) Uses to
+C) Use to
+D) Using to
+Answer: A) Used to
+Explanation: "Used to" expresses repeated actions in the past.
+
+Q350. Which is the standard negative form of "ought to"?
+A) Ought to not to
+B) Does not ought
+C) Ought not to
+D) Oughts not to
+Answer: C) Ought not to
+Explanation: "Not" is normally placed between "ought" and "to".
+
+Q351. Students ought to ___ their teachers.
+A) Respects
+B) Respect
+C) Respected
+D) Respecting
+Answer: B) Respect
+Explanation: "Ought to" takes the base form of the main verb.
+
+Q352. Choose the correct negative sentence.
+A) He did not used to smoke.
+B) He does not used to smoke.
+C) He did not use to smoked.
+D) He did not use to smoke.
+Answer: D) He did not use to smoke.
+Explanation: After "did not", the standard form is "use to".
+
+Q353. Which modal expression is closest in meaning to "should"?
+A) Ought to
+B) Used to
+C) Can
+D) Might
+Answer: A) Ought to
+Explanation: Both "should" and "ought to" commonly express advice or duty.
+
+Q354. There ___ be a large tree near our house.
+A) Uses to
+B) Using to
+C) Used to
+D) Use to
+Answer: C) Used to
+Explanation: "Used to" can describe a past state that no longer exists.
+
+Q355. You ought to have ___ me earlier.
+A) Inform
+B) Informed
+C) Informs
+D) Informing
+Answer: B) Informed
+Explanation: Ought to have + past participle expresses an unfulfilled past duty.
+
+Q356. Choose the correct interrogative sentence.
+A) Did you used to play cricket?
+B) Do you used to play cricket?
+C) Did you use to played cricket?
+D) Did you use to play cricket?
+Answer: D) Did you use to play cricket?
+Explanation: The auxiliary "did" requires the base form "use".
+
+Q357. We ought to ___ our promises.
+A) Keep
+B) Keeps
+C) Kept
+D) Keeping
+Answer: A) Keep
+Explanation: "Ought to" expresses moral duty and takes the base verb.
+
+Q358. Which sentence expresses a former state?
+A) I will own a bicycle.
+B) I ought to own a bicycle.
+C) I used to own a bicycle.
+D) I might own a bicycle.
+Answer: C) I used to own a bicycle.
+Explanation: "Used to" indicates a state that existed in the past.
+
+Q359. You ought not to ___ others.
+A) Insults
+B) Insult
+C) Insulted
+D) Insulting
+Answer: B) Insult
+Explanation: "Ought not to" expresses negative advice.
+
+Q360. Which sentence is grammatically incorrect?
+A) She used to sing.
+B) He ought to study.
+C) They used to live here.
+D) You ought to helps others.
+Answer: D) You ought to helps others.
+Explanation: The base form "help" must follow "ought to".
+
+Q361. When I was young, I ___ collect stamps.
+A) Used to
+B) Uses to
+C) Use to
+D) Am used to
+Answer: A) Used to
+Explanation: "Used to" expresses a former habit.
+
+Q362. Which sentence expresses criticism of a past omission?
+A) You ought to apologise tomorrow.
+B) You used to apologise.
+C) You ought to have apologised earlier.
+D) You can apologise now.
+Answer: C) You ought to have apologised earlier.
+Explanation: "Ought to have" indicates that a desirable past action was not performed.
+
+Q363. She is used to ___ early in the morning.
+A) Wake
+B) Waking
+C) Woke
+D) Wakes
+Answer: B) Waking
+Explanation: "Be used to" means being accustomed to something and takes a noun or gerund.
+
+Q364. Which sentence means that someone is accustomed to hard work?
+A) He used to work hard.
+B) He ought to work hard.
+C) He will work hard.
+D) He is used to working hard.
+Answer: D) He is used to working hard.
+Explanation: "Be used to + verb-ing" expresses familiarity or accustomed behaviour.
+
+Q365. We ought to ___ natural resources.
+A) Protect
+B) Protects
+C) Protected
+D) Protecting
+Answer: A) Protect
+Explanation: "Ought to" expresses social responsibility.
+
+Q366. Choose the correct sentence.
+A) She used to danced every day.
+B) She used to dancing every day.
+C) She used to dance every day.
+D) She uses to dance every day.
+Answer: C) She used to dance every day.
+Explanation: "Used to" is followed by the base form of the verb.
+
+Q367. He ought to have ___ the truth.
+A) Tell
+B) Told
+C) Tells
+D) Telling
+Answer: B) Told
+Explanation: The past participle "told" follows "ought to have".
+
+Q368. Which sentence correctly expresses negative moral advice?
+A) You ought not tell to lies.
+B) You ought not to told lies.
+C) You ought not to telling lies.
+D) You ought not to tell lies.
+Answer: D) You ought not to tell lies.
+Explanation: The correct negative structure is ought not to + base verb.
+
+Q369. I ___ walk to school before I bought a bicycle.
+A) Used to
+B) Uses to
+C) Using to
+D) Am used to
+Answer: A) Used to
+Explanation: "Used to" expresses a past habit that has changed.
+
+Q370. What is the correct structure of "ought to"?
+A) Ought to + past tense
+B) Ought to + verb-ing
+C) Ought to + base verb
+D) Ought to + past participle only
+Answer: C) Ought to + base verb
+Explanation: "Ought to" is followed by the bare form of the main verb.
+
+Q371. Which sentence correctly expresses a past habit in the negative?
+A) She did not used to drink tea.
+B) She did not use to drink tea.
+C) She does not used to drink tea.
+D) She did not use to drank tea.
+Answer: B) She did not use to drink tea.
+Explanation: The standard negative form is did not use to + base verb.
+
+Q372. They are used to ___ in cold weather.
+A) Work
+B) Worked
+C) Works
+D) Working
+Answer: D) Working
+Explanation: "Be used to" is followed by a noun or gerund.
+
+Q373. Which expression describes a habit that existed in the past but generally does not continue now?
+A) Used to
+B) Ought to
+C) Must
+D) Shall
+Answer: A) Used to
+Explanation: "Used to" describes former habits or states.
+
+Q374. The parcel was dispatched yesterday. It ___ arrive soon.
+A) Oughts to
+B) Ought
+C) Ought to
+D) Is ought
+Answer: C) Ought to
+Explanation: "Ought to" can express an expectation.
+
+Q375. Which sentence correctly uses "get used to"?
+A) She is getting used to live alone.
+B) She is getting used to living alone.
+C) She is getting used to lived alone.
+D) She is getting used to lives alone.
+Answer: B) She is getting used to living alone.
+Explanation: "Get used to" means becoming accustomed to something and takes a gerund or noun.
+
+Q376. You ought not to have ___ your friend.
+A) Blame
+B) Blames
+C) Blaming
+D) Blamed
+Answer: D) Blamed
+Explanation: "Ought not to have" is followed by the past participle.
+
+Q377. Which sentence expresses an expectation rather than moral duty?
+A) The bus ought to arrive in ten minutes.
+B) We ought to help the needy.
+C) You ought to respect your parents.
+D) People ought to keep their promises.
+Answer: A) The bus ought to arrive in ten minutes.
+Explanation: "Ought to" can express a reasonably expected event.
+
+Q378. Which sentence correctly distinguishes a former habit from a present habit?
+A) I use to play cricket, but now I played football.
+B) I used to played cricket, but now I play football.
+C) I used to play cricket, but now I play football.
+D) I used to playing cricket, but now I play football.
+Answer: C) I used to play cricket, but now I play football.
+Explanation: "Used to" expresses a former habit, while Simple Present expresses a current habit.
+
+Q379. What is the difference between "used to work" and "be used to working"?
+A) Both express only future actions.
+B) Used to work expresses a past habit, while be used to working expresses familiarity.
+C) Both express moral obligation.
+D) Used to work expresses permission, while be used to working expresses prohibition.
+Answer: B) Used to work expresses a past habit, while be used to working expresses familiarity.
+Explanation: "Used to" and "be used to" have different meanings and grammatical structures.
+
+Q380. Which statement about "ought to" and "used to" is correct?
+A) Both express only permission.
+B) Both express only present ability.
+C) Both are followed by a past tense verb.
+D) Ought to expresses advice or duty, while used to expresses past habits or states.
+Answer: D) Ought to expresses advice or duty, while used to expresses past habits or states.
+Explanation: These expressions perform different grammatical functions.
+
+Q381. Which sentence expresses present ability?
+A) She can solve difficult puzzles.
+B) She must solve difficult puzzles.
+C) She may solve difficult puzzles tomorrow.
+D) She should solve difficult puzzles.
+Answer: A) She can solve difficult puzzles.
+Explanation: "Can" expresses present ability.
+
+Q382. Which sentence expresses formal permission?
+A) You must enter the room.
+B) You should enter the room.
+C) You may enter the room.
+D) You used to enter the room.
+Answer: C) You may enter the room.
+Explanation: "May" is commonly used to grant formal permission.
+
+Q383. Which sentence expresses an uncertain possibility?
+A) You must finish the work.
+B) It might rain tonight.
+C) She can swim very well.
+D) He ought to study harder.
+Answer: B) It might rain tonight.
+Explanation: "Might" indicates that an event is possible but uncertain.
+
+Q384. When he was ten years old, he ___ swim across the pool.
+A) Can
+B) Shall
+C) Will
+D) Could
+Answer: D) Could
+Explanation: "Could" expresses general ability in the past.
+
+Q385. Which question politely asks for permission?
+A) May I sit beside you?
+B) Must I sit beside you?
+C) Should I sit beside you?
+D) Will I sit beside you?
+Answer: A) May I sit beside you?
+Explanation: "May I" is a formal expression for requesting permission.
+
+Q386. The sky is cloudy. It ___ rain later, but we are not sure.
+A) Must to
+B) Shall to
+C) Might
+D) Ought
+Answer: C) Might
+Explanation: "Might" expresses an uncertain future possibility.
+
+Q387. What does "can" express in "Ravi can speak French"?
+A) Obligation
+B) Ability
+C) Prohibition
+D) Advice
+Answer: B) Ability
+Explanation: "Can" indicates Ravi's ability to speak French.
+
+Q388. What does "may" express in "You may borrow my dictionary"?
+A) Past habit
+B) Necessity
+C) Advice
+D) Permission
+Answer: D) Permission
+Explanation: "May" grants permission to borrow the dictionary.
+
+Q389. Which sentence expresses general possibility?
+A) Winters can be extremely cold in this region.
+B) You must wear a sweater.
+C) You should drink warm water.
+D) She used to live here.
+Answer: A) Winters can be extremely cold in this region.
+Explanation: "Can" indicates that something is generally possible.
+
+Q390. Which sentence expresses inability?
+A) She may come tomorrow.
+B) He should study regularly.
+C) He cannot lift the heavy suitcase.
+D) They must complete their work.
+Answer: C) He cannot lift the heavy suitcase.
+Explanation: "Cannot" indicates a lack of ability.
+
+Q391. Which modal expresses past ability in "She could read when she was four"?
+A) Read
+B) Could
+C) Was
+D) When
+Answer: B) Could
+Explanation: "Could" describes a general ability possessed in the past.
+
+Q392. Which sentence expresses permission rather than ability?
+A) She can sing beautifully.
+B) He can solve mathematical problems.
+C) Birds can fly.
+D) You can use my mobile phone.
+Answer: D) You can use my mobile phone.
+Explanation: "Can" grants permission in this context.
+
+Q393. Which sentence expresses a possible past event?
+A) He might have missed the bus.
+B) He must catch the bus.
+C) He can drive the bus.
+D) He will catch the bus tomorrow.
+Answer: A) He might have missed the bus.
+Explanation: Might have + past participle expresses past possibility.
+
+Q394. Choose the correct expression of future ability.
+A) She will can swim.
+B) She will could swim.
+C) She will be able to swim.
+D) She will able to swim.
+Answer: C) She will be able to swim.
+Explanation: "Will be able to" expresses ability in the future.
+
+Q395. Which sentence politely requests permission to use something?
+A) Must I use your laptop?
+B) Could I use your laptop, please?
+C) Should I use your laptop?
+D) Will I use your laptop?
+Answer: B) Could I use your laptop, please?
+Explanation: "Could I" is a polite way of asking permission.
+
+Q396. Which sentence expresses uncertainty about a present situation?
+A) She must complete her work.
+B) She can speak English.
+C) She should attend the meeting.
+D) She may be at home.
+Answer: D) She may be at home.
+Explanation: "May be" indicates a possible present situation.
+
+Q397. Which expression is equivalent to "can" when describing ability?
+A) Be able to
+B) Have to
+C) Ought to
+D) Used to
+Answer: A) Be able to
+Explanation: "Be able to" expresses the ability to perform an action.
+
+Q398. Which sentence expresses lack of permission?
+A) You may leave the room.
+B) You can borrow my book.
+C) You may not enter without an identity card.
+D) You could swim when you were young.
+Answer: C) You may not enter without an identity card.
+Explanation: "May not" expresses prohibition or refusal of permission in this context.
+
+Q399. What does "could" express in "We could visit the museum if we had enough time"?
+A) Strong obligation
+B) Conditional possibility
+C) Past prohibition
+D) Moral duty
+Answer: B) Conditional possibility
+Explanation: "Could" indicates a possible action depending on a condition.
+
+Q400. Which group contains modals commonly used to express possibility?
+A) Must, have to, ought to
+B) Shall, must, need to
+C) Used to, ought to, have to
+D) May, might, could
+Answer: D) May, might, could
+Explanation: "May", "might" and "could" commonly express uncertain possibilities.
+
+
 
