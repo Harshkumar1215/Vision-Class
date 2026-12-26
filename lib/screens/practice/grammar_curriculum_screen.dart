@@ -146,7 +146,7 @@ class GrammarCurriculumScreen extends StatelessWidget {
   }
 
   List<Widget> _sanskritChapterTiles(BuildContext context) {
-    const setSize = 100;
+    const setSize = 50;
     return [
       const VisionSectionTitle('Chapter Practice'),
       const SizedBox(height: VisionSpacing.item),

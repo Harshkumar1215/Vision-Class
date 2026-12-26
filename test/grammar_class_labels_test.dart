@@ -28,7 +28,7 @@ void main() {
     await tester.tap(find.text('Sanskrit Grammar'));
     await tester.pumpAndSettle();
     expect(find.text('Chapter Practice'), findsOneWidget);
-    expect(find.text('3499 MCQs across 7 chapters'), findsOneWidget);
+    expect(find.text('3500 MCQs across 7 chapters'), findsOneWidget);
     expect(find.textContaining('Class'), findsNothing);
 
     expect(find.text('Study Topics'), findsNothing);
@@ -36,20 +36,20 @@ void main() {
     final samasChapter = find.text('समास');
     await tester.tap(samasChapter);
     await tester.pumpAndSettle();
-    expect(find.text('06', skipOffstage: false), findsNothing);
+    expect(find.text('11', skipOffstage: false), findsNothing);
     expect(find.text('Practice Sets'), findsOneWidget);
-    final lastSet = find.text('05');
-    await tester.ensureVisible(lastSet);
+    final lastSet = find.text('10');
+    await tester.scrollUntilVisible(lastSet, 200, scrollable: find.byType(Scrollable).first);
     await tester.tap(lastSet);
     await tester.pumpAndSettle();
 
     final quiz = tester.widget<MCQPracticePage>(find.byType(MCQPracticePage));
     expect(quiz.classNumber, 10);
     expect(quiz.chapter, 'समास');
-    expect(quiz.setNumber, 5);
+    expect(quiz.setNumber, 10);
     expect(quiz.showClassLabel, isFalse);
     expect(quiz.questions.map((question) => question.id), [
-      for (var number = 401; number <= 500; number++) 'BSEB-10-SKG-02-$number',
+      for (var number = 451; number <= 500; number++) 'BSEB-10-SKG-02-$number',
     ]);
     expect(find.textContaining('Class'), findsNothing);
   });
