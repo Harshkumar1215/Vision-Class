@@ -860,3 +860,851 @@ Note: These are original practice MCQs prepared
 according to Bihar Board Class 10 English Grammar
 level, not official previous-year board questions.
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 11: Parts of Speech
+Set 2: Questions 101–200
+Total Question Bank: 500 MCQs
+
+TOPIC 2: PRONOUNS (REMAINING 30 MCQs)
+
+Q101. Which of the following is a relative pronoun?
+A) Myself
+B) Who
+C) Someone
+D) These
+Answer: B) Who
+Explanation: "Who" is a relative pronoun when it connects a relative clause to a noun referring to a person.
+
+Q102. The boy _____ won the prize is my brother.
+A) Which
+B) Whom
+C) Whose
+D) Who
+Answer: D) Who
+Explanation: "Who" is used as the subject of a relative clause referring to a person.
+
+Q103. This is the book _____ I purchased yesterday.
+A) Which
+B) Who
+C) Whom
+D) Whose
+Answer: A) Which
+Explanation: "Which" is a relative pronoun used to refer to things and animals.
+
+Q104. The girl _____ father is a doctor studies with me.
+A) Who
+B) Whom
+C) Whose
+D) Which
+Answer: C) Whose
+Explanation: "Whose" is a relative pronoun used to show possession or relationship.
+
+Q105. The man to _____ I spoke was very kind.
+A) Who
+B) Whom
+C) Which
+D) Whose
+Answer: B) Whom
+Explanation: "Whom" is used as the object of a preposition when referring to a person in formal English.
+
+Q106. Which of the following is an indefinite pronoun?
+A) He
+B) Herself
+C) Those
+D) Someone
+Answer: D) Someone
+Explanation: An indefinite pronoun refers to a person or thing without identifying them specifically.
+
+Q107. _____ has left a bag in the classroom.
+A) Someone
+B) These
+C) Ourselves
+D) Whom
+Answer: A) Someone
+Explanation: "Someone" refers to an unspecified person.
+
+Q108. _____ is ready for the examination.
+A) They
+B) These
+C) Everyone
+D) We
+Answer: C) Everyone
+Explanation: "Everyone" is an indefinite pronoun that takes a singular verb.
+
+Q109. There is _____ in the empty box.
+A) Nobody
+B) Nothing
+C) Everyone
+D) Somebody
+Answer: B) Nothing
+Explanation: "Nothing" is an indefinite pronoun indicating the absence of anything.
+
+Q110. _____ knows the answer, so the teacher explains it again.
+A) Everything
+B) Something
+C) Anything
+D) Nobody
+Answer: D) Nobody
+Explanation: "Nobody" is an indefinite pronoun meaning no person.
+
+Q111. Which of the following is a distributive pronoun?
+A) Each
+B) They
+C) Himself
+D) Who
+Answer: A) Each
+Explanation: A distributive pronoun refers to members of a group individually.
+
+Q112. _____ of the students received a certificate.
+A) Many
+B) Several
+C) Each
+D) Both
+Answer: C) Each
+Explanation: "Each" refers to every student individually.
+
+Q113. There are two roads to the village. You may take _____ of them.
+A) Every
+B) Either
+C) All
+D) Much
+Answer: B) Either
+Explanation: "Either" refers to one or the other of two persons or things.
+
+Q114. Both answers are incorrect. _____ of them is correct.
+A) Either
+B) Both
+C) Each
+D) Neither
+Answer: D) Neither
+Explanation: "Neither" means not one and not the other of two alternatives.
+
+Q115. Which of the following is a reciprocal pronoun?
+A) Each other
+B) Himself
+C) Everyone
+D) Which
+Answer: A) Each other
+Explanation: A reciprocal pronoun expresses a mutual action or relationship.
+
+Q116. The two brothers help _____.
+A) Himself
+B) Itself
+C) Each other
+D) Myself
+Answer: C) Each other
+Explanation: "Each other" indicates that both brothers help one another.
+
+Q117. Identify the emphatic pronoun: "I myself completed the work."
+A) I
+B) Myself
+C) Completed
+D) Work
+Answer: B) Myself
+Explanation: "Myself" is used for emphasis to show that the speaker personally completed the work.
+
+Q118. The principal _____ distributed the prizes.
+A) Him
+B) His
+C) He
+D) Himself
+Answer: D) Himself
+Explanation: "Himself" is an emphatic pronoun used to emphasise that the principal personally distributed the prizes.
+
+Q119. Which of the following is a first-person singular pronoun?
+A) I
+B) You
+C) He
+D) They
+Answer: A) I
+Explanation: "I" is a first-person singular pronoun referring to the speaker.
+
+Q120. Which of the following is a second-person pronoun?
+A) We
+B) She
+C) You
+D) They
+Answer: C) You
+Explanation: "You" is used for the person or people being addressed.
+
+Q121. Which of the following is a third-person plural pronoun?
+A) I
+B) They
+C) He
+D) She
+Answer: B) They
+Explanation: "They" is a third-person pronoun commonly used to refer to multiple persons or things.
+
+Q122. The teacher called Rohan and _____.
+A) I
+B) My
+C) Mine
+D) Me
+Answer: D) Me
+Explanation: "Me" is the objective form of "I" and is used as the object of a verb.
+
+Q123. My sister and _____ went to the market.
+A) I
+B) Me
+C) Mine
+D) Myself
+Answer: A) I
+Explanation: "I" is a subject pronoun and forms part of the subject of the sentence.
+
+Q124. Please give this notebook to _____.
+A) She
+B) Hers
+C) Her
+D) Herself
+Answer: C) Her
+Explanation: "Her" is the objective form of "she" and is used after a preposition.
+
+Q125. The teacher praised _____ for their performance.
+A) They
+B) Them
+C) Their
+D) Theirs
+Answer: B) Them
+Explanation: "Them" is the objective form of "they".
+
+Q126. This matter is between you and _____.
+A) I
+B) My
+C) Mine
+D) Me
+Answer: D) Me
+Explanation: An object pronoun is required after the preposition "between".
+
+Q127. Identify the relative pronoun: "The house that stands near the river is old."
+A) That
+B) House
+C) Near
+D) Old
+Answer: A) That
+Explanation: "That" introduces a relative clause describing the house.
+
+Q128. Identify the indefinite pronoun: "Anybody can solve this problem."
+A) Can
+B) Solve
+C) Anybody
+D) Problem
+Answer: C) Anybody
+Explanation: "Anybody" refers to any person without specifying their identity.
+
+Q129. The cat cleaned _____ with its tongue.
+A) Himself
+B) Itself
+C) Themselves
+D) Ourselves
+Answer: B) Itself
+Explanation: "Itself" is the reflexive pronoun corresponding to "it".
+
+Q130. Which sentence contains a reciprocal pronoun?
+A) She helped herself.
+B) He completed the work himself.
+C) Everyone attended the meeting.
+D) The friends supported one another.
+Answer: D) The friends supported one another.
+Explanation: "One another" is a reciprocal pronoun expressing mutual support.
+
+
+TOPIC 3: ADJECTIVES (70 MCQs)
+
+Q131. Which of the following is an adjective?
+A) Slowly
+B) Beautiful
+C) Happiness
+D) Sing
+Answer: B) Beautiful
+Explanation: An adjective describes or modifies a noun or pronoun. "Beautiful" describes a quality.
+
+Q132. Identify the adjective: "She is an intelligent girl."
+A) She
+B) Is
+C) Girl
+D) Intelligent
+Answer: D) Intelligent
+Explanation: "Intelligent" describes the quality of the girl.
+
+Q133. Identify the adjective: "He lives in a small village."
+A) Small
+B) Lives
+C) Village
+D) He
+Answer: A) Small
+Explanation: "Small" describes the size of the village.
+
+Q134. Which of the following is an adjective of quality?
+A) Five
+B) Some
+C) Honest
+D) Each
+Answer: C) Honest
+Explanation: An adjective of quality describes the nature or characteristic of a noun.
+
+Q135. Identify the adjective of quality: "Ravi is a brave boy."
+A) Ravi
+B) Brave
+C) Is
+D) Boy
+Answer: B) Brave
+Explanation: "Brave" describes the quality of the boy.
+
+Q136. Which sentence contains an adjective of quality?
+A) I have three pens.
+B) She has some water.
+C) These books are mine.
+D) He is a clever student.
+Answer: D) He is a clever student.
+Explanation: "Clever" describes the quality of the student.
+
+Q137. Identify the adjective of quantity: "There is some milk in the glass."
+A) Some
+B) Milk
+C) Glass
+D) There
+Answer: A) Some
+Explanation: "Some" indicates an unspecified quantity of milk.
+
+Q138. Which of the following is an adjective of quantity in the given phrase?
+A) Three boys
+B) First prize
+C) Much water
+D) Red flower
+Answer: C) Much water
+Explanation: "Much" indicates the quantity of an uncountable noun.
+
+Q139. There is _____ sugar in the bowl, so we can make tea.
+A) Many
+B) Enough
+C) Several
+D) Few
+Answer: B) Enough
+Explanation: "Enough" indicates a sufficient quantity of sugar.
+
+Q140. Identify the adjective of quantity: "He has little patience."
+A) He
+B) Has
+C) Patience
+D) Little
+Answer: D) Little
+Explanation: "Little" indicates a small quantity of patience.
+
+Q141. Identify the adjective of number: "I have five books."
+A) Five
+B) Books
+C) Have
+D) I
+Answer: A) Five
+Explanation: "Five" indicates the exact number of books.
+
+Q142. Which of the following is a definite numeral adjective in traditional grammar?
+A) Some students
+B) Many students
+C) Ten students
+D) Several students
+Answer: C) Ten students
+Explanation: "Ten" indicates a definite and exact number.
+
+Q143. Identify the ordinal adjective: "She secured the first position."
+A) She
+B) First
+C) Secured
+D) Position
+Answer: B) First
+Explanation: An ordinal adjective indicates position or order in a series.
+
+Q144. Which of the following is a cardinal adjective?
+A) First
+B) Second
+C) Third
+D) Seven
+Answer: D) Seven
+Explanation: Cardinal adjectives indicate exact numbers, such as one, two and seven.
+
+Q145. Identify the indefinite numeral adjective: "Many students attended the function."
+A) Many
+B) Students
+C) Attended
+D) Function
+Answer: A) Many
+Explanation: "Many" indicates an unspecified number of students.
+
+Q146. Identify the demonstrative adjective: "This book is interesting."
+A) Book
+B) Interesting
+C) This
+D) Is
+Answer: C) This
+Explanation: "This" points to a particular book and modifies the noun "book".
+
+Q147. Which sentence contains a demonstrative adjective?
+A) This is mine.
+B) Those flowers are beautiful.
+C) He is my friend.
+D) She sings well.
+Answer: B) Those flowers are beautiful.
+Explanation: "Those" modifies the noun "flowers" and points to particular flowers.
+
+Q148. _____ mangoes here in this basket are ripe.
+A) This
+B) That
+C) It
+D) These
+Answer: D) These
+Explanation: "These" is used before plural nouns referring to nearby things.
+
+Q149. _____ building over there is very old.
+A) That
+B) These
+C) Those
+D) They
+Answer: A) That
+Explanation: "That" points to a singular noun at a distance.
+
+Q150. Identify the possessive adjective: "My father is a teacher."
+A) Father
+B) Teacher
+C) My
+D) Is
+Answer: C) My
+Explanation: "My" modifies the noun "father" and indicates a relationship with the speaker.
+
+Q151. This is _____ notebook, Riya.
+A) Yours
+B) Your
+C) Yourself
+D) You
+Answer: B) Your
+Explanation: "Your" is a possessive adjective used before a noun.
+
+Q152. The students completed _____ assignments.
+A) Them
+B) Theirs
+C) Themselves
+D) Their
+Answer: D) Their
+Explanation: "Their" is a possessive adjective modifying the noun "assignments".
+
+Q153. We love _____ country.
+A) Our
+B) Ours
+C) Us
+D) Ourselves
+Answer: A) Our
+Explanation: "Our" shows possession or relationship and modifies the noun "country".
+
+Q154. The dog is wagging _____ tail.
+A) It's
+B) It
+C) Its
+D) Itself
+Answer: C) Its
+Explanation: "Its" is the possessive form used before a noun. It does not contain an apostrophe.
+
+Q155. Identify the interrogative adjective: "Which subject do you like?"
+A) Subject
+B) Which
+C) Like
+D) You
+Answer: B) Which
+Explanation: "Which" modifies the noun "subject" and is used to ask a question.
+
+Q156. _____ book is lying on the table?
+A) Who
+B) Whom
+C) Himself
+D) Whose
+Answer: D) Whose
+Explanation: "Whose" is an interrogative adjective when it modifies a noun to ask about ownership.
+
+Q157. Identify the interrogative adjective: "What colour do you prefer?"
+A) What
+B) Colour
+C) Prefer
+D) You
+Answer: A) What
+Explanation: "What" modifies the noun "colour" and introduces a question.
+
+Q158. Identify the distributive adjective: "Each student received a prize."
+A) Student
+B) Received
+C) Each
+D) Prize
+Answer: C) Each
+Explanation: "Each" refers to the students individually and modifies the noun "student".
+
+Q159. _____ child must follow the school rules.
+A) Many
+B) Every
+C) Both
+D) Several
+Answer: B) Every
+Explanation: "Every" is a distributive adjective referring to all members of a group individually.
+
+Q160. Which sentence contains a distributive adjective?
+A) He is a tall boy.
+B) I have four pencils.
+C) This pen is mine.
+D) Neither answer is correct.
+Answer: D) Neither answer is correct.
+Explanation: "Neither" modifies the noun "answer" and excludes both of two alternatives.
+
+
+DEGREES OF COMPARISON
+
+Q161. How many degrees of comparison are there in English grammar?
+A) Three
+B) Two
+C) Four
+D) Five
+Answer: A) Three
+Explanation: The three degrees of comparison are positive, comparative and superlative.
+
+Q162. What is the comparative degree of "tall"?
+A) Tallest
+B) Tall
+C) Taller
+D) Tallness
+Answer: C) Taller
+Explanation: We generally add er to a short adjective to form its comparative degree.
+
+Q163. What is the superlative degree of "small"?
+A) Smaller
+B) Smallest
+C) Small
+D) Smallness
+Answer: B) Smallest
+Explanation: We generally add est to a short adjective to form its superlative degree.
+
+Q164. What is the comparative degree of "good"?
+A) Gooder
+B) Best
+C) More good
+D) Better
+Answer: D) Better
+Explanation: "Good" has irregular degrees of comparison: good, better and best.
+
+Q165. What is the superlative degree of "bad"?
+A) Worst
+B) Worse
+C) Baddest
+D) More bad
+Answer: A) Worst
+Explanation: The three degrees of "bad" are bad, worse and worst.
+
+Q166. What is the comparative degree of "beautiful"?
+A) Beautifuler
+B) Most beautiful
+C) More beautiful
+D) Beautifulest
+Answer: C) More beautiful
+Explanation: Longer adjectives generally use "more" to form the comparative degree.
+
+Q167. What is the superlative degree of "intelligent"?
+A) Intelligenter
+B) Most intelligent
+C) More intelligent
+D) Intelligentest
+Answer: B) Most intelligent
+Explanation: Longer adjectives generally use "most" to form the superlative degree.
+
+Q168. What is the comparative degree of "happy"?
+A) Happyer
+B) Happiest
+C) Happily
+D) Happier
+Answer: D) Happier
+Explanation: When forming the comparative of "happy", we change y to i and add er.
+
+Q169. What is the superlative degree of "easy"?
+A) Easiest
+B) Easier
+C) Easyest
+D) Easily
+Answer: A) Easiest
+Explanation: The final y changes to i before adding est.
+
+Q170. What is the comparative degree of "big"?
+A) Bigest
+B) Biger
+C) Bigger
+D) Biggest
+Answer: C) Bigger
+Explanation: The final consonant g is doubled before adding er.
+
+Q171. What is the superlative degree of "hot"?
+A) Hotter
+B) Hottest
+C) Hotest
+D) More hot
+Answer: B) Hottest
+Explanation: The final consonant t is doubled before adding est.
+
+Q172. What is the comparative degree of "much"?
+A) Mucher
+B) Most
+C) Muchest
+D) More
+Answer: D) More
+Explanation: The degrees of comparison of "much" are much, more and most.
+
+Q173. What is the superlative degree of "little" when referring to quantity?
+A) Least
+B) Less
+C) Littler
+D) Little
+Answer: A) Least
+Explanation: When referring to quantity, the degrees are little, less and least.
+
+Q174. What is the comparative degree of "many"?
+A) Manyer
+B) Most
+C) More
+D) Manyest
+Answer: C) More
+Explanation: The irregular degrees of "many" are many, more and most.
+
+Q175. Rohan is _____ than Mohan.
+A) Tall
+B) Taller
+C) Tallest
+D) Most tall
+Answer: B) Taller
+Explanation: The comparative degree is used when comparing two people or things.
+
+Q176. Mount Everest is the _____ mountain above sea level.
+A) High
+B) Higher
+C) More high
+D) Highest
+Answer: D) Highest
+Explanation: The superlative degree is used to express the highest degree of a quality within a group.
+
+Q177. This question is _____ than the previous one.
+A) Easier
+B) Easy
+C) Easiest
+D) Easily
+Answer: A) Easier
+Explanation: "Than" commonly follows an adjective in the comparative degree.
+
+Q178. She is the _____ student in her class.
+A) Intelligent
+B) More intelligent
+C) Most intelligent
+D) Intelligently
+Answer: C) Most intelligent
+Explanation: The superlative degree compares one person with all others in a group.
+
+Q179. My brother is as _____ as my father.
+A) Taller
+B) Tall
+C) Tallest
+D) More tall
+Answer: B) Tall
+Explanation: The positive degree is used in the structure "as + adjective + as".
+
+Q180. Gold is _____ expensive than silver.
+A) Most
+B) Muchest
+C) Very
+D) More
+Answer: D) More
+Explanation: "More expensive" is the comparative form of the adjective "expensive".
+
+Q181. Choose the correct comparative sentence.
+A) Ravi is stronger than Mohan.
+B) Ravi is more stronger than Mohan.
+C) Ravi is strongest than Mohan.
+D) Ravi is strong than Mohan.
+Answer: A) Ravi is stronger than Mohan.
+Explanation: "Stronger" is the correct comparative form. We do not use "more" before it.
+
+Q182. Choose the correct superlative sentence.
+A) She is the most tallest girl.
+B) She is the taller girl in the class.
+C) She is the tallest girl in the class.
+D) She is the more tall girl.
+Answer: C) She is the tallest girl in the class.
+Explanation: "Tallest" is the correct superlative form of "tall".
+
+Q183. Which adjective is in the positive degree?
+A) Better
+B) Good
+C) Best
+D) More beautiful
+Answer: B) Good
+Explanation: The positive degree is the basic form of an adjective without comparison.
+
+Q184. Which adjective is in the comparative degree?
+A) Strong
+B) Strongest
+C) Strength
+D) Stronger
+Answer: D) Stronger
+Explanation: "Stronger" compares the strength of two persons or things.
+
+Q185. Which adjective is in the superlative degree?
+A) Wisest
+B) Wise
+C) Wiser
+D) Wisely
+Answer: A) Wisest
+Explanation: "Wisest" expresses the highest degree of wisdom within a group.
+
+
+ADJECTIVE FORMATION AND USAGE
+
+Q186. What is the adjective form of "beauty"?
+A) Beautifully
+B) Beautify
+C) Beautiful
+D) Beautification
+Answer: C) Beautiful
+Explanation: "Beautiful" is an adjective formed from the noun "beauty".
+
+Q187. What is the adjective form of "danger"?
+A) Dangerously
+B) Dangerous
+C) Endanger
+D) Endangeredly
+Answer: B) Dangerous
+Explanation: The suffix ous is added to "danger" to form the adjective "dangerous".
+
+Q188. What is the adjective form of "care" meaning attentive and cautious?
+A) Carefully
+B) Caringness
+C) Carefulness
+D) Careful
+Answer: D) Careful
+Explanation: "Careful" is an adjective describing someone who takes care to avoid mistakes or harm.
+
+Q189. What is the adjective form of "hope" meaning full of hope?
+A) Hopeful
+B) Hopefully
+C) Hoping
+D) Hopefulness
+Answer: A) Hopeful
+Explanation: The suffix ful is added to "hope" to form the adjective "hopeful".
+
+Q190. What is the adjective form of "courage"?
+A) Courageously
+B) Encourage
+C) Courageous
+D) Encouragement
+Answer: C) Courageous
+Explanation: "Courageous" describes a person who shows courage.
+
+Q191. What is the adjective form of "fame"?
+A) Famously
+B) Famous
+C) Famousness
+D) Famelessly
+Answer: B) Famous
+Explanation: "Famous" describes a person, place or thing that is widely known.
+
+Q192. What is the adjective form of "use" meaning helpful or practical?
+A) Usefully
+B) Usage
+C) User
+D) Useful
+Answer: D) Useful
+Explanation: "Useful" describes something that serves a helpful or practical purpose.
+
+Q193. Identify the proper adjective: "I enjoy Indian food."
+A) Indian
+B) Enjoy
+C) Food
+D) I
+Answer: A) Indian
+Explanation: "Indian" is a proper adjective derived from the proper noun "India".
+
+Q194. Which of the following is a proper adjective?
+A) Beautiful
+B) Clever
+C) French
+D) Honest
+Answer: C) French
+Explanation: "French" is a proper adjective associated with France and begins with a capital letter.
+
+Q195. Identify the compound adjective: "He is a well-known writer."
+A) Writer
+B) Well-known
+C) He
+D) Is
+Answer: B) Well-known
+Explanation: A compound adjective consists of two or more words working together to modify a noun.
+
+Q196. Identify the participial adjective: "The broken window needs repair."
+A) Window
+B) Needs
+C) Repair
+D) Broken
+Answer: D) Broken
+Explanation: "Broken" is a past participle functioning as an adjective that describes the window.
+
+Q197. Identify the adjective: "The story was interesting."
+A) Interesting
+B) Story
+C) Was
+D) The
+Answer: A) Interesting
+Explanation: "Interesting" describes the story and functions as a predicative adjective after the linking verb "was".
+
+Q198. Choose the correct order of adjectives.
+A) A wooden small beautiful table
+B) A small wooden beautiful table
+C) A beautiful small wooden table
+D) A wooden beautiful small table
+Answer: C) A beautiful small wooden table
+Explanation: The usual adjective order places opinion before size and material.
+
+Q199. Choose the correct word: "The flowers smell _____."
+A) Sweetly
+B) Sweet
+C) Sweetness
+D) Sweeten
+Answer: B) Sweet
+Explanation: "Smell" functions as a linking verb here, so an adjective is used to describe the flowers.
+
+Q200. Which sentence contains an adjective modifying a noun?
+A) She sings beautifully.
+B) He runs quickly.
+C) They arrived yesterday.
+D) He bought a red shirt.
+Answer: D) He bought a red shirt.
+Explanation: "Red" is an adjective describing the colour of the shirt.
+
+
+END OF SET 2
+
+QUESTION BANK PROGRESS
+
+Nouns: 70/70
+Pronouns: 60/60
+Adjectives: 70/70
+Verbs: 0/70
+Adverbs: 0/60
+Prepositions: 0/50
+Conjunctions: 0/50
+Interjections: 0/30
+Mixed Identification: 0/40
+
+Total MCQs Completed: 200/500
+Remaining MCQs: 300
+Progress: 40%
+
+NEXT SET: QUESTIONS 201–300
+
+Topic 4: Verbs – 70 MCQs
+Topic 5: Adverbs – 30 MCQs
+
+Note: These are original practice MCQs prepared
+according to Bihar Board Class 10 English Grammar
+level, not official previous-year board questions.
+
+Traditional school grammar classifications are used
+for possessive, demonstrative, interrogative,
+numeral and distributive adjectives.
+
