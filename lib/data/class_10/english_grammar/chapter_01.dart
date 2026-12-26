@@ -3357,3 +3357,874 @@ NEXT SET: QUESTIONS 401–500
 Total: 100 MCQs
 
 
+BIHAR BOARD CLASS 10 – ENGLISH GRAMMAR
+Chapter 1: Tenses
+Set 5: Questions 401–500
+Total Question Bank: 500 MCQs
+
+
+TOPIC 14: ERROR DETECTION AND CORRECTION (40 MCQs)
+
+Q401. Identify the incorrect part of the sentence: "He go to school every day."
+A) He
+B) go
+C) to school
+D) every day
+Answer: B) go
+Explanation: With a third-person singular subject, "go" should be replaced with "goes".
+Correct Sentence: He goes to school every day.
+
+Q402. Identify the incorrect part: "She are reading a book."
+A) She
+B) reading
+C) are
+D) a book
+Answer: C) are
+Explanation: The singular subject "she" requires "is" in the Present Continuous Tense.
+Correct Sentence: She is reading a book.
+
+Q403. Identify the incorrect part: "They has completed their homework."
+A) has
+B) They
+C) completed
+D) their homework
+Answer: A) has
+Explanation: The plural subject "they" requires "have" in the Present Perfect Tense.
+Correct Sentence: They have completed their homework.
+
+Q404. Identify the incorrect part: "I am study English now."
+A) I
+B) am
+C) English now
+D) study
+Answer: D) study
+Explanation: The Present Continuous Tense requires the ing form of the main verb.
+Correct Sentence: I am studying English now.
+
+Q405. Identify the incorrect part: "He did not went to school yesterday."
+A) He
+B) went
+C) did not
+D) yesterday
+Answer: B) went
+Explanation: The base form of the verb must be used after "did not".
+Correct Sentence: He did not go to school yesterday.
+
+Q406. Identify the incorrect part: "She have been working since morning."
+A) She
+B) been working
+C) have
+D) since morning
+Answer: C) have
+Explanation: The singular subject "she" requires "has been".
+Correct Sentence: She has been working since morning.
+
+Q407. Identify the incorrect part: "They was playing cricket yesterday."
+A) was
+B) They
+C) playing
+D) yesterday
+Answer: A) was
+Explanation: The plural subject "they" requires "were" in the Past Continuous Tense.
+Correct Sentence: They were playing cricket yesterday.
+
+Q408. Identify the incorrect part: "He will goes to Delhi tomorrow."
+A) He
+B) will
+C) tomorrow
+D) goes
+Answer: D) goes
+Explanation: The base form of the verb is used after "will".
+Correct Sentence: He will go to Delhi tomorrow.
+
+Q409. Identify the incorrect part: "She has wrote a letter."
+A) She
+B) wrote
+C) has
+D) a letter
+Answer: B) wrote
+Explanation: The past participle "written" must be used after "has".
+Correct Sentence: She has written a letter.
+
+Q410. Identify the incorrect part: "I have been waiting since two hours."
+A) I
+B) have been waiting
+C) since
+D) two hours
+Answer: C) since
+Explanation: "For" is used with a duration of time, while "since" is used with a starting point.
+Correct Sentence: I have been waiting for two hours.
+
+Q411. Identify the incorrect part: "He had ate his lunch before I arrived."
+A) ate
+B) He
+C) had
+D) before I arrived
+Answer: A) ate
+Explanation: The Past Perfect Tense requires the past participle "eaten".
+Correct Sentence: He had eaten his lunch before I arrived.
+
+Q412. Identify the incorrect part: "We is going to the market."
+A) We
+B) going
+C) to the market
+D) is
+Answer: D) is
+Explanation: The subject "we" requires "are" in the Present Continuous Tense.
+Correct Sentence: We are going to the market.
+
+Q413. Identify the incorrect part: "My mother cook food every morning."
+A) My mother
+B) cook
+C) food
+D) every morning
+Answer: B) cook
+Explanation: A third-person singular subject requires the verb with s or es.
+Correct Sentence: My mother cooks food every morning.
+
+Q414. Identify the incorrect part: "She will be dance at the function tomorrow."
+A) She
+B) will be
+C) dance
+D) at the function tomorrow
+Answer: C) dance
+Explanation: The Future Continuous Tense requires will be + verb-ing.
+Correct Sentence: She will be dancing at the function tomorrow.
+
+Q415. Identify the incorrect part: "He has been living here for 2015."
+A) for
+B) He
+C) has been living
+D) here
+Answer: A) for
+Explanation: "Since" is used with a specific starting year.
+Correct Sentence: He has been living here since 2015.
+
+Q416. Identify the incorrect part: "The boys plays football every evening."
+A) The boys
+B) football
+C) every evening
+D) plays
+Answer: D) plays
+Explanation: A plural subject requires the base form of the verb.
+Correct Sentence: The boys play football every evening.
+
+Q417. Identify the incorrect part: "She had been work for three hours."
+A) She
+B) work
+C) had been
+D) for three hours
+Answer: B) work
+Explanation: The Past Perfect Continuous Tense requires had been + verb-ing.
+Correct Sentence: She had been working for three hours.
+
+Q418. Identify the incorrect part: "He will have finish his work by tomorrow."
+A) He
+B) will have
+C) finish
+D) by tomorrow
+Answer: C) finish
+Explanation: The Future Perfect Tense requires will have + past participle.
+Correct Sentence: He will have finished his work by tomorrow.
+
+Q419. Identify the incorrect part: "Does she likes mangoes?"
+A) likes
+B) Does
+C) she
+D) mangoes
+Answer: A) likes
+Explanation: The base form of the verb is used after "does".
+Correct Sentence: Does she like mangoes?
+
+Q420. Identify the incorrect part: "The children has been studying since morning."
+A) The children
+B) been studying
+C) since morning
+D) has
+Answer: D) has
+Explanation: The plural subject "children" requires "have been".
+Correct Sentence: The children have been studying since morning.
+
+Q421. Choose the correct sentence.
+A) He do his homework every day.
+B) He does his homework every day.
+C) He doing his homework every day.
+D) He have do his homework every day.
+Answer: B) He does his homework every day.
+Explanation: The third-person singular subject "he" requires "does" in the Simple Present Tense.
+
+Q422. Choose the correct sentence.
+A) She is cook dinner now.
+B) She are cooking dinner now.
+C) She is cooking dinner now.
+D) She am cooking dinner now.
+Answer: C) She is cooking dinner now.
+Explanation: The correct Present Continuous structure is subject + is/am/are + verb-ing.
+
+Q423. Choose the correct sentence.
+A) They have finished their work.
+B) They has finished their work.
+C) They have finish their work.
+D) They have finishing their work.
+Answer: A) They have finished their work.
+Explanation: The Present Perfect structure with a plural subject is have + V3.
+
+Q424. Choose the correct sentence.
+A) I has been reading for an hour.
+B) I have been read for an hour.
+C) I have reading for an hour.
+D) I have been reading for an hour.
+Answer: D) I have been reading for an hour.
+Explanation: The Present Perfect Continuous structure with "I" is have been + verb-ing.
+
+Q425. Choose the correct sentence.
+A) He did not came yesterday.
+B) He did not come yesterday.
+C) He did not comes yesterday.
+D) He did not coming yesterday.
+Answer: B) He did not come yesterday.
+Explanation: The main verb remains in its base form after "did not".
+
+Q426. Choose the correct sentence.
+A) We was watching television.
+B) We were watch television.
+C) We were watching television.
+D) We were watches television.
+Answer: C) We were watching television.
+Explanation: The correct Past Continuous structure with "we" is were + verb-ing.
+
+Q427. Choose the correct sentence.
+A) She had completed her assignment.
+B) She had complete her assignment.
+C) She had completing her assignment.
+D) She had completes her assignment.
+Answer: A) She had completed her assignment.
+Explanation: The Past Perfect Tense requires had + past participle.
+
+Q428. Choose the correct sentence.
+A) They had been play for two hours.
+B) They had been played for two hours.
+C) They had playing for two hours.
+D) They had been playing for two hours.
+Answer: D) They had been playing for two hours.
+Explanation: The Past Perfect Continuous structure is had been + verb-ing.
+
+Q429. Choose the correct sentence.
+A) I will helps you tomorrow.
+B) I will help you tomorrow.
+C) I will helped you tomorrow.
+D) I will helping you tomorrow.
+Answer: B) I will help you tomorrow.
+Explanation: The Simple Future Tense requires will + base form of the verb.
+
+Q430. Choose the correct sentence.
+A) She will be study at this time tomorrow.
+B) She will studying at this time tomorrow.
+C) She will be studying at this time tomorrow.
+D) She will be studies at this time tomorrow.
+Answer: C) She will be studying at this time tomorrow.
+Explanation: The Future Continuous structure is will be + verb-ing.
+
+Q431. Choose the correct sentence.
+A) He will have completed the project by Monday.
+B) He will has completed the project by Monday.
+C) He will have complete the project by Monday.
+D) He will have completing the project by Monday.
+Answer: A) He will have completed the project by Monday.
+Explanation: The Future Perfect Tense requires will have + past participle.
+
+Q432. Choose the correct sentence.
+A) She will have been work for five hours.
+B) She will has been working for five hours.
+C) She will have working for five hours.
+D) She will have been working for five hours.
+Answer: D) She will have been working for five hours.
+Explanation: The Future Perfect Continuous structure is will have been + verb-ing.
+
+Q433. Choose the correct sentence.
+A) He is knowing the answer.
+B) He knows the answer.
+C) He know the answer.
+D) He does knows the answer.
+Answer: B) He knows the answer.
+Explanation: "Know" is a stative verb and is generally used in the Simple Present Tense.
+
+Q434. Choose the correct sentence.
+A) I am believing you.
+B) I believes you.
+C) I believe you.
+D) I does believe you.
+Answer: C) I believe you.
+Explanation: "Believe" generally expresses a state of mind and is used in the Simple Present Tense.
+
+Q435. Choose the correct sentence.
+A) She has lived here since 2020.
+B) She has lived here for 2020.
+C) She have lived here since 2020.
+D) She has live here since 2020.
+Answer: A) She has lived here since 2020.
+Explanation: The Present Perfect structure is has + V3, and "since" is used with a starting year.
+
+Q436. Choose the correct sentence.
+A) Did you went to school yesterday?
+B) Did you gone to school yesterday?
+C) Did you going to school yesterday?
+D) Did you go to school yesterday?
+Answer: D) Did you go to school yesterday?
+Explanation: Simple Past questions require did + subject + base verb.
+
+Q437. Choose the correct sentence.
+A) The sun rise in the east.
+B) The sun rises in the east.
+C) The sun rising in the east.
+D) The sun have rise in the east.
+Answer: B) The sun rises in the east.
+Explanation: Universal truths are expressed in the Simple Present Tense, and "the sun" is singular.
+
+Q438. Choose the correct sentence.
+A) She have not received the letter yet.
+B) She has not receive the letter yet.
+C) She has not received the letter yet.
+D) She has not receiving the letter yet.
+Answer: C) She has not received the letter yet.
+Explanation: The negative Present Perfect structure is has not + past participle.
+
+Q439. Choose the correct sentence.
+A) The train had left before we arrived.
+B) The train had leave before we arrived.
+C) The train has left before we arrived.
+D) The train had leaving before we arrived.
+Answer: A) The train had left before we arrived.
+Explanation: The earlier completed past action is expressed using had + past participle.
+
+Q440. Choose the correct sentence.
+A) If you will study hard, you will pass.
+B) If you studies hard, you will pass.
+C) If you studying hard, you will pass.
+D) If you study hard, you will pass.
+Answer: D) If you study hard, you will pass.
+Explanation: In the first conditional, the if-clause normally uses the Simple Present Tense, and the main clause uses will + base verb.
+
+
+TOPIC 15: MIXED TENSES (60 MCQs)
+
+Q441. My brother usually _____ to school by bicycle.
+A) is going
+B) goes
+C) went
+D) has gone
+Answer: B) goes
+Explanation: "Usually" indicates a habitual action, so the Simple Present Tense is used.
+
+Q442. Look! The children _____ in the rain.
+A) played
+B) play
+C) are playing
+D) had played
+Answer: C) are playing
+Explanation: "Look!" indicates an action happening at the present moment.
+
+Q443. I _____ him at the market yesterday.
+A) met
+B) meet
+C) have met
+D) am meeting
+Answer: A) met
+Explanation: "Yesterday" indicates a definite past time, requiring the Simple Past Tense.
+
+Q444. She _____ her homework before her father arrived.
+A) has completed
+B) completes
+C) is completing
+D) had completed
+Answer: D) had completed
+Explanation: The homework was completed before another past action, so the Past Perfect Tense is used.
+
+Q445. We _____ for the bus for thirty minutes and are still waiting.
+A) waited
+B) have been waiting
+C) had waited
+D) will wait
+Answer: B) have been waiting
+Explanation: The action began in the past and continues into the present.
+
+Q446. At this time tomorrow, I _____ to Patna.
+A) travelled
+B) have travelled
+C) will be travelling
+D) was travelling
+Answer: C) will be travelling
+Explanation: The Future Continuous Tense describes an action that will be in progress at a specified future time.
+
+Q447. By next Friday, they _____ the project.
+A) will have completed
+B) had completed
+C) have completed
+D) were completing
+Answer: A) will have completed
+Explanation: The project will be completed before a future deadline.
+
+Q448. The earth _____ around the sun.
+A) moved
+B) is moving
+C) has moved
+D) moves
+Answer: D) moves
+Explanation: The Simple Present Tense is used for general scientific facts.
+
+Q449. While I _____ television, the telephone rang.
+A) watch
+B) was watching
+C) have watched
+D) will watch
+Answer: B) was watching
+Explanation: The Past Continuous Tense describes an ongoing past action interrupted by another event.
+
+Q450. She _____ just finished her lunch.
+A) have
+B) is
+C) has
+D) does
+Answer: C) has
+Explanation: The Present Perfect structure with "she" is has + past participle.
+
+Q451. If it rains tomorrow, we _____ at home.
+A) will stay
+B) stayed
+C) had stayed
+D) were staying
+Answer: A) will stay
+Explanation: The result clause of a first conditional sentence commonly uses will + base verb.
+
+Q452. He _____ working for six hours before he took a break.
+A) has been
+B) have been
+C) will have been
+D) had been
+Answer: D) had been
+Explanation: The Past Perfect Continuous Tense describes an activity continuing for a duration before another past action.
+
+Q453. My sister _____ English very well.
+A) speak
+B) speaks
+C) speaking
+D) have spoken
+Answer: B) speaks
+Explanation: A third-person singular subject requires the verb with s or es in the Simple Present Tense.
+
+Q454. The train _____ before we reached the station.
+A) has departed
+B) will depart
+C) had departed
+D) is departing
+Answer: C) had departed
+Explanation: The departure occurred before another event in the past.
+
+Q455. I _____ never seen such a beautiful garden.
+A) have
+B) has
+C) am
+D) does
+Answer: A) have
+Explanation: The Present Perfect Tense is used to describe life experiences without a specified past time.
+
+Q456. By next month, she _____ teaching here for ten years.
+A) has been
+B) had been
+C) is
+D) will have been
+Answer: D) will have been
+Explanation: The Future Perfect Continuous Tense emphasizes the duration of an action up to a future time.
+
+Q457. The students _____ their examination last Monday.
+A) take
+B) took
+C) have taken
+D) will take
+Answer: B) took
+Explanation: "Last Monday" indicates a definite past time, so the Simple Past Tense is used.
+
+Q458. Listen! Someone _____ outside.
+A) shouted
+B) shouts
+C) is shouting
+D) had shouted
+Answer: C) is shouting
+Explanation: "Listen!" indicates that the action is happening now.
+
+Q459. He _____ you as soon as he reaches home.
+A) will call
+B) called
+C) had called
+D) was calling
+Answer: A) will call
+Explanation: The main clause uses the Simple Future Tense, while the future time clause uses the Simple Present Tense.
+
+Q460. She _____ in this school since 2019 and still teaches here.
+A) taught
+B) was teaching
+C) had taught
+D) has been teaching
+Answer: D) has been teaching
+Explanation: The teaching began in the past and continues into the present.
+
+Q461. When I entered the room, the baby _____.
+A) sleeps
+B) was sleeping
+C) has slept
+D) will sleep
+Answer: B) was sleeping
+Explanation: The sleeping action was already in progress when another past action occurred.
+
+Q462. They _____ all the questions so far.
+A) answered
+B) had answered
+C) have answered
+D) will answer
+Answer: C) have answered
+Explanation: "So far" refers to a period continuing up to the present.
+
+Q463. Water _____ when its temperature reaches the freezing point under normal conditions.
+A) freezes
+B) froze
+C) has frozen
+D) was freezing
+Answer: A) freezes
+Explanation: General scientific facts are expressed in the Simple Present Tense.
+
+Q464. By the time you arrive tomorrow, we _____ our dinner.
+A) had finished
+B) have finished
+C) were finishing
+D) will have finished
+Answer: D) will have finished
+Explanation: Dinner will be completed before another future event.
+
+Q465. He _____ a new mobile phone last week.
+A) buys
+B) bought
+C) has bought
+D) will buy
+Answer: B) bought
+Explanation: "Last week" indicates a completed past action.
+
+Q466. At nine o'clock tomorrow morning, the students _____ their examination.
+A) took
+B) have taken
+C) will be taking
+D) were taking
+Answer: C) will be taking
+Explanation: The examination will be in progress at a particular future time.
+
+Q467. She _____ not like cold drinks.
+A) does
+B) do
+C) is
+D) has
+Answer: A) does
+Explanation: "Does not" is used with third-person singular subjects in the Simple Present Tense.
+
+Q468. The ground was wet because it _____ all night.
+A) has been raining
+B) is raining
+C) will rain
+D) had been raining
+Answer: D) had been raining
+Explanation: The Past Perfect Continuous Tense describes the earlier continuing action that caused a past result.
+
+Q469. _____ you ever travelled by aeroplane?
+A) Did
+B) Have
+C) Are
+D) Does
+Answer: B) Have
+Explanation: The Present Perfect Tense is commonly used to ask about life experiences.
+
+Q470. My mother _____ food when the guests arrived.
+A) cooks
+B) has cooked
+C) was cooking
+D) will cook
+Answer: C) was cooking
+Explanation: Cooking was an ongoing action when the guests arrived.
+
+Q471. I promise that I _____ you with your studies.
+A) will help
+B) helped
+C) have helped
+D) was helping
+Answer: A) will help
+Explanation: The Simple Future Tense is used to express promises.
+
+Q472. By next June, we _____ living in this city for five years.
+A) have been
+B) had been
+C) are
+D) will have been
+Answer: D) will have been
+Explanation: The Future Perfect Continuous Tense describes the duration of an action up to a future date.
+
+Q473. The teacher _____ the lesson right now.
+A) explained
+B) is explaining
+C) had explained
+D) will explain
+Answer: B) is explaining
+Explanation: "Right now" indicates an action currently in progress.
+
+Q474. She _____ her keys before she left the house.
+A) has found
+B) finds
+C) had found
+D) is finding
+Answer: C) had found
+Explanation: Finding the keys was completed before another past action.
+
+Q475. Birds usually _____ nests in trees.
+A) build
+B) built
+C) are building
+D) had built
+Answer: A) build
+Explanation: The Simple Present Tense describes habitual actions and general facts.
+
+Q476. They _____ cricket for two hours when it started raining.
+A) have been playing
+B) are playing
+C) will be playing
+D) had been playing
+Answer: D) had been playing
+Explanation: The activity continued for a period before another past event.
+
+Q477. I _____ my homework yet.
+A) did not complete
+B) have not completed
+C) am not complete
+D) had not completing
+Answer: B) have not completed
+Explanation: The Present Perfect Tense with "yet" indicates an action that remains incomplete up to the present.
+
+Q478. When the teacher entered the classroom, the students _____ loudly.
+A) talk
+B) have talked
+C) were talking
+D) will talk
+Answer: C) were talking
+Explanation: Talking was an ongoing action at the time of the teacher's arrival.
+
+Q479. We _____ our grandparents next Sunday.
+A) will visit
+B) visited
+C) had visited
+D) have visited
+Answer: A) will visit
+Explanation: "Next Sunday" indicates a future time.
+
+Q480. By tomorrow evening, the mechanic _____ my bicycle.
+A) had repaired
+B) has repaired
+C) was repairing
+D) will have repaired
+Answer: D) will have repaired
+Explanation: The repair work will be completed before a specified future time.
+
+Q481. He generally _____ tea in the morning.
+A) drank
+B) drinks
+C) is drinking
+D) had drunk
+Answer: B) drinks
+Explanation: "Generally" indicates a regular habit, so the Simple Present Tense is appropriate.
+
+Q482. She _____ a letter at the moment.
+A) wrote
+B) writes
+C) is writing
+D) had written
+Answer: C) is writing
+Explanation: "At the moment" indicates an action currently in progress.
+
+Q483. The guests _____ before the programme began.
+A) had arrived
+B) have arrived
+C) will arrive
+D) are arriving
+Answer: A) had arrived
+Explanation: The Past Perfect Tense describes the earlier of two completed past actions.
+
+Q484. At this time next week, we _____ in the mountains.
+A) travelled
+B) have travelled
+C) were travelling
+D) will be travelling
+Answer: D) will be travelling
+Explanation: The Future Continuous Tense describes an activity in progress at a future time.
+
+Q485. I _____ this book three times so far.
+A) had read
+B) have read
+C) am reading
+D) will read
+Answer: B) have read
+Explanation: The Present Perfect Tense describes repeated completed actions during a period continuing to the present.
+
+Q486. She was exhausted because she _____ all day.
+A) has been working
+B) is working
+C) had been working
+D) will have been working
+Answer: C) had been working
+Explanation: The Past Perfect Continuous Tense explains a past condition caused by an earlier continuing activity.
+
+Q487. My father _____ the newspaper every morning.
+A) reads
+B) read yesterday
+C) reading
+D) have read
+Answer: A) reads
+Explanation: A regular daily activity is expressed in the Simple Present Tense.
+
+Q488. By next January, he _____ working in this company for twenty years.
+A) has been
+B) had been
+C) is
+D) will have been
+Answer: D) will have been
+Explanation: The duration of employment up to a future date requires the Future Perfect Continuous Tense.
+
+Q489. The children _____ to the zoo last Sunday.
+A) go
+B) went
+C) have gone
+D) will go
+Answer: B) went
+Explanation: The Simple Past Tense is used for completed actions at definite past times.
+
+Q490. Do not disturb him. He _____ for his examination.
+A) studied
+B) had studied
+C) is studying
+D) will have studied
+Answer: C) is studying
+Explanation: The action is happening at the present moment.
+
+Q491. She _____ the answer when the teacher asked her.
+A) knew
+B) knows
+C) has known
+D) will know
+Answer: A) knew
+Explanation: The state of knowing existed at a definite time in the past.
+
+Q492. I _____ my assignment before you return tomorrow.
+A) had completed
+B) completed
+C) was completing
+D) will have completed
+Answer: D) will have completed
+Explanation: The Future Perfect Tense expresses completion before another future event.
+
+Q493. How long _____ you been learning English?
+A) has
+B) have
+C) are
+D) do
+Answer: B) have
+Explanation: The Present Perfect Continuous interrogative structure with "you" is have + subject + been + verb-ing.
+
+Q494. While the boys were playing, the girls _____ songs.
+A) sing
+B) have sung
+C) were singing
+D) will sing
+Answer: C) were singing
+Explanation: The Past Continuous Tense describes two simultaneous ongoing actions in the past.
+
+Q495. If you practise regularly, you _____ your English.
+A) will improve
+B) improved
+C) had improved
+D) were improving
+Answer: A) will improve
+Explanation: The first conditional uses the Simple Present Tense in the if-clause and will + base verb in the result clause.
+
+Q496. By the time the doctor arrived, the patient _____ consciousness.
+A) has regained
+B) will regain
+C) is regaining
+D) had regained
+Answer: D) had regained
+Explanation: Regaining consciousness occurred before the doctor's arrival in the past.
+
+Q497. She _____ her room since morning and has not finished yet.
+A) cleaned
+B) has been cleaning
+C) had cleaned
+D) will clean
+Answer: B) has been cleaning
+Explanation: The cleaning started in the past and continues into the present.
+
+Q498. Tomorrow at noon, the workers _____ the road.
+A) repaired
+B) have repaired
+C) will be repairing
+D) were repairing
+Answer: C) will be repairing
+Explanation: The repair work will be in progress at a particular future time.
+
+Q499. I _____ him since we were children.
+A) have known
+B) am knowing
+C) knowed
+D) will know
+Answer: A) have known
+Explanation: "Know" is a stative verb. The Present Perfect Tense expresses a state that began in the past and continues into the present.
+
+Q500. By the end of next month, she _____ preparing for her examination for six months.
+A) has been
+B) had been
+C) is
+D) will have been
+Answer: D) will have been
+Explanation: The Future Perfect Continuous Tense describes an action continuing for a specified duration up to a future point.
+
+
+END OF SET 5
+
+FINAL QUESTION BANK SUMMARY
+
+Board: Bihar School Examination Board (BSEB)
+Class: 10th
+Subject: English Grammar
+Chapter 1: Tenses
+Question Type: Multiple Choice Questions
+Options Per Question: 4
+Correct Answer: Included
+Answer Explanation: Included
+
+TOPIC-WISE DISTRIBUTION
+
+1. Simple Present Tense: 30/30
+2. Present Continuous Tense: 30/30
+3. Present Perfect Tense: 30/30
+4. Present Perfect Continuous Tense: 30/30
+5. Simple Past Tense: 30/30
+6. Past Continuous Tense: 30/30
+7. Past Perfect Tense: 30/30
+8. Past Perfect Continuous Tense: 30/30
+9. Simple Future Tense: 30/30
+10. Future Continuous Tense: 30/30
+11. Future Perfect Tense: 30/30
+12. Future Perfect Continuous Tense: 30/30
+13. Tense Identification: 40/40
+14. Error Detection and Correction: 40/40
+15. Mixed Tenses: 60/60
+
+TOTAL QUESTIONS: 500/500
+TOTAL OPTIONS: 2,000
+TOTAL ANSWERS: 500
+TOTAL EXPLANATIONS: 500
+REMAINING QUESTIONS: 0
+
+QUESTION BANK COMPLETED SUCCESSFULLY.
+
