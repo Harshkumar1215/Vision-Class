@@ -33,7 +33,7 @@ void main() {
     expect(find.text('Home Ready'), findsOneWidget);
   });
 
-  testWidgets('saved Reduced Motion skips the splash animation', (
+  testWidgets('saved Reduced Motion displays static branding before Home', (
     tester,
   ) async {
     SharedPreferences.setMockInitialValues({
@@ -50,6 +50,15 @@ void main() {
       ),
     );
 
+    await tester.pump();
+    await tester.pump();
+    expect(find.text('VISION CLASS'), findsOneWidget);
+    expect(find.text('Home Ready'), findsNothing);
+    expect(
+      tester.widget<FadeTransition>(find.byType(FadeTransition).first).opacity.value,
+      1,
+    );
+    await tester.pump(const Duration(milliseconds: 1200));
     await tester.pumpAndSettle();
     expect(find.text('Home Ready'), findsOneWidget);
     expect(controller.value, ThemeMode.dark);
